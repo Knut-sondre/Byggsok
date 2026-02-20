@@ -35,6 +35,7 @@ related:
   - nml-kap2-prinsipper
   - spr-strandsonen
   - kdd-2016-eldre-planer-strandsonen
+  - kdd-2019-byggegrense-strandsonen
   - kdd-2025-dispensasjon-va-anlegg
 ---
 

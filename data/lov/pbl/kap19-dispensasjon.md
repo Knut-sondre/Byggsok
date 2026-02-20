@@ -42,8 +42,13 @@ related:
   - kdd-2025-dispensasjon-samlet-enkeltvis
   - kdd-2025-dispensasjon-va-anlegg
   - kdd-2025-dispensasjon-statlig-reguleringsplan
+  - kdd-2023-dispensasjon-vindkraft
+  - kdd-2025-samtykke-regional-planbestemmelse
+  - kdd-2016-vilkaar-dispensasjon-villavogner
+  - kdd-2019-byggegrense-strandsonen
+  - kdd-2016-eldre-planer-strandsonen
   - spr-strandsonen
-  - h-2-14-dispensasjon
+  - h-2-14-innsigelse
 ---
 
 # Kapittel 19. Dispensasjon

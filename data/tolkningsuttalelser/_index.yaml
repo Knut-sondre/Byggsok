@@ -58,8 +58,23 @@ documents:
     file: kdd/dispensasjon/2023-vindkraft-dispensasjon.md
     status: ferdig
 
+  - id: kdd-2025-samtykke-regional-planbestemmelse
+    title: "Samtykke fra regional planbestemmelse og forholdet til dispensasjon"
+    file: kdd/dispensasjon/2025-samtykke-regional-planbestemmelse.md
+    status: ferdig
+
+  - id: kdd-2016-vilkaar-dispensasjon-villavogner
+    title: "Vilkår for dispensasjon — villavogner i strandsonen"
+    file: kdd/dispensasjon/2016-vilkaar-dispensasjon-villavogner.md
+    status: ferdig
+
   # Strandsone
   - id: kdd-2016-eldre-planer-strandsonen
     title: "Byggeforbudet i 100-metersbeltet — eldre planer uten byggegrense"
     file: kdd/strandsone/2016-eldre-reguleringsplaner-uten-byggegrense.md
+    status: ferdig
+
+  - id: kdd-2019-byggegrense-strandsonen
+    title: "Byggegrense i strandsonen etter § 1-8 tredje ledd"
+    file: kdd/strandsone/2019-byggegrense-tredje-ledd.md
     status: ferdig
