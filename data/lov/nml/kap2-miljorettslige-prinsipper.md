@@ -31,6 +31,7 @@ effective_date: "2009-07-01"
 related:
   - pbl-kap19
   - pbl-1-8
+  - spr-strandsonen
 ---
 
 # Naturmangfoldloven kapittel II — Alminnelige bestemmelser om bærekraftig bruk
@@ -111,16 +112,24 @@ For å unngå eller begrense skader på naturmangfoldet skal det tas utgangspunk
 
 ---
 
+## § 7. Portalbestemmelsen — plikt til vurdering
+
+Prinsippene i §§ 8 til 12 skal legges til grunn som retningslinjer ved utøving av offentlig myndighet, herunder når et forvaltningsorgan tildeler tilskudd, og ved forvaltning av fast eiendom. Vurderingen etter første punktum skal fremgå av beslutningen.
+
+### Betydning
+
+- § 7 er en **saksbehandlingsregel** på linje med begrunnelsesplikten i forvaltningsloven, men rettet mot naturens interesser fremfor søkerens.
+- Plikten gjelder ved **all utøving av offentlig myndighet** som berører naturmangfold — herunder dispensasjonsvedtak etter pbl. § 19-2.
+- Vurderingen **skal fremgå av beslutningen selv** — det er ikke tilstrekkelig å hevde i ettertid at vurderingen ble foretatt.
+- Hvert vedtaksorgan har en **selvstendig plikt** til å vurdere §§ 8-12. Statsforvalteren kan ikke bare støtte seg på kommunens (mangelfulle) vurdering.
+
+### Forholdet mellom nml. og pbl. ved dispensasjon
+
+Når kommunen anvender nml.-prinsippene ved skjønnsutøvelse etter pbl., opptrer den som **bygningsmyndighet**. Prinsippene brukes som retningslinjer innenfor pbl.-rammeverket — de er ikke selvstendige avslagsgrunnlag. Et avslag må hjemles i pbl., men nml.-prinsippene informerer vektleggingen av miljøhensyn i dispensasjonsvurderingen.
+
+---
+
 ## Plikt til å vurdere §§ 8-12
-
-### Rettslig forankring
-
-Naturmangfoldloven § 7 fastslår:
-
-> «Prinsippene i §§ 8 til 12 skal legges til grunn som retningslinjer ved utøving
-> av offentlig myndighet [...] som berører naturmangfold.»
-
-Dette innebærer at **alle vedtak** etter plan- og bygningsloven som berører naturmangfold — herunder dispensasjonsvedtak — **skal inneholde en eksplisitt vurdering** av prinsippene i §§ 8-12.
 
 ### Konsekvens av manglende vurdering
 
@@ -128,20 +137,59 @@ Dette innebærer at **alle vedtak** etter plan- og bygningsloven som berører na
 - Sivilombudet har i en rekke saker uttalt at dispensasjonsvedtak i strandsonen og LNF-områder er mangelfulle fordi kommunen ikke har vurdert naturmangfoldloven §§ 8-12.
 - Feilen kan føre til at vedtaket er **ugyldig** dersom det er grunn til å tro at feilen har virket inn på vedtakets innhold (forvaltningsloven § 41).
 
-### Praktisk sjekkliste for dispensasjonssaker
+### Økt vekt ved truede arter og naturtyper
 
-1. **§ 8 — Kunnskapsgrunnlag**: Hva vet vi om naturverdiene i området? Er kunnskapen tilstrekkelig?
-2. **§ 9 — Føre-var**: Hvis kunnskapen er mangelfull — hva er risikoen for vesentlig skade?
-3. **§ 10 — Samlet belastning**: Hva er den samlede belastningen i området, inkludert dette tiltaket?
-4. **§ 11 — Tiltakshavers kostnader**: Kan vilkår om avbøtende tiltak redusere skaden?
-5. **§ 12 — Miljøforsvarlige teknikker**: Finnes alternative løsninger med mindre naturskade?
+Departementet har uttalt at prinsippene i §§ 8-12 skal gis **større vekt** når vedtaket berører:
+- Truede eller nær truede naturtyper på Norsk rødliste for naturtyper
+- Verdifulle naturtyper Norge har et særskilt ansvar for
+- Truede eller nær truede arter på Norsk rødliste for arter
+- Verdifulle arter Norge har et særskilt ansvar for
 
 ---
 
-## Forarbeider
+## Sivilombudet-praksis
+
+Sivilombudet har utviklet en betydelig praksis om manglende nml. §§ 8-12-vurderinger:
+
+### SOM-2022/3102 — Reguleringsplan for ny fylkesveg (Sotrasambandet)
+Øygarden kommune vedtok detaljreguleringsplan for 9,7 km firefeltsveg gjennom urørt natur med kritisk og sterkt truede arter. Verken kommunens vedtak eller Statsforvalterens klagevedtak inneholdt tilstrekkelige vurderinger etter nml. § 7, jf. §§ 8-12. Sivilombudet fant tvil om vedtakets gyldighet. **Resultat**: Statsforvalteren opphevet reguleringsplanen.
+
+### SOM-2017/1346 — Hytte i randområdet for villrein
+Dispensasjon fra kommuneplanens arealformål (LNF med villreinbuffersone) for oppføring av hytte. Fylkesmannen og fylkeskommunen frarådet dispensasjon. Sivilombudet fant mangelfulle vurderinger etter nml. §§ 8-12 og presiserte at **personlige friluftsfordeler** ikke har vekt i dispensasjonsvurderingen.
+
+### Strandsoneundersøkelsene (Mandal, Kragerø, Askøy)
+Sivilombudet gjennomførte systematiske undersøkelser av dispensasjonspraksis i strandsonen. Funn: **85 % av undersøkte vedtak var dispensasjoner**. Flertallet var mangelfulle, bygget på ulovlige hensyn, eller støttet av hensyn med liten vekt. Formuleringene fremstod som påstander fremfor reelle vurderinger.
+
+### Gjennomgående mønster
+
+1. Vage påstander som «tiltaket vil ikke påvirke naturmangfoldet vesentlig» uten substansiell analyse er **utilstrekkelig**.
+2. Vurderingen må fremgå av **vedtaket selv** — ikke forklares i etterkant.
+3. Hvert vedtaksorgan har **selvstendig vurderingsplikt**.
+4. Manglende vurdering = saksbehandlingsfeil som kan medføre ugyldighet (fvl. § 41).
+
+---
+
+## Praktisk sjekkliste for dispensasjonssaker
+
+| Steg | Bestemmelse | Spørsmål |
+|------|-------------|----------|
+| 1 | § 8 | Hva vet vi om naturverdiene i området? Sjekk Artsdatabanken, Naturbase, egne kartlegginger. |
+| 2 | § 9 | Hvis kunnskapen er mangelfull — hva er risikoen for vesentlig skade? Kan irreversibel skade oppstå? |
+| 3 | § 10 | Hva er den samlede belastningen i området, inkludert dette tiltaket? |
+| 4 | § 11 | Kan vilkår om avbøtende tiltak redusere skaden? Hvem bærer kostnadene? |
+| 5 | § 12 | Finnes alternative løsninger (plassering, utforming, metoder) med mindre naturskade? |
+| 6 | § 7 | Dokumenter alle vurderingene eksplisitt i vedtaksteksten. |
+
+---
+
+## Forarbeider og veiledere
 
 Naturmangfoldloven er basert på:
 - **Ot.prp. nr. 52 (2008-2009)** — Om lov om forvaltning av naturens mangfold
 - **NOU 2004:28** — Lov om bevaring av natur, landskap og biologisk mangfold (Naturmangfoldloven)
+
+Sentrale veiledere:
+- **Veileder T-1554** — Naturmangfoldloven kapittel II (Miljøverndepartementet)
+- **Veiledningsbrev** — Naturmangfoldloven og plan- og bygningsloven — krav til saksbehandling, dokumentasjon og vurderinger
 
 Prinsippene i §§ 8-12 bygger på internasjonale miljørettslige prinsipper (Rio-erklæringen, biodiversitetskonvensjonen) tilpasset norsk rett.
