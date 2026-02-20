@@ -1,7 +1,10 @@
 # Aksjonsplan: Byggsok MCP-server for norsk bygningsrett
 
 > Sist oppdatert: 2026-02-20
-> Status: Fase 3 ferdig — klar for deployment
+> Status: Fase 3 ferdig — deployed. Kartlegging av rettskildelandskapet gjennomført.
+>
+> **Nytt**: Se `data/KATEGORISERING.md` for komplett kartlegging av rettskildehierarkiet
+> og plan for utvidelse av referansedata.
 
 ## Mål
 
