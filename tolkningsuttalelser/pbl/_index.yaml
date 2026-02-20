@@ -606,7 +606,7 @@ files:
   17_1339-2:
     title: Generelt om forenklinger og regelverket om unntak fra søknadsplikt, og særlig om garasje, tilbygg, veranda, terrasse
       og balkong.
-    theme: frittliggende-smaabygg
+    theme: unntak-soknadsplikt
     reference: 17/1339-2
     source: https://www.regjeringen.no/no/dokumenter/departementet-besvarer-henvendelse-om-regelverk-ifm.-unntak-fra-soknadsplikt/id2590405/
   17_1398-2:
@@ -1230,7 +1230,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-a-departementet-svarer-pa-sporsmal-om-samtykke-og-tinglysing/id2913312/
   '22_3006':
     title: Kan mindre vindkraftverk være i tråd med arealformål
-    theme: soknadsplikt
+    theme: plankrav
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/mindre-vindkraftverk/id2938827/
   22_3218-4:
