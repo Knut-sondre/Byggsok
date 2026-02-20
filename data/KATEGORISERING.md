@@ -1,7 +1,8 @@
 # Kategorisering av rettskilder for Byggsok
 
 > Sist oppdatert: 2026-02-20
-> Status: Kartlegging gjennomført — klar for prioritering
+> Status: Kartlegging gjennomført. Dispensasjonsvertikalen ferdig (16 filer).
+> 28 innholdsfiler totalt.
 
 ## Oversikt
 
@@ -359,43 +360,59 @@ pbl § 29-5 (Tekniske krav)
         └── Forarbeider: Ot.prp. nr. 45 (2007-2008)
 ```
 
-### Eksempel: Vertikal kjede for «dispensasjon»
+### Eksempel: Vertikal kjede for «dispensasjon» — FERDIG
 
 ```
 pbl § 19-2 (Dispensasjonsvedtaket)
     │
-    ├── Tolkningsuttalelser (KDD)
-    │   ├── 2024: Relevante fordeler                    ← ✅ Ferdig
-    │   ├── 2025: Samlet eller enkeltvis                ← ✅ Ferdig
-    │   ├── Andre uttalelser om § 19-2                  ← Planlagt
-    │   └── Uttalelser om § 19-1 (søknadskrav)          ← Planlagt
+    ├── Tolkningsuttalelser (KDD) — 9 stk
+    │   ├── 2024: Relevante fordeler                            ✅
+    │   ├── 2025: Samlet eller enkeltvis                        ✅
+    │   ├── 2025: VA-anlegg i 100-metersbeltet                  ✅
+    │   ├── 2025: Dispensasjon fra statlig reguleringsplan       ✅
+    │   ├── 2023: Vindkraft — plan vs. dispensasjon              ✅
+    │   ├── 2025: Samtykke regional planbestemmelse (§ 8-5)      ✅
+    │   ├── 2016: Vilkår for dispensasjon — villavogner           ✅
+    │   ├── 2016: Eldre planer uten byggegrense (strandsone)     ✅
+    │   └── 2019: Byggegrense etter § 1-8 tredje ledd            ✅
     │
-    ├── Forarbeider
-    │   ├── Ot.prp. nr. 32 (2007-2008) — kap. 19       ← Planlagt
-    │   └── Prop. 169 L (2020-2021) — endring § 19-2    ← Planlagt
+    ├── Forarbeider — 2 stk
+    │   ├── Ot.prp. nr. 32 (2007-2008) — plandelen              ✅
+    │   │   (rettsanvendelsesskjønn vs. fritt skjønn,
+    │   │    Trallfa-dommen, kvalifisert interesseovervekt)
+    │   └── Prop. 169 L (2020-2021) — endring § 19-2            ✅
+    │       (forkastede forslag, videreført terskel)
     │
-    ├── Rundskriv
-    │   └── H-2/14 om dispensasjon                      ← Planlagt
+    ├── Rundskriv — 2 stk
+    │   ├── SPR strandsonen (differensiert forvaltning)          ✅
+    │   └── H-2/14 innsigelse (nasjonale/regionale interesser)   ✅
     │
-    └── SAK10 — prosedyrekrav
-        └── VSAK10 — veiledning
+    ├── Tilgrensende lovverk
+    │   └── Naturmangfoldloven §§ 7-12 (miljøprinsipper)        ✅
+    │
+    └── Mangler (lav prioritet)
+        ├── SAK10 — prosedyrekrav for dispensasjonssøknad
+        └── VSAK10 — veiledning til prosedyrekrav
 ```
 
 ---
 
 ## 9. Nåværende dekning vs. totalt omfang
 
+> Sist oppdatert: 2026-02-20 — etter ferdigstillelse av dispensasjonsvertikalen.
+
 | Kilde | Totalt omfang | I Byggsok | Prosent | Neste prioritet |
 |-------|:------------:|:---------:|:-------:|----------------|
 | pbl kapitler | ~35 | 7 | 20% | Kap. 11, 12, 25, 28 |
+| Tilgrensende lov | mange | 1 (nml) | — | Avhenger av tema |
 | TEK17 kapitler | 18 | 2 | 11% | Kap. 7, 12, 13, 14 |
 | SAK10 kapitler | 20 | 1 | 5% | Kap. 2-3, 5, 11-12 |
 | VTEK17 kapitler | 18 | 0 | 0% | Kap. 11 (brann) |
 | VSAK10 kapitler | 20 | 0 | 0% | Kap. 4 (unntak) |
 | DOK | 4 kap | 0 | 0% | Lav prioritet |
-| Tolkningsuttalelser | ~2400+ | 2 | <1% | § 19-2, § 20-5, § 29-4 |
-| Forarbeider | ~5-8 dok | 0 | 0% | Ot.prp. 32, 45 |
-| Rundskriv | ~10-20 | 0 | 0% | H-2/14 |
+| Tolkningsuttalelser | ~100-300 | 9 | 3-9% | Søknadsplikt, § 29-4 |
+| Forarbeider | ~5-8 dok | 2 | 25-40% | Ot.prp. 45 |
+| Rundskriv | ~10-20 | 2 | 10-20% | H-8/15, H-1/10 |
 | Temaveiledere | ~10-15 | 0 | 0% | Fareområder, brann |
 
 ---
@@ -405,118 +422,110 @@ pbl § 19-2 (Dispensasjonsvedtaket)
 Basert på kartleggingen anbefales det å bygge ut **vertikalt** — komplett
 dekning per tema, nedover hele hierarkiet.
 
-### Prioritet 1: Bygge ut eksisterende temaer
+### Ferdigstilt
 
-| Tema | Mangler | Estimat filer |
-|------|---------|:-------------:|
-| Dispensasjon (kap. 19) | Forarbeider, rundskriv, flere tolkningsuttalelser | 5-8 |
-| Søknadssystemet (kap. 20-21) | SAK10 kap. 2-5, veiledning, tolkningsuttalelser | 8-12 |
-| Brannsikkerhet (TEK17 kap. 11) | VTEK17 kap. 11, temaveiledere, tolkningsuttalelser | 5-8 |
-| Grad av utnytting (TEK17 kap. 5) | VTEK17 kap. 5, tolkningsuttalelser | 3-5 |
+| Tema | Filer | Status |
+|------|:-----:|--------|
+| **Dispensasjon (kap. 19)** | 16 | **FERDIG** — lov, 9 tolkningsuttalelser, 2 forarbeider, 2 rundskriv, nml |
+
+### Prioritet 1: Neste vertikaler
+
+| Tema | Mangler | Estimat filer | Anbefaling |
+|------|---------|:-------------:|------------|
+| **Søknadssystemet** (kap. 20-21) | Tolkningsuttalelser, VSAK10, Ot.prp. 45, H-1/10 | 8-12 | **Anbefalt neste** |
+| Brannsikkerhet (TEK17 kap. 11) | VTEK17 kap. 11, temaveiledere, tolkningsuttalelser | 5-8 | Veileder-tung |
+| Grad av utnytting (TEK17 kap. 5) | VTEK17 kap. 5, H-2300, tolkningsuttalelser | 3-5 | Kalkulasjonstung |
 
 ### Prioritet 2: Nye temaer med stor etterspørsel
 
 | Tema | Innhold | Estimat filer |
 |------|---------|:-------------:|
-| Plassering og avstand (§ 29-4) | pbl, TEK17 kap. 6, tolkningsuttalelser | 5-8 |
+| Plassering og avstand (§ 29-4) | pbl, TEK17 kap. 6, H-8/15, tolkningsuttalelser | 5-8 |
+| Naturfare (§ 28-1, TEK17 kap. 7) | pbl, TEK17, VTEK17, temaveileder | 5-8 |
 | Kommuneplan (kap. 11) | pbl, arealformål, hensynssoner | 3-5 |
 | Reguleringsplan (kap. 12) | pbl, planprosess, bestemmelser | 3-5 |
-| Naturfare (§ 28-1, TEK17 kap. 7) | pbl, TEK17, VTEK17, temaveileder | 5-8 |
 | Energikrav (TEK17 kap. 14) | TEK17, VTEK17 | 3-5 |
 
 ### Prioritet 3: Supplerende kilder
 
 | Kilde | Innhold | Estimat filer |
 |-------|---------|:-------------:|
-| Ot.prp. nr. 32 (2007-2008) | Plandelen — utdrag per tema | 3-5 |
 | Ot.prp. nr. 45 (2007-2008) | Byggesaksdelen — utdrag per tema | 3-5 |
-| Prop. 169 L (2020-2021) | Endring dispensasjon m.m. | 1-2 |
 | Tilsyn (pbl kap. 25) | pbl, SAK10 kap. 15 | 2-3 |
 | Ansvar (pbl kap. 23) | pbl, SAK10 kap. 11-12 | 3-5 |
 
 ---
 
-## 11. Forslag til utvidet filstruktur
+## 11. Nåværende filstruktur
 
 ```
 data/
 ├── lov/
-│   └── pbl/
-│       ├── _index.yaml              # Oppdateres med alle 35 kapitler
-│       ├── kap01-fellesbestemmelser.md     ✅
-│       ├── kap11-kommuneplan.md            ← NY
-│       ├── kap12-reguleringsplan.md        ← NY
-│       ├── kap19-dispensasjon.md           ✅
-│       ├── kap20-soeknadssystemet.md       ✅
-│       ├── kap21-krav-til-soeknad.md       ✅
-│       ├── kap25-tilsyn.md                 ← NY
-│       ├── kap28-krav-til-byggetomta.md    ← NY
-│       ├── kap29-krav-til-tiltaket.md      ✅
-│       ├── kap31-eksisterende-byggverk.md  ✅
-│       └── kap32-ulovlighetsoppfoelging.md ✅
+│   ├── pbl/
+│   │   ├── _index.yaml                         ✅
+│   │   ├── kap01-fellesbestemmelser.md          ✅
+│   │   ├── kap19-dispensasjon.md                ✅ (13 kryssreferanser)
+│   │   ├── kap20-soeknadssystemet.md            ✅
+│   │   ├── kap21-krav-til-soeknad.md            ✅
+│   │   ├── kap29-krav-til-tiltaket.md           ✅
+│   │   ├── kap31-eksisterende-byggverk.md       ✅
+│   │   └── kap32-ulovlighetsoppfoelging.md      ✅
+│   │
+│   └── nml/
+│       ├── _index.yaml                          ✅
+│       └── kap2-miljorettslige-prinsipper.md    ✅ (§§ 7-12, sjekkliste)
 │
 ├── forskrift/
 │   ├── tek17/
-│   │   ├── _index.yaml              # Oppdateres med alle 18 kapitler
-│   │   ├── kap05-grad-av-utnytting.md      ✅
-│   │   ├── kap07-naturpaakjenninger.md     ← NY
-│   │   ├── kap11-sikkerhet-ved-brann.md    ✅
-│   │   ├── kap12-planlosning.md            ← NY
-│   │   ├── kap13-inneklima-helse.md        ← NY
-│   │   └── kap14-energi.md                 ← NY
+│   │   ├── _index.yaml                          ✅
+│   │   ├── kap05-grad-av-utnytting.md           ✅
+│   │   └── kap11-sikkerhet-ved-brann.md         ✅
 │   │
-│   ├── sak10/
-│   │   ├── _index.yaml              # Oppdateres med alle 20 kapitler
-│   │   ├── kap02-04-soeknadssystemet.md    ✅
-│   │   ├── kap05-soknad-dokumentasjon.md   ← NY
-│   │   └── kap11-12-ansvar-utdanning.md    ← NY
-│   │
-│   └── dok/
-│       └── _index.yaml                     ← NY
-│
-├── veiledning/
-│   ├── vtek17/
-│   │   ├── _index.yaml                     ← NY
-│   │   ├── kap05-grad-av-utnytting.md      ← NY
-│   │   └── kap11-sikkerhet-ved-brann.md    ← NY
-│   │
-│   └── vsak10/
-│       └── _index.yaml                     ← NY
+│   └── sak10/
+│       ├── _index.yaml                          ✅
+│       └── kap02-04-soeknadssystemet.md         ✅
 │
 ├── tolkningsuttalelser/
-│   ├── _index.yaml                         ✅
-│   ├── kdd/
-│   │   ├── dispensasjon/
-│   │   │   ├── 2024-relevante-fordeler.md  ✅
-│   │   │   └── 2025-samlet-eller-enkeltvis.md ✅
-│   │   ├── soeknadssystemet/               ← NY mappe
-│   │   ├── plassering-avstand/             ← NY mappe
-│   │   └── tilsyn/                         ← NY mappe
-│   │
-│   └── dibk/                               ← NY mappe
-│       └── brann/                          ← NY mappe
+│   ├── _index.yaml                              ✅ (9 dokumenter)
+│   └── kdd/
+│       ├── dispensasjon/
+│       │   ├── 2024-relevante-fordeler.md       ✅
+│       │   ├── 2025-samlet-eller-enkeltvis.md   ✅
+│       │   ├── 2025-va-anlegg-100-metersbeltet.md ✅
+│       │   ├── 2025-dispensasjon-fra-statlig-reguleringsplan.md ✅
+│       │   ├── 2023-vindkraft-dispensasjon.md   ✅
+│       │   ├── 2025-samtykke-regional-planbestemmelse.md ✅
+│       │   └── 2016-vilkaar-dispensasjon-villavogner.md ✅
+│       │
+│       └── strandsone/
+│           ├── 2016-eldre-reguleringsplaner-uten-byggegrense.md ✅
+│           └── 2019-byggegrense-tredje-ledd.md  ✅
 │
 ├── forarbeider/
-│   ├── _index.yaml                         ← NY
-│   ├── ot-prp-32-2007-2008.md              ← NY
-│   ├── ot-prp-45-2007-2008.md              ← NY
-│   └── prop-169-l-2020-2021.md             ← NY
+│   ├── _index.yaml                              ✅
+│   ├── ot-prp-32-2007-2008-dispensasjon.md      ✅ (sidereferanser, Trallfa)
+│   └── prop-169-l-2020-2021.md                  ✅ (forkastede forslag)
 │
 ├── rundskriv/
-│   ├── _index.yaml                         ← NY
-│   └── h-2-14-dispensasjon.md              ← NY
+│   ├── _index.yaml                              ✅
+│   ├── spr-strandsonen.md                       ✅ (3 soner)
+│   └── h-2-14-innsigelse.md                     ✅
 │
-└── temaveiledere/
-    ├── _index.yaml                         ← NY
-    ├── utbygging-i-fareomraader.md         ← NY
-    └── brannvern-smaahubebyggelse.md       ← NY
+├── veiledning/                                  (tom — planlagt)
+├── temaveiledere/                               (tom — planlagt)
+│
+└── schema/
+    ├── frontmatter.schema.json                  ✅
+    └── README.md                                ✅
 ```
+
+**Totalt: 28 innholdsfiler + 7 index-filer + 2 schema-filer = 37 filer**
 
 ---
 
 ## 12. Neste steg
 
-1. **Godkjenn prioriteringene** i seksjon 10
-2. **Velg første tema** for vertikal utbygging
-3. **Vurder om skjemaet bør utvides** med typede relasjoner
-4. **Begynn å fylle ut** referansefiler etter vedtatt prioritering
+1. **Beslutt relasjonsmodell**: Alternativ A, B eller C — se `AKSJONSPLAN.md` fase 1C
+2. **Velg neste vertikal**: Søknadssystemet anbefalt (se AKSJONSPLAN.md)
+3. **Bygg ut VTEK17/VSAK10**: Veiledningslaget mangler helt — kritisk for brannsikkerhet
+4. **Vurder temaveiledere**: Særlig fareområder og brannvern

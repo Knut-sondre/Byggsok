@@ -1,441 +1,224 @@
 # Aksjonsplan: Byggsok MCP-server for norsk bygningsrett
 
 > Sist oppdatert: 2026-02-20
-> Status: Fase 3 ferdig — deployed. Kartlegging av rettskildelandskapet gjennomført.
+> Status: Fase 0–3 ferdig. Fase 1B (vertikal utbygging) pågår — dispensasjon komplett.
 >
-> **Nytt**: Se `data/KATEGORISERING.md` for komplett kartlegging av rettskildehierarkiet
-> og plan for utvidelse av referansedata.
+> Se `data/KATEGORISERING.md` for komplett kartlegging av rettskildehierarkiet.
 
 ## Mål
 
-Bygge en MCP-server som gir Claude (i Claude Code og claude.ai) tilgang til
-strukturerte rettskilder for norsk bygningsrett. Brukere skal kunne stille
-juridiske spørsmål og få svar fundert i korrekte, oppdaterte rettskilder.
+Bygge en **salgbar tjeneste** i form av en MCP-server som gir Claude
+(i Claude Code og claude.ai) tilgang til strukturerte rettskilder for norsk
+bygningsrett. Brukere skal kunne stille juridiske spørsmål og få svar fundert
+i korrekte, oppdaterte rettskilder med full kildehenvisning.
 
 ---
 
 ## Oversikt over fasene
 
-| Fase | Hva | Resultat |
-|------|-----|----------|
-| **0** | Kartlegging og schema | Definert datamodell og filstruktur | Ferdig |
-| **1** | Referansefiler | Strukturert innhold klart for søk (12 dok.) | Ferdig (kjerne) |
-| **2** | MCP-server | Fungerende server med 4 søkeverktøy | Ferdig |
-| **3** | Deployment | HTTP-transport, Dockerfile, CI/CD | Ferdig |
-| **4** | Forbedring | Semantisk søk, flere kilder | Planlagt |
+| Fase | Hva | Status |
+|------|-----|--------|
+| **0** | Kartlegging og schema | **Ferdig** — datamodell, filstruktur, JSON Schema |
+| **1A** | Referansefiler (kjerne) | **Ferdig** — 12 filer, pbl/TEK17/SAK10 |
+| **2** | MCP-server | **Ferdig** — TypeScript, 4 verktøy |
+| **3** | Deployment | **Ferdig** — Render.com, Streamable HTTP, CI/CD |
+| **1B** | Vertikal utbygging | **Pågår** — dispensasjon ferdig, neste tema TBD |
+| **1C** | Typede relasjoner i grafen | **Åpen** — se diskusjon nedenfor |
+| **4** | Forbedring | Planlagt — semantisk søk, skill, auto-oppdatering |
 
 ---
 
-## Fase 0: Kartlegging og schema-design
+## Ferdigstilte faser (0, 1A, 2, 3)
 
-### 0.1 Kartlegg rettskildetyper
+### Fase 0: Kartlegging og schema — FERDIG
 
-Identifiser hvilke rettskilder som er relevante og tilgjengelige:
+- [x] Kartlagt rettskildetyper og normhierarki
+- [x] Designet YAML frontmatter-schema med typespesifikke felter
+- [x] Definert filstruktur (data/ med lov/, forskrift/, tolkningsuttalelser/ osv.)
+- [x] JSON Schema for validering (`data/schema/frontmatter.schema.json`)
+- [x] Komplett kartlegging i `data/KATEGORISERING.md`
 
-| Rettskildetype | Eksempler | Kilde/tilgang | Prioritet |
-|----------------|-----------|---------------|-----------|
-| **Lov** | Plan- og bygningsloven (pbl.) | Lovdata (offentlig) | Høy |
-| **Forskrift** | TEK17, SAK10, Byggteknisk forskrift | Lovdata (offentlig) | Høy |
-| **Veiledning til forskrift** | VTEK17, VSAK10 | DIBK.no | Høy |
-| **Tolkningsuttalelser** | KDDs uttalelser om pbl. | Regjeringen.no | Høy |
-| **Forarbeider** | Ot.prp. nr. 32 (2007-2008), NOU-er | Regjeringen.no | Medium |
-| **Rundskriv** | H-rundskriv om byggesak | Regjeringen.no | Medium |
-| **Temaveiledere** | DIBKs temaveiledere | DIBK.no | Medium |
-| **Rettspraksis** | Sivilombudet, statsforvaltere | Diverse | Lav (fase 4) |
+### Fase 1A: Kjerne-referansefiler — FERDIG
 
-**Oppgaver:**
-- [ ] Gå gjennom hver kildetype og vurder omfang
-- [ ] Avklar opphavsrett/bruksrett for hver kilde
-- [ ] Prioriter hvilke kilder som gir mest verdi først
-- [ ] Bestem granularitetsnivå (hele lover vs. enkeltparagrafer)
+12 filer opprettet:
 
-### 0.2 Design schema for referansefiler
+| Type | Fil | Status |
+|------|-----|--------|
+| Lov | pbl kap. 1, 19, 20, 21, 29, 31, 32 | Ferdig |
+| Forskrift | TEK17 kap. 5, 11 | Ferdig |
+| Forskrift | SAK10 kap. 2-4 | Ferdig |
+| Tolkningsuttalelse | 2 stk (dispensasjon) | Ferdig |
 
-Alle referansefiler følger et felles metadataformat (frontmatter) + innhold (markdown).
+### Fase 2: MCP-server — FERDIG
 
-#### Schema: Felles frontmatter
+- [x] TypeScript med `@modelcontextprotocol/sdk`
+- [x] 4 verktøy: `search_rettskilder`, `get_lovtekst`, `search_tolkningsuttalelser`, `list_sources`
+- [x] Markdown+frontmatter parser, invertert søkeindeks
+- [x] Stdio- og HTTP-transport (Streamable HTTP)
+
+### Fase 3: Deployment — FERDIG
+
+- [x] Render.com med Dockerfile
+- [x] GitHub Actions CI/CD
+- [x] HTTPS-endepunkt
+
+---
+
+## Fase 1B: Vertikal utbygging — PÅGÅR
+
+Strategi: Bygg ut **vertikalt** — komplett dekning per tema, nedover hele
+rettskildehierarkiet (lov → forskrift → veiledning → tolkningsuttalelser →
+forarbeider → rundskriv → tilgrensende lovverk).
+
+### Nåværende dekning (28 innholdsfiler)
+
+| Kilde | Filer | Temaer dekket |
+|-------|:-----:|---------------|
+| Lov (pbl) | 7 | kap. 1, 19, 20, 21, 29, 31, 32 |
+| Lov (nml) | 1 | kap. 2 (§§ 7-12, miljørettslige prinsipper) |
+| Forskrift (TEK17) | 2 | kap. 5, 11 |
+| Forskrift (SAK10) | 1 | kap. 2-4 |
+| Tolkningsuttalelser | 9 | 7 dispensasjon, 2 strandsone |
+| Forarbeider | 2 | Ot.prp. 32 (dispensasjon), Prop. 169 L |
+| Rundskriv | 2 | SPR strandsonen, H-2/14 innsigelse |
+| Veiledning | 0 | — |
+| Temaveiledere | 0 | — |
+
+### Dispensasjonsvertikalen — FERDIG
+
+Første tema bygd ut komplett gjennom alle hierarkinivåer:
+
+```
+pbl § 19-2 (Dispensasjonsvedtaket)
+    │
+    ├── Tolkningsuttalelser (9 stk)
+    │   ├── 2024: Relevante fordeler                            ✅
+    │   ├── 2025: Samlet eller enkeltvis                        ✅
+    │   ├── 2025: VA-anlegg i 100-metersbeltet                  ✅
+    │   ├── 2025: Dispensasjon fra statlig reguleringsplan       ✅
+    │   ├── 2023: Vindkraft — plan vs. dispensasjon              ✅
+    │   ├── 2025: Samtykke regional planbestemmelse (§ 8-5)      ✅
+    │   └── 2016: Vilkår for dispensasjon — villavogner           ✅
+    │
+    ├── Strandsone-tolkninger (2 stk)
+    │   ├── 2016: Eldre planer uten byggegrense                  ✅
+    │   └── 2019: Byggegrense etter § 1-8 tredje ledd            ✅
+    │
+    ├── Forarbeider (2 stk)
+    │   ├── Ot.prp. nr. 32 (2007-2008) — plandelen              ✅
+    │   │   (rettsanvendelsesskjønn vs. fritt skjønn,
+    │   │    Trallfa-dommen, kvalifisert interesseovervekt)
+    │   └── Prop. 169 L (2020-2021) — endring § 19-2            ✅
+    │       (forkastede forslag, videreført terskel)
+    │
+    ├── Rundskriv (2 stk)
+    │   ├── SPR strandsonen (differensiert forvaltning)          ✅
+    │   └── H-2/14 innsigelse (nasjonale/regionale interesser)   ✅
+    │
+    └── Tilgrensende lovverk
+        └── Naturmangfoldloven §§ 7-12 (miljøprinsipper)        ✅
+            (§ 7 portalbestemmelse, Sivilombudet-praksis,
+             sjekkliste for dispensasjonssaker)
+```
+
+**Erfaringer fra dispensasjonsvertikalen:**
+- Vertikal utbygging ga høy sammenhengskraft — alle kilder refererer hverandre
+- Tolkningsuttalelser er den mest verdifulle kildetypen for praktikere
+- Forarbeider med sidereferanser og rettslige distinksjoner gir dybde
+- Tilgrensende lovverk (nml) viste seg kritisk — uten det mangler sjekklisten
+- Kryssreferanser (`related`-feltet) er nå 13 oppføringer i kap19 alene →
+  motiverer **typede relasjoner** (se fase 1C)
+
+### Neste vertikal — velg tema
+
+| # | Tema | Kompleksitet | Praktisk nytte | Anbefaling |
+|---|------|:------------:|:--------------:|------------|
+| 1 | **Søknadssystemet** (pbl kap. 20-21, SAK10 kap. 2-5) | Middels | Svært høy | **Anbefalt neste** |
+| 2 | Brannsikkerhet (TEK17 kap. 11, VTEK17) | Høy | Høy | Veileder-tung |
+| 3 | Grad av utnytting (TEK17 kap. 5, H-2300) | Middels | Høy | Kalkulasjonstung |
+| 4 | Plassering og avstand (§ 29-4, H-8/15) | Middels | Svært høy | Mye tolkningspraksis |
+| 5 | Naturfare (§ 28-1, TEK17 kap. 7) | Middels | Høy | Temaveileder-tung |
+
+**Anbefaling**: Søknadssystemet, fordi:
+- Kap. 20-21 finnes allerede i lov-filene — mye grunnlag på plass
+- SAK10 kap. 2-4 finnes allerede
+- Svarer på den vanligste typen spørsmål: «Trenger jeg søknad?» / «Hva slags søknad?»
+- Mange tolkningsuttalelser tilgjengelig om grensedragningene
+
+---
+
+## Fase 1C: Typede relasjoner — ÅPEN
+
+### Problem
+
+`related`-feltet er i dag en flat liste med ID-er:
 
 ```yaml
----
-id: string            # Unik identifikator, f.eks. "pbl-19-2"
-type: enum            # lov | forskrift | veiledning | tolkningsuttalelse |
-                      # forarbeid | rundskriv | temaveileder
-title: string         # Tittel på dokumentet/bestemmelsen
-short_title: string   # Kort referansenavn, f.eks. "pbl. § 19-2"
-law_reference: string # Lovhenvisning, f.eks. "pbl-19-2"
-chapter: string       # Kapittel, f.eks. "19"
-section: string       # Paragraf, f.eks. "2"
-topics: [string]      # Emneord for søk
-source_url: string    # URL til originalkilden
-source_name: string   # Navn på utgiver (KDD, DIBK, etc.)
-date: string          # Dato for dokumentet/siste endring
-last_verified: string # Dato vi sist verifiserte innholdet
-status: enum          # gjeldende | historisk | opphevet
-related: [string]     # Relaterte dokument-IDer
----
+related:
+  - pbl-kap1
+  - nml-kap2-prinsipper
+  - ot-prp-32-2007-2008-dispensasjon
+  - kdd-2024-dispensasjon-relevante-fordeler
+  - spr-strandsonen
 ```
 
-#### Schema: Per rettskildetype
+Med 13+ relasjoner i dispensasjonsfilen er det umulig å vite **hva slags
+relasjon** det er uten å slå opp dokumentet. MCP-serveren kan heller ikke
+prioritere eller filtrere.
 
-**Lov/forskrift** (`type: lov` / `type: forskrift`):
-```yaml
----
-# ... felles felter ...
-effective_date: string    # Ikrafttredelsesdato
-amendment_history: string # Kort om siste endringer
----
-# Lovtekst
+### Forslag til typede relasjoner
 
-## Bestemmelsen
-[Lovteksten]
+Tre mulige tilnærminger — venter på diskusjon:
 
-## Formål
-[Formålet med bestemmelsen]
-
-## Vilkår
-[Opplisting av vilkår]
-
-## Merknader
-[Sentrale tolkningsspørsmål]
-```
-
-**Tolkningsuttalelse** (`type: tolkningsuttalelse`):
-```yaml
----
-# ... felles felter ...
-issuer: string            # Utstedende organ (KDD, DIBK, etc.)
-case_reference: string    # Saksnummer/referanse
-question_summary: string  # Kort om spørsmålet
-conclusion_summary: string # Kort om konklusjonen
-law_sections: [string]    # Berørte lovbestemmelser
----
-# Innhold
-
-## Spørsmål
-[Hva ble spurt om]
-
-## Bakgrunn
-[Sakens bakgrunn]
-
-## Vurdering
-[Organets juridiske vurdering]
-
-## Konklusjon
-[Konklusjonen]
-```
-
-**Veiledning** (`type: veiledning`):
-```yaml
----
-# ... felles felter ...
-regulation_reference: string  # Hvilken forskrift den veileder til
----
-# Innhold
-
-## Forskriftstekst
-[Selve forskriftskravet]
-
-## Veiledning
-[DIBKs veiledning]
-
-## Preaksepterte ytelser
-[Konkrete løsninger som oppfyller kravet]
-
-## Anbefalinger
-[Anbefalinger utover minimumskrav]
-```
-
-**Forarbeid** (`type: forarbeid`):
-```yaml
----
-# ... felles felter ...
-document_type: string     # Ot.prp. | NOU | Innst. | Prop.
-parliament_session: string # Stortingsperiode
----
-# Innhold
-[Relevante utdrag, organisert per tema/paragraf]
-```
-
-### 0.3 Design filstruktur
-
-```
-data/
-├── schema/
-│   ├── frontmatter.schema.json    # JSON Schema for validering
-│   └── README.md                  # Dokumentasjon av schema
-│
-├── lov/
-│   ├── pbl/                       # Plan- og bygningsloven
-│   │   ├── _index.yaml            # Metadata om hele loven
-│   │   ├── kap01-fellesbestemmelser.md
-│   │   ├── kap19-dispensasjon.md
-│   │   ├── kap20-soeknadssystemet.md
-│   │   ├── kap21-krav-til-soeknad.md
-│   │   ├── kap25-tilsyn.md
-│   │   ├── kap28-krav-til-byggetomta.md
-│   │   ├── kap29-krav-til-tiltaket.md
-│   │   └── ...
-│   └── naboloven/
-│       └── ...
-│
-├── forskrift/
-│   ├── tek17/
-│   │   ├── _index.yaml
-│   │   ├── kap01-fellesbestemmelser.md
-│   │   ├── kap05-grad-av-utnytting.md
-│   │   ├── kap07-sikkerhet-mot-naturpaakjenninger.md
-│   │   ├── kap11-sikkerhet-ved-brann.md
-│   │   ├── kap12-planlosning.md
-│   │   └── ...
-│   ├── sak10/
-│   │   └── ...
-│   └── dok/
-│       └── ...
-│
-├── veiledning/
-│   ├── vtek17/
-│   │   ├── kap11-sikkerhet-ved-brann.md
-│   │   ├── kap12-planlosning.md
-│   │   └── ...
-│   └── vsak10/
-│       └── ...
-│
-├── tolkningsuttalelser/
-│   ├── _index.yaml               # Oversikt over alle uttalelser
-│   ├── kdd/                      # Kommunal- og distr.dep.
-│   │   ├── dispensasjon/
-│   │   │   ├── 2024-disp-plankrav.md
-│   │   │   └── ...
-│   │   ├── soeknadssystemet/
-│   │   │   └── ...
-│   │   └── tilsyn/
-│   │       └── ...
-│   └── dibk/                     # Direktoratet for byggkvalitet
-│       └── ...
-│
-├── forarbeider/
-│   ├── ot-prp-nr-32-2007-2008.md   # Hoveddokument for ny pbl.
-│   ├── ot-prp-nr-45-2007-2008.md
-│   ├── nou-2003-24.md
-│   ├── nou-2005-12.md
-│   └── ...
-│
-├── rundskriv/
-│   └── ...
-│
-└── temaveiledere/
-    ├── brannvern-i-smaahubebyggelse.md
-    ├── universell-utforming.md
-    └── ...
-```
-
-### 0.4 Design søkeindeks
-
-For effektivt søk trenger vi en indeksfil:
+#### Alternativ A: Objekt-per-relasjon (mest eksplisitt)
 
 ```yaml
-# data/search-index.yaml (genereres automatisk fra frontmatter)
-entries:
-  - id: "pbl-19-2"
-    type: "lov"
-    title: "Dispensasjon"
-    topics: ["dispensasjon", "plankrav", "byggeforbud"]
-    path: "data/lov/pbl/kap19-dispensasjon.md"
-    sections: ["19-1", "19-2", "19-3", "19-4"]
-
-  - id: "kdd-2024-disp-plankrav"
-    type: "tolkningsuttalelse"
-    title: "Dispensasjon fra plankrav"
-    topics: ["dispensasjon", "plankrav", "LNF"]
-    path: "data/tolkningsuttalelser/kdd/dispensasjon/2024-disp-plankrav.md"
-    law_sections: ["19-2"]
+related:
+  - id: kdd-2024-dispensasjon-relevante-fordeler
+    rel: tolket_av
+  - id: ot-prp-32-2007-2008-dispensasjon
+    rel: forarbeid
+  - id: nml-kap2-prinsipper
+    rel: sektorlov
 ```
 
-### 0.5 Leveranser fase 0
+#### Alternativ B: Gruppert per type (mest lesbart)
 
-- [ ] Endelig schema (frontmatter.schema.json)
-- [ ] Mappestruktur opprettet
-- [ ] _index.yaml for hver hovedkategori
-- [ ] README med dokumentasjon av schema og konvensjoner
-- [ ] Godkjenning av oppdeling/granularitet
-
----
-
-## Fase 1: Referansefiler
-
-### 1.1 Pilotinnhold — Dispensasjon (pbl. kap. 19)
-
-Start med ett avgrenset tema for å teste schema og struktur:
-
-- [ ] `data/lov/pbl/kap19-dispensasjon.md` — Lovtekst §§ 19-1 til 19-4
-- [ ] `data/forarbeider/ot-prp-nr-32-dispensasjon.md` — Relevante utdrag
-- [ ] `data/tolkningsuttalelser/kdd/dispensasjon/` — 3-5 uttalelser
-- [ ] Validere at schema fungerer i praksis
-- [ ] Juster schema basert på erfaringer
-
-### 1.2 Kjerneinnhold — Plan- og bygningsloven
-
-Utvid til de mest brukte kapitlene:
-
-- [ ] Kap. 1: Fellesbestemmelser (formål, virkeområde)
-- [ ] Kap. 11-12: Arealplaner (kommuneplan, reguleringsplan)
-- [ ] Kap. 19: Dispensasjon (allerede gjort)
-- [ ] Kap. 20: Søknadssystemet
-- [ ] Kap. 21: Krav til søknad og tillatelse
-- [ ] Kap. 25: Tilsyn
-- [ ] Kap. 28: Krav til byggetomta
-- [ ] Kap. 29: Krav til tiltaket
-- [ ] Kap. 31: Krav til eksisterende byggverk
-- [ ] Kap. 32: Ulovlighetsoppfølging
-
-### 1.3 Kjerneinnhold — TEK17 og veiledning
-
-- [ ] Kap. 5: Grad av utnytting (BYA, BRA, etc.)
-- [ ] Kap. 7: Sikkerhet mot naturpåkjenninger
-- [ ] Kap. 8: Uteareal og plassering av byggverk
-- [ ] Kap. 11: Sikkerhet ved brann
-- [ ] Kap. 12: Planløsning og bygningsdeler
-- [ ] Kap. 13: Miljø og helse
-- [ ] Kap. 14: Energi
-- [ ] Tilhørende VTEK17-veiledning for hvert kapittel
-
-### 1.4 Kjerneinnhold — SAK10
-
-- [ ] Kap. 1-4: Tiltak uten søknadsplikt / med søknadsplikt
-- [ ] Kap. 5: Krav til ansvarlige foretak
-- [ ] Kap. 11-13: Kvalifikasjonskrav
-- [ ] Kap. 14-16: Sentral godkjenning
-
-### 1.5 Tolkningsuttalelser og forarbeider
-
-- [ ] Samle tolkningsuttalelser fra KDD (systematisert per tema)
-- [ ] Samle tolkningsuttalelser fra DIBK
-- [ ] Utdrag fra Ot.prp. nr. 32 (2007-2008) — hovedproposisjonen
-- [ ] Utdrag fra Ot.prp. nr. 45 (2007-2008) — byggesaksdelen
-- [ ] Relevante NOU-er
-
-### 1.6 Kvalitetssikring
-
-- [ ] Alle filer validerer mot schema
-- [ ] Kryssreferanser (related-felt) er korrekte
-- [ ] Søkeindeks genereres korrekt
-- [ ] Stikkprøvekontroll av innhold mot originalkilder
-- [ ] Datoer og status er korrekte
-
-### 1.7 Leveranser fase 1
-
-- [ ] Komplett referansedatasett for prioriterte rettskilder
-- [ ] Validert søkeindeks
-- [ ] Dokumentasjon av dekningsgrad
-
----
-
-## Fase 2: MCP-server
-
-### 2.1 Prosjektoppsett
-
-- [ ] Velg runtime: Node.js med TypeScript (anbefalt for MCP SDK)
-- [ ] Initialiser prosjekt: `npm init`, `tsconfig.json`
-- [ ] Installer MCP SDK: `@modelcontextprotocol/sdk`
-- [ ] Sett opp mappestruktur for serveren
-
-```
-server/
-├── src/
-│   ├── index.ts           # Server entry point
-│   ├── tools/
-│   │   ├── search.ts      # Generell søkefunksjon
-│   │   ├── lov.ts         # Lovoppslag
-│   │   ├── tolkninger.ts  # Tolkningsuttalelser
-│   │   ├── veiledning.ts  # Veiledningssøk
-│   │   └── forarbeider.ts # Forarbeidssøk
-│   ├── data/
-│   │   ├── loader.ts      # Laster og parser markdown+frontmatter
-│   │   └── indexer.ts     # Bygger søkeindeks ved oppstart
-│   └── search/
-│       ├── text-search.ts # Enkel tekstbasert søk
-│       └── types.ts       # Delte typer
-├── data/ -> ../data/      # Symlink til referansefiler
-├── package.json
-├── tsconfig.json
-└── Dockerfile
+```yaml
+related:
+  tolket_av:
+    - kdd-2024-dispensasjon-relevante-fordeler
+    - kdd-2025-dispensasjon-samlet-enkeltvis
+  forarbeid:
+    - ot-prp-32-2007-2008-dispensasjon
+    - prop-169-l-2020-2021
+  sektorlov:
+    - nml-kap2-prinsipper
+  rundskriv:
+    - spr-strandsonen
+    - h-2-14-innsigelse
 ```
 
-### 2.2 Implementer datalag
+#### Alternativ C: Flat liste + konvensjon (minst endring)
 
-- [ ] Markdown+frontmatter parser (gray-matter + marked)
-- [ ] Dataloader som leser alle referansefiler ved oppstart
-- [ ] Søkeindeks i minnet (invertert indeks over topics, paragrafer, etc.)
-- [ ] Tekstsøk med relevans-scoring
+Beholde flat liste, men la MCP-serveren utlede relasjonstype fra
+dokumentets `type`-felt i frontmatter. Fordel: ingen skjemaendring.
+Ulempe: mister relasjoner som `sektorlov`, `endret_ved`, `hjemmel`.
 
-### 2.3 Implementer MCP-verktøy
+### Foreslåtte relasjonstyper
 
-| Verktøy | Beskrivelse | Parametere |
-|---------|-------------|------------|
-| `search_rettskilder` | Generelt søk på tvers av alle kilder | `query`, `type?`, `paragraf?` |
-| `get_lovtekst` | Hent lovtekst for spesifikk bestemmelse | `lov`, `paragraf` |
-| `search_tolkningsuttalelser` | Søk i tolkningsuttalelser | `paragraf?`, `tema?`, `fritekst?` |
-| `get_veiledning` | Hent veiledning til forskriftsbestemmelse | `forskrift`, `kapittel`, `paragraf?` |
-| `search_forarbeider` | Søk i forarbeider | `paragraf?`, `tema?` |
-| `list_sources` | List alle tilgjengelige kilder | `type?` |
-
-- [ ] Implementer hvert verktøy
-- [ ] Skriv server instructions som forklarer Claude når hvert verktøy er nyttig
-- [ ] Legg til god feilhåndtering og valideringsbeskjeder
-
-### 2.4 Testing
-
-- [ ] Enhetstester for søkelogikk
-- [ ] Integrasjonstester for MCP-verktøy
-- [ ] Test med Claude Code lokalt: `claude mcp add --transport stdio byggsok node server/dist/index.js`
-- [ ] Verifiser at Claude bruker verktøyene riktig på reelle spørsmål
-
-### 2.5 Leveranser fase 2
-
-- [ ] Fungerende MCP-server
-- [ ] Alle verktøy implementert og testet
-- [ ] Lokalt verifisert med Claude Code
-
----
-
-## Fase 3: Deployment
-
-### 3.1 Velg hosting
-
-Vurder alternativer:
-
-| Plattform | Fordeler | Ulemper |
-|-----------|----------|---------|
-| Railway | Enkelt, git-deploy | Kostnad ved mye trafikk |
-| Render | Gratis tier tilgjengelig | Kald start |
-| Cloudflare Workers | Svært rask, billig | Minnebegrensninger |
-| Fly.io | God kontroll, rimelig | Noe mer oppsett |
-| Egen VPS | Full kontroll | Drift og vedlikehold |
-
-- [ ] Velg plattform
-- [ ] Sett opp CI/CD (GitHub Actions → deploy ved push)
-
-### 3.2 Gjør serveren tilgjengelig
-
-- [ ] Deploy serveren med HTTPS-endepunkt
-- [ ] Sett opp autentisering (API-nøkkel eller OAuth)
-- [ ] Dokumenter tilkoblings-URL
-
-### 3.3 Brukertilgang
-
-- [ ] Dokumenter oppsett for Claude Code-brukere:
-  ```bash
-  claude mcp add --transport http byggsok https://byggsok.example.com/mcp \
-    --header "Authorization: Bearer <nøkkel>"
-  ```
-- [ ] Dokumenter oppsett for claude.ai-brukere (Connectors)
-- [ ] Lag en enkel onboarding-guide
-
-### 3.4 Leveranser fase 3
-
-- [ ] MCP-server live og tilgjengelig
-- [ ] Brukerdokumentasjon
-- [ ] Minimum 2 testbrukere har verifisert at det fungerer
+| Relasjonstype | Retning | Beskrivelse | Eksempel |
+|---------------|---------|-------------|----------|
+| `hjemmel` | lov → forskrift | Forskrift er hjemlet i denne | pbl § 29-5 → TEK17 |
+| `utfyller` | forskrift → lov | Utfyller/detaljerer loven | SAK10 kap. 4 → pbl § 20-5 |
+| `veileder` | veiledning → forskrift | Veiledning til denne | VTEK17 § 11-2 → TEK17 § 11-2 |
+| `tolket_av` | lov → tolkningsuttalelse | Tolkningsuttalelse om denne | pbl § 19-2 → KDD-uttalelse |
+| `forarbeid` | lov → forarbeid | Forarbeid drøfter denne | pbl kap. 19 → Ot.prp. 32 |
+| `endret_ved` | lov → endringslov | Endret av lov/proposisjon | pbl § 19-2 → Prop. 169 L |
+| `sektorlov` | lov → annen lov | Tverrgående lovkrav | pbl § 19-2 → nml §§ 8-12 |
+| `rundskriv` | lov → rundskriv | Rundskriv om denne | pbl § 19-2 → SPR strandsonen |
+| `erstattet_av` | gammel → ny | Historisk avløsning | pbl 1985 → pbl 2008 |
+| `relatert` | * → * | Generell tematisk | Fallback |
 
 ---
 
@@ -453,40 +236,33 @@ Vurder alternativer:
 - [ ] Standarder (NS-krav referert i TEK17)
 
 ### 4.3 Automatisk oppdatering
-- [ ] Scraper/RSS for nye tolkningsuttalelser
-- [ ] Varsling ved lovendringer
-- [ ] Versjonering av referansefiler
+- [ ] Scraper/RSS for nye tolkningsuttalelser fra regjeringen.no
+- [ ] Varsling ved lovendringer (Lovdata API?)
+- [ ] Versjonering av referansefiler (git-basert changelog)
 
-### 4.4 Skill-fil for Claude Code
-- [ ] Lag en juridisk metode-prompt som skill
+### 4.4 Juridisk metode-skill
+- [ ] Lag en juridisk metode-prompt som Claude Code-skill
 - [ ] Skill instruerer Claude i rettskildelære og bruk av MCP-verktøyene
-- [ ] Kombinasjon: MCP for data + skill for metode
+- [ ] Kombinasjon: MCP for data + skill for metode = komplett rådgivning
+
+### 4.5 Kommersialisering
+- [ ] Prismodell (per bruker, per organisasjon, per API-kall)
+- [ ] Brukeradministrasjon og autentisering
+- [ ] Onboarding-guide for kunder
+- [ ] Landing page / markedsføring
 
 ---
 
-## Neste steg
+## Beslutninger
 
-**Fase 0–3 er gjennomført.** Serveren er funksjonell med:
-- 12 referansedokumenter (pbl., TEK17, SAK10, tolkningsuttalelser, forarbeider)
-- 4 MCP-verktøy (search_rettskilder, get_lovtekst, search_tolkningsuttalelser, list_sources)
-- Stdio- og HTTP-transport (Streamable HTTP)
-- Dockerfile og GitHub Actions CI
-
-**Neste prioriteringer:**
-1. Velg hosting-plattform og deploy (Railway, Render, Fly.io)
-2. Utvid referansedata (fase 1 har mer innhold som kan legges til)
-3. Lag juridisk metode-skill (fase 4.4)
-4. Vurder semantisk søk når datamengden vokser (fase 4.1)
-
----
-
-## Beslutninger å ta
-
-| # | Beslutning | Alternativer | Status |
-|---|-----------|-------------|--------|
-| 1 | Granularitet for lovfiler | Én fil per kapittel vs. én per paragraf | Åpen |
-| 2 | Språk for MCP-server | TypeScript vs. Python | Anbefaler TS |
-| 3 | Hosting-plattform | Se fase 3.1 | Åpen |
-| 4 | Autentisering | API-nøkkel vs. OAuth | Åpen |
-| 5 | Opphavsrett til innhold | Avklar bruksrett per kilde | Åpen |
-| 6 | Søketeknologi | Tekstsøk vs. embeddings fra start | Anbefaler tekst først |
+| # | Beslutning | Valgt | Status |
+|---|-----------|-------|--------|
+| 1 | Granularitet lovfiler | Én fil per kapittel | **Besluttet** |
+| 2 | Språk MCP-server | TypeScript | **Besluttet** |
+| 3 | Hosting | Render.com | **Besluttet** |
+| 4 | Autentisering | TBD | Åpen |
+| 5 | Opphavsrett til innhold | Offentlige rettskilder, strukturert gjengivelse | Antas OK |
+| 6 | Søketeknologi | Tekstsøk først, embeddings i fase 4 | **Besluttet** |
+| 7 | Utbyggingsstrategi | Vertikal (ett tema komplett) | **Besluttet** |
+| 8 | Relasjonstyper i grafen | A (objekt), B (gruppert), eller C (flat) | **Åpen — diskuteres** |
+| 9 | Neste vertikal | Søknadssystemet anbefalt | **Åpen** |
