@@ -2,8 +2,9 @@
 """
 Build a hypergraph from tolkningsuttalelser.
 
-Reads _index.yaml + all markdown files, extracts legal references,
-concepts, and cross-references, then outputs a structured hypergraph JSON.
+Reads _index.yaml from each law source directory (pbl, SAK10, etc.),
+extracts legal references, concepts, and cross-references from all
+markdown files, then outputs a unified hypergraph JSON.
 """
 
 import json
@@ -16,9 +17,14 @@ import yaml
 # === Configuration ===
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-PBL_DIR = BASE_DIR / "tolkningsuttalelser" / "pbl"
-INDEX_FILE = PBL_DIR / "_index.yaml"
+TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
+
+# Law source directories to process. Each must contain an _index.yaml.
+LAW_SOURCES = [
+    {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
+    {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
+]
 
 # Known legal concepts to extract from document text.
 # Keys are canonical IDs, values are regex patterns to match in text.
@@ -230,52 +236,59 @@ def year_from_filename(filename: str) -> str | None:
     return None
 
 
-def build_hypergraph():
-    """Main builder function."""
-    # Load index
-    with open(INDEX_FILE, "r", encoding="utf-8") as f:
+def process_source(source_config: dict, nodes: dict, hyperedges: list,
+                   all_files_def: dict):
+    """Process a single law source directory and add to shared nodes/edges."""
+    source_id = source_config["id"]
+    source_dir = source_config["dir"]
+    index_file = source_dir / "_index.yaml"
+
+    if not index_file.exists():
+        print(f"  WARN: {index_file} not found, skipping {source_id}", file=sys.stderr)
+        return
+
+    with open(index_file, "r", encoding="utf-8") as f:
         index = yaml.safe_load(f)
 
     themes_def = index.get("themes", {})
     files_def = index.get("files", {})
 
-    # --- Build node sets ---
-    nodes = {}  # id -> node dict
-    hyperedges = []
+    # Register all file IDs so cross-references can resolve across sources
+    all_files_def.update(files_def)
 
-    # 1. Theme nodes
+    # Theme nodes
     for theme_id, theme_info in themes_def.items():
         nid = f"tema:{theme_id}"
-        nodes[nid] = {
-            "id": nid,
-            "type": "theme",
-            "label": theme_info["title"],
-            "description": theme_info.get("description", ""),
-            "paragraphs": theme_info.get("paragraphs", []),
-        }
+        if nid not in nodes:
+            nodes[nid] = {
+                "id": nid,
+                "type": "theme",
+                "label": theme_info["title"],
+                "description": theme_info.get("description", ""),
+                "paragraphs": theme_info.get("paragraphs", []),
+            }
 
-    # 2. Process each document
+    # Process each document
     doc_count = 0
-    all_concepts_found = set()
-
     for file_id, file_info in files_def.items():
         file_id_str = str(file_id)
-        md_path = PBL_DIR / f"{file_id_str}.md"
+        md_path = source_dir / f"{file_id_str}.md"
 
         if not md_path.exists():
-            print(f"  WARN: {md_path.name} not found, skipping", file=sys.stderr)
+            print(f"  WARN: {md_path.name} not found in {source_id}, skipping",
+                  file=sys.stderr)
             continue
 
         text = md_path.read_text(encoding="utf-8")
         reference = file_info.get("reference", file_id_str)
         theme_id = file_info.get("theme", "")
         title = file_info.get("title", "")
-        source = file_info.get("source", "")
+        source_url = file_info.get("source", "")
 
         # Extract year from filename
         year = year_from_filename(file_id_str)
 
-        # Extract date from document text (look in first 500 chars + metadata)
+        # Extract date from document text
         header_text = text[:2000]
         doc_date = parse_date(header_text)
 
@@ -286,14 +299,15 @@ def build_hypergraph():
         concepts = extract_concepts(text)
         cross_refs = extract_cross_refs(text, str(reference))
 
-        # Create document node
+        # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
+            "law_source": source_id,
             "label": title,
             "reference": str(reference),
-            "source": source,
+            "source": source_url,
             "theme": theme_id,
             "year": year,
             "date": doc_date,
@@ -338,7 +352,6 @@ def build_hypergraph():
 
         # Create concept nodes
         for c in concepts:
-            all_concepts_found.add(c)
             if c not in nodes:
                 label = c.replace("begrep:", "").replace("-", " ").title()
                 nodes[c] = {
@@ -358,40 +371,57 @@ def build_hypergraph():
         }
 
         if cross_refs:
-            # Map case refs back to doc IDs where possible
             cross_doc_ids = []
             for cr in cross_refs:
-                # Try to find matching file_id: replace / with _ and handle variations
                 normalized = cr.replace("/", "_")
                 candidate_id = f"dok:{normalized}"
-                if candidate_id in nodes or normalized in files_def:
+                if candidate_id in nodes or normalized in all_files_def:
                     cross_doc_ids.append(candidate_id)
                 else:
-                    # Store as unresolved reference
                     cross_doc_ids.append(f"ref:{cr}")
             hyperedge["cross_references"] = cross_doc_ids
 
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    # --- Build output ---
+    print(f"  {source_id}: {doc_count} documents processed")
+
+
+def build_hypergraph():
+    """Main builder function — processes all law sources."""
+    nodes = {}
+    hyperedges = []
+    all_files_def = {}
+
+    for source in LAW_SOURCES:
+        process_source(source, nodes, hyperedges, all_files_def)
+
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
 
     # Statistics
+    by_source = {}
+    for n in node_list:
+        if n["type"] == "document":
+            src = n.get("law_source", "unknown")
+            by_source[src] = by_source.get(src, 0) + 1
+
     stats = {
         "total_nodes": len(node_list),
         "documents": sum(1 for n in node_list if n["type"] == "document"),
+        "documents_by_source": by_source,
         "law_sections": sum(1 for n in node_list if n["type"] == "law_section"),
         "themes": sum(1 for n in node_list if n["type"] == "theme"),
         "concepts": sum(1 for n in node_list if n["type"] == "concept"),
         "hyperedges": len(hyperedges),
     }
 
+    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
     hypergraph = {
         "$schema": "hypergraph-v1",
-        "description": "Hypergraf over tolkningsuttalelser til plan- og bygningsloven (pbl.)",
+        "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
         "generated": "2026-02-20",
+        "sources": [s["id"] for s in LAW_SOURCES],
         "stats": stats,
         "nodes": node_list,
         "hyperedges": hyperedges,
@@ -400,9 +430,9 @@ def build_hypergraph():
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(hypergraph, f, ensure_ascii=False, indent=2)
 
-    print(f"Hypergraph written to {OUTPUT_FILE}")
+    print(f"\nHypergraph written to {OUTPUT_FILE}")
     print(f"  Nodes:      {stats['total_nodes']}")
-    print(f"    Documents:    {stats['documents']}")
+    print(f"    Documents:    {stats['documents']} ({by_source})")
     print(f"    Law sections: {stats['law_sections']}")
     print(f"    Themes:       {stats['themes']}")
     print(f"    Concepts:     {stats['concepts']}")
