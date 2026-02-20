@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "byggsok": {
+      "command": "node",
+      "args": ["server/dist/index.js"],
+      "env": {}
+    }
+  }
+}
