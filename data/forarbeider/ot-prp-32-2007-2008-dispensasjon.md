@@ -39,15 +39,23 @@ related:
 
 ## Bakgrunn
 
-Ot.prp. nr. 32 (2007-2008) er den sentrale proposisjonen for byggesaksdelen av
-plan- og bygningsloven av 2008. Lovforslaget bygger særlig på:
+Ot.prp. nr. 32 (2007-2008) er den sentrale proposisjonen for **plandelen** av
+plan- og bygningsloven av 2008. Dispensasjonsbestemmelsene ble plassert her
+(ikke i Ot.prp. nr. 45 om byggesaksdelen) fordi de er **felles for plan- og
+byggesaker**. Drøftelsen finnes i **punkt 5.7** (generell diskusjon) og
+**punkt 6.19** (spesialmerknader til §§ 19-1 til 19-4, s. 242-243).
 
+Lovforslaget bygger særlig på:
+
+- **NOU 2003:14** — Bedre kommunal og regional planlegging (Planlovutvalget)
+  — ønsket innstramming av dispensasjon fra planer og strandsonevernet
 - **NOU 2003:24** — Mer effektiv bygningslovgivning (Bygningslovutvalget)
 - **NOU 2005:12** — Mer effektiv bygningslovgivning II
+  — noterte at eldre, utdaterte planer ofte nødvendiggjør dispensasjon
 
 Dispensasjonsbestemmelsene ble drøftet inngående fordi de erstatter den tidligere
-§ 7 i plan- og bygningsloven av 1985, som hadde en enklere og mer skjønnsmessig
-utforming.
+§ 7 i plan- og bygningsloven av 1985, som hadde det vage kriteriet «særlige
+grunner». Proposisjonen representerer en **innstramming** av dispensasjonsadgangen.
 
 ## Overordnede hensyn
 
@@ -84,11 +92,15 @@ Praktisk innebærer dette:
 
 ### Andre vilkår: Fordeler klart større enn ulemper
 
-Departementet begrunner kravet om at fordelene skal være **klart større** enn ulempene:
+Departementet hevet terskelen fra **alminnelig interesseovervekt** (som gjaldt
+under den gamle § 7) til **kvalifisert interesseovervekt** (s. 242):
 
-> Det er ikke tilstrekkelig at fordelene er marginalt større enn ulempene.
-> Formuleringen «klart» innebærer at det kreves en klar overvekt av hensyn
-> som taler for dispensasjon.
+> «Dagens § 7 blir praktisert slik at det er tilstrekkelig med alminnelig
+> interesseovervekt, men etter den nye bestemmelsen må det foreligge klar
+> overvekt av hensyn som taler for dispensasjon.»
+
+Ordvalget «klart» er altså bevisst valgt for å signalisere at en marginal
+fordelsovervekt ikke er tilstrekkelig.
 
 Om relevante fordeler og ulemper presiseres:
 
@@ -100,18 +112,54 @@ Departementet poengterer at personlige fordeler som økonomi, helse og familiefo
 normalt **ikke er relevante** i denne vurderingen, fordi dispensasjon dreier seg om
 arealforvaltning, ikke individuelle rettigheter.
 
-### «Kan»-skjønnet
+Om tredje ledd og personlige hensyn uttaler departementet (s. 242):
 
-Departementet understreker at dispensasjonsbestemmelsen gir kommunen et **fritt
-skjønn** også der begge vilkår er oppfylt:
+> «Bestemmelsen åpner for at det i saker hvor det foreligger helt spesielle
+> sosialmedisinske, personlige og menneskelige hensyn, kan slike hensyn
+> tillegges vekt. Det understrekes at slike hensyn normalt ikke har avgjørende
+> vekt i dispensasjonssaker etter plan- og bygningsloven.»
 
-> Selv om lovens vilkår for å kunne dispensere er oppfylt, er det ikke dermed sagt
-> at dispensasjon skal eller bør gis. Det er opp til kommunen å vurdere om
-> dispensasjon bør gis i det enkelte tilfelle.
+Adgangen til å vektlegge personlige hensyn er altså **snever** og krever
+«helt spesielle» omstendigheter.
 
-Ingen har dermed **rettskrav** på dispensasjon, selv om de materielle vilkårene
-er oppfylt. Kommunen kan avslå etter en helhetsvurdering der det legges vekt
-på bl.a. planens formål, øvrig praksis, og allmenne hensyn.
+### Skillet mellom rettsanvendelsesskjønn og fritt skjønn
+
+Proposisjonen etablerer et **kritisk skille** mellom to nivåer i § 19-2:
+
+**Andre ledd — Rettsanvendelsesskjønn** (s. 242):
+
+> «Vurderingen av om lovens vilkår for å kunne dispensere er til stede, er et
+> rettsanvendelsesskjønn som kan overprøves av domstolene.»
+
+Dette var en **bevisst endring** fra rettstilstanden under Trallfa-dommen
+(Rt. 2007 s. 257), der Høyesterett hadde lagt til grunn at hele vurderingen
+etter den gamle § 7 hørte under forvaltningens frie skjønn. Proposisjonen
+uttaler eksplisitt (s. 139):
+
+> «Lovforslaget har klarere rettslige kriterier som må være oppfylt for å kunne
+> godkjenne en søknad om dispensasjon. Med slike kriterier som grunnlag for
+> dispensasjonsvedtaket vil lovforslaget innebære en endring av rettstilstanden
+> i forhold til den aktuelle dommen.»
+
+**Første ledd — Fritt skjønn («kan»-skjønnet)** (s. 243):
+
+Selv om lovens vilkår er oppfylt, har kommunen et **fritt skjønn** om dispensasjon
+faktisk bør gis. Dette skjønnet må oppfylle «de vanlige forvaltningsmessige
+kravene til saklighet og forsvarlighet mv.»
+
+### Praktiske konsekvenser av skillet
+
+| | Andre ledd (vilkårene) | Første ledd (kan-skjønnet) |
+|---|---|---|
+| **Type skjønn** | Rettsanvendelsesskjønn | Fritt skjønn |
+| **Domstolsprøving** | Full overprøving | Begrenset |
+| **Kommunalt selvstyre** | Ingen rolle | Sentral vekt (fvl. § 34) |
+| **Statsforvalterens prøving** | Full | Skal legge stor vekt på kommunens vurdering |
+
+Ingen har **rettskrav** på dispensasjon, selv om de materielle vilkårene er
+oppfylt. Kommunen kan avslå etter en helhetsvurdering der det legges vekt
+på bl.a. planens formål, øvrig praksis, og om det har vært mange dispensasjoner
+i området slik at en ny plan bør utarbeides.
 
 ## Forholdet mellom dispensasjon og plansystemet
 
@@ -132,6 +180,14 @@ Det skilles mellom:
 2. **Dispensasjon fra loven og forskrifter**: Her kan terskelen være noe lavere
    fordi det dreier seg om generelle regler, ikke områdespesifikke avveininger.
    Men de materielle vilkårene er de samme.
+
+### Unntak for eldre planer
+
+Innstrammingen er «likevel ikke til hinder for at det for eksempel dispenseres
+fra eldre planer som ikke er fullt utbygget, og der reguleringsbestemmelsene
+er til hinder eller direkte motvirker en hensiktsmessig utvikling av de
+gjenstående eiendommene» (s. 242). Eldre, utdaterte planer gir altså et
+legitimt grunnlag for dispensasjon.
 
 ## Tredje ledd — Helse, miljø, sikkerhet og tilgjengelighet
 
