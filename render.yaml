@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: byggsok
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: "3000"
+      - key: BYGGSOK_DATA_DIR
+        value: /app/data
+    healthCheckPath: /health
