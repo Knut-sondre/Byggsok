@@ -226,11 +226,14 @@ SAK10 (FOR-2010-03-26-488) har **5 deler og 20 kapitler**.
 
 ### Tolkningsuttalelser
 
-- **Utgiver**: KDD (departementet) og DiBK (direktoratet)
-- **Omfang**: Ca. 2400+ uttalelser totalt på regjeringen.no
-- **Organisering**: Per lovparagraf og per forskrift
-  - [Tolkningsuttalelser om pbl](https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/plan--og-bygningsloven/id600034/)
-  - [Tolkningsuttalelser om SAK10](https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/byggesaksforskriften/id650377/)
+- **Utgiver**: KDD (departementet) — DiBK publiserer **ikke** formelle tolkningsuttalelser
+- **Omfang**: Ca. 2400+ uttalelser totalt på regjeringen.no (alle rettsområder)
+  - Anslagsvis 100-300+ spesifikt om pbl og forskriftene
+- **Organisering**: Per lov/forskrift → per paragraf, med tre hovedkategorier:
+  - [Om plan- og bygningsloven](https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/plan--og-bygningsloven/id600034/)
+  - [Om byggesaksforskriften (SAK10)](https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/byggesaksforskriften/id650377/)
+  - [Om byggteknisk forskrift (TEK)](https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/byggteknisk-forskrift/id650176/)
+- **Søk**: [Søk i tolkningsuttalelser](https://www.regjeringen.no/no/dokument/lover_regler/tolkningssok/id1760/)
 - **Prioriterte temaer for Byggsok**:
   - Dispensasjon (§ 19-2) — 2 ferdig, mange flere tilgjengelig
   - Søknadsplikt/unntak (§§ 20-1 – 20-5, SAK10 § 4-1)
@@ -240,30 +243,76 @@ SAK10 (FOR-2010-03-26-488) har **5 deler og 20 kapitler**.
 
 ### Forarbeider
 
-| Dokument | Type | Tema | Prioritet |
-|----------|------|------|-----------|
-| Ot.prp. nr. 32 (2007-2008) | Proposisjon | Plandelen av ny pbl | Høy |
-| Ot.prp. nr. 45 (2007-2008) | Proposisjon | Byggesaksdelen av ny pbl | Høy |
-| Prop. 169 L (2020-2021) | Proposisjon | Endring § 19-2 m.fl. | Høy |
-| NOU 2003:24 | Utredning | Mer effektiv bygningslovgivning | Middels |
-| NOU 2005:12 | Utredning | Mer effektiv bygningslovgivning II | Middels |
-| Prop. 115 L (2024-2025) | Proposisjon | Fortetting, grunneierfinansiering | Middels |
+**NOU-er (utredninger)**:
+
+| Dokument | Tittel | År | Prioritet |
+|----------|--------|:--:|-----------|
+| NOU 2001:7 | Bedre kommunal og regional planlegging (I) | 2001 | Lav |
+| NOU 2003:14 | Bedre kommunal og regional planlegging (II) | 2003 | Middels |
+| NOU 2003:24 | Mer effektiv bygningslovgivning (I) | 2003 | Middels |
+| NOU 2005:12 | Mer effektiv bygningslovgivning (II) | 2005 | Middels |
+
+**Proposisjoner (hovedlov)**:
+
+| Dokument | Tema | År | Prioritet |
+|----------|------|:--:|-----------|
+| Ot.prp. nr. 32 (2007-2008) | Plandelen av ny pbl | 2008 | **Høy** |
+| Ot.prp. nr. 45 (2007-2008) | Byggesaksdelen av ny pbl | 2008 | **Høy** |
+
+**Endringsproposisjoner**:
+
+| Dokument | Tema | År | Prioritet |
+|----------|------|:--:|-----------|
+| Prop. 99 L (2013-2014) | Forenklinger byggesaksdelen | 2014 | Middels |
+| Prop. 110 L (2016-2017) | Effektive planprosesser, KU | 2017 | Middels |
+| Prop. 64 L (2020-2021) | Eksisterende byggverk, nytt kap. 31 | 2021 | Middels |
+| Prop. 169 L (2020-2021) | Endring § 19-2 dispensasjon | 2021 | **Høy** |
+| Prop. 125 L (2021-2022) | Overvannshåndtering | 2022 | Lav |
+| Prop. 115 L (2024-2025) | Fortetting, grunneierfinansiering | 2025 | Middels |
+
+**Lovkommentar** (departementets oppdaterte tolkningsguide):
+- [Lovkommentar til plandelen (2022)](https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/)
+
+> **Struktur i en Ot.prp./Prop. L**: Bakgrunn → Lovutvalgets forslag →
+> Høringsuttalelser → Departementets vurdering → **Merknader til de enkelte
+> bestemmelsene** (mest sitert i rettspraksis) → Lovforslag.
 
 ### Rundskriv
 
-| Rundskriv | Tema | Prioritet |
-|-----------|------|-----------|
-| H-2/14 | Dispensasjon | Høy |
-| Andre H-rundskriv | Diverse plan- og bygningsrett | Middels |
+| Rundskriv | Tema | År | Prioritet |
+|-----------|------|:--:|-----------|
+| H-1/10 | Ikrafttredelse byggesaksdelen | 2010 | **Høy** |
+| H-2/14 | Innsigelse i plansaker | 2014 | **Høy** |
+| H-8/15 | § 29-4: Plassering, høyde, avstand | 2015 | **Høy** |
+| H-6/17 | Ikrafttr. endringer pbl/matrikkellova 2017 | 2017 | Middels |
+| H-5/18 | Samfunnssikkerhet i plan og byggesak | 2018 | Middels |
+| H-6/18 | Planlegging i sjøområder | 2018 | Lav |
+| H-4/21 | Elbil-ladepunkter og pbl | 2021 | Lav |
 
 ### Temaveiledere (DiBK)
 
+**Aktive webbaserte veiledere**:
+
 | Temaveileder | Tema | Prioritet |
 |--------------|------|-----------|
-| Utbygging i fareområder | Naturfare, § 28-1, TEK17 kap. 7 | Høy |
-| Brannvern i småhusbebyggelse | Brann, TEK17 kap. 11 | Høy |
-| Universell utforming | UU, TEK17 kap. 12 | Middels |
-| Tilsyn med produktdokumentasjon | DOK, SAK10 | Lav |
+| Utbygging i fareområder | Naturfare, § 28-1, TEK17 kap. 7 | **Høy** |
+| Uavhengig kontroll | pbl kap. 24, SAK10 kap. 14 | Middels |
+| Kommunalt tilsyn (HO-2/2012) | pbl kap. 25, SAK10 kap. 15 | Middels |
+| Brannteknisk prosjektering | TEK17 kap. 11 | **Høy** |
+| Tilsyn universell utforming | TEK17 kap. 12 | Middels |
+| H-2300 Grad av utnytting | BYA, BRA, %BYA, %TU | **Høy** |
+
+**Eldre HO-meldinger** (ca. 20 stk, fremdeles referert):
+- HO-3/2007: Brannsikkerhetsstrategi
+- HO-1/2008: Utbygging i fareområder
+- HO-1/2009: Hus og helse
+- m.fl. — fullstendig liste på [DiBK](https://www.dibk.no/regelverk/liste-over-tidligere-regelverk/Eldre-temaveiledninger)
+
+> **Merk**: DiBK publiserer **ikke** formelle tolkningsuttalelser slik KDD
+> gjør. DiBKs tolkningsarbeid er innbakt i veiledningstekstene (VTEK17,
+> VSAK10). `data/tolkningsuttalelser/dibk/`-mappen bør derfor primært
+> inneholde referanser til DiBKs veiledningsavklaringer, ikke selvstendige
+> tolkningsuttalelser.
 
 ---
 
