@@ -5,31 +5,43 @@
 
 ## Project Overview
 
-**Byggsok** is a project under the **Minervapra** organization. The name suggests a Swedish-language application related to building/construction search ("bygg" = building/construction, "sök" = search).
+**Byggsok** er et prosjekt under **Minervapra**-organisasjonen. Navnet refererer til
+byggesøk — søk i rettskilder for norsk bygningsrett ("bygg" = bygging, "søk" = søk).
 
 **Repository**: `Minervapra/Byggsok`
-**Status**: Initial setup — no application code has been committed yet.
+**Status**: Planlegging — schema og referansefiler under utvikling.
+
+**Visjon**: En MCP-server som gir Claude tilgang til strukturerte rettskilder
+(plan- og bygningsloven, TEK17, tolkningsuttalelser m.m.), tilgjengelig fra
+både Claude Code og claude.ai.
+
+Se `AKSJONSPLAN.md` for detaljert fremdriftsplan.
 
 ## Repository Structure
 
 ```
 Byggsok/
 ├── CLAUDE.md          # AI assistant context (this file)
-└── .git/              # Git configuration
+├── AKSJONSPLAN.md     # Detaljert fremdriftsplan for hele prosjektet
+├── data/              # Referansefiler (rettskilder)
+│   ├── schema/        # JSON Schema for validering av frontmatter
+│   ├── lov/           # Lovtekster (pbl., naboloven, etc.)
+│   ├── forskrift/     # Forskrifter (TEK17, SAK10, etc.)
+│   ├── veiledning/    # Veiledninger (VTEK17, VSAK10)
+│   ├── tolkningsuttalelser/  # Fra KDD, DIBK
+│   ├── forarbeider/   # Ot.prp., NOU-er
+│   ├── rundskriv/     # H-rundskriv m.m.
+│   └── temaveiledere/ # DIBKs temaveiledere
+└── server/            # MCP-server (TypeScript, fase 2)
 ```
-
-> **Note**: This section should be updated once source code is added. Document the
-> directory layout, key modules, and entry points here.
 
 ## Tech Stack
 
-> To be determined. Update this section when the tech stack is chosen.
->
-> Example fields to fill in:
-> - **Language(s)**: (e.g., TypeScript, Python, Rust)
-> - **Framework**: (e.g., Next.js, Django, Actix)
-> - **Database**: (e.g., PostgreSQL, SQLite)
-> - **Package manager**: (e.g., npm, pnpm, pip, cargo)
+- **Referansefiler**: Markdown med YAML frontmatter
+- **MCP-server**: TypeScript (planlagt)
+- **MCP SDK**: `@modelcontextprotocol/sdk`
+- **Package manager**: npm (planlagt)
+- **Søk**: Tekstbasert i første versjon, embeddings i fase 4
 
 ## Development Workflow
 
