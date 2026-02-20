@@ -1,7 +1,7 @@
 # Aksjonsplan: Byggsok MCP-server for norsk bygningsrett
 
 > Sist oppdatert: 2026-02-20
-> Status: Planlegging
+> Status: Fase 3 ferdig — klar for deployment
 
 ## Mål
 
@@ -15,11 +15,11 @@ juridiske spørsmål og få svar fundert i korrekte, oppdaterte rettskilder.
 
 | Fase | Hva | Resultat |
 |------|-----|----------|
-| **0** | Kartlegging og schema | Definert datamodell og filstruktur |
-| **1** | Referansefiler | Strukturert innhold klart for søk |
-| **2** | MCP-server | Fungerende server med søkeverktøy |
-| **3** | Deployment | Server tilgjengelig for brukere |
-| **4** | Forbedring | Semantisk søk, flere kilder |
+| **0** | Kartlegging og schema | Definert datamodell og filstruktur | Ferdig |
+| **1** | Referansefiler | Strukturert innhold klart for søk (12 dok.) | Ferdig (kjerne) |
+| **2** | MCP-server | Fungerende server med 4 søkeverktøy | Ferdig |
+| **3** | Deployment | HTTP-transport, Dockerfile, CI/CD | Ferdig |
+| **4** | Forbedring | Semantisk søk, flere kilder | Planlagt |
 
 ---
 
@@ -463,16 +463,17 @@ Vurder alternativer:
 
 ## Neste steg
 
-**Umiddelbart (denne sesjonen eller neste):**
-1. Opprette mappestrukturen (`data/schema/`, `data/lov/`, etc.)
-2. Lage `frontmatter.schema.json` med formell validering
-3. Lage én komplett pilot-fil (pbl. kap. 19 om dispensasjon)
-4. Teste at schema og struktur fungerer i praksis
+**Fase 0–3 er gjennomført.** Serveren er funksjonell med:
+- 12 referansedokumenter (pbl., TEK17, SAK10, tolkningsuttalelser, forarbeider)
+- 4 MCP-verktøy (search_rettskilder, get_lovtekst, search_tolkningsuttalelser, list_sources)
+- Stdio- og HTTP-transport (Streamable HTTP)
+- Dockerfile og GitHub Actions CI
 
-**Deretter:**
-5. Iterere på schema basert på pilot-erfaringen
-6. Fylle inn kjerneinnhold (fase 1.2-1.5)
-7. Bygge MCP-serveren (fase 2)
+**Neste prioriteringer:**
+1. Velg hosting-plattform og deploy (Railway, Render, Fly.io)
+2. Utvid referansedata (fase 1 har mer innhold som kan legges til)
+3. Lag juridisk metode-skill (fase 4.4)
+4. Vurder semantisk søk når datamengden vokser (fase 4.1)
 
 ---
 
