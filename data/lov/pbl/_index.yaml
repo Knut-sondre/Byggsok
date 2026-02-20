@@ -1,0 +1,67 @@
+title: Plan- og bygningsloven
+short_name: pbl
+full_name: Lov om planlegging og byggesaksbehandling (plan- og bygningsloven)
+law_date: "2008-06-27"
+law_number: 71
+source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71
+description: >
+  Plan- og bygningsloven er den sentrale loven for arealplanlegging og
+  byggesaksbehandling i Norge. Loven regulerer planprosesser (kommuneplan,
+  reguleringsplan), byggesøknader, tilsyn, dispensasjon og ulovlighetsoppfølging.
+
+chapters:
+  - number: "1"
+    title: Fellesbestemmelser
+    sections: ["1-1", "1-2", "1-3", "1-4", "1-5", "1-6", "1-7", "1-8", "1-9"]
+    status: planlagt
+
+  - number: "11"
+    title: Kommuneplan
+    sections: ["11-1", "11-2", "11-3", "11-4", "11-5", "11-6", "11-7", "11-8", "11-9", "11-10", "11-11"]
+    status: planlagt
+
+  - number: "12"
+    title: Reguleringsplan
+    sections: ["12-1", "12-2", "12-3", "12-4", "12-5", "12-6", "12-7", "12-8", "12-9", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15"]
+    status: planlagt
+
+  - number: "19"
+    title: Dispensasjon
+    sections: ["19-1", "19-2", "19-3", "19-4"]
+    file: kap19-dispensasjon.md
+    status: pilot
+
+  - number: "20"
+    title: Søknadsplikt
+    sections: ["20-1", "20-2", "20-3", "20-4", "20-5", "20-6"]
+    status: planlagt
+
+  - number: "21"
+    title: Krav til søknad og tillatelse
+    sections: ["21-1", "21-2", "21-3", "21-4", "21-5", "21-6", "21-7", "21-8", "21-9", "21-10"]
+    status: planlagt
+
+  - number: "25"
+    title: Tilsyn
+    sections: ["25-1", "25-2"]
+    status: planlagt
+
+  - number: "28"
+    title: Krav til byggetomta
+    sections: ["28-1", "28-2", "28-3", "28-4", "28-5", "28-6", "28-7", "28-8"]
+    status: planlagt
+
+  - number: "29"
+    title: Krav til tiltaket
+    sections: ["29-1", "29-2", "29-3", "29-4", "29-5", "29-6", "29-7", "29-8", "29-9", "29-10"]
+    status: planlagt
+
+  - number: "31"
+    title: Krav til eksisterende byggverk
+    sections: ["31-1", "31-2", "31-3", "31-4", "31-5", "31-6", "31-7"]
+    status: planlagt
+
+  - number: "32"
+    title: Ulovlighetsoppfølging
+    sections: ["32-1", "32-2", "32-3", "32-4", "32-5", "32-6", "32-7", "32-8", "32-9", "32-10"]
+    status: planlagt

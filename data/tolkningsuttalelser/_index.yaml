@@ -1,0 +1,31 @@
+title: Tolkningsuttalelser
+description: >
+  Tolkningsuttalelser er veiledende uttalelser fra departement (KDD) eller
+  direktorat (DIBK) om forståelsen av plan- og bygningsloven og tilhørende
+  forskrifter. Uttalelsene har ikke bindende virkning som lov, men tillegges
+  betydelig vekt i praksis.
+
+sources:
+  - id: kdd
+    name: Kommunal- og distriktsdepartementet
+    url: https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/bygningsrett-og-byggesaksbehandling/tolkningsuttalelser/id2612863/
+    description: >
+      Departementet uttaler seg om forståelsen av plan- og bygningsloven
+      og tilhørende forskrifter, særlig byggesaksbestemmelsene.
+
+  - id: dibk
+    name: Direktoratet for byggkvalitet
+    url: https://www.dibk.no
+    description: >
+      DIBK uttaler seg særlig om tekniske krav (TEK17) og
+      byggesaksforskriften (SAK10).
+
+topics:
+  - dispensasjon
+  - soeknadssystemet
+  - tilsyn
+  - ansvarsrett
+  - nabovarsling
+  - eksisterende-byggverk
+  - plankrav
+  - ulovlighetsoppfoelging

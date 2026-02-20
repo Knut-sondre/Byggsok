@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Minervapra/Byggsok/data/schema/frontmatter.schema.json",
+  "title": "Byggsok Referansefil Frontmatter",
+  "description": "Schema for YAML frontmatter i referansefiler for norsk bygningsrett",
+
+  "type": "object",
+  "required": ["id", "type", "title", "short_title", "summary", "topics", "source_name", "date", "status"],
+
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unik identifikator. Konvensjon: <kilde>-<kap>-<paragraf> for lov, f.eks. 'pbl-19-2'",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "type": {
+      "type": "string",
+      "description": "Rettskildetype",
+      "enum": ["lov", "forskrift", "veiledning", "tolkningsuttalelse", "forarbeid", "rundskriv", "temaveileder"]
+    },
+    "title": {
+      "type": "string",
+      "description": "Full tittel på dokumentet/bestemmelsen"
+    },
+    "short_title": {
+      "type": "string",
+      "description": "Kort referansenavn, f.eks. 'pbl. § 19-2' eller 'TEK17 § 11-2'"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Kort oppsummering (1-3 setninger) for visning i søkeresultater. Skal gi nok kontekst til at brukeren kan vurdere relevans uten å laste hele filen.",
+      "maxLength": 500
+    },
+    "law_reference": {
+      "type": "string",
+      "description": "Lovhenvisning som ID-referanse, f.eks. 'pbl-19-2'"
+    },
+    "chapter": {
+      "type": "string",
+      "description": "Kapittelnummer, f.eks. '19'"
+    },
+    "section": {
+      "type": "string",
+      "description": "Paragrafnummer, f.eks. '2'"
+    },
+    "topics": {
+      "type": "array",
+      "description": "Emneord for søk og kategorisering",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "source_url": {
+      "type": "string",
+      "description": "URL til originalkilden",
+      "format": "uri"
+    },
+    "source_name": {
+      "type": "string",
+      "description": "Navn på utgiver/kilde (f.eks. 'Lovdata', 'KDD', 'DIBK')"
+    },
+    "date": {
+      "type": "string",
+      "description": "Dato for dokumentet eller siste endring (YYYY-MM-DD)",
+      "format": "date"
+    },
+    "last_verified": {
+      "type": "string",
+      "description": "Dato vi sist verifiserte innholdet mot originalkilden (YYYY-MM-DD)",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "description": "Gjeldende status for bestemmelsen/dokumentet",
+      "enum": ["gjeldende", "historisk", "opphevet"]
+    },
+    "related": {
+      "type": "array",
+      "description": "IDer til relaterte dokumenter i Byggsok",
+      "items": { "type": "string" }
+    }
+  },
+
+  "allOf": [
+    {
+      "if": {
+        "properties": { "type": { "const": "lov" } }
+      },
+      "then": {
+        "properties": {
+          "effective_date": {
+            "type": "string",
+            "description": "Ikrafttredelsesdato (YYYY-MM-DD)",
+            "format": "date"
+          },
+          "amendment_history": {
+            "type": "string",
+            "description": "Kort om siste endringer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "type": { "const": "forskrift" } }
+      },
+      "then": {
+        "properties": {
+          "effective_date": {
+            "type": "string",
+            "description": "Ikrafttredelsesdato (YYYY-MM-DD)",
+            "format": "date"
+          },
+          "amendment_history": {
+            "type": "string",
+            "description": "Kort om siste endringer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "type": { "const": "tolkningsuttalelse" } }
+      },
+      "then": {
+        "required": ["issuer", "law_sections"],
+        "properties": {
+          "issuer": {
+            "type": "string",
+            "description": "Utstedende organ (f.eks. 'KDD', 'DIBK')"
+          },
+          "case_reference": {
+            "type": "string",
+            "description": "Saksnummer eller departementsreferanse"
+          },
+          "question_summary": {
+            "type": "string",
+            "description": "Kort sammendrag av spørsmålet"
+          },
+          "conclusion_summary": {
+            "type": "string",
+            "description": "Kort sammendrag av konklusjonen"
+          },
+          "law_sections": {
+            "type": "array",
+            "description": "Berørte lovbestemmelser som ID-referanser",
+            "items": { "type": "string" },
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "type": { "const": "veiledning" } }
+      },
+      "then": {
+        "required": ["regulation_reference"],
+        "properties": {
+          "regulation_reference": {
+            "type": "string",
+            "description": "ID-referanse til forskriften den veileder til, f.eks. 'tek17-11-2'"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": { "type": { "const": "forarbeid" } }
+      },
+      "then": {
+        "required": ["document_type"],
+        "properties": {
+          "document_type": {
+            "type": "string",
+            "description": "Type forarbeid",
+            "enum": ["ot-prp", "prop-l", "nou", "innst-o", "innst-l"]
+          },
+          "parliament_session": {
+            "type": "string",
+            "description": "Stortingsperiode, f.eks. '2007-2008'"
+          }
+        }
+      }
+    }
+  ]
+}
