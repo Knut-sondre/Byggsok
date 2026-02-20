@@ -32,6 +32,10 @@ amendment_history: >
   og ved lov 18. juni 2021 nr. 120 (strandsonebestemmelsen).
 related:
   - pbl-kap19
+  - nml-kap2-prinsipper
+  - spr-strandsonen
+  - kdd-2016-eldre-planer-strandsonen
+  - kdd-2025-dispensasjon-va-anlegg
 ---
 
 # Kapittel 1. Fellesbestemmelser

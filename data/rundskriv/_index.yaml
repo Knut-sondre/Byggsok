@@ -1,0 +1,36 @@
+title: Rundskriv
+description: >
+  Rundskriv er generelle retningslinjer fra departementer til underordnede
+  organer og kommuner. De er ikke rettslig bindende, men gir uttrykk for
+  departementets syn på gjeldende rett og forvaltningspraksis.
+
+sources:
+  - id: kdd
+    name: Kommunal- og distriktsdepartementet
+    url: https://www.regjeringen.no/no/dokument/rundskriv/id1763/
+    description: >
+      Rundskriv om plan- og bygningsrett, kommunalrett og distriktsforvaltning.
+
+documents:
+  - id: h-2-14-dispensasjon
+    title: "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker"
+    file: h-2-14-innsigelse.md
+    status: ferdig
+    topics:
+      - innsigelse
+      - dispensasjon
+      - statlige interesser
+
+  - id: spr-strandsonen
+    title: "Statlige planretningslinjer for strandsonen"
+    file: spr-strandsonen.md
+    status: ferdig
+    topics:
+      - strandsone
+      - 100-metersbeltet
+      - dispensasjon
+
+planned:
+  - id: h-5-18
+    title: "Rundskriv H-5/18 — Kommuneplanens arealdel"
+    priority: middels

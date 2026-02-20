@@ -34,10 +34,16 @@ amendment_history: >
   samlet vurdering» ble fjernet fra andre ledd, og fjerde ledd ble opphevet.
 related:
   - pbl-1-1
-  - ot-prp-32-2007-2008
+  - pbl-kap1
+  - nml-kap2-prinsipper
+  - ot-prp-32-2007-2008-dispensasjon
   - prop-169-l-2020-2021
   - kdd-2024-dispensasjon-relevante-fordeler
   - kdd-2025-dispensasjon-samlet-enkeltvis
+  - kdd-2025-dispensasjon-va-anlegg
+  - kdd-2025-dispensasjon-statlig-reguleringsplan
+  - spr-strandsonen
+  - h-2-14-dispensasjon
 ---
 
 # Kapittel 19. Dispensasjon

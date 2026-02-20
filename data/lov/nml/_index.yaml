@@ -1,0 +1,17 @@
+title: Naturmangfoldloven
+short_name: nml
+full_name: Lov om forvaltning av naturens mangfold
+law_date: "2009-06-19"
+law_number: "100"
+source_url: https://lovdata.no/dokument/NL/lov/2009-06-19-100
+description: >
+  Naturmangfoldloven har som formål å ivareta naturen med dens biologiske,
+  landskapsmessige og geologiske mangfold og økologiske prosesser.
+  Prinsippene i §§ 8-12 skal legges til grunn som retningslinjer ved utøving
+  av offentlig myndighet, herunder dispensasjonsvurderinger etter
+  plan- og bygningsloven.
+chapters:
+  - number: "II"
+    title: "Alminnelige bestemmelser om bærekraftig bruk (§§ 8-12)"
+    file: kap2-miljorettslige-prinsipper.md
+    status: ferdig
