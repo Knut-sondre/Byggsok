@@ -10,19 +10,19 @@ BASE_DIR = "/home/user/Byggsok/tolkningsuttalelser/pbl"
 # Complete theme mapping based on categorization analysis
 THEME_MAP = {
     # === Batch 1: 08-13 ===
-    "08_2303-11": "bortfall-av-tillatelse",
+    "08_2303-11": "ulovlighetsoppfoelging",
     "10_818-2": "bruksendring",
     "10_2102-3": "avstand-spesialtiltak",
-    "10_2664-2": "ferdigattest",
+    "10_2664-2": "avstand-hovedregel",
     "10_3101-3": "ansvarsrett",
-    "11_312-2": "bortfall-av-tillatelse",
+    "11_312-2": "infrastruktur-tilknytning",
     "11_751-2": "bruksendring",
     "11_752-2": "saksbehandling",
     "11_814-2": "soknadsplikt",
-    "11_975-2": "ansvarsrett",
+    "11_975-2": "unntak-soknadsplikt",
     "11_988-2": "soknadsplikt",
-    "11_1082-2": "avstand-hovedregel",
-    "11_1161-2": "bortfall-av-tillatelse",
+    "11_1082-2": "saksbehandling",
+    "11_1161-2": "midlertidige-tiltak",
     "11_1426-3": "ferdigattest",
     "11_2390-2": "avstand-hovedregel",
     "11_2417-2": "ulovlighetsoppfoelging",
@@ -38,7 +38,7 @@ THEME_MAP = {
     "13_1170-2": "avstand-hovedregel",
     "13_1178-2": "naturfare",
     "13_1672-2": "ulovlighetsoppfoelging",
-    "13_1705-2": "ansvarsrett",
+    "13_1705-2": "frittliggende-smaabygg",
     "13_2629-2": "ulovlighetsoppfoelging",
 
     # === Batch 2: 14_ ===
@@ -152,7 +152,7 @@ THEME_MAP = {
 
     # === Batch 5: 20_ ===
     "20_157-2": "midlertidige-tiltak",
-    "20_281-2": "frittliggende-smaabygg",
+    "20_281-2": "avstand-spesialtiltak",
     "20_1085-3": "bortfall-av-tillatelse",
     "20_1261-3": "bortfall-av-tillatelse",
     "20_1282-2": "ansvarsrett",

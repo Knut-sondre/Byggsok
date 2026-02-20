@@ -152,7 +152,7 @@ themes:
 files:
   08_2303-11:
     title: § 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak
-    theme: bortfall-av-tillatelse
+    theme: ulovlighetsoppfoelging
     reference: 08/2303-11
     source: https://www.regjeringen.no/no/dokumenter/-32-3-/id3035394/
   10_2102-3:
@@ -162,7 +162,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-31-2-forste-ledd-forste-punktum/id656927/
   10_2664-2:
     title: § 29-4 - Avstandsbestemmelsene i pbl og i veglova
-    theme: ferdigattest
+    theme: avstand-hovedregel
     reference: 10/2664-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4---avstandsbestemmelsene-i-pbl-og-i/id642502/
   10_3101-3:
@@ -177,12 +177,12 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-31-2-videreforing-av-pbl85--87/id656880/
   11_1082-2:
     title: § 21-5 - Om samordningsplikt og SAK10 § 6-2
-    theme: avstand-hovedregel
+    theme: saksbehandling
     reference: 11/1082-2
     source: https://www.regjeringen.no/no/dokumenter/-21-5-samordningsplikt/id650373/
   11_1161-2:
     title: § 30-5 - Reguleringsplanens virkning på midlertidige tiltak
-    theme: bortfall-av-tillatelse
+    theme: midlertidige-tiltak
     reference: 11/1161-2
     source: https://www.regjeringen.no/no/dokumenter/-30-5---reguleringsplanens-virkning-pa-m/id643587/
   11_1426-3:
@@ -202,7 +202,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-sporsmal-om-flytebrygger-er-et-lignende-mindre-tiltak-og-betydningne-av-nabosamtykke/id3000166/
   11_312-2:
     title: § 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven
-    theme: bortfall-av-tillatelse
+    theme: infrastruktur-tilknytning
     reference: 11/312-2
     source: https://www.regjeringen.no/no/dokumenter/-27-1-27-3-vann-og-avlopstilknytning-plan-og-bygningsloven/id2864052/
   11_751-2:
@@ -222,7 +222,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-3---soknadsplikt-ved-omlegging-av-ek/id642501/
   11_975-2:
     title: § 20-1 - Unntak fra søknadsplikt for etablering av drikkevanns- og energibrønner
-    theme: ansvarsrett
+    theme: unntak-soknadsplikt
     reference: 11/975-2
     source: https://www.regjeringen.no/no/dokumenter/-20-1---unntak-fra-soknadsplikt-for-etab/id650374/
   11_988-2:
@@ -294,7 +294,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-32-8-klargjoring-av-forholdet-mellom-pl/id747514/
   13_1705-2:
     title: § 29-4 - Om forståelsen av pbl. § 29-4 tredje ledd bokstav b
-    theme: ansvarsrett
+    theme: frittliggende-smaabygg
     reference: 13/1705-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tilbakemelding-pa-henvendelse-vedr/id747567/
   13_2629-2:
@@ -972,7 +972,7 @@ files:
   20_281-2:
     title: § 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg
       og om dette er "lignende mindre tiltak"
-    theme: frittliggende-smaabygg
+    theme: avstand-spesialtiltak
     reference: 20/281-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4andre-og-tredje-legg-og-sak-10-4-1-sporsmal-om-avstandskravet-gjelder-for-spredegrofter-for-mindre-avlopsanlegg-og-om-dette-er-lignende-mindre-tiltak/id3000189/
   20_2888-4:
