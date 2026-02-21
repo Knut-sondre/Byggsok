@@ -440,6 +440,21 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
     print(f"  {source_id}: {doc_count} documents processed")
 
 
+def _normalize_ref(ref: str) -> str:
+    """Normalize a reference string for matching.
+
+    - Converts underscores to slashes (16_5378 → 16/5378)
+    - Strips leading zeros from each part (016/05378 → 16/5378)
+    """
+    normalized = ref.replace("_", "/")
+    if "/" in normalized:
+        parts = normalized.split("/", 1)
+        parts[0] = parts[0].lstrip("0") or "0"
+        parts[1] = parts[1].lstrip("0") or "0"
+        normalized = "/".join(parts)
+    return normalized
+
+
 def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
     """Build a lookup table from reference strings to file IDs.
 
@@ -447,13 +462,21 @@ def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
     without suffix (e.g. "16/5378") to the file ID.  This allows cross-
     references like "sak 16/5378" to resolve even when the file's own
     reference includes a suffix.
+
+    Also adds:
+    - Normalized forms (underscores→slashes, stripped leading zeros)
+    - File ID as slash-form reference for files without explicit reference
+    - Short-year variants (2016/5378 → 16/5378)
     """
     lookup: dict[str, str] = {}
     for file_id, file_info in all_files_def.items():
-        ref = str(file_info.get("reference", ""))
-        if not ref:
-            continue
         file_id_str = str(file_id)
+        ref = str(file_info.get("reference", ""))
+
+        # For files without a reference, derive one from the file ID
+        if not ref:
+            ref = file_id_str.replace("_", "/")
+
         # Map full reference  →  file ID
         lookup[ref] = file_id_str
         # Map base reference (without -N suffix)  →  file ID
@@ -462,12 +485,96 @@ def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
             # Only set base mapping if not already claimed by a full ref
             lookup.setdefault(base, file_id_str)
 
+        # Normalized form (underscores→slashes, strip leading zeros)
+        normalized = _normalize_ref(ref)
+        lookup.setdefault(normalized, file_id_str)
+        norm_base = re.sub(r"-\d+$", "", normalized)
+        if norm_base != normalized:
+            lookup.setdefault(norm_base, file_id_str)
+
+        # Full-year → short-year variant (2016/5378 → 16/5378)
+        if "/" in ref:
+            year_part = ref.split("/")[0]
+            if len(year_part) == 4 and year_part.isdigit():
+                short = ref[2:]  # "2016/5378" → "16/5378"
+                lookup.setdefault(short, file_id_str)
+                short_base = re.sub(r"-\d+$", "", short)
+                if short_base != short:
+                    lookup.setdefault(short_base, file_id_str)
+
+        # Short-year → full-year variant (16/5378 → 2016/5378)
+        if "/" in ref:
+            year_part = ref.split("/")[0]
+            if len(year_part) == 2 and year_part.isdigit():
+                y = int(year_part)
+                prefix = "19" if y >= 90 else "20"
+                full_year = f"{prefix}{ref}"
+                lookup.setdefault(full_year, file_id_str)
+                full_base = re.sub(r"-\d+$", "", full_year)
+                if full_base != full_year:
+                    lookup.setdefault(full_base, file_id_str)
+
+        # Also register file_id's slash-form if different from ref
+        slash_form = file_id_str.replace("_", "/")
+        if slash_form != ref:
+            lookup.setdefault(slash_form, file_id_str)
+            slash_base = re.sub(r"-\d+$", "", slash_form)
+            if slash_base != slash_form:
+                lookup.setdefault(slash_base, file_id_str)
+
     return lookup
+
+
+def _lookup_ref(raw_ref: str, ref_lookup: dict[str, str]) -> str | None:
+    """Try multiple normalization strategies to resolve a reference."""
+    # 1. Exact match
+    file_id = ref_lookup.get(raw_ref)
+    if file_id is not None:
+        return file_id
+
+    # 2. Base without suffix (-N)
+    base = re.sub(r"-\d+$", "", raw_ref)
+    if base != raw_ref:
+        file_id = ref_lookup.get(base)
+        if file_id is not None:
+            return file_id
+
+    # 3. Normalized form (underscores→slashes, strip leading zeros)
+    normalized = _normalize_ref(raw_ref)
+    if normalized != raw_ref:
+        file_id = ref_lookup.get(normalized)
+        if file_id is not None:
+            return file_id
+        norm_base = re.sub(r"-\d+$", "", normalized)
+        if norm_base != normalized:
+            file_id = ref_lookup.get(norm_base)
+            if file_id is not None:
+                return file_id
+
+    # 4. Year normalization: full year → short year (2016/5378 → 16/5378)
+    if "/" in raw_ref:
+        year_part = raw_ref.split("/")[0]
+        if len(year_part) == 4 and year_part.isdigit():
+            short = raw_ref[2:]
+            file_id = ref_lookup.get(short)
+            if file_id is not None:
+                return file_id
+            short_base = re.sub(r"-\d+$", "", short)
+            if short_base != short:
+                file_id = ref_lookup.get(short_base)
+                if file_id is not None:
+                    return file_id
+
+    return None
 
 
 def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                              nodes: dict):
-    """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible."""
+    """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible.
+
+    Creates phantom nodes (status=missing) for references that cannot be
+    resolved to an existing document.
+    """
     resolved_count = 0
     unresolved_count = 0
     for edge in hyperedges:
@@ -479,16 +586,22 @@ def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                 new_refs.append(cr)
                 continue
             raw_ref = cr[4:]  # strip "ref:" prefix
-            # Try exact match first, then base (without suffix)
-            file_id = ref_lookup.get(raw_ref)
-            if file_id is None:
-                base = re.sub(r"-\d+$", "", raw_ref)
-                file_id = ref_lookup.get(base)
+            file_id = _lookup_ref(raw_ref, ref_lookup)
             if file_id is not None:
                 new_refs.append(f"dok:{file_id}")
                 resolved_count += 1
             else:
-                new_refs.append(cr)  # keep as unresolved ref:
+                # Create phantom node for unresolved reference
+                phantom_id = f"dok:missing:{raw_ref.replace('/', '-')}"
+                if phantom_id not in nodes:
+                    nodes[phantom_id] = {
+                        "id": phantom_id,
+                        "type": "document",
+                        "status": "missing",
+                        "reference": raw_ref,
+                        "label": f"[Mangler] Sak {raw_ref}",
+                    }
+                new_refs.append(phantom_id)
                 unresolved_count += 1
         edge["cross_references"] = new_refs
     return resolved_count, unresolved_count
@@ -629,6 +742,23 @@ def build_hypergraph():
     ref_lookup = build_ref_lookup(all_files_def)
     resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
     print(f"\n  Cross-references: {resolved} resolved, {unresolved} unresolved")
+
+    # --- Log unresolved references ---
+    unresolved_refs = []
+    for edge in hyperedges:
+        for ref in edge.get("cross_references", []):
+            if ref.startswith("dok:missing:"):
+                raw_ref = nodes[ref]["reference"]
+                unresolved_refs.append({
+                    "from_document": edge["document"],
+                    "raw_reference": raw_ref,
+                    "phantom_node": ref,
+                })
+    if unresolved_refs:
+        report_path = BASE_DIR / "unresolved_references.json"
+        with open(report_path, "w", encoding="utf-8") as f:
+            json.dump(unresolved_refs, f, ensure_ascii=False, indent=2)
+        print(f"  Wrote {len(unresolved_refs)} unresolved references to {report_path.name}")
 
     # --- Inverted paragraph index ---
     paragraph_index = build_paragraph_index(hyperedges)
