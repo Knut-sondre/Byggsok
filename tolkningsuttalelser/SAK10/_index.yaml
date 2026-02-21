@@ -1,0 +1,214 @@
+# Tematisk indeks over tolkningsuttalelser til byggesaksforskriften (SAK10)
+#
+# Strukturen følger samme mønster som pbl/_index.yaml:
+#   themes:  Temakategorier med beskrivelse og relevante paragrafer
+#   files:   Metadata per tolkningsuttalelse (tittel, tema, referanse, kilde)
+
+themes:
+  unntak-soknadsplikt:
+    title: Unntak fra søknadsplikt
+    description: Tiltak unntatt søknadsplikt, vilkår, begrensninger, registreringsplikt
+    paragraphs:
+      - SAK10 § 3-1
+      - SAK10 § 3-2
+      - SAK10 § 4-1
+      - SAK10 § 4-2
+      - SAK10 § 4-3
+  bruksendring:
+    title: Bruksendring og boenhetsdefinisjoner
+    description: Søknadspliktig bruksendring, hybel vs. boenhet, korttidsutleie
+    paragraphs:
+      - SAK10 § 2-1
+      - SAK10 § 2-2
+  ansvarsrett:
+    title: Ansvarsrett og kvalifikasjonskrav
+    description: Ansvarsrett, selvbyggeransvar, samordningsansvar, kvalifikasjonskrav, fratakelse
+    paragraphs:
+      - SAK10 § 6-8
+      - SAK10 § 11-2
+      - SAK10 § 12-2
+      - SAK10 § 13-5
+  midlertidige-tiltak:
+    title: Midlertidige og transportable tiltak
+    description: Midlertidige konstruksjoner, campingvogner, fortelt, varighet
+    paragraphs:
+      - SAK10 § 4-2
+  saksbehandling:
+    title: Saksbehandling
+    description: Måltoleranse, saksbehandling av tiltak uten søknad
+    paragraphs:
+      - SAK10 § 6-3
+  ulovlighetsoppfoelging:
+    title: Ulovlighetsoppfølging
+    description: Overtredelsesgebyr, utmåling, alvorlighetsgrad
+    paragraphs:
+      - SAK10 § 16-1
+      - SAK10 § 16-2
+  fradeling:
+    title: Fradeling
+    description: Fradeling til offentlige veganlegg
+    paragraphs:
+      - SAK10 § 4-3
+
+files:
+  id2548448:
+    title: "§ 12-2 - Ansvarlig søkers samordningsansvar"
+    theme: ansvarsrett
+    reference: "16/1609-2"
+    source: https://www.regjeringen.no/no/dokumenter/-12-2-departementets-tolkingsuttalelse---byggesaksforsriften-sak-10--12-2---ansvarlig-sokers-samordningsansvar/id2548448/
+
+  id2609374:
+    title: "§ 2-2 - Ny bolig med hybelleilighet, én eller to boenheter"
+    theme: bruksendring
+    reference: ""
+    source: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-besvarer-henvendelse-om-oppforing-av-ny-bolig-med-hubelleilighet-skal-anses-som-en-eller-to-boenheter/id2609374/
+
+  id2609601:
+    title: "§ 4-1 - Om vindfang er rom til varig opphold eller beboelse"
+    theme: unntak-soknadsplikt
+    reference: "18/1128-2"
+    source: https://www.regjeringen.no/no/dokumenter/-4-1---departementets-tolking-av-saksbehandlingsforskriften-sak-10--4-1-forste-ledd-bokstav-b-om-hvorvidt-et-vindfang-er-rom-til-varig-opphold-eller-beboelse/id2609601/
+
+  id2609622:
+    title: "§ 11-2 - Utdanningsnivåer og begrepet tilsvarende"
+    theme: ansvarsrett
+    reference: "17/5546-2"
+    source: https://www.regjeringen.no/no/dokumenter/-11-2-departementets-forstaelse-av-byggesaksforskriften-sak-10--11-2-om-utdanningsnivaer-og-begrepet-tilsvarende/id2609622/
+
+  id2626520:
+    title: "§ 6-3 - Toleranse ved måling av byggverks høyde"
+    theme: saksbehandling
+    reference: "18/5350-2"
+    source: https://www.regjeringen.no/no/dokumenter/-6-3---departementets-tolkingsuttalelse-om-angitt-kravsniva-med-konkrete-tallverdier-i-lov-og-forskrift---toleranse-ved-maling-av-byggverks-hoyde/id2626520/
+
+  id2668777:
+    title: "§ 13-5 - Varsel om fratakelse av ansvarsrett innen brannkonsept"
+    theme: ansvarsrett
+    reference: "18/2402-2"
+    source: https://www.regjeringen.no/no/dokumenter/-13-5-departementet-besvarer-henvendelse-vedrorende-varsel-om-a-bli-fratatt-ansvarsrett-innen-prosjektering-av-brannkonsept-og-forholdet-til-sak10--13-5-bokstav-d-brannkonsept/id2668777/
+
+  id2668778:
+    title: Anmodning om å gripe inn i sak om fratakelse av ansvarsretter
+    theme: ansvarsrett
+    reference: "17/5742-2"
+    source: https://www.regjeringen.no/no/dokumenter/departementet-besvarer-henvendelse-om-anmodning-om-a-gripe-inn-i-sak-hvor-varsel-om-a-frata-ansvarsretter-er-mottatt/id2668778/
+
+  id2917905:
+    title: "§ 3-2 og § 4-1 - Søknadsplikt for driftsbygninger i landbruket"
+    theme: unntak-soknadsplikt
+    reference: "22/1405-4"
+    source: https://www.regjeringen.no/no/dokumenter/4-1-forste-ledd-bokstav-a-og-c-sak-10-departementet-svarer-pa-sporsmal-om-soknadsplikt-for-driftsbygninger-i-landbruket/id2917905/
+
+  id2922478:
+    title: "§ 4-3 - Støytiltak ved vegprosjekt unntatt søknadsplikt"
+    theme: unntak-soknadsplikt
+    reference: ""
+    source: https://www.regjeringen.no/no/dokumenter/-4-3-departementet-svarer-pa-om-lokale-stoytiltak-som-utfores-i-forbindelse-med-vegprosjekt-er-unntatt-soknadsplikt-etter-byggesaksforskriften-4-3/id2922478/
+
+  id2959512:
+    title: "§ 4-1 - Søknadsplikt ved installering av solenergianlegg"
+    theme: unntak-soknadsplikt
+    reference: "22/6902-2"
+    source: https://www.regjeringen.no/no/dokumenter/-4-1-deres-ref-var-ref-226902-2-dato-30.-november-2022-departementet-svarer-pa-sporsmal-om-installering-av-solenergianlegg/id2959512/
+
+  id2959787:
+    title: "§ 6-8 - Kjedet enebolig med sekundærleilighet og selvbyggeransvar"
+    theme: ansvarsrett
+    reference: "22/5890-2"
+    source: https://www.regjeringen.no/no/dokumenter/-6-8-departementet-svarer-pa-om-kjedet-enebolig-og-enebolig-med-seksjonert-sekundarleilighet-omfattes-av-selvbyggeransvaret-i-byggesaksforskriften-i-6-8/id2959787/
+
+  id2959847:
+    title: "§ 6-8 - Hva slags bygg som omfattes av selvbyggeransvaret"
+    theme: ansvarsrett
+    reference: "21/799-2"
+    source: https://www.regjeringen.no/no/dokumenter/-6-8-departementet-svarer-pa-henvendelse-om-hva-slags-bygg-som-omfattes-av-sevlbyggeransvaret/id2959847/
+
+  id2959989:
+    title: "§ 4-1 (4) - Frist for å melde inn tiltak unntatt søknadsplikt"
+    theme: unntak-soknadsplikt
+    reference: "22/5018-2"
+    source: https://www.regjeringen.no/no/dokumenter/-4-1-4-departementet-besvarer-sporsmal-om-frist-for-a-melde-inn-tiltak-unntatt-soknadsplikt-etter-byggesaksforskriften-sak10-4-1-4/id2959989/
+
+  id2960496:
+    title: "§ 2-2 - Om byggesaksforskriften § 2-2"
+    theme: bruksendring
+    reference: "22/3045-2"
+    source: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-svarer-pa-henvendelse-om-byggesaksforskriften-2-2/id2960496/
+
+  id2960743:
+    title: "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass"
+    theme: midlertidige-tiltak
+    reference: "22/741-2"
+    source: https://www.regjeringen.no/no/dokumenter/-4-2-departementet-svarer-pa-sporsmal-om-byggesaksforskriften-4-2-forste-ledd-bokstav-a/id2960743/
+
+  id2971041:
+    title: "§ 4-3 - Søknadsplikt ved fradeling til offentlige veganlegg"
+    theme: fradeling
+    reference: "23/642-3"
+    source: https://www.regjeringen.no/no/dokumenter/-4-3-plan-og-bygningsloven-20-6-og-sak-4-3-svar-pa-sporsmal-om-soknadsplikt-ved-fradeling-til-offentlige-veganlegg/id2971041/
+
+  id2978090:
+    title: "§ 32-8 / § 16-1 - Utmåling av overtredelsesgebyr og alvorlige overtredelser"
+    theme: ulovlighetsoppfoelging
+    reference: "23/2153-2"
+    source: https://www.regjeringen.no/no/dokumenter/-32-8-svar-pa-sporsmal-om-utmaling-av-overtredelsesgebyr-og-vilkaret-sarlig-alvorlige-overtredelser-i-byggesaksforskriften-16-1-andre-ledd/id2978090/
+
+  id2989935:
+    title: "§ 4-1 - Spørsmål om levegg"
+    theme: unntak-soknadsplikt
+    reference: "23/3026-2"
+    source: https://www.regjeringen.no/no/dokumenter/-4-1-departementet-svarer-pa-sporsmal-om-levegg/id2989935/
+
+  id2990009:
+    title: "§ 2-1 - Søknadsplikt ved etablering av institusjonshjem i private boliger"
+    theme: bruksendring
+    reference: "22/7082-2"
+    source: https://www.regjeringen.no/no/dokumenter/-2-1-departementets-svar-pa-sporsmal-om-soknadsplikt-ved-etablering-av-institusjonshjem-i-private-boliger/id2990009/
+
+  id3004551:
+    title: "§ 2-2 - Om byggesaksforskriften § 2-2 (bruksendring)"
+    theme: bruksendring
+    reference: "23/2587-2"
+    source: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-svarer-pa-sporsmal-om-byggesaksforskriften-2-2/id3004551/
+
+  id3005348:
+    title: "§ 2-2 - Grensen mellom hybel og boenhet i nytt boligbygg"
+    theme: bruksendring
+    reference: "20/4414-3"
+    source: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-svarer-pa-sporsmal-om-grensen-mellom-hybel-og-boenhet-i-nytt-boligbygg/id3005348/
+
+  id3017031:
+    title: "§ 2-1 - Spørsmål om korttidsutleie"
+    theme: bruksendring
+    reference: "23/4123-2"
+    source: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-svarer-pa-sporsmal-om-korttidsutleie/id3017031/
+
+  id3025750:
+    title: "§ 4-1 - Registrering av tiltak unntatt søknadsplikt"
+    theme: unntak-soknadsplikt
+    reference: "23/3107-3"
+    source: https://www.regjeringen.no/no/dokumenter/-4-1-departementet-svarer-pa-sporsmal-om-registrering-av-tiltak-som-er-unntatt-soknadsplikt/id3025750/
+
+  id3059359:
+    title: "§ 4-1 - Om antall tiltak og kombinasjon av tiltak"
+    theme: unntak-soknadsplikt
+    reference: "24/2213-5"
+    source: https://www.regjeringen.no/no/dokumenter/sak10-4-1-om-antall-tiltak-og-kombinasjon-av-tiltak/id3059359/
+
+  id3077776:
+    title: "§ 4-1 - Saksbehandling av tiltak som ikke krever søknad og tillatelse"
+    theme: saksbehandling
+    reference: ""
+    source: https://www.regjeringen.no/no/dokumenter/sak10-4-1-saksbehandling-av-tiltak-som-ikke-krever-soknad-og-tillatelse/id3077776/
+
+  id3077778:
+    title: "§ 3-1 - Adgangen til å slå sammen mikrohus, avstand og søknadsplikt for tilbygg"
+    theme: unntak-soknadsplikt
+    reference: ""
+    source: https://www.regjeringen.no/no/dokumenter/sak10-3-1-om-adgangen-til-a-sla-sammen-mikrohus-krav-til-avstand-og-om-soknadsplikt-for-tilbygg/id3077778/
+
+  id650376:
+    title: "§ 4-2 - Fortelt og andre faste installasjoner"
+    theme: midlertidige-tiltak
+    reference: "10/1897-3"
+    source: https://www.regjeringen.no/no/dokumenter/pbl85--85---fortelt-og-andre-faste-insta/id650376/

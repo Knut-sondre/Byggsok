@@ -1,0 +1,43 @@
+title: Byggteknisk forskrift
+short_name: TEK17
+full_name: Forskrift om tekniske krav til byggverk (Byggteknisk forskrift)
+regulation_date: "2017-06-19"
+regulation_number: 840
+source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840
+description: >
+  TEK17 stiller tekniske minimumskrav til byggverk. Forskriften regulerer
+  bl.a. sikkerhet ved brann, planløsning og tilgjengelighet, energikrav,
+  konstruksjonssikkerhet, og miljø og helse.
+
+chapters:
+  - number: "1"
+    title: Fellesbestemmelser
+    status: planlagt
+
+  - number: "5"
+    title: Grad av utnytting
+    status: planlagt
+
+  - number: "7"
+    title: Sikkerhet mot naturpåkjenninger
+    status: planlagt
+
+  - number: "8"
+    title: Uteareal og plassering av byggverk
+    status: planlagt
+
+  - number: "11"
+    title: Sikkerhet ved brann
+    status: planlagt
+
+  - number: "12"
+    title: Planløsning og bygningsdeler i byggverk
+    status: planlagt
+
+  - number: "13"
+    title: Miljø og helse
+    status: planlagt
+
+  - number: "14"
+    title: Energi
+    status: planlagt

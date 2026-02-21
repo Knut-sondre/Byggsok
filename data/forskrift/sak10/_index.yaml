@@ -1,0 +1,43 @@
+title: Byggesaksforskriften
+short_name: SAK10
+full_name: Forskrift om byggesak (byggesaksforskriften)
+regulation_date: "2010-03-26"
+regulation_number: 488
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488
+description: >
+  SAK10 utfyller plan- og bygningslovens regler om byggesaksbehandling.
+  Forskriften regulerer bl.a. hvilke tiltak som er unntatt søknadsplikt,
+  krav til ansvarlige foretak, og kvalifikasjonskrav.
+
+chapters:
+  - number: "1"
+    title: Generelle bestemmelser
+    status: planlagt
+
+  - number: "2"
+    title: Tiltak som ikke krever søknad og tillatelse
+    status: planlagt
+
+  - number: "3"
+    title: Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver
+    status: planlagt
+
+  - number: "4"
+    title: Tiltak som krever søknad og tillatelse og som skal forestås av ansvarlige foretak
+    status: planlagt
+
+  - number: "5"
+    title: Søknad og dokumentasjon
+    status: planlagt
+
+  - number: "11"
+    title: Krav til utdanning og praksis
+    status: planlagt
+
+  - number: "12"
+    title: Ansvarsrett
+    status: planlagt
+
+  - number: "13"
+    title: Sentral godkjenning
+    status: planlagt
