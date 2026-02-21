@@ -174,13 +174,11 @@ def cmd_related(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         return
 
     print(f"\n  Relaterte dokumenter ({len(results)}):")
-    for doc in results[:20]:
-        shared = doc.get("shared_sections", 0)
+    for doc in results:
+        score = doc.get("relevance_score", 0)
         year = doc.get("year", "?")
         label = _trunc(doc.get("label", doc["id"]), 60)
-        print(f"    [{year}] ({shared} felles §) {label}")
-    if len(results) > 20:
-        print(f"    ... og {len(results) - 20} til")
+        print(f"    [{year}] (score: {score:.3f}) {label}")
     print()
 
 
