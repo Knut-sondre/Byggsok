@@ -548,5 +548,70 @@
     "from_document": "dok:id650376",
     "raw_reference": "62/1993",
     "phantom_node": "dok:missing:62-1993"
+  },
+  {
+    "from_document": "dok:somb_2024_5496",
+    "raw_reference": "19/184",
+    "phantom_node": "dok:missing:19-184"
+  },
+  {
+    "from_document": "dok:somb_2024_221",
+    "raw_reference": "23/3405",
+    "phantom_node": "dok:missing:23-3405"
+  },
+  {
+    "from_document": "dok:somb_2022_3926",
+    "raw_reference": "19/2022",
+    "phantom_node": "dok:missing:19-2022"
+  },
+  {
+    "from_document": "dok:somb_2017_2921",
+    "raw_reference": "17/7250",
+    "phantom_node": "dok:missing:17-7250"
+  },
+  {
+    "from_document": "dok:somb_2015_1530",
+    "raw_reference": "14/7205",
+    "phantom_node": "dok:missing:14-7205"
+  },
+  {
+    "from_document": "dok:somb_2014_334",
+    "raw_reference": "12/496",
+    "phantom_node": "dok:missing:12-496"
+  },
+  {
+    "from_document": "dok:somb_2012_956",
+    "raw_reference": "92/4143",
+    "phantom_node": "dok:missing:92-4143"
+  },
+  {
+    "from_document": "dok:somb_2012_215",
+    "raw_reference": "11/1686",
+    "phantom_node": "dok:missing:11-1686"
+  },
+  {
+    "from_document": "dok:somb_2010_1516",
+    "raw_reference": "00/00937-11",
+    "phantom_node": "dok:missing:00-00937-11"
+  },
+  {
+    "from_document": "dok:somb_2010_1516",
+    "raw_reference": "02/04471-7",
+    "phantom_node": "dok:missing:02-04471-7"
+  },
+  {
+    "from_document": "dok:somb_2010_1516",
+    "raw_reference": "73/2009",
+    "phantom_node": "dok:missing:73-2009"
+  },
+  {
+    "from_document": "dok:somb_2007_312",
+    "raw_reference": "04/1419-2",
+    "phantom_node": "dok:missing:04-1419-2"
+  },
+  {
+    "from_document": "dok:somb_2007_737",
+    "raw_reference": "00/5022",
+    "phantom_node": "dok:missing:00-5022"
   }
 ]
