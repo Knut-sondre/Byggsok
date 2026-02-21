@@ -83,6 +83,15 @@ KNOWN_CONCEPTS = {
     "tekniske-krav": r"\btekniske\s+krav\b",
     "samordningsplikt": r"\bsamordningsplikt(?:en)?\b",
     "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
+    "korttidsutleie": r"\bkorttidsutleie\b|kort(?:tids|varig)\s+utleie",
+    "plattformutleie": r"\bplattformutleie\b|(?:Airbnb|FINN|booking\.com)\b",
+    "hyblifisering": r"\bhyblifisering(?:en)?\b",
+    "eierseksjon": r"\beierseksjon(?:en|er|sloven)?\b",
+    "hensynssone": r"\bhensynssone(?:n|r)?\b",
+    "arealformaal": r"\barealformål(?:et|ene)?\b",
+    "kulturminne": r"\bkulturminne(?:t|r|n|vern)?\b",
+    "saksbehandlingstid": r"\bsaksbehandlingstid(?:en)?\b",
+    "klage": r"\bklage(?:n|r|frist|behandling|sak)?\b",
 }
 
 
@@ -557,6 +566,107 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+# === Theme inference for Sivilombudet ===
+
+# Mapping from concepts to themes for fallback inference.
+# Only strong signals: the concept is a near-synonym for the theme.
+_CONCEPT_THEME_FALLBACK = {
+    "begrep:dispensasjon": "dispensasjon",
+    "begrep:strandsone": "strandsone",
+    "begrep:naturfare": "naturfare",
+    "begrep:ferdigattest": "ferdigattest",
+    "begrep:nabovarsling": "nabovarsling",
+    "begrep:gebyr": "gebyr",
+    "begrep:fradeling": "fradeling",
+    "begrep:ansvarsrett": "ansvarsrett",
+    "begrep:tilsyn": "tilsyn",
+    "begrep:estetikk": "estetikk",
+    "begrep:tvangsmulkt": "ulovlighetsoppfoelging",
+    "begrep:overtredelsesgebyr": "ulovlighetsoppfoelging",
+    "begrep:bruksendring": "bruksendring",
+    "begrep:bortfall-tillatelse": "bortfall-av-tillatelse",
+    "begrep:eksisterende-byggverk": "eksisterende-byggverk",
+    "begrep:saksbehandlingstid": "saksbehandling",
+    "begrep:korttidsutleie": "bruksendring",
+    "begrep:plattformutleie": "bruksendring",
+    "begrep:hyblifisering": "bruksendring",
+    # Note: plankrav and rekkefolgekrav are NOT in fallback because
+    # "reguleringsplan" and "rekkefølgekrav" appear too broadly in text.
+    # Theme is assigned only when kap. 11/12/17 sections are referenced.
+}
+
+
+def _build_theme_section_map(themes_defs: list[dict]) -> tuple[dict, dict]:
+    """Build mappings from section node IDs to theme IDs.
+
+    Parses the 'paragraphs' field in each theme definition and returns:
+    - exact_map:   section node ID → list of theme IDs
+    - chapter_map: (law, chapter_number_str) → list of theme IDs
+    """
+    exact_map: dict[str, list[str]] = {}
+    chapter_map: dict[tuple[str, str], list[str]] = {}
+
+    for themes_def in themes_defs:
+        for theme_id, theme_info in themes_def.items():
+            for para_ref in theme_info.get("paragraphs", []):
+                # TEK17 chapter: "TEK17 kap. 5"
+                m = re.match(r"TEK17\s+kap\.\s*(\d+)", para_ref)
+                if m:
+                    chapter_map.setdefault(("tek17", m.group(1)), []).append(theme_id)
+                    continue
+
+                # Chapter-level: "kap. 32"
+                m = re.match(r"kap\.\s*(\d+)", para_ref)
+                if m:
+                    chapter_map.setdefault(("pbl", m.group(1)), []).append(theme_id)
+                    continue
+
+                # SAK10 section: "SAK10 § 4-1"
+                m = re.match(r"SAK10\s*§\s*(\d+-\d+)", para_ref)
+                if m:
+                    node_id = f"lov:sak10§{m.group(1)}"
+                    exact_map.setdefault(node_id, []).append(theme_id)
+                    continue
+
+                # PBL section: "§ 20-1" (possibly with ledd/bokstav suffix)
+                m = re.match(r"§\s*(\d+-\d+)", para_ref)
+                if m:
+                    node_id = f"lov:pbl§{m.group(1)}"
+                    exact_map.setdefault(node_id, []).append(theme_id)
+                    continue
+
+    return exact_map, chapter_map
+
+
+def _infer_themes(section_ids: list[str], concepts: list[str],
+                  exact_map: dict, chapter_map: dict) -> list[str]:
+    """Infer themes for a document based on its sections and concepts.
+
+    Returns a sorted list of theme IDs (without 'tema:' prefix).
+    """
+    themes: set[str] = set()
+
+    for section_id in section_ids:
+        # Direct section match
+        if section_id in exact_map:
+            themes.update(exact_map[section_id])
+
+        # Chapter-level match: "lov:pbl§32-1" → law="pbl", chapter="32"
+        m = re.match(r"lov:(\w+)§(\d+)-", section_id)
+        if m:
+            key = (m.group(1), m.group(2))
+            if key in chapter_map:
+                themes.update(chapter_map[key])
+
+    # Concept-based fallback: only add if we have strong concept→theme signals
+    for concept in concepts:
+        fallback_theme = _CONCEPT_THEME_FALLBACK.get(concept)
+        if fallback_theme:
+            themes.add(fallback_theme)
+
+    return sorted(themes)
+
+
 def _sanitize_saksnummer(saksnummer: str) -> str:
     """Convert saksnummer like '2025/171' to a safe ID fragment 'somb-2025-171'."""
     return "somb-" + saksnummer.replace("/", "-")
@@ -581,12 +691,28 @@ def _year_from_saksnummer(saksnummer: str) -> str | None:
     return None
 
 
-def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
+def _load_all_theme_defs() -> list[dict]:
+    """Load theme definitions from all _index.yaml files."""
+    defs = []
+    for source in LAW_SOURCES:
+        index_file = source["dir"] / "_index.yaml"
+        if index_file.exists():
+            with open(index_file, "r", encoding="utf-8") as f:
+                index = yaml.safe_load(f)
+            themes = index.get("themes", {})
+            if themes:
+                defs.append(themes)
+    return defs
+
+
+def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict,
+                         theme_exact_map: dict, theme_chapter_map: dict):
     """Process Sivilombudet pbl-uttalelser and add to shared nodes/edges.
 
     Reads the fulltekst JSON which contains 261 uttalelser with full text.
     Extracts legal references, concepts, and cross-references using the same
-    regex patterns as tolkningsuttalelser.
+    regex patterns as tolkningsuttalelser.  Infers themes from matched
+    sections and concepts.
     """
     fulltekst_path = SIVILOMBUDET_DIR / "pbl-uttalelser-fulltekst.json"
     if not fulltekst_path.exists():
@@ -599,6 +725,7 @@ def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
 
     uttalelser = data.get("uttalelser", [])
     doc_count = 0
+    themed_count = 0
 
     for entry in uttalelser:
         saksnummer = entry.get("saksnummer", "")
@@ -626,26 +753,6 @@ def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
         tek_refs = extract_tek(text) if text else []
         concepts = extract_concepts(text) if text else []
         cross_refs = extract_cross_refs(text, saksnummer) if text else []
-
-        # Create document node
-        nodes[doc_id] = {
-            "id": doc_id,
-            "type": "document",
-            "law_source": "sivilombudet",
-            "label": title,
-            "reference": saksnummer,
-            "source": url,
-            "theme": "",
-            "year": year,
-            "date": doc_date,
-        }
-
-        # Register in all_files_def for cross-reference resolution
-        all_files_def[file_id] = {
-            "reference": saksnummer,
-            "title": title,
-            "source": url,
-        }
 
         # Create law section nodes
         section_ids = []
@@ -684,6 +791,36 @@ def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
                 }
             section_ids.append(tek_id)
 
+        # Infer themes from sections and concepts
+        inferred_themes = _infer_themes(
+            section_ids, concepts, theme_exact_map, theme_chapter_map
+        )
+        primary_theme = inferred_themes[0] if inferred_themes else ""
+        theme_node_ids = [f"tema:{t}" for t in inferred_themes]
+
+        if inferred_themes:
+            themed_count += 1
+
+        # Create document node
+        nodes[doc_id] = {
+            "id": doc_id,
+            "type": "document",
+            "law_source": "sivilombudet",
+            "label": title,
+            "reference": saksnummer,
+            "source": url,
+            "theme": primary_theme,
+            "year": year,
+            "date": doc_date,
+        }
+
+        # Register in all_files_def for cross-reference resolution
+        all_files_def[file_id] = {
+            "reference": saksnummer,
+            "title": title,
+            "source": url,
+        }
+
         # Create concept nodes
         for c in concepts:
             if c not in nodes:
@@ -699,7 +836,7 @@ def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
             "id": f"he:{file_id}",
             "document": doc_id,
             "sections": sorted(set(section_ids)),
-            "themes": [],
+            "themes": theme_node_ids,
             "concepts": sorted(set(concepts)),
         }
 
@@ -709,7 +846,8 @@ def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    print(f"  sivilombudet: {doc_count} documents processed")
+    print(f"  sivilombudet: {doc_count} documents processed"
+          f" ({themed_count} with themes, {doc_count - themed_count} without)")
 
 
 def build_hypergraph():
@@ -721,8 +859,13 @@ def build_hypergraph():
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
 
+    # --- Build theme→section map for Sivilombudet inference ---
+    all_theme_defs = _load_all_theme_defs()
+    theme_exact_map, theme_chapter_map = _build_theme_section_map(all_theme_defs)
+
     # --- Sivilombudet integration ---
-    process_sivilombudet(nodes, hyperedges, all_files_def)
+    process_sivilombudet(nodes, hyperedges, all_files_def,
+                         theme_exact_map, theme_chapter_map)
 
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
