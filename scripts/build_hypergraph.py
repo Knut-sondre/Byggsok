@@ -401,12 +401,20 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                     "paragraphs": tinfo.get("paragraphs", []),
                 }
 
-        # Build hyperedge for this document
+        # Build hyperedge for this document — with typed relations
         theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
+        sections_typed = []
+        for sec_id in sorted(set(section_ids)):
+            if sec_id.startswith("lov:sak10") or sec_id.startswith("lov:tek17"):
+                relation = "utfyller"
+            else:
+                relation = "tolker"
+            sections_typed.append({"id": sec_id, "relation": relation})
+
         hyperedge = {
             "id": f"he:{file_id_str}",
             "document": doc_id,
-            "sections": sorted(set(section_ids)),
+            "sections": sections_typed,
             "themes": theme_node_ids,
             "concepts": sorted(set(concepts)),
         }
@@ -484,7 +492,8 @@ def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
     index: dict[str, list[str]] = {}
     for edge in hyperedges:
         doc_id = edge["document"]
-        for section_id in edge.get("sections", []):
+        for sec in edge.get("sections", []):
+            section_id = sec["id"] if isinstance(sec, dict) else sec
             index.setdefault(section_id, []).append(doc_id)
 
     # Sort each list for deterministic output
