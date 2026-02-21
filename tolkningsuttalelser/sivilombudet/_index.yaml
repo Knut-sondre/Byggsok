@@ -1,0 +1,1621 @@
+# Sivilombudets uttalelser om plan- og bygningsloven
+#
+# 261 uttalelser konvertert fra sivilombudet/pbl-uttalelser-*.json
+# Temaer tildelt automatisk basert på pbl-referanser.
+
+themes:
+  dispensasjon:
+    title: Dispensasjon
+    description: Dispensasjon fra plan, lov og forskrift
+    paragraphs:
+    - § 19-2
+    - § 19-4
+  soknadsplikt:
+    title: Søknadsplikt
+    description: Hva er søknadspliktig? Spesifikke tiltak og tiltaksbegrep
+    paragraphs:
+    - § 20-1
+    - § 20-2
+    - § 20-3
+  unntak-soknadsplikt:
+    title: Unntak fra søknadsplikt
+    description: Tiltak unntatt fra søknadsplikt
+    paragraphs:
+    - § 20-5
+  saksbehandling:
+    title: Saksbehandling
+    description: Saksbehandlingsregler, tidsfrister, samordning, forvaltningsrett
+    paragraphs:
+    - § 21-4
+    - § 21-7
+  ulovlighetsoppfoelging:
+    title: Ulovlighetsoppfølging
+    description: Ulovlige tiltak, pålegg, tvangsmulkt, overtredelsesgebyr
+    paragraphs:
+    - kap. 32
+  avstand-hovedregel:
+    title: Avstandskrav – hovedregel
+    description: 4-metersregelen, høydeberegning, måling av avstand
+    paragraphs:
+    - § 29-4
+  strandsone:
+    title: Strandsone
+    description: Byggeforbud i 100-metersbeltet
+    paragraphs:
+    - § 1-8
+  bortfall-av-tillatelse:
+    title: Bortfall av tillatelse
+    description: Tidsfrister, bortfall, gjenopptakelse
+    paragraphs:
+    - § 21-9
+  naturfare:
+    title: Naturfare
+    description: Sikkerhet mot naturpåkjenninger, flom, skred
+    paragraphs:
+    - § 28-1
+  tilsyn:
+    title: Tilsyn
+    description: Kommunalt tilsyn med byggesaker
+    paragraphs:
+    - § 25-1
+    - § 25-2
+  fradeling:
+    title: Fradeling
+    description: Fradeling av eiendom
+    paragraphs:
+    - § 26-1
+  estetikk:
+    title: Estetikk
+    description: Visuelle kvaliteter, estetiske krav
+    paragraphs:
+    - § 29-1
+    - § 29-2
+  infrastruktur-tilknytning:
+    title: Infrastruktur og tilknytning
+    description: Vei, vann, avløp, tilknytningsplikt
+    paragraphs:
+    - § 27-1
+    - § 27-2
+  midlertidige-tiltak:
+    title: Midlertidige tiltak
+    description: Midlertidige og flyttbare konstruksjoner
+    paragraphs:
+    - § 30-5
+  gebyr:
+    title: Gebyr
+    description: Kommunale saksbehandlingsgebyr
+    paragraphs:
+    - § 33-1
+files:
+  somb_2025_171:
+    title: Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker
+    reference: 2025/171
+    source: https://www.sivilombudet.no/uttalelser/asker-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker-og-ulovlighetssaker/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2024_5496:
+    title: Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen
+    reference: 2024/5496
+    source: https://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-omriss-av-bygninger-og-byggegrenser-i-strandsonen/
+    themes:
+    - saksbehandling
+    - strandsone
+  somb_2024_5423:
+    title: 'Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en
+      konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommune 27. februar 2025. Sivilombudet
+      konkluderer blant annet med at saksbehandlingstiden for ulovlighetsvarsler ikke er i tråd med forvaltningslovens krav.
+      Kommunen må derfor vurdere hvilke tiltak som kan få ned restansene til et forsvarlig nivå, og Sivilombudet har bedt
+      kommunen om å sende en redegjørelse.'
+    reference: 2024/5423
+    source: https://www.sivilombudet.no/uttalelser/avsluttende-brev-grimstad-kommune-saksbehandlingstiden-i-byggesaksavdelingen-og-kommunens-oppfolging-av-en-konkret-ulovlighetssak/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2024_1708:
+    title: Mangelfullt kunnskapsgrunnlag og vurdering etter naturmangfoldloven – reguleringsplan for hytteutbygging i Sørskogen
+    reference: 2024/1708
+    source: https://www.sivilombudet.no/uttalelser/mangelfullt-kunnskapsgrunnlag-og-vurdering-etter-naturmangfoldloven-reguleringsplan-for-hytteutbygging-i-sorskogen/
+    theme: saksbehandling
+  somb_2024_1117:
+    title: Mangelfull vurdering etter naturmangfoldloven – reguleringsplan for hytteutbygging på Kjelhovda
+    reference: 2024/1117
+    source: https://www.sivilombudet.no/uttalelser/mangelfull-vurdering-etter-naturmangfoldloven-reguleringsplan-for-hytteutbygging-pa-kjelhovda/
+    theme: saksbehandling
+  somb_2023_5332:
+    title: Undersøkelse av eget tiltak – Trondheim kommunes praksis knyttet til dispensasjon fra eldre reguleringsplaner
+    reference: 2023/5332
+    source: https://www.sivilombudet.no/uttalelser/undersokelse-av-eget-tiltak-trondheim-kommunes-praksis-knyttet-til-dispensasjon-fra-eldre-reguleringsplaner/
+    themes:
+    - dispensasjon
+    - estetikk
+    - saksbehandling
+  somb_2024_682:
+    title: Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven – forholdet mellom tilsyn
+      og ulovlighetsoppfølging
+    reference: 2024/682
+    source: https://www.sivilombudet.no/uttalelser/kommunens-behandling-og-avslutning-av-en-sak-om-mulige-brudd-pa-plan-og-bygningsloven-forholdet-mellom-tilsyn-og-ulovlighetsoppfolging/
+    themes:
+    - soknadsplikt
+    - tilsyn
+  somb_2024_197:
+    title: Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven
+    reference: 2024/197
+    source: https://www.sivilombudet.no/uttalelser/kommunens-behandling-og-avslutning-av-en-sak-om-mulige-brudd-pa-plan-og-bygningsloven/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2024_284:
+    title: Rettsvirkningene av inntegnede tomtegrenser og bygningssymboler i eldre reguleringsplan
+    reference: 2024/284
+    source: https://www.sivilombudet.no/uttalelser/rettsvirkningene-av-inntegnede-tomtegrenser-og-bygningssymboler-i-eldre-reguleringsplan/
+    theme: saksbehandling
+  somb_2023_5626:
+    title: Vedtakelse av byggegrense mot sjø – reguleringsplan for Reinefjorden Sjøhus
+    reference: 2023/5626
+    source: https://www.sivilombudet.no/uttalelser/vedtakelse-av-byggegrense-mot-sjo-reguleringsplan-for-reinefjorden-sjohus/
+    theme: strandsone
+  somb_2024_221:
+    title: Vekten av individuelle hensyn i en dispensasjonsvurdering
+    reference: 2024/221
+    source: https://www.sivilombudet.no/uttalelser/vekten-av-individuelle-hensyn-i-en-dispensasjonsvurdering/
+    theme: saksbehandling
+  somb_2023_4816:
+    title: Hjemmel for å beregne vann- og avløpsgebyr for anneks på boligeiendom
+    reference: 2023/4816
+    source: https://www.sivilombudet.no/uttalelser/hjemmel-for-a-beregne-vann-og-avlopsgebyr-for-anneks-pa-boligeiendom/
+    theme: infrastruktur-tilknytning
+  somb_2024_246:
+    title: Statsforvalteren i Vestlands praksisomlegging knyttet til høring av dispensasjonssaker etter plan- og bygningsloven
+      § 19-1
+    reference: 2024/246
+    source: https://www.sivilombudet.no/uttalelser/statsforvalteren-i-vestlands-praksisomlegging-knyttet-til-horing-av-dispensasjonssaker-etter-plan-og-bygningsloven-%c2%a7-19-1/
+    theme: dispensasjon
+  somb_2022_6138:
+    title: Overtredelsesgebyr for riving av bygg uten tillatelse
+    reference: 2022/6138
+    source: https://www.sivilombudet.no/uttalelser/overtredelsesgebyr-for-riving-av-bygg-uten-tillatelse/
+    themes:
+    - soknadsplikt
+    - ulovlighetsoppfoelging
+  somb_2023_2570:
+    title: Beregning av tvangsmulkt ved innkreving etter ulovlighetsoppfølging – virkningen av utsatt iverksetting for pålegg
+      om retting av tiltaket
+    reference: 2023/2570
+    source: https://www.sivilombudet.no/uttalelser/beregning-av-tvangsmulkt-ved-innkreving-etter-ulovlighetsoppfolging-virkningen-av-utsatt-iverksetting-for-palegg-om-retting-av-tiltaket/
+    theme: ulovlighetsoppfoelging
+  somb_2022_5348:
+    title: Tolkning av reguleringsplan – oppføring av eneboliger
+    reference: 2022/5348
+    source: https://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-oppforing-av-eneboliger/
+    theme: saksbehandling
+  somb_2022_5706:
+    title: Søknad om endring av rammetillatelse til oppføring av enebolig
+    reference: 2022/5706
+    source: https://www.sivilombudet.no/uttalelser/soknad-om-endring-av-rammetillatelse-til-oppforing-av-enebolig/
+    themes:
+    - avstand-hovedregel
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2022_4668:
+    title: Utestengelse fra ishall
+    reference: 2022/4668
+    source: https://www.sivilombudet.no/uttalelser/utestengelse-fra-ishall/
+    theme: saksbehandling
+  somb_2022_5453:
+    title: Detaljregulering for Nye Veavågen skole – klageinstansens prøvingsplikt og betydningen av nye opplysninger som
+      tilkommer etter kommunens vedtak
+    reference: 2022/5453
+    source: https://www.sivilombudet.no/uttalelser/detaljregulering-for-nye-veavagen-skole-klageinstansens-provingsplikt-og-betydningen-av-nye-opplysninger-som-tilkommer-etter-kommunens-vedtak/
+    theme: saksbehandling
+  somb_2022_3102:
+    title: Mangelfull vurdering etter naturmangfoldloven – reguleringsplan for ny fylkesveg Kommunestyret i tidligere Fjell
+      kommune, nå Øygarden kommune, vedtok en detaljreguleringsplan som legger til rette for etablering av en 9,7 km fylkesveg
+      med fire felt. Betydelige deler av vegstrekningen vil gå i urørt natur, og naturmangfoldet vil bli berørt. Statsforvalteren
+      i Vestland stadfestet kommunens vedtak i klageomgangen. Ombudet er kommet til at Statsforvalterens vedtak ikke oppfyller
+      kravet til begrunnelse i naturmangfoldloven § 7, jf. §§ 8-12, og det er tvil om vedtaket er gyldig. Ombudet ber Statsforvalteren
+      om å vurdere saken på nytt.
+    reference: 2022/3102
+    source: https://www.sivilombudet.no/uttalelser/mangelfull-vurdering-etter-naturmangfoldloven-reguleringsplan-for-ny-fylkesveg/
+    theme: saksbehandling
+  somb_2023_617:
+    title: Saksbehandlingstiden i Tromsø kommunes byggesaksenhet
+    reference: 2023/617
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-i-tromso-kommunes-byggesaksenhet/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2022_4542:
+    title: Forsinkelsesrente ved krav om tilbakebetaling av ulovlig innkrevd gebyr
+    reference: 2022/4542
+    source: https://www.sivilombudet.no/uttalelser/forsinkelsesrente-ved-krav-om-tilbakebetaling-av-ulovlig-innkrevd-gebyr/
+    theme: gebyr
+  somb_2022_4625:
+    title: Frøya kommunes saksbehandlingstid og rutiner i byggesaker
+    reference: 2022/4625
+    source: https://www.sivilombudet.no/uttalelser/froya-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2022_1343:
+    title: Konsekvensutredning av alternative lokaliteter ved planlegging av Toft næringsområde
+    reference: 2022/1343
+    source: https://www.sivilombudet.no/uttalelser/konsekvensutredning-av-alternative-lokaliteter-ved-planlegging-av-toft-naeringsomrade/
+    theme: saksbehandling
+  somb_2022_3926:
+    title: Avslag på søknad om konsesjon til sameie i landbrukseiendom
+    reference: 2022/3926
+    source: https://www.sivilombudet.no/uttalelser/avslag-pa-soknad-om-konsesjon-til-sameie-i-landbrukseiendom/
+    theme: saksbehandling
+  somb_2022_1042:
+    title: Betydningen av en dispensasjons konsekvenser for behandlingen av senere dispensasjonssøknader
+    reference: 2022/1042
+    source: https://www.sivilombudet.no/uttalelser/betydningen-av-en-dispensasjons-konsekvenser-for-behandlingen-av-senere-dispensasjonssoknader/
+    theme: dispensasjon
+  somb_2022_1303:
+    title: Krav til medvirkning ved endringer i forslag til reguleringsplan etter gjennomført høring og offentlig ettersyn
+    reference: 2022/1303
+    source: https://www.sivilombudet.no/uttalelser/krav-til-medvirkning-ved-endringer-i-forslag-til-reguleringsplan-etter-gjennomfort-horing-og-offentlig-ettersyn/
+    theme: saksbehandling
+  somb_2022_1374:
+    title: Vurdering av miljøvirkninger ved avgjørelse av innsigelse til akvakulturområder i kommuneplan – Brønnøy kommune
+    reference: 2022/1374
+    source: https://www.sivilombudet.no/uttalelser/vurdering-av-miljovirkninger-ved-avgjorelse-av-innsigelse-til-akvakulturomrader-i-kommuneplan-bronnoy-kommune/
+    theme: saksbehandling
+  somb_2022_1377:
+    title: Utredning av miljøvirkninger ved regulering av akvakulturområder i kommuneplan – Alver kommune
+    reference: 2022/1377
+    source: https://www.sivilombudet.no/uttalelser/utredning-av-miljovirkninger-ved-regulering-av-akvakulturomrader-i-kommuneplan-alver-kommune/
+    theme: saksbehandling
+  somb_2022_2305:
+    title: Frafall av rett etter byggetillatelse under klageinstansens behandling
+    reference: 2022/2305
+    source: https://www.sivilombudet.no/uttalelser/frafall-av-rett-etter-byggetillatelse-under-klageinstansens-behandling/
+    themes:
+    - bortfall-av-tillatelse
+    - strandsone
+  somb_2022_1465 og 2021_3166:
+    title: Erstatning for ugyldig vedtak som ikke blir omgjort – arbeidsgiveransvaret
+    reference: 2022/1465 og 2021/3166
+    source: https://www.sivilombudet.no/uttalelser/erstatning-for-ugyldig-vedtak-som-ikke-blir-omgjort-arbeidsgiveransvaret/
+    theme: dispensasjon
+  somb_2022_1387:
+    title: Tolking av reguleringsplan – angir bygningssymbolene i plankartet lovlig plassering og størrelse for bebyggelse?
+    reference: 2022/1387
+    source: https://www.sivilombudet.no/uttalelser/tolking-av-reguleringsplan-angir-bygningssymbolene-i-plankartet-lovlig-plassering-og-storrelse-for-bebyggelse/
+    theme: dispensasjon
+  somb_2021_3474:
+    title: Indre Fosen kommunes manglende behandling av klage over oppført tretopphytte
+    reference: 2021/3474
+    source: https://www.sivilombudet.no/uttalelser/indre-fosen-kommunes-manglende-behandling-av-klage-over-oppfort-tretopphytte/
+    theme: saksbehandling
+  somb_2021_3723:
+    title: Tolkning av reguleringsbestemmelser om gesims- og mønehøyde
+    reference: 2021/3723
+    source: https://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsbestemmelser-om-gesims-og-monehoyde/
+    themes:
+    - avstand-hovedregel
+    - saksbehandling
+  somb_2021_4879:
+    title: Tillatelse til oppføring av boliger i Oslomarka
+    reference: 2021/4879
+    source: https://www.sivilombudet.no/uttalelser/tillatelse-til-oppforing-av-boliger-i-oslomarka/
+    theme: saksbehandling
+  somb_2021_894:
+    title: Krav om reguleringsplan for tiltak som ikke omfattes av pbl.§ 12-1 tredje ledd
+    reference: 2021/894
+    source: https://www.sivilombudet.no/uttalelser/krav-om-teguleringsplan-for-tiltak-som-ikke-omfattes-av-pbl-%c2%a7-12-1-tredje-ledd/
+    themes:
+    - avstand-hovedregel
+    - saksbehandling
+  somb_2021_2112:
+    title: Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser
+    reference: 2021/2112
+    source: https://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-sporsmal-om-bindende-tomtegrenser/
+    theme: dispensasjon
+  somb_2021_1456:
+    title: Dispensasjon til fradeling i regulert park og friareal – vesentlighetsvilkåret i pbl. § 19-2
+    reference: 2021/1456
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-til-fradeling-i-regulert-park-og-friareal-vesentlighetsvilkaret-i-pbl-%c2%a7-19-2/
+    theme: dispensasjon
+  somb_2021_3135:
+    title: Dispensasjon fra arealformål for oppføring av enebolig
+    reference: 2021/3135
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-arealformal-for-oppforing-av-enebolig/
+    theme: dispensasjon
+  somb_2021_1523:
+    title: Krav om sakskostnader – når er et vedtak endret?
+    reference: 2021/1523
+    source: https://www.sivilombudet.no/uttalelser/krav-om-sakskostnader-nar-er-et-vedtak-endret/
+    theme: saksbehandling
+  somb_2021_1831:
+    title: Bestemmelser om spredt utbygging i kommunal plan etter markaloven
+    reference: 2021/1831
+    source: https://www.sivilombudet.no/uttalelser/bestemmelser-om-spredt-utbygging-i-kommunal-plan-etter-markaloven/
+    themes:
+    - dispensasjon
+    - saksbehandling
+  somb_2021_2223:
+    title: Kommunens veiledningsplikt i spørsmål om bolig er lovlig etablert
+    reference: 2021/2223
+    source: https://www.sivilombudet.no/uttalelser/kommunens-veiledningsplikt-i-sporsmal-om-bolig-er-lovlig-etablert/
+    theme: ulovlighetsoppfoelging
+  somb_2020_4737:
+    title: Midlertidig dispensasjon for vindmåler − «kan»-skjønnet i pbl. § 19-2 første ledd og vilkårene i andre ledd
+    reference: 2020/4737
+    source: https://www.sivilombudet.no/uttalelser/midlertidig-dispensasjon-for-vindmaler-%e2%88%92-kan-skjonnet-i-pbl-%c2%a7-19-2-forste-ledd-og-vilkarene-i-andre-ledd/
+    theme: dispensasjon
+  somb_2021_4019:
+    title: Utsatt iverksettelse av rammetillatelse til oppføring av boliger etter klage til Sivilombudet
+    reference: 2021/4019
+    source: https://www.sivilombudet.no/uttalelser/utsatt-iverksettelse-av-rammetillatelse-til-oppforing-av-boliger-etter-klage-til-sivilombudet/
+    theme: saksbehandling
+  somb_2021_2501:
+    title: Spørsmål om et vedtak er underrettet klager etter fvl. § 27
+    reference: 2021/2501
+    source: https://www.sivilombudet.no/uttalelser/sporsmal-om-et-vedtak-er-underrettet-klager-etter-fvl-%c2%a7-27/
+    theme: saksbehandling
+  somb_2021_2848:
+    title: Eget tiltak – saksbehandlingstid og rutiner for klagebehandlingen i innsynssaker – Statsforvalteren i Troms og
+      Finnmark
+    reference: 2021/2848
+    source: https://www.sivilombudet.no/uttalelser/eget-tiltak-saksbehandlingstid-og-rutiner-for-klagebehandlingen-i-innsynssaker-statsforvalteren-i-troms-og-finnmark/
+    theme: saksbehandling
+  somb_2021_1467:
+    title: Krav til vurdering av plassering etter pbl. § 29-4 der et tiltak er i samsvar med plan
+    reference: 2021/1467
+    source: https://www.sivilombudet.no/uttalelser/krav-til-vurdering-av-plassering-etter-pbl-%c2%a7-29-4-der-et-tiltak-er-i-samsvar-med-plan/
+    theme: avstand-hovedregel
+  somb_2021_659:
+    title: Saksbehandlingstiden i saker for Oslo kommunes klagenemnd
+    reference: 2021/659
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-i-saker-for-oslo-kommunes-klagenemnd/
+    theme: saksbehandling
+  somb_2020_5073:
+    title: Bortfall av dispensasjon etter plan- og bygningsloven på grunn av utløpt frist
+    reference: 2020/5073
+    source: https://www.sivilombudet.no/uttalelser/bortfall-av-dispensasjon-etter-plan-og-bygningsloven-pa-grunn-av-utlopt-frist/
+    themes:
+    - bortfall-av-tillatelse
+    - dispensasjon
+  somb_2020_1978:
+    title: Vannledningsbrudd på privat stikkledning − krav til kommunens saksbehandling ved krav om dekning av utgifter fra
+      huseier
+    reference: 2020/1978
+    source: https://www.sivilombudet.no/uttalelser/vannledningsbrudd-pa-privat-stikkledning-%e2%88%92-krav-til-kommunens-saksbehandling-ved-krav-om-dekning-av-utgifter-fra-huseier/
+    theme: ulovlighetsoppfoelging
+  somb_2020_4411:
+    title: Samordning mellom vei- og bygningsmyndighet i Bergen kommune
+    reference: 2020/4411
+    source: https://www.sivilombudet.no/uttalelser/samordning-mellom-vei-og-bygningsmyndighet-i-bergen-kommune/
+    themes:
+    - infrastruktur-tilknytning
+    - saksbehandling
+    - soknadsplikt
+  somb_2019_5140:
+    title: Sakskostnader etter forvaltningsloven § 36
+    reference: 2019/5140
+    source: https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36/
+    theme: saksbehandling
+  somb_2020_573:
+    title: Kommunestyrets konstatering av at dispensasjon for utbygging av vindkraftverk i Kjølberget ikke er bortfalt
+    reference: 2020/573
+    source: https://www.sivilombudet.no/uttalelser/kommunestyrets-konstatering-av-at-dispensasjon-for-utbygging-av-vindkraftverk-i-kjolberget-ikke-er-bortfalt/
+    themes:
+    - bortfall-av-tillatelse
+    - dispensasjon
+    - ulovlighetsoppfoelging
+  somb_2020_2911:
+    title: Manglende oppfølging av ulovlig byggetiltak
+    reference: 2020/2911
+    source: https://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlig-byggetiltak/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2020_1831:
+    title: Saksbehandlingstid i sak om ulovlighetsoppfølging etter plan- og bygningsloven
+    reference: 2020/1831
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstid-i-sak-om-ulovlighetsoppfolging-etter-plan-og-bygningsloven/
+    theme: saksbehandling
+  somb_2019_4292:
+    title: Dispensasjon fra krav om reguleringsplan ‒ riving av eksisterende bolig, deling av eiendom og oppføring av to nye
+      boliger med carporter
+    reference: 2019/4292
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-krav-om-reguleringsplan-%e2%80%92-riving-av-eksisterende-bolig-deling-av-eiendom-og-oppforing-av-to-nye-boliger-med-carporter/
+    theme: dispensasjon
+  somb_2019_1839:
+    title: Bebyggelsesplan uten grad av utnytting
+    reference: 2019/1839
+    source: https://www.sivilombudet.no/uttalelser/bebyggelsesplan-uten-grad-av-utnytting/
+    theme: saksbehandling
+  somb_2019_3575:
+    title: Behandling av klage på reguleringsplan
+    reference: 2019/3575
+    source: https://www.sivilombudet.no/uttalelser/behandling-av-klage-pa-reguleringsplan/
+    theme: saksbehandling
+  somb_2019_4284:
+    title: Vestvågøy kommunes saksbehandlingstid i sak om dispensasjon for fradeling av fritidseiendommer og i byggesaker
+      generelt
+    reference: 2019/4284
+    source: https://www.sivilombudet.no/uttalelser/vestvagoy-kommunes-saksbehandlingstid-i-sak-om-dispensasjon-for-fradeling-av-fritidseiendommer-og-i-byggesaker-generelt/
+    theme: saksbehandling
+  somb_2018_756:
+    title: Saksbehandlingstiden for byggesaksklager i Oslo kommune
+    reference: 2018/756
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-for-byggesaksklager-i-oslo-kommune/
+    theme: saksbehandling
+  somb_2019_4197:
+    title: Innsyn i korrespondanse i anskaffelsessak
+    reference: 2019/4197
+    source: https://www.sivilombudet.no/uttalelser/innsyn-i-korrespondanse-i-anskaffelsessak/
+    theme: saksbehandling
+  somb_2019_4150:
+    title: Frogn kommunes saksbehandlingstid og rutiner i byggesaker
+    reference: 2019/4150
+    source: https://www.sivilombudet.no/uttalelser/frogn-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker/
+    theme: saksbehandling
+  somb_2018_3058:
+    title: Anleggsbidrag ved etablering av et kommunalt avløpsanlegg
+    reference: 2018/3058
+    source: https://www.sivilombudet.no/uttalelser/anleggsbidrag-ved-etablering-av-et-kommunalt-avlopsanlegg/
+    theme: infrastruktur-tilknytning
+  somb_2019_994:
+    title: Landbruksfritaket fra eiendomsskatt
+    reference: 2019/994
+    source: https://www.sivilombudet.no/uttalelser/landbruksfritaket-fra-eiendomsskatt/
+    theme: saksbehandling
+  somb_2019_3688:
+    title: Manglende oppfølging av ulovlighetsvarsler
+    reference: 2019/3688
+    source: https://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlighetsvarsler/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2019_1123:
+    title: Fylkesmannens kompetanse etter forvaltningsloven § 34
+    reference: 2019/1123
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-kompetanse-etter-forvaltningsloven-%c2%a7-34/
+    theme: saksbehandling
+  somb_2018_4760:
+    title: Dispensasjon for oppføring av hytte – fordel-/ulempevurderingen
+    reference: 2018/4760
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-for-oppforing-av-hytte-fordel-ulempevurderingen/
+    theme: dispensasjon
+  somb_2019_1750:
+    title: Manglende ulovlighetsoppfølging og lang saksbehandlingstid
+    reference: 2019/1750
+    source: https://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2019_589:
+    title: Dispensasjon fra eldre reguleringsplaner
+    reference: 2019/589
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-eldre-reguleringsplaner/
+    themes:
+    - dispensasjon
+    - strandsone
+  somb_2019_1262:
+    title: Saksbehandlingstid for foreløpig beregning av refusjon – adgang til å stille saken i bero
+    reference: 2019/1262
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-forelopig-beregning-av-refusjon-adgang-til-a-stille-saken-i-bero/
+    theme: saksbehandling
+  somb_2019_12:
+    title: Omgjøringsbegjæring – tillatelse til et lysthus i strandsonen Kommunal- og moderniseringsdepartementet avslo en
+      anmodning om å omgjøre en tillatelse til et lysthus i strandsonen. Departementet begrunnet avslaget med å vise til en
+      uttalelse fra Justis- og beredskapsdepartementets lovavdeling, uten å vurdere saken konkret. Ombudsmannen er kommet
+      til at departementets behandling av anmodningen er mangelfull. Departementet skulle ha foretatt en konkret vurdering
+      av de relevante omstendighetene i saken.
+    reference: 2019/12
+    source: https://www.sivilombudet.no/uttalelser/omgjoringsbegjaering-tillatelse-til-et-lysthus-i-strandsonen/
+    theme: strandsone
+  somb_2018_3829:
+    title: Gyldigheten av planbestemmelse og bruk av retningslinjer i reguleringsplan
+    reference: 2018/3829
+    source: https://www.sivilombudet.no/uttalelser/gyldigheten-av-planbestemmelse-og-bruk-av-retningslinjer-i-reguleringsplan/
+    theme: saksbehandling
+  somb_2018_4232:
+    title: Betydningen av feil i det faktiske grunnlaget for en rammetillatelse
+    reference: 2018/4232
+    source: https://www.sivilombudet.no/uttalelser/betydningen-av-feil-i-det-faktiske-grunnlaget-for-en-rammetillatelse/
+    theme: avstand-hovedregel
+  somb_2018_4757:
+    title: Rettsvirkning av kommuneplanens båndlegging for Forsvaret
+    reference: 2018/4757
+    source: https://www.sivilombudet.no/uttalelser/rettsvirkning-av-kommuneplanens-bandlegging-for-forsvaret/
+    theme: soknadsplikt
+  somb_2018_4012:
+    title: Manglende søknad om dispensasjon fra kommuneplanens byggegrense i strandsonen
+    reference: 2018/4012
+    source: https://www.sivilombudet.no/uttalelser/manglende-soknad-om-dispensasjon-fra-kommuneplanens-byggegrense-i-strandsonen/
+    themes:
+    - dispensasjon
+    - saksbehandling
+    - strandsone
+  somb_2018_4398:
+    title: Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving
+    reference: 2018/4398
+    source: https://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-etter-plan-og-bygningsloven-%c2%a7-32-1-klagerett-og-fylkesmennenes-proving/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2018_4498:
+    title: Kommunens behandling av private reguleringsplanforslag
+    reference: 2018/4498
+    source: https://www.sivilombudet.no/uttalelser/kommunens-behandling-av-private-reguleringsplanforslag/
+    theme: saksbehandling
+  somb_2018_3029:
+    title: Manglende behandling av klage på dispensasjonsvedtak
+    reference: 2018/3029
+    source: https://www.sivilombudet.no/uttalelser/manglende-behandling-av-klage-pa-dispensasjonsvedtak/
+    theme: saksbehandling
+  somb_2017_4198:
+    title: Klagebehandling av særskilt løyve til å fravike byggegrense mot kommunal vei – klageinstans og Fylkesmannens veiledningsplikt
+    reference: 2017/4198
+    source: https://www.sivilombudet.no/uttalelser/klagebehandling-av-saerskilt-loyve-til-a-fravike-byggegrense-mot-kommunal-vei-klageinstans-og-fylkesmannens-veiledningsplikt/
+    theme: avstand-hovedregel
+  somb_2017_2757:
+    title: Om næringseiendom er omfattet av landbruksfritaket fra eiendomsskatt
+    reference: 2017/2757
+    source: https://www.sivilombudet.no/uttalelser/om-naeringseiendom-er-omfattet-av-landbruksfritaket-fra-eiendomsskatt/
+    theme: saksbehandling
+  somb_2017_3924:
+    title: Manglende oppfølging av ulovlig mur
+    reference: 2017/3924
+    source: https://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlig-mur/
+    themes:
+    - saksbehandling
+    - ulovlighetsoppfoelging
+  somb_2018_78:
+    title: Tillatelse til å oppføre gjeterhytte i Risbotnen i Førdefjella
+    reference: 2018/78
+    source: https://www.sivilombudet.no/uttalelser/tillatelse-til-a-oppfore-gjeterhytte-i-risbotnen-i-fordefjella/
+    theme: saksbehandling
+  somb_2018_3169:
+    title: Sen saksbehandling i byggesak
+    reference: 2018/3169
+    source: https://www.sivilombudet.no/uttalelser/33135/
+    theme: saksbehandling
+  somb_2017_4303:
+    title: Terror og sabotasje som tema i risiko- og sårbarhetsanalyse etter plan- og bygningsloven
+    reference: 2017/4303
+    source: https://www.sivilombudet.no/uttalelser/terror-og-sabotasje-som-tema-i-risiko-og-sarbarhetsanalyse-etter-plan-og-bygningsloven/
+    theme: saksbehandling
+  somb_2018_807:
+    title: Forholdet mellom avstandskravet i plan- og bygningsloven § 29-4 annet ledd og arealplan
+    reference: 2018/807
+    source: https://www.sivilombudet.no/uttalelser/forholdet-mellom-avstandskravet-i-plan-og-bygningsloven-%c2%a7-29-4-annet-ledd-og-arealplan/
+    theme: avstand-hovedregel
+  somb_2018_1219:
+    title: Manglende vurdering av naturmangfoldloven i plansak
+    reference: 2018/1219
+    source: https://www.sivilombudet.no/uttalelser/32600/
+    theme: saksbehandling
+  somb_2018_683:
+    title: Sen klagesaksbehandling i byggesak i Bergen kommune
+    reference: 2018/683
+    source: https://www.sivilombudet.no/uttalelser/sen-klagesaksbehandling-i-byggesak-i-bergen-kommune/
+    theme: saksbehandling
+  somb_2018_194:
+    title: Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan
+    reference: 2018/194
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan-2/
+    themes:
+    - avstand-hovedregel
+    - dispensasjon
+  somb_2017_142:
+    title: Behandling av søknad om landbruksvei etter markaloven
+    reference: 2017/142
+    source: https://www.sivilombudet.no/uttalelser/behandling-av-soknad-om-landbruksvei-etter-markaloven/
+    theme: unntak-soknadsplikt
+  somb_2017_760:
+    title: Retting av støyforhold – bruk av lydanlegg på sommerleir
+    reference: 2017/760
+    source: https://www.sivilombudet.no/uttalelser/retting-av-stoyforhold-bruk-av-lydanlegg-pa-sommerleir/
+    theme: midlertidige-tiltak
+  somb_2017_3013:
+    title: Plangrunnlag for rammetillatelse
+    reference: 2017/3013
+    source: https://www.sivilombudet.no/uttalelser/plangrunnlag-for-rammetillatelse/
+    theme: saksbehandling
+  somb_2017_1252:
+    title: Sakskostnader etter forvaltningsloven § 36 – opplysninger fra annet forvaltningsorgan
+    reference: 2017/1252
+    source: https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36-opplysninger-fra-annet-forvaltningsorgan/
+    theme: saksbehandling
+  somb_2017_2921:
+    title: Dispensasjon fra reguleringsplan
+    reference: 2017/2921
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-reguleringsplan-2/
+    theme: saksbehandling
+  somb_2017_1066:
+    title: Eiendomsskattetakst på fritidseiendom i Sarpsborg kommune – likhetsprinsippet
+    reference: 2017/1066
+    source: https://www.sivilombudet.no/uttalelser/eiendomsskattetakst-pa-fritidseiendom-i-sarpsborg-kommune-likhetsprinsippet/
+    theme: strandsone
+  somb_2017_300:
+    title: Avvisning grunnet privatrettslige forhold – tiltak på fremmed grunn Saken gjelder avvisning av søknad om oppføring
+      av en støttemur på fremmed grunn. Ombudsmannen har kommet til at Fylkesmannens fremgangsmåte og vurderinger ikke er
+      i overensstemmelse med plan- og bygningsloven § 21-6. Det er vanskelig å se at Fylkesmannen hadde grunnlag for å avvise
+      tiltakshaverens byggesøknad. Fylkesmannen bes derfor om å vurdere saken på nytt og holde ombudsmannen orientert om den
+      fornyede behandlingen.
+    reference: 2017/300
+    source: https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn-2/
+    theme: saksbehandling
+  somb_2017_1346:
+    title: Dispensasjon til oppføring av hytte i randområdet for villrein
+    reference: 2017/1346
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-til-oppforing-av-hytte-i-randomradet-for-villrein/
+    theme: dispensasjon
+  somb_2017_1921:
+    title: Detaljregulering som avviker fra kommuneplanens arealdel Saken gjelder en detaljregulering hvor arealformålet er
+      i samsvar med kommuneplanens arealdel, men hvor tillatt utnyttelsesgrad avviker. Fylkesmannen i Buskerud hadde stadfestet
+      detaljreguleringen uten i særlig grad å problematisere forholdet til kommuneplanenes arealdel. Ombudsmannen er kommet
+      til at avviket i tillatt utnyttelsesgrad er såpass stort at det her foreligger vesentlige avvik fra kommuneplanens arealdel.
+      I slike tilfeller er det krav om konsekvensutredning, og manglende konsekvensutredning er en saksbehandlingsfeil. Fylkesmannen
+      er bedt om å behandle saken på nytt.
+    reference: 2017/1921
+    source: https://www.sivilombudet.no/uttalelser/detaljregulering-avviker-kommuneplanens-arealdel/
+    theme: saksbehandling
+  somb_2017_839:
+    title: Plassering av fylling nærmere nabogrensen enn 4 meter
+    reference: 2017/839
+    source: https://www.sivilombudet.no/uttalelser/plassering-av-fylling-naermere-nabogrensen-enn-4-meter/
+    theme: avstand-hovedregel
+  somb_2017_27:
+    title: Dispensasjon fra reguleringsbestemmelse om etasjeantall
+    reference: 2017/27
+    source: https://www.sivilombudet.no/uttalelser/31077/
+    themes:
+    - avstand-hovedregel
+    - dispensasjon
+  somb_2016_2083:
+    title: Pålegg om å redusere lydnivået fra et utested
+    reference: 2016/2083
+    source: https://www.sivilombudet.no/uttalelser/palegg-om-reduserer-lydnivaet-fra-et-utested/
+    theme: saksbehandling
+  somb_2017_1231:
+    title: Dispensasjon til utfylling i sjø og oppføring av kai
+    reference: 2017/1231
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-til-utfylling-sjo-og-oppforing-av-kai/
+    themes:
+    - dispensasjon
+    - strandsone
+  somb_2015_2090:
+    title: Adgangen til å dispensere fra vilkår i et dispensasjonsvedtak
+    reference: 2015/2090
+    source: https://www.sivilombudet.no/uttalelser/adgangen-til-a-dispensere-fra-vilkar-i-et-dispensasjonsvedtak/
+    theme: dispensasjon
+  somb_2016_3220:
+    title: Dispensasjon fra plan for bruksendring til kombinert bruk for dobbel sjøbod – krav til begrunnelse
+    reference: 2016/3220
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-plan-bruksendring-kombinert-bruk-dobbel-sjobod-krav-begrunnelse/
+    theme: dispensasjon
+  somb_2016_3512:
+    title: Spørsmål om tiltaket lar seg realisere uten dispensasjon
+    reference: 2016/3512
+    source: https://www.sivilombudet.no/uttalelser/sporsmal-tiltaket-lar-realisere-dispensasjon/
+    theme: saksbehandling
+  somb_2016_713:
+    title: Tomtens egnethet etter plan- og bygningsloven § 26-1
+    reference: 2016/713
+    source: https://www.sivilombudet.no/uttalelser/tomtens-egnethet-plan-bygningsloven-%c2%a7-26-1/
+    theme: fradeling
+  somb_2016_1839:
+    title: Dispensasjon fra byggegrense i detaljreguleringsplan
+    reference: 2016/1839
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-byggegrense-detaljreguleringsplan/
+    theme: dispensasjon
+  somb_2016_419:
+    title: Kristiansund kommunes saksbehandlingstid i sak om ulovlighetsoppfølging etter plan- og bygningsloven
+    reference: 2016/419
+    source: https://www.sivilombudet.no/uttalelser/kristiansund-kommunes-saksbehandlingstid-sak-ulovlighetsoppfolging-plan-bygningsloven/
+    theme: saksbehandling
+  somb_2016_593:
+    title: Fylkesmannens utredningsplikt – ileggelse av overtredelsesgebyr for manglende tillatelse
+    reference: 2016/593
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-utredningsplikt-ileggelse-av-overtredelsesgebyr-for-manglende-tillatelse/
+    theme: ulovlighetsoppfoelging
+  somb_2016_763:
+    title: Fylkesmannens utredningsplikt og plikt til å prøve alle sider av saken – trafikksikkerhet og barn og unges interesser
+    reference: 2016/763
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-utredningsplikt-og-plikt-til-a-prove-alle-sider-av-saken-trafikksikkerhet-og-barn-og-unges-interesser/
+    theme: saksbehandling
+  somb_2015_3269:
+    title: Dispensasjon fra regler om gesimshøyde og utnyttelsesgrad i reguleringsplan
+    reference: 2015/3269
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-regler-om-gesimshoyde-og-utnyttelsesgrad-i-reguleringsplan/
+    themes:
+    - avstand-hovedregel
+    - dispensasjon
+    - soknadsplikt
+  somb_2015_3565:
+    title: Fylkesmannens lovlighetskontroll av kommuneplan – manglende konsekvensutredning – barn og unges oppvekstsvilkår
+    reference: 2015/3565
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-lovlighetskontroll-av-kommuneplan-manglende-konsekvensutredning-barn-og-unges-oppvekstsvilkar/
+    theme: saksbehandling
+  somb_2016_36:
+    title: Offentlig ettersyn av reguleringsplan – Fylkesmannens prøving av klage over manglende dokumentasjon
+    reference: 2016/36
+    source: https://www.sivilombudet.no/uttalelser/offentlig-ettersyn-av-reguleringsplan-fylkesmannens-proving-av-klage-over-manglende-dokumentasjon/
+    theme: saksbehandling
+  somb_2015_2986:
+    title: Fylkesmannens utredningsplikt og plikt til å prøve alle sider av saken – sikker skolevei
+    reference: 2015/2986
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-utredningsplikt-og-plikt-til-a-prove-alle-sider-av-saken-sikker-skolevei/
+    theme: saksbehandling
+  somb_2015_3504:
+    title: Kommunal- og moderniseringsdepartementets behandling av krav om lovlighetskontroll i innsigelsessak
+    reference: 2015/3504
+    source: https://www.sivilombudet.no/uttalelser/kommunal-og-moderniseringsdepartementets-behandling-av-krav-om-lovlighetskontroll-i-innsigelsessak/
+    theme: infrastruktur-tilknytning
+  somb_2015_2658:
+    title: Dispensasjon fra regulert utnyttelsesgrad
+    reference: 2015/2658
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-regulert-utnyttelsesgrad/
+    theme: dispensasjon
+  somb_2014_3266:
+    title: Undersøkelse av eget tiltak – Gulen kommunes praksis ved dispensasjon fra kommuneplanens arealdel Ombudsmannen
+      har av eget tiltak undersøkt vedtak i Gulen kommune om dispensasjon fra kommuneplanens arealdel etter plan- og bygningsloven
+      2008 § 19-2. Gjennomgangen har vist at saksbehandlingsreglene ikke alltid følges, og at flere av kommunens dispensasjonsvedtak
+      har materielle mangler. På bakgrunn av hovedfunnene har ombudsmannen valgt å gi en gjennomgang av enkelte prosessuelle
+      og materielle regler for behandling av søknader om dispensasjon fra kommuneplanens arealdel.
+    reference: 2014/3266
+    source: https://www.sivilombudet.no/uttalelser/undersokelse-av-eget-tiltak-gulen-kommunes-praksis-ved-dispensasjon-fra-kommuneplanens-arealdel/
+    themes:
+    - dispensasjon
+    - saksbehandling
+  somb_2015_1530:
+    title: Sakskostnader etter forvaltningsloven § 36 – kontrollunntaket
+    reference: 2015/1530
+    source: https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36-kontrollunntaket/
+    theme: dispensasjon
+  somb_2015_1365:
+    title: Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan
+    reference: 2015/1365
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan/
+    theme: dispensasjon
+  somb_2015_561:
+    title: Dispensasjon for oppføring av enebolig – spørsmål om tilstrekkelige opplysninger om tiltaket Fylkesmannen innvilget
+      søknad om dispensasjon fra LNF-formålet og bestemmelsen om byggegrense mot sjøen i kommuneplanen for enebolig med hybelleilighet.
+      Foruten at eneboligen skulle plasseres lengst mulig nord på tomten, hadde Fylkesmannen få opplysninger om tiltaket.
+      Ombudsmannen er kommet til at Fylkesmannen ikke hadde tilstrekkelige opplysninger om tiltaket for å vurdere om vilkårene
+      for dispensasjon etter plan- og bygningsloven § 19-2 annet ledd var oppfylt. Fylkesmannen bes vurdere saken på nytt.
+    reference: 2015/561
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-for-oppforing-av-enebolig-sporsmal-om-tilstrekkelige-opplysninger-om-tiltaket/
+    theme: dispensasjon
+  somb_2015_1370:
+    title: Betydningen av økonomiske og praktiske konsekvenser i en etterhåndssøknad om dispensasjon
+    reference: 2015/1370
+    source: https://www.sivilombudet.no/uttalelser/betydningen-av-okonomiske-og-praktiske-konsekvenser-i-en-etterhandssoknad-om-dispensasjon/
+    theme: dispensasjon
+  somb_2015_8:
+    title: Adgang til å unnlate å forfølge overtredelser av plan- og bygningsloven – overtredelser av «mindre betydning»
+    reference: 2015/8
+    source: https://www.sivilombudet.no/uttalelser/adgang-til-a-unnlate-a-forfolge-overtredelser-av-plan-og-bygningsloven-overtredelser-av-mindre-betydning/
+    theme: saksbehandling
+  somb_2015_1194:
+    title: Bestemmelse i kommunedelplan om bruk av utbyggingsavtaler ved gjennomføring av tiltak
+    reference: 2015/1194
+    source: https://www.sivilombudet.no/uttalelser/bestemmelse-i-kommunedelplan-om-bruk-av-utbyggingsavtaler-ved-gjennomforing-av-tiltak/
+    theme: saksbehandling
+  somb_2014_576:
+    title: Kommunedelplan for Bø kommune
+    reference: 2014/576
+    source: https://www.sivilombudet.no/uttalelser/kommunedelplan-for-bo-kommune/
+    theme: saksbehandling
+  somb_2014_3445:
+    title: Dispensasjon fra eldre reguleringsplan – spørsmål om hensynene bak planen er vesentlig tilsidesatt
+    reference: 2014/3445
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-eldre-reguleringsplan-sporsmal-om-hensynene-bak-planen-er-vesentlig-tilsidesatt/
+    theme: naturfare
+  somb_2015_947:
+    title: Byggesaksgebyrforskrift uten bestemmelse om adgang til å fravike de standardiserte satsene Saken gjelder Kristiansand
+      kommunes gebyrforskrift for 2015. Forskriften inneholder (delvis) lineære bestemmelser for fastsetting av gebyr på sentrale
+      punkter, uten unntaks­bestemmelse for å fange opp ulovlig høye gebyrer i strid med selvkostprinsippet. Saken ble tatt
+      opp av ombuds­mannen av eget tiltak. Ombudsmannen er kommet til at det er klare rettssikkerhetsbetenkeligheter ved å
+      tillate bruk av selvkostprinsippet som eneste sikkerhetsventil for å fange opp ulovlig høye gebyrer. Ombudsmannen anbefaler
+      derfor at kommunen endrer sin gebyrforskrift for 2016.
+    reference: 2015/947
+    source: https://www.sivilombudet.no/uttalelser/byggesaksgebyrforskrift-uten-bestemmelse-om-adgang-til-a-fravike-de-standardiserte-satsene/
+    theme: saksbehandling
+  somb_2014_3496:
+    title: Plikt til å omgjøre ugyldig vedtak
+    reference: 2014/3496
+    source: https://www.sivilombudet.no/uttalelser/plikt-til-a-omgjore-ugyldig-vedtak/
+    theme: saksbehandling
+  somb_2014_3195:
+    title: Krav om privatrettslig sikret tilknytning til vann, avløp og atkomst Saken gjelder vedtak om å innvilge rammetillatelse
+      til fradeling av tomt til boligformål. Etter ombudsmannens syn er dokumentasjonskravet i plan- og bygningsloven §§ 27-1,
+      27-2 og 27-4 om «sikret» rett til vann, avløp og atkomst over annens grunn det samme etter de tre bestemmelsene. Ombudsmannen
+      er kommet til at kravet ikke var oppfylt for vann og avløp da fylkesmannen stadfestet delingstillatelsen.
+    reference: 2014/3195
+    source: https://www.sivilombudet.no/uttalelser/krav-om-privatrettslig-sikret-tilknytning-til-vann-avlop-og-atkomst/
+    theme: infrastruktur-tilknytning
+  somb_2014_2809:
+    title: Byggeforbudet i strandsonen – forholdet til eldre reguleringsplaner
+    reference: 2014/2809
+    source: https://www.sivilombudet.no/uttalelser/byggeforbudet-i-strandsonen-forholdet-til-eldre-reguleringsplaner/
+    theme: saksbehandling
+  somb_2014_2104:
+    title: Dispensasjon fra reguleringsplanbestemmelse om boligens grunnflate – relevante hensyn
+    reference: 2014/2104
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-reguleringsplanbestemmelse-om-boligens-grunnflate-relevante-hensyn/
+    theme: dispensasjon
+  somb_2014_1359:
+    title: Gebyr ved privat reguleringsplanforslag – krav til beslutningen om å ikke fremme forslaget Saken gjaldt gebyr for
+      behandling av et privat reguleringsplanforslag. Kommunen hadde ikke underrettet forslagsstiller om at det opprinnelige
+      planforslaget var avvist. Etter ombudsmannens vurdering var endringene i det reviderte materialet heller ikke så store
+      at det objektivt sett var et nytt planforslag. Fristen for behandling av planforslaget var da overskredet med mer enn
+      ti uker, og behandlingsgebyr kunne ikke kreves.
+    reference: 2014/1359
+    source: https://www.sivilombudet.no/uttalelser/gebyr-ved-privat-reguleringsplanforslag-krav-til-beslutningen-om-a-ikke-fremme-forslaget/
+    theme: gebyr
+  somb_2011_870-2:
+    title: Krav om innløsning av en eiendom i Oslo kommune
+    reference: 2011/870-2
+    source: https://www.sivilombudet.no/uttalelser/krav-om-innlosning-av-en-eiendom-i-oslo-kommune/
+    theme: saksbehandling
+  somb_2014_1190:
+    title: Dispensasjon fra krav om reguleringsplan – visuelle, miljømessige og trafikale hensyn Saken gjelder dispensasjon
+      fra kommuneplanens krav om reguleringsplan for oppføring av dobbelgarasje. Ombudsmannen er kommet til at det er tvilsomt
+      om de fordelene departementet har trukket frem, kan begrunne en dispensasjon i denne saken. Sandefjord kommune ga dispensasjon
+      fra kommuneplanens arealformål for oppføring av dobbelgarasje. Fylkesmannen omgjorde kommunens vedtak og avslo søknaden.
+    reference: 2014/1190
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-krav-om-reguleringsplan-visuelle-miljomessige-og-trafikale-hensyn/
+    theme: saksbehandling
+  somb_2014_1065:
+    title: Oppføring av bolig i LNF-område – stedbunden næring Saken gjelder søknad om oppføring av bolighus på landbrukseiendom
+      i et område avsatt til landbruks- og natur og friluftsformål i kommuneplanens arealdel (LNF-område). Kommunen og fylkesmannen
+      kom til at oppføring av et nytt bolighus på en landbrukseiendom var i tråd med LNF-formålet i kommuneplanens arealdel.
+      Ombudsmannen er kommet til at det var begrunnet tvil knyttet til om fylkesmannen hadde lagt riktig rettslig vurderingstema
+      til grunn, samt om saken var tilstrekkelig opplyst.
+    reference: 2014/1065
+    source: https://www.sivilombudet.no/uttalelser/oppforing-av-bolig-i-lnf-omrade-stedbunden-naering/
+    theme: soknadsplikt
+  somb_2013_2962:
+    title: Midlertidig forbuds virkning for innkomne, ubehandlede byggesøknader
+    reference: 2013/2962
+    source: https://www.sivilombudet.no/uttalelser/midlertidig-forbuds-virkning-for-innkomne-ubehandlede-byggesoknader/
+    theme: saksbehandling
+  somb_2014_314:
+    title: Klageinstansens utredningsplikt og vurdering av fordeler og ulemper i dispensasjonssak
+    reference: 2014/314
+    source: https://www.sivilombudet.no/uttalelser/klageinstansens-utredningsplikt-og-vurdering-av-fordeler-og-ulemper-i-dispensasjonssak/
+    theme: dispensasjon
+  somb_2014_334:
+    title: Dispensasjon fra krav om avstand til nabogrense – utvidelse av uteoppholdsareal som relevant areal- og ressursdisponeringshensyn
+    reference: 2014/334
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-krav-om-avstand-til-nabogrense-utvidelse-av-uteoppholdsareal-som-relevant-areal-og-ressursdisponeringshensyn/
+    theme: avstand-hovedregel
+  somb_2013_3031:
+    title: Spørsmål om forsøksordningen om kommunale løyper for snøscooter er i samsvar med forsøksloven
+    reference: 2013/3031
+    source: https://www.sivilombudet.no/uttalelser/sporsmal-om-forsoksordningen-om-kommunale-loyper-for-snoscooter-er-i-samsvar-med-forsoksloven/
+    theme: saksbehandling
+  somb_2013_2341:
+    title: Tolkning av skjønnsmessig reguleringsplanbestemmelse – forholdet til pbl. § 29-4
+    reference: 2013/2341
+    source: https://www.sivilombudet.no/uttalelser/tolkning-av-skjonnsmessig-reguleringsplanbestemmelse-forholdet-til-pbl-%c2%a7-29-4/
+    theme: avstand-hovedregel
+  somb_2012_783:
+    title: Eigedomsskattetaksering av ei ubygd tomt i eit LNFR-område med byggjeforbod
+    reference: 2012/783
+    source: https://www.sivilombudet.no/uttalelser/eigedomsskattetaksering-av-ei-ubygd-tomt-i-eit-lnfr-omrade-med-byggjeforbod/
+    theme: saksbehandling
+  somb_2013_2528:
+    title: Klageinstansens prøvingsplikt etter forvaltningsloven § 34 – dispensasjon etter plan- og bygningsloven § 19-2 I
+      sak om dispensasjon fra kommunedelplanens krav om reguleringsplan opprettholdt fylkesmannen kommunens avslag på søknad
+      om dispensasjon. Fylkesmannen vurderte ikke om vilkårene for dispensasjon i plan- og bygningsloven § 19-2 var oppfylt.
+      Fylkesmannen mente kommunens avslag var saklig begrunnet og innenfor kommunens frie skjønn. Jeg er kommet til at fylkesmannen
+      burde ha foretatt en selvstendig og reell klagebehandling, slik forvaltningsloven § 34 krever. Jeg ber derfor fylkesmannen
+      behandle saken på nytt.
+    reference: 2013/2528
+    source: https://www.sivilombudet.no/uttalelser/klageinstansens-provingsplikt-etter-forvaltningsloven-%c2%a7-34-dispensasjon-etter-plan-og-bygningsloven-%c2%a7-19-2/
+    theme: dispensasjon
+  somb_2011_1557:
+    title: Uttalelse – endring av rettslig grunnlag for betalingsplikt
+    reference: 2011/1557
+    source: https://www.sivilombudet.no/uttalelser/uttalelse-endring-av-rettslig-grunnlag-for-betalingsplikt/
+    theme: saksbehandling
+  somb_2011_1557b:
+    title: Avtale om anleggsbidrag som vilkår for byggetillatelse
+    reference: 2011/1557
+    source: https://www.sivilombudet.no/uttalelser/avtale-om-anleggsbidrag-som-vilkar-for-byggetillatelse/
+    theme: saksbehandling
+  somb_2012_3370:
+    title: Sikret atkomst til vei ved hevd Saken gjelder spørsmål om det er sikret atkomstrett fra eiendommen X over eiendommen
+      Y til offentlig vei. Fylkesmannen i Østfold konkluderte med at atkomstretten var sikret ved hevd. Jeg er kommet til
+      at det grunnlaget fylkesmannen har basert sin avgjørelse på, ikke fremstår som tilstrekkelig. Fylkesmannen bes derfor
+      om å behandle saken på nytt.
+    reference: 2012/3370
+    source: https://www.sivilombudet.no/uttalelser/sikret-atkomst-til-vei-ved-hevd/
+    themes:
+    - infrastruktur-tilknytning
+    - saksbehandling
+  somb_2013_964, 2013_1686 og 2013_1687:
+    title: Saksbehandlingstid for byggesaksklager i kommunene Bergen, Oslo og Tromsø
+    reference: 2013/964, 2013/1686 og 2013/1687
+    source: https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-byggesaksklager-i-kommunene-bergen-oslo-og-tromso/
+    theme: saksbehandling
+  somb_2012_956:
+    title: Sak om oppføring av enebolig – tolkning av kommuneplan i Bærum kommune
+    reference: 2012/956
+    source: https://www.sivilombudet.no/uttalelser/sak-om-oppforing-av-enebolig-tolkning-av-kommuneplan-i-baerum-kommune/
+    theme: saksbehandling
+  somb_2012_136:
+    title: Barn og unges interesser i reguleringsplan
+    reference: 2012/136
+    source: https://www.sivilombudet.no/uttalelser/barn-og-unges-interesser-i-reguleringsplan/
+    theme: saksbehandling
+  somb_2012_2545:
+    title: Avvisning grunnet privatrettslige forhold – tiltak på egen grunn
+    reference: 2012/2545
+    source: https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-egen-grunn/
+    theme: saksbehandling
+  somb_2012_3159:
+    title: Avvisning grunnet privatrettslige forhold – tiltak på fremmed grunn
+    reference: 2012/3159
+    source: https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn/
+    theme: saksbehandling
+  somb_2012_3160:
+    title: Tilbakebetaling av gebyr for behandling av planforslag grunnet kommunens fristoversittelse
+    reference: 2012/3160
+    source: https://www.sivilombudet.no/uttalelser/tilbakebetaling-av-gebyr-for-behandling-av-planforslag-grunnet-kommunens-fristoversittelse/
+    theme: saksbehandling
+  somb_2012_2705:
+    title: Sak om kommunal overtakelse av vei og VA-anlegg
+    reference: 2012/2705
+    source: https://www.sivilombudet.no/uttalelser/sak-om-kommunal-overtakelse-av-vei-og-va-anlegg/
+    theme: saksbehandling
+  somb_2012_1067:
+    title: Gebyr for behandling av søknad om fradeling – beregning etter selvkostprinsippet
+    reference: 2012/1067
+    source: https://www.sivilombudet.no/uttalelser/gebyr-for-behandling-av-soknad-om-fradeling-beregning-etter-selvkostprinsippet/
+    theme: saksbehandling
+  somb_2012_1175:
+    title: Vilkår for rivingstillatelse
+    reference: 2012/1175
+    source: https://www.sivilombudet.no/uttalelser/vilkar-for-rivingstillatelse/
+    theme: dispensasjon
+  somb_2011_870:
+    title: Krav om innløsning av ubebygd areal
+    reference: 2011/870
+    source: https://www.sivilombudet.no/uttalelser/krav-om-innlosning-av-ubebygd-areal/
+    theme: naturfare
+  somb_2013_68:
+    title: Oppreisning for oversittelse av klagefrist etter forvaltningsloven § 31
+    reference: 2013/68
+    source: https://www.sivilombudet.no/uttalelser/oppreisning-for-oversittelse-av-klagefrist-etter-forvaltningsloven-%c2%a7-31/
+    theme: saksbehandling
+  somb_2011_1906:
+    title: Oppreisning for oversittelse av klagefrist etter forvaltningsloven § 31
+    reference: 2011/1906
+    source: https://www.sivilombudet.no/uttalelser/oppreisning-for-oversittelse-av-klagefrist-etter-forvaltningsloven-%c2%a7-31-2/
+    theme: saksbehandling
+  somb_2012_1840:
+    title: Konsekvensen av uriktig lovgrunnlag ved behandling av dispensasjonssøknad Saken gjelder konsekvensen av at fylkesmannen
+      feilaktig behandlet dispensasjonssøknaden etter plan- og bygningsloven 2008 – og ikke etter plan- og bygningsloven 1985.
+      Jeg er kommet til at fylkesmannens vedtak er ugyldig. Fylkesmannen bes derfor om å vurdere saken på nytt.
+    reference: 2012/1840
+    source: https://www.sivilombudet.no/uttalelser/konsekvensen-av-uriktig-lovgrunnlag-ved-behandling-av-dispensasjonssoknad/
+    theme: saksbehandling
+  somb_2012_1852:
+    title: Uklar planbestemmelse må tolkes for å avklare om et tiltak er i strid med reguleringsplanen
+    reference: 2012/1852
+    source: https://www.sivilombudet.no/uttalelser/uklar-planbestemmelse-ma-tolkes-for-a-avklare-om-et-tiltak-er-i-strid-med-reguleringsplanen/
+    theme: saksbehandling
+  somb_2012_215:
+    title: Sak om plassering av tomannsbolig – pbl. § 29-4 første ledd
+    reference: 2012/215
+    source: https://www.sivilombudet.no/uttalelser/sak-om-plassering-av-tomannsbolig-pbl-%c2%a7-29-4-forste-ledd/
+    theme: avstand-hovedregel
+  somb_2011_3124:
+    title: Dispensasjon etter PBL. 2008 § 19-2 fra avstandsregelen i PLBL. 1985 § 70 nr. 2 Saken gjelder dispensasjon fra
+      avstandsregelen i plan- og bygningsloven 14. juni 1985 nr. 77 (plbl. 1985) § 70 nr. 2 for utvidelse av eksisterende
+      veranda ca. 1 meter fra nabogrensen. Naboen hevdet at verandaen førte til sjenanse og innsyn, og at vilkårene for å
+      gi dispensasjon ikke var oppfylt. Jeg er kommet til at det hefter «begrunnet tvil» ved den dispensasjonsvurderingen
+      som ble foretatt. Fylkesmannen bes derfor om å vurdere saken på nytt.
+    reference: 2011/3124
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-etter-pbl-2008-%c2%a7-19-2-fra-avstandsregelen-i-plbl-1985-%c2%a7-70-nr-2/
+    theme: saksbehandling
+  somb_2012_2498:
+    title: Endring av plangrunnlaget etter innkommet byggesøknad
+    reference: 2012/2498
+    source: https://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-innkommet-byggesoknad/
+    theme: saksbehandling
+  somb_2012_1166:
+    title: Brudd på dokumentasjonskravet ved ileggelse av byggesaksgebyr Saken gjelder ileggelse av byggesaksgebyr for behandling
+      av søknad om rammetillatelse for næringsbygg. Tiltakshaver hevdet at gebyrene var for høye og at kommunen ikke hadde
+      kunnet dokumentere at de var i tråd med selvkostprinsippet. Jeg er kommet til at fylkesmannens overprøving av kommunens
+      vedtak er mangelfull og at det foreligger «begrunnet tvil» om forhold av betydning i saken. Jeg må derfor be fylkesmannen
+      om å behandle saken på nytt.
+    reference: 2012/1166
+    source: https://www.sivilombudet.no/uttalelser/brudd-pa-dokumentasjonskravet-ved-ileggelse-av-byggesaksgebyr/
+    theme: saksbehandling
+  somb_2012_606:
+    title: Vurdering av om et reguleringsplanvedtak og et vedtak om midlertidig forbud mot tiltak var ugyldig grunnet inhabilitet
+    reference: 2012/606
+    source: https://www.sivilombudet.no/uttalelser/vurdering-av-om-et-reguleringsplanvedtak-og-et-vedtak-om-midlertidig-forbud-mot-tiltak-var-ugyldig-grunnet-inhabilitet/
+    theme: saksbehandling
+  somb_2011_2824:
+    title: Pålegg om retting – nye opplysninger om faktiske forhold på vedtakstidspunktet
+    reference: 2011/2824
+    source: https://www.sivilombudet.no/uttalelser/palegg-om-retting-nye-opplysninger-om-faktiske-forhold-pa-vedtakstidspunktet/
+    theme: saksbehandling
+  somb_2011_1327:
+    title: Manglende vurdering etter naturmangfoldloven i sak om oppføring av reinsperregjerde
+    reference: 2011/1327
+    source: https://www.sivilombudet.no/uttalelser/manglende-vurdering-etter-naturmangfoldloven-i-sak-om-oppforing-av-reinsperregjerde/
+    theme: saksbehandling
+  somb_2012_654:
+    title: Behovet for dispensasjon fra «uthulet» reguleringsplanbestemmelse
+    reference: 2012/654
+    source: https://www.sivilombudet.no/uttalelser/behovet-for-dispensasjon-fra-uthulet-reguleringsplanbestemmelse/
+    themes:
+    - avstand-hovedregel
+    - dispensasjon
+  somb_2011_1167:
+    title: Dispensasjon fra regulert utnyttelsesgrad
+    reference: 2011/1167
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-regulert-utnyttelsesgrad-2/
+    theme: saksbehandling
+  somb_2011_40:
+    title: Reguleringsplan for Lian og Kystadmarka – spørsmål om reguleringsplanen var motivert av saklige hensyn, og om usaklig
+      forskjellsbehandling, forholdet til Den europeiske menneskerettskonvensjonen og manglende begrunnelse En reguleringsplan
+      innebar blant annet at en rekke hytter som kommunen hadde vurdert å være «til nedfalls», var blitt regulert til friluftsområde
+      uten rett for eierne til å kreve innløsning. Ombudsmannen mente det forelå tvil med hensyn til om reguleringsplanen
+      var motivert ut fra saklige hensyn, og kom til at reguleringsplanen ikke kunne opprettholdes for disse eiendommenes
+      vedkommende. Fylkesmannens vedtak fremsto dessuten som mangelfullt begrunnet. Fylkesmannen ble bedt om at saken ble
+      behandlet på nytt.
+    reference: 2011/40
+    source: https://www.sivilombudet.no/uttalelser/reguleringsplan-for-lian-og-kystadmarka-sporsmal-om-reguleringsplanen-var-motivert-av-saklige-hensyn-og-om-usaklig-forskjellsbehandling-forholdet-til-den-europeiske-menneskerettskonvensjon/
+    theme: saksbehandling
+  somb_2012_823:
+    title: Pålegg om retting av ulovlig forhold – kommunen omgjorde eget vedtak under forberedende klagesaksbehandling og
+      fylkesmannens senere vedtak ble nytt førsteinstansvedtak som det var klagerett på
+    reference: 2012/823
+    source: https://www.sivilombudet.no/uttalelser/palegg-om-retting-av-ulovlig-forhold-kommunen-omgjorde-eget-vedtak-under-forberedende-klagesaksbehandling-og-fylkesmannens-senere-vedtak-ble-nytt-forsteinstansvedtak-som-det-var-klagerett-pa/
+    theme: ulovlighetsoppfoelging
+  somb_2011_1789:
+    title: Reduksjon av oppmålingsgebyr – selvkostprinsippet
+    reference: 2011/1789
+    source: https://www.sivilombudet.no/uttalelser/reduksjon-av-oppmalingsgebyr-selvkostprinsippet/
+    theme: saksbehandling
+  somb_2012_230:
+    title: Fylkesmannens informasjonsplikt ved behandling av klage etter plan- og bygningsloven
+    reference: 2012/230
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-informasjonsplikt-ved-behandling-av-klage-etter-plan-og-bygningsloven/
+    theme: saksbehandling
+  somb_2011_2256:
+    title: Fylkesmannens innvilgelse av dispensasjon uten dispensasjonssøknad og uten kommunal behandling
+    reference: 2011/2256
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-innvilgelse-av-dispensasjon-uten-dispensasjonssoknad-og-uten-kommunal-behandling/
+    themes:
+    - dispensasjon
+    - saksbehandling
+  somb_2011_666:
+    title: Manglende opplysning av reguleringsplansak Spørsmål om saka var godt nok opplyst då fylkesmannen stadfesta reguleringsplanvedtaket
+      til kommunen. Ombodsmannen kom til at saka burde ha vore grundigare opplyst. Etter ei fornya vurdering fann fylkesmannen
+      ikkje grunn til å omgjere vedtaket sitt. Ombodsmannen fann, etter ei heilskapsvurdering, ikkje grunn til å gå vidare
+      med saka.
+    reference: 2011/666
+    source: https://www.sivilombudet.no/uttalelser/manglende-opplysning-av-reguleringsplansak/
+    theme: saksbehandling
+  somb_2011_2413:
+    title: Anvendelse av overgangsbestemmelsene ved endring av dispensasjonssøknad etter ikrafttredelse av plan- og bygningsloven
+      2008
+    reference: 2011/2413
+    source: https://www.sivilombudet.no/uttalelser/anvendelse-av-overgangsbestemmelsene-ved-endring-av-dispensasjonssoknad-etter-ikrafttredelse-av-plan-og-bygningsloven-2008/
+    theme: saksbehandling
+  somb_2011_2812:
+    title: Krav til begrunnelse for vedtak om dispensasjon etter plan- og bygningsloven § 19-2
+    reference: 2011/2812
+    source: https://www.sivilombudet.no/uttalelser/krav-til-begrunnelse-for-vedtak-om-dispensasjon-etter-plan-og-bygningsloven-%c2%a7-19-2/
+    theme: dispensasjon
+  somb_2011_595:
+    title: Reguleringsplan for Lillehammer sentrum – spørsmål om fylkeskommunens innsigelsesadgang var avskåret Med bakgrunn
+      i at konkrete bygninger ikke var angitt som bevaringsverdige i et forslag til reguleringsplan, fremmet fylkeskommunen
+      innsigelse mot planen. Miljøverndepartementet kom til at fylkeskommunens innsigelsesadgang ikke var avskåret. Etter
+      klagerens syn kunne innsigelsen ha vært fremmet i forbindelse med den forutgående kommunedelplanen, som også omfattet
+      kulturminnetemaer. Ombudsmannen fant ikke grunnlag for å reise rettslige innvendinger mot Miljøverndepartementets konklusjon.
+    reference: 2011/595
+    source: https://www.sivilombudet.no/uttalelser/reguleringsplan-for-lillehammer-sentrum-sporsmal-om-fylkeskommunens-innsigelsesadgang-var-avskaret/
+    theme: saksbehandling
+  somb_2011_2155:
+    title: Overgangsbestemmelsene for plansaker i ny plan- og bygningslov
+    reference: 2011/2155
+    source: https://www.sivilombudet.no/uttalelser/overgangsbestemmelsene-for-plansaker-i-ny-plan-og-bygningslov/
+    theme: saksbehandling
+  somb_2010_2823:
+    title: Prejudisiell vurdering av reguleringsplan ved klagebehandling av rammetillatelse for oppføring av sjøboder
+    reference: 2010/2823
+    source: https://www.sivilombudet.no/uttalelser/prejudisiell-vurdering-av-reguleringsplan-ved-klagebehandling-av-rammetillatelse-for-oppforing-av-sjoboder/
+    theme: saksbehandling
+  somb_2011_1482:
+    title: Avvisning av etterhåndssøknad om tiltak på fremmed grunn – privatrettslige forhold
+    reference: 2011/1482
+    source: https://www.sivilombudet.no/uttalelser/avvisning-av-etterhandssoknad-om-tiltak-pa-fremmed-grunn-privatrettslige-forhold/
+    theme: saksbehandling
+  somb_2011_1023:
+    title: Dispensasjon etter pbl. 2008 § 19-2 fra avstandskravet i plbl. 1985 § 70 nr. 2
+    reference: 2011/1023
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-etter-pbl-2008-%c2%a7-19-2-fra-avstandskravet-i-plbl-1985-%c2%a7-70-nr-2/
+    theme: saksbehandling
+  somb_2011_237:
+    title: Avvisning av søknad under henvisning til privatrettslige forhold
+    reference: 2011/237
+    source: https://www.sivilombudet.no/uttalelser/avvisning-av-soknad-under-henvisning-til-privatrettslige-forhold/
+    theme: saksbehandling
+  somb_2011_591:
+    title: Hjemmelsgrunnlaget for pålegg om retting av dørbredder
+    reference: 2011/591
+    source: https://www.sivilombudet.no/uttalelser/hjemmelsgrunnlaget-for-palegg-om-retting-av-dorbredder/
+    theme: saksbehandling
+  somb_2011_799, tidligere sak 2008_434:
+    title: Kommuneplan for Frogn 2005 – 2017 fornyet planvedtak
+    reference: 2011/799, tidligere sak 2008/434
+    source: https://www.sivilombudet.no/uttalelser/kommuneplan-for-frogn-2005-2017-fornyet-planvedtak/
+    theme: saksbehandling
+  somb_2011_268:
+    title: Dispensasjon fra reguleringsplan
+    reference: 2011/268
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-reguleringsplan/
+    theme: saksbehandling
+  somb_2011_817:
+    title: Saksomkostninger etter forvaltningsloven § 36 annet ledd – «fyldestgjørende grunn til å kreve endring av vedtaket»
+    reference: 2011/817
+    source: https://www.sivilombudet.no/uttalelser/saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd-fyldestgjorende-grunn-til-a-kreve-endring-av-vedtaket/
+    theme: saksbehandling
+  somb_2011_1412:
+    title: Tredjemanns forhold som begrunnelse for avslag på byggesøknad
+    reference: 2011/1412
+    source: https://www.sivilombudet.no/uttalelser/tredjemanns-forhold-som-begrunnelse-for-avslag-pa-byggesoknad/
+    theme: saksbehandling
+  somb_2011_947:
+    title: Kommunes pålegg og krav om fjerning av jordvoll og hekk Eieren av en eiendom hadde i flere år fått ulike pålegg
+      og krav fra kommunen om å fjerne en hekk og en jordvoll som lå ut mot en vei. Ombudsmannen fant at flere sider ved saksbehandlingen
+      ga grunn til kritiske merknader, og ba derfor kommunen om å se på saken på nytt.
+    reference: 2011/947
+    source: https://www.sivilombudet.no/uttalelser/kommunes-palegg-og-krav-om-fjerning-av-jordvoll-og-hekk/
+    theme: saksbehandling
+  somb_2011_87:
+    title: Forholdet mellom omregulering og dispensasjon fra reguleringsplan
+    reference: 2011/87
+    source: https://www.sivilombudet.no/uttalelser/forholdet-mellom-omregulering-og-dispensasjon-fra-reguleringsplan/
+    theme: naturfare
+  somb_2010_2416:
+    title: Fradeling av tomteparsell i friluftsområde Saken gjaldt kommunens adgang til å nekte fradeling av tomteparsell.
+      Avslaget ble begrunnet med at tiltaket var i strid med reguleringsformålet, selv om parsellen etter fradelingen skulle
+      ha samme reguleringsformål som før. Fradeling og sammenføyning av parsellen med fritidseiendommen ville på sikt kunne
+      innebære en økt og/eller endret faktisk bruk av arealet. Ombudsmannen fant på denne bakgrunn – under noe tvil – ikke
+      tiltrekkelig grunnlag for å rette avgjørende rettslige innvendinger mot fylkesmannens avgjørelse
+    reference: 2010/2416
+    source: https://www.sivilombudet.no/uttalelser/fradeling-av-tomteparsell-i-friluftsomrade/
+    theme: saksbehandling
+  somb_2010_3197:
+    title: Forståelsen av vedtak om plassering av uthus og anneks
+    reference: 2010/3197
+    source: https://www.sivilombudet.no/uttalelser/forstaelsen-av-vedtak-om-plassering-av-uthus-og-anneks/
+    theme: saksbehandling
+  somb_2011_585:
+    title: Inhabilitet hos saksbehandler hos settefylkesmann
+    reference: 2011/585
+    source: https://www.sivilombudet.no/uttalelser/inhabilitet-hos-saksbehandler-hos-settefylkesmann/
+    theme: saksbehandling
+  somb_2011_571:
+    title: Melding om oppføring av naust og moloer – spørsmål om utredningsplikt og avbrytelse av klagefrist ved elektronisk
+      klage
+    reference: 2011/571
+    source: https://www.sivilombudet.no/uttalelser/melding-om-oppforing-av-naust-og-moloer-sporsmal-om-utredningsplikt-og-avbrytelse-av-klagefrist-ved-elektronisk-klage/
+    theme: saksbehandling
+  somb_2010_3235:
+    title: Virkningen av midlertidig bygge- og deleforbud for tidligere innsendt søknad om rammetillatelse – betydningen av
+      om søknaden var «fullstendig»
+    reference: 2010/3235
+    source: https://www.sivilombudet.no/uttalelser/virkningen-av-midlertidig-bygge-og-deleforbud-for-tidligere-innsendt-soknad-om-rammetillatelse-betydningen-av-om-soknaden-var-fullstendig/
+    theme: saksbehandling
+  somb_2011_709:
+    title: Reguleringsplan – utilstrekkelig vurdering av alternative plasseringer for industriområde
+    reference: 2011/709
+    source: https://www.sivilombudet.no/uttalelser/reguleringsplan-utilstrekkelig-vurdering-av-alternative-plasseringer-for-industriomrade/
+    theme: saksbehandling
+  somb_2011_522:
+    title: Olje- og energidepartementets saksbehandling i en sak om konsesjon til vindkraftverk
+    reference: 2011/522
+    source: https://www.sivilombudet.no/uttalelser/olje-og-energidepartementets-saksbehandling-i-en-sak-om-konsesjon-til-vindkraftverk/
+    theme: saksbehandling
+  somb_2011_720:
+    title: Endring av plangrunnlaget etter mottak av byggesøknad
+    reference: 2011/720
+    source: https://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-mottak-av-byggesoknad/
+    theme: saksbehandling
+  somb_2011_730:
+    title: Endring av det materielle rettsgrunnlaget i søkerens disfavør gjennom rettsstridig opptreden fra forvaltningen
+      – spørsmål om bortfall av rammetillatelse
+    reference: 2011/730
+    source: https://www.sivilombudet.no/uttalelser/endring-av-det-materielle-rettsgrunnlaget-i-sokerens-disfavor-gjennom-rettsstridig-opptreden-fra-forvaltningen-sporsmal-om-bortfall-av-rammetillatelse/
+    theme: saksbehandling
+  somb_2010_14:
+    title: Avvisning av søknad – rettskraftsvirkninger av forvaltningsvedtak
+    reference: 2010/14
+    source: https://www.sivilombudet.no/uttalelser/avvisning-av-soknad-rettskraftsvirkninger-av-forvaltningsvedtak/
+    theme: saksbehandling
+  somb_2010_108:
+    title: Fradeling av tomt til fritidsformål
+    reference: 2010/108
+    source: https://www.sivilombudet.no/uttalelser/fradeling-av-tomt-til-fritidsformal/
+    theme: saksbehandling
+  somb_2009_2897:
+    title: Reglene om utbyggingsavtaler – virkningene av brudd på plan- og bygningsloven 2008 § 17-4 femte ledd
+    reference: 2009/2897
+    source: https://www.sivilombudet.no/uttalelser/reglene-om-utbyggingsavtaler-virkningene-av-brudd-pa-plan-og-bygningsloven-2008-%c2%a7-17-4-femte-ledd/
+    theme: saksbehandling
+  somb_2010_1516:
+    title: Henstilling til Halden kommune om undersøkelser av mulige misligheter
+    reference: 2010/1516
+    source: https://www.sivilombudet.no/uttalelser/henstilling-til-halden-kommune-om-undersokelser-av-mulige-misligheter/
+    theme: saksbehandling
+  somb_2009_1939:
+    title: Avslag på søknad om dispensasjon for utvidelse av brygge på strandeiendom regulert til friområde Avslag på søknad
+      om dispensasjon fra reguleringsplan for å oppgradere og utvide en brygge. Eiendommen var i reguleringsplanen avsatt
+      til friområde, men kommunen hadde ingen planer om å gjennomføre planen. Ombudsmannen kom til at reguleringsplanen ikke
+      kunne anses for å ha falt bort, selv om kommunen ikke hadde gjennomført den. Det var heller ikke grunnlag for å kritisere
+      myndighetene for å ha lagt vesentlig vekt på nasjonale strandsoneinteresser.
+    reference: 2009/1939
+    source: https://www.sivilombudet.no/uttalelser/avslag-pa-soknad-om-dispensasjon-for-utvidelse-av-brygge-pa-strandeiendom-regulert-til-friomrade/
+    theme: saksbehandling
+  somb_2009_1588:
+    title: Dekning av saksomkostninger etter forvaltningsloven § 36 annet ledd
+    reference: 2009/1588
+    source: https://www.sivilombudet.no/uttalelser/dekning-av-saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd/
+    theme: saksbehandling
+  somb_2009_979:
+    title: Dispensasjon fra byggeforbudet i strandsonen og kommuneplanens LNF-formål for oppføring av badehus
+    reference: 2009/979
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-byggeforbudet-i-strandsonen-og-kommuneplanens-lnf-formal-for-oppforing-av-badehus/
+    theme: saksbehandling
+  somb_2009_210:
+    title: Gebyr for behandling av privat reguleringsforslag
+    reference: 2009/210
+    source: https://www.sivilombudet.no/uttalelser/gebyr-for-behandling-av-privat-reguleringsforslag/
+    theme: saksbehandling
+  somb_2009_2923:
+    title: Tillatelse til oppføring av veranda – omgjøringsadgang og saksbehandling Kommunen omgjorde en tillatelse den hadde
+      gitt til oppføring av veranda til halvpart av tomannsbolig med den begrunnelse at tillatelsen var ugyldig. Fylkesmannen
+      opprettholdt omgjøringsvedtaket, til tross for at han anså den opprinnelige tillatelsen for å være gyldig. Ombudsmannen
+      kom til at det heftet tvil ved det rettslige grunnlaget fylkesmannen bygget stadfestelsesvedtaket på, og at saksbehandlingen
+      forut for vedtaket var mangelfull. Fylkesmannen ble bedt om å oppheve vedtaket og å behandle saken på nytt.
+    reference: 2009/2923
+    source: https://www.sivilombudet.no/uttalelser/tillatelse-til-oppforing-av-veranda-omgjoringsadgang-og-saksbehandling/
+    theme: saksbehandling
+  somb_2009_1635:
+    title: Klage på manglende byggesaksbehandling av terrengendringer Skien kommune ga 12. november 2004 bl.a. tillatelse
+      til terrenginngrep på eiendommen X. Tillatelsen ble stadfestet 6. juni 2005 av Fylkesmannen i Telemark. A (heretter
+      klagerne) henvendte seg til Kommunal- og regionaldepartementet med begjæring om omgjøring. Departementet fant ikke grunn
+      til å omgjøre fylkesmannens vedtak. Klagerne henvendte seg deretter til ombudsmannen. I brev 13. juli 2006 ble de orientert
+      om at saken var foreldet for klagebehandling hos ombudsmannen.
+    reference: 2009/1635
+    source: https://www.sivilombudet.no/uttalelser/klage-pa-manglende-byggesaksbehandling-av-terrengendringer/
+    theme: saksbehandling
+  somb_2009_533:
+    title: Plassering av bygg over vann- og avløpsledning – plbl. §§ 70 og 7
+    reference: 2009/533
+    source: https://www.sivilombudet.no/uttalelser/plassering-av-bygg-over-vann-og-avlopsledning-plbl-%c2%a7%c2%a7-70-og-7/
+    theme: saksbehandling
+  somb_2009_767:
+    title: Søknadsplikt for tennisbane med gjerde og lysstolper
+    reference: 2009/767
+    source: https://www.sivilombudet.no/uttalelser/soknadsplikt-for-tennisbane-med-gjerde-og-lysstolper/
+    theme: saksbehandling
+  somb_2009_1936:
+    title: Fylkesmannens adgang til omgjøring av underliggende reguleringsvedtak ved behandling av klage over byggetillatelse
+    reference: 2009/1936
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-adgang-til-omgjoring-av-underliggende-reguleringsvedtak-ved-behandling-av-klage-over-byggetillatelse/
+    theme: naturfare
+  somb_2009_424:
+    title: Egengodkjenning av reguleringsplan – frist for innsigelse
+    reference: 2009/424
+    source: https://www.sivilombudet.no/uttalelser/egengodkjenning-av-reguleringsplan-frist-for-innsigelse/
+    theme: infrastruktur-tilknytning
+  somb_2009_2016:
+    title: Reguleringsplan – hensynet til barn og unge
+    reference: 2009/2016
+    source: https://www.sivilombudet.no/uttalelser/reguleringsplan-hensynet-til-barn-og-unge/
+    theme: infrastruktur-tilknytning
+  somb_2009_196:
+    title: Plan- og bygningsetatens behandling av byggesak på eiendom som senere ble omfattet av vedtak om midlertidig dele-
+      og byggeforbud
+    reference: 2009/196
+    source: https://www.sivilombudet.no/uttalelser/plan-og-bygningsetatens-behandling-av-byggesak-pa-eiendom-som-senere-ble-omfattet-av-vedtak-om-midlertidig-dele-og-byggeforbud/
+    theme: saksbehandling
+  somb_2009_1402:
+    title: Fylkesmannens prøvelsesadgang i reguleringssaker og lovligheten av regulering til fellesområde for bading
+    reference: 2009/1402
+    source: https://www.sivilombudet.no/uttalelser/fylkesmannens-provelsesadgang-i-reguleringssaker-og-lovligheten-av-regulering-til-fellesomrade-for-bading/
+    theme: infrastruktur-tilknytning
+  somb_2009_1608:
+    title: Feil ved oppmåling av eiendom
+    reference: 2009/1608
+    source: https://www.sivilombudet.no/uttalelser/feil-ved-oppmaling-av-eiendom/
+    theme: saksbehandling
+  somb_2009_260:
+    title: Kravet om at byggetomten skal være «sikret lovlig atkomst til veg som er åpen for alminnelig ferdsel»
+    reference: 2009/260
+    source: https://www.sivilombudet.no/uttalelser/kravet-om-at-byggetomten-skal-vaere-sikret-lovlig-atkomst-til-veg-som-er-apen-for-alminnelig-ferdsel/
+    theme: saksbehandling
+  somb_2009_1233:
+    title: Krav til reell toinstansbehandling – sak om avkjørsel fra riksvei
+    reference: 2009/1233
+    source: https://www.sivilombudet.no/uttalelser/krav-til-reell-toinstansbehandling-sak-om-avkjorsel-fra-riksvei/
+    theme: saksbehandling
+  somb_2009_1306:
+    title: Unnlatt varsling om reguleringsendring og spørsmål om fylkesmannen var inhabil i klagesak
+    reference: 2009/1306
+    source: https://www.sivilombudet.no/uttalelser/unnlatt-varsling-om-reguleringsendring-og-sporsmal-om-fylkesmannen-var-inhabil-i-klagesak/
+    theme: saksbehandling
+  somb_2008_2767:
+    title: Riving og gjenoppføring av tilbygg i Grimstad kommune – private rettsforholds betydning for bygningsmyndighetens
+      saksbehandling
+    reference: 2008/2767
+    source: https://www.sivilombudet.no/uttalelser/riving-og-gjenoppforing-av-tilbygg-i-grimstad-kommune-private-rettsforholds-betydning-for-bygningsmyndighetens-saksbehandling/
+    theme: saksbehandling
+  somb_2009_1336:
+    title: Dispensasjon fra reglene om minste avstand til nabogrense
+    reference: 2009/1336
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-reglene-om-minste-avstand-til-nabogrense/
+    theme: saksbehandling
+  somb_2009_717:
+    title: Eiendomsskatt i Kragerø kommune – ulike takseringsmetoder for fritidseiendom og boligeiendom
+    reference: 2009/717
+    source: https://www.sivilombudet.no/uttalelser/eiendomsskatt-i-kragero-kommune-ulike-takseringsmetoder-for-fritidseiendom-og-boligeiendom/
+    theme: saksbehandling
+  somb_2009_1191:
+    title: Behandling av søknad om byggetillatelse – «Småhusplanen» i Oslo kommune
+    reference: 2009/1191
+    source: https://www.sivilombudet.no/uttalelser/behandling-av-soknad-om-byggetillatelse-smahusplanen-i-oslo-kommune/
+    theme: saksbehandling
+  somb_2008_2300:
+    title: Statens erstatningsansvar for ugyldige vedtak – midlertidig bruk av utenlandsregistert motorvogn
+    reference: 2008/2300
+    source: https://www.sivilombudet.no/uttalelser/statens-erstatningsansvar-for-ugyldige-vedtak-midlertidig-bruk-av-utenlandsregistert-motorvogn/
+    theme: saksbehandling
+  somb_2009_752:
+    title: Mangelfull vurdering ved dispensasjon fra avstandsregelen i plan- og bygningsloven § 70 nr. 2
+    reference: 2009/752
+    source: https://www.sivilombudet.no/uttalelser/mangelfull-vurdering-ved-dispensasjon-fra-avstandsregelen-i-plan-og-bygningsloven-%c2%a7-70-nr-2/
+    theme: saksbehandling
+  somb_2009_535:
+    title: Tilbakekall av godkjenning som lotteriverdig organisasjon – saksbehandlingen, politianmeldelse og uttalelser til
+      media
+    reference: 2009/535
+    source: https://www.sivilombudet.no/uttalelser/tilbakekall-av-godkjenning-som-lotteriverdig-organisasjon-saksbehandlingen-politianmeldelse-og-uttalelser-til-media/
+    theme: saksbehandling
+  somb_2008_1395:
+    title: Adkomst ved oppføring av garasje – privatrettslige forhold Spørsmål om plan- og bygningsloven § 66 nr. 1 kom til
+      anvendelse, slik at Fylkesmannen i Vestfold i en byggesak prejudisielt skulle ha tatt stilling til om veiforbindelsen
+      til tomta var «sikret». Ombudsmannen kom til at det ikke kunne rettes rettslige innvendinger mot fylkesmannens oppfatning
+      om at bestemmelsen ikke kom til anvendelse, da tomta før omsøkte byggetiltak var sikret atkomst.
+    reference: 2008/1395
+    source: https://www.sivilombudet.no/uttalelser/adkomst-ved-oppforing-av-garasje-privatrettslige-forhold/
+    theme: saksbehandling
+  somb_2007_2262:
+    title: Inngåelse av utbyggingsavtale før vedtakelse av reguleringsplan samt privat finansiering av saksbehandlingen Sande
+      kommune inngikk utbyggingsavtale før reguleringsplanen for området var ferdig behandlet og vedtatt. Det ble også inngått
+      avtale om at utbyggeren skulle dekke store deler av kommunens kostnader ved behandlingen av utbyggerens forslag til
+      reguleringsplan. Saken reiste spørsmål både om betydningen av at utbyggingsavtalen ble inngått før vedtakelsen av planen
+      og om betydningen av den private finansieringen av saksbehandlingen. Ombudsmannen kom til at begge forholdene innebar
+      mangler ved vedtaket.
+    reference: 2007/2262
+    source: https://www.sivilombudet.no/uttalelser/inngaelse-av-utbyggingsavtale-for-vedtakelse-av-reguleringsplan-samt-privat-finansiering-av-saksbehandlingen/
+    theme: saksbehandling
+  somb_2008_1561:
+    title: Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet
+      Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde
+      rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter
+      kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende
+      merknader.
+    reference: 2008/1561
+    source: https://www.sivilombudet.no/uttalelser/bygningsmyndighetenes-adgang-til-a-unnlate-bruk-av-sanksjoner-mot-ulovlig-byggetiltak/
+    theme: saksbehandling
+  somb_2007_1890:
+    title: Gebyrberegning ved behandling av privat reguleringsforslag var i samsvar med selvkostprinsippet
+    reference: 2007/1890
+    source: https://www.sivilombudet.no/uttalelser/gebyrberegning-ved-behandling-av-privat-reguleringsforslag-var-i-samsvar-med-selvkostprinsippet/
+    theme: infrastruktur-tilknytning
+  somb_2008_2545:
+    title: Dispensasjon fra plan- og bygningsloven § 70 nr. 2.
+    reference: 2008/2545
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-plan-og-bygningsloven-%c2%a7-70-nr-2/
+    theme: saksbehandling
+  somb_2008_985:
+    title: Dispensasjon etter plan- og bygningsloven – spørsmål om det var gitt tilstrekkelig begrunnelse og om saken var
+      godt nok opplyst
+    reference: 2008/985
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-etter-plan-og-bygningsloven-sporsmal-om-det-var-gitt-tilstrekkelig-begrunnelse-og-om-saken-var-godt-nok-opplyst/
+    theme: saksbehandling
+  somb_2007_1992:
+    title: Regulering av hyttetomter ved etablering av skjærgårdspark
+    reference: 2007/1992
+    source: https://www.sivilombudet.no/uttalelser/regulering-av-hyttetomter-ved-etablering-av-skjaergardspark/
+    theme: infrastruktur-tilknytning
+  somb_2008_1325:
+    title: Beregning av avstand til nabogrense I en sak om oppføring av tilbygg og terrasse, og beregning av avstandskravet
+      i plan- og bygningsloven (plbl.) § 70 nr. 2, la fylkesmannen i et omgjøringsvedtak til grunn at terrassen var å anse
+      som et «fremspring», jf. TEK § 4-3. Ombudsmannen kom til at det forelå begrunnet tvil om fylkesmannen hadde rettslig
+      grunnlag for vedtaket og ba fylkesmannen om å vurdere saken på nytt.
+    reference: 2008/1325
+    source: https://www.sivilombudet.no/uttalelser/beregning-av-avstand-til-nabogrense/
+    theme: saksbehandling
+  somb_2007_928:
+    title: Dispensasjon for bygging av vei i LNF-område
+    reference: 2007/928
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-for-bygging-av-vei-i-lnf-omrade/
+    theme: saksbehandling
+  somb_2007_1783:
+    title: Vurderingen av anførsel om usaklig forskjellsbehandling i sak om dispensasjon etter plan- og bygningsloven
+    reference: 2007/1783
+    source: https://www.sivilombudet.no/uttalelser/vurderingen-av-anforsel-om-usaklig-forskjellsbehandling-i-sak-om-dispensasjon-etter-plan-og-bygningsloven/
+    theme: saksbehandling
+  somb_2008_961:
+    title: Konsesjon til gruvedrift – sakens opplysning
+    reference: 2008/961
+    source: https://www.sivilombudet.no/uttalelser/konsesjon-til-gruvedrift-sakens-opplysning/
+    theme: saksbehandling
+  somb_2007_1279:
+    title: Beregning av byggesaksgebyr – plikten til å dokumentere at gebyret er i samsvar med selvkostprinsippet
+    reference: 2007/1279
+    source: https://www.sivilombudet.no/uttalelser/beregning-av-byggesaksgebyr-plikten-til-a-dokumentere-at-gebyret-er-i-samsvar-med-selvkostprinsippet/
+    theme: saksbehandling
+  somb_2008_405:
+    title: Kommunens adgang til å unnlate å forfølge et ulovlig tiltak Ombudsmannen kom til at det kunne reises tvil om veiarbeidene
+      var av «bagatellmessig betydning» jf. plan- og bygningsloven § 116 b annet ledd, og kommunen ble bedt om å vurdere saken
+      på nytt.
+    reference: 2008/405
+    source: https://www.sivilombudet.no/uttalelser/kommunens-adgang-til-a-unnlate-a-forfolge-et-ulovlig-tiltak/
+    theme: soknadsplikt
+  somb_2008_365:
+    title: Tillatelse til snøscooterkjøring – lovlighetskontroll Saken gjelder klage på Fylkesmannen i Sør-Trøndelags lovlighetskontroll
+      etter kommuneloven 25. september 1992 nr. 107 (koml.) § 59 nr. 5, jf. nr. 4, der Røros kommunes tillatelse til «snøscootersafari»
+      ble opphevet. Fylkemannen konkluderte med at det ikke forelå «særlige grunner», jf. plan- og bygningsloven 14. juni
+      1985 nr. 77 (plbl.) § 7, for å kunne dispensere fra kommunedelplanen, og at tillatelsen dermed var ugyldig. Ombudsmannen
+      kom til at det ikke kunne rettes avgjørende rettslige innvendinger mot fylkesmannens vedtak.
+    reference: 2008/365
+    source: https://www.sivilombudet.no/uttalelser/tillatelse-til-snoscooterkjoring-lovlighetskontroll/
+    theme: saksbehandling
+  somb_2007_2389:
+    title: Dispensasjon fra kommuneplanens arealdel for riving av eksisterende og oppføring av nytt båthus
+    reference: 2007/2389
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-kommuneplanens-arealdel-for-riving-av-eksisterende-og-oppforing-av-nytt-bathus/
+    theme: saksbehandling
+  somb_2007_1914:
+    title: Dispensasjon for gjenoppbygging/forlengelse av brygge
+    reference: 2007/1914
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-for-gjenoppbyggingforlengelse-av-brygge/
+    theme: saksbehandling
+  somb_2007_2067:
+    title: Manglende behandling av byggesøknad i påvente av vedtak om midlertidig dele- og byggeforbud
+    reference: 2007/2067
+    source: https://www.sivilombudet.no/uttalelser/manglende-behandling-av-byggesoknad-i-pavente-av-vedtak-om-midlertidig-dele-og-byggeforbud/
+    theme: saksbehandling
+  somb_2007_1423:
+    title: Dispensasjon fra reguleringsplikten for større bygge- og anleggsarbeider
+    reference: 2007/1423
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-reguleringsplikten-for-storre-bygge-og-anleggsarbeider/
+    theme: gebyr
+  somb_2007_1084:
+    title: Vilkår for dispensasjon etter plan- og bygningsloven – saklig sammenheng og forholdsmessighet Spørsmål om lovligheten
+      av vilkår for dispensasjon fra byggeforbudet i strandsonen og kommuneplanens arealdel (LNF-område). Fylkesmannen i Østfold
+      ga som settefylkesmann dispensasjon på vilkår blant annet av at en flaggstang og et naust ble fjernet. Ombudsmannen
+      fant ikke grunn til å rette avgjørende rettslige innvendinger mot fylkesmannens vurderinger i saken.
+    reference: 2007/1084
+    source: https://www.sivilombudet.no/uttalelser/vilkar-for-dispensasjon-etter-plan-og-bygningsloven-saklig-sammenheng-og-forholdsmessighet/
+    theme: saksbehandling
+  somb_2007_1086:
+    title: Vilkår oppstilt i forbindelse med innvilgelse av dispensasjon fra plan- og bygningsloven § 17-2 og kommuneplanens
+      arealdel for utlegging av flytebrygge
+    reference: 2007/1086
+    source: https://www.sivilombudet.no/uttalelser/vilkar-oppstilt-i-forbindelse-med-innvilgelse-av-dispensasjon-fra-plan-og-bygningsloven-%c2%a7-17-2-og-kommuneplanens-arealdel-for-utlegging-av-flytebrygge/
+    theme: saksbehandling
+  somb_2007_1360:
+    title: Reduksjon av krav om saksomkostninger etter forvaltningsloven – nødvendighetskriteriet
+    reference: 2007/1360
+    source: https://www.sivilombudet.no/uttalelser/reduksjon-av-krav-om-saksomkostninger-etter-forvaltningsloven-nodvendighetskriteriet/
+    theme: saksbehandling
+  somb_2007_1345:
+    title: Fellingstillatelse for hjort på nabovald – rettslig klageinteresse Direktoratet for naturforvaltning la til grunn
+      at grunneiere i nabovald ikke hadde klagerett på vedtak om fellingstillatelse for hjort. Ombudsmannen kom til at direktoratet
+      hadde tatt et for snevert utgangspunkt, og uttalte at spørsmålet om klagerett etter forvaltningsloven § 28 måtte avgjøres
+      konkret. Direktoratet ble bedt om å vurdere spørsmålet om rettslig klageinteresse på nytt. Direktoratet for naturforvaltning
+      behandlet saken på nytt og konkluderte med at A skulle gis klagerett.
+    reference: 2007/1345
+    source: https://www.sivilombudet.no/uttalelser/fellingstillatelse-for-hjort-pa-nabovald-rettslig-klageinteresse/
+    theme: saksbehandling
+  somb_2007_124:
+    title: Dispensasjon for oppføring av leilighetsbygg
+    reference: 2007/124
+    source: https://www.sivilombudet.no/uttalelser/dispensasjon-for-oppforing-av-leilighetsbygg/
+    themes:
+    - naturfare
+    - unntak-soknadsplikt
+  somb_2007_506:
+    title: Tolking av reguleringsplan i forbindelse med søknad om utbygging av et naustområde
+    reference: 2007/506
+    source: https://www.sivilombudet.no/uttalelser/tolking-av-reguleringsplan-i-forbindelse-med-soknad-om-utbygging-av-et-naustomrade/
+    theme: saksbehandling
+  somb_2007_450:
+    title: Pålegg om undersøkelser etter kulturminneloven § 9 Ombudsmannen mente at selv om det var hjemmel i kulturminneloven
+      § 9 for å sette flateavdekking som betingelse for å komme videre i en reguleringsprosess, var det ikke gitt en god nok
+      begrunnelse for at inngrepet var forholdsmessig og nødvendig. Hordaland fylkeskommune fastholdt etter en ny vurdering
+      at det måtte gjøres undersøkelser etter kulturminneloven § 9 før det kunne gis uttalelse til planforslaget. Etter dette
+      fant ombudsmannen å kunne la saken bero.
+    reference: 2007/450
+    source: https://www.sivilombudet.no/uttalelser/palegg-om-undersokelser-etter-kulturminneloven-%c2%a7-9/
+    theme: saksbehandling
+  somb_2007_575:
+    title: Oppføring av kårbolig i LNF-område – utilstrekkelig vurdering
+    reference: 2007/575
+    source: https://www.sivilombudet.no/uttalelser/oppforing-av-karbolig-i-lnf-omrade-utilstrekkelig-vurdering/
+    theme: soknadsplikt
+  somb_2007_312:
+    title: Spørsmål om hvilke krav som stilles til et dispensasjonsvedtak
+    reference: 2007/312
+    source: https://www.sivilombudet.no/uttalelser/sporsmal-om-hvilke-krav-som-stilles-til-et-dispensasjonsvedtak/
+    theme: saksbehandling
+  somb_2007_985:
+    title: Unnlatt bruk av sanksjon mot ulovlig tiltak Bygningsmyndigheten hadde unnlatt å ilegge sanksjoner mot en brygge
+      og kran som var oppført uten søknad eller melding. Naboene mente at bygningsmyndighetene ikke har gyldig rettsgrunnlag
+      for en slik unnlatelse. Ombudsmannen kom til at det var tvilsomt om fylkesmannens vedtak var forankret i et holdbart
+      rettsgrunnlag. Fylkesmannen ble derfor bedt om å behandle saken på nytt.
+    reference: 2007/985
+    source: https://www.sivilombudet.no/uttalelser/unnlatt-bruk-av-sanksjon-mot-ulovlig-tiltak/
+    theme: saksbehandling
+  somb_2007_953:
+    title: Kontroll med anvendelsen av selvkostprinsippet Flere kommunale tjenester har selvkost som øvre grense for hva som
+      lovlig kan kreves i gebyr. Beregningen av selvkost reiser til dels kompliserte rettslige og regnskapsmessige problemstillinger,
+      og det er vanskelig for den enkelte borger å kontrollere at reglene er fulgt. Etter å ha mottatt flere klager om emnet
+      tilskrev ombudsmannen Kommunal- og regionaldepartementet og stilte enkelte spørsmål omkring selvkostprinsippet. Ombudsmannen
+      fant departementets svar oppklarende, men knyttet merknader til enkelte punkter.
+    reference: 2007/953
+    source: https://www.sivilombudet.no/uttalelser/kontroll-med-anvendelsen-av-selvkostprinsippet/
+    theme: saksbehandling
+  somb_2006_2066:
+    title: Oppreisning for oversittelse av klagefrist i byggesak
+    reference: 2006/2066
+    source: https://www.sivilombudet.no/uttalelser/oppreisning-for-oversittelse-av-klagefrist-i-byggesak/
+    theme: saksbehandling
+  somb_2007_474:
+    title: Om nabo som hadde samtykket i tiltak gjennom signatur på nabovarsel hadde rettslig klageinteresse
+    reference: 2007/474
+    source: https://www.sivilombudet.no/uttalelser/om-nabo-som-hadde-samtykket-i-tiltak-gjennom-signatur-pa-nabovarsel-hadde-rettslig-klageinteresse/
+    theme: saksbehandling
+  somb_2007_737:
+    title: Størrelsen på behandlingsgebyr for ulovlig byggearbeid
+    reference: 2007/737
+    source: https://www.sivilombudet.no/uttalelser/storrelsen-pa-behandlingsgebyr-for-ulovlig-byggearbeid/
+    theme: saksbehandling
+  somb_2007_1152:
+    title: Mellombels dispensasjon frå kommuneplanen sin arealdel
+    reference: 2007/1152
+    source: https://www.sivilombudet.no/uttalelser/mellombels-dispensasjon-fra-kommuneplanen-sin-arealdel/
+    theme: saksbehandling
+  somb_2006_1631:
+    title: Vilkår om deltakelse i fellesareal ved fradeling av eiendom I en tillatelse til fradeling etter plan- og bygningsloven
+      satte Asker kommune som vilkår at tiltakshaveren ervervet bruksrett til felles lekeareal i området. Lekearealet var
+      i reguleringskartet avsatt til fellesareal, men planen inneholdt ingen nærmere opplysninger om hvilke eiendommer som
+      skulle tilknyttes arealet. Saken har først og fremst reist spørsmål om vilkåret har tilstrekkelig hjemmel i plan- og
+      bygningsloven § 67a.
+    reference: 2006/1631
+    source: https://www.sivilombudet.no/uttalelser/vilkar-om-deltakelse-i-fellesareal-ved-fradeling-av-eiendom/
+    theme: saksbehandling
+  somb_2007_810:
+    title: Oppføring av hytte i Tinn kommune
+    reference: 2007/810
+    source: https://www.sivilombudet.no/uttalelser/oppforing-av-hytte-i-tinn-kommune/
+    theme: saksbehandling
+  somb_2012_1956:
+    title: Spørsmål om angivelse av takvinkel lå innenfor hva myndighetene kunne bestemme etter høyde- og plasseringsbestemmelsen
+      i pbl. 29-4 første ledd
+    reference: 2012/1956
+    source: https://www.sivilombudet.no/uttalelser/sporsmal-om-angivelse-av-takvinkel-la-innenfor-hva-myndighetene-kunne-bestemme-etter-hoyde-og-plasseringsbestemmelsen-i-pbl-29-4-forste-ledd/
+    theme: saksbehandling
