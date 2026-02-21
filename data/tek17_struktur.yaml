@@ -1,0 +1,292 @@
+law:
+  id: tek17
+  title: Byggteknisk forskrift
+  full_title: Forskrift om tekniske krav til byggverk
+  short_title: TEK17
+  date: "2017-06-19"
+  number: 840
+  reference: FOR-2017-06-19-840
+  effective_date: "2017-07-01"
+  ministry: Kommunal- og distriktsdepartementet
+  authority: Direktoratet for byggkvalitet
+
+parts:
+  1:
+    title: Generelle bestemmelser
+    chapters: [1, 2, 3, 4, 5]
+  2:
+    title: Naturpåkjenninger, uteareal og ytre miljø
+    chapters: [6, 7, 8, 9]
+  3:
+    title: Krav til byggverk
+    chapters: [10, 11, 12, 13, 14, 15]
+  4:
+    title: Diverse bestemmelser
+    chapters: [16, 17, 18]
+
+chapters:
+  1:
+    title: Felles bestemmelser
+    sections:
+      "1-1": Formål
+      "1-2": Forskriftens anvendelse på særskilte tiltak
+      "1-3": Definisjoner
+
+  2:
+    title: Dokumentasjon for oppfyllelse av krav
+    sections:
+      "2-1": Dokumentasjon for oppfyllelse av krav. Generelt
+      "2-2": Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering
+      "2-3": Dokumentasjon for oppfyllelse av ytelser. Produksjonsunderlag
+      "2-4": Dokumentasjon av utførelsen
+
+  3:
+    title: Dokumentasjon av byggevarer
+    sections:
+      "3-1": Dokumentasjon av byggevarer
+
+  4:
+    title: Dokumentasjon for forvaltning, drift og vedlikehold (FDV)
+    sections:
+      "4-1": Dokumentasjon for driftsfasen
+      "4-2": Oppbevaring av dokumentasjon for driftsfasen
+
+  5:
+    title: Grad av utnytting
+    sections:
+      "5-1": Fastsetting av grad av utnytting
+      "5-2": Bebygd areal (BYA)
+      "5-3": Prosent bebygd areal (%‑BYA)
+      "5-4": Bruksareal (BRA)
+      "5-5": Prosent bruksareal (%‑BRA)
+      "5-6": Minste uteoppholdsareal (MUA)
+      "5-7": Parkeringsareal
+      "5-8": Tomt
+      "5-9": Bygningers høyde
+
+  6:
+    title: Beregnings- og måleregler
+    sections:
+      "6-1": Etasjeantall
+      "6-2": Høyde
+      "6-3": Avstand
+      "6-4": Areal
+      "6-5": Frittliggende bygning
+
+  7:
+    title: Sikkerhet mot naturpåkjenninger
+    sections:
+      "7-1": Generelle krav om sikkerhet mot naturpåkjenninger
+      "7-2": Sikkerhet mot flom og stormflo
+      "7-3": Sikkerhet mot skred
+      "7-4": Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred
+
+  8:
+    title: Opparbeidet uteareal
+    sections:
+      "8-1": Opparbeidet uteareal
+      "8-2": Opparbeidet uteareal med krav om universell utforming
+      "8-3": Uteoppholdsareal
+      "8-4": Generelle krav til gangatkomst og ganglinjer
+      "8-5": Gangatkomst til bygning med boenhet
+      "8-6": Gangatkomst til byggverk med krav om universell utforming
+      "8-7": Gangatkomst til uteoppholdsareal med krav om universell utforming
+      "8-8": Parkeringsplass, annet oppstillingsareal og kjøreatkomst
+      "8-9": Trapp i uteareal
+      "8-10": Plassering av byggverk (opphevet)
+
+  9:
+    title: Ytre miljø
+    sections:
+      "9-1": Generelle krav til ytre miljø
+      "9-2": Helse- og miljøfarlige stoffer
+      "9-3": Forurensning i grunnen
+      "9-4": Utvalgte naturtyper
+      "9-5": Byggavfall og ombruk
+      "9-6": Avfallsplan
+      "9-7": Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering
+      "9-8": Avfallssortering
+      "9-9": Sluttrapport for faktisk disponering av avfall
+      "9-10": Utslippskrav til vedovner
+
+  10:
+    title: Konstruksjonssikkerhet
+    sections:
+      "10-1": Personlig og materiell sikkerhet
+      "10-2": Konstruksjonssikkerhet
+      "10-3": Nedfall fra og sammenstøt med byggverk
+
+  11:
+    title: Sikkerhet ved brann
+    subparts:
+      I:
+        title: Generelle krav til sikkerhet ved brann
+        sections: ["11-1", "11-2", "11-3"]
+      II:
+        title: Bæreevne og stabilitet ved brann og eksplosjon
+        sections: ["11-4", "11-5"]
+      III:
+        title: Tiltak mot antennelse, utvikling og spredning av brann og røyk
+        sections: ["11-6", "11-7", "11-8", "11-9", "11-10"]
+      IV:
+        title: Tilrettelegging for rømning og redning
+        sections: ["11-11", "11-12", "11-13", "11-14", "11-15"]
+      V:
+        title: Tilrettelegging for slokking
+        sections: ["11-16", "11-17"]
+    sections:
+      "11-1": Sikkerhet ved brann
+      "11-2": Risikoklasser
+      "11-3": Brannklasser
+      "11-4": Bæreevne og stabilitet
+      "11-5": Sikkerhet ved eksplosjon
+      "11-6": Tiltak mot brannspredning mellom byggverk
+      "11-7": Brannseksjoner
+      "11-8": Brannceller
+      "11-9": Materialer og produkters egenskaper ved brann
+      "11-10": Tekniske installasjoner
+      "11-11": Generelle krav om rømning og redning
+      "11-12": Tiltak for å påvirke rømnings- og redningstider
+      "11-13": Utgang fra branncelle
+      "11-14": Rømningsvei
+      "11-15": Tilrettelegging for redning av husdyr
+      "11-16": Tilrettelegging for manuell slokking
+      "11-17": Tilrettelegging for rednings- og slokkemannskap
+
+  12:
+    title: Planløsning og bygningsdeler i byggverk
+    subparts:
+      I:
+        title: Innledende bestemmelser om planløsning og bygningsdeler
+        sections: ["12-1", "12-2", "12-3"]
+      II:
+        title: Inngangsparti, sikkerhet i bruk, kommunikasjonsvei, rom og lignende
+        sections: ["12-4", "12-5", "12-6", "12-7", "12-8", "12-9", "12-10", "12-11", "12-12"]
+      III:
+        title: Bygningsdeler
+        sections: ["12-13", "12-14", "12-15", "12-16", "12-17", "12-18"]
+    sections:
+      "12-1": Krav til planløsning og universell utforming av byggverk
+      "12-2": Krav om tilgjengelig boenhet
+      "12-3": Krav om heis i byggverk
+      "12-4": Inngangsparti
+      "12-5": Sikkerhet i bruk
+      "12-6": Kommunikasjonsvei
+      "12-7": Krav til utforming av rom og annet oppholdsareal
+      "12-8": Entré og garderobe
+      "12-9": Bad og toalett
+      "12-10": Bod og oppbevaringsplass
+      "12-11": Balkong, terrasse og lignende
+      "12-12": Avfallssystem og kildesortering
+      "12-13": Dør, port og lignende
+      "12-14": Trapp
+      "12-15": Utforming av rekkverk
+      "12-16": Rampe
+      "12-17": Vindu og andre glassfelt
+      "12-18": Skilt, styrings- og betjeningspanel, håndtak, armaturer og lignende
+
+  13:
+    title: Inneklima og helse
+    subparts:
+      I:
+        title: Luftkvalitet
+        sections: ["13-1", "13-2", "13-3"]
+      II:
+        title: Termisk inneklima
+        sections: ["13-4"]
+      III:
+        title: Strålingsmiljø
+        sections: ["13-5"]
+      IV:
+        title: Lyd og vibrasjoner
+        sections: ["13-6"]
+      V:
+        title: Lys og utsyn
+        sections: ["13-7", "13-8"]
+      VI:
+        title: Fukt, våtrom og rom med vanninstallasjoner
+        sections: ["13-9", "13-10", "13-11", "13-12", "13-13", "13-14", "13-15"]
+      VII:
+        title: Rengjøring
+        sections: ["13-16"]
+    sections:
+      "13-1": Generelle krav til ventilasjon
+      "13-2": Ventilasjon i boligbygning
+      "13-3": Ventilasjon i byggverk for publikum og arbeidsbygning
+      "13-4": Termisk inneklima
+      "13-5": Radon
+      "13-6": Lyd og vibrasjoner
+      "13-7": Lys
+      "13-8": Utsyn
+      "13-9": Generelle krav om fukt
+      "13-10": Fukt fra grunnen
+      "13-11": Overvann
+      "13-12": Nedbør
+      "13-13": Fukt fra inneluft
+      "13-14": Byggfukt
+      "13-15": Våtrom og rom med vanninstallasjoner
+      "13-16": Rengjøring før bygningen tas i bruk
+
+  14:
+    title: Energi
+    sections:
+      "14-1": Generelle krav
+      "14-2": Krav til energieffektivitet
+      "14-3": Minimumsnivå for energieffektivitet
+      "14-4": Krav til løsninger for energiforsyning
+      "14-5": Unntak og krav til særskilte tiltak
+
+  15:
+    title: Installasjoner og anlegg
+    subparts:
+      I:
+        title: Varme- og kjøleinstallasjoner
+        sections: ["15-1", "15-2", "15-3", "15-4"]
+      II:
+        title: Vannforsynings- og avløpsinstallasjoner
+        sections: ["15-5", "15-6", "15-7", "15-8"]
+      III:
+        title: null
+        sections: []
+      IV:
+        title: Løfteinnretninger
+        sections: ["15-9", "15-10", "15-11", "15-12", "15-13", "15-14", "15-15"]
+    sections:
+      "15-1": Generelle krav til varme- og kjøleinstallasjoner
+      "15-2": Sentralvarmeinstallasjon
+      "15-3": Røykkanal og skorstein
+      "15-4": Varmepumpe- og kuldeinstallasjon
+      "15-5": Innvendig vanninstallasjon
+      "15-6": Innvendig avløpsinstallasjon
+      "15-7": Utvendig vannforsyningsanlegg med ledningsnett
+      "15-8": Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann
+      "15-9": Heiser
+      "15-10": Rom og sjakt for heis
+      "15-11": Fritt sikkerhetsrom for heis
+      "15-12": Løfteplattformer
+      "15-13": Rulletrapp og rullende fortau
+      "15-14": Trappeheiser
+      "15-15": Sammenhengen mellom løfteinnretninger og harmoniserte standarder
+
+  16:
+    title: Sikkerhetskontroll av heis
+    sections:
+      "16-1": Løfteinnretninger. Administrative bestemmelser
+      "16-2": Krav til sikkerhetskontrollør for utføring av periodisk sikkerhetskontroll
+      "16-3": Vilkår for å få godkjenning som sikkerhetskontrollør for heis for personer med yrkeskvalifikasjoner fra annen EØS-stat
+      "16-4": Midlertidig utøvelse av sikkerhetskontroll
+      "16-5": Språkkrav
+      "16-6": Installasjonsregister
+      "16-7": Administrativt samarbeid
+      "16-8": Prisregulering
+
+  17:
+    title: Klima og livsløp
+    sections:
+      "17-1": Klimagassregnskap fra materialer
+
+  18:
+    title: Ikrafttredelse og overgangsbestemmelser
+    sections:
+      "18-1": Ikrafttredelse
+      "18-2": Overgangsbestemmelser

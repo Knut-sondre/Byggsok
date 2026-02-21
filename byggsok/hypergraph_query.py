@@ -1,0 +1,409 @@
+#!/usr/bin/env python3
+"""
+Query layer for the Byggsok hypergraph.
+
+Loads hypergraph.json and provides traversal, lookup and filtering
+across all node types: law sections, documents, themes, concepts,
+chapters and cross-references.
+
+Usage:
+    from byggsok.hypergraph_query import HypergraphQuery
+    hg = HypergraphQuery()
+    results = hg.lookup_section("29-4")
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+
+DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
+
+
+class HypergraphQuery:
+    """In-memory query engine over the Byggsok regulatory hypergraph."""
+
+    def __init__(self, path: Path | str | None = None):
+        path = Path(path) if path else DEFAULT_HYPERGRAPH
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        self._raw = data
+        self.stats: dict = data.get("stats", {})
+
+        # Index nodes by id and by type
+        self._nodes_by_id: dict[str, dict] = {}
+        self._nodes_by_type: dict[str, list[dict]] = {}
+        for node in data.get("nodes", []):
+            self._nodes_by_id[node["id"]] = node
+            self._nodes_by_type.setdefault(node["type"], []).append(node)
+
+        # Index hyperedges by document id
+        self._edges_by_doc: dict[str, dict] = {}
+        # Index hyperedges by section id
+        self._edges_by_section: dict[str, list[dict]] = {}
+        # Index hyperedges by theme id
+        self._edges_by_theme: dict[str, list[dict]] = {}
+        # Index hyperedges by concept id
+        self._edges_by_concept: dict[str, list[dict]] = {}
+
+        for edge in data.get("hyperedges", []):
+            self._edges_by_doc[edge["document"]] = edge
+            for sec in edge.get("sections", []):
+                self._edges_by_section.setdefault(sec, []).append(edge)
+            for theme in edge.get("themes", []):
+                self._edges_by_theme.setdefault(theme, []).append(edge)
+            for concept in edge.get("concepts", []):
+                self._edges_by_concept.setdefault(concept, []).append(edge)
+
+        # Paragraph index (section id -> list of document ids)
+        self._paragraph_index: dict[str, list[str]] = data.get("paragraph_index", {})
+
+    # ---- Node access ----
+
+    def node(self, node_id: str) -> dict | None:
+        """Get a node by its full ID (e.g. 'lov:pbl§29-4')."""
+        return self._nodes_by_id.get(node_id)
+
+    def nodes_of_type(self, node_type: str) -> list[dict]:
+        """Get all nodes of a given type."""
+        return self._nodes_by_type.get(node_type, [])
+
+    # ---- Section lookups ----
+
+    def _resolve_section_id(self, section: str) -> str:
+        """Normalise a section reference to a full node ID.
+
+        Accepts:
+            "29-4"          -> "lov:pbl§29-4"
+            "pbl§29-4"      -> "lov:pbl§29-4"
+            "lov:pbl§29-4"  -> "lov:pbl§29-4"
+            "sak10§4-1"     -> "lov:sak10§4-1"
+            "tek17§6-4"     -> "lov:tek17§6-4"
+        """
+        if section.startswith("lov:"):
+            return section
+        if "§" in section:
+            return f"lov:{section}"
+        # Bare section number — default to pbl
+        return f"lov:pbl§{section}"
+
+    def lookup_section(self, section: str) -> dict | None:
+        """Look up a law section node.
+
+        Returns the section node enriched with related data:
+        - documents: list of document nodes referencing this section
+        - chapter: the parent chapter node
+        - themes: themes covering this section (via documents)
+        - concepts: concepts found in documents about this section
+        """
+        node_id = self._resolve_section_id(section)
+        node = self._nodes_by_id.get(node_id)
+        if not node or node["type"] != "law_section":
+            return None
+
+        result = dict(node)
+
+        # Find documents via paragraph index
+        doc_ids = self._paragraph_index.get(node_id, [])
+        result["documents"] = [self._nodes_by_id[d] for d in doc_ids if d in self._nodes_by_id]
+
+        # Parent chapter
+        if "chapter" in node:
+            result["chapter_node"] = self._nodes_by_id.get(node["chapter"])
+
+        # Themes and concepts from edges that reference this section
+        edges = self._edges_by_section.get(node_id, [])
+        theme_ids = set()
+        concept_ids = set()
+        for edge in edges:
+            theme_ids.update(edge.get("themes", []))
+            concept_ids.update(edge.get("concepts", []))
+        result["themes"] = [self._nodes_by_id[t] for t in sorted(theme_ids) if t in self._nodes_by_id]
+        result["concepts"] = [self._nodes_by_id[c] for c in sorted(concept_ids) if c in self._nodes_by_id]
+
+        return result
+
+    def sections_for_law(self, law: str = "pbl") -> list[dict]:
+        """Get all sections for a given law, sorted by section number."""
+        sections = [n for n in self._nodes_by_type.get("law_section", []) if n.get("law") == law]
+        return sorted(sections, key=lambda n: _section_sort_key(n["section"]))
+
+    # ---- Document lookups ----
+
+    def lookup_document(self, doc_id: str) -> dict | None:
+        """Look up a document by its full ID or reference code.
+
+        Returns the document node enriched with:
+        - sections: law section nodes this document references
+        - theme_node: full theme node
+        - concepts: concept nodes found in this document
+        - cross_references: resolved cross-referenced document nodes
+        """
+        if not doc_id.startswith("dok:"):
+            doc_id = f"dok:{doc_id}"
+        node = self._nodes_by_id.get(doc_id)
+        if not node or node["type"] != "document":
+            return None
+
+        result = dict(node)
+        edge = self._edges_by_doc.get(doc_id, {})
+
+        # Sections
+        section_ids = edge.get("sections", [])
+        result["sections"] = [self._nodes_by_id[s] for s in section_ids if s in self._nodes_by_id]
+
+        # Theme
+        theme_ids = edge.get("themes", [])
+        result["theme_nodes"] = [self._nodes_by_id[t] for t in theme_ids if t in self._nodes_by_id]
+
+        # Concepts
+        concept_ids = edge.get("concepts", [])
+        result["concepts"] = [self._nodes_by_id[c] for c in concept_ids if c in self._nodes_by_id]
+
+        # Cross-references (resolved ones)
+        xrefs = edge.get("cross_references", [])
+        resolved = []
+        unresolved = []
+        for xr in xrefs:
+            if xr.startswith("dok:") and xr in self._nodes_by_id:
+                resolved.append(self._nodes_by_id[xr])
+            else:
+                unresolved.append(xr)
+        result["cross_references_resolved"] = resolved
+        result["cross_references_unresolved"] = unresolved
+
+        return result
+
+    def documents_for_theme(self, theme: str) -> list[dict]:
+        """Get all documents tagged with a given theme.
+
+        Accepts: "dispensasjon", "tema:dispensasjon"
+        """
+        if not theme.startswith("tema:"):
+            theme = f"tema:{theme}"
+        edges = self._edges_by_theme.get(theme, [])
+        docs = []
+        for edge in edges:
+            doc = self._nodes_by_id.get(edge["document"])
+            if doc:
+                docs.append(doc)
+        return sorted(docs, key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
+
+    def documents_for_concept(self, concept: str) -> list[dict]:
+        """Get all documents mentioning a given concept.
+
+        Accepts: "dispensasjon", "begrep:dispensasjon"
+        """
+        if not concept.startswith("begrep:"):
+            concept = f"begrep:{concept}"
+        edges = self._edges_by_concept.get(concept, [])
+        docs = []
+        for edge in edges:
+            doc = self._nodes_by_id.get(edge["document"])
+            if doc:
+                docs.append(doc)
+        return sorted(docs, key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
+
+    # ---- Theme lookups ----
+
+    def themes(self) -> list[dict]:
+        """List all themes."""
+        return self._nodes_by_type.get("theme", [])
+
+    def lookup_theme(self, theme: str) -> dict | None:
+        """Look up a theme and return it with associated documents and sections."""
+        if not theme.startswith("tema:"):
+            theme = f"tema:{theme}"
+        node = self._nodes_by_id.get(theme)
+        if not node:
+            return None
+
+        result = dict(node)
+        docs = self.documents_for_theme(theme)
+        result["documents"] = docs
+        result["document_count"] = len(docs)
+
+        # Collect all sections referenced by documents in this theme
+        section_ids = set()
+        for edge in self._edges_by_theme.get(theme, []):
+            section_ids.update(edge.get("sections", []))
+        result["sections"] = [
+            self._nodes_by_id[s] for s in sorted(section_ids) if s in self._nodes_by_id
+        ]
+
+        return result
+
+    # ---- Chapter lookups ----
+
+    def chapters_for_law(self, law: str = "pbl") -> list[dict]:
+        """Get all chapters for a given law, sorted by chapter number."""
+        chapters = [n for n in self._nodes_by_type.get("chapter", []) if n.get("law") == law]
+        return sorted(chapters, key=lambda n: n.get("chapter", 0))
+
+    def lookup_chapter(self, chapter_id: str) -> dict | None:
+        """Look up a chapter and return with sections and document counts."""
+        if not chapter_id.startswith("kap:"):
+            chapter_id = f"kap:{chapter_id}"
+        node = self._nodes_by_id.get(chapter_id)
+        if not node or node["type"] != "chapter":
+            return None
+
+        result = dict(node)
+        section_nodes = []
+        total_docs = 0
+        for sec_id in node.get("sections", []):
+            sec = self._nodes_by_id.get(sec_id)
+            if sec:
+                doc_count = len(self._paragraph_index.get(sec_id, []))
+                section_with_count = dict(sec)
+                section_with_count["document_count"] = doc_count
+                section_nodes.append(section_with_count)
+                total_docs += doc_count
+        result["section_nodes"] = sorted(section_nodes, key=lambda s: _section_sort_key(s["section"]))
+        result["total_documents"] = total_docs
+
+        return result
+
+    # ---- Cross-reference traversal ----
+
+    def related_documents(self, doc_id: str) -> list[dict]:
+        """Find documents related to a given document.
+
+        Related means: shares at least one law section reference.
+        Returns documents sorted by number of shared sections (descending).
+        """
+        if not doc_id.startswith("dok:"):
+            doc_id = f"dok:{doc_id}"
+        edge = self._edges_by_doc.get(doc_id)
+        if not edge:
+            return []
+
+        own_sections = set(edge.get("sections", []))
+        candidates: dict[str, int] = {}
+        for sec_id in own_sections:
+            for other_edge in self._edges_by_section.get(sec_id, []):
+                other_doc = other_edge["document"]
+                if other_doc != doc_id:
+                    candidates[other_doc] = candidates.get(other_doc, 0) + 1
+
+        related = []
+        for other_id, shared_count in sorted(candidates.items(), key=lambda x: -x[1]):
+            doc = self._nodes_by_id.get(other_id)
+            if doc:
+                entry = dict(doc)
+                entry["shared_sections"] = shared_count
+                related.append(entry)
+        return related
+
+    # ---- Search ----
+
+    def search(
+        self,
+        *,
+        section: str | None = None,
+        theme: str | None = None,
+        concept: str | None = None,
+        law: str | None = None,
+        year_from: str | None = None,
+        year_to: str | None = None,
+        text: str | None = None,
+    ) -> list[dict]:
+        """Search documents with combined filters.
+
+        All parameters are optional and combined with AND logic.
+        """
+        # Start with all documents
+        candidates = {n["id"]: n for n in self._nodes_by_type.get("document", [])}
+
+        # Filter by section
+        if section:
+            sec_id = self._resolve_section_id(section)
+            doc_ids = set(self._paragraph_index.get(sec_id, []))
+            candidates = {k: v for k, v in candidates.items() if k in doc_ids}
+
+        # Filter by theme
+        if theme:
+            if not theme.startswith("tema:"):
+                theme = f"tema:{theme}"
+            theme_docs = set()
+            for edge in self._edges_by_theme.get(theme, []):
+                theme_docs.add(edge["document"])
+            candidates = {k: v for k, v in candidates.items() if k in theme_docs}
+
+        # Filter by concept
+        if concept:
+            if not concept.startswith("begrep:"):
+                concept = f"begrep:{concept}"
+            concept_docs = set()
+            for edge in self._edges_by_concept.get(concept, []):
+                concept_docs.add(edge["document"])
+            candidates = {k: v for k, v in candidates.items() if k in concept_docs}
+
+        # Filter by law source
+        if law:
+            candidates = {k: v for k, v in candidates.items() if v.get("law_source") == law}
+
+        # Filter by year range
+        if year_from:
+            candidates = {k: v for k, v in candidates.items() if (v.get("year") or "") >= year_from}
+        if year_to:
+            candidates = {k: v for k, v in candidates.items() if (v.get("year") or "") <= year_to}
+
+        # Filter by text in title/label
+        if text:
+            pattern = re.compile(re.escape(text), re.IGNORECASE)
+            candidates = {k: v for k, v in candidates.items() if pattern.search(v.get("label", ""))}
+
+        return sorted(candidates.values(), key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
+
+    # ---- Coverage analysis ----
+
+    def coverage_gaps(self, law: str = "pbl") -> list[dict]:
+        """Find law sections without any tolkningsuttalelser."""
+        return [
+            n for n in self.sections_for_law(law)
+            if not n.get("has_documents", True)
+        ]
+
+    def theme_distribution(self) -> dict[str, int]:
+        """Count documents per theme."""
+        dist = {}
+        for theme_id, edges in self._edges_by_theme.items():
+            theme_node = self._nodes_by_id.get(theme_id)
+            label = theme_node["label"] if theme_node else theme_id
+            dist[label] = len(edges)
+        return dict(sorted(dist.items(), key=lambda x: -x[1]))
+
+    # ---- Summary / formatting helpers ----
+
+    def summary(self) -> str:
+        """Human-readable summary of the hypergraph."""
+        s = self.stats
+        lines = [
+            f"Byggsok Hypergraf",
+            f"  Noder:         {s.get('total_nodes', '?')}",
+            f"  Dokumenter:    {s.get('documents', '?')}",
+            f"  Kapitler:      {s.get('chapters', '?')}",
+            f"  Paragrafer:    {s.get('law_sections', '?')} "
+            f"({s.get('law_sections_with_documents', '?')} med dokumenter, "
+            f"{s.get('law_sections_without_documents', '?')} uten)",
+            f"  Temaer:        {s.get('themes', '?')}",
+            f"  Begreper:      {s.get('concepts', '?')}",
+            f"  Hyperkanter:   {s.get('hyperedges', '?')}",
+            f"  Kryssref:      {s.get('cross_refs_resolved', '?')} løst, "
+            f"{s.get('cross_refs_unresolved', '?')} uløst",
+        ]
+        return "\n".join(lines)
+
+
+def _section_sort_key(section: str) -> tuple[int, int]:
+    """Sort key for section numbers like '29-4', '1-1'."""
+    parts = section.split("-")
+    try:
+        return (int(parts[0]), int(parts[1]) if len(parts) > 1 else 0)
+    except ValueError:
+        return (999, 999)
