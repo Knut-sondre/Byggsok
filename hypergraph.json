@@ -1749,7 +1749,7 @@
       "label": "§ 21-6 - Privatrettslige forhold",
       "reference": "10/3101-3",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6---privatrettslige-forhold/id650173/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2010",
       "date": "2010-12-21"
     },
@@ -2145,7 +2145,7 @@
       "label": "§§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven",
       "reference": "14/4385-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-og-33-1---saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2014",
       "date": "2014-05-19"
     },
@@ -2497,7 +2497,7 @@
       "label": "§ 21-4 og SAK10 § 12-5 - Om uavhengig kontroll",
       "reference": "16/2279-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-4-departementets-tolkingsuttalelese---pbl--21-4-1.-ledd-og-sak-10--12-5-bokstav-d---uavhengig-kontroll/id2548720/",
-      "theme": "saksbehandling",
+      "theme": "ansvarsrett",
       "year": "2016",
       "date": "2016-05-12"
     },
@@ -2508,7 +2508,7 @@
       "label": "§ 21-6 - Om bygningsmyndighetenes plikt til å avvise søknader som følge av privatrettslige forhold",
       "reference": "16/2408-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6---departementetes-tolkingsuttalelse---om-bygningsmyndighetenes-oplikt-til-a-avvise-soknader-etter-plan--og-bygningsloven--21-6---privatrettslige-forhold/id2509485/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2016",
       "date": "2016-05-13"
     },
@@ -2530,7 +2530,7 @@
       "label": "§ 21-7 - Om tidsfrist for behandling av søknad om rammetillatelse",
       "reference": "16/2557-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-departementets-tolkingsuttalelse---tidsfrist-for-behandling-av-soknad-om-rammetillatelse---pbl.--21-7/id2509233/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2016",
       "date": "2016-05-27"
     },
@@ -2541,7 +2541,7 @@
       "label": "§ 21-7 og SAK § 7-1 - Tidsfrist for behandling av søknad om endring",
       "reference": "16/2572-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-departementets-tolkingsuttalelse---tidsfrist-for-behandling-av-soknad-om-endring---pbl.--21-7-og-sak--7-1/id2509235/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2016",
       "date": "2016-05-30"
     },
@@ -2552,7 +2552,7 @@
       "label": "§ 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel på personell",
       "reference": "16/3302-2",
       "source": "https://www.regjeringen.no/no/dokumenter/21-7-og-sak-7-2-og-7-3-svar-pa-henvendelse-om-forholdet-mellom-fristberegningsreglene-i-forvaltningslovforskriften-og-tidsfristreglene-i-plan--og-bygningslovgivningen/id2609511/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2016",
       "date": "2016-07-15"
     },
@@ -2629,7 +2629,7 @@
       "label": "§ 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4",
       "reference": "16/5378-3",
       "source": "https://www.regjeringen.no/no/dokumenter/tolkningsuttalelse-sporsmal-om-adgangen-til-a-avvise-en-soknad-om-opparbeidelse-etter-pbl.-18-1-eller-18-2-i-medhold-av-pbl.-21-6-og-sikringskravet-i-pbl/id2922943/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2016",
       "date": "2016-12-19"
     },
@@ -2750,7 +2750,7 @@
       "label": "§ 29-6 - Om \"fagkyndig personell\"",
       "reference": "17/2108-2",
       "source": "https://www.regjeringen.no/no/dokumenter/departementets-tolking-av-begrepet-fagkyndig-personell-jf.-pbl.--29-6-andre-ledd/id2590362/",
-      "theme": "saksbehandling",
+      "theme": "ansvarsrett",
       "year": "2017",
       "date": "2017-04-24"
     },
@@ -3102,7 +3102,7 @@
       "label": "§ 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne prosjektering",
       "reference": "18/4121-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-4-og-12-7-departementet-besvarer-sporsmal-om-bestemmelser-i-reguleringsplan-gir-adgang-til-a-godkjenne-prosjektering/id2990003/",
-      "theme": "saksbehandling",
+      "theme": "plantolkning",
       "year": "2018",
       "date": "2018-09-25"
     },
@@ -3399,7 +3399,7 @@
       "label": "§ 21-6 - Om vilkåret \"åpenbart\" og forvaltningsloven § 34",
       "reference": "20/1933-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6--svar-pa-anmodning-om-tolkningsuttalelse-til-plan--og-bygningsloven--21-6-og-forvaltningsloven--34/id2741225/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2020",
       "date": "2020-03-31"
     },
@@ -3465,7 +3465,7 @@
       "label": "§ 21-7 - Departementet svarer på undersøkelse fra Sivilombudsmannen om tolkingen av plan- og bygningsloven § 21-7",
       "reference": "20/3746-4",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-departementet-svarer-pa-undersokelse-fra-sivilombudsmannen-om-tolkingen-av-plan-og-bygningsloven-21-7/id2922577/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2020",
       "date": "2020-06-26"
     },
@@ -3806,7 +3806,7 @@
       "label": "§ 21-7 og SAK10 § 7-6 - Departementet svarer på spørsmål om gebyrbortfall for fradelingssøknader",
       "reference": "22/1002-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-6-departementet-svarer-pa-sporsmal-om-gebyrbortfall-for-fradelingssoknader/id2913763/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2022",
       "date": "2022-01-03"
     },
@@ -3861,7 +3861,7 @@
       "label": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid",
       "reference": "22/1354-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-beregning-av-saksbehandlingstid/id2922555/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2022",
       "date": "2021-12-02"
     },
@@ -3872,7 +3872,7 @@
       "label": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid",
       "reference": "22/1354-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-beregning-av-saksbehandlingstid2/id2922689/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2022",
       "date": "2021-12-02"
     },
@@ -3894,7 +3894,7 @@
       "label": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om \"liggetid\" og beregning av saksbehandlingstid",
       "reference": "22/1459-4",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-liggetid-og-beregning-av-saksbehandlingstid/id2913483/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2022",
       "date": "2021-01-18"
     },
@@ -4092,7 +4092,7 @@
       "label": "§ 21-7 - Om og eventuelt hvordan behov for vedtak etter markaloven påvirker saksbehandlingsfristen",
       "reference": "22/4963-4",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-og-eventuelt-hvordan-behov-for-vedtak-etter-markaloven-pavirker-saksbehandlingsfristen-etter-plan-og-bygningsloven-21-7/id2959990/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2022",
       "date": "2022-06-13"
     },
@@ -4136,7 +4136,7 @@
       "label": "§ 21-6 første ledd tredje punktum - Om anvendelsesområdet og kravet til vann, avløp og atkomst i § 27-1, § 27-2 og § 27-4",
       "reference": "22/5570-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6-departementet-svarer-pa-om-pbl.-21-6-forste-ledd-tredje-punktum-kommer-til-anvendelse-pa-kravet-til-vann-avlop-og-atkomst-i-pbl.-27-1-27-2-og-27-4/id2959857/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2022",
       "date": "2022-07-20"
     },
@@ -4213,7 +4213,7 @@
       "label": "§§ 21-4, 11-6 og 12-4 - Behandling av søknad om tiltak i perioden mellom kommunens og departementets vedtak ved innsigelse",
       "reference": "22/6460-3",
       "source": "https://www.regjeringen.no/no/dokumenter/-13-1-og-13-4-behandling-av-soknad-om-tiltak-i-perioden-mellom-kommunens-og-departementets-vedtak-ved-innsigelse/id2978230/",
-      "theme": "saksbehandling",
+      "theme": "plantolkning",
       "year": "2022",
       "date": "2022-09-28"
     },
@@ -4290,7 +4290,7 @@
       "label": "§ 21-6 -Om behandling av søknad etter at foretak har gått konkurs",
       "reference": "22/729-4",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6-departementet-besvarer-sporsmal-om-behandling-av-soknad-etter-at-foretak-har-gatt-konkurs/id2915880/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2022",
       "date": "2021-12-14"
     },
@@ -4389,7 +4389,7 @@
       "label": "§ 13-1 - Frist for vedtak av midlertidig forbud mot tiltak etter andre ledd",
       "reference": "",
       "source": "https://www.regjeringen.no/no/dokumenter/-13-1-tolkningsuttalelse-frist-for-vedtak-av-midlertidig-forbud-mot-tiltak-etter-pbl.-13-1-andre-ledd/id3014663/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-02-17"
     },
@@ -4444,7 +4444,7 @@
       "label": "§ 21-7 - Om fristberegning der plangrunnlaget endres mellom søknads- og vedtakstidspunkt",
       "reference": "23/2123-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-der-plangrunnlaget-endres-mellom-soknads-og-vedtakstidspunkt-plan-og-bygningsloven-21-7/id2990002/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-04-14"
     },
@@ -4521,7 +4521,7 @@
       "label": "§ 21-7 - Svar på spørsmål om saksbehandlingsfrist for søknad om å være selvbygger - byggesaksforskriften § 6-8",
       "reference": "23/2723-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-saksbehandlingsfrist-for-solknad-om-a-vare-selvbygger-byggesaksforskriften-6-8/id2989937/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-04-12"
     },
@@ -4532,7 +4532,7 @@
       "label": "§ 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7",
       "reference": "23/2860-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-nar-det-sendes-inn-reviderte-tegninger/id2989936/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-05-26"
     },
@@ -4543,7 +4543,7 @@
       "label": "§ 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7",
       "reference": "23/2860-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-nar-det-sendes-inn-reviderte-tegninger-plan-og-bygningsloven-21-7/id2992610/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-05-26"
     },
@@ -4631,7 +4631,7 @@
       "label": "§ 21-7 - Svar på spørsmål om hva som skal betegnes som \"merknader\" i plan- og bygningsloven § 21-7",
       "reference": "",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-hva-som-skal-betegnes-som-merknader-i-plan-og-bygningsloven-21-7/id3021387/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-09-19"
     },
@@ -4928,7 +4928,7 @@
       "label": "§ 21-6 - Om endring av reguleringsplan og oppheving av vedak i strid med privatrettslige rettigheter",
       "reference": "",
       "source": "https://www.regjeringen.no/no/dokumenter/-21-6-om-endring-av-reguleringsplan-og-oppheving-av-vedak-i-strid-med-privatrettslige-rettigheter/id3050265/",
-      "theme": "saksbehandling",
+      "theme": "privatrettslige-forhold",
       "year": "2024",
       "date": "2024-02-27"
     },
@@ -4972,7 +4972,7 @@
       "label": "Om hvilket plangrunnlag som gjelder ved endringssøknad",
       "reference": "25/920-2",
       "source": "https://www.regjeringen.no/no/dokumenter/om-hvilket-plangrunnlag-som-gjelder-ved-endringssoknad/id3118003/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2025",
       "date": "2025-02-26"
     },
@@ -5280,7 +5280,7 @@
       "label": "§ 4-1 - Saksbehandling av tiltak som ikke krever søknad og tillatelse",
       "reference": "",
       "source": "https://www.regjeringen.no/no/dokumenter/sak10-4-1-saksbehandling-av-tiltak-som-ikke-krever-soknad-og-tillatelse/id3077776/",
-      "theme": "saksbehandling",
+      "theme": "unntak-soknadsplikt",
       "year": null,
       "date": "2024-03-11"
     },
@@ -13441,7 +13441,7 @@
         "lov:pbl§21-6"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -14183,7 +14183,7 @@
         "lov:sak10§7-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ferdigattest",
@@ -14885,7 +14885,7 @@
         "lov:sak10§12-5"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:ansvarsrett"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -14905,7 +14905,7 @@
         "lov:pbl§21-6"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:eierseksjon",
@@ -14940,7 +14940,7 @@
         "lov:pbl§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ansvarsrett"
@@ -14955,7 +14955,7 @@
         "lov:pbl§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon"
@@ -14976,7 +14976,7 @@
         "lov:sak10§7-3"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -15134,7 +15134,7 @@
         "lov:pbl§27-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -15380,7 +15380,7 @@
         "lov:sak10§11-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:ansvarsrett"
       ],
       "concepts": [
         "begrep:avlop",
@@ -16043,7 +16043,7 @@
         "lov:pbl§21-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:klage",
@@ -16600,7 +16600,7 @@
         "lov:pbl§27-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -16737,7 +16737,7 @@
         "lov:pbl§5-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -17365,7 +17365,7 @@
         "lov:sak10§7-6"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -17482,7 +17482,7 @@
         "lov:pbl§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:saksbehandlingstid"
@@ -17501,7 +17501,7 @@
         "lov:pbl§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:saksbehandlingstid"
@@ -17541,7 +17541,7 @@
         "lov:pbl§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:saksbehandlingstid"
@@ -17916,7 +17916,7 @@
         "lov:sak10§7-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon"
@@ -18005,7 +18005,7 @@
         "lov:pbl§27-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -18159,7 +18159,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:forvaltningsrett"
@@ -18308,7 +18308,7 @@
         "lov:pbl§7-3"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:bruksendring",
@@ -18481,7 +18481,7 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:klage",
@@ -18611,7 +18611,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon"
@@ -18771,7 +18771,7 @@
         "lov:sak10§6-8"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -18788,7 +18788,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:saksbehandlingstid"
@@ -18803,7 +18803,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:saksbehandlingstid"
@@ -18973,7 +18973,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -19566,7 +19566,7 @@
         "lov:pbl§33-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -19642,7 +19642,7 @@
         "lov:pbl§21-7"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:ferdigattest"
@@ -20220,7 +20220,7 @@
         "lov:sak10§4-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:unntak-soknadsplikt"
       ],
       "concepts": [
         "begrep:eksisterende-byggverk",
