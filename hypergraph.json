@@ -29,11 +29,12 @@
     ]
   },
   "stats": {
-    "total_nodes": 970,
-    "documents": 327,
+    "total_nodes": 1069,
+    "documents": 426,
     "documents_by_source": {
       "pbl": 300,
-      "sak10": 27
+      "sak10": 27,
+      "unknown": 99
     },
     "chapters": 73,
     "chapters_by_law": {
@@ -52,8 +53,8 @@
     "themes": 26,
     "concepts": 52,
     "hyperedges": 327,
-    "cross_refs_resolved": 120,
-    "cross_refs_unresolved": 117,
+    "cross_refs_resolved": 127,
+    "cross_refs_unresolved": 110,
     "paragraph_index_sections": 236
   },
   "nodes": [
@@ -5260,6 +5261,699 @@
       "date": null
     },
     {
+      "id": "dok:missing:00-4857",
+      "type": "document",
+      "status": "missing",
+      "reference": "00/4857",
+      "label": "[Mangler] Sak 00/4857"
+    },
+    {
+      "id": "dok:missing:02-4737",
+      "type": "document",
+      "status": "missing",
+      "reference": "02/4737",
+      "label": "[Mangler] Sak 02/4737"
+    },
+    {
+      "id": "dok:missing:03-3299-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "03/3299-2",
+      "label": "[Mangler] Sak 03/3299-2"
+    },
+    {
+      "id": "dok:missing:03-3724",
+      "type": "document",
+      "status": "missing",
+      "reference": "03/3724",
+      "label": "[Mangler] Sak 03/3724"
+    },
+    {
+      "id": "dok:missing:03-3787",
+      "type": "document",
+      "status": "missing",
+      "reference": "03/3787",
+      "label": "[Mangler] Sak 03/3787"
+    },
+    {
+      "id": "dok:missing:03-4636",
+      "type": "document",
+      "status": "missing",
+      "reference": "03/4636",
+      "label": "[Mangler] Sak 03/4636"
+    },
+    {
+      "id": "dok:missing:04-3790-3",
+      "type": "document",
+      "status": "missing",
+      "reference": "04/3790-3",
+      "label": "[Mangler] Sak 04/3790-3"
+    },
+    {
+      "id": "dok:missing:04-3942",
+      "type": "document",
+      "status": "missing",
+      "reference": "04/3942",
+      "label": "[Mangler] Sak 04/3942"
+    },
+    {
+      "id": "dok:missing:05-1372",
+      "type": "document",
+      "status": "missing",
+      "reference": "05/1372",
+      "label": "[Mangler] Sak 05/1372"
+    },
+    {
+      "id": "dok:missing:05-1460",
+      "type": "document",
+      "status": "missing",
+      "reference": "05/1460",
+      "label": "[Mangler] Sak 05/1460"
+    },
+    {
+      "id": "dok:missing:05-2730",
+      "type": "document",
+      "status": "missing",
+      "reference": "05/2730",
+      "label": "[Mangler] Sak 05/2730"
+    },
+    {
+      "id": "dok:missing:05-3996-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "05/3996-2",
+      "label": "[Mangler] Sak 05/3996-2"
+    },
+    {
+      "id": "dok:missing:05-4047",
+      "type": "document",
+      "status": "missing",
+      "reference": "05/4047",
+      "label": "[Mangler] Sak 05/4047"
+    },
+    {
+      "id": "dok:missing:06-2036-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "06/2036-2",
+      "label": "[Mangler] Sak 06/2036-2"
+    },
+    {
+      "id": "dok:missing:06-769",
+      "type": "document",
+      "status": "missing",
+      "reference": "06/769",
+      "label": "[Mangler] Sak 06/769"
+    },
+    {
+      "id": "dok:missing:06-979",
+      "type": "document",
+      "status": "missing",
+      "reference": "06/979",
+      "label": "[Mangler] Sak 06/979"
+    },
+    {
+      "id": "dok:missing:07-551-6",
+      "type": "document",
+      "status": "missing",
+      "reference": "07/551-6",
+      "label": "[Mangler] Sak 07/551-6"
+    },
+    {
+      "id": "dok:missing:07-615-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "07/615-2",
+      "label": "[Mangler] Sak 07/615-2"
+    },
+    {
+      "id": "dok:missing:07-778",
+      "type": "document",
+      "status": "missing",
+      "reference": "07/778",
+      "label": "[Mangler] Sak 07/778"
+    },
+    {
+      "id": "dok:missing:08-1411",
+      "type": "document",
+      "status": "missing",
+      "reference": "08/1411",
+      "label": "[Mangler] Sak 08/1411"
+    },
+    {
+      "id": "dok:missing:08-1962",
+      "type": "document",
+      "status": "missing",
+      "reference": "08/1962",
+      "label": "[Mangler] Sak 08/1962"
+    },
+    {
+      "id": "dok:missing:09-1213",
+      "type": "document",
+      "status": "missing",
+      "reference": "09/1213",
+      "label": "[Mangler] Sak 09/1213"
+    },
+    {
+      "id": "dok:missing:10-2567",
+      "type": "document",
+      "status": "missing",
+      "reference": "10/2567",
+      "label": "[Mangler] Sak 10/2567"
+    },
+    {
+      "id": "dok:missing:10-399",
+      "type": "document",
+      "status": "missing",
+      "reference": "10/399",
+      "label": "[Mangler] Sak 10/399"
+    },
+    {
+      "id": "dok:missing:10-931",
+      "type": "document",
+      "status": "missing",
+      "reference": "10/931",
+      "label": "[Mangler] Sak 10/931"
+    },
+    {
+      "id": "dok:missing:10-932",
+      "type": "document",
+      "status": "missing",
+      "reference": "10/932",
+      "label": "[Mangler] Sak 10/932"
+    },
+    {
+      "id": "dok:missing:11-1076-3",
+      "type": "document",
+      "status": "missing",
+      "reference": "11/1076-3",
+      "label": "[Mangler] Sak 11/1076-3"
+    },
+    {
+      "id": "dok:missing:11-211-9",
+      "type": "document",
+      "status": "missing",
+      "reference": "11/211-9",
+      "label": "[Mangler] Sak 11/211-9"
+    },
+    {
+      "id": "dok:missing:11-2454",
+      "type": "document",
+      "status": "missing",
+      "reference": "11/2454",
+      "label": "[Mangler] Sak 11/2454"
+    },
+    {
+      "id": "dok:missing:12-1058-3",
+      "type": "document",
+      "status": "missing",
+      "reference": "12/1058-3",
+      "label": "[Mangler] Sak 12/1058-3"
+    },
+    {
+      "id": "dok:missing:12-1465",
+      "type": "document",
+      "status": "missing",
+      "reference": "12/1465",
+      "label": "[Mangler] Sak 12/1465"
+    },
+    {
+      "id": "dok:missing:12-2860",
+      "type": "document",
+      "status": "missing",
+      "reference": "12/2860",
+      "label": "[Mangler] Sak 12/2860"
+    },
+    {
+      "id": "dok:missing:12-471",
+      "type": "document",
+      "status": "missing",
+      "reference": "12/471",
+      "label": "[Mangler] Sak 12/471"
+    },
+    {
+      "id": "dok:missing:12-590",
+      "type": "document",
+      "status": "missing",
+      "reference": "12/590",
+      "label": "[Mangler] Sak 12/590"
+    },
+    {
+      "id": "dok:missing:13-1667",
+      "type": "document",
+      "status": "missing",
+      "reference": "13/1667",
+      "label": "[Mangler] Sak 13/1667"
+    },
+    {
+      "id": "dok:missing:13-919",
+      "type": "document",
+      "status": "missing",
+      "reference": "13/919",
+      "label": "[Mangler] Sak 13/919"
+    },
+    {
+      "id": "dok:missing:13-919-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "13/919-2",
+      "label": "[Mangler] Sak 13/919-2"
+    },
+    {
+      "id": "dok:missing:14-480",
+      "type": "document",
+      "status": "missing",
+      "reference": "14/480",
+      "label": "[Mangler] Sak 14/480"
+    },
+    {
+      "id": "dok:missing:14-5773",
+      "type": "document",
+      "status": "missing",
+      "reference": "14/5773",
+      "label": "[Mangler] Sak 14/5773"
+    },
+    {
+      "id": "dok:missing:14-6047",
+      "type": "document",
+      "status": "missing",
+      "reference": "14/6047",
+      "label": "[Mangler] Sak 14/6047"
+    },
+    {
+      "id": "dok:missing:14-6138",
+      "type": "document",
+      "status": "missing",
+      "reference": "14/6138",
+      "label": "[Mangler] Sak 14/6138"
+    },
+    {
+      "id": "dok:missing:15-2411-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "15/2411-2",
+      "label": "[Mangler] Sak 15/2411-2"
+    },
+    {
+      "id": "dok:missing:15-2706-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "15/2706-2",
+      "label": "[Mangler] Sak 15/2706-2"
+    },
+    {
+      "id": "dok:missing:15-4384",
+      "type": "document",
+      "status": "missing",
+      "reference": "15/4384",
+      "label": "[Mangler] Sak 15/4384"
+    },
+    {
+      "id": "dok:missing:15-483",
+      "type": "document",
+      "status": "missing",
+      "reference": "15/483",
+      "label": "[Mangler] Sak 15/483"
+    },
+    {
+      "id": "dok:missing:15-949",
+      "type": "document",
+      "status": "missing",
+      "reference": "15/949",
+      "label": "[Mangler] Sak 15/949"
+    },
+    {
+      "id": "dok:missing:16-2402",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/2402",
+      "label": "[Mangler] Sak 16/2402"
+    },
+    {
+      "id": "dok:missing:16-2402-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/2402-2",
+      "label": "[Mangler] Sak 16/2402-2"
+    },
+    {
+      "id": "dok:missing:16-257",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/257",
+      "label": "[Mangler] Sak 16/257"
+    },
+    {
+      "id": "dok:missing:16-2873",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/2873",
+      "label": "[Mangler] Sak 16/2873"
+    },
+    {
+      "id": "dok:missing:16-3120",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/3120",
+      "label": "[Mangler] Sak 16/3120"
+    },
+    {
+      "id": "dok:missing:16-3447",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/3447",
+      "label": "[Mangler] Sak 16/3447"
+    },
+    {
+      "id": "dok:missing:16-5210",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/5210",
+      "label": "[Mangler] Sak 16/5210"
+    },
+    {
+      "id": "dok:missing:16-712",
+      "type": "document",
+      "status": "missing",
+      "reference": "16/712",
+      "label": "[Mangler] Sak 16/712"
+    },
+    {
+      "id": "dok:missing:17-1020",
+      "type": "document",
+      "status": "missing",
+      "reference": "17/1020",
+      "label": "[Mangler] Sak 17/1020"
+    },
+    {
+      "id": "dok:missing:17-3118",
+      "type": "document",
+      "status": "missing",
+      "reference": "17/3118",
+      "label": "[Mangler] Sak 17/3118"
+    },
+    {
+      "id": "dok:missing:17-4154",
+      "type": "document",
+      "status": "missing",
+      "reference": "17/4154",
+      "label": "[Mangler] Sak 17/4154"
+    },
+    {
+      "id": "dok:missing:17-5724",
+      "type": "document",
+      "status": "missing",
+      "reference": "17/5724",
+      "label": "[Mangler] Sak 17/5724"
+    },
+    {
+      "id": "dok:missing:18-1468",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/1468",
+      "label": "[Mangler] Sak 18/1468"
+    },
+    {
+      "id": "dok:missing:18-2052-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2052-2",
+      "label": "[Mangler] Sak 18/2052-2"
+    },
+    {
+      "id": "dok:missing:18-2600",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2600",
+      "label": "[Mangler] Sak 18/2600"
+    },
+    {
+      "id": "dok:missing:18-2655",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2655",
+      "label": "[Mangler] Sak 18/2655"
+    },
+    {
+      "id": "dok:missing:18-2655-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2655-2",
+      "label": "[Mangler] Sak 18/2655-2"
+    },
+    {
+      "id": "dok:missing:18-2679-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2679-2",
+      "label": "[Mangler] Sak 18/2679-2"
+    },
+    {
+      "id": "dok:missing:18-2769-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/2769-2",
+      "label": "[Mangler] Sak 18/2769-2"
+    },
+    {
+      "id": "dok:missing:18-3872-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/3872-2",
+      "label": "[Mangler] Sak 18/3872-2"
+    },
+    {
+      "id": "dok:missing:18-4189",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/4189",
+      "label": "[Mangler] Sak 18/4189"
+    },
+    {
+      "id": "dok:missing:18-5046",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/5046",
+      "label": "[Mangler] Sak 18/5046"
+    },
+    {
+      "id": "dok:missing:18-5386",
+      "type": "document",
+      "status": "missing",
+      "reference": "18/5386",
+      "label": "[Mangler] Sak 18/5386"
+    },
+    {
+      "id": "dok:missing:19-2116",
+      "type": "document",
+      "status": "missing",
+      "reference": "19/2116",
+      "label": "[Mangler] Sak 19/2116"
+    },
+    {
+      "id": "dok:missing:19-2224-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "19/2224-2",
+      "label": "[Mangler] Sak 19/2224-2"
+    },
+    {
+      "id": "dok:missing:19-2607-6",
+      "type": "document",
+      "status": "missing",
+      "reference": "19/2607-6",
+      "label": "[Mangler] Sak 19/2607-6"
+    },
+    {
+      "id": "dok:missing:19-4726",
+      "type": "document",
+      "status": "missing",
+      "reference": "19/4726",
+      "label": "[Mangler] Sak 19/4726"
+    },
+    {
+      "id": "dok:missing:19-4795",
+      "type": "document",
+      "status": "missing",
+      "reference": "19/4795",
+      "label": "[Mangler] Sak 19/4795"
+    },
+    {
+      "id": "dok:missing:20-1190-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "20/1190-2",
+      "label": "[Mangler] Sak 20/1190-2"
+    },
+    {
+      "id": "dok:missing:20-2786",
+      "type": "document",
+      "status": "missing",
+      "reference": "20/2786",
+      "label": "[Mangler] Sak 20/2786"
+    },
+    {
+      "id": "dok:missing:20-2798",
+      "type": "document",
+      "status": "missing",
+      "reference": "20/2798",
+      "label": "[Mangler] Sak 20/2798"
+    },
+    {
+      "id": "dok:missing:20-4111",
+      "type": "document",
+      "status": "missing",
+      "reference": "20/4111",
+      "label": "[Mangler] Sak 20/4111"
+    },
+    {
+      "id": "dok:missing:20-6071-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "20/6071-2",
+      "label": "[Mangler] Sak 20/6071-2"
+    },
+    {
+      "id": "dok:missing:21-2341",
+      "type": "document",
+      "status": "missing",
+      "reference": "21/2341",
+      "label": "[Mangler] Sak 21/2341"
+    },
+    {
+      "id": "dok:missing:21-59938",
+      "type": "document",
+      "status": "missing",
+      "reference": "21/59938",
+      "label": "[Mangler] Sak 21/59938"
+    },
+    {
+      "id": "dok:missing:21-971",
+      "type": "document",
+      "status": "missing",
+      "reference": "21/971",
+      "label": "[Mangler] Sak 21/971"
+    },
+    {
+      "id": "dok:missing:23-6388",
+      "type": "document",
+      "status": "missing",
+      "reference": "23/6388",
+      "label": "[Mangler] Sak 23/6388"
+    },
+    {
+      "id": "dok:missing:24-1200-2",
+      "type": "document",
+      "status": "missing",
+      "reference": "24/1200-2",
+      "label": "[Mangler] Sak 24/1200-2"
+    },
+    {
+      "id": "dok:missing:62-1993",
+      "type": "document",
+      "status": "missing",
+      "reference": "62/1993",
+      "label": "[Mangler] Sak 62/1993"
+    },
+    {
+      "id": "dok:missing:87-4835",
+      "type": "document",
+      "status": "missing",
+      "reference": "87/4835",
+      "label": "[Mangler] Sak 87/4835"
+    },
+    {
+      "id": "dok:missing:88-4379",
+      "type": "document",
+      "status": "missing",
+      "reference": "88/4379",
+      "label": "[Mangler] Sak 88/4379"
+    },
+    {
+      "id": "dok:missing:89-2592",
+      "type": "document",
+      "status": "missing",
+      "reference": "89/2592",
+      "label": "[Mangler] Sak 89/2592"
+    },
+    {
+      "id": "dok:missing:89-2904",
+      "type": "document",
+      "status": "missing",
+      "reference": "89/2904",
+      "label": "[Mangler] Sak 89/2904"
+    },
+    {
+      "id": "dok:missing:89-4624",
+      "type": "document",
+      "status": "missing",
+      "reference": "89/4624",
+      "label": "[Mangler] Sak 89/4624"
+    },
+    {
+      "id": "dok:missing:89-7600",
+      "type": "document",
+      "status": "missing",
+      "reference": "89/7600",
+      "label": "[Mangler] Sak 89/7600"
+    },
+    {
+      "id": "dok:missing:91-3236",
+      "type": "document",
+      "status": "missing",
+      "reference": "91/3236",
+      "label": "[Mangler] Sak 91/3236"
+    },
+    {
+      "id": "dok:missing:91-4891",
+      "type": "document",
+      "status": "missing",
+      "reference": "91/4891",
+      "label": "[Mangler] Sak 91/4891"
+    },
+    {
+      "id": "dok:missing:92-1243",
+      "type": "document",
+      "status": "missing",
+      "reference": "92/1243",
+      "label": "[Mangler] Sak 92/1243"
+    },
+    {
+      "id": "dok:missing:93-835",
+      "type": "document",
+      "status": "missing",
+      "reference": "93/835",
+      "label": "[Mangler] Sak 93/835"
+    },
+    {
+      "id": "dok:missing:94-4176",
+      "type": "document",
+      "status": "missing",
+      "reference": "94/4176",
+      "label": "[Mangler] Sak 94/4176"
+    },
+    {
+      "id": "dok:missing:94-6951",
+      "type": "document",
+      "status": "missing",
+      "reference": "94/6951",
+      "label": "[Mangler] Sak 94/6951"
+    },
+    {
+      "id": "dok:missing:96-1615",
+      "type": "document",
+      "status": "missing",
+      "reference": "96/1615",
+      "label": "[Mangler] Sak 96/1615"
+    },
+    {
+      "id": "dok:missing:98-4843",
+      "type": "document",
+      "status": "missing",
+      "reference": "98/4843",
+      "label": "[Mangler] Sak 98/4843"
+    },
+    {
       "id": "lov:pbl§1-1",
       "type": "law_section",
       "law": "pbl",
@@ -10450,7 +11144,7 @@
         "begrep:utnyttingsgrad"
       ],
       "cross_references": [
-        "ref:89/2592"
+        "dok:missing:89-2592"
       ]
     },
     {
@@ -10684,7 +11378,7 @@
         "begrep:tvangsmulkt"
       ],
       "cross_references": [
-        "ref:09/1213"
+        "dok:missing:09-1213"
       ]
     },
     {
@@ -10779,9 +11473,9 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:08/1411",
-        "ref:10/2567",
-        "ref:12/471"
+        "dok:missing:08-1411",
+        "dok:missing:10-2567",
+        "dok:missing:12-471"
       ]
     },
     {
@@ -10827,7 +11521,7 @@
       ],
       "concepts": [],
       "cross_references": [
-        "ref:12/5919"
+        "dok:12_5919"
       ]
     },
     {
@@ -10886,8 +11580,8 @@
         "begrep:garasje"
       ],
       "cross_references": [
-        "ref:87/4835",
-        "ref:89/7600"
+        "dok:missing:87-4835",
+        "dok:missing:89-7600"
       ]
     },
     {
@@ -10948,9 +11642,9 @@
         "begrep:utnyttingsgrad"
       ],
       "cross_references": [
-        "ref:05/1372",
+        "dok:missing:05-1372",
         "dok:11_1161-2",
-        "ref:14/6138"
+        "dok:missing:14-6138"
       ]
     },
     {
@@ -10972,7 +11666,7 @@
         "begrep:terrenginngrep"
       ],
       "cross_references": [
-        "ref:91/3236"
+        "dok:missing:91-3236"
       ]
     },
     {
@@ -11076,7 +11770,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:05/2730"
+        "dok:missing:05-2730"
       ]
     },
     {
@@ -11134,7 +11828,7 @@
         "begrep:forvaltningsrett"
       ],
       "cross_references": [
-        "ref:12/1465"
+        "dok:missing:12-1465"
       ]
     },
     {
@@ -11157,8 +11851,8 @@
         "begrep:midlertidig-brukstillatelse"
       ],
       "cross_references": [
-        "ref:12/2860",
-        "ref:14/480"
+        "dok:missing:12-2860",
+        "dok:missing:14-480"
       ]
     },
     {
@@ -11179,8 +11873,8 @@
         "begrep:plankrav"
       ],
       "cross_references": [
-        "ref:06/769",
-        "ref:15/483"
+        "dok:missing:06-769",
+        "dok:missing:15-483"
       ]
     },
     {
@@ -11242,7 +11936,7 @@
       ],
       "cross_references": [
         "dok:13_1705-2",
-        "ref:13/919"
+        "dok:missing:13-919"
       ]
     },
     {
@@ -11401,8 +12095,8 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:03/3724",
-        "ref:89/4624"
+        "dok:missing:03-3724",
+        "dok:missing:89-4624"
       ]
     },
     {
@@ -11455,7 +12149,7 @@
       "cross_references": [
         "dok:12_2853-2",
         "dok:13_1178-2",
-        "ref:15/949"
+        "dok:missing:15-949"
       ]
     },
     {
@@ -11486,7 +12180,7 @@
         "begrep:strandsone"
       ],
       "cross_references": [
-        "ref:16/712"
+        "dok:missing:16-712"
       ]
     },
     {
@@ -11520,7 +12214,7 @@
         "begrep:tekniske-krav"
       ],
       "cross_references": [
-        "ref:05/2730"
+        "dok:missing:05-2730"
       ]
     },
     {
@@ -11604,7 +12298,7 @@
         "begrep:forvaltningsrett"
       ],
       "cross_references": [
-        "ref:12/2860"
+        "dok:missing:12-2860"
       ]
     },
     {
@@ -11712,7 +12406,7 @@
         "begrep:eksisterende-byggverk"
       ],
       "cross_references": [
-        "ref:94/6951"
+        "dok:missing:94-6951"
       ]
     },
     {
@@ -11811,7 +12505,7 @@
         "begrep:privatrettslig"
       ],
       "cross_references": [
-        "ref:10/932"
+        "dok:missing:10-932"
       ]
     },
     {
@@ -11898,7 +12592,7 @@
         "begrep:dispensasjon"
       ],
       "cross_references": [
-        "ref:14/5773"
+        "dok:missing:14-5773"
       ]
     },
     {
@@ -11987,7 +12681,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:16/2402"
+        "dok:missing:16-2402"
       ]
     },
     {
@@ -12053,7 +12747,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:05/2730"
+        "dok:missing:05-2730"
       ]
     },
     {
@@ -12226,9 +12920,9 @@
         "begrep:tekniske-krav"
       ],
       "cross_references": [
-        "ref:11/1076-3",
-        "ref:11/211-9",
-        "ref:15/2411-2"
+        "dok:missing:11-1076-3",
+        "dok:missing:11-211-9",
+        "dok:missing:15-2411-2"
       ]
     },
     {
@@ -12347,8 +13041,8 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:17/3118",
-        "ref:94/4176"
+        "dok:missing:17-3118",
+        "dok:missing:94-4176"
       ]
     },
     {
@@ -12428,7 +13122,7 @@
         "begrep:plankrav"
       ],
       "cross_references": [
-        "ref:04/3942"
+        "dok:missing:04-3942"
       ]
     },
     {
@@ -12478,8 +13172,8 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:96/1615",
-        "ref:98/4843"
+        "dok:missing:96-1615",
+        "dok:missing:98-4843"
       ]
     },
     {
@@ -12622,7 +13316,7 @@
         "begrep:gesimshojde"
       ],
       "cross_references": [
-        "ref:14/1967"
+        "dok:14_1967"
       ]
     },
     {
@@ -12666,7 +13360,7 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:08/1962"
+        "dok:missing:08-1962"
       ]
     },
     {
@@ -12688,7 +13382,7 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:17/4154"
+        "dok:missing:17-4154"
       ]
     },
     {
@@ -12710,7 +13404,7 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:17/4154"
+        "dok:missing:17-4154"
       ]
     },
     {
@@ -12952,7 +13646,7 @@
         "begrep:tekniske-krav"
       ],
       "cross_references": [
-        "ref:07/778"
+        "dok:missing:07-778"
       ]
     },
     {
@@ -13081,9 +13775,9 @@
       ],
       "cross_references": [
         "dok:11_1426-3",
-        "ref:14/5773",
+        "dok:missing:14-5773",
         "dok:16_2572-2",
-        "ref:93/835"
+        "dok:missing:93-835"
       ]
     },
     {
@@ -13105,7 +13799,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:11/2454",
+        "dok:missing:11-2454",
         "dok:18_1851-2"
       ]
     },
@@ -13123,7 +13817,7 @@
         "begrep:enkeltvedtak"
       ],
       "cross_references": [
-        "ref:04/3942"
+        "dok:missing:04-3942"
       ]
     },
     {
@@ -13198,7 +13892,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:18/2600"
+        "dok:missing:18-2600"
       ]
     },
     {
@@ -13279,7 +13973,7 @@
         "begrep:overtredelsesgebyr"
       ],
       "cross_references": [
-        "ref:19/2224-2"
+        "dok:missing:19-2224-2"
       ]
     },
     {
@@ -13338,7 +14032,7 @@
         "begrep:tvangsmulkt"
       ],
       "cross_references": [
-        "ref:12/590"
+        "dok:missing:12-590"
       ]
     },
     {
@@ -13362,7 +14056,7 @@
       ],
       "cross_references": [
         "dok:18_1851-2",
-        "ref:93/835"
+        "dok:missing:93-835"
       ]
     },
     {
@@ -13409,7 +14103,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:19/2116"
+        "dok:missing:19-2116"
       ]
     },
     {
@@ -13471,8 +14165,8 @@
         "begrep:tvangsmulkt"
       ],
       "cross_references": [
-        "ref:02/4737",
-        "ref:03/4636"
+        "dok:missing:02-4737",
+        "dok:missing:03-4636"
       ]
     },
     {
@@ -13545,7 +14239,7 @@
       "cross_references": [
         "dok:16_1447-2",
         "dok:18_2389-2",
-        "ref:19/4795"
+        "dok:missing:19-4795"
       ]
     },
     {
@@ -13660,10 +14354,10 @@
         "begrep:privatrettslig"
       ],
       "cross_references": [
-        "ref:13/1667",
+        "dok:missing:13-1667",
         "dok:16_5378-3",
-        "ref:18/5046",
-        "ref:88/4379"
+        "dok:missing:18-5046",
+        "dok:missing:88-4379"
       ]
     },
     {
@@ -13860,7 +14554,7 @@
       ],
       "cross_references": [
         "dok:11_312-2",
-        "ref:16/257"
+        "dok:missing:16-257"
       ]
     },
     {
@@ -13911,7 +14605,7 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:16/2873",
+        "dok:missing:16-2873",
         "dok:16_3588-2",
         "dok:21_2119-3"
       ]
@@ -13938,7 +14632,7 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:92/1243"
+        "dok:missing:92-1243"
       ]
     },
     {
@@ -14222,8 +14916,8 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:05/3996-2",
-        "ref:20/6071-2"
+        "dok:missing:05-3996-2",
+        "dok:missing:20-6071-2"
       ]
     },
     {
@@ -14249,7 +14943,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:20/4111"
+        "dok:missing:20-4111"
       ]
     },
     {
@@ -14279,8 +14973,8 @@
         "begrep:vannforsyning"
       ],
       "cross_references": [
-        "ref:16/2873",
-        "ref:18/5386",
+        "dok:missing:16-2873",
+        "dok:missing:18-5386",
         "dok:21_1883-4"
       ]
     },
@@ -14357,7 +15051,7 @@
       ],
       "concepts": [],
       "cross_references": [
-        "ref:21/59938"
+        "dok:missing:21-59938"
       ]
     },
     {
@@ -14374,7 +15068,7 @@
       ],
       "concepts": [],
       "cross_references": [
-        "ref:21/59938"
+        "dok:missing:21-59938"
       ]
     },
     {
@@ -14487,8 +15181,8 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:03/3787",
-        "ref:07/551-6",
+        "dok:missing:03-3787",
+        "dok:missing:07-551-6",
         "dok:17_4867-2"
       ]
     },
@@ -14508,7 +15202,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:20/2798"
+        "dok:missing:20-2798"
       ]
     },
     {
@@ -14657,7 +15351,7 @@
         "begrep:strandsone"
       ],
       "cross_references": [
-        "ref:10/399"
+        "dok:missing:10-399"
       ]
     },
     {
@@ -14732,7 +15426,7 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:19/4726"
+        "dok:missing:19-4726"
       ]
     },
     {
@@ -14840,7 +15534,7 @@
       "cross_references": [
         "dok:18_3560-2a",
         "dok:20_6272-4",
-        "ref:21/2341"
+        "dok:missing:21-2341"
       ]
     },
     {
@@ -15089,8 +15783,8 @@
       ],
       "cross_references": [
         "dok:14_1269-3",
-        "ref:17/1020",
-        "ref:18/1468"
+        "dok:missing:17-1020",
+        "dok:missing:18-1468"
       ]
     },
     {
@@ -15204,10 +15898,10 @@
         "begrep:nabosamtykke"
       ],
       "cross_references": [
-        "ref:10/931",
-        "ref:15/4384",
+        "dok:missing:10-931",
+        "dok:missing:15-4384",
         "dok:16_2147-2",
-        "ref:17/1557"
+        "dok:17_1557-2"
       ]
     },
     {
@@ -15270,7 +15964,7 @@
         "begrep:privatrettslig"
       ],
       "cross_references": [
-        "ref:20/5393-2"
+        "dok:20_5393"
       ]
     },
     {
@@ -15350,7 +16044,7 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:23/1487-2"
+        "dok:23_1487"
       ]
     },
     {
@@ -15380,16 +16074,16 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:06/2036-2",
+        "dok:missing:06-2036-2",
         "dok:11_975-2",
         "dok:15_4533-2",
-        "ref:16/2402-2",
-        "ref:18/2655",
-        "ref:18/2655-2",
-        "ref:18/2679-2",
-        "ref:18/2769-2",
-        "ref:18/3872-2",
-        "ref:20/1190-2"
+        "dok:missing:16-2402-2",
+        "dok:missing:18-2655",
+        "dok:missing:18-2655-2",
+        "dok:missing:18-2679-2",
+        "dok:missing:18-2769-2",
+        "dok:missing:18-3872-2",
+        "dok:missing:20-1190-2"
       ]
     },
     {
@@ -15499,8 +16193,8 @@
         "begrep:garasje"
       ],
       "cross_references": [
-        "ref:03/3299-2",
-        "ref:18/2052-2"
+        "dok:missing:03-3299-2",
+        "dok:missing:18-2052-2"
       ]
     },
     {
@@ -15572,8 +16266,8 @@
         "begrep:utbyggingsavtale"
       ],
       "cross_references": [
-        "ref:18/4189",
-        "ref:19/2607-6"
+        "dok:missing:18-4189",
+        "dok:missing:19-2607-6"
       ]
     },
     {
@@ -15790,8 +16484,8 @@
       ],
       "cross_references": [
         "dok:14_4467-4",
-        "ref:16/3447",
-        "ref:16/5210",
+        "dok:missing:16-3447",
+        "dok:missing:16-5210",
         "dok:22_6571-3"
       ]
     },
@@ -15917,7 +16611,7 @@
         "dok:19_3943-4",
         "dok:22_1719-2",
         "dok:22_1719-2",
-        "ref:24/1200-2"
+        "dok:missing:24-1200-2"
       ]
     },
     {
@@ -16163,7 +16857,7 @@
         "begrep:gesimshojde"
       ],
       "cross_references": [
-        "ref:12/1058-3",
+        "dok:missing:12-1058-3",
         "dok:18_4685-5"
       ]
     },
@@ -16283,13 +16977,13 @@
         "begrep:vannforsyning"
       ],
       "cross_references": [
-        "ref:00/4857",
-        "ref:06/979",
+        "dok:missing:00-4857",
+        "dok:missing:06-979",
         "dok:11_312-2",
-        "ref:14/6047",
-        "ref:21/971",
-        "ref:23/6388",
-        "ref:89/2904"
+        "dok:missing:14-6047",
+        "dok:missing:21-971",
+        "dok:missing:23-6388",
+        "dok:missing:89-2904"
       ]
     },
     {
@@ -16404,8 +17098,8 @@
       "cross_references": [
         "dok:17_1486-2",
         "dok:17_1486-2",
-        "ref:18/2655-2",
-        "ref:23/1820"
+        "dok:missing:18-2655-2",
+        "dok:23_1820"
       ]
     },
     {
@@ -16444,7 +17138,7 @@
       ],
       "cross_references": [
         "dok:17_1486-2",
-        "ref:23/1820"
+        "dok:23_1820"
       ]
     },
     {
@@ -16492,8 +17186,8 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:13/919-2",
-        "ref:91/4891"
+        "dok:missing:13-919-2",
+        "dok:missing:91-4891"
       ]
     },
     {
@@ -16594,7 +17288,7 @@
         "begrep:dispensasjon"
       ],
       "cross_references": [
-        "ref:04/3790-3"
+        "dok:missing:04-3790-3"
       ]
     },
     {
@@ -16609,7 +17303,7 @@
       ],
       "concepts": [],
       "cross_references": [
-        "ref:05/1460"
+        "dok:missing:05-1460"
       ]
     },
     {
@@ -16632,7 +17326,7 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:17/5724"
+        "dok:missing:17-5724"
       ]
     },
     {
@@ -16674,7 +17368,7 @@
       ],
       "cross_references": [
         "dok:15_3470-2",
-        "ref:16/3120"
+        "dok:missing:16-3120"
       ]
     },
     {
@@ -16702,7 +17396,7 @@
         "begrep:tilbakeforing"
       ],
       "cross_references": [
-        "ref:20/2786"
+        "dok:missing:20-2786"
       ]
     },
     {
@@ -16884,9 +17578,9 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "ref:05/4047",
-        "ref:07/615-2",
-        "ref:15/2706-2"
+        "dok:missing:05-4047",
+        "dok:missing:07-615-2",
+        "dok:missing:15-2706-2"
       ]
     },
     {
@@ -16919,7 +17613,7 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "ref:20/2798",
+        "dok:missing:20-2798",
         "dok:20_4414-3"
       ]
     },
@@ -17089,7 +17783,7 @@
         "begrep:soknadsplikt"
       ],
       "cross_references": [
-        "ref:62/1993"
+        "dok:missing:62-1993"
       ]
     }
   ],
