@@ -232,7 +232,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1---reglene-om-opprettelse-og-endrin/id642296/
   12_1270-3:
     title: § 20-1 - Om praksis ved ombygging/ bruksendring av bu/ uthus som ligger i LNF-område og i strandsonen
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - strandsone
     reference: 12/1270-3
     source: https://www.regjeringen.no/no/dokumenter/-20-1-pbl-og-sak--2-1---tilbakemelding-pa-henvendelse-vedrorende-praksis-ved-ombygging-bruksendring-av-bu-uthus-som-ligger-i-lnf-omrade-og-i-strandsonen/id2609695/
   12_1894-5:
@@ -258,7 +260,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-forste-ledd-bokstav-m---omgjoring-/id733524/
   12_893-4:
     title: § 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune
-    theme: ulovlighetsoppfoelging
+    themes:
+      - ulovlighetsoppfoelging
+      - bruksendring
     reference: 12/893-4
     source: https://www.regjeringen.no/no/dokumenter/-20-1-bokstav-d--32-3-og-32-5-klage-pa-palegg-om-tilbakeforing-og-fastsettelse-av-tvangsmulkt-vagsoy-kommune/id2572820/
   12_994-2:
@@ -387,7 +391,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-31-2-fjerde-ledd---svar-pa-anmodning-om-uttalelse-vedrorende-forstaelsen-av-paragrafen---st.-halvards-gate-12/id2395207/
   14_7093-2:
     title: § 20-1 - Om bruksendring og midlertidig brukstillatelse/ferdigattest
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - ferdigattest
     reference: 14/7093-2
     source: https://www.regjeringen.no/no/dokumenter/-20-1---svar-pa-sporsmal-om-bruksendring.-plan--og-bygningsloven--20-1-og-sak-10--2/id2609648/
   14_7246-2:
@@ -398,7 +404,9 @@ files:
   15_1054-2:
     title: §§ 31-3 og 33-1 - Departementet besvarer spørsmål om forståelsen av plan- og bygningsloven §§ 31-3 (sikring og
       istandsetting) og 31-3 (gebyr)
-    theme: eksisterende-byggverk
+    themes:
+      - eksisterende-byggverk
+      - gebyr
     reference: 15/1054-2
     source: https://www.regjeringen.no/no/dokumenter/-31-3-og-33-1---departementet-besvarer-sporsmal-om-forstaelsen-av-plan--og-bygningsloven--31-3-sikring-og-istandsetting-og-31-3-gebyr/id2509054/
   15_1054-7:
@@ -413,13 +421,17 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-med-fler---svar-pa-henvendelse-om-hyblifisering---bergen-kommune/id2407711/
   '15_1665':
     title: § 1-8,  § 20-1 og kapittel 20 - Oppfylling av sandstrender langs kysten
-    theme: soknadsplikt
+    themes:
+      - soknadsplikt
+      - strandsone
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-1-8-og--20-1---tilbakemelding-pa-sporsmal-om-hvilke-regler-som-gjelder-ved-oppfylling-av-sandstrender-langs-kysten/id2581984/
   15_2054-3:
     title: § 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene
       vil være i strid med pbl. § 1-8
-    theme: avstand-spesialtiltak
+    themes:
+      - avstand-spesialtiltak
+      - strandsone
     reference: 15/2054-3
     source: https://www.regjeringen.no/no/dokumenter/-29-4-sporsmal-om-avstandskravet-i-plan--og-bygningsloven--29-4-gjelder-for-rorledninger-under-bakkeniva-og-horisontalt-borehull-og-om-disse-tiltakene-vil-vare-i-strid-med-plan--og-bygningsloven--1-8/id2416411/
   15_3058-22:
@@ -430,7 +442,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-28-1-og-sak-5-4---kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/
   15_3058-7:
     title: § 28-1 - Fråsegn om plan- og bygningslova § 28-1 fyrste ledd - Søknad om frådeling til bustad i fareområde
-    theme: naturfare
+    themes:
+      - naturfare
+      - fradeling
     reference: 15/3058-7
     source: https://www.regjeringen.no/no/dokumenter/-28-1---frasegn-om-plan--og-bygningslova--28-1-fyrste-ledd---soknad-om-fradeling-til-bustad-i-fareomrade/id2609591/
   15_3246-2:
@@ -478,7 +492,9 @@ files:
   15_4970-2:
     title: § 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel
       20 og vegloven § 30
-    theme: naturfare
+    themes:
+      - naturfare
+      - soknadsplikt
     reference: 15/4970-2
     source: https://www.regjeringen.no/no/dokumenter/-28-1-svar-pa-henvendelse-om-soknadsplikt-for-gravetiltak-i-kvikkleireomrader---forholdet-mellom-pbl-kapittel-20-og-vegloven--30/id2609589/
   15_5258-2:
@@ -616,7 +632,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-5-departementets-tolkingsuttalelse---bruk-av-pbl--20-5-forste-ledd-bokstav-6-for-a-unnta-fra-soknadsplikt-for-arbeider-pa-skorstein-pipe/id2548447/
   17_1486-2:
     title: § 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging
-    theme: ferdigattest
+    themes:
+      - ferdigattest
+      - ulovlighetsoppfoelging
     reference: 17/1486-2
     source: https://www.regjeringen.no/no/dokumenter/-21-10-tilbakemelding-pa-sporsmal-om-ferdigattest-pbl.--21-10-i-forbindelse-med-ulovlighetsoppfolging/id2609500/
   17_1530-2:
@@ -703,7 +721,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-departementet-besvarer-sporsmal-om-hvilke-behandlingsregler-i-plan--og-bygningslovgivningen-som-gjelder-for-midlertidige-mobile-knuseverk/id2619616/
   18_1639-3:
     title: § 20-2, jf § 20-1 og Byggsaksforskriften § 2-1 - Henvendelse om korttidsutleie av bolig
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - soknadsplikt
     reference: 18/1639-3
     source: https://www.regjeringen.no/no/dokumenter/-20-2-jf--20-1-og-byggsaksforskriften--2-1---henvendelse-om-korttidsutleie-av-bolig/id2609373/
   18_1851-2:

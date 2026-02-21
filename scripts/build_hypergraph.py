@@ -60,7 +60,7 @@ KNOWN_CONCEPTS = {
     "utnyttingsgrad": r"\butnyttingsgrad(?:en)?\b",
     "bya": r"\bBYA\b|bebygd\s+areal",
     "bra": r"\bBRA\b|bruksareal(?:et)?\b",
-    "plankrav": r"\bplankrav(?:et)?\b|reguleringsplan(?:en|er)?\b",
+    "plankrav": r"\bplankrav(?:et)?\b",
     "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
     "utbyggingsavtale": r"\butbyggingsavtale(?:r|n)?\b",
     "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
@@ -82,6 +82,21 @@ KNOWN_CONCEPTS = {
     "tekniske-krav": r"\btekniske\s+krav\b",
     "samordningsplikt": r"\bsamordningsplikt(?:en)?\b",
     "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
+    "tiltaksbegrep": r"\btiltaksbegrepet?\b",
+    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
+    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
+    "tillatelse": r"\btillatelse(?:n|r)?\b",
+    "rammetillatelse": r"\brammetillatelse(?:n|r)?\b",
+    "igangsettingstillatelse": r"\bigangsettingstillatelse(?:n|r)?\b",
+    "forhandskonferanse": r"\bforhåndskonferanse(?:n|r)?\b",
+    "refusjon": r"\brefusjon(?:en|er|skrav)?\b",
+    "seksjonering": r"\bseksjonering(?:en)?\b",
+    "universell-utforming": r"\buniversell\s+utforming\b",
+    "tilgjengelighet": r"\btilgjengelighet(?:en|skrav)?\b",
+    "parkering": r"\bparkering(?:en|splass|snorm|skrav)?\b",
+    "uteoppholdsareal": r"\buteoppholdsareal(?:et|ene)?\b",
+    "byggegrense": r"\bbyggegrense(?:n|r)?\b",
+    "tomtegrense": r"\btomtegrense(?:n|r)?\b",
 }
 
 
@@ -282,7 +297,13 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
 
         text = md_path.read_text(encoding="utf-8")
         reference = file_info.get("reference", file_id_str)
-        theme_id = file_info.get("theme", "")
+        # Support both "themes" (list) and "theme" (string, backward-compatible)
+        theme_ids = file_info.get("themes", None)
+        if theme_ids is None:
+            single_theme = file_info.get("theme", "")
+            theme_ids = [single_theme] if single_theme else []
+        elif isinstance(theme_ids, str):
+            theme_ids = [theme_ids] if theme_ids else []
         title = file_info.get("title", "")
         source_url = file_info.get("source", "")
 
@@ -309,7 +330,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "label": title,
             "reference": str(reference),
             "source": source_url,
-            "theme": theme_id,
+            "themes": theme_ids,
             "year": year,
             "date": doc_date,
         }
@@ -361,13 +382,26 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                     "label": label,
                 }
 
+        # Create theme nodes for all themes
+        for tid in theme_ids:
+            tnid = f"tema:{tid}"
+            if tnid not in nodes and tid in themes_def:
+                tinfo = themes_def[tid]
+                nodes[tnid] = {
+                    "id": tnid,
+                    "type": "theme",
+                    "label": tinfo["title"],
+                    "description": tinfo.get("description", ""),
+                    "paragraphs": tinfo.get("paragraphs", []),
+                }
+
         # Build hyperedge for this document
-        theme_node_id = f"tema:{theme_id}" if theme_id else None
+        theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
         hyperedge = {
             "id": f"he:{file_id_str}",
             "document": doc_id,
             "sections": sorted(set(section_ids)),
-            "themes": [theme_node_id] if theme_node_id else [],
+            "themes": theme_node_ids,
             "concepts": sorted(set(concepts)),
         }
 

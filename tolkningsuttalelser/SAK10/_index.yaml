@@ -197,7 +197,9 @@ files:
 
   id3077776:
     title: "§ 4-1 - Saksbehandling av tiltak som ikke krever søknad og tillatelse"
-    theme: saksbehandling
+    themes:
+      - saksbehandling
+      - unntak-soknadsplikt
     reference: ""
     source: https://www.regjeringen.no/no/dokumenter/sak10-4-1-saksbehandling-av-tiltak-som-ikke-krever-soknad-og-tillatelse/id3077776/
 
