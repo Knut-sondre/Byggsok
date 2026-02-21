@@ -300,6 +300,11 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         concepts = extract_concepts(text)
         cross_refs = extract_cross_refs(text, str(reference))
 
+        # Build a clean text snippet for full-text search
+        clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
+        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+        text_snippet = clean_text[:3000]
+
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
         nodes[doc_id] = {
@@ -312,6 +317,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "theme": theme_id,
             "year": year,
             "date": doc_date,
+            "text_snippet": text_snippet,
         }
 
         # Create law section nodes (if not already present)
