@@ -11,20 +11,30 @@ regional forvaltningspraksis. De er viktige fordi:
 - De avdekker variasjoner i praksis mellom ulike statsforvaltere
 - De tolker vilkårene i dispensasjonsbestemmelsen (§ 19-2) i konkrete saker
 
-## Kilder
+## Kilder — foreløpig kartlegging
 
 ### Primærkilde: Statsforvalteren.no
 
-Flere statsforvalterembeter publiserer utvalgte avgjørelser:
-- https://www.statsforvalteren.no — felles portal
-- Individuelle embeter har egne praksissammlinger
+- **Portal**: https://www.statsforvalteren.no/portal/plan-og-bygg/plan--og-bygningsrett/
+- **Status**: Det finnes **ingen sentral, gratis database** over klagevedtak
+- Individuelle embeter publiserer nyheter og noe veiledning, men ikke
+  systematiske vedtakssamlinger
+- Statsforvalteren i Innlandet: behandlet 272 plan- og byggesaker i 2022
 
-### Sekundærkilde: Lovdata Pro
+### eInnsyn (offentlig journal)
+
+- **URL**: https://einnsyn.no
+- Offentlig postjournal der man kan søke etter dokumenter fra Statsforvalteren
+- Kan brukes til å finne konkrete vedtak via saksnummer
+- Begrenset søkbarhet for tematisk kartlegging
+
+### Lovdata Pro
 
 Lovdata Pro har en samling av statsforvaltervedtak i byggesaker.
-Mer systematisk og søkbar enn statsforvalteren.no.
+Mer systematisk og søkbar enn statsforvalteren.no. Tilgjengelig
+gratis via folkebiblioteker.
 
-### Tertiærkilde: Departementets klagevedtak
+### Departementets klagevedtak
 
 Kommunal- og distriktsdepartementet behandler enkelte klager som
 «overordnet myndighet». Disse finnes på regjeringen.no.

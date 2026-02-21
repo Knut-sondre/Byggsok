@@ -12,11 +12,18 @@ For byggesak er Sivilombudet særlig viktig fordi:
 - De tolker forvaltningsrettslige krav (begrunnelse, veiledning, habilitet)
 - Saksbehandlere bruker dem aktivt som rettesnor
 
-## Kilde
+## Kilde — verifisert
 
-**URL**: https://www.sivilombudet.no/uttalelser/
-**Søkbar**: Ja — fritekst + kategorier
-**Format**: HTML-sider med strukturert metadata
+**Arkiv-URL**: https://www.sivilombudet.no/uttalelser/
+**Byggesak-filter**: https://www.sivilombudet.no/uttalelser/?sub_case_type=plan-og-bygg
+**Søkbar**: Ja — fritekst (`sok=`) + kategorier (`sub_case_type=plan-og-bygg`)
+**Paginering**: `?page=N` (155-175 sider totalt i arkivet)
+**Format**: HTML (WordPress-basert), slug-baserte URL-er
+**API**: Nei — ingen offentlig API. Mulig RSS-feed (ubekreftet).
+**Bot-beskyttelse**: Returnerer HTTP 403 ved automatisk henting — krever
+Playwright/Puppeteer eller respektfull crawling med browser-headers.
+**Saksnummer-format**: YYYY/NNNN (f.eks. 2024/5496)
+**Merk**: Før 1. juli 2021 het institusjonen «Sivilombudsmannen».
 
 ## Søkestrategi
 
@@ -116,23 +123,39 @@ Eksisterende hyperkanter utvides med et nytt felt:
 Alternativt kan Sivilombuds-uttalelser få egne hyperkanter med
 samme struktur som tolkningsuttalelsene.
 
-## Teknisk innhenting
+## Teknisk innhenting (verifisert)
 
-### Alternativ A: Manuell web-scraping
+### Anbefalt: Playwright/Puppeteer-scraping
 
-1. Søk på sivilombudet.no med systematiske søkeord
-2. Last ned HTML-sider
-3. Parse med BeautifulSoup/lxml
-4. Ekstraher strukturert metadata
+Sivilombudet.no blokkerer vanlige HTTP-klienter (403). Anbefalt:
 
-### Alternativ B: API (hvis tilgjengelig)
+1. Bruk headless browser (Playwright) for å navigere
+2. Start fra `?sub_case_type=plan-og-bygg`
+3. Paginer gjennom alle sider (`?page=1`, `?page=2`, ...)
+4. Per uttalelse: hent tittel, dato, saksnummer, slug-URL, full tekst
+5. Parse lovhenvisninger fra brødteksten med regex (gjenbruk fra `build_hypergraph.py`)
 
-Undersøk om Sivilombudet har et åpent API eller RSS-feed.
+### Alternativ: eInnsyn
 
-### Alternativ C: Lovdata Pro
+Sivilombudets offentlige journal er tilgjengelig på eInnsyn fra 01.11.2022.
+Dekker journalposter, ikke nødvendigvis fulltext.
 
-Sivilombudets uttalelser finnes også på Lovdata Pro med
-bedre søkbarhet og kryssreferanser. Krever abonnement.
+### Alternativ: Lovdata Pro (via bibliotek)
+
+Sivilombudets uttalelser finnes på Lovdata Pro med bedre søkbarhet
+og kryssreferanser. Tilgjengelig gratis på folkebiblioteker.
+
+### Allerede identifiserte uttalelser
+
+Fra web-research har vi funnet disse relevante uttalelsene som startpunkt:
+
+- **Bygningsmyndighetenes handlingsrom ved ulovlighetsoppfølging** — kap. 32
+- **Bortfall av dispensasjon etter pbl på grunn av utløpt frist** — § 21-9, § 19-2
+- **Kommunens behandling og avslutning av sak om brudd på pbl** — tilsyn vs. ulovlighetsoppfølging
+- **Tolkning av reguleringsplan — byggegrenser i strandsonen** — § 1-8
+- **Bebyggelsesplan uten grad av utnytting** — grad av utnytting
+- **Manglende ulovlighetsoppfølging etter § 32-1** — klagerett
+- **Betydningen av dispensasjons konsekvenser for senere søknader** — § 19-2
 
 ## Neste steg
 

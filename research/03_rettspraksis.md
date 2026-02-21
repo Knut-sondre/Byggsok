@@ -20,12 +20,28 @@ Lagmannsrett (LA/LB/LG/LF/LH/LE)
 Tingrett (TOSLO, TBERG, etc.)
 ```
 
-## Kilder
+## Kilder — verifisert
 
-### Lovdata (primærkilde)
+### Domstol.no (anbefalt startpunkt, gratis)
 
-- **Lovdata.no** (gratis): Høyesterettsavgjørelser og utvalgte lagmannsrettsavgjørelser
-- **Lovdata Pro** (abonnement): Komplett database inkl. tingretten
+- **URL**: https://www.domstol.no/no/hoyesterett/avgjorelser/
+- Fullstendige HR-avgjørelser tilbake til **2004**, sammendrag til **2000**
+- Søkbar og filtrerbar, ingen registrering nødvendig
+- E-postvarsling for nye avgjørelser
+
+### Lovdata.no (gratis del)
+
+- Alle begrunnede HR-avgjørelser tilbake til **2008**
+- Utvalg lagmannsrettsavgjørelser tilbake til **2008**
+- Utvalg tingrettsavgjørelser tilbake til **2016**
+- Nye avgjørelser gratis i ca. **1 år** etter publisering
+- Hurtigsøk og avansert søk uten registrering
+
+### Lovdata Pro (betalt, ca. 7 990 kr/år)
+
+- Komplett database alle instanser
+- **Gratis tilgjengelig på folkebiblioteker** uten pålogging
+- 30-dagers gratis prøveperiode
 
 ### Søkemetodikk
 
@@ -35,23 +51,73 @@ Strukturert søk med følgende parametere:
 - Årstall: 2008-2025 (ny lov)
 - Instans: Filtrér på HR, lagmannsrett, tingrett
 
-## Sentrale avgjørelser å kartlegge
+## Identifiserte Høyesterettsavgjørelser
 
-### Høyesterettsavgjørelser (høyeste prioritet)
+Følgende HR-avgjørelser er verifisert som relevante:
 
-Kjente sentrale dommer om plan- og bygningsloven:
+### HR-2024-2211-A — Bryggesaken fra Bergen (strandsone/legalitetsprinsippet)
 
-| Tema | Mulige søkeord | Relevante bestemmelser |
-|------|----------------|----------------------|
-| Dispensasjon | `dispensasjon § 19-2 byggesak` | § 19-2 |
-| Strandsone | `100-metersbeltet strandsone` | § 1-8 |
-| Ulovlighetsoppfølging | `ulovlig byggetiltak pålegg` | kap. 32 |
-| Avstandskrav | `avstand nabogrense § 29-4` | § 29-4 |
-| Reguleringsplan | `reguleringsplan rettsvirkning` | § 12-4 |
-| Erstatning | `erstatning byggesak kommuneansvar` | — |
-| Gyldighet | `ugyldig byggetillatelse` | fvl. § 35 |
+- **Bestemmelser**: § 1-8, kap. 32
+- **Temaer**: strandsone, ulovlighetsoppfoelging
+- **Fakta**: Bergen kommune kartla strandsonen 2009-2011, fant ulovlige forhold
+  på ca. 1 400 av 2 800 eiendommer. En 76 kvm brygge fra 1970-tallet pålagt revet.
+- **Resultat**: Brygger av normal størrelse var **ikke** meldepliktige før 1986.
+  Rivingspålegg ugyldig.
+- **Prinsipielt**: Knesetter legalitetsprinsippet — søknadsplikt for byggetiltak
+  er inngrep i eiendomsretten som krever klar lovhjemmel.
+- **URL**: https://www.domstol.no/no/hoyesterett/avgjorelser/avgjorelser-2024/hoyesterett---sivil/HR-2024-2211-A/
 
-### Lagmannsrettsavgjørelser (middels prioritet)
+### HR-2022-234-A — Vei i LNF-område (ulovlighetsoppfølging)
+
+- **Bestemmelser**: § 20-6, kap. 32, SAK10 § 4-3
+- **Temaer**: ulovlighetsoppfoelging, soknadsplikt
+- **Fakta**: 750 m vei anlagt uten søknad på landbrukseiendom.
+- **Resultat**: Unntak fra søknadsplikten forutsetter at tillatelse **faktisk er gitt**
+  etter landbruksforskriften. Pålegg om retting og tvangsmulkt gyldig.
+- **URL**: https://www.domstol.no/no/hoyesterett/avgjorelser/2022/hoyesterett---sivil/hr-2022-234-a/
+
+### HR-2021-953-A — Rekkefølgebestemmelser i reguleringsplan
+
+- **Bestemmelser**: § 12-7 nr. 10
+- **Temaer**: rekkefolgekrav, plankrav
+- **Resultat**: Klargjorde skrankene for rekkefølgebestemmelser.
+
+### HR-2020-1353-A — Straff for ulovlig bygging i strandsonen
+
+- **Bestemmelser**: § 32-9, § 1-8
+- **Temaer**: ulovlighetsoppfoelging, strandsone
+- **Fakta**: Ulovlig terrengarbeid og tennisbane i 100-metersbeltet.
+- **Resultat**: Eier og daglig leder dømt til 45 dagers fengsel.
+  Første HR-dom om straffutmåling etter § 32-9.
+
+### HR-2016-2229-A — Rettskildevekt av Sivilombudets uttalelser
+
+- **Bestemmelser**: § 19-2 (indirekte)
+- **Temaer**: dispensasjon, saksbehandling
+- **Resultat**: Sivilombudets standpunkter kan få «betydelig vekt» når
+  forvaltningspraksis har utviklet seg på bakgrunn av dem.
+
+### Rt-2007-257 — Trallfa-dommen (dispensasjon)
+
+- **Bestemmelser**: Pbl 1985 § 7 (nå § 19-2)
+- **Temaer**: dispensasjon
+- **Resultat**: «Særlige grunner»-vurderingen og «kan»-skjønnet faller
+  samlet under det frie forvaltningsskjønn.
+
+### Rt-2002-209 — Sæther-dommen (forholdsmessighet)
+
+- **Bestemmelser**: § 32-10 (nå kap. 32)
+- **Temaer**: ulovlighetsoppfoelging
+- **Resultat**: Pålegg om retting må stå i «rimelig forhold til ulovligheten».
+
+### Viktig funn: § 29-4
+
+Det finnes **ingen kjent HR-avgjørelse** som direkte behandler tolkningen
+av § 29-4 (avstandskravet). Tolkningsbildet for denne paragrafen domineres
+helt av departementets tolkningsuttalelser (70 stk i hypergrafen) og
+rundskriv H-8/15.
+
+## Lagmannsrettsavgjørelser (å kartlegge)
 
 Fokuser på:
 - Saker som departementet eller Sivilombudet har uttalt seg om
@@ -124,8 +190,10 @@ COURT_WEIGHT = {
 
 ## Neste steg
 
-- [ ] Søk lovdata.no etter alle HR-avgjørelser med pbl-referanse (2008-2025)
-- [ ] Katalogiser med paragraf, tema og utfall
-- [ ] Identifiser de 10 mest sentrale dommene for pilot-integrasjon
-- [ ] Undersøk Lovdata Pro API-muligheter
-- [ ] Vurder om vi trenger et eget skript for domstols-innhenting
+- [x] Identifiser sentrale HR-avgjørelser — 7 dommer kartlagt
+- [ ] Hent fulltekst fra domstol.no for de 7 identifiserte dommene
+- [ ] Søk domstol.no systematisk etter flere HR-avgjørelser med pbl-referanse
+- [ ] Parse lovhenvisninger fra dommene (gjenbruk regex fra build_hypergraph.py)
+- [ ] Søk Lovdata gratis-del etter lagmannsrettsavgjørelser
+- [ ] Vurder Lovdata Pro via bibliotek for komplett kartlegging
+- [ ] Integrer i build_hypergraph.py med ny nodetype `rettsavgjorelse`

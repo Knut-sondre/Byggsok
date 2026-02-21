@@ -22,8 +22,15 @@ Sivilombudets uttalelser som et eget kildelag.
 
 ### Trinn 1: Systematisk søk
 
-Søk på sivilombudet.no etter uttalelser som gjelder plan- og bygningsloven.
-Bruk disse søkeordene i serier:
+Sivilombudets uttalelser finnes på https://www.sivilombudet.no/uttalelser/
+Byggesaker kan filtreres med: ?sub_case_type=plan-og-bygg
+Saksnummerformat: YYYY/NNNN (f.eks. 2024/5496)
+Merk: Før 1. juli 2021 het institusjonen «Sivilombudsmannen».
+
+Start med å hente alle uttalelser fra filteret sub_case_type=plan-og-bygg.
+Paginer gjennom med ?page=1, ?page=2, osv.
+
+Suppler deretter med fritekstsøk (?sok=...) for:
 
 Runde 1 (hovedtemaer):
 - "plan- og bygningsloven"
@@ -44,6 +51,15 @@ Runde 3 (forvaltningsrettslige):
 - "veiledningsplikt byggesak"
 - "saksbehandlingstid byggesak"
 - "nabovarsling"
+
+Vi har allerede identifisert disse uttalelsene som startpunkt:
+- Bygningsmyndighetenes handlingsrom ved ulovlighetsoppfølging
+- Bortfall av dispensasjon etter pbl på grunn av utløpt frist
+- Kommunens behandling og avslutning av sak om brudd på pbl
+- Tolkning av reguleringsplan — byggegrenser i strandsonen
+- Bebyggelsesplan uten grad av utnytting
+- Manglende ulovlighetsoppfølging etter § 32-1
+- Betydningen av dispensasjons konsekvenser for senere søknader
 
 ### Trinn 2: For hver relevant uttalelse, registrer
 
@@ -189,13 +205,31 @@ som et eget kildelag. Høyesterettsavgjørelser har høyest rettskildevekt.
 
 ### Trinn 1: Høyesterettsavgjørelser (alle)
 
-Søk etter alle Høyesterettsavgjørelser som omhandler plan- og
-bygningsloven (LOV-2008-06-27-71) fra 2008 til i dag.
+Primærkilde: https://www.domstol.no/no/hoyesterett/avgjorelser/
+(gratis, komplett tilbake til 2004)
 
-Søkeord:
-- "plan- og bygningsloven" site:lovdata.no
-- "Høyesterett" + "pbl" + "byggesak"
-- "HR-" + "plan- og bygningsloven"
+Sekundærkilde: https://lovdata.no/register/avgjørelser
+(gratis for nyere avgjørelser, betalt for eldre)
+
+Vi har allerede identifisert disse 7 HR-avgjørelsene:
+- HR-2024-2211-A (Bryggesaken, strandsone/legalitetsprinsippet)
+- HR-2022-234-A (Vei i LNF, ulovlighetsoppfølging)
+- HR-2021-953-A (Rekkefølgebestemmelser)
+- HR-2020-1353-A (Straff ulovlig bygging strandsone)
+- HR-2016-2229-A (Rettskildevekt Sivilombudets uttalelser)
+- Rt-2007-257 (Trallfa-dommen, dispensasjon)
+- Rt-2002-209 (Sæther-dommen, forholdsmessighet)
+
+Viktig funn: Ingen HR-avgjørelse om § 29-4 (avstandskrav) — tolkningen
+domineres av departementets tolkningsuttalelser og rundskriv H-8/15.
+
+Søk etter FLERE Høyesterettsavgjørelser ut over de 7 ovenfor.
+Bruk domstol.no og lovdata.no med søkeord:
+- "plan- og bygningsloven"
+- "byggetillatelse"
+- "dispensasjon" + "plan"
+- "strandsone"
+- "ulovlig" + "byggetiltak"
 
 For hver avgjørelse, registrer:
 
