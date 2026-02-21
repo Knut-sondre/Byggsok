@@ -197,10 +197,10 @@ def extract_sak10(text: str) -> list[str]:
 
 
 def extract_tek(text: str) -> list[str]:
-    """Extract TEK § references."""
+    """Extract TEK § references (normalised to tek17)."""
     seen = set()
     for m in RE_TEK.finditer(text):
-        seen.add(f"lov:tek§{m.group(1)}")
+        seen.add(f"lov:tek17§{m.group(1)}")
     return sorted(seen)
 
 
@@ -345,9 +345,9 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                 nodes[tek_id] = {
                     "id": tek_id,
                     "type": "law_section",
-                    "law": "tek",
+                    "law": "tek17",
                     "section": section_num,
-                    "label": f"TEK § {section_num}",
+                    "label": f"TEK17 § {section_num}",
                 }
             section_ids.append(tek_id)
 
@@ -466,6 +466,19 @@ def load_law_structure(law_id: str) -> dict | None:
         return yaml.safe_load(f)
 
 
+LAW_LABEL_PREFIX = {
+    "pbl": "pbl.",
+    "sak10": "SAK10",
+    "tek17": "TEK17",
+}
+
+
+def _section_label(law_id: str, sec_num: str) -> str:
+    """Generate a human-readable label like 'pbl. § 20-1' or 'SAK10 § 4-1'."""
+    prefix = LAW_LABEL_PREFIX.get(law_id, law_id)
+    return f"{prefix} § {sec_num}"
+
+
 def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     """Create chapter nodes and enrich/create section nodes from law structure.
 
@@ -514,7 +527,7 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
                     "type": "law_section",
                     "law": law_id,
                     "section": sec_num,
-                    "label": f"pbl. § {sec_num}",
+                    "label": _section_label(law_id, sec_num),
                     "title": sec_title,
                     "chapter": chap_id,
                     "has_documents": False,
@@ -562,9 +575,10 @@ def build_hypergraph():
     print(f"  Paragraph index:  {len(paragraph_index)} sections indexed")
 
     # --- Law structure injection ---
-    pbl_structure = load_law_structure("pbl")
-    if pbl_structure:
-        inject_law_structure(pbl_structure, nodes, paragraph_index)
+    for law_id in ("pbl", "sak10", "tek17"):
+        structure = load_law_structure(law_id)
+        if structure:
+            inject_law_structure(structure, nodes, paragraph_index)
 
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
@@ -577,12 +591,23 @@ def build_hypergraph():
             by_source[src] = by_source.get(src, 0) + 1
 
     law_sections = [n for n in node_list if n["type"] == "law_section"]
+    chapters_list = [n for n in node_list if n["type"] == "chapter"]
+    by_law_sections = {}
+    by_law_chapters = {}
+    for n in law_sections:
+        law = n.get("law", "unknown")
+        by_law_sections[law] = by_law_sections.get(law, 0) + 1
+    for n in chapters_list:
+        law = n.get("law", "unknown")
+        by_law_chapters[law] = by_law_chapters.get(law, 0) + 1
     stats = {
         "total_nodes": len(node_list),
         "documents": sum(1 for n in node_list if n["type"] == "document"),
         "documents_by_source": by_source,
-        "chapters": sum(1 for n in node_list if n["type"] == "chapter"),
+        "chapters": len(chapters_list),
+        "chapters_by_law": by_law_chapters,
         "law_sections": len(law_sections),
+        "law_sections_by_law": by_law_sections,
         "law_sections_with_documents": sum(
             1 for n in law_sections if n.get("has_documents", True)
         ),
@@ -601,10 +626,20 @@ def build_hypergraph():
 
     sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
     hypergraph = {
-        "$schema": "hypergraph-v1",
+        "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
         "generated": date.today().isoformat(),
         "sources": [s["id"] for s in LAW_SOURCES],
+        "regulation_stack": {
+            "description": "Hierarki: lov → forskrift → forskrift",
+            "layers": [
+                {"id": "pbl", "type": "lov", "label": "Plan- og bygningsloven"},
+                {"id": "sak10", "type": "forskrift", "label": "Byggesaksforskriften (SAK10)",
+                 "hjemmel": "pbl"},
+                {"id": "tek17", "type": "forskrift", "label": "Byggteknisk forskrift (TEK17)",
+                 "hjemmel": "pbl"},
+            ],
+        },
         "stats": stats,
         "nodes": node_list,
         "hyperedges": hyperedges,

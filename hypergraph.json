@@ -1,22 +1,54 @@
 {
-  "$schema": "hypergraph-v1",
+  "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: Plan- og bygningsloven + Byggesaksforskriften (SAK10)",
   "generated": "2026-02-21",
   "sources": [
     "pbl",
     "sak10"
   ],
+  "regulation_stack": {
+    "description": "Hierarki: lov → forskrift → forskrift",
+    "layers": [
+      {
+        "id": "pbl",
+        "type": "lov",
+        "label": "Plan- og bygningsloven"
+      },
+      {
+        "id": "sak10",
+        "type": "forskrift",
+        "label": "Byggesaksforskriften (SAK10)",
+        "hjemmel": "pbl"
+      },
+      {
+        "id": "tek17",
+        "type": "forskrift",
+        "label": "Byggteknisk forskrift (TEK17)",
+        "hjemmel": "pbl"
+      }
+    ]
+  },
   "stats": {
-    "total_nodes": 767,
+    "total_nodes": 970,
     "documents": 327,
     "documents_by_source": {
       "pbl": 300,
       "sak10": 27
     },
-    "chapters": 35,
-    "law_sections": 327,
+    "chapters": 73,
+    "chapters_by_law": {
+      "pbl": 35,
+      "sak10": 20,
+      "tek17": 18
+    },
+    "law_sections": 492,
+    "law_sections_by_law": {
+      "pbl": 256,
+      "sak10": 101,
+      "tek17": 135
+    },
     "law_sections_with_documents": 236,
-    "law_sections_without_documents": 91,
+    "law_sections_without_documents": 256,
     "themes": 26,
     "concepts": 52,
     "hyperedges": 327,
@@ -680,6 +712,695 @@
       ],
       "part": 2,
       "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:sak10-1",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 1,
+      "label": "Kapittel 1",
+      "title": "Generelle bestemmelser",
+      "sections": [
+        "lov:sak10§1-1",
+        "lov:sak10§1-2",
+        "lov:sak10§1-3",
+        "lov:sak10§1-4",
+        "lov:sak10§1-5"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:sak10-10",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 10,
+      "label": "Kapittel 10",
+      "title": "Krav til kvalitetssikring",
+      "sections": [
+        "lov:sak10§10-1",
+        "lov:sak10§10-2"
+      ],
+      "part": 3,
+      "part_title": "Kvalifikasjoner og ansvar"
+    },
+    {
+      "id": "kap:sak10-11",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 11,
+      "label": "Kapittel 11",
+      "title": "Krav til utdanning og praksis",
+      "sections": [
+        "lov:sak10§11-1",
+        "lov:sak10§11-2",
+        "lov:sak10§11-3",
+        "lov:sak10§11-4",
+        "lov:sak10§11-5"
+      ],
+      "part": 3,
+      "part_title": "Kvalifikasjoner og ansvar"
+    },
+    {
+      "id": "kap:sak10-12",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 12,
+      "label": "Kapittel 12",
+      "title": "Ansvar",
+      "sections": [
+        "lov:sak10§12-1",
+        "lov:sak10§12-2",
+        "lov:sak10§12-3",
+        "lov:sak10§12-4",
+        "lov:sak10§12-5",
+        "lov:sak10§12-6"
+      ],
+      "part": 3,
+      "part_title": "Kvalifikasjoner og ansvar"
+    },
+    {
+      "id": "kap:sak10-13",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 13,
+      "label": "Kapittel 13",
+      "title": "Sentral godkjenning for ansvarsrett",
+      "sections": [
+        "lov:sak10§13-1",
+        "lov:sak10§13-1a",
+        "lov:sak10§13-1b",
+        "lov:sak10§13-2",
+        "lov:sak10§13-3",
+        "lov:sak10§13-4",
+        "lov:sak10§13-5",
+        "lov:sak10§13-6",
+        "lov:sak10§13-6a",
+        "lov:sak10§13-7",
+        "lov:sak10§13-8",
+        "lov:sak10§13-9"
+      ],
+      "part": 3,
+      "part_title": "Kvalifikasjoner og ansvar"
+    },
+    {
+      "id": "kap:sak10-14",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 14,
+      "label": "Kapittel 14",
+      "title": "Kontroll av tiltak",
+      "sections": [
+        "lov:sak10§14-1",
+        "lov:sak10§14-2",
+        "lov:sak10§14-3",
+        "lov:sak10§14-4",
+        "lov:sak10§14-5",
+        "lov:sak10§14-6",
+        "lov:sak10§14-7",
+        "lov:sak10§14-8"
+      ],
+      "part": 4,
+      "part_title": "Kontroll, tilsyn og overtredelsesgebyr"
+    },
+    {
+      "id": "kap:sak10-15",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 15,
+      "label": "Kapittel 15",
+      "title": "Kommunens tilsyn",
+      "sections": [
+        "lov:sak10§15-1",
+        "lov:sak10§15-2",
+        "lov:sak10§15-3"
+      ],
+      "part": 4,
+      "part_title": "Kontroll, tilsyn og overtredelsesgebyr"
+    },
+    {
+      "id": "kap:sak10-16",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 16,
+      "label": "Kapittel 16",
+      "title": "Overtredelsesgebyr",
+      "sections": [
+        "lov:sak10§16-1",
+        "lov:sak10§16-2",
+        "lov:sak10§16-3"
+      ],
+      "part": 4,
+      "part_title": "Kontroll, tilsyn og overtredelsesgebyr"
+    },
+    {
+      "id": "kap:sak10-17",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 17,
+      "label": "Kapittel 17",
+      "title": "Refusjon",
+      "sections": [
+        "lov:sak10§17-1",
+        "lov:sak10§17-10",
+        "lov:sak10§17-2",
+        "lov:sak10§17-3",
+        "lov:sak10§17-4",
+        "lov:sak10§17-5",
+        "lov:sak10§17-6",
+        "lov:sak10§17-7",
+        "lov:sak10§17-8",
+        "lov:sak10§17-9"
+      ],
+      "part": 5,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:sak10-18",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 18,
+      "label": "Kapittel 18",
+      "title": "Utbyggingsavtaler",
+      "sections": [
+        "lov:sak10§18-1",
+        "lov:sak10§18-2"
+      ],
+      "part": 5,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:sak10-19",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 19,
+      "label": "Kapittel 19",
+      "title": "Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger",
+      "sections": [
+        "lov:sak10§19-1",
+        "lov:sak10§19-2",
+        "lov:sak10§19-3",
+        "lov:sak10§19-4",
+        "lov:sak10§19-5",
+        "lov:sak10§19-6"
+      ],
+      "part": 5,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:sak10-2",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 2,
+      "label": "Kapittel 2",
+      "title": "Tiltak som krever søknad og tillatelse",
+      "sections": [
+        "lov:sak10§2-1",
+        "lov:sak10§2-2"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-20",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 20,
+      "label": "Kapittel 20",
+      "title": "Ikrafttreden og overgangsbestemmelser",
+      "sections": [
+        "lov:sak10§20-1",
+        "lov:sak10§20-2",
+        "lov:sak10§20-3",
+        "lov:sak10§20-4"
+      ],
+      "part": 5,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:sak10-3",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 3,
+      "label": "Kapittel 3",
+      "title": "Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver",
+      "sections": [
+        "lov:sak10§3-1",
+        "lov:sak10§3-2"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-4",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 4,
+      "label": "Kapittel 4",
+      "title": "Tiltak som er unntatt fra byggesaksbehandling",
+      "sections": [
+        "lov:sak10§4-1",
+        "lov:sak10§4-2",
+        "lov:sak10§4-3",
+        "lov:sak10§4-4"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-5",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 5,
+      "label": "Kapittel 5",
+      "title": "Søknad og dokumentasjon",
+      "sections": [
+        "lov:sak10§5-1",
+        "lov:sak10§5-2",
+        "lov:sak10§5-3",
+        "lov:sak10§5-4",
+        "lov:sak10§5-5"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-6",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 6,
+      "label": "Kapittel 6",
+      "title": "Kommunens saksbehandling",
+      "sections": [
+        "lov:sak10§6-1",
+        "lov:sak10§6-2",
+        "lov:sak10§6-3",
+        "lov:sak10§6-4",
+        "lov:sak10§6-5",
+        "lov:sak10§6-6",
+        "lov:sak10§6-7",
+        "lov:sak10§6-8",
+        "lov:sak10§6-9"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-7",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 7,
+      "label": "Kapittel 7",
+      "title": "Tidsfrister for saksbehandling",
+      "sections": [
+        "lov:sak10§7-1",
+        "lov:sak10§7-2",
+        "lov:sak10§7-3",
+        "lov:sak10§7-4",
+        "lov:sak10§7-5",
+        "lov:sak10§7-6"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-8",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 8,
+      "label": "Kapittel 8",
+      "title": "Ferdigstillelse",
+      "sections": [
+        "lov:sak10§8-1",
+        "lov:sak10§8-2"
+      ],
+      "part": 2,
+      "part_title": "Søknadsplikt, innhold i og behandling av søknader"
+    },
+    {
+      "id": "kap:sak10-9",
+      "type": "chapter",
+      "law": "sak10",
+      "chapter": 9,
+      "label": "Kapittel 9",
+      "title": "Foretak og tiltaksklasser",
+      "sections": [
+        "lov:sak10§9-1",
+        "lov:sak10§9-2",
+        "lov:sak10§9-3",
+        "lov:sak10§9-4"
+      ],
+      "part": 3,
+      "part_title": "Kvalifikasjoner og ansvar"
+    },
+    {
+      "id": "kap:tek17-1",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 1,
+      "label": "Kapittel 1",
+      "title": "Felles bestemmelser",
+      "sections": [
+        "lov:tek17§1-1",
+        "lov:tek17§1-2",
+        "lov:tek17§1-3"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:tek17-10",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 10,
+      "label": "Kapittel 10",
+      "title": "Konstruksjonssikkerhet",
+      "sections": [
+        "lov:tek17§10-1",
+        "lov:tek17§10-2",
+        "lov:tek17§10-3"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-11",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 11,
+      "label": "Kapittel 11",
+      "title": "Sikkerhet ved brann",
+      "sections": [
+        "lov:tek17§11-1",
+        "lov:tek17§11-10",
+        "lov:tek17§11-11",
+        "lov:tek17§11-12",
+        "lov:tek17§11-13",
+        "lov:tek17§11-14",
+        "lov:tek17§11-15",
+        "lov:tek17§11-16",
+        "lov:tek17§11-17",
+        "lov:tek17§11-2",
+        "lov:tek17§11-3",
+        "lov:tek17§11-4",
+        "lov:tek17§11-5",
+        "lov:tek17§11-6",
+        "lov:tek17§11-7",
+        "lov:tek17§11-8",
+        "lov:tek17§11-9"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-12",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 12,
+      "label": "Kapittel 12",
+      "title": "Planløsning og bygningsdeler i byggverk",
+      "sections": [
+        "lov:tek17§12-1",
+        "lov:tek17§12-10",
+        "lov:tek17§12-11",
+        "lov:tek17§12-12",
+        "lov:tek17§12-13",
+        "lov:tek17§12-14",
+        "lov:tek17§12-15",
+        "lov:tek17§12-16",
+        "lov:tek17§12-17",
+        "lov:tek17§12-18",
+        "lov:tek17§12-2",
+        "lov:tek17§12-3",
+        "lov:tek17§12-4",
+        "lov:tek17§12-5",
+        "lov:tek17§12-6",
+        "lov:tek17§12-7",
+        "lov:tek17§12-8",
+        "lov:tek17§12-9"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-13",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 13,
+      "label": "Kapittel 13",
+      "title": "Inneklima og helse",
+      "sections": [
+        "lov:tek17§13-1",
+        "lov:tek17§13-10",
+        "lov:tek17§13-11",
+        "lov:tek17§13-12",
+        "lov:tek17§13-13",
+        "lov:tek17§13-14",
+        "lov:tek17§13-15",
+        "lov:tek17§13-16",
+        "lov:tek17§13-2",
+        "lov:tek17§13-3",
+        "lov:tek17§13-4",
+        "lov:tek17§13-5",
+        "lov:tek17§13-6",
+        "lov:tek17§13-7",
+        "lov:tek17§13-8",
+        "lov:tek17§13-9"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-14",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 14,
+      "label": "Kapittel 14",
+      "title": "Energi",
+      "sections": [
+        "lov:tek17§14-1",
+        "lov:tek17§14-2",
+        "lov:tek17§14-3",
+        "lov:tek17§14-4",
+        "lov:tek17§14-5"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-15",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 15,
+      "label": "Kapittel 15",
+      "title": "Installasjoner og anlegg",
+      "sections": [
+        "lov:tek17§15-1",
+        "lov:tek17§15-10",
+        "lov:tek17§15-11",
+        "lov:tek17§15-12",
+        "lov:tek17§15-13",
+        "lov:tek17§15-14",
+        "lov:tek17§15-15",
+        "lov:tek17§15-2",
+        "lov:tek17§15-3",
+        "lov:tek17§15-4",
+        "lov:tek17§15-5",
+        "lov:tek17§15-6",
+        "lov:tek17§15-7",
+        "lov:tek17§15-8",
+        "lov:tek17§15-9"
+      ],
+      "part": 3,
+      "part_title": "Krav til byggverk"
+    },
+    {
+      "id": "kap:tek17-16",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 16,
+      "label": "Kapittel 16",
+      "title": "Sikkerhetskontroll av heis",
+      "sections": [
+        "lov:tek17§16-1",
+        "lov:tek17§16-2",
+        "lov:tek17§16-3",
+        "lov:tek17§16-4",
+        "lov:tek17§16-5",
+        "lov:tek17§16-6",
+        "lov:tek17§16-7",
+        "lov:tek17§16-8"
+      ],
+      "part": 4,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:tek17-17",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 17,
+      "label": "Kapittel 17",
+      "title": "Klima og livsløp",
+      "sections": [
+        "lov:tek17§17-1"
+      ],
+      "part": 4,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:tek17-18",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 18,
+      "label": "Kapittel 18",
+      "title": "Ikrafttredelse og overgangsbestemmelser",
+      "sections": [
+        "lov:tek17§18-1",
+        "lov:tek17§18-2"
+      ],
+      "part": 4,
+      "part_title": "Diverse bestemmelser"
+    },
+    {
+      "id": "kap:tek17-2",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 2,
+      "label": "Kapittel 2",
+      "title": "Dokumentasjon for oppfyllelse av krav",
+      "sections": [
+        "lov:tek17§2-1",
+        "lov:tek17§2-2",
+        "lov:tek17§2-3",
+        "lov:tek17§2-4"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:tek17-3",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 3,
+      "label": "Kapittel 3",
+      "title": "Dokumentasjon av byggevarer",
+      "sections": [
+        "lov:tek17§3-1"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:tek17-4",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 4,
+      "label": "Kapittel 4",
+      "title": "Dokumentasjon for forvaltning, drift og vedlikehold (FDV)",
+      "sections": [
+        "lov:tek17§4-1",
+        "lov:tek17§4-2"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:tek17-5",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 5,
+      "label": "Kapittel 5",
+      "title": "Grad av utnytting",
+      "sections": [
+        "lov:tek17§5-1",
+        "lov:tek17§5-2",
+        "lov:tek17§5-3",
+        "lov:tek17§5-4",
+        "lov:tek17§5-5",
+        "lov:tek17§5-6",
+        "lov:tek17§5-7",
+        "lov:tek17§5-8",
+        "lov:tek17§5-9"
+      ],
+      "part": 1,
+      "part_title": "Generelle bestemmelser"
+    },
+    {
+      "id": "kap:tek17-6",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 6,
+      "label": "Kapittel 6",
+      "title": "Beregnings- og måleregler",
+      "sections": [
+        "lov:tek17§6-1",
+        "lov:tek17§6-2",
+        "lov:tek17§6-3",
+        "lov:tek17§6-4",
+        "lov:tek17§6-5"
+      ],
+      "part": 2,
+      "part_title": "Naturpåkjenninger, uteareal og ytre miljø"
+    },
+    {
+      "id": "kap:tek17-7",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 7,
+      "label": "Kapittel 7",
+      "title": "Sikkerhet mot naturpåkjenninger",
+      "sections": [
+        "lov:tek17§7-1",
+        "lov:tek17§7-2",
+        "lov:tek17§7-3",
+        "lov:tek17§7-4"
+      ],
+      "part": 2,
+      "part_title": "Naturpåkjenninger, uteareal og ytre miljø"
+    },
+    {
+      "id": "kap:tek17-8",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 8,
+      "label": "Kapittel 8",
+      "title": "Opparbeidet uteareal",
+      "sections": [
+        "lov:tek17§8-1",
+        "lov:tek17§8-10",
+        "lov:tek17§8-2",
+        "lov:tek17§8-3",
+        "lov:tek17§8-4",
+        "lov:tek17§8-5",
+        "lov:tek17§8-6",
+        "lov:tek17§8-7",
+        "lov:tek17§8-8",
+        "lov:tek17§8-9"
+      ],
+      "part": 2,
+      "part_title": "Naturpåkjenninger, uteareal og ytre miljø"
+    },
+    {
+      "id": "kap:tek17-9",
+      "type": "chapter",
+      "law": "tek17",
+      "chapter": 9,
+      "label": "Kapittel 9",
+      "title": "Ytre miljø",
+      "sections": [
+        "lov:tek17§9-1",
+        "lov:tek17§9-10",
+        "lov:tek17§9-2",
+        "lov:tek17§9-3",
+        "lov:tek17§9-4",
+        "lov:tek17§9-5",
+        "lov:tek17§9-6",
+        "lov:tek17§9-7",
+        "lov:tek17§9-8",
+        "lov:tek17§9-9"
+      ],
+      "part": 2,
+      "part_title": "Naturpåkjenninger, uteareal og ytre miljø"
     },
     {
       "id": "begrep:ansvarsrett",
@@ -7039,67 +7760,194 @@
       "label": "pbl. § 9-8"
     },
     {
+      "id": "lov:sak10§1-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "1-1",
+      "label": "SAK10 § 1-1",
+      "title": "Formål",
+      "chapter": "kap:sak10-1",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§1-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "1-2",
+      "label": "SAK10 § 1-2",
+      "title": "Definisjoner",
+      "chapter": "kap:sak10-1",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§1-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "1-3",
+      "label": "SAK10 § 1-3",
+      "title": "Opplysningsplikt",
+      "chapter": "kap:sak10-1",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§1-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "1-4",
+      "label": "SAK10 § 1-4",
+      "title": "Virkeområdet for bestemmelser som omhandler utvalgte naturtyper",
+      "chapter": "kap:sak10-1",
+      "has_documents": false
+    },
+    {
       "id": "lov:sak10§1-5",
       "type": "law_section",
       "law": "sak10",
       "section": "1-5",
-      "label": "SAK10 § 1-5"
+      "label": "SAK10 § 1-5",
+      "title": "Byggesaksbestemmelsenes virkeområde for fartøy",
+      "chapter": "kap:sak10-1",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§10-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "10-1",
+      "label": "SAK10 § 10-1",
+      "title": "Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
+      "chapter": "kap:sak10-10",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§10-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "10-2",
+      "label": "SAK10 § 10-2",
+      "title": "Dokumentasjon for oppfyllelse av kvalitetssikringsrutiner",
+      "chapter": "kap:sak10-10",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§11-1",
       "type": "law_section",
       "law": "sak10",
       "section": "11-1",
-      "label": "SAK10 § 11-1"
+      "label": "SAK10 § 11-1",
+      "title": "Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner",
+      "chapter": "kap:sak10-11",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§11-2",
       "type": "law_section",
       "law": "sak10",
       "section": "11-2",
-      "label": "SAK10 § 11-2"
+      "label": "SAK10 § 11-2",
+      "title": "Utdanningsnivåer",
+      "chapter": "kap:sak10-11",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§11-3",
       "type": "law_section",
       "law": "sak10",
       "section": "11-3",
-      "label": "SAK10 § 11-3"
+      "label": "SAK10 § 11-3",
+      "title": "Krav til utdanning og praksis",
+      "chapter": "kap:sak10-11",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§11-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "11-4",
+      "label": "SAK10 § 11-4",
+      "title": "Krav til praksis for de enkelte funksjonene",
+      "chapter": "kap:sak10-11",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§11-5",
       "type": "law_section",
       "law": "sak10",
       "section": "11-5",
-      "label": "SAK10 § 11-5"
+      "label": "SAK10 § 11-5",
+      "title": "Vurdering av utdanning og praksis",
+      "chapter": "kap:sak10-11",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§12-1",
       "type": "law_section",
       "law": "sak10",
       "section": "12-1",
-      "label": "SAK10 § 12-1"
+      "label": "SAK10 § 12-1",
+      "title": "Tiltakshavers ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§12-2",
       "type": "law_section",
       "law": "sak10",
       "section": "12-2",
-      "label": "SAK10 § 12-2"
+      "label": "SAK10 § 12-2",
+      "title": "Ansvarlig søkers ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§12-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "12-3",
+      "label": "SAK10 § 12-3",
+      "title": "Ansvarlig prosjekterendes ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "12-4",
+      "label": "SAK10 § 12-4",
+      "title": "Ansvarlig utførendes ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§12-5",
       "type": "law_section",
       "law": "sak10",
       "section": "12-5",
-      "label": "SAK10 § 12-5"
+      "label": "SAK10 § 12-5",
+      "title": "Ansvarlig kontrollerendes ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§12-6",
       "type": "law_section",
       "law": "sak10",
       "section": "12-6",
-      "label": "SAK10 § 12-6"
+      "label": "SAK10 § 12-6",
+      "title": "Særskilte bestemmelser om ansvar",
+      "chapter": "kap:sak10-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§13-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-1",
+      "label": "SAK10 § 13-1",
+      "title": "Organ for sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§13-10",
@@ -7109,431 +7957,2158 @@
       "label": "SAK10 § 13-10"
     },
     {
+      "id": "lov:sak10§13-1a",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-1a",
+      "label": "SAK10 § 13-1a",
+      "title": "Seriøsitetsvilkår for sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-1b",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-1b",
+      "label": "SAK10 § 13-1b",
+      "title": "Tilleggsopplysninger for sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-2",
+      "label": "SAK10 § 13-2",
+      "title": "Søknad om sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-3",
+      "label": "SAK10 § 13-3",
+      "title": "Saksbehandlingsfrist for søknad om sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-4",
+      "label": "SAK10 § 13-4",
+      "title": "Godkjenningens varighet - Endring og fornyelse",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
       "id": "lov:sak10§13-5",
       "type": "law_section",
       "law": "sak10",
       "section": "13-5",
-      "label": "SAK10 § 13-5"
+      "label": "SAK10 § 13-5",
+      "title": "Godkjenningsområder for sentral godkjenning av foretak",
+      "chapter": "kap:sak10-13",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§13-6",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-6",
+      "label": "SAK10 § 13-6",
+      "title": "Tilbaketrekking av sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6a",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-6a",
+      "label": "SAK10 § 13-6a",
+      "title": "Bortfall av sentral godkjenning for ansvarsrett ved forhold i strid med § 13-1a",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-7",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-7",
+      "label": "SAK10 § 13-7",
+      "title": "Overtredelsesgebyr ved brudd på reglene for sentral godkjenning",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-8",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-8",
+      "label": "SAK10 § 13-8",
+      "title": "Register over foretak med sentral godkjenning for ansvarsrett",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-9",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "13-9",
+      "label": "SAK10 § 13-9",
+      "title": "Gebyr for sentral godkjenning",
+      "chapter": "kap:sak10-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§14-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-1",
+      "label": "SAK10 § 14-1",
+      "title": "Krav til uavhengighet for kontrollerende foretak",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§14-2",
       "type": "law_section",
       "law": "sak10",
       "section": "14-2",
-      "label": "SAK10 § 14-2"
+      "label": "SAK10 § 14-2",
+      "title": "Obligatoriske krav om uavhengig kontroll",
+      "chapter": "kap:sak10-14",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§14-3",
       "type": "law_section",
       "law": "sak10",
       "section": "14-3",
-      "label": "SAK10 § 14-3"
+      "label": "SAK10 § 14-3",
+      "title": "Krav om uavhengig kontroll etter kommunens vurdering",
+      "chapter": "kap:sak10-14",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§14-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-4",
+      "label": "SAK10 § 14-4",
+      "title": "Tidsavgrensede krav om uavhengig kontroll",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§14-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-5",
+      "label": "SAK10 § 14-5",
+      "title": "Unntak fra krav om obligatorisk uavhengig kontroll",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§14-6",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-6",
+      "label": "SAK10 § 14-6",
+      "title": "Gjennomføring av uavhengig kontroll etter § 14-2 første ledd og annen uavhengig kontroll i tiltaksklasse 1",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§14-7",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-7",
+      "label": "SAK10 § 14-7",
+      "title": "Gjennomføring av uavhengig kontroll i tiltaksklasse 2 og 3",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§14-8",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "14-8",
+      "label": "SAK10 § 14-8",
+      "title": "Sluttkontroll",
+      "chapter": "kap:sak10-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§15-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "15-1",
+      "label": "SAK10 § 15-1",
+      "title": "Strategi for tilsyn. Rapportering",
+      "chapter": "kap:sak10-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§15-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "15-2",
+      "label": "SAK10 § 15-2",
+      "title": "Tilsynsrapporter",
+      "chapter": "kap:sak10-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§15-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "15-3",
+      "label": "SAK10 § 15-3",
+      "title": "Tidsavgrensede krav om tilsyn",
+      "chapter": "kap:sak10-15",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§16-1",
       "type": "law_section",
       "law": "sak10",
       "section": "16-1",
-      "label": "SAK10 § 16-1"
+      "label": "SAK10 § 16-1",
+      "title": "Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
+      "chapter": "kap:sak10-16",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§16-2",
       "type": "law_section",
       "law": "sak10",
       "section": "16-2",
-      "label": "SAK10 § 16-2"
+      "label": "SAK10 § 16-2",
+      "title": "Utmåling av overtredelsesgebyr",
+      "chapter": "kap:sak10-16",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§16-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "16-3",
+      "label": "SAK10 § 16-3",
+      "title": "Kommunens varslingsplikt til påtalemyndigheten",
+      "chapter": "kap:sak10-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-1",
+      "label": "SAK10 § 17-1",
+      "title": "Planer på kart og dokumentasjon",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-10",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-10",
+      "label": "SAK10 § 17-10",
+      "title": "Renter ved betaling i terminer",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-2",
+      "label": "SAK10 § 17-2",
+      "title": "Kostnadsoverslag over refusjonsenheten",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-3",
+      "label": "SAK10 § 17-3",
+      "title": "Tekniske planer",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-4",
+      "label": "SAK10 § 17-4",
+      "title": "Forslag til fordeling av utgifter",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-5",
+      "label": "SAK10 § 17-5",
+      "title": "Berørte grunneiere og festere",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-6",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-6",
+      "label": "SAK10 § 17-6",
+      "title": "Kommunens godkjenning av planer og kostnadsoverslag",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-7",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-7",
+      "label": "SAK10 § 17-7",
+      "title": "Kommunens vedtak om foreløpig beregning av refusjon",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-8",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-8",
+      "label": "SAK10 § 17-8",
+      "title": "Anledning til uttalelse til gitt pristilbud. Anbudskonkurranse",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§17-9",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "17-9",
+      "label": "SAK10 § 17-9",
+      "title": "Tilleggsutligning",
+      "chapter": "kap:sak10-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§18-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "18-1",
+      "label": "SAK10 § 18-1",
+      "title": "(Opphevet)",
+      "chapter": "kap:sak10-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§18-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "18-2",
+      "label": "SAK10 § 18-2",
+      "title": "Unntak fra krav til saksbehandling og offentlighet for utbyggingsavtaler etter plan- og bygningsloven § 17-2 og § 17-4",
+      "chapter": "kap:sak10-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-1",
+      "label": "SAK10 § 19-1",
+      "title": "Formål",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-2",
+      "label": "SAK10 § 19-2",
+      "title": "Pålegg om dokumentasjon, forhåndskonferanse, tilsyn",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-3",
+      "label": "SAK10 § 19-3",
+      "title": "Bevaringsverdige bygninger",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-4",
+      "label": "SAK10 § 19-4",
+      "title": "Varsel om pålegg om sikring eller utbedring",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-5",
+      "label": "SAK10 § 19-5",
+      "title": "Pålegg om utbedring",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§19-6",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "19-6",
+      "label": "SAK10 § 19-6",
+      "title": "Pålegg om sikring",
+      "chapter": "kap:sak10-19",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§2-1",
       "type": "law_section",
       "law": "sak10",
       "section": "2-1",
-      "label": "SAK10 § 2-1"
+      "label": "SAK10 § 2-1",
+      "title": "Varig og tidsbestemt bruksendring",
+      "chapter": "kap:sak10-2",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§2-2",
       "type": "law_section",
       "law": "sak10",
       "section": "2-2",
-      "label": "SAK10 § 2-2"
+      "label": "SAK10 § 2-2",
+      "title": "Oppdeling av boenhet",
+      "chapter": "kap:sak10-2",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§20-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "20-1",
+      "label": "SAK10 § 20-1",
+      "title": "Ikrafttreden",
+      "chapter": "kap:sak10-20",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§20-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "20-2",
+      "label": "SAK10 § 20-2",
+      "title": "Overgangsbestemmelser",
+      "chapter": "kap:sak10-20",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§20-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "20-3",
+      "label": "SAK10 § 20-3",
+      "title": "Overgangsbestemmelser for forskriftsendringer i kraft 1. januar 2016",
+      "chapter": "kap:sak10-20",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§20-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "20-4",
+      "label": "SAK10 § 20-4",
+      "title": "Overgangsregel ved Storbritannias uttreden fra Den Europeiske Union",
+      "chapter": "kap:sak10-20",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§3-1",
       "type": "law_section",
       "law": "sak10",
       "section": "3-1",
-      "label": "SAK10 § 3-1"
+      "label": "SAK10 § 3-1",
+      "title": "Mindre tiltak på bebygd eiendom",
+      "chapter": "kap:sak10-3",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§3-2",
       "type": "law_section",
       "law": "sak10",
       "section": "3-2",
-      "label": "SAK10 § 3-2"
+      "label": "SAK10 § 3-2",
+      "title": "Alminnelige driftsbygninger i landbruket",
+      "chapter": "kap:sak10-3",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§4-1",
       "type": "law_section",
       "law": "sak10",
       "section": "4-1",
-      "label": "SAK10 § 4-1"
+      "label": "SAK10 § 4-1",
+      "title": "Tiltak som ikke krever søknad og tillatelse",
+      "chapter": "kap:sak10-4",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§4-2",
       "type": "law_section",
       "law": "sak10",
       "section": "4-2",
-      "label": "SAK10 § 4-2"
+      "label": "SAK10 § 4-2",
+      "title": "Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
+      "chapter": "kap:sak10-4",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§4-3",
       "type": "law_section",
       "law": "sak10",
       "section": "4-3",
-      "label": "SAK10 § 4-3"
+      "label": "SAK10 § 4-3",
+      "title": "Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
+      "chapter": "kap:sak10-4",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-4",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "4-4",
+      "label": "SAK10 § 4-4",
+      "title": "Unntak for nødvendige sikringstiltak etter akutte hendelser",
+      "chapter": "kap:sak10-4",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§5-1",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "5-1",
+      "label": "SAK10 § 5-1",
+      "title": "Generelle krav til søknad, erklæring om ansvarsrett og dokumentasjon",
+      "chapter": "kap:sak10-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§5-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "5-2",
+      "label": "SAK10 § 5-2",
+      "title": "Varsel til naboer og gjenboere",
+      "chapter": "kap:sak10-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§5-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "5-3",
+      "label": "SAK10 § 5-3",
+      "title": "Gjennomføringsplan",
+      "chapter": "kap:sak10-5",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§5-4",
       "type": "law_section",
       "law": "sak10",
       "section": "5-4",
-      "label": "SAK10 § 5-4"
+      "label": "SAK10 § 5-4",
+      "title": "Opplysninger som skal gis ved søknad om tillatelse til tiltak",
+      "chapter": "kap:sak10-5",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§5-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "5-5",
+      "label": "SAK10 § 5-5",
+      "title": "Dokumentasjon som skal foreligge i tiltaket",
+      "chapter": "kap:sak10-5",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§6-1",
       "type": "law_section",
       "law": "sak10",
       "section": "6-1",
-      "label": "SAK10 § 6-1"
+      "label": "SAK10 § 6-1",
+      "title": "Forhåndskonferanse",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-2",
       "type": "law_section",
       "law": "sak10",
       "section": "6-2",
-      "label": "SAK10 § 6-2"
+      "label": "SAK10 § 6-2",
+      "title": "Den kommunale bygningsmyndighetens samordningsplikt",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-3",
       "type": "law_section",
       "law": "sak10",
       "section": "6-3",
-      "label": "SAK10 § 6-3"
+      "label": "SAK10 § 6-3",
+      "title": "Plassering av tiltak",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-4",
       "type": "law_section",
       "law": "sak10",
       "section": "6-4",
-      "label": "SAK10 § 6-4"
+      "label": "SAK10 § 6-4",
+      "title": "Rammetillatelse",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§6-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "6-5",
+      "label": "SAK10 § 6-5",
+      "title": "(Opphevet)",
+      "chapter": "kap:sak10-6",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§6-6",
       "type": "law_section",
       "law": "sak10",
       "section": "6-6",
-      "label": "SAK10 § 6-6"
+      "label": "SAK10 § 6-6",
+      "title": "Rapportering til andre myndigheter",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-7",
       "type": "law_section",
       "law": "sak10",
       "section": "6-7",
-      "label": "SAK10 § 6-7"
+      "label": "SAK10 § 6-7",
+      "title": "Mulighet for bruk av ansvarlige foretak i tiltak etter plan- og bygningsloven § 20-4",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-8",
       "type": "law_section",
       "law": "sak10",
       "section": "6-8",
-      "label": "SAK10 § 6-8"
+      "label": "SAK10 § 6-8",
+      "title": "Selvbygger",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-9",
       "type": "law_section",
       "law": "sak10",
       "section": "6-9",
-      "label": "SAK10 § 6-9"
+      "label": "SAK10 § 6-9",
+      "title": "Vedtak om å frata ansvarsrett",
+      "chapter": "kap:sak10-6",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§7-1",
       "type": "law_section",
       "law": "sak10",
       "section": "7-1",
-      "label": "SAK10 § 7-1"
+      "label": "SAK10 § 7-1",
+      "title": "Tidsfrister for kommunens og klageinstansens saksbehandling",
+      "chapter": "kap:sak10-7",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§7-2",
       "type": "law_section",
       "law": "sak10",
       "section": "7-2",
-      "label": "SAK10 § 7-2"
+      "label": "SAK10 § 7-2",
+      "title": "Beregning av tidsfrister",
+      "chapter": "kap:sak10-7",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§7-3",
       "type": "law_section",
       "law": "sak10",
       "section": "7-3",
-      "label": "SAK10 § 7-3"
+      "label": "SAK10 § 7-3",
+      "title": "Kommunens og klageinstansens adgang til ensidig fristforlengelse",
+      "chapter": "kap:sak10-7",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§7-4",
       "type": "law_section",
       "law": "sak10",
       "section": "7-4",
-      "label": "SAK10 § 7-4"
+      "label": "SAK10 § 7-4",
+      "title": "Tidsfrister ved søknad som kun gjelder dispensasjon",
+      "chapter": "kap:sak10-7",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§7-5",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "7-5",
+      "label": "SAK10 § 7-5",
+      "title": "Tidsfrist for statlige og regionale myndigheters saksbehandling",
+      "chapter": "kap:sak10-7",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§7-6",
       "type": "law_section",
       "law": "sak10",
       "section": "7-6",
-      "label": "SAK10 § 7-6"
+      "label": "SAK10 § 7-6",
+      "title": "Gebyrbortfall ved kommunens fristoverskridelse",
+      "chapter": "kap:sak10-7",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§8-1",
       "type": "law_section",
       "law": "sak10",
       "section": "8-1",
-      "label": "SAK10 § 8-1"
+      "label": "SAK10 § 8-1",
+      "title": "Ferdigstillelse av tiltak",
+      "chapter": "kap:sak10-8",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§8-2",
       "type": "law_section",
       "law": "sak10",
       "section": "8-2",
-      "label": "SAK10 § 8-2"
+      "label": "SAK10 § 8-2",
+      "title": "Overlevering av dokumentasjon for forvaltning, drift og vedlikehold",
+      "chapter": "kap:sak10-8",
+      "has_documents": true
     },
     {
       "id": "lov:sak10§9-1",
       "type": "law_section",
       "law": "sak10",
       "section": "9-1",
-      "label": "SAK10 § 9-1"
+      "label": "SAK10 § 9-1",
+      "title": "Generelle krav",
+      "chapter": "kap:sak10-9",
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§9-2",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "9-2",
+      "label": "SAK10 § 9-2",
+      "title": "Krav til foretak",
+      "chapter": "kap:sak10-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§9-3",
+      "type": "law_section",
+      "law": "sak10",
+      "section": "9-3",
+      "label": "SAK10 § 9-3",
+      "title": "Fastsettelse av tiltaksklasser",
+      "chapter": "kap:sak10-9",
+      "has_documents": false
     },
     {
       "id": "lov:sak10§9-4",
       "type": "law_section",
       "law": "sak10",
       "section": "9-4",
-      "label": "SAK10 § 9-4"
+      "label": "SAK10 § 9-4",
+      "title": "Oppdeling i tiltaksklasser",
+      "chapter": "kap:sak10-9",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§1-2",
+      "id": "lov:tek17§1-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "1-1",
+      "label": "TEK17 § 1-1",
+      "title": "Formål",
+      "chapter": "kap:tek17-1",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§1-2",
+      "type": "law_section",
+      "law": "tek17",
       "section": "1-2",
-      "label": "TEK § 1-2"
+      "label": "TEK17 § 1-2",
+      "title": "Forskriftens anvendelse på særskilte tiltak",
+      "chapter": "kap:tek17-1",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§1-3",
+      "id": "lov:tek17§1-3",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "1-3",
-      "label": "TEK § 1-3"
+      "label": "TEK17 § 1-3",
+      "title": "Definisjoner",
+      "chapter": "kap:tek17-1",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§11-12",
+      "id": "lov:tek17§10-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "10-1",
+      "label": "TEK17 § 10-1",
+      "title": "Personlig og materiell sikkerhet",
+      "chapter": "kap:tek17-10",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§10-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "10-2",
+      "label": "TEK17 § 10-2",
+      "title": "Konstruksjonssikkerhet",
+      "chapter": "kap:tek17-10",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§10-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "10-3",
+      "label": "TEK17 § 10-3",
+      "title": "Nedfall fra og sammenstøt med byggverk",
+      "chapter": "kap:tek17-10",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-1",
+      "label": "TEK17 § 11-1",
+      "title": "Sikkerhet ved brann",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-10",
+      "label": "TEK17 § 11-10",
+      "title": "Tekniske installasjoner",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-11",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-11",
+      "label": "TEK17 § 11-11",
+      "title": "Generelle krav om rømning og redning",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-12",
+      "type": "law_section",
+      "law": "tek17",
       "section": "11-12",
-      "label": "TEK § 11-12"
+      "label": "TEK17 § 11-12",
+      "title": "Tiltak for å påvirke rømnings- og redningstider",
+      "chapter": "kap:tek17-11",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§11-17",
+      "id": "lov:tek17§11-13",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "11-13",
+      "label": "TEK17 § 11-13",
+      "title": "Utgang fra branncelle",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-14",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-14",
+      "label": "TEK17 § 11-14",
+      "title": "Rømningsvei",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-15",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-15",
+      "label": "TEK17 § 11-15",
+      "title": "Tilrettelegging for redning av husdyr",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-16",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-16",
+      "label": "TEK17 § 11-16",
+      "title": "Tilrettelegging for manuell slokking",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-17",
+      "type": "law_section",
+      "law": "tek17",
       "section": "11-17",
-      "label": "TEK § 11-17"
+      "label": "TEK17 § 11-17",
+      "title": "Tilrettelegging for rednings- og slokkemannskap",
+      "chapter": "kap:tek17-11",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§11-2",
+      "id": "lov:tek17§11-2",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "11-2",
-      "label": "TEK § 11-2"
+      "label": "TEK17 § 11-2",
+      "title": "Risikoklasser",
+      "chapter": "kap:tek17-11",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§11-6",
+      "id": "lov:tek17§11-3",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "11-3",
+      "label": "TEK17 § 11-3",
+      "title": "Brannklasser",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-4",
+      "label": "TEK17 § 11-4",
+      "title": "Bæreevne og stabilitet",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-5",
+      "label": "TEK17 § 11-5",
+      "title": "Sikkerhet ved eksplosjon",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-6",
+      "type": "law_section",
+      "law": "tek17",
       "section": "11-6",
-      "label": "TEK § 11-6"
+      "label": "TEK17 § 11-6",
+      "title": "Tiltak mot brannspredning mellom byggverk",
+      "chapter": "kap:tek17-11",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§12-3",
+      "id": "lov:tek17§11-7",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "11-7",
+      "label": "TEK17 § 11-7",
+      "title": "Brannseksjoner",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-8",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-8",
+      "label": "TEK17 § 11-8",
+      "title": "Brannceller",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§11-9",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "11-9",
+      "label": "TEK17 § 11-9",
+      "title": "Materialer og produkters egenskaper ved brann",
+      "chapter": "kap:tek17-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-1",
+      "label": "TEK17 § 12-1",
+      "title": "Krav til planløsning og universell utforming av byggverk",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-10",
+      "label": "TEK17 § 12-10",
+      "title": "Bod og oppbevaringsplass",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-11",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-11",
+      "label": "TEK17 § 12-11",
+      "title": "Balkong, terrasse og lignende",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-12",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-12",
+      "label": "TEK17 § 12-12",
+      "title": "Avfallssystem og kildesortering",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-13",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-13",
+      "label": "TEK17 § 12-13",
+      "title": "Dør, port og lignende",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-14",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-14",
+      "label": "TEK17 § 12-14",
+      "title": "Trapp",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-15",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-15",
+      "label": "TEK17 § 12-15",
+      "title": "Utforming av rekkverk",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-16",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-16",
+      "label": "TEK17 § 12-16",
+      "title": "Rampe",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-17",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-17",
+      "label": "TEK17 § 12-17",
+      "title": "Vindu og andre glassfelt",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-18",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-18",
+      "label": "TEK17 § 12-18",
+      "title": "Skilt, styrings- og betjeningspanel, håndtak, armaturer og lignende",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "12-2",
+      "label": "TEK17 § 12-2",
+      "title": "Krav om tilgjengelig boenhet",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-3",
+      "type": "law_section",
+      "law": "tek17",
       "section": "12-3",
-      "label": "TEK § 12-3"
+      "label": "TEK17 § 12-3",
+      "title": "Krav om heis i byggverk",
+      "chapter": "kap:tek17-12",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§12-4",
+      "id": "lov:tek17§12-4",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "12-4",
-      "label": "TEK § 12-4"
+      "label": "TEK17 § 12-4",
+      "title": "Inngangsparti",
+      "chapter": "kap:tek17-12",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§12-5",
+      "id": "lov:tek17§12-5",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "12-5",
-      "label": "TEK § 12-5"
+      "label": "TEK17 § 12-5",
+      "title": "Sikkerhet i bruk",
+      "chapter": "kap:tek17-12",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§12-7",
+      "id": "lov:tek17§12-6",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "12-6",
+      "label": "TEK17 § 12-6",
+      "title": "Kommunikasjonsvei",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-7",
+      "type": "law_section",
+      "law": "tek17",
       "section": "12-7",
-      "label": "TEK § 12-7"
+      "label": "TEK17 § 12-7",
+      "title": "Krav til utforming av rom og annet oppholdsareal",
+      "chapter": "kap:tek17-12",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§12-9",
+      "id": "lov:tek17§12-8",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "12-8",
+      "label": "TEK17 § 12-8",
+      "title": "Entré og garderobe",
+      "chapter": "kap:tek17-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§12-9",
+      "type": "law_section",
+      "law": "tek17",
       "section": "12-9",
-      "label": "TEK § 12-9"
+      "label": "TEK17 § 12-9",
+      "title": "Bad og toalett",
+      "chapter": "kap:tek17-12",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§13-3",
+      "id": "lov:tek17§13-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "13-1",
+      "label": "TEK17 § 13-1",
+      "title": "Generelle krav til ventilasjon",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-10",
+      "label": "TEK17 § 13-10",
+      "title": "Fukt fra grunnen",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-11",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-11",
+      "label": "TEK17 § 13-11",
+      "title": "Overvann",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-12",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-12",
+      "label": "TEK17 § 13-12",
+      "title": "Nedbør",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-13",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-13",
+      "label": "TEK17 § 13-13",
+      "title": "Fukt fra inneluft",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-14",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-14",
+      "label": "TEK17 § 13-14",
+      "title": "Byggfukt",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-15",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-15",
+      "label": "TEK17 § 13-15",
+      "title": "Våtrom og rom med vanninstallasjoner",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-16",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-16",
+      "label": "TEK17 § 13-16",
+      "title": "Rengjøring før bygningen tas i bruk",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-2",
+      "label": "TEK17 § 13-2",
+      "title": "Ventilasjon i boligbygning",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-3",
+      "type": "law_section",
+      "law": "tek17",
       "section": "13-3",
-      "label": "TEK § 13-3"
+      "label": "TEK17 § 13-3",
+      "title": "Ventilasjon i byggverk for publikum og arbeidsbygning",
+      "chapter": "kap:tek17-13",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§13-9",
+      "id": "lov:tek17§13-4",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "13-4",
+      "label": "TEK17 § 13-4",
+      "title": "Termisk inneklima",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-5",
+      "label": "TEK17 § 13-5",
+      "title": "Radon",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-6",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-6",
+      "label": "TEK17 § 13-6",
+      "title": "Lyd og vibrasjoner",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-7",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-7",
+      "label": "TEK17 § 13-7",
+      "title": "Lys",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-8",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "13-8",
+      "label": "TEK17 § 13-8",
+      "title": "Utsyn",
+      "chapter": "kap:tek17-13",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§13-9",
+      "type": "law_section",
+      "law": "tek17",
       "section": "13-9",
-      "label": "TEK § 13-9"
+      "label": "TEK17 § 13-9",
+      "title": "Generelle krav om fukt",
+      "chapter": "kap:tek17-13",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§15-8",
+      "id": "lov:tek17§14-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "14-1",
+      "label": "TEK17 § 14-1",
+      "title": "Generelle krav",
+      "chapter": "kap:tek17-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§14-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "14-2",
+      "label": "TEK17 § 14-2",
+      "title": "Krav til energieffektivitet",
+      "chapter": "kap:tek17-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§14-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "14-3",
+      "label": "TEK17 § 14-3",
+      "title": "Minimumsnivå for energieffektivitet",
+      "chapter": "kap:tek17-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§14-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "14-4",
+      "label": "TEK17 § 14-4",
+      "title": "Krav til løsninger for energiforsyning",
+      "chapter": "kap:tek17-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§14-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "14-5",
+      "label": "TEK17 § 14-5",
+      "title": "Unntak og krav til særskilte tiltak",
+      "chapter": "kap:tek17-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-1",
+      "label": "TEK17 § 15-1",
+      "title": "Generelle krav til varme- og kjøleinstallasjoner",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-10",
+      "label": "TEK17 § 15-10",
+      "title": "Rom og sjakt for heis",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-11",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-11",
+      "label": "TEK17 § 15-11",
+      "title": "Fritt sikkerhetsrom for heis",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-12",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-12",
+      "label": "TEK17 § 15-12",
+      "title": "Løfteplattformer",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-13",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-13",
+      "label": "TEK17 § 15-13",
+      "title": "Rulletrapp og rullende fortau",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-14",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-14",
+      "label": "TEK17 § 15-14",
+      "title": "Trappeheiser",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-15",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-15",
+      "label": "TEK17 § 15-15",
+      "title": "Sammenhengen mellom løfteinnretninger og harmoniserte standarder",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-2",
+      "label": "TEK17 § 15-2",
+      "title": "Sentralvarmeinstallasjon",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-3",
+      "label": "TEK17 § 15-3",
+      "title": "Røykkanal og skorstein",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-4",
+      "label": "TEK17 § 15-4",
+      "title": "Varmepumpe- og kuldeinstallasjon",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-5",
+      "label": "TEK17 § 15-5",
+      "title": "Innvendig vanninstallasjon",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-6",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-6",
+      "label": "TEK17 § 15-6",
+      "title": "Innvendig avløpsinstallasjon",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-7",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "15-7",
+      "label": "TEK17 § 15-7",
+      "title": "Utvendig vannforsyningsanlegg med ledningsnett",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§15-8",
+      "type": "law_section",
+      "law": "tek17",
       "section": "15-8",
-      "label": "TEK § 15-8"
+      "label": "TEK17 § 15-8",
+      "title": "Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
+      "chapter": "kap:tek17-15",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§4-1",
+      "id": "lov:tek17§15-9",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "15-9",
+      "label": "TEK17 § 15-9",
+      "title": "Heiser",
+      "chapter": "kap:tek17-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-1",
+      "label": "TEK17 § 16-1",
+      "title": "Løfteinnretninger. Administrative bestemmelser",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-2",
+      "label": "TEK17 § 16-2",
+      "title": "Krav til sikkerhetskontrollør for utføring av periodisk sikkerhetskontroll",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-3",
+      "label": "TEK17 § 16-3",
+      "title": "Vilkår for å få godkjenning som sikkerhetskontrollør for heis for personer med yrkeskvalifikasjoner fra annen EØS-stat",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-4",
+      "label": "TEK17 § 16-4",
+      "title": "Midlertidig utøvelse av sikkerhetskontroll",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-5",
+      "label": "TEK17 § 16-5",
+      "title": "Språkkrav",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-6",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-6",
+      "label": "TEK17 § 16-6",
+      "title": "Installasjonsregister",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-7",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-7",
+      "label": "TEK17 § 16-7",
+      "title": "Administrativt samarbeid",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§16-8",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "16-8",
+      "label": "TEK17 § 16-8",
+      "title": "Prisregulering",
+      "chapter": "kap:tek17-16",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§17-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "17-1",
+      "label": "TEK17 § 17-1",
+      "title": "Klimagassregnskap fra materialer",
+      "chapter": "kap:tek17-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§18-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "18-1",
+      "label": "TEK17 § 18-1",
+      "title": "Ikrafttredelse",
+      "chapter": "kap:tek17-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§18-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "18-2",
+      "label": "TEK17 § 18-2",
+      "title": "Overgangsbestemmelser",
+      "chapter": "kap:tek17-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§2-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "2-1",
+      "label": "TEK17 § 2-1",
+      "title": "Dokumentasjon for oppfyllelse av krav. Generelt",
+      "chapter": "kap:tek17-2",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§2-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "2-2",
+      "label": "TEK17 § 2-2",
+      "title": "Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
+      "chapter": "kap:tek17-2",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§2-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "2-3",
+      "label": "TEK17 § 2-3",
+      "title": "Dokumentasjon for oppfyllelse av ytelser. Produksjonsunderlag",
+      "chapter": "kap:tek17-2",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§2-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "2-4",
+      "label": "TEK17 § 2-4",
+      "title": "Dokumentasjon av utførelsen",
+      "chapter": "kap:tek17-2",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§3-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "3-1",
+      "label": "TEK17 § 3-1",
+      "title": "Dokumentasjon av byggevarer",
+      "chapter": "kap:tek17-3",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§4-1",
+      "type": "law_section",
+      "law": "tek17",
       "section": "4-1",
-      "label": "TEK § 4-1"
+      "label": "TEK17 § 4-1",
+      "title": "Dokumentasjon for driftsfasen",
+      "chapter": "kap:tek17-4",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§4-2",
+      "id": "lov:tek17§4-2",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "4-2",
-      "label": "TEK § 4-2"
+      "label": "TEK17 § 4-2",
+      "title": "Oppbevaring av dokumentasjon for driftsfasen",
+      "chapter": "kap:tek17-4",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§5-2",
+      "id": "lov:tek17§5-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "5-1",
+      "label": "TEK17 § 5-1",
+      "title": "Fastsetting av grad av utnytting",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-2",
+      "type": "law_section",
+      "law": "tek17",
       "section": "5-2",
-      "label": "TEK § 5-2"
+      "label": "TEK17 § 5-2",
+      "title": "Bebygd areal (BYA)",
+      "chapter": "kap:tek17-5",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§5-7",
+      "id": "lov:tek17§5-3",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "5-3",
+      "label": "TEK17 § 5-3",
+      "title": "Prosent bebygd areal (%‑BYA)",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "5-4",
+      "label": "TEK17 § 5-4",
+      "title": "Bruksareal (BRA)",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "5-5",
+      "label": "TEK17 § 5-5",
+      "title": "Prosent bruksareal (%‑BRA)",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-6",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "5-6",
+      "label": "TEK17 § 5-6",
+      "title": "Minste uteoppholdsareal (MUA)",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-7",
+      "type": "law_section",
+      "law": "tek17",
       "section": "5-7",
-      "label": "TEK § 5-7"
+      "label": "TEK17 § 5-7",
+      "title": "Parkeringsareal",
+      "chapter": "kap:tek17-5",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§6-1",
+      "id": "lov:tek17§5-8",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "5-8",
+      "label": "TEK17 § 5-8",
+      "title": "Tomt",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§5-9",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "5-9",
+      "label": "TEK17 § 5-9",
+      "title": "Bygningers høyde",
+      "chapter": "kap:tek17-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§6-1",
+      "type": "law_section",
+      "law": "tek17",
       "section": "6-1",
-      "label": "TEK § 6-1"
+      "label": "TEK17 § 6-1",
+      "title": "Etasjeantall",
+      "chapter": "kap:tek17-6",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§6-2",
+      "id": "lov:tek17§6-2",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "6-2",
-      "label": "TEK § 6-2"
+      "label": "TEK17 § 6-2",
+      "title": "Høyde",
+      "chapter": "kap:tek17-6",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§6-3",
+      "id": "lov:tek17§6-3",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "6-3",
-      "label": "TEK § 6-3"
+      "label": "TEK17 § 6-3",
+      "title": "Avstand",
+      "chapter": "kap:tek17-6",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§6-4",
+      "id": "lov:tek17§6-4",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "6-4",
-      "label": "TEK § 6-4"
+      "label": "TEK17 § 6-4",
+      "title": "Areal",
+      "chapter": "kap:tek17-6",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§6-5",
+      "id": "lov:tek17§6-5",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "6-5",
-      "label": "TEK § 6-5"
+      "label": "TEK17 § 6-5",
+      "title": "Frittliggende bygning",
+      "chapter": "kap:tek17-6",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§7-27",
+      "id": "lov:tek17§7-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "7-1",
+      "label": "TEK17 § 7-1",
+      "title": "Generelle krav om sikkerhet mot naturpåkjenninger",
+      "chapter": "kap:tek17-7",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "7-2",
+      "label": "TEK17 § 7-2",
+      "title": "Sikkerhet mot flom og stormflo",
+      "chapter": "kap:tek17-7",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-27",
+      "type": "law_section",
+      "law": "tek17",
       "section": "7-27",
-      "label": "TEK § 7-27"
+      "label": "TEK17 § 7-27"
     },
     {
-      "id": "lov:tek§7-28",
+      "id": "lov:tek17§7-28",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "7-28",
-      "label": "TEK § 7-28"
+      "label": "TEK17 § 7-28"
     },
     {
-      "id": "lov:tek§7-3",
+      "id": "lov:tek17§7-3",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "7-3",
-      "label": "TEK § 7-3"
+      "label": "TEK17 § 7-3",
+      "title": "Sikkerhet mot skred",
+      "chapter": "kap:tek17-7",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§8-8",
+      "id": "lov:tek17§7-4",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "7-4",
+      "label": "TEK17 § 7-4",
+      "title": "Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
+      "chapter": "kap:tek17-7",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-1",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-1",
+      "label": "TEK17 § 8-1",
+      "title": "Opparbeidet uteareal",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-10",
+      "label": "TEK17 § 8-10",
+      "title": "Plassering av byggverk (opphevet)",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-2",
+      "label": "TEK17 § 8-2",
+      "title": "Opparbeidet uteareal med krav om universell utforming",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-3",
+      "label": "TEK17 § 8-3",
+      "title": "Uteoppholdsareal",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-4",
+      "label": "TEK17 § 8-4",
+      "title": "Generelle krav til gangatkomst og ganglinjer",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-5",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-5",
+      "label": "TEK17 § 8-5",
+      "title": "Gangatkomst til bygning med boenhet",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-6",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-6",
+      "label": "TEK17 § 8-6",
+      "title": "Gangatkomst til byggverk med krav om universell utforming",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-7",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "8-7",
+      "label": "TEK17 § 8-7",
+      "title": "Gangatkomst til uteoppholdsareal med krav om universell utforming",
+      "chapter": "kap:tek17-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§8-8",
+      "type": "law_section",
+      "law": "tek17",
       "section": "8-8",
-      "label": "TEK § 8-8"
+      "label": "TEK17 § 8-8",
+      "title": "Parkeringsplass, annet oppstillingsareal og kjøreatkomst",
+      "chapter": "kap:tek17-8",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§8-9",
+      "id": "lov:tek17§8-9",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "8-9",
-      "label": "TEK § 8-9"
+      "label": "TEK17 § 8-9",
+      "title": "Trapp i uteareal",
+      "chapter": "kap:tek17-8",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§9-5",
+      "id": "lov:tek17§9-1",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "9-1",
+      "label": "TEK17 § 9-1",
+      "title": "Generelle krav til ytre miljø",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-10",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "9-10",
+      "label": "TEK17 § 9-10",
+      "title": "Utslippskrav til vedovner",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-2",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "9-2",
+      "label": "TEK17 § 9-2",
+      "title": "Helse- og miljøfarlige stoffer",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-3",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "9-3",
+      "label": "TEK17 § 9-3",
+      "title": "Forurensning i grunnen",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-4",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "9-4",
+      "label": "TEK17 § 9-4",
+      "title": "Utvalgte naturtyper",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-5",
+      "type": "law_section",
+      "law": "tek17",
       "section": "9-5",
-      "label": "TEK § 9-5"
+      "label": "TEK17 § 9-5",
+      "title": "Byggavfall og ombruk",
+      "chapter": "kap:tek17-9",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§9-6",
+      "id": "lov:tek17§9-6",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
       "section": "9-6",
-      "label": "TEK § 9-6"
+      "label": "TEK17 § 9-6",
+      "title": "Avfallsplan",
+      "chapter": "kap:tek17-9",
+      "has_documents": true
     },
     {
-      "id": "lov:tek§9-9",
+      "id": "lov:tek17§9-7",
       "type": "law_section",
-      "law": "tek",
+      "law": "tek17",
+      "section": "9-7",
+      "label": "TEK17 § 9-7",
+      "title": "Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-8",
+      "type": "law_section",
+      "law": "tek17",
+      "section": "9-8",
+      "label": "TEK17 § 9-8",
+      "title": "Avfallssortering",
+      "chapter": "kap:tek17-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-9",
+      "type": "law_section",
+      "law": "tek17",
       "section": "9-9",
-      "label": "TEK § 9-9"
+      "label": "TEK17 § 9-9",
+      "title": "Sluttrapport for faktisk disponering av avfall",
+      "chapter": "kap:tek17-9",
+      "has_documents": true
     },
     {
       "id": "tema:ansvarsrett",
@@ -7955,7 +10530,7 @@
         "lov:pbl§20-2",
         "lov:pbl§29-4",
         "lov:pbl§6-4",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -8091,9 +10666,9 @@
         "lov:pbl§32-3",
         "lov:pbl§4-2",
         "lov:pbl§7-27",
-        "lov:tek§11-17",
-        "lov:tek§7-27",
-        "lov:tek§7-28"
+        "lov:tek17§11-17",
+        "lov:tek17§7-27",
+        "lov:tek17§7-28"
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging"
@@ -8300,7 +10875,7 @@
         "lov:pbl§29-4",
         "lov:pbl§4-4",
         "lov:pbl§6-4",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -8352,7 +10927,7 @@
         "lov:pbl§33-1",
         "lov:pbl§4-2",
         "lov:sak10§4-2",
-        "lov:tek§1-2"
+        "lov:tek17§1-2"
       ],
       "themes": [
         "tema:midlertidige-tiltak"
@@ -8429,7 +11004,7 @@
         "lov:pbl§20-2",
         "lov:pbl§20-3",
         "lov:pbl§4-2",
-        "lov:tek§11-6"
+        "lov:tek17§11-6"
       ],
       "themes": [
         "tema:midlertidige-tiltak"
@@ -8533,7 +11108,7 @@
         "lov:pbl§6-2",
         "lov:sak10§6-2",
         "lov:sak10§6-4",
-        "lov:tek§6-2"
+        "lov:tek17§6-2"
       ],
       "themes": [
         "tema:avstand-hovedregel"
@@ -8652,7 +11227,7 @@
         "lov:pbl§20-1",
         "lov:pbl§20-3",
         "lov:pbl§29-4",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:soknadsplikt"
@@ -8702,7 +11277,7 @@
         "lov:pbl§27-1",
         "lov:pbl§27-2",
         "lov:pbl§31-2",
-        "lov:tek§12-4"
+        "lov:tek17§12-4"
       ],
       "themes": [
         "tema:eksisterende-byggverk"
@@ -8929,7 +11504,7 @@
         "lov:pbl§31-2",
         "lov:pbl§7-3",
         "lov:sak10§5-4",
-        "lov:tek§7-3"
+        "lov:tek17§7-3"
       ],
       "themes": [
         "tema:naturfare"
@@ -9059,7 +11634,7 @@
       "sections": [
         "lov:pbl§29-4",
         "lov:pbl§6-3",
-        "lov:tek§6-3"
+        "lov:tek17§6-3"
       ],
       "themes": [
         "tema:nabosamtykke-plassering"
@@ -9148,8 +11723,8 @@
         "lov:pbl§5-1",
         "lov:pbl§5-2",
         "lov:pbl§8-9",
-        "lov:tek§1-2",
-        "lov:tek§8-9"
+        "lov:tek17§1-2",
+        "lov:tek17§8-9"
       ],
       "themes": [
         "tema:grad-av-utnytting"
@@ -9398,7 +11973,7 @@
         "lov:pbl§23-6",
         "lov:sak10§12-6",
         "lov:sak10§8-2",
-        "lov:tek§4-1"
+        "lov:tek17§4-1"
       ],
       "themes": [
         "tema:ferdigattest"
@@ -9423,7 +11998,7 @@
         "lov:pbl§29-4",
         "lov:pbl§30-4",
         "lov:pbl§31-2",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:avstand-hovedregel"
@@ -9449,7 +12024,7 @@
         "lov:pbl§20-1",
         "lov:pbl§29-5",
         "lov:sak10§2-2",
-        "lov:tek§12-5"
+        "lov:tek17§12-5"
       ],
       "themes": [
         "tema:bruksendring"
@@ -9803,8 +12378,8 @@
         "lov:pbl§20-1",
         "lov:pbl§20-3",
         "lov:pbl§23-1",
-        "lov:tek§1-3",
-        "lov:tek§13-9"
+        "lov:tek17§1-3",
+        "lov:tek17§13-9"
       ],
       "themes": [
         "tema:ansvarsrett"
@@ -9864,7 +12439,7 @@
         "lov:pbl§30-4",
         "lov:pbl§6-4",
         "lov:sak10§4-1",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -9886,7 +12461,7 @@
         "lov:pbl§20-4",
         "lov:pbl§30-5",
         "lov:sak10§4-2",
-        "lov:tek§1-2"
+        "lov:tek17§1-2"
       ],
       "themes": [
         "tema:midlertidige-tiltak"
@@ -9951,7 +12526,7 @@
         "lov:pbl§30-5",
         "lov:pbl§4-2",
         "lov:sak10§4-2",
-        "lov:tek§1-2"
+        "lov:tek17§1-2"
       ],
       "themes": [
         "tema:midlertidige-tiltak"
@@ -10150,7 +12725,7 @@
         "lov:pbl§5-2",
         "lov:pbl§5-7",
         "lov:sak10§4-1",
-        "lov:tek§5-2"
+        "lov:tek17§5-2"
       ],
       "themes": [
         "tema:soknadsplikt"
@@ -10203,7 +12778,7 @@
         "lov:pbl§29-6",
         "lov:pbl§29-9",
         "lov:pbl§31-2",
-        "lov:tek§1-3"
+        "lov:tek17§1-3"
       ],
       "themes": [
         "tema:soknadsplikt"
@@ -10713,7 +13288,7 @@
       "sections": [
         "lov:pbl§29-4",
         "lov:pbl§6-4",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -10799,8 +13374,8 @@
         "lov:pbl§4-1",
         "lov:pbl§6-4",
         "lov:sak10§4-1",
-        "lov:tek§6-3",
-        "lov:tek§6-4"
+        "lov:tek17§6-3",
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:unntak-soknadsplikt"
@@ -10821,7 +13396,7 @@
         "lov:pbl§4-1",
         "lov:pbl§6-4",
         "lov:sak10§4-1",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -10881,7 +13456,7 @@
         "lov:pbl§1-5",
         "lov:pbl§32-5",
         "lov:sak10§1-5",
-        "lov:tek§1-2"
+        "lov:tek17§1-2"
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging"
@@ -10931,7 +13506,7 @@
         "lov:pbl§30-4",
         "lov:pbl§6-4",
         "lov:sak10§4-1",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -10959,7 +13534,7 @@
       "document": "dok:20_2620-2",
       "sections": [
         "lov:pbl§27-1",
-        "lov:tek§11-17"
+        "lov:tek17§11-17"
       ],
       "themes": [
         "tema:infrastruktur-tilknytning"
@@ -11112,7 +13687,7 @@
       "sections": [
         "lov:pbl§1-3",
         "lov:sak10§2-2",
-        "lov:tek§1-3"
+        "lov:tek17§1-3"
       ],
       "themes": [
         "tema:bruksendring"
@@ -11133,8 +13708,8 @@
         "lov:pbl§20-1",
         "lov:pbl§31-2",
         "lov:pbl§5-2",
-        "lov:tek§5-2",
-        "lov:tek§5-7"
+        "lov:tek17§5-2",
+        "lov:tek17§5-7"
       ],
       "themes": [
         "tema:soknadsplikt"
@@ -11241,7 +13816,7 @@
         "lov:pbl§29-1",
         "lov:pbl§29-4",
         "lov:pbl§6-2",
-        "lov:tek§6-2"
+        "lov:tek17§6-2"
       ],
       "themes": [
         "tema:avstand-hovedregel"
@@ -11442,7 +14017,7 @@
         "lov:pbl§4-1",
         "lov:pbl§6-5",
         "lov:sak10§4-1",
-        "lov:tek§6-5"
+        "lov:tek17§6-5"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -11593,7 +14168,7 @@
       "sections": [
         "lov:pbl§20-1",
         "lov:pbl§20-2",
-        "lov:tek§6-1"
+        "lov:tek17§6-1"
       ],
       "themes": [
         "tema:soknadsplikt"
@@ -11751,7 +14326,7 @@
         "lov:pbl§29-4",
         "lov:pbl§30-4",
         "lov:pbl§6-4",
-        "lov:tek§6-4"
+        "lov:tek17§6-4"
       ],
       "themes": [
         "tema:avstand-spesialtiltak"
@@ -12379,8 +14954,8 @@
         "lov:pbl§6-3",
         "lov:pbl§6-5",
         "lov:sak10§4-1",
-        "lov:tek§6-3",
-        "lov:tek§6-5"
+        "lov:tek17§6-3",
+        "lov:tek17§6-5"
       ],
       "themes": [
         "tema:avstand-spesialtiltak"
@@ -12404,7 +14979,7 @@
         "lov:pbl§29-4",
         "lov:pbl§6-5",
         "lov:sak10§4-1",
-        "lov:tek§6-5"
+        "lov:tek17§6-5"
       ],
       "themes": [
         "tema:frittliggende-smaabygg"
@@ -12664,7 +15239,7 @@
         "lov:pbl§2-1",
         "lov:pbl§20-1",
         "lov:pbl§20-2",
-        "lov:tek§6-1"
+        "lov:tek17§6-1"
       ],
       "themes": [
         "tema:bruksendring"
@@ -12826,10 +15401,10 @@
         "lov:pbl§28-7",
         "lov:pbl§30-6",
         "lov:pbl§5-2",
-        "lov:tek§1-2",
-        "lov:tek§5-7",
-        "lov:tek§8-8",
-        "lov:tek§8-9"
+        "lov:tek17§1-2",
+        "lov:tek17§5-7",
+        "lov:tek17§8-8",
+        "lov:tek17§8-9"
       ],
       "themes": [
         "tema:grad-av-utnytting"
@@ -12961,8 +15536,8 @@
         "lov:pbl§29-5",
         "lov:pbl§31-2",
         "lov:pbl§31-4",
-        "lov:tek§11-12",
-        "lov:tek§12-3"
+        "lov:tek17§11-12",
+        "lov:tek17§12-3"
       ],
       "themes": [
         "tema:eksisterende-byggverk"
@@ -13131,7 +15706,7 @@
         "lov:pbl§1-1",
         "lov:pbl§29-11",
         "lov:pbl§29-4",
-        "lov:tek§13-3"
+        "lov:tek17§13-3"
       ],
       "themes": [
         "tema:avstand-spesialtiltak"
@@ -13157,8 +15732,8 @@
         "lov:pbl§20-2",
         "lov:pbl§31-2",
         "lov:pbl§31-4",
-        "lov:tek§1-2",
-        "lov:tek§12-7"
+        "lov:tek17§1-2",
+        "lov:tek17§12-7"
       ],
       "themes": [
         "tema:bruksendring"
@@ -13240,7 +15815,7 @@
       "sections": [
         "lov:pbl§29-4",
         "lov:pbl§6-3",
-        "lov:tek§6-3"
+        "lov:tek17§6-3"
       ],
       "themes": [
         "tema:avstand-hovedregel"
@@ -13283,7 +15858,7 @@
         "lov:pbl§25-2",
         "lov:pbl§27-2",
         "lov:pbl§28-1",
-        "lov:tek§15-8"
+        "lov:tek17§15-8"
       ],
       "themes": [
         "tema:tilsyn"
@@ -13576,9 +16151,9 @@
         "lov:pbl§19-2",
         "lov:pbl§29-4",
         "lov:pbl§6-2",
-        "lov:tek§11-6",
-        "lov:tek§4-2",
-        "lov:tek§6-2"
+        "lov:tek17§11-6",
+        "lov:tek17§4-2",
+        "lov:tek17§6-2"
       ],
       "themes": [
         "tema:avstand-hovedregel"
@@ -13600,8 +16175,8 @@
         "lov:pbl§21-10",
         "lov:pbl§29-8",
         "lov:pbl§9-5",
-        "lov:tek§9-5",
-        "lov:tek§9-9"
+        "lov:tek17§9-5",
+        "lov:tek17§9-9"
       ],
       "themes": [
         "tema:infrastruktur-tilknytning"
@@ -13723,8 +16298,8 @@
       "sections": [
         "lov:pbl§19-2",
         "lov:pbl§21-10",
-        "lov:tek§9-6",
-        "lov:tek§9-9"
+        "lov:tek17§9-6",
+        "lov:tek17§9-9"
       ],
       "themes": [
         "tema:ferdigattest"
@@ -13984,7 +16559,7 @@
         "lov:pbl§3-1",
         "lov:pbl§4-1",
         "lov:sak10§4-1",
-        "lov:tek§1-3"
+        "lov:tek17§1-3"
       ],
       "themes": [
         "tema:unntak-soknadsplikt"
@@ -14327,8 +16902,8 @@
         "lov:pbl§21-4",
         "lov:sak10§2-1",
         "lov:sak10§2-2",
-        "lov:tek§1-3",
-        "lov:tek§12-9"
+        "lov:tek17§1-3",
+        "lov:tek17§12-9"
       ],
       "themes": [
         "tema:bruksendring"
@@ -14355,7 +16930,7 @@
         "lov:pbl§1-3",
         "lov:pbl§2-2",
         "lov:sak10§2-2",
-        "lov:tek§1-3"
+        "lov:tek17§1-3"
       ],
       "themes": [
         "tema:bruksendring"
@@ -14377,7 +16952,7 @@
         "lov:pbl§20-1",
         "lov:pbl§20-2",
         "lov:sak10§2-1",
-        "lov:tek§11-2"
+        "lov:tek17§11-2"
       ],
       "themes": [
         "tema:bruksendring"
@@ -14470,8 +17045,8 @@
         "lov:pbl§4-1",
         "lov:sak10§3-1",
         "lov:sak10§4-1",
-        "lov:tek§1-2",
-        "lov:tek§11-6"
+        "lov:tek17§1-2",
+        "lov:tek17§11-6"
       ],
       "themes": [
         "tema:unntak-soknadsplikt"
@@ -16275,7 +18850,7 @@
     "lov:sak10§9-4": [
       "dok:23_3661-3"
     ],
-    "lov:tek§1-2": [
+    "lov:tek17§1-2": [
       "dok:14_1269-3",
       "dok:15_5686-3",
       "dok:17_5351-2",
@@ -16285,7 +18860,7 @@
       "dok:23_4274-3",
       "dok:id3077778"
     ],
-    "lov:tek§1-3": [
+    "lov:tek17§1-3": [
       "dok:17_4308-2",
       "dok:18_3055-2",
       "dok:20_4414-3",
@@ -16293,75 +18868,75 @@
       "dok:id3004551",
       "dok:id3005348"
     ],
-    "lov:tek§11-12": [
+    "lov:tek17§11-12": [
       "dok:23_2527"
     ],
-    "lov:tek§11-17": [
+    "lov:tek17§11-17": [
       "dok:12_1894-5",
       "dok:20_2620-2"
     ],
-    "lov:tek§11-2": [
+    "lov:tek17§11-2": [
       "dok:id3017031"
     ],
-    "lov:tek§11-6": [
+    "lov:tek17§11-6": [
       "dok:14_1518-6",
       "dok:24_2387",
       "dok:id3077778"
     ],
-    "lov:tek§12-3": [
+    "lov:tek17§12-3": [
       "dok:23_2527"
     ],
-    "lov:tek§12-4": [
+    "lov:tek17§12-4": [
       "dok:14_6652-2"
     ],
-    "lov:tek§12-5": [
+    "lov:tek17§12-5": [
       "dok:16_524-2"
     ],
-    "lov:tek§12-7": [
+    "lov:tek17§12-7": [
       "dok:23_4274-3"
     ],
-    "lov:tek§12-9": [
+    "lov:tek17§12-9": [
       "dok:id3004551"
     ],
-    "lov:tek§13-3": [
+    "lov:tek17§13-3": [
       "dok:23_412-3"
     ],
-    "lov:tek§13-9": [
+    "lov:tek17§13-9": [
       "dok:17_4308-2"
     ],
-    "lov:tek§15-8": [
+    "lov:tek17§15-8": [
       "dok:23_4688-3"
     ],
-    "lov:tek§4-1": [
+    "lov:tek17§4-1": [
       "dok:16_3856-2"
     ],
-    "lov:tek§4-2": [
+    "lov:tek17§4-2": [
       "dok:24_2387"
     ],
-    "lov:tek§5-2": [
+    "lov:tek17§5-2": [
       "dok:18_2978-2",
       "dok:20_4715-3"
     ],
-    "lov:tek§5-7": [
+    "lov:tek17§5-7": [
       "dok:20_4715-3",
       "dok:23_1848"
     ],
-    "lov:tek§6-1": [
+    "lov:tek17§6-1": [
       "dok:21_593-3",
       "dok:22_7365-2"
     ],
-    "lov:tek§6-2": [
+    "lov:tek17§6-2": [
       "dok:14_1967",
       "dok:20_6671-4",
       "dok:24_2387"
     ],
-    "lov:tek§6-3": [
+    "lov:tek17§6-3": [
       "dok:15_4556-2",
       "dok:19_5689-3",
       "dok:22_6331-4",
       "dok:23_4583-2"
     ],
-    "lov:tek§6-4": [
+    "lov:tek17§6-4": [
       "dok:11_2417-2",
       "dok:13_1705-2",
       "dok:14_6352-3",
@@ -16373,34 +18948,34 @@
       "dok:20_2310-2",
       "dok:22_1353-2"
     ],
-    "lov:tek§6-5": [
+    "lov:tek17§6-5": [
       "dok:21_3636-3",
       "dok:22_6331-4",
       "dok:22_6368-4"
     ],
-    "lov:tek§7-27": [
+    "lov:tek17§7-27": [
       "dok:12_1894-5"
     ],
-    "lov:tek§7-28": [
+    "lov:tek17§7-28": [
       "dok:12_1894-5"
     ],
-    "lov:tek§7-3": [
+    "lov:tek17§7-3": [
       "dok:15_3058-7"
     ],
-    "lov:tek§8-8": [
+    "lov:tek17§8-8": [
       "dok:23_1848"
     ],
-    "lov:tek§8-9": [
+    "lov:tek17§8-9": [
       "dok:15_5686-3",
       "dok:23_1848"
     ],
-    "lov:tek§9-5": [
+    "lov:tek17§9-5": [
       "dok:24_2400-2"
     ],
-    "lov:tek§9-6": [
+    "lov:tek17§9-6": [
       "dok:24_4458"
     ],
-    "lov:tek§9-9": [
+    "lov:tek17§9-9": [
       "dok:24_2400-2",
       "dok:24_4458"
     ]
