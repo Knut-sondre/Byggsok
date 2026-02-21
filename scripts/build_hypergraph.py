@@ -371,20 +371,87 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         }
 
         if cross_refs:
-            cross_doc_ids = []
-            for cr in cross_refs:
-                normalized = cr.replace("/", "_")
-                candidate_id = f"dok:{normalized}"
-                if candidate_id in nodes or normalized in all_files_def:
-                    cross_doc_ids.append(candidate_id)
-                else:
-                    cross_doc_ids.append(f"ref:{cr}")
-            hyperedge["cross_references"] = cross_doc_ids
+            # Store raw references as ref: — resolved in second pass
+            hyperedge["cross_references"] = [f"ref:{cr}" for cr in cross_refs]
 
         hyperedges.append(hyperedge)
         doc_count += 1
 
     print(f"  {source_id}: {doc_count} documents processed")
+
+
+def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
+    """Build a lookup table from reference strings to file IDs.
+
+    Maps both the full reference (e.g. "16/5378-2") and the base reference
+    without suffix (e.g. "16/5378") to the file ID.  This allows cross-
+    references like "sak 16/5378" to resolve even when the file's own
+    reference includes a suffix.
+    """
+    lookup: dict[str, str] = {}
+    for file_id, file_info in all_files_def.items():
+        ref = str(file_info.get("reference", ""))
+        if not ref:
+            continue
+        file_id_str = str(file_id)
+        # Map full reference  →  file ID
+        lookup[ref] = file_id_str
+        # Map base reference (without -N suffix)  →  file ID
+        base = re.sub(r"-\d+$", "", ref)
+        if base != ref:
+            # Only set base mapping if not already claimed by a full ref
+            lookup.setdefault(base, file_id_str)
+
+    return lookup
+
+
+def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
+                             nodes: dict):
+    """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible."""
+    resolved_count = 0
+    unresolved_count = 0
+    for edge in hyperedges:
+        if "cross_references" not in edge:
+            continue
+        new_refs = []
+        for cr in edge["cross_references"]:
+            if not cr.startswith("ref:"):
+                new_refs.append(cr)
+                continue
+            raw_ref = cr[4:]  # strip "ref:" prefix
+            # Try exact match first, then base (without suffix)
+            file_id = ref_lookup.get(raw_ref)
+            if file_id is None:
+                base = re.sub(r"-\d+$", "", raw_ref)
+                file_id = ref_lookup.get(base)
+            if file_id is not None:
+                new_refs.append(f"dok:{file_id}")
+                resolved_count += 1
+            else:
+                new_refs.append(cr)  # keep as unresolved ref:
+                unresolved_count += 1
+        edge["cross_references"] = new_refs
+    return resolved_count, unresolved_count
+
+
+def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
+    """Build an inverted index: law section → list of document IDs.
+
+    Enables queries like "give me all documents about § 29-4" without
+    traversing every hyperedge.
+    """
+    index: dict[str, list[str]] = {}
+    for edge in hyperedges:
+        doc_id = edge["document"]
+        for section_id in edge.get("sections", []):
+            index.setdefault(section_id, []).append(doc_id)
+
+    # Sort each list for deterministic output
+    for section_id in index:
+        index[section_id] = sorted(set(index[section_id]))
+
+    # Return sorted by section ID
+    return dict(sorted(index.items()))
 
 
 def build_hypergraph():
@@ -395,6 +462,15 @@ def build_hypergraph():
 
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
+
+    # --- Cross-reference resolution (second pass) ---
+    ref_lookup = build_ref_lookup(all_files_def)
+    resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
+    print(f"\n  Cross-references: {resolved} resolved, {unresolved} unresolved")
+
+    # --- Inverted paragraph index ---
+    paragraph_index = build_paragraph_index(hyperedges)
+    print(f"  Paragraph index:  {len(paragraph_index)} sections indexed")
 
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
@@ -414,17 +490,23 @@ def build_hypergraph():
         "themes": sum(1 for n in node_list if n["type"] == "theme"),
         "concepts": sum(1 for n in node_list if n["type"] == "concept"),
         "hyperedges": len(hyperedges),
+        "cross_refs_resolved": resolved,
+        "cross_refs_unresolved": unresolved,
+        "paragraph_index_sections": len(paragraph_index),
     }
+
+    from datetime import date
 
     sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
     hypergraph = {
         "$schema": "hypergraph-v1",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
-        "generated": "2026-02-20",
+        "generated": date.today().isoformat(),
         "sources": [s["id"] for s in LAW_SOURCES],
         "stats": stats,
         "nodes": node_list,
         "hyperedges": hyperedges,
+        "paragraph_index": paragraph_index,
     }
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
@@ -437,6 +519,7 @@ def build_hypergraph():
     print(f"    Themes:       {stats['themes']}")
     print(f"    Concepts:     {stats['concepts']}")
     print(f"  Hyperedges: {stats['hyperedges']}")
+    print(f"  Paragraph index: {stats['paragraph_index_sections']} sections")
 
 
 if __name__ == "__main__":
