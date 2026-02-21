@@ -53,7 +53,9 @@ class HypergraphQuery:
         for edge in data.get("hyperedges", []):
             self._edges_by_doc[edge["document"]] = edge
             for sec in edge.get("sections", []):
-                self._edges_by_section.setdefault(sec, []).append(edge)
+                # Handle typed sections (dict with "id" key) and flat strings
+                sec_id = sec["id"] if isinstance(sec, dict) else sec
+                self._edges_by_section.setdefault(sec_id, []).append(edge)
             for theme in edge.get("themes", []):
                 self._edges_by_theme.setdefault(theme, []).append(edge)
             for concept in edge.get("concepts", []):
@@ -152,8 +154,9 @@ class HypergraphQuery:
         result = dict(node)
         edge = self._edges_by_doc.get(doc_id, {})
 
-        # Sections
-        section_ids = edge.get("sections", [])
+        # Sections (handle typed dicts and flat strings)
+        raw_sections = edge.get("sections", [])
+        section_ids = [s["id"] if isinstance(s, dict) else s for s in raw_sections]
         result["sections"] = [self._nodes_by_id[s] for s in section_ids if s in self._nodes_by_id]
 
         # Theme
@@ -282,7 +285,8 @@ class HypergraphQuery:
         if not edge:
             return []
 
-        own_sections = set(edge.get("sections", []))
+        raw_secs = edge.get("sections", [])
+        own_sections = set(s["id"] if isinstance(s, dict) else s for s in raw_secs)
         candidates: dict[str, float] = {}
 
         for sec_id in own_sections:

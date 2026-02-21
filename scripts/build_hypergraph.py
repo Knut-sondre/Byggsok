@@ -25,6 +25,7 @@ LAW_STRUCTURE_DIR = BASE_DIR / "data"
 LAW_SOURCES = [
     {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
     {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
+    {"id": "sivilombudet", "dir": TOLKNINGSUTTALELSER_DIR / "sivilombudet", "label": "Sivilombudet"},
 ]
 
 # Known legal concepts to extract from document text.
@@ -241,14 +242,24 @@ def extract_cross_refs(text: str, own_ref: str) -> list[str]:
 
 
 def year_from_filename(filename: str) -> str | None:
-    """Infer 4-digit year from 2-digit prefix."""
-    prefix = filename.split("_")[0]
+    """Infer 4-digit year from filename.
+
+    Handles:
+      '24_797'       → '2024'  (2-digit prefix)
+      'somb_2025_171' → '2025'  (sivilombudet format)
+      'id2548448'     → None   (regjeringen.no ID)
+    """
+    parts = filename.split("_")
+    prefix = parts[0]
     if prefix.isdigit():
         y = int(prefix)
         if y >= 90:
             return f"19{y}"
         else:
             return f"20{y:02d}"
+    # Sivilombudet format: somb_YYYY_NNNN
+    if prefix == "somb" and len(parts) >= 2 and parts[1].isdigit() and len(parts[1]) == 4:
+        return parts[1]
     return None
 
 
