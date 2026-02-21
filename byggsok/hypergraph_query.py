@@ -53,7 +53,9 @@ class HypergraphQuery:
         for edge in data.get("hyperedges", []):
             self._edges_by_doc[edge["document"]] = edge
             for sec in edge.get("sections", []):
-                self._edges_by_section.setdefault(sec, []).append(edge)
+                # Handle typed sections (dict with "id" key) and flat strings
+                sec_id = sec["id"] if isinstance(sec, dict) else sec
+                self._edges_by_section.setdefault(sec_id, []).append(edge)
             for theme in edge.get("themes", []):
                 self._edges_by_theme.setdefault(theme, []).append(edge)
             for concept in edge.get("concepts", []):
@@ -152,8 +154,9 @@ class HypergraphQuery:
         result = dict(node)
         edge = self._edges_by_doc.get(doc_id, {})
 
-        # Sections
-        section_ids = edge.get("sections", [])
+        # Sections (handle typed dicts and flat strings)
+        raw_sections = edge.get("sections", [])
+        section_ids = [s["id"] if isinstance(s, dict) else s for s in raw_sections]
         result["sections"] = [self._nodes_by_id[s] for s in section_ids if s in self._nodes_by_id]
 
         # Theme
@@ -270,11 +273,11 @@ class HypergraphQuery:
 
     # ---- Cross-reference traversal ----
 
-    def related_documents(self, doc_id: str) -> list[dict]:
+    def related_documents(self, doc_id: str, limit: int = 20) -> list[dict]:
         """Find documents related to a given document.
 
-        Related means: shares at least one law section reference.
-        Returns documents sorted by number of shared sections (descending).
+        Uses TF-IDF-like weighting: rare section references count more
+        than common ones (e.g. § 31-6 in 3 docs > § 1-1 in 40 docs).
         """
         if not doc_id.startswith("dok:"):
             doc_id = f"dok:{doc_id}"
@@ -282,21 +285,36 @@ class HypergraphQuery:
         if not edge:
             return []
 
-        own_sections = set(edge.get("sections", []))
-        candidates: dict[str, int] = {}
+        raw_secs = edge.get("sections", [])
+        own_sections = set(s["id"] if isinstance(s, dict) else s for s in raw_secs)
+        candidates: dict[str, float] = {}
+
         for sec_id in own_sections:
+            doc_count = len(self._paragraph_index.get(sec_id, []))
+            idf = 1.0 / max(doc_count, 1)
             for other_edge in self._edges_by_section.get(sec_id, []):
                 other_doc = other_edge["document"]
                 if other_doc != doc_id:
-                    candidates[other_doc] = candidates.get(other_doc, 0) + 1
+                    candidates[other_doc] = candidates.get(other_doc, 0) + idf
+
+        # Bonus for shared concepts
+        own_concepts = set(edge.get("concepts", []))
+        for other_edge in self._raw.get("hyperedges", []):
+            other_doc = other_edge["document"]
+            if other_doc != doc_id and other_doc in candidates:
+                shared = own_concepts & set(other_edge.get("concepts", []))
+                if shared:
+                    candidates[other_doc] += len(shared) * 0.1
 
         related = []
-        for other_id, shared_count in sorted(candidates.items(), key=lambda x: -x[1]):
+        for other_id, score in sorted(candidates.items(), key=lambda x: -x[1]):
             doc = self._nodes_by_id.get(other_id)
             if doc:
                 entry = dict(doc)
-                entry["shared_sections"] = shared_count
+                entry["relevance_score"] = round(score, 3)
                 related.append(entry)
+            if len(related) >= limit:
+                break
         return related
 
     # ---- Search ----
@@ -353,10 +371,12 @@ class HypergraphQuery:
         if year_to:
             candidates = {k: v for k, v in candidates.items() if (v.get("year") or "") <= year_to}
 
-        # Filter by text in title/label
+        # Filter by text in title/label and text_snippet (full-text search)
         if text:
             pattern = re.compile(re.escape(text), re.IGNORECASE)
-            candidates = {k: v for k, v in candidates.items() if pattern.search(v.get("label", ""))}
+            candidates = {k: v for k, v in candidates.items()
+                          if pattern.search(v.get("label", "") + " " +
+                                            v.get("text_snippet", ""))}
 
         return sorted(candidates.values(), key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
 

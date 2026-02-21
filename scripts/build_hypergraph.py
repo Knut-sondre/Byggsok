@@ -18,7 +18,6 @@ import yaml
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
-SIVILOMBUDET_DIR = BASE_DIR / "sivilombudet"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 
@@ -26,6 +25,7 @@ LAW_STRUCTURE_DIR = BASE_DIR / "data"
 LAW_SOURCES = [
     {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
     {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
+    {"id": "sivilombudet", "dir": TOLKNINGSUTTALELSER_DIR / "sivilombudet", "label": "Sivilombudet"},
 ]
 
 # Known legal concepts to extract from document text.
@@ -61,7 +61,7 @@ KNOWN_CONCEPTS = {
     "utnyttingsgrad": r"\butnyttingsgrad(?:en)?\b",
     "bya": r"\bBYA\b|bebygd\s+areal",
     "bra": r"\bBRA\b|bruksareal(?:et)?\b",
-    "plankrav": r"\bplankrav(?:et)?\b|reguleringsplan(?:en|er)?\b",
+    "plankrav": r"\bplankrav(?:et)?\b",
     "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
     "utbyggingsavtale": r"\butbyggingsavtale(?:r|n)?\b",
     "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
@@ -83,15 +83,21 @@ KNOWN_CONCEPTS = {
     "tekniske-krav": r"\btekniske\s+krav\b",
     "samordningsplikt": r"\bsamordningsplikt(?:en)?\b",
     "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
-    "korttidsutleie": r"\bkorttidsutleie\b|kort(?:tids|varig)\s+utleie",
-    "plattformutleie": r"\bplattformutleie\b|(?:Airbnb|FINN|booking\.com)\b",
-    "hyblifisering": r"\bhyblifisering(?:en)?\b",
-    "eierseksjon": r"\beierseksjon(?:en|er|sloven)?\b",
-    "hensynssone": r"\bhensynssone(?:n|r)?\b",
-    "arealformaal": r"\barealformål(?:et|ene)?\b",
-    "kulturminne": r"\bkulturminne(?:t|r|n|vern)?\b",
-    "saksbehandlingstid": r"\bsaksbehandlingstid(?:en)?\b",
-    "klage": r"\bklage(?:n|r|frist|behandling|sak)?\b",
+    "tiltaksbegrep": r"\btiltaksbegrepet?\b",
+    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
+    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
+    "tillatelse": r"\btillatelse(?:n|r)?\b",
+    "rammetillatelse": r"\brammetillatelse(?:n|r)?\b",
+    "igangsettingstillatelse": r"\bigangsettingstillatelse(?:n|r)?\b",
+    "forhandskonferanse": r"\bforhåndskonferanse(?:n|r)?\b",
+    "refusjon": r"\brefusjon(?:en|er|skrav)?\b",
+    "seksjonering": r"\bseksjonering(?:en)?\b",
+    "universell-utforming": r"\buniversell\s+utforming\b",
+    "tilgjengelighet": r"\btilgjengelighet(?:en|skrav)?\b",
+    "parkering": r"\bparkering(?:en|splass|snorm|skrav)?\b",
+    "uteoppholdsareal": r"\buteoppholdsareal(?:et|ene)?\b",
+    "byggegrense": r"\bbyggegrense(?:n|r)?\b",
+    "tomtegrense": r"\btomtegrense(?:n|r)?\b",
 }
 
 
@@ -236,14 +242,24 @@ def extract_cross_refs(text: str, own_ref: str) -> list[str]:
 
 
 def year_from_filename(filename: str) -> str | None:
-    """Infer 4-digit year from 2-digit prefix."""
-    prefix = filename.split("_")[0]
+    """Infer 4-digit year from filename.
+
+    Handles:
+      '24_797'       → '2024'  (2-digit prefix)
+      'somb_2025_171' → '2025'  (sivilombudet format)
+      'id2548448'     → None   (regjeringen.no ID)
+    """
+    parts = filename.split("_")
+    prefix = parts[0]
     if prefix.isdigit():
         y = int(prefix)
         if y >= 90:
             return f"19{y}"
         else:
             return f"20{y:02d}"
+    # Sivilombudet format: somb_YYYY_NNNN
+    if prefix == "somb" and len(parts) >= 2 and parts[1].isdigit() and len(parts[1]) == 4:
+        return parts[1]
     return None
 
 
@@ -292,7 +308,13 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
 
         text = md_path.read_text(encoding="utf-8")
         reference = file_info.get("reference", file_id_str)
-        theme_id = file_info.get("theme", "")
+        # Support both "themes" (list) and "theme" (string, backward-compatible)
+        theme_ids = file_info.get("themes", None)
+        if theme_ids is None:
+            single_theme = file_info.get("theme", "")
+            theme_ids = [single_theme] if single_theme else []
+        elif isinstance(theme_ids, str):
+            theme_ids = [theme_ids] if theme_ids else []
         title = file_info.get("title", "")
         source_url = file_info.get("source", "")
 
@@ -310,6 +332,11 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         concepts = extract_concepts(text)
         cross_refs = extract_cross_refs(text, str(reference))
 
+        # Build a clean text snippet for full-text search
+        clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
+        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+        text_snippet = clean_text[:3000]
+
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
         nodes[doc_id] = {
@@ -319,9 +346,10 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "label": title,
             "reference": str(reference),
             "source": source_url,
-            "theme": theme_id,
+            "themes": theme_ids,
             "year": year,
             "date": doc_date,
+            "text_snippet": text_snippet,
         }
 
         # Create law section nodes (if not already present)
@@ -371,13 +399,34 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                     "label": label,
                 }
 
-        # Build hyperedge for this document
-        theme_node_id = f"tema:{theme_id}" if theme_id else None
+        # Create theme nodes for all themes
+        for tid in theme_ids:
+            tnid = f"tema:{tid}"
+            if tnid not in nodes and tid in themes_def:
+                tinfo = themes_def[tid]
+                nodes[tnid] = {
+                    "id": tnid,
+                    "type": "theme",
+                    "label": tinfo["title"],
+                    "description": tinfo.get("description", ""),
+                    "paragraphs": tinfo.get("paragraphs", []),
+                }
+
+        # Build hyperedge for this document — with typed relations
+        theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
+        sections_typed = []
+        for sec_id in sorted(set(section_ids)):
+            if sec_id.startswith("lov:sak10") or sec_id.startswith("lov:tek17"):
+                relation = "utfyller"
+            else:
+                relation = "tolker"
+            sections_typed.append({"id": sec_id, "relation": relation})
+
         hyperedge = {
             "id": f"he:{file_id_str}",
             "document": doc_id,
-            "sections": sorted(set(section_ids)),
-            "themes": [theme_node_id] if theme_node_id else [],
+            "sections": sections_typed,
+            "themes": theme_node_ids,
             "concepts": sorted(set(concepts)),
         }
 
@@ -391,6 +440,21 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
     print(f"  {source_id}: {doc_count} documents processed")
 
 
+def _normalize_ref(ref: str) -> str:
+    """Normalize a reference string for matching.
+
+    - Converts underscores to slashes (16_5378 → 16/5378)
+    - Strips leading zeros from each part (016/05378 → 16/5378)
+    """
+    normalized = ref.replace("_", "/")
+    if "/" in normalized:
+        parts = normalized.split("/", 1)
+        parts[0] = parts[0].lstrip("0") or "0"
+        parts[1] = parts[1].lstrip("0") or "0"
+        normalized = "/".join(parts)
+    return normalized
+
+
 def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
     """Build a lookup table from reference strings to file IDs.
 
@@ -398,13 +462,21 @@ def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
     without suffix (e.g. "16/5378") to the file ID.  This allows cross-
     references like "sak 16/5378" to resolve even when the file's own
     reference includes a suffix.
+
+    Also adds:
+    - Normalized forms (underscores→slashes, stripped leading zeros)
+    - File ID as slash-form reference for files without explicit reference
+    - Short-year variants (2016/5378 → 16/5378)
     """
     lookup: dict[str, str] = {}
     for file_id, file_info in all_files_def.items():
-        ref = str(file_info.get("reference", ""))
-        if not ref:
-            continue
         file_id_str = str(file_id)
+        ref = str(file_info.get("reference", ""))
+
+        # For files without a reference, derive one from the file ID
+        if not ref:
+            ref = file_id_str.replace("_", "/")
+
         # Map full reference  →  file ID
         lookup[ref] = file_id_str
         # Map base reference (without -N suffix)  →  file ID
@@ -413,12 +485,96 @@ def build_ref_lookup(all_files_def: dict) -> dict[str, str]:
             # Only set base mapping if not already claimed by a full ref
             lookup.setdefault(base, file_id_str)
 
+        # Normalized form (underscores→slashes, strip leading zeros)
+        normalized = _normalize_ref(ref)
+        lookup.setdefault(normalized, file_id_str)
+        norm_base = re.sub(r"-\d+$", "", normalized)
+        if norm_base != normalized:
+            lookup.setdefault(norm_base, file_id_str)
+
+        # Full-year → short-year variant (2016/5378 → 16/5378)
+        if "/" in ref:
+            year_part = ref.split("/")[0]
+            if len(year_part) == 4 and year_part.isdigit():
+                short = ref[2:]  # "2016/5378" → "16/5378"
+                lookup.setdefault(short, file_id_str)
+                short_base = re.sub(r"-\d+$", "", short)
+                if short_base != short:
+                    lookup.setdefault(short_base, file_id_str)
+
+        # Short-year → full-year variant (16/5378 → 2016/5378)
+        if "/" in ref:
+            year_part = ref.split("/")[0]
+            if len(year_part) == 2 and year_part.isdigit():
+                y = int(year_part)
+                prefix = "19" if y >= 90 else "20"
+                full_year = f"{prefix}{ref}"
+                lookup.setdefault(full_year, file_id_str)
+                full_base = re.sub(r"-\d+$", "", full_year)
+                if full_base != full_year:
+                    lookup.setdefault(full_base, file_id_str)
+
+        # Also register file_id's slash-form if different from ref
+        slash_form = file_id_str.replace("_", "/")
+        if slash_form != ref:
+            lookup.setdefault(slash_form, file_id_str)
+            slash_base = re.sub(r"-\d+$", "", slash_form)
+            if slash_base != slash_form:
+                lookup.setdefault(slash_base, file_id_str)
+
     return lookup
+
+
+def _lookup_ref(raw_ref: str, ref_lookup: dict[str, str]) -> str | None:
+    """Try multiple normalization strategies to resolve a reference."""
+    # 1. Exact match
+    file_id = ref_lookup.get(raw_ref)
+    if file_id is not None:
+        return file_id
+
+    # 2. Base without suffix (-N)
+    base = re.sub(r"-\d+$", "", raw_ref)
+    if base != raw_ref:
+        file_id = ref_lookup.get(base)
+        if file_id is not None:
+            return file_id
+
+    # 3. Normalized form (underscores→slashes, strip leading zeros)
+    normalized = _normalize_ref(raw_ref)
+    if normalized != raw_ref:
+        file_id = ref_lookup.get(normalized)
+        if file_id is not None:
+            return file_id
+        norm_base = re.sub(r"-\d+$", "", normalized)
+        if norm_base != normalized:
+            file_id = ref_lookup.get(norm_base)
+            if file_id is not None:
+                return file_id
+
+    # 4. Year normalization: full year → short year (2016/5378 → 16/5378)
+    if "/" in raw_ref:
+        year_part = raw_ref.split("/")[0]
+        if len(year_part) == 4 and year_part.isdigit():
+            short = raw_ref[2:]
+            file_id = ref_lookup.get(short)
+            if file_id is not None:
+                return file_id
+            short_base = re.sub(r"-\d+$", "", short)
+            if short_base != short:
+                file_id = ref_lookup.get(short_base)
+                if file_id is not None:
+                    return file_id
+
+    return None
 
 
 def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                              nodes: dict):
-    """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible."""
+    """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible.
+
+    Creates phantom nodes (status=missing) for references that cannot be
+    resolved to an existing document.
+    """
     resolved_count = 0
     unresolved_count = 0
     for edge in hyperedges:
@@ -430,16 +586,22 @@ def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                 new_refs.append(cr)
                 continue
             raw_ref = cr[4:]  # strip "ref:" prefix
-            # Try exact match first, then base (without suffix)
-            file_id = ref_lookup.get(raw_ref)
-            if file_id is None:
-                base = re.sub(r"-\d+$", "", raw_ref)
-                file_id = ref_lookup.get(base)
+            file_id = _lookup_ref(raw_ref, ref_lookup)
             if file_id is not None:
                 new_refs.append(f"dok:{file_id}")
                 resolved_count += 1
             else:
-                new_refs.append(cr)  # keep as unresolved ref:
+                # Create phantom node for unresolved reference
+                phantom_id = f"dok:missing:{raw_ref.replace('/', '-')}"
+                if phantom_id not in nodes:
+                    nodes[phantom_id] = {
+                        "id": phantom_id,
+                        "type": "document",
+                        "status": "missing",
+                        "reference": raw_ref,
+                        "label": f"[Mangler] Sak {raw_ref}",
+                    }
+                new_refs.append(phantom_id)
                 unresolved_count += 1
         edge["cross_references"] = new_refs
     return resolved_count, unresolved_count
@@ -454,7 +616,8 @@ def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
     index: dict[str, list[str]] = {}
     for edge in hyperedges:
         doc_id = edge["document"]
-        for section_id in edge.get("sections", []):
+        for sec in edge.get("sections", []):
+            section_id = sec["id"] if isinstance(sec, dict) else sec
             index.setdefault(section_id, []).append(doc_id)
 
     # Sort each list for deterministic output
@@ -566,291 +729,6 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
-# === Theme inference for Sivilombudet ===
-
-# Mapping from concepts to themes for fallback inference.
-# Only strong signals: the concept is a near-synonym for the theme.
-_CONCEPT_THEME_FALLBACK = {
-    "begrep:dispensasjon": "dispensasjon",
-    "begrep:strandsone": "strandsone",
-    "begrep:naturfare": "naturfare",
-    "begrep:ferdigattest": "ferdigattest",
-    "begrep:nabovarsling": "nabovarsling",
-    "begrep:gebyr": "gebyr",
-    "begrep:fradeling": "fradeling",
-    "begrep:ansvarsrett": "ansvarsrett",
-    "begrep:tilsyn": "tilsyn",
-    "begrep:estetikk": "estetikk",
-    "begrep:tvangsmulkt": "ulovlighetsoppfoelging",
-    "begrep:overtredelsesgebyr": "ulovlighetsoppfoelging",
-    "begrep:bruksendring": "bruksendring",
-    "begrep:bortfall-tillatelse": "bortfall-av-tillatelse",
-    "begrep:eksisterende-byggverk": "eksisterende-byggverk",
-    "begrep:saksbehandlingstid": "saksbehandlingstid",
-    "begrep:privatrettslig": "privatrettslige-forhold",
-    "begrep:korttidsutleie": "bruksendring",
-    "begrep:plattformutleie": "bruksendring",
-    "begrep:hyblifisering": "bruksendring",
-    # Note: plankrav and rekkefolgekrav are NOT in fallback because
-    # "reguleringsplan" and "rekkefølgekrav" appear too broadly in text.
-    # Theme is assigned only when kap. 11/12/17 sections are referenced.
-}
-
-
-def _build_theme_section_map(themes_defs: list[dict]) -> tuple[dict, dict]:
-    """Build mappings from section node IDs to theme IDs.
-
-    Parses the 'paragraphs' field in each theme definition and returns:
-    - exact_map:   section node ID → list of theme IDs
-    - chapter_map: (law, chapter_number_str) → list of theme IDs
-    """
-    exact_map: dict[str, list[str]] = {}
-    chapter_map: dict[tuple[str, str], list[str]] = {}
-
-    for themes_def in themes_defs:
-        for theme_id, theme_info in themes_def.items():
-            for para_ref in theme_info.get("paragraphs", []):
-                # TEK17 chapter: "TEK17 kap. 5"
-                m = re.match(r"TEK17\s+kap\.\s*(\d+)", para_ref)
-                if m:
-                    chapter_map.setdefault(("tek17", m.group(1)), []).append(theme_id)
-                    continue
-
-                # Chapter-level: "kap. 32"
-                m = re.match(r"kap\.\s*(\d+)", para_ref)
-                if m:
-                    chapter_map.setdefault(("pbl", m.group(1)), []).append(theme_id)
-                    continue
-
-                # SAK10 section: "SAK10 § 4-1"
-                m = re.match(r"SAK10\s*§\s*(\d+-\d+)", para_ref)
-                if m:
-                    node_id = f"lov:sak10§{m.group(1)}"
-                    exact_map.setdefault(node_id, []).append(theme_id)
-                    continue
-
-                # PBL section: "§ 20-1" (possibly with ledd/bokstav suffix)
-                m = re.match(r"§\s*(\d+-\d+)", para_ref)
-                if m:
-                    node_id = f"lov:pbl§{m.group(1)}"
-                    exact_map.setdefault(node_id, []).append(theme_id)
-                    continue
-
-    return exact_map, chapter_map
-
-
-def _infer_themes(section_ids: list[str], concepts: list[str],
-                  exact_map: dict, chapter_map: dict) -> list[str]:
-    """Infer themes for a document based on its sections and concepts.
-
-    Returns a sorted list of theme IDs (without 'tema:' prefix).
-    """
-    themes: set[str] = set()
-
-    for section_id in section_ids:
-        # Direct section match
-        if section_id in exact_map:
-            themes.update(exact_map[section_id])
-
-        # Chapter-level match: "lov:pbl§32-1" → law="pbl", chapter="32"
-        m = re.match(r"lov:(\w+)§(\d+)-", section_id)
-        if m:
-            key = (m.group(1), m.group(2))
-            if key in chapter_map:
-                themes.update(chapter_map[key])
-
-    # Concept-based fallback: only add if we have strong concept→theme signals
-    for concept in concepts:
-        fallback_theme = _CONCEPT_THEME_FALLBACK.get(concept)
-        if fallback_theme:
-            themes.add(fallback_theme)
-
-    return sorted(themes)
-
-
-def _sanitize_saksnummer(saksnummer: str) -> str:
-    """Convert saksnummer like '2025/171' to a safe ID fragment 'somb-2025-171'."""
-    return "somb-" + saksnummer.replace("/", "-")
-
-
-def _parse_siv_date(dato_str: str | None) -> str | None:
-    """Parse Sivilombudet date format 'DD.MM.YYYY' to 'YYYY-MM-DD'."""
-    if not dato_str:
-        return None
-    m = RE_DATE_SHORT.search(dato_str)
-    if m:
-        day, month, year = m.groups()
-        return f"{year}-{int(month):02d}-{int(day):02d}"
-    return None
-
-
-def _year_from_saksnummer(saksnummer: str) -> str | None:
-    """Extract 4-digit year from saksnummer like '2025/171'."""
-    parts = saksnummer.split("/")
-    if parts and parts[0].isdigit() and len(parts[0]) == 4:
-        return parts[0]
-    return None
-
-
-def _load_all_theme_defs() -> list[dict]:
-    """Load theme definitions from all _index.yaml files."""
-    defs = []
-    for source in LAW_SOURCES:
-        index_file = source["dir"] / "_index.yaml"
-        if index_file.exists():
-            with open(index_file, "r", encoding="utf-8") as f:
-                index = yaml.safe_load(f)
-            themes = index.get("themes", {})
-            if themes:
-                defs.append(themes)
-    return defs
-
-
-def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict,
-                         theme_exact_map: dict, theme_chapter_map: dict):
-    """Process Sivilombudet pbl-uttalelser and add to shared nodes/edges.
-
-    Reads the fulltekst JSON which contains 261 uttalelser with full text.
-    Extracts legal references, concepts, and cross-references using the same
-    regex patterns as tolkningsuttalelser.  Infers themes from matched
-    sections and concepts.
-    """
-    fulltekst_path = SIVILOMBUDET_DIR / "pbl-uttalelser-fulltekst.json"
-    if not fulltekst_path.exists():
-        print(f"  WARN: {fulltekst_path} not found, skipping Sivilombudet",
-              file=sys.stderr)
-        return
-
-    with open(fulltekst_path, "r", encoding="utf-8") as f:
-        data = json.load(f)
-
-    uttalelser = data.get("uttalelser", [])
-    doc_count = 0
-    themed_count = 0
-
-    for entry in uttalelser:
-        saksnummer = entry.get("saksnummer", "")
-        if not saksnummer:
-            continue
-
-        text = entry.get("uttalelse", "")
-        title = entry.get("tittel", "")
-        url = entry.get("url", "")
-        dato = entry.get("dato")
-
-        file_id = _sanitize_saksnummer(saksnummer)
-        doc_id = f"dok:{file_id}"
-
-        # Skip if already present (shouldn't happen, but be safe)
-        if doc_id in nodes:
-            continue
-
-        year = _year_from_saksnummer(saksnummer)
-        doc_date = _parse_siv_date(dato)
-
-        # Extract references from full text using same extractors
-        paragraphs = extract_paragraphs(text) if text else []
-        sak10_refs = extract_sak10(text) if text else []
-        tek_refs = extract_tek(text) if text else []
-        concepts = extract_concepts(text) if text else []
-        cross_refs = extract_cross_refs(text, saksnummer) if text else []
-
-        # Create law section nodes
-        section_ids = []
-        for p in paragraphs:
-            if p["id"] not in nodes:
-                nodes[p["id"]] = {
-                    "id": p["id"],
-                    "type": "law_section",
-                    "law": "pbl",
-                    "section": p["section"],
-                    "label": f"pbl. § {p['section']}",
-                }
-            section_ids.append(p["id"])
-
-        for sak_id in sak10_refs:
-            if sak_id not in nodes:
-                section_num = sak_id.split("§")[1]
-                nodes[sak_id] = {
-                    "id": sak_id,
-                    "type": "law_section",
-                    "law": "sak10",
-                    "section": section_num,
-                    "label": f"SAK10 § {section_num}",
-                }
-            section_ids.append(sak_id)
-
-        for tek_id in tek_refs:
-            if tek_id not in nodes:
-                section_num = tek_id.split("§")[1]
-                nodes[tek_id] = {
-                    "id": tek_id,
-                    "type": "law_section",
-                    "law": "tek17",
-                    "section": section_num,
-                    "label": f"TEK17 § {section_num}",
-                }
-            section_ids.append(tek_id)
-
-        # Infer themes from sections and concepts
-        inferred_themes = _infer_themes(
-            section_ids, concepts, theme_exact_map, theme_chapter_map
-        )
-        primary_theme = inferred_themes[0] if inferred_themes else ""
-        theme_node_ids = [f"tema:{t}" for t in inferred_themes]
-
-        if inferred_themes:
-            themed_count += 1
-
-        # Create document node
-        nodes[doc_id] = {
-            "id": doc_id,
-            "type": "document",
-            "law_source": "sivilombudet",
-            "label": title,
-            "reference": saksnummer,
-            "source": url,
-            "theme": primary_theme,
-            "year": year,
-            "date": doc_date,
-        }
-
-        # Register in all_files_def for cross-reference resolution
-        all_files_def[file_id] = {
-            "reference": saksnummer,
-            "title": title,
-            "source": url,
-        }
-
-        # Create concept nodes
-        for c in concepts:
-            if c not in nodes:
-                label = c.replace("begrep:", "").replace("-", " ").title()
-                nodes[c] = {
-                    "id": c,
-                    "type": "concept",
-                    "label": label,
-                }
-
-        # Build hyperedge
-        hyperedge = {
-            "id": f"he:{file_id}",
-            "document": doc_id,
-            "sections": sorted(set(section_ids)),
-            "themes": theme_node_ids,
-            "concepts": sorted(set(concepts)),
-        }
-
-        if cross_refs:
-            hyperedge["cross_references"] = [f"ref:{cr}" for cr in cross_refs]
-
-        hyperedges.append(hyperedge)
-        doc_count += 1
-
-    print(f"  sivilombudet: {doc_count} documents processed"
-          f" ({themed_count} with themes, {doc_count - themed_count} without)")
-
-
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -860,18 +738,27 @@ def build_hypergraph():
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
 
-    # --- Build theme→section map for Sivilombudet inference ---
-    all_theme_defs = _load_all_theme_defs()
-    theme_exact_map, theme_chapter_map = _build_theme_section_map(all_theme_defs)
-
-    # --- Sivilombudet integration ---
-    process_sivilombudet(nodes, hyperedges, all_files_def,
-                         theme_exact_map, theme_chapter_map)
-
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
     resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
     print(f"\n  Cross-references: {resolved} resolved, {unresolved} unresolved")
+
+    # --- Log unresolved references ---
+    unresolved_refs = []
+    for edge in hyperedges:
+        for ref in edge.get("cross_references", []):
+            if ref.startswith("dok:missing:"):
+                raw_ref = nodes[ref]["reference"]
+                unresolved_refs.append({
+                    "from_document": edge["document"],
+                    "raw_reference": raw_ref,
+                    "phantom_node": ref,
+                })
+    if unresolved_refs:
+        report_path = BASE_DIR / "unresolved_references.json"
+        with open(report_path, "w", encoding="utf-8") as f:
+            json.dump(unresolved_refs, f, ensure_ascii=False, indent=2)
+        print(f"  Wrote {len(unresolved_refs)} unresolved references to {report_path.name}")
 
     # --- Inverted paragraph index ---
     paragraph_index = build_paragraph_index(hyperedges)
@@ -927,13 +814,12 @@ def build_hypergraph():
 
     from datetime import date
 
-    all_sources = [s["id"] for s in LAW_SOURCES] + ["sivilombudet"]
-    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES) + " + Sivilombudet"
+    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
         "generated": date.today().isoformat(),
-        "sources": all_sources,
+        "sources": [s["id"] for s in LAW_SOURCES],
         "regulation_stack": {
             "description": "Hierarki: lov → forskrift → forskrift",
             "layers": [

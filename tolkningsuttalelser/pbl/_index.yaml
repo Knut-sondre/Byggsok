@@ -57,33 +57,13 @@ themes:
     - kap. 32
   saksbehandling:
     title: Saksbehandling
-    description: Generelle saksbehandlingsregler, vedtakskompetanse, utredningsplikt, samordning
+    description: Saksbehandlingsregler, tidsfrister, samordning
     paragraphs:
     - § 21-2
     - § 21-4
     - § 21-5
-  saksbehandlingstid:
-    title: Saksbehandlingstid
-    description: Saksbehandlingsfrister, forsinkelser, kommunale rutiner
-    paragraphs:
-    - § 21-7
-  klagebehandling:
-    title: Klagebehandling
-    description: Klageinstans, prøvingsplikt, sakskostnader, fylkesmannens rolle
-    paragraphs:
-    - § 1-9
-  privatrettslige-forhold:
-    title: Privatrettslige forhold
-    description: Avvisning av søknad pga. privatrettslige forhold, tiltak på fremmed grunn
-    paragraphs:
     - § 21-6
-  plantolkning:
-    title: Plantolkning
-    description: Tolkning av reguleringsplan, rettsvirkninger, planbestemmelser, tomtegrenser
-    paragraphs:
-    - § 12-4
-    - § 12-7
-    - § 11-6
+    - § 21-7
   infrastruktur-tilknytning:
     title: Infrastruktur og tilknytning
     description: Krav til vei, vann, avløp og atkomst
@@ -187,7 +167,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4---avstandsbestemmelsene-i-pbl-og-i/id642502/
   10_3101-3:
     title: § 21-6 - Privatrettslige forhold
-    theme: privatrettslige-forhold
+    theme: saksbehandling
     reference: 10/3101-3
     source: https://www.regjeringen.no/no/dokumenter/-21-6---privatrettslige-forhold/id650173/
   10_818-2:
@@ -252,11 +232,14 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1---reglene-om-opprettelse-og-endrin/id642296/
   12_1270-3:
     title: § 20-1 - Om praksis ved ombygging/ bruksendring av bu/ uthus som ligger i LNF-område og i strandsonen
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - strandsone
     reference: 12/1270-3
     source: https://www.regjeringen.no/no/dokumenter/-20-1-pbl-og-sak--2-1---tilbakemelding-pa-henvendelse-vedrorende-praksis-ved-ombygging-bruksendring-av-bu-uthus-som-ligger-i-lnf-omrade-og-i-strandsonen/id2609695/
   12_1894-5:
-    title: §§ 32-2 og 32-3 Tilbakemelding på anmodning om omgjøring av vedtak av 24.04.2012 fattet av Fylkesmannen i Oslo og Akershus. Drammensveien 154
+    title: §§ 32-2 og 32-3 Tilbakemelding på anmodning om omgjøring av vedtak av 24.04.2012 fattet av Fylkesmannen i Oslo
+      og Akershus. Drammensveien 154
     theme: ulovlighetsoppfoelging
     reference: 12/1894-5
     source: https://www.regjeringen.no/no/dokumenter/tilbakemelding-pa-anmodning-om-omgjoring-av-vedtak-av-24.04.2012-fattet-av-fylkesmannen-i-oslo-og-akershus.-drammensveien-154/id2609653/
@@ -277,7 +260,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-forste-ledd-bokstav-m---omgjoring-/id733524/
   12_893-4:
     title: § 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune
-    theme: ulovlighetsoppfoelging
+    themes:
+      - ulovlighetsoppfoelging
+      - bruksendring
     reference: 12/893-4
     source: https://www.regjeringen.no/no/dokumenter/-20-1-bokstav-d--32-3-og-32-5-klage-pa-palegg-om-tilbakeforing-og-fastsettelse-av-tvangsmulkt-vagsoy-kommune/id2572820/
   12_994-2:
@@ -296,7 +281,8 @@ files:
     reference: 13/1162-2
     source: https://www.regjeringen.no/no/dokumenter/-32-8-og-34-4-overtredelsesgebyr-etter-p/id747508/
   13_1170-2:
-    title: § 20-1 første ledd bokstav m - Innløsning av festetomter - byggesaksbehandling - Kommunal- og regionaldepartementets brev
+    title: § 20-1 første ledd bokstav m - Innløsning av festetomter - byggesaksbehandling - Kommunal- og regionaldepartementets
+      brev
     theme: fradeling
     reference: 13/1170-2
     source: https://www.regjeringen.no/no/dokumenter/-20-1-forste-ledd-bokstav-m---innlosning/id733523/
@@ -316,7 +302,8 @@ files:
     reference: 13/1705-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tilbakemelding-pa-henvendelse-vedr/id747567/
   13_2629-2:
-    title: § 32-8 og § 34-4 - Varsling av overtredelsesgebyr og organisering av kommunen for tilsyn og ilegging av overtredelsesgebyr etter pbl.
+    title: § 32-8 og § 34-4 - Varsling av overtredelsesgebyr og organisering av kommunen for tilsyn og ilegging av overtredelsesgebyr
+      etter pbl.
     theme: ulovlighetsoppfoelging
     reference: 13/2629-2
     source: https://www.regjeringen.no/no/dokumenter/-32-8-og-34-4-varsling-av-overtredelsesg/id747510/
@@ -361,13 +348,14 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-29-4--SAK-10--6-4-Beregning-av-gesimshoyde--takterrasser-altan-i-skra-flate---tolking/id754174/
   14_2837-2:
-    title: § 32-1 - Om adgangen til å unnlate å forfølge overtredelser av mindre betydning og om klageinstansens kompetanse (NB! Historisk)
+    title: § 32-1 - Om adgangen til å unnlate å forfølge overtredelser av mindre betydning og om klageinstansens kompetanse
+      (NB! Historisk)
     theme: ulovlighetsoppfoelging
     reference: 14/2837-2
     source: https://www.regjeringen.no/no/dokumenter/-32-1---plan--og-bygningsloven--32-1---adgangen-til-a-unnlate-a-forfolge-overtredelser-av-mindre-betydning.-klageinstansens-kompetanse/id2609649/
   14_4385-2:
     title: §§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 14/4385-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-33-1---saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/
   14_4467-4:
@@ -391,7 +379,8 @@ files:
     reference: 14/6352-3
     source: https://www.regjeringen.no/no/dokumenter/-1-6-20-1-20-3-og-29-4-tilbakemelding-pa-sporsmal-om-hvilke-regler-i-plan--og-bygningslovgivningen-som-gjelder-ved-bygging-av-terrasser-og-plattinger/id2356181/
   14_6631-7:
-    title: § 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741
+    title: § 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr
+      - Oslo kommune - Damveien 15 b - gnr 86 bnr 741
     theme: ulovlighetsoppfoelging
     reference: 14/6631-7
     source: https://www.regjeringen.no/no/dokumenter/-32-8---departementets-svar-pa-anmodning-om-omgjoring-av-fylkesmannens-opphevelse-av-vedtak-om-ileggelse-av-overtredelsesgebyr---oslo-kommune---damveien-15-b---gnr-86-bnr-741/id2485416/
@@ -402,7 +391,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-31-2-fjerde-ledd---svar-pa-anmodning-om-uttalelse-vedrorende-forstaelsen-av-paragrafen---st.-halvards-gate-12/id2395207/
   14_7093-2:
     title: § 20-1 - Om bruksendring og midlertidig brukstillatelse/ferdigattest
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - ferdigattest
     reference: 14/7093-2
     source: https://www.regjeringen.no/no/dokumenter/-20-1---svar-pa-sporsmal-om-bruksendring.-plan--og-bygningsloven--20-1-og-sak-10--2/id2609648/
   14_7246-2:
@@ -411,8 +402,11 @@ files:
     reference: 14/7246-2
     source: https://www.regjeringen.no/no/dokumenter/20-4-sporsmal-om-bruk-av-overtredelsesgebyr-etter-plan--og-bygningsloven-dersom-tiltaket-behandles-etter-forskrift-om-veier-for-landbruksformal/id2356098/
   15_1054-2:
-    title: §§ 31-3 og 33-1 - Departementet besvarer spørsmål om forståelsen av plan- og bygningsloven §§ 31-3 (sikring og istandsetting) og 31-3 (gebyr)
-    theme: eksisterende-byggverk
+    title: §§ 31-3 og 33-1 - Departementet besvarer spørsmål om forståelsen av plan- og bygningsloven §§ 31-3 (sikring og
+      istandsetting) og 31-3 (gebyr)
+    themes:
+      - eksisterende-byggverk
+      - gebyr
     reference: 15/1054-2
     source: https://www.regjeringen.no/no/dokumenter/-31-3-og-33-1---departementet-besvarer-sporsmal-om-forstaelsen-av-plan--og-bygningsloven--31-3-sikring-og-istandsetting-og-31-3-gebyr/id2509054/
   15_1054-7:
@@ -427,26 +421,35 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-med-fler---svar-pa-henvendelse-om-hyblifisering---bergen-kommune/id2407711/
   '15_1665':
     title: § 1-8,  § 20-1 og kapittel 20 - Oppfylling av sandstrender langs kysten
-    theme: soknadsplikt
+    themes:
+      - soknadsplikt
+      - strandsone
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-1-8-og--20-1---tilbakemelding-pa-sporsmal-om-hvilke-regler-som-gjelder-ved-oppfylling-av-sandstrender-langs-kysten/id2581984/
   15_2054-3:
-    title: § 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene vil være i strid med pbl. § 1-8
-    theme: avstand-spesialtiltak
+    title: § 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene
+      vil være i strid med pbl. § 1-8
+    themes:
+      - avstand-spesialtiltak
+      - strandsone
     reference: 15/2054-3
     source: https://www.regjeringen.no/no/dokumenter/-29-4-sporsmal-om-avstandskravet-i-plan--og-bygningsloven--29-4-gjelder-for-rorledninger-under-bakkeniva-og-horisontalt-borehull-og-om-disse-tiltakene-vil-vare-i-strid-med-plan--og-bygningsloven--1-8/id2416411/
   15_3058-22:
-    title: § 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt
+    title: § 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling
+      ifm innløsning av festetomt
     theme: naturfare
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-28-1-og-sak-5-4---kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/
   15_3058-7:
     title: § 28-1 - Fråsegn om plan- og bygningslova § 28-1 fyrste ledd - Søknad om frådeling til bustad i fareområde
-    theme: naturfare
+    themes:
+      - naturfare
+      - fradeling
     reference: 15/3058-7
     source: https://www.regjeringen.no/no/dokumenter/-28-1---frasegn-om-plan--og-bygningslova--28-1-fyrste-ledd---soknad-om-fradeling-til-bustad-i-fareomrade/id2609591/
   15_3246-2:
-    title: § 29-4 - Om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegunnen er opprettet som punktfeste
+    title: § 29-4 - Om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling
+      på eiendommer der festegunnen er opprettet som punktfeste
     theme: avstand-hovedregel
     reference: 15/3246-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementet-besvarer-sporsmal-om-tiltak-som-i-utgangspunktet-er-unntatt-byggesaksbehandling-kan-fores-opp-uten-soknad-og-saksbehandleing-pa-eiendommer-der-festegunnen-er-opprettet-som-punktfeste/id2468559/
@@ -476,7 +479,8 @@ files:
     reference: 15/4533-2
     source: https://www.regjeringen.no/no/dokumenter/tilbakemelding-pa-henvendelse-om-muligheten-for-a-unnta-fra-krav-om-ansvarsrett-ved-etablering-av-asylmottak/id2457951/
   15_4556-2:
-    title: § 29-4 Departementets tolkingsuttalelse - Forholdet mellom plan- og bygningsloven § 29-4, byggteknisk forskrift (TEK 10) § 6-3 og avstand til regulert byggegrense
+    title: § 29-4 Departementets tolkingsuttalelse - Forholdet mellom plan- og bygningsloven § 29-4, byggteknisk forskrift
+      (TEK 10) § 6-3 og avstand til regulert byggegrense
     theme: nabosamtykke-plassering
     reference: 15/4556-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementets-tolkingsuttalelse---forholdet-mellom-plan--og-bygningsloven--29-4-byggteknist-forskrift-tek-10--6-3-og-avstand-til-regulert-byggegrense/id2548721/
@@ -486,8 +490,11 @@ files:
     reference: 15/4686-2
     source: https://www.regjeringen.no/no/dokumenter/sporsmal-og-lovtolking-av-plan-og-bygningsloven-ved-bygging-av-via-ferrata-klatresti/id2884386/
   15_4970-2:
-    title: § 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel 20 og vegloven § 30
-    theme: naturfare
+    title: § 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel
+      20 og vegloven § 30
+    themes:
+      - naturfare
+      - soknadsplikt
     reference: 15/4970-2
     source: https://www.regjeringen.no/no/dokumenter/-28-1-svar-pa-henvendelse-om-soknadsplikt-for-gravetiltak-i-kvikkleireomrader---forholdet-mellom-pbl-kapittel-20-og-vegloven--30/id2609589/
   15_5258-2:
@@ -511,7 +518,8 @@ files:
     reference: 16/1447-2
     source: https://www.regjeringen.no/no/dokumenter/-27-1-departementets-tolkningsuttalelse-sporsmal-til-pbl.-27-1/id2978128/
   16_1798-2:
-    title: § 23-8 - Departementets tolkingsuttalelse om personlig ansvarsrett som selvbygger, jf. pbl. § 23-8 andre ledd og SAK §§ 6-8 og 12-1
+    title: § 23-8 - Departementets tolkingsuttalelse om personlig ansvarsrett som selvbygger, jf. pbl. § 23-8 andre ledd og
+      SAK §§ 6-8 og 12-1
     theme: ansvarsrett
     reference: 16/1798-2
     source: https://www.regjeringen.no/no/dokumenter/-23-8---departementets-tolkingsuttalelse-om-personlig-ansvarsrett-som-selvbygger-jf.-pbl.--23-8-andre-ledd-og-sak--6-8-og-12-1/id2544517/
@@ -527,12 +535,12 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tilbakemelding-pa-henvendelse-om-adgangen-til-a-oppfore-deler-av-bygg-pa-annen-manns-eiendom---plan--og-bygningsloven--29-4/id2581515/
   16_2279-2:
     title: § 21-4 og SAK10 § 12-5 - Om uavhengig kontroll
-    theme: ansvarsrett
+    theme: saksbehandling
     reference: 16/2279-2
     source: https://www.regjeringen.no/no/dokumenter/-21-4-departementets-tolkingsuttalelese---pbl--21-4-1.-ledd-og-sak-10--12-5-bokstav-d---uavhengig-kontroll/id2548720/
   16_2408-2:
     title: § 21-6 - Om bygningsmyndighetenes plikt til å avvise søknader som følge av privatrettslige forhold
-    theme: privatrettslige-forhold
+    theme: saksbehandling
     reference: 16/2408-2
     source: https://www.regjeringen.no/no/dokumenter/-21-6---departementetes-tolkingsuttalelse---om-bygningsmyndighetenes-oplikt-til-a-avvise-soknader-etter-plan--og-bygningsloven--21-6---privatrettslige-forhold/id2509485/
   16_2522-2:
@@ -542,22 +550,23 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4-forste-ledd---tilbakemelding-pa-om-jordvern-er-et-relevant-hensyn-etter-pbl--29-4-forste-ledd/id2609514/
   16_2557-2:
     title: § 21-7 - Om tidsfrist for behandling av søknad om rammetillatelse
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 16/2557-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-departementets-tolkingsuttalelse---tidsfrist-for-behandling-av-soknad-om-rammetillatelse---pbl.--21-7/id2509233/
   16_2572-2:
     title: § 21-7 og SAK § 7-1 - Tidsfrist for behandling av søknad om endring
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 16/2572-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-departementets-tolkingsuttalelse---tidsfrist-for-behandling-av-soknad-om-endring---pbl.--21-7-og-sak--7-1/id2509235/
   16_3302-2:
-    title: § 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel
-      på personell
-    theme: saksbehandlingstid
+    title: § 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene
+      i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel på personell
+    theme: saksbehandling
     reference: 16/3302-2
     source: https://www.regjeringen.no/no/dokumenter/21-7-og-sak-7-2-og-7-3-svar-pa-henvendelse-om-forholdet-mellom-fristberegningsreglene-i-forvaltningslovforskriften-og-tidsfristreglene-i-plan--og-bygningslovgivningen/id2609511/
   16_3588-2:
-    title: § 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5
+    title: § 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket
+      etter særlovsregelverket - plan-og bygningsloven § 21-5
     theme: saksbehandling
     reference: 16/3588-2
     source: https://www.regjeringen.no/no/dokumenter/-21-5---departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/
@@ -572,7 +581,8 @@ files:
     reference: 16/3856-2
     source: https://www.regjeringen.no/no/dokumenter/-21-10-m.fl---departementet-besvarere-sporsmal-om-dokumentasjon-for-ferdigattest-i-byggesak/id2544002/
   16_4200-2:
-    title: § 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd
+    title: § 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever
+      dispensasjon fra plan- og bygningsloven § 29-4 andre ledd
     theme: avstand-hovedregel
     reference: 16/4200-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-andre-ledd-departementet-besvarer-sporsmal-om-innsetting-av-vindu-og-endret-bruk-av-del-av-byggverk-krever-dispensasjon-fra-plan--og-bygningsloven--29-4-andre-ledd/id2572826/
@@ -587,12 +597,14 @@ files:
     reference: 16/5325-2
     source: https://www.regjeringen.no/no/dokumenter/-28-1-tilbakemelding-pa-henvendelse-om-krav-til-grunnundersokelser-ved-fradeling-av-tomter-for-boliger-og-fritidsboliger/id2609513/
   16_5378-3:
-    title: § 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4
-    theme: privatrettslige-forhold
+    title: § 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og
+      sikringskravet etter § 27-4
+    theme: saksbehandling
     reference: 16/5378-3
     source: https://www.regjeringen.no/no/dokumenter/tolkningsuttalelse-sporsmal-om-adgangen-til-a-avvise-en-soknad-om-opparbeidelse-etter-pbl.-18-1-eller-18-2-i-medhold-av-pbl.-21-6-og-sikringskravet-i-pbl/id2922943/
   16_5523-2:
-    title: Departementet besvarer henvendelse om sentral godkjenning ifm. avslag på fornyelse av godkjenningsområder for bl.a. utførelse
+    title: Departementet besvarer henvendelse om sentral godkjenning ifm. avslag på fornyelse av godkjenningsområder for bl.a.
+      utførelse
     theme: ansvarsrett
     reference: 16/5523-2
     source: https://www.regjeringen.no/no/dokumenter/departementet-besvarer-henvendelse-om-sentral-godkjenning-ifm.-avslag-pa-fornyelse-av-godkjenningsomrader-for-bl.a.-utforelse/id2590234/
@@ -602,12 +614,14 @@ files:
     reference: 16/603-2
     source: https://www.regjeringen.no/no/dokumenter/-19-2-og-20-2---tilbakemelding-til-gol-kommune-pa-sporsmal-om-bruksendring-av-bygninger-til-asylmottak/id2474300/
   17_1253-25:
-    title: § 29-11 - Kommunal- og moderniseringsdepartementets avgjørelse - Henvendelse om omgjøring av Fylkesmannen i Vestfold sitt vedtak i sak 2016/5809, Baglergaten 4b, Tønsberg kommune
+    title: § 29-11 - Kommunal- og moderniseringsdepartementets avgjørelse - Henvendelse om omgjøring av Fylkesmannen i Vestfold
+      sitt vedtak i sak 2016/5809, Baglergaten 4b, Tønsberg kommune
     theme: avstand-spesialtiltak
     reference: 17/1253-25
     source: https://www.regjeringen.no/no/dokumenter/kommunal--og-moderniseringsdepartementets-avgjorelse---henvendelse-om-omgjoring-av-fylkesmannen-i-vestfold-sitt-vedtak-i-sak-20165809-baglergaten-4b-tonsberg-kommune/id2572827/
   17_1339-2:
-    title: Generelt om forenklinger og regelverket om unntak fra søknadsplikt, og særlig om garasje, tilbygg, veranda, terrasse og balkong.
+    title: Generelt om forenklinger og regelverket om unntak fra søknadsplikt, og særlig om garasje, tilbygg, veranda, terrasse
+      og balkong.
     theme: unntak-soknadsplikt
     reference: 17/1339-2
     source: https://www.regjeringen.no/no/dokumenter/departementet-besvarer-henvendelse-om-regelverk-ifm.-unntak-fra-soknadsplikt/id2590405/
@@ -618,7 +632,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-5-departementets-tolkingsuttalelse---bruk-av-pbl--20-5-forste-ledd-bokstav-6-for-a-unnta-fra-soknadsplikt-for-arbeider-pa-skorstein-pipe/id2548447/
   17_1486-2:
     title: § 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging
-    theme: ferdigattest
+    themes:
+      - ferdigattest
+      - ulovlighetsoppfoelging
     reference: 17/1486-2
     source: https://www.regjeringen.no/no/dokumenter/-21-10-tilbakemelding-pa-sporsmal-om-ferdigattest-pbl.--21-10-i-forbindelse-med-ulovlighetsoppfolging/id2609500/
   17_1530-2:
@@ -627,7 +643,8 @@ files:
     reference: 17/1530-2
     source: https://www.regjeringen.no/no/dokumenter/-31-2---henvendelse-om-plan--og-bygningsloven--31-2-forste-ledd-andre-punktum---nar-er-et-pabygg-i-samsvar-med-planen/id2590124/
   17_1539-2:
-    title: § 29-4 -Departementet besvarer henvendelse i forbindelse med rundskriv H-8/15 til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense
+    title: § 29-4 -Departementet besvarer henvendelse i forbindelse med rundskriv H-8/15 til plan- og bygningsloven § 29-4.
+      Byggverks plassering, høyde og avstand fra nabogrense
     theme: avstand-hovedregel
     reference: 17/1539-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4--departementet-besvarer-henvendelse-i-forbindelse-med-rundskriv-h-815-til-plan--og-bygningsloven--29-4.-byggverks-plassering-hoyde-og-avstand-fra-nabogrense/id2590397/
@@ -643,7 +660,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-27-2---departementet-besvarer-henvendelse-om-pbl.--27-2-om-krav-til-avlop-ifm.-oppforing-av-fritidseiendom/id2590390/
   17_2108-2:
     title: § 29-6 - Om "fagkyndig personell"
-    theme: ansvarsrett
+    theme: saksbehandling
     reference: 17/2108-2
     source: https://www.regjeringen.no/no/dokumenter/departementets-tolking-av-begrepet-fagkyndig-personell-jf.-pbl.--29-6-andre-ledd/id2590362/
   17_3005-2:
@@ -677,7 +694,8 @@ files:
     reference: 17/4867-2
     source: https://www.regjeringen.no/no/dokumenter/-21-9-departementet-besvarer-sporsmal-om-varighet-av-rammetillatelse-for-feltutbygging-jf.-pbl-1985--96/id2609370/
   17_5042-2:
-    title: § 29-4 - Departementets tolkingsuttalelse av "lignende mindre tiltak", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd
+    title: § 29-4 - Departementets tolkingsuttalelse av "lignende mindre tiltak", jf plan- og bygningsloven (pbl) § 29-4 tredje
+      ledd
     theme: frittliggende-smaabygg
     reference: 17/5042-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4---departementets-tolkingsuttalelse-av-lignende-mindre-tiltak-jf-plan--og-bygningsloven-pbl--29-4-tredje-ledd/id2590230/
@@ -703,7 +721,9 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-departementet-besvarer-sporsmal-om-hvilke-behandlingsregler-i-plan--og-bygningslovgivningen-som-gjelder-for-midlertidige-mobile-knuseverk/id2619616/
   18_1639-3:
     title: § 20-2, jf § 20-1 og Byggsaksforskriften § 2-1 - Henvendelse om korttidsutleie av bolig
-    theme: bruksendring
+    themes:
+      - bruksendring
+      - soknadsplikt
     reference: 18/1639-3
     source: https://www.regjeringen.no/no/dokumenter/-20-2-jf--20-1-og-byggsaksforskriften--2-1---henvendelse-om-korttidsutleie-av-bolig/id2609373/
   18_1851-2:
@@ -722,7 +742,8 @@ files:
     reference: 18/2257-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementet-besvarer-henvendelse-om-hva-som-menes-med-bygningsmessig-forbundet/id2609710/
   18_2317-2:
-    title: § 29-4 og SAK 10 § 6-2 Departementets tolking om grad av utnytting - beregnings- og måleregler - Altan i skrå flate og bygninger med to takflater
+    title: § 29-4 og SAK 10 § 6-2 Departementets tolking om grad av utnytting - beregnings- og måleregler - Altan i skrå flate
+      og bygninger med to takflater
     theme: avstand-hovedregel
     reference: 18/2317-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-og-sak-10--6-2-departementets-tolking-om-grad-av-utnytting---beregnings--og-maleregler---altan-i-skra-flate-og-bygninger-med-to-takflater/id2609715/
@@ -732,27 +753,32 @@ files:
     reference: 18/2389-2
     source: https://www.regjeringen.no/no/dokumenter/-27-1-departementets-svar-pa-sporsmal-om-vannforsyning-og-slokkevann-skal-vare-sikret-for-godkjennelse/id2619623/
   18_2402-6:
-    title: §§ 23-3 og 32-10 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 02.05.2019. Fratagelse av ansvarsrett - Majorstuveien - Oslo kommune
+    title: §§ 23-3 og 32-10 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 02.05.2019. Fratagelse
+      av ansvarsrett - Majorstuveien - Oslo kommune
     theme: ansvarsrett
     reference: 18/2402-6
     source: https://www.regjeringen.no/no/dokumenter/-23-3-og-32-10---svar-pa-anmodning-om-omgjoring-av-fylkesmannen-i-oslo-og-viken-sitt-vedtak-av-02.05.2019.-fratagelse-av-ansvarsrett---majorstuveien---oslo-kommune/id2690248/
   18_2456-2a:
-    title: § 21-2, SAK10 § 5-4 og § 6-6 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest  ved dissens om matrikkelopplysninger
+    title: § 21-2, SAK10 § 5-4 og § 6-6 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest 
+      ved dissens om matrikkelopplysninger
     theme: saksbehandling
     reference: 18/2456-2
     source: https://www.regjeringen.no/no/dokumenter/-21-2-sak-10--5-4-og-6-6-departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2609704/
   18_2456-2b:
-    title: § 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger
+    title: § 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest
+      ved dissens om matrikkelopplysninger
     theme: saksbehandling
     reference: 18/2456-2
     source: https://www.regjeringen.no/no/dokumenter/-21-2-og-sak--5-4---departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2627093/
   18_2978-2:
-    title: §§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer, pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)
+    title: §§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer,
+      pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)
     theme: soknadsplikt
     reference: 18/2978-2
     source: https://www.regjeringen.no/no/dokumenter/-20-2-og-20-5-sak-10--4-1-og-tek-17--5-2---departementets-tolking-av-soknadsplikt-i-forbindelse-med-hagestuer-pergola-mv.-og-forholdet-til-grad-av-utnytting---bebygd-areal-bya/id2609730/
   18_3013-2:
-    title: §§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)
+    title: §§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og
+      forholdet til grad av utnytting - bruksareal (BRA)
     theme: soknadsplikt
     reference: 18/3013-2
     source: https://www.regjeringen.no/no/dokumenter/-20-1-og-20-2-og-sak--4-1---departementets-tolking-av-soknadsplikt-for-innglassing-av-balkong-veranda-mv.-og-forholdet-til-grad-av-utnytting---bruksareal-bra/id2626532/
@@ -782,7 +808,8 @@ files:
     reference: 18/3480-3
     source: https://www.regjeringen.no/no/dokumenter/departementet-svarer-pa-sporsmal-om-soknadsplikt-for-fasadeendring-pa-omsokt-og-godkjent-garasje/id2619575/
   18_3496-2:
-    title: § 21-5 og SAK10 § 6-2 - Om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalelse på henvendelser fra tiltakshaver eller ansvarlig søker
+    title: § 21-5 og SAK10 § 6-2 - Om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalelse på henvendelser fra
+      tiltakshaver eller ansvarlig søker
     theme: saksbehandling
     reference: 18/3496-2
     source: https://www.regjeringen.no/no/dokumenter/-21-5-og-sak10--6-2-annet-ledd---departementet-besvarer-henvendelse-om-vegmyndighet-kan-unnlate-a-gi-samtykke-tillatelse-eller-uttalelse-pa-henvendelser-fra-tiltakshaver-eller-ansvarlig-soker/id2626525/
@@ -797,13 +824,15 @@ files:
     reference: 18/3560-2
     source: https://www.regjeringen.no/no/dokumenter/-26-1-departementets-svar-pa-sporsmal-om-krav-til-vurdering-av-restareal-ved-fradeling2/id2964761/
   18_4018-2:
-    title: § 29-4 Departementets svar på spørsmål om betydningen av at et samtykke er trukket i klageomgangen ved behandlingen av en sak
+    title: § 29-4 Departementets svar på spørsmål om betydningen av at et samtykke er trukket i klageomgangen ved behandlingen
+      av en sak
     theme: nabosamtykke-plassering
     reference: 18/4018-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementets-svar-pa-sporsmal-om-betydningen-av-at-et-samtykke-er-trukket-i-klageomgangen-ved-behandlingen-av-en-sak/id2619837/
   18_4121-2:
-    title: § 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne prosjektering
-    theme: plantolkning
+    title: § 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne
+      prosjektering
+    theme: saksbehandling
     reference: 18/4121-2
     source: https://www.regjeringen.no/no/dokumenter/-21-4-og-12-7-departementet-besvarer-sporsmal-om-bestemmelser-i-reguleringsplan-gir-adgang-til-a-godkjenne-prosjektering/id2990003/
   18_4271-7:
@@ -812,8 +841,8 @@ files:
     reference: 18/4271-7
     source: https://www.regjeringen.no/no/dokumenter/-29-4--departementets-vurdering-av-sporsmalet-om-en-garasje-er-frittliggende-i-en-omgjoringsbegjaring/id2625221/
   18_4565-2:
-    title: § 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften
-      § 4-1
+    title: § 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og
+      unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1
     theme: frittliggende-smaabygg
     reference: 18/4565-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementets-svar-pa-sporsmal-om-en-bod-forbundet-med-en-levegg-til-et-bolighus-er-frittliggende-og-unntatt-fra-soknadsplikt-plan-og-bygningsloven-29-4-og-byggesaksforskriften-4-1/id2959627/
@@ -833,7 +862,8 @@ files:
     reference: 18/5344-13
     source: https://www.regjeringen.no/no/dokumenter/-31-3-departementet-besvarer-sporsmal-om-pbl--31-3-gjelder-for-offentlig-veganlegg-vegbane-vegfylling-mv/id2645471/
   18_947-2:
-    title: § 29-4 Departementet besvarer spørsmål om hvilke regler som gjelder for tiltak som utføres på bygning som er godkjent nærmere nabogrense enn 4 meter, jf. pbl. § 29-4 tredje ledd bokstav a
+    title: § 29-4 Departementet besvarer spørsmål om hvilke regler som gjelder for tiltak som utføres på bygning som er godkjent
+      nærmere nabogrense enn 4 meter, jf. pbl. § 29-4 tredje ledd bokstav a
     theme: nabosamtykke-plassering
     reference: 18/947-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementet-besvarer-sporsmal-om-hvilke-regler-som-gjelder-tiltak-som-utfores-pa-bygning-som-er-godkjent-narmere-nabogranse-enn-4-meter-jf.-pbl.-29-4-tredje-ledd-bokstav-a/id2927025/
@@ -843,7 +873,8 @@ files:
     reference: 19/1117-2
     source: https://www.regjeringen.no/no/dokumenter/-21-9---departementet-besvarer-sporsmal-om-beregning-av-trearsfristen-i-plan--og-bygningsloven/id2631218/
   19_1277-2:
-    title: § 21-9 - Om bortfall av tillatelse gjelder for et vedtak om dispensasjon for oppføring av et vindkraftverk med anleggskonsesjon - Frøya vindkraftverk
+    title: § 21-9 - Om bortfall av tillatelse gjelder for et vedtak om dispensasjon for oppføring av et vindkraftverk med
+      anleggskonsesjon - Frøya vindkraftverk
     theme: bortfall-av-tillatelse
     reference: 19/1277-2
     source: https://www.regjeringen.no/no/dokumenter/-21-9-svar-pa-sporsmal-om-bestemmelsen-om-bortfall-av-tillatelse-i-pbl--21-9-gjelder-for-et-vedtak-om-dispensasjon-for-oppforing-av-et-vindkraftverk-med-anleggskonsesjon---froya-vindkraftverk/id2645479/
@@ -888,12 +919,14 @@ files:
     reference: 19/3943-4
     source: https://www.regjeringen.no/no/dokumenter/29-2---departementet-svarer-pa-sporsmal-om-kommunen-kan-benytte-presedens-som-begrunnelse-for-avslag-etter-plan--og-bygningsloven--29-2/id2766308/
   19_4093-4:
-    title: § 32-3 m.fl. - Departementet besvarer spørsmål om adressat for forhåndsvarsel og vedtak etter plan- og bygningsloven kapittel 32
+    title: § 32-3 m.fl. - Departementet besvarer spørsmål om adressat for forhåndsvarsel og vedtak etter plan- og bygningsloven
+      kapittel 32
     theme: ulovlighetsoppfoelging
     reference: 19/4093-4
     source: https://www.regjeringen.no/no/dokumenter/-32-3-m.fl.---departementet-besvarer-sporsmal-om-adressat-for-forhandsvarsel-og-vedtak-etter-plan--og-bygningsloven-kapittel-32/id2693354/
   19_4613-3:
-    title: § 29-4 tredje ledd bokstav b - Spørsmål om arealbegrensningen for mindre tiltak i TEK17 § 6-4 gjelder for frittliggende garasjer og uthus
+    title: § 29-4 tredje ledd bokstav b - Spørsmål om arealbegrensningen for mindre tiltak i TEK17 § 6-4 gjelder for frittliggende
+      garasjer og uthus
     theme: frittliggende-smaabygg
     reference: 19/4613-3
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-b-sporsmal-om-arealbegrensningen-for-mindre-tiltak-i-tek17-6-4-gjelder-for-frittliggende-garasjer-og-uthus/id3000174/
@@ -903,7 +936,8 @@ files:
     reference: 19/5053-3
     source: https://www.regjeringen.no/no/dokumenter/-28-5---departementet-svarer-pa-sporsmal-om-tolking-av-plan--og-bygningslovens-28-5/id2696909/
   19_5102-2:
-    title: § 32-1 - Tilbakemelding på henvendelse om avgjørelse om å føre tilsyn er et enkeltvedtak eller beslutning som ikke kan påklages
+    title: § 32-1 - Tilbakemelding på henvendelse om avgjørelse om å føre tilsyn er et enkeltvedtak eller beslutning som ikke
+      kan påklages
     theme: tilsyn
     reference: 19/5102-2
     source: https://www.regjeringen.no/no/dokumenter/-32-1---tilbakemelding-pa-henvendelse-om-avgjorelse-om-a-fore-tilsyn-er-et-enkeltvedtak-eller-beslutning-som-ikke-kan-paklages/id2690191/
@@ -918,7 +952,8 @@ files:
     reference: 19/5689-3
     source: https://www.regjeringen.no/no/dokumenter/-20-5-og-sak-4-1-departementet-svarer-pa-sporsmal-om-nar-en-bygning-er-frittliggende/id2966202/
   19_6163-2:
-    title: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for et tilbygg oppført inntil frittliggende garasje som tidligere er godkjent plassert nærmere nabogrensen enn fire meter
+    title: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for et tilbygg oppført inntil frittliggende garasje som
+      tidligere er godkjent plassert nærmere nabogrensen enn fire meter
     theme: frittliggende-smaabygg
     reference: 19/6163-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-andre-ledd-sporsmal-om-avstandskravet-gjelder-for-et-tilbygg-oppfort-inntil-frittliggende-garasje-som-tidligere-er-godkjent-plassert-narmere-nabogrensen-enn-fire-meter/id3000176/
@@ -933,17 +968,19 @@ files:
     reference: 20/130-2
     source: https://www.regjeringen.no/no/dokumenter/-33-1-departementet-svarer-pa-sporsmal-om-kommunen-kan-gebyrlegge-veiledning-plan-og-bygningsloven-33-1/id2884940/
   20_157-2:
-    title: § 32-5 og SAK § 1-5 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.10.2017 - Pålegg og tvangsmulkt for plassering av husbåt - Oslo kommune
+    title: § 32-5 og SAK § 1-5 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.10.2017
+      - Pålegg og tvangsmulkt for plassering av husbåt - Oslo kommune
     theme: ulovlighetsoppfoelging
     reference: 20/157-2
     source: https://www.regjeringen.no/no/dokumenter/-32-5-og-sak--1-5---svar-pa-anmodning-om-omgjoring-av-fylkesmannen-i-oslo-og-viken-sitt-vedtak-av-30.10.2017---palegg-og-tvangsmulkt-for-plassering-av-husbat---oslo-kommune/id2690241/
   20_1933-2:
     title: § 21-6 - Om vilkåret "åpenbart" og forvaltningsloven § 34
-    theme: privatrettslige-forhold
+    theme: saksbehandling
     reference: 20/1933-2
     source: https://www.regjeringen.no/no/dokumenter/-21-6--svar-pa-anmodning-om-tolkningsuttalelse-til-plan--og-bygningsloven--21-6-og-forvaltningsloven--34/id2741225/
   20_2310-2:
-    title: § 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som "lignende mindre tiltak" og "frittliggende"
+    title: § 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering
+      kan regnes som "lignende mindre tiltak" og "frittliggende"
     theme: frittliggende-smaabygg
     reference: 20/2310-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-b-sporsmal-om-oppgradering-av-et-deponideponigassanlegg-med-landskapstiltak-forovervannshandtering-kan-regnes-som-lignende-mindre-tiltak/id3000191/
@@ -953,7 +990,8 @@ files:
     reference: 20/2620-2
     source: https://www.regjeringen.no/no/dokumenter/-27-1-departementet-svarer-pa-sporsmal-om-drikke-og-slokkevann-plan-og-bygningsloven-27-1/id2978125/
   20_281-2:
-    title: § 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er "lignende mindre tiltak"
+    title: § 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg
+      og om dette er "lignende mindre tiltak"
     theme: avstand-spesialtiltak
     reference: 20/281-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4andre-og-tredje-legg-og-sak-10-4-1-sporsmal-om-avstandskravet-gjelder-for-spredegrofter-for-mindre-avlopsanlegg-og-om-dette-er-lignende-mindre-tiltak/id3000189/
@@ -969,7 +1007,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/29-4-andre-og-tredje-ledd-sporsmal-om-kommunen-kan-fravike-avstandskrav-i-plan-hvis-det-foreligger-nabosamtykke/id3000195/
   20_3746-4:
     title: § 21-7 - Departementet svarer på undersøkelse fra Sivilombudsmannen om tolkingen av plan- og bygningsloven § 21-7
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 20/3746-4
     source: https://www.regjeringen.no/no/dokumenter/-21-7-departementet-svarer-pa-undersokelse-fra-sivilombudsmannen-om-tolkingen-av-plan-og-bygningsloven-21-7/id2922577/
   20_3814-4:
@@ -1003,12 +1041,14 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-21-3-om-nabovarsel-i-sameier/id3051043/
   20_568-2:
-    title: § 32-5 - Departementet svarer på spørsmål om fakturering av løpende mulkt ved oversittet pålegg om retting med tvangsmulkt etter plan- og bygningsloven § 32-5
+    title: § 32-5 - Departementet svarer på spørsmål om fakturering av løpende mulkt ved oversittet pålegg om retting med
+      tvangsmulkt etter plan- og bygningsloven § 32-5
     theme: ulovlighetsoppfoelging
     reference: 20/568-2
     source: https://www.regjeringen.no/no/dokumenter/-32-5---departementet-svarer-pa-sporsmal-om-fakturering-av-lopende-mulkt-ved-oversittet-palegg-om-retting-med-tvangsmulkt-etter-plan--og-bygningsloven--32-5/id2690491/
   20_6033-2:
-    title: § 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand
+    title: § 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over
+      50m2 og om krav til avstand
     theme: soknadsplikt
     reference: 20/6033-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-andre-og-tredje-ledd-sporsmal-om-kommunen-kan-fravike-avstandskravene-i-plan-hvis-det-foreligger-nabosamtykke/id3000828/
@@ -1023,7 +1063,8 @@ files:
     reference: 20/6671-4
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementets-vurdering-av-om-adkomstveg-er-et-lignende-mindre-tiltak-i-en-omgjoringssak/id3000829/
   20_6894-2:
-    title: §§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven §§ 32-3 og 32-4
+    title: §§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven
+      §§ 32-3 og 32-4
     theme: ulovlighetsoppfoelging
     reference: 20/6894-2
     source: https://www.regjeringen.no/no/dokumenter/-32-3-og-32-4-departementet-svarer-pa-sporsmal-om-rett-adressat-for-palegg-om-opphor-av-bruk-plan-og-bygningsloven-32-3-og-32-4/id2829482/
@@ -1068,8 +1109,8 @@ files:
     reference: 21/3344-4
     source: https://www.regjeringen.no/no/dokumenter/-29-tredje-ledd-sporsmal-om-kommunen-kan-godkjenne-narmere-plassering-uten-forst-a-vurdere-alternativ-plassering-pa-eiendommen/id3000826/
   21_3636-3:
-    title: § 29-4 Departementet svarer på spørsmål om kommunen har kompetanse til å godkjenne plassering av levegg som ikke er frittliggende - plan- og bygningsloven § 29-4 tredje ledd bokstav b og SAK
-      10 § 4-1
+    title: § 29-4 Departementet svarer på spørsmål om kommunen har kompetanse til å godkjenne plassering av levegg som ikke
+      er frittliggende - plan- og bygningsloven § 29-4 tredje ledd bokstav b og SAK 10 § 4-1
     theme: frittliggende-smaabygg
     reference: 21/3636-3
     source: https://www.regjeringen.no/no/dokumenter/-29-4-departementet-svarer-pa-sporsmal-om-kommunen-har-kompetanse-til-a-godkjenne-plassering-av-levegg-som-ikke-er-frittliggende-plan-og-bygningsloven-29-4-tredje-ledd-bokstav-b-og-sak-10-4-1/id2884681/
@@ -1079,7 +1120,8 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/svar-pa-sporsmal-om-oppfyllelse-av-vilkarrekkefolgekrav-gjennom-avtaler-om-okonomiske-bidrag/id2892745/
   21_4245-2:
-    title: § 20-5 Departementet svarer på spørsmål om oppføring av forstøttingsmur og terrendendring er søknadspliktig når tiltaka blir oppførde samtidig med pågåande byggjesak
+    title: § 20-5 Departementet svarer på spørsmål om oppføring av forstøttingsmur og terrendendring er søknadspliktig når
+      tiltaka blir oppførde samtidig med pågåande byggjesak
     theme: unntak-soknadsplikt
     reference: 21/4245-2
     source: https://www.regjeringen.no/no/dokumenter/-20-5-departementet-svarer-pa-sporsmal-om-oppforing-av-forstottingsmur-og-terrendendring-er-soknadspliktig-nar-tiltaka-blir-oppforde-samtidig-med-pagaande-byggjesak/id2884111/
@@ -1094,12 +1136,14 @@ files:
     reference: 21/4613-2
     source: https://www.regjeringen.no/no/dokumenter/tilbakemelding-pa-sporsmal-om-soknadsplikt-for-biehold-i-boligomrader/id2923076/
   21_4861-2:
-    title: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for påbygg over eksisterende byggverk som tidligere er godkjent oppført nærmere nabogrensen
+    title: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for påbygg over eksisterende byggverk som tidligere er godkjent
+      oppført nærmere nabogrensen
     theme: avstand-spesialtiltak
     reference: 21/4861-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-andre-ledd-sporsmal-om-avstandskravet-for-pabygg-over-eksisterende-byggverk-som-tidligere-er-godkjent-oppfort-narmere-nabogrensen/id3000827/
   21_5393-2:
-    title: § 32-8 første ledd bokstav f, jf. byggesaksforskriften (SAK10) § 16-1 første ledd bokstav h - Svar på henvendelse om overtredelsesgebyr
+    title: § 32-8 første ledd bokstav f, jf. byggesaksforskriften (SAK10) § 16-1 første ledd bokstav h - Svar på henvendelse
+      om overtredelsesgebyr
     theme: ulovlighetsoppfoelging
     reference: 21/5393-2
     source: https://www.regjeringen.no/no/dokumenter/-32-8-forste-ledd-bokstav-f-jf.-byggesaksforskriften-sak10-16-1-forste-ledd-bokstav-h-svar-pa-henvendelse-om-overtredelsesgebyr/id2890584/
@@ -1125,7 +1169,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-21-10-sporsmal-om-midlertidig-brukstillatelse-og-ferdigattest-nar-det-foreligger-avvik-fra-regelverket/id2832500/
   22_1002-2:
     title: § 21-7 og SAK10 § 7-6 - Departementet svarer på spørsmål om gebyrbortfall for fradelingssøknader
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 22/1002-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-6-departementet-svarer-pa-sporsmal-om-gebyrbortfall-for-fradelingssoknader/id2913763/
   22_1011-3:
@@ -1150,22 +1194,23 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-b-departementet-svarer-pa-sporsmal-om-plassering-av-stottemur-i-nabogrense/id2922692/
   22_1354-2a:
     title: § 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 22/1354-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-beregning-av-saksbehandlingstid/id2922555/
   22_1354-2b:
     title: § 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 22/1354-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-beregning-av-saksbehandlingstid2/id2922689/
   22_1407-2:
-    title: § 18-1 og § 27-4 - Oppfølgingsspørsmål til sak 16/5378 - forholdet mellom § 18-1 og § 27-4 - opparbeidelsesplikt for veg og kravet til atkomst for den enkelte eiendom
+    title: § 18-1 og § 27-4 - Oppfølgingsspørsmål til sak 16/5378 - forholdet mellom § 18-1 og § 27-4 - opparbeidelsesplikt
+      for veg og kravet til atkomst for den enkelte eiendom
     theme: infrastruktur-tilknytning
     reference: 22/1407-2
     source: https://www.regjeringen.no/no/dokumenter/-18-1-og-27-4-departementet-svarer-pa-oppfolgingssporsmal-til-sak-165378-forholdet-mellom-pbl-18-1-og-pbl-27-4/id2917918/
   22_1459-4:
     title: § 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om "liggetid" og beregning av saksbehandlingstid
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 22/1459-4
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-sak10-7-1-og-7-2-departementet-svarer-pa-sporsmal-om-liggetid-og-beregning-av-saksbehandlingstid/id2913483/
   22_1719-2:
@@ -1214,7 +1259,8 @@ files:
     reference: 22/3218-4
     source: https://www.regjeringen.no/no/dokumenter/-25-2-departementet-svarer-pa-sporsmal-om-innhenting-av-sakkyndig-bistand-pa-tiltakshavers-regning-er-et-enkeltvedtak-eller-en-beslutning/id2922629/
   22_3277-3:
-    title: § 29-4 tredje ledd - Departementet svarer på spørsmål om rekkevidden av bestemmelsen og forholdet til avstandskrav i plan
+    title: § 29-4 tredje ledd - Departementet svarer på spørsmål om rekkevidden av bestemmelsen og forholdet til avstandskrav
+      i plan
     theme: nabosamtykke-plassering
     reference: 22/3277-3
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-departementet-svarer-pa-sporsmal-om-rekkevidden-av-bestemmelsen-og-forholdet-til-avstandskrav-i-plan/id2922630/
@@ -1229,7 +1275,8 @@ files:
     reference: 22/3756-2
     source: https://www.regjeringen.no/no/dokumenter/-21-10-departementet-svarer-pa-sporsmal-om-status-pa-bolig-som-kan-tas-i-bruk-fordi-kommunen-ikke-har-overholdt-fristen-for-ferdigattest/id2927011/
   22_3796-3:
-    title: § 20-1 og § 20-2 - Om det er søknadsplikt for moring og bøye med forankringspunkt til land og om kommunen kan regulere antall private moringer innenfor et avgrenset område
+    title: § 20-1 og § 20-2 - Om det er søknadsplikt for moring og bøye med forankringspunkt til land og om kommunen kan regulere
+      antall private moringer innenfor et avgrenset område
     theme: soknadsplikt
     reference: 22/3796-3
     source: https://www.regjeringen.no/no/dokumenter/-20-1-og-20-2-departementet-svarer-pa-om-det-er-soknadsplikt-for-moring-og-boye-med-forankringspunkt-til-land-og-om-kommunen-kan-regulere-antall-private-moringer-innenfor-et-avgrenset-omrade/id2960379/
@@ -1244,8 +1291,8 @@ files:
     reference: 22/4185-2
     source: https://www.regjeringen.no/no/dokumenter/-29-1-29-2-og-29-4-departementet-svarer-pa-sporsmal-om-plan-og-bygningsloven-29-1-29-2-og-29-4-ved-oppforing-av-tilbygg/id2960371/
   22_4566-6:
-    title: § 33-1 - Departementets svar på anmodning om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak i klagesak om byggesaksgebyr - gnr. 240 bnr. 326 - Kantorbekken terrasse - Nordre Follo
-      kommune
+    title: § 33-1 - Departementets svar på anmodning om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak i klagesak
+      om byggesaksgebyr - gnr. 240 bnr. 326 - Kantorbekken terrasse - Nordre Follo kommune
     theme: gebyr
     reference: 22/4566-6
     source: https://www.regjeringen.no/no/dokumenter/-33-1-departementets-svar-pa-anmodning-om-omgjoring-av-statsforvalteren-i-oslo-og-viken-sitt-vedtak-i-klagesak-om-byggesaksgebyr-gnr.-240-bnr.-326-nordre-follo/id2967311/
@@ -1256,16 +1303,18 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-pbl-og-sak-2-1-departementet-svarer-pa-henvendelse-om-bruksendring-i-boenhet/id2946940/
   22_4963-4:
     title: § 21-7 - Om og eventuelt hvordan behov for vedtak etter markaloven påvirker saksbehandlingsfristen
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 22/4963-4
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-og-eventuelt-hvordan-behov-for-vedtak-etter-markaloven-pavirker-saksbehandlingsfristen-etter-plan-og-bygningsloven-21-7/id2959990/
   22_5049-8:
-    title: § 21-9 - Departementet besvarer spørsmål om suspensjon av frist for bortfall av tillatelse etter plan- og bygningsloven § 21-9 første ledd
+    title: § 21-9 - Departementet besvarer spørsmål om suspensjon av frist for bortfall av tillatelse etter plan- og bygningsloven
+      § 21-9 første ledd
     theme: bortfall-av-tillatelse
     reference: 22/5049-8
     source: https://www.regjeringen.no/no/dokumenter/-21-9-departementet-besvarer-sporsmal-om-suspensjon-av-frist-for-bortfall-av-tillatelse-etter-plan-og-bygningsloven-21-9-forste-ledd/id2971047/
   22_5196-6:
-    title: § 21-7 - Svar på spørsmål om løyve til å oppføre ein bustad etter plan- og bygningsloven når tilkomstvegen har mellombels bruksløyve
+    title: § 21-7 - Svar på spørsmål om løyve til å oppføre ein bustad etter plan- og bygningsloven når tilkomstvegen har
+      mellombels bruksløyve
     theme: infrastruktur-tilknytning
     reference: 22/5196-6
     source: https://www.regjeringen.no/no/dokumenter/svar-pa-sporsmal-om-loyve-til-a-oppfore-ein-bustad-etter-plan-og-bygningsloven-nar-tilkomstvegen-har-mellombels-bruksloyve-vi-viser-til-din-e-post-datert-26.-juni-2022/id2959955/
@@ -1275,8 +1324,9 @@ files:
     reference: 22/5204-4
     source: https://www.regjeringen.no/no/dokumenter/-26-1-departementets-uttalelse-vilkar-for-fradeling-av-anleggseiendom-etter-plan-og-bygningsloven/id2964755/
   22_5570-2:
-    title: § 21-6 første ledd tredje punktum - Om anvendelsesområdet og kravet til vann, avløp og atkomst i § 27-1, § 27-2 og § 27-4
-    theme: privatrettslige-forhold
+    title: § 21-6 første ledd tredje punktum - Om anvendelsesområdet og kravet til vann, avløp og atkomst i § 27-1, § 27-2
+      og § 27-4
+    theme: saksbehandling
     reference: 22/5570-2
     source: https://www.regjeringen.no/no/dokumenter/-21-6-departementet-svarer-pa-om-pbl.-21-6-forste-ledd-tredje-punktum-kommer-til-anvendelse-pa-kravet-til-vann-avlop-og-atkomst-i-pbl.-27-1-27-2-og-27-4/id2959857/
   22_5620-3a:
@@ -1295,23 +1345,27 @@ files:
     reference: 22/5989-2
     source: https://www.regjeringen.no/no/dokumenter/-20-2-departementet-besvarer-henvendelse-om-soknadsplikt-for-kontorvogn/id2959746/
   22_5998-3:
-    title: § 27-2 - Departementet svarer på spørsmål om tilknytningsplikten i pbl. § 27-2 andre ledd må ses i sammenheng med første ledd i samme bestemmelse
+    title: § 27-2 - Departementet svarer på spørsmål om tilknytningsplikten i pbl. § 27-2 andre ledd må ses i sammenheng med
+      første ledd i samme bestemmelse
     theme: infrastruktur-tilknytning
     reference: 22/5998-3
     source: https://www.regjeringen.no/no/dokumenter/-27-2-departementet-svarer-pa-sporsmal-om-tilknytningsplikten-i-pbl.-27-2-andre-ledd-ma-ses-i-sammenheng-med-forste-ledd-i-samme-bestemmelse/id2990011/
   22_6331-4:
-    title: § 29-4 og SAK § 4-1 - Departementet svarer på spørsmål om måling av avstand mellom frittliggende bygninger på en eiendom
+    title: § 29-4 og SAK § 4-1 - Departementet svarer på spørsmål om måling av avstand mellom frittliggende bygninger på en
+      eiendom
     theme: avstand-spesialtiltak
     reference: 22/6331-4
     source: https://www.regjeringen.no/no/dokumenter/ny-sid-29-4-og-sak-4-1-departementet-svarer-pa-sporsmal-om-maling-av-avstand-mellom-frittliggende-bygninger-pa-en-eiendome/id2966200/
   22_6368-4:
-    title: § 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4
+    title: § 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en
+      bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4
     theme: frittliggende-smaabygg
     reference: 22/6368-4
     source: https://www.regjeringen.no/no/dokumenter/-29-4-svar-pa-sporsmal-om-en-garasje-vil-vare-frittliggende-der-det-er-en-konstruksjon-mellom-garasjen-og-en-bolig-byggesaksforskriften-4-1-og-plan-og-bygningsloven-29-4/id2959621/
   22_6460-3:
-    title: §§ 21-4, 11-6 og 12-4 - Behandling av søknad om tiltak i perioden mellom kommunens og departementets vedtak ved innsigelse
-    theme: plantolkning
+    title: §§ 21-4, 11-6 og 12-4 - Behandling av søknad om tiltak i perioden mellom kommunens og departementets vedtak ved
+      innsigelse
+    theme: saksbehandling
     reference: 22/6460-3
     source: https://www.regjeringen.no/no/dokumenter/-13-1-og-13-4-behandling-av-soknad-om-tiltak-i-perioden-mellom-kommunens-og-departementets-vedtak-ved-innsigelse/id2978230/
   22_6544-2:
@@ -1346,7 +1400,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-21-4-departementet-besvarer-sporsmal-om-behandling-av-soknad-etter-at-foretak-har-gatt-konkurs/id2913304/
   22_729-4b:
     title: § 21-6 -Om behandling av søknad etter at foretak har gått konkurs
-    theme: privatrettslige-forhold
+    theme: saksbehandling
     reference: 22/729-4
     source: https://www.regjeringen.no/no/dokumenter/-21-6-departementet-besvarer-sporsmal-om-behandling-av-soknad-etter-at-foretak-har-gatt-konkurs/id2915880/
   22_732-2:
@@ -1360,7 +1414,8 @@ files:
     reference: 22/734-2
     source: https://www.regjeringen.no/no/dokumenter/pbl.-26-1-og-29-4-andre-og-tredje-ledd-bokstav-a-departementet-svarer-pa-sporsmal-om-fradeling/id2917925/
   22_735-2:
-    title: § 27-4 – Departementet svarer på om utbyggingsavtalar kan nyttast for å dokumentere kravet til tilkomst for den einskilde eigedomen
+    title: § 27-4 – Departementet svarer på om utbyggingsavtalar kan nyttast for å dokumentere kravet til tilkomst for den
+      einskilde eigedomen
     theme: infrastruktur-tilknytning
     reference: 22/735-2
     source: https://www.regjeringen.no/no/dokumenter/-27-4-departementet-svarer-pa-om-utbyggingsavtalar-kan-nyttast-for-a-dokumentere-kravet-til-tilkomst-for-den-einskilde-eigedomen/id2922938/
@@ -1385,13 +1440,14 @@ files:
     reference: 22/7841-2
     source: https://www.regjeringen.no/no/dokumenter/departementet-svarer-pa-henvendelse-om-ikrafttreden-av-nye-bestemmelser-i-plan-og-bygningsloven-kapittel-31/id2960384/
   22_916-4:
-    title: § 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om tiltak unntatt fra søknadsplikt og forholdet til plan- og bygningsloven § 29-4 tredje ledd bokstav b
+    title: § 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om tiltak unntatt fra søknadsplikt og forholdet
+      til plan- og bygningsloven § 29-4 tredje ledd bokstav b
     theme: frittliggende-smaabygg
     reference: 22/916-4
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-b-departementet-svarer-pa-sporsmal-om-tiltak-unntatt-fra-soknadsplikt-og-forholdet-til-plan-og-bygningsloven-29-4-tredje-ledd-bokstav-b/id2922688/
   '23_1069':
     title: § 13-1 - Frist for vedtak av midlertidig forbud mot tiltak etter andre ledd
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-13-1-tolkningsuttalelse-frist-for-vedtak-av-midlertidig-forbud-mot-tiltak-etter-pbl.-13-1-andre-ledd/id3014663/
   '23_1487':
@@ -1400,7 +1456,8 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-18-1-om-midlertidig-utsettelse-fra-opparbeidelsesplikten-ved-fradeling-etter-20-1-bokstav-m/id3051044/
   '23_1820':
-    title: § 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent
+    title: § 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket
+      som har utført arbeidet er konkurs eller ukjent
     theme: ansvarsrett
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-23-1-om-kommunens-adgang-til-a-unnta-fra-krav-om-ansvarsrett-ved-soknad-om-etterfolgende-tillatelse-nar-foretaket-som-har-utfort-arbeidet-er-konkurs-eller-ukjent/id3050332/
@@ -1410,23 +1467,25 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-28-7-og-30-6-parkeringskrav-og-beregning-av-utnytting-for-fritidsbebyggelse/id2994529/
   23_1999-2:
-    title: § 29-4 tredje ledd bokstav b - Svar på spørsmål om tidsfrist for søknad der det bes om at kommunen godkjenner plassering nærmere nabogrense med hjemmel i plan- og bygningsloven § 29-4 tredje
-      ledd bokstav b
+    title: § 29-4 tredje ledd bokstav b - Svar på spørsmål om tidsfrist for søknad der det bes om at kommunen godkjenner plassering
+      nærmere nabogrense med hjemmel i plan- og bygningsloven § 29-4 tredje ledd bokstav b
     theme: nabosamtykke-plassering
     reference: 23/1999-2
     source: https://www.regjeringen.no/no/dokumenter/-29-4-tredje-ledd-bokstav-b-svar-pa-sporsmal-om-tidsfrist-for-soknad-der-det-bes-om-at-kommunen-godkjenner-plassering-narmere-nabogrense-med-hjemmel-i-plan-og-bygningsloven-29-4-tredje-ledd-bokstav-b/id2978093/
   23_2123-2:
     title: § 21-7 - Om fristberegning der plangrunnlaget endres mellom søknads- og vedtakstidspunkt
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 23/2123-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-der-plangrunnlaget-endres-mellom-soknads-og-vedtakstidspunkt-plan-og-bygningsloven-21-7/id2990002/
   23_2199-2:
-    title: § 27-1 - Departementet svarer på spørsmål om hvordan kravet til vannforsyning er sikret ved delingstillatelse der det skal grunnbores etter vann
+    title: § 27-1 - Departementet svarer på spørsmål om hvordan kravet til vannforsyning er sikret ved delingstillatelse der
+      det skal grunnbores etter vann
     theme: infrastruktur-tilknytning
     reference: 23/2199-2
     source: https://www.regjeringen.no/no/dokumenter/pbl.-27-1-departementet-svarer-pa-sporsmal-om-hvordan-kravet-til-vannforsyning-er-sikret-ved-delingstillatelse-der-det-skal-grunnbores-etter-vann/id2978123/
   23_2210-2:
-    title: § 21-7 og 29-4 tredje ledd - Svar på spørsmål om tidsfrist for søknad der nabo har samtykket til plasseringen etter plan- og bygningsloven § 29-4 tredje ledd bokstav a
+    title: § 21-7 og 29-4 tredje ledd - Svar på spørsmål om tidsfrist for søknad der nabo har samtykket til plasseringen etter
+      plan- og bygningsloven § 29-4 tredje ledd bokstav a
     theme: nabosamtykke-plassering
     reference: 23/2210-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-og-29-4-3.-ledd-svar-pa-sporsmal-om-tidsfrist-for-soknad-der-nabo-har-samtykket-til-plasseringen-etter-plan-og-bygningsloven-29-4-tredje-ledd-bokstav-a/id2978089/
@@ -1441,8 +1500,8 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-31-2-om-relevansvurderingen-av-krav-til-automatiks-slokkeanlegg-ved-etablering-av-nye-boenheter-pa-loft/id3077775/
   23_2595-4:
-    title: §§ 18-3 og 18-1 - Svar på spørsmål om adgangen til å fremme private refusjonskrav for opparbeidelse når reguleringsplanen er endret mellom rammetillatelse og søknad om ferdigattest - pbl §§ 18-3
-      og 18-1
+    title: §§ 18-3 og 18-1 - Svar på spørsmål om adgangen til å fremme private refusjonskrav for opparbeidelse når reguleringsplanen
+      er endret mellom rammetillatelse og søknad om ferdigattest - pbl §§ 18-3 og 18-1
     theme: infrastruktur-tilknytning
     reference: 23/2595-4
     source: https://www.regjeringen.no/no/dokumenter/-18-3-og-18-1-svar-pa-sporsmal-om-adgangen-til-a-fremme-private-refusjonskrav-for-opparbeidelse-nar-reguleringsplanen-er-endret-mellom-rammetillatelse-og-soknad-om-ferdigattest-plan-og-bygningsloven-18/id3017104/
@@ -1453,17 +1512,17 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-20-1-bokstav-g-deres-ref-var-ref-232680-2-dato-6.-juli-2023-departementet-svarer-pa-sporsmal-om-sammenfoyning-av-bruksenheter/id2989941/
   23_2723-2:
     title: § 21-7 - Svar på spørsmål om saksbehandlingsfrist for søknad om å være selvbygger - byggesaksforskriften § 6-8
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 23/2723-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-saksbehandlingsfrist-for-solknad-om-a-vare-selvbygger-byggesaksforskriften-6-8/id2989937/
   23_2860-2a:
     title: § 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 23/2860-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-nar-det-sendes-inn-reviderte-tegninger/id2989936/
   23_2860-2b:
     title: § 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 23/2860-2
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-fristberegning-nar-det-sendes-inn-reviderte-tegninger-plan-og-bygningsloven-21-7/id2992610/
   23_3414-2:
@@ -1482,7 +1541,8 @@ files:
     reference: 23/3661-3
     source: https://www.regjeringen.no/no/dokumenter/-23-8-og-sak10-6-8-departementet-svarer-pa-sporsmal-om-selvbyggerinstituttet/id3004550/
   23_412-3:
-    title: § 29-11 - Om plan- og bygningsloven har avslagshjemmel for søknad om om tiltak der tiltaket vil hindre byggtekniske krav på naboeiendom
+    title: § 29-11 - Om plan- og bygningsloven har avslagshjemmel for søknad om om tiltak der tiltaket vil hindre byggtekniske
+      krav på naboeiendom
     theme: avstand-spesialtiltak
     reference: 23/412-3
     source: https://www.regjeringen.no/no/dokumenter/-29-11-departementet-svarer-pa-sporsmal-om-plan-og-bygningsloven-har-avslagshjemmel-for-soknad-om-tiltak-der-tiltaket-vil-hindre-byggtekniske-krav-pa-naboeiendom/id2993088/
@@ -1503,7 +1563,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-27-2-departementet-svarer-pa-sporsmal-om-soknad-om-ferdigattest-kan-avslas-fordi-tiltaket-mangler-utslippstillatelse-etter-etter-forurensningsloven/id3010204/
   '23_4541':
     title: § 21-7 - Svar på spørsmål om hva som skal betegnes som "merknader" i plan- og bygningsloven § 21-7
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-21-7-svar-pa-sporsmal-om-hva-som-skal-betegnes-som-merknader-i-plan-og-bygningsloven-21-7/id3021387/
   23_4583-2:
@@ -1537,7 +1597,8 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/om-rettslig-klageinteresse-for-miljoorganisasjoner-i-forbindelse-med-ulovlighetsoppfolgning/id3050270/
   '23_5451':
-    title: §§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1
+    title: §§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om
+      bankgaranti etter § 18-1
     theme: ansvarsrett
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-23-3-og-18-1-om-23-3-er-en-selvstendig-hjemmel-for-palegg-om-retting-og-om-adgangen-til-a-stille-krav-om-bankgaranti-etter-18-1/id3050327/
@@ -1632,13 +1693,14 @@ files:
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-20-9-om-varigheten-av-midlertidige-unntak/id3050266/
   '24_797':
-    title: Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse til opprettelse av grunneiendom
+    title: Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse
+      til opprettelse av grunneiendom
     theme: dispensasjon
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/om-det-er-nodvendig-med-dispensasjon-fra-plangrunnlaget-ved-soknad-om-byggetiltak-der-det-tidligere-er-gitt-tillatelse-til-opprettelse-av-grunneiendom/id3050276/
   '24_969':
     title: § 21-6 - Om endring av reguleringsplan og oppheving av vedak i strid med privatrettslige rettigheter
-    theme: privatrettslige-forhold
+    theme: saksbehandling
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-21-6-om-endring-av-reguleringsplan-og-oppheving-av-vedak-i-strid-med-privatrettslige-rettigheter/id3050265/
   25_359-4:
@@ -1658,7 +1720,7 @@ files:
     source: https://www.regjeringen.no/no/dokumenter/-21-10-om-ferdigstillelse-etter-konkurs/id3118004/
   25_920-2:
     title: Om hvilket plangrunnlag som gjelder ved endringssøknad
-    theme: saksbehandlingstid
+    theme: saksbehandling
     reference: 25/920-2
     source: https://www.regjeringen.no/no/dokumenter/om-hvilket-plangrunnlag-som-gjelder-ved-endringssoknad/id3118003/
   '98_6718':
