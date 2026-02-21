@@ -1,0 +1,706 @@
+# Rettspraksis — Høyesterett og lagmannsrett
+# Kartlegging for Byggsok-hypergrafen
+# Generert: 2026-02-21
+# Kilde: domstol.no, lovdata.no, juridika.no, advokatfirmaers analyser
+
+---
+
+# ============================================================
+# HØYESTERETTSAVGJØRELSER
+# ============================================================
+
+hoeyesterett:
+
+  # --- 1. STRANDSONE (§ 1-8) ---
+
+  - id: "dom:hr-2024-2211-a"
+    title: "Bryggesaken — ulovlighetsoppfølging av brygge i strandsonen"
+    date: "2024-12-06"
+    court: "Høyesterett"
+    reference: "HR-2024-2211-A"
+    url: "https://www.domstol.no/no/hoyesterett/saksliste/henviste/24-084038SIV-HRET/"
+    sections:
+      - "pbl§1-8"
+      - "pbl§32-3"
+    themes:
+      - strandsone
+      - ulovlighetsoppfoelging
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Bygningsloven av 1965 § 84 ga ikke meldeplikt for en enkel trekonstruksjon
+      (brygge på 76 kvm) fundamentert på betongpåler. Legalitetsprinsippet i
+      Grunnloven § 113 krever klar lovhjemmel for inngrep i borgernes rettsstilling.
+      Rivningspålegget og tvangsmulkten var ugyldig.
+
+  - id: "dom:hr-2020-1353-a"
+    title: "Grimstad strandsone — straff for ulovlig bygging"
+    date: "2020-06-26"
+    court: "Høyesterett"
+    reference: "HR-2020-1353-A"
+    url: "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2020/juni-2020/hr-2020-1353-a.pdf"
+    sections:
+      - "pbl§1-8"
+      - "pbl§32-9"
+    themes:
+      - strandsone
+      - ulovlighetsoppfoelging
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Første HR-sak om straffeutmåling etter forhøyet strafferamme i § 32-9
+      (2 år). Ulovlig utsprengning, terrenginngrep og tennisbane i strandsonen.
+      45 dagers ubetinget fengsel. Skjerping av praksis — allmennpreventive
+      hensyn veier tungt ved privatisering av strandsone.
+
+  # --- 2. DISPENSASJON (§ 19-2) ---
+
+  - id: "dom:rt-2007-257"
+    title: "Trallfa-dommen — dispensasjon fra LNF"
+    date: "2007-02-15"
+    court: "Høyesterett"
+    reference: "Rt-2007-257"
+    url: "https://lovdata.no/avgjorelse/hr-2007-316-a"
+    sections:
+      - "pbl§19-2"
+    themes:
+      - dispensasjon
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Dispensasjon beror på en avveining etter fritt skjønn. Glidende overgang
+      mellom vurderingen av om «særlige grunner» foreligger og om dispensasjon
+      bør gis. Dersom en overvekt av hensyn taler for dispensasjon, har
+      bygningsmyndighetene plikt til å avgjøre saken i samsvar med avveiningen.
+
+  # --- 3. SØKNADSPLIKT / BRUKSENDRING (§ 20-1) ---
+
+  - id: "dom:rt-2010-291"
+    title: "Vangen Eiendom — bruksendring og søknadsplikt"
+    date: "2010-03-05"
+    court: "Høyesterett"
+    reference: "Rt-2010-291"
+    url: "https://lovdata.no/avgjorelse/hr-2010-412-a"
+    sections:
+      - "pbl§20-1"
+    themes:
+      - bruksendring
+      - soknadsplikt
+    result: "frifinnelse"
+    dissent: false
+    ratio: >
+      Terskelen for å kunne kreve søknad om bruksendring er svært lav. Det
+      er tilstrekkelig at den nye bruken skaper behov for bygningsmyndighetene
+      å vurdere forhold som plan- og bygningsloven skal ivareta.
+
+  - id: "dom:rt-1983-1067"
+    title: "Bruksendring — definisjon og grenser"
+    date: "1983-10-14"
+    court: "Høyesterett"
+    reference: "Rt-1983-1067"
+    url: "https://lovdata.no/avgjorelse/hr-1983-1067"
+    sections:
+      - "pbl§20-1"
+    themes:
+      - bruksendring
+      - soknadsplikt
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Det skal ikke trekkes vide grenser for adgangen til uten tillatelse fra
+      bygningsmyndighetene å foreta bruksendringer. Avgjørende er om det foretas
+      en forandring av virksomhetens karakter som er av betydning ut fra de
+      formål bygningsloven skal tjene.
+
+  # --- 4. BORTFALL AV TILLATELSE (§ 21-9) ---
+
+  - id: "dom:hr-2025-1840-a"
+    title: "Sande-saken — bortfall av byggetillatelse ved svak fremdrift"
+    date: "2025-09-23"
+    court: "Høyesterett"
+    reference: "HR-2025-1840-A"
+    url: "https://www.domstol.no/no/hoyesterett/avgjorelser/avgjorelser-2025/hoyesterett---sivil/HR-2025-1840-A/"
+    sections:
+      - "pbl§21-9"
+    themes:
+      - bortfall-av-tillatelse
+    result: "stadfestet"
+    dissent: true
+    ratio: >
+      Plan- og bygningsloven krever ikke at byggetiltaket gjennomføres «innen
+      rimelig tid». Bortfall etter § 21-9 vurderes ut fra sammenhengende
+      toårsperioder — ikke kumulering av perioder med stillstand. Arbeidet
+      som utføres må gi et reelt bidrag til fremdrift, men terskelen er lav.
+      Dissens 3-2. Oppfordring til lovgiver om å revidere bestemmelsen.
+
+  # --- 5. ULOVLIGHETSOPPFØLGING (kap. 32) ---
+
+  - id: "dom:rt-2002-209"
+    title: "Sæther-dommen — forholdsmessighet ved ulovlighetsoppfølging"
+    date: "2002-02-19"
+    court: "Høyesterett"
+    reference: "Rt-2002-209"
+    url: "https://lovdata.no/avgjorelse/hr-2002-209"
+    sections:
+      - "pbl§32-3"
+      - "pbl§32-10"
+    themes:
+      - ulovlighetsoppfoelging
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Sanksjoner ved ulovlighetsoppfølging er underlagt et forholdsmessighets-
+      krav som er strengere enn den alminnelige myndighetsmisbrukslæren.
+      Terskelen for hvor urimelige vedtak kan være er lavere ved
+      ulovlighetsoppfølging enn på andre forvaltningsrettslige områder.
+
+  - id: "dom:hr-2022-234-a"
+    title: "Vei i LNF — ulovlighetsoppfølging og forholdet til landbrukslovgivning"
+    date: "2022-01-27"
+    court: "Høyesterett"
+    reference: "HR-2022-234-A"
+    url: "https://www.domstol.no/no/hoyesterett/avgjorelser/2022/hoyesterett---sivil/hr-2022-234-a/"
+    sections:
+      - "pbl§20-6"
+      - "pbl§32-3"
+    themes:
+      - ulovlighetsoppfoelging
+      - soknadsplikt
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Unntak fra søknadsplikt etter pbl § 20-6 / SAK10 § 4-3 for landbruksvei
+      gjelder kun dersom tillatelse er gitt etter landbrukslovgivningen. Det
+      er ikke tilstrekkelig at tiltaket er regulert i annen lovgivning.
+      Forholdsmessighetskrav ved ulovlighetsoppfølging understreket.
+
+  - id: "dom:hr-2021-797-a"
+    title: "Overtredelsesgebyr og EMK — krav om uaktsomhet"
+    date: "2021-04-15"
+    court: "Høyesterett"
+    reference: "HR-2021-797-A"
+    url: "https://lovdata.no/avgjorelse/hr-2021-797-a"
+    sections:
+      - "pbl§32-8"
+    themes:
+      - ulovlighetsoppfoelging
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Objektivt ansvar for foretaksstraff/-gebyr er uforenlig med
+      straffebegrepet i EMK. Plan- og bygningsloven § 32-8 femte ledd
+      må innfortolkes krav om alminnelig uaktsomhet. Kommunene kan ikke
+      lenger ilegge overtredelsesgebyr på rent objektivt grunnlag.
+
+  # --- 6. REKKEFØLGEKRAV (§ 12-7 nr. 10) ---
+
+  - id: "dom:hr-2021-953-a"
+    title: "Mortensrud-saken — grenser for rekkefølgekrav"
+    date: "2021-05-04"
+    court: "Høyesterett"
+    reference: "HR-2021-953-A"
+    url: "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/mai-2021/hr-2021-953-a.pdf"
+    sections:
+      - "pbl§12-7"
+    themes:
+      - rekkefolgekrav
+      - plankrav
+    result: "opphevet"
+    dissent: true
+    ratio: >
+      Rekkefølgetiltak må dekke reelle behov som utløses eller forsterkes av
+      utbyggingen. Påvirkningen må være konkret, reell og signifikant. Adgangen
+      til rekkefølgebestemmelser ses i sammenheng med reglene om utbyggingsavtaler
+      i kapittel 17.
+
+  # --- 7. UTBYGGINGSAVTALER (kap. 17) ---
+
+  - id: "dom:hr-2021-2364-a"
+    title: "Utbyggingsavtaler — bristende forutsetninger"
+    date: "2021-11-26"
+    court: "Høyesterett"
+    reference: "HR-2021-2364-A"
+    url: "https://lovdata.no/avgjorelse/hr-2021-2364-a"
+    sections:
+      - "pbl§17-3"
+    themes:
+      - rekkefolgekrav
+    result: "opphevet"
+    dissent: true
+    ratio: >
+      Utbyggingsavtale der betalingsplikt var ugyldig på grunnlag av bristende
+      forutsetninger. Avklarer forholdet mellom pbl § 17-3 tredje ledd og
+      avtalerettslig ugyldighet. Kommunen måtte tilbakebetale kontantbidraget.
+
+  # --- 8. REFUSJON (kap. 18) ---
+
+  - id: "dom:hr-2024-2308-a"
+    title: "Skårersletta — refusjon for infrastruktur"
+    date: "2024-12-16"
+    court: "Høyesterett"
+    reference: "HR-2024-2308-A"
+    url: "https://va-jus.no/wp-content/uploads/2024/12/HR-2024-2308-a.pdf"
+    sections:
+      - "pbl§18-6"
+      - "pbl§18-7"
+      - "pbl§18-8"
+    themes:
+      - infrastruktur-tilknytning
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Kostnader til infrastruktur låses i det første refusjonsvedtaket etter
+      kapittel 18 og kan ikke økes ved nytt vedtak etter opphevelse. Sikrer
+      forutsigbarhet for grunneiere. Bare feilene som begrunnet opphevelsen
+      kan korrigeres.
+
+  # --- 9. ANSVARSSYSTEMET / BORI-DOMMENE (kap. 23) ---
+
+  - id: "dom:rt-2015-276"
+    title: "Bori I — tredjepartsansvar for ansvarlige foretak"
+    date: "2015-03-05"
+    court: "Høyesterett"
+    reference: "Rt-2015-276"
+    url: "https://lovdata.no/avgjorelse/hr-2015-537-a"
+    sections:
+      - "pbl§23-1"
+    themes:
+      - ansvarsrett
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Ansvarlig kontrollerende og utførende foretak kan bli erstatningsansvarlig
+      overfor boligkjøpere etter alminnelige erstatningsregler for brudd på
+      offentligrettslige plikter etter plan- og bygningsloven. Supplerer
+      kontraktsrettslig ansvar.
+
+  - id: "dom:hr-2017-1834-a"
+    title: "Bori II / Branncelle — ansvarlig utførende"
+    date: "2017-09-28"
+    court: "Høyesterett"
+    reference: "HR-2017-1834-A"
+    url: "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2017/avgjorelser-september-2017/sak-2017-193-anonymisert.pdf"
+    sections:
+      - "pbl§23-1"
+    themes:
+      - ansvarsrett
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Tømmerer som brøt branncellekrav ble erstatningsansvarlig overfor
+      leilighetskjøper. Grov uaktsomhet og grunnleggende sikkerhets-/
+      helseforhold gir sterkere vern for tredjemann. Presiserer terskelen
+      fra Bori I.
+
+  - id: "dom:hr-2020-312-a"
+    title: "Bori III / Solem — ansvarlig søker"
+    date: "2020-02-14"
+    court: "Høyesterett"
+    reference: "HR-2020-312-A"
+    url: "https://lovdata.no/dokument/HRSIV/avgjorelse/hr-2020-312-a"
+    sections:
+      - "pbl§23-4"
+    themes:
+      - ansvarsrett
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Ansvarlig søker har en overordnet kontrollfunksjon og selvstendig ansvar
+      for at offentligrettslige krav oppfylles. Brudd på plikten til å påse at
+      ansvarsretter dekker alle oppgaver er alene tilstrekkelig for
+      erstatningsansvar. Grov uaktsomhet er ikke vilkår — alminnelig
+      uaktsomhet er tilstrekkelig.
+
+  - id: "dom:hr-2021-2201-a"
+    title: "Bori IV / Kruse Smith — terskel for tredjepartsansvar"
+    date: "2021-11-12"
+    court: "Høyesterett"
+    reference: "HR-2021-2201-A"
+    url: "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/november-2021/hr-2021-2201-a.pdf"
+    sections:
+      - "pbl§23-4"
+      - "pbl§23-1"
+    themes:
+      - ansvarsrett
+    result: "frifinnelse"
+    dissent: false
+    ratio: >
+      Tredjepartsansvar er en sikkerhetsventil — det kreves at tredjemann er
+      påført et betydelig tap og satt i en vanskelig situasjon, og at
+      pliktbruddet er grovt. Utbedringskostnader på ca. 650 000 kr var
+      «beskjedent i den store sammenheng». Frifinnelse for Kruse Smith.
+
+  # --- 10. KOMMUNENS ERSTATNINGSANSVAR ---
+
+  - id: "dom:hr-2010-412-a"
+    title: "Vangen Eiendom — kommunens erstatningsansvar"
+    date: "2010-03-05"
+    court: "Høyesterett"
+    reference: "HR-2010-412-A"
+    url: "https://lovdata.no/artikkel/dom_i_hoyesterett_-_kommunes_erstatningsansvar_for_forvaltningsvedtak_etter_plan-_og_bygningsloven/330"
+    sections:
+      - "pbl§20-1"
+    themes:
+      - saksbehandling
+      - bruksendring
+    result: "frifinnelse"
+    dissent: false
+    ratio: >
+      Ikke objektivt erstatningsansvar for kommunen ved ugyldig avslag på
+      bruksendringssøknad. Avgjørende er om kommunens lovforståelse var
+      forsvarlig. Kommunen frifunnet fordi lovforståelsen var forsvarlig
+      på vedtakstidspunktet.
+
+  # --- 11. RETTSKILDEVEKT SIVILOMBUDET ---
+
+  - id: "dom:hr-2016-2229-a"
+    title: "Hol kommune — Sivilombudets rettskildevekt"
+    date: "2016-10-31"
+    court: "Høyesterett"
+    reference: "HR-2016-2229-A"
+    url: "https://lovdata.no/avgjorelse/hr-2016-2229-a"
+    sections: []
+    themes:
+      - saksbehandling
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Rettskildevekten av Sivilombudets uttalelser varierer. Betydelig vekt
+      dersom forvaltningspraksis har fulgt opp, eller lovgiver har gitt
+      tilslutning. Ellers vekt basert på argumentenes overbevisningskraft,
+      sett i sammenheng med det øvrige rettskildebildet.
+
+  # --- 12. SERVITUTTER VS. REGULERINGSPLAN ---
+
+  - id: "dom:rt-2008-362"
+    title: "Naturbetong I — negativ servitutt vs. reguleringsplan"
+    date: "2008-03-14"
+    court: "Høyesterett"
+    reference: "Rt-2008-362"
+    url: "https://lovdata.no/avgjorelse/hr-2008-362"
+    sections:
+      - "pbl§12-4"
+    themes:
+      - plankrav
+    result: "stadfestet"
+    dissent: true
+    ratio: >
+      Negativ servitutt om «villabebyggelse» bortfaller ikke automatisk når
+      reguleringsplan åpner for annen bebyggelse. Ingen lovbestemmelse
+      regulerer spørsmålet direkte. Dissens 3-2.
+
+  - id: "dom:rt-2011-228"
+    title: "Naturbetong II — erstatning for brudd på servitutt"
+    date: "2011-02-23"
+    court: "Høyesterett"
+    reference: "Rt-2011-228"
+    url: "https://lovdata.no/avgjorelse/hr-2011-228"
+    sections:
+      - "pbl§12-4"
+    themes:
+      - plankrav
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Utbygger som brøt negativ servitutt ved å oppføre leilighetsbygg i strid
+      med villaklausul måtte avgi del av fortjenesten som erstatning. Bygge-
+      tillatelse fra kommunen fritar ikke for privatrettslig ansvar.
+
+
+# ============================================================
+# LAGMANNSRETTSAVGJØRELSER
+# ============================================================
+
+lagmannsrett:
+
+  # --- § 29-4 AVSTANDSKRAV ---
+
+  - id: "dom:lg-2023-37886"
+    title: "Parkering 'bestemt i plan' — avstandskrav i nabogrense"
+    date: "2023"
+    court: "Lagmannsrett"
+    reference: "LG-2023-37886"
+    url: "https://lovdata.no/avgjorelse/lg-2023-37886"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Inntegning av parkeringsplass i nabogrensen i reguleringsplankartet er
+      tilstrekkelig til at tiltaket er «bestemt i plan» etter § 29-4,
+      selv om inntegningen er i strid med juridisk linje for byggegrense.
+
+  - id: "dom:le-2015-186577"
+    title: "Veranda på støttemur — nytt tiltak etter § 29-4"
+    date: "2016-05-25"
+    court: "Lagmannsrett"
+    reference: "LE-2015-186577"
+    url: "https://lovdata.no/avgjorelse/le-2015-186577"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Veranda etablert oppå godkjent støttemur er et nytt tiltak som krever
+      selvstendig vurdering etter § 29-4 andre ledd, selv om verandaen ikke
+      er nærmere naboeiendommen enn støttemuren.
+
+  - id: "dom:lf-2012-071027"
+    title: "Plassering av byggverk — fritt skjønn etter § 29-4"
+    date: "2012"
+    court: "Lagmannsrett"
+    reference: "LF-2012-071027"
+    url: "https://lovdata.no/avgjorelse/lf-2012-71027"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Kommunens avgjørelse om plassering nærmere nabogrense enn hovedregelen
+      er fritt forvaltningsskjønn. Domstolene kan kun prøve etter
+      myndighetsmisbrukslæren. Avveining mellom hensyn til nabo og tiltakshaver.
+
+  - id: "dom:lb-2004-11610"
+    title: "Avstandskrav — begrenset domstolsprøving av fritt skjønn"
+    date: "2004"
+    court: "Lagmannsrett"
+    reference: "LB-2004-11610"
+    url: "https://lovdata.no/avgjorelse/lb-2004-11610"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Kommunens skjønn ved plassering nærmere nabogrense er fritt
+      forvaltningsskjønn som i begrenset grad kan overprøves ved klage
+      og søksmål.
+
+  - id: "dom:le-2010-201599"
+    title: "Avstandskrav nabogrense — fritt skjønn"
+    date: "2010"
+    court: "Lagmannsrett"
+    reference: "LE-2010-201599"
+    url: "https://lovdata.no/avgjorelse/le-2010-201599"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Bekrefter at kommunens avgjørelse om avstandskrav er fritt
+      forvaltningsskjønn med begrenset overprøvingsmulighet.
+
+  # --- § 19-2 DISPENSASJON ---
+
+  - id: "dom:lb-2024-8424"
+    title: "Brygge i Bærum — dispensasjon i nedbygget strandsone"
+    date: "2025-05-09"
+    court: "Lagmannsrett"
+    reference: "LB-2024-8424"
+    url: "https://www.holthogwinge.no/blog/ny-lagmannsrettsavgjorelse-om-dispensasjon-i-strandsonen"
+    sections:
+      - "pbl§19-2"
+      - "pbl§1-8"
+    themes:
+      - dispensasjon
+      - strandsone
+    result: "opphevet"
+    dissent: true
+    ratio: >
+      I allerede sterkt nedbyggede og privatiserte strandsonområder kan
+      vilkårene for dispensasjon lettere oppfylles. Statsforvalterens avslag
+      bygget på uriktig rettsanvendelse. Kontroversielt — kritisert for å
+      tilsynelatende senke terskelen i strid med forarbeidene.
+
+  - id: "dom:la-2022-95573"
+    title: "Etterhåndsgodkjennelse i strandsone — allerede utført tiltak"
+    date: "2023-01-30"
+    court: "Lagmannsrett"
+    reference: "LA-2022-95573"
+    url: "https://lovdata.no/avgjorelse/la-2022-95573"
+    sections:
+      - "pbl§19-2"
+      - "pbl§1-8"
+    themes:
+      - dispensasjon
+      - strandsone
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Etterhåndsgodkjennelse skal i utgangspunktet behandles som om tiltaket
+      ennå ikke er gjennomført. Miljø- og ressursbesparelse ved å ikke rette
+      ulovlig tiltak er ikke relevante momenter av vekt i interesseavveiningen.
+
+  - id: "dom:la-2019-8060"
+    title: "Sjøbod i strandsone — presedenseffekt"
+    date: "2019"
+    court: "Lagmannsrett"
+    reference: "LA-2019-8060"
+    url: "https://lovdata.no/avgjorelse/la-2019-8060"
+    sections:
+      - "pbl§19-2"
+      - "pbl§1-8"
+    themes:
+      - dispensasjon
+      - strandsone
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Presedenseffekten ved dispensasjon i strandsonen er «høyst reell» i
+      pressområder definert i de statlige planretningslinjene. Innvilgelse
+      kan skape forventninger hos andre grunneiere.
+
+  - id: "dom:lb-2019-183702"
+    title: "Presedens som relevant ulempe ved dispensasjon"
+    date: "2019"
+    court: "Lagmannsrett"
+    reference: "LB-2019-183702"
+    url: "https://lovdata.no/avgjorelse/lb-2019-183702"
+    sections:
+      - "pbl§19-2"
+    themes:
+      - dispensasjon
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Eventuell «presedens for senere saker» er en relevant ulempe å ta i
+      betraktning ved interesseavveiningen etter § 19-2 andre ledd andre
+      punktum.
+
+  # --- § 32 ULOVLIGHETSOPPFØLGING ---
+
+  - id: "dom:lb-2022-20040"
+    title: "Overtredelse av mindre betydning"
+    date: "2022"
+    court: "Lagmannsrett"
+    reference: "LB-2022-20040"
+    url: "https://lovdata.no/avgjorelse/lb-2022-20040"
+    sections:
+      - "pbl§32-1"
+    themes:
+      - ulovlighetsoppfoelging
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Referert av departementet for vurderingen av hva som er en «overtredelse
+      av mindre betydning» etter § 32-1 andre ledd.
+
+  - id: "dom:lb-2016-76112"
+    title: "Overtredelsesgebyr opphevet — manglende uaktsomhet"
+    date: "2016"
+    court: "Lagmannsrett"
+    reference: "LB-2016-76112"
+    url: "https://lovdata.no/avgjorelse/lb-2016-76112"
+    sections:
+      - "pbl§32-8"
+    themes:
+      - ulovlighetsoppfoelging
+    result: "opphevet"
+    dissent: false
+    ratio: >
+      Overtredelsesgebyr gitt til grunneier opphevet fordi kravet til
+      uaktsomhet ikke var oppfylt.
+
+  - id: "dom:lf-2024-88140"
+    title: "Ulovlig utleie — straff for bruksendring uten søknad"
+    date: "2024"
+    court: "Lagmannsrett"
+    reference: "LF-2024-88140"
+    url: "https://lovdata.no/avgjorelse/lf-2024-88140"
+    sections:
+      - "pbl§20-1"
+      - "pbl§32-9"
+    themes:
+      - bruksendring
+      - ulovlighetsoppfoelging
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Bot kr 35 000 for ulovlig utleie av lokaler til boligformål over 5 år
+      uten bruksendringstillatelse. Lagmannsretten fastsetter vurderings-
+      momenter for straff etter plan- og bygningsloven.
+
+  - id: "dom:lb-2009-6346"
+    title: "Erstatning for manglende kontroll ved brukstillatelse"
+    date: "2009"
+    court: "Lagmannsrett"
+    reference: "LB-2009-6346"
+    url: "https://lovdata.no/avgjorelse/lb-2009-6346"
+    sections:
+      - "pbl§32-1"
+    themes:
+      - ulovlighetsoppfoelging
+      - tilsyn
+    result: "domfellelse"
+    dissent: false
+    ratio: >
+      Oslo kommune erstatningsansvarlig for kostnader sameiere ble påført
+      som følge av at kommunen hadde gitt brukstillatelse uten noen kontroll
+      i form av besiktigelse.
+
+  # --- § 31-2 EKSISTERENDE BYGGVERK ---
+
+  - id: "dom:lb-2020-19894"
+    title: "Drammensveien 41 — hovedombygging vs. rehabilitering"
+    date: "2020"
+    court: "Lagmannsrett"
+    reference: "LB-2020-19894"
+    url: "https://lovdata.no/dokument/LBSIV/avgjorelse/lb-2020-19894"
+    sections:
+      - "pbl§31-2"
+      - "pbl§20-1"
+    themes:
+      - eksisterende-byggverk
+      - bruksendring
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Vurderingen av om tiltak på eksisterende bygg er hovedombygging er
+      rettsanvendelsesskjønn som domstolene kan prøve fullt ut. Relevanskravet
+      innebærer at det må være sammenheng mellom tiltaket og kravet — det er
+      ikke et vilkår at det er gjort fysisk inngrep i elementet kravet gjelder.
+
+  # --- § 21-9 BORTFALL AV TILLATELSE ---
+
+  - id: "dom:lg-2020-29681"
+    title: "Bortfall — suspensjon av frist ved forhold utenfor kontroll"
+    date: "2020"
+    court: "Lagmannsrett"
+    reference: "LG-2020-29681"
+    url: "https://lovdata.no/avgjorelse/lg-2020-29681"
+    sections:
+      - "pbl§21-9"
+    themes:
+      - bortfall-av-tillatelse
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Forhold utenfor tiltakshavers kontroll kan føre til at en rammetillatelse
+      vurderes som avbrutt (suspendert), selv om det ikke er satt i gang
+      fysiske arbeider innen fristen.
+
+  - id: "dom:lb-2010-40764"
+    title: "Bortfall — betydning av manglende underretning"
+    date: "2010"
+    court: "Lagmannsrett"
+    reference: "LB-2010-40764"
+    url: "https://lovdata.no/avgjorelse/lb-2010-40764"
+    sections:
+      - "pbl§21-9"
+    themes:
+      - bortfall-av-tillatelse
+      - saksbehandling
+    result: "stadfestet"
+    dissent: false
+    ratio: >
+      Manglende underretning etter forvaltningsloven § 27 kan ha betydning for
+      vurderingen av om en byggetillatelse er bortfalt.
