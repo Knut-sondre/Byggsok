@@ -6,6 +6,27 @@
 
 ---
 
+## Eksisterende kodebase (les dette først)
+
+Prosjektet ligger i `/home/user/Byggsok/`. Viktige filer:
+
+| Fil | Beskrivelse |
+|-----|-------------|
+| `scripts/build_hypergraph.py` | Hovedskript (970 linjer) — bygger `hypergraph.json` |
+| `byggsok/hypergraph_query.py` | Query-lag (410 linjer) — klasse `HypergraphQuery` med search, lookup, related |
+| `byggsok/cli.py` | CLI — `python -m byggsok.cli section 20-1` etc. |
+| `byggsok/__init__.py` + `__main__.py` | Python-pakke |
+| `hypergraph.json` | Generert output (790 KB, ~1254 noder, ~586 hyperkanter) |
+| `tolkningsuttalelser/pbl/_index.yaml` | Indeks for PBL-tolkningsuttalelser (~300 filer) |
+| `tolkningsuttalelser/SAK10/_index.yaml` | Indeks for SAK10-uttalelser (~27 filer) |
+| `data/KATEGORISERING.md` | Rettskildehierarki og relasjonstyper |
+| `data/pbl_struktur.yaml` | PBL lovstruktur (35 kapitler, 267 paragrafer) |
+| `data/sak10_struktur.yaml` | SAK10 struktur (20 kap, 101 §) |
+| `data/tek17_struktur.yaml` | TEK17 struktur (18 kap, 136 §) |
+| `research/07_hypergraf-forbedringer.md` | 8 forbedringspunkter (dette er grunnlaget for oppgavene) |
+
+---
+
 ## Oppgave A: Utvid konseptbiblioteket + multi-tema
 
 **Branch:** `claude/concepts-multitheme-<SESSION_ID>`
@@ -90,17 +111,29 @@ Kjør `python scripts/build_hypergraph.py` etter endring og verifiser:
 **Avhengigheter:** Ingen
 **Filer som endres:**
 - `scripts/build_hypergraph.py`
-- NY: `scripts/hypergraph_query.py`
+- `byggsok/hypergraph_query.py` (EKSISTERENDE — skal forbedres, IKKE opprettes på nytt)
 
 ### Kontekst
 
-Byggsok har i dag INGEN `hypergraph_query.py` — den må opprettes. Forskningsdokumentet `research/07_hypergraf-forbedringer.md` beskriver behovet.
+Byggsok har allerede et fungerende query-lag i `byggsok/hypergraph_query.py` med klassen `HypergraphQuery`. Den har metoder for `search()`, `lookup_section()`, `related_documents()`, `themes()` m.m. Det finnes også en CLI i `byggsok/cli.py`.
 
-Hypergrafen (`hypergraph.json`) inneholder noder (dokumenter, lovparagrafer, temaer, begreper, kapitler) og hyperkanter som kobler dem.
+**Problemet:** `search()` (linje 304-361) søker kun i `label`-feltet:
+```python
+# Nåværende implementasjon (linje 357-359):
+if text:
+    pattern = re.compile(re.escape(text), re.IGNORECASE)
+    candidates = {k: v for k, v in candidates.items() if pattern.search(v.get("label", ""))}
+```
+
+Og `related_documents()` (linje 273-300) bruker enkel telling av delte paragrafer uten vekting:
+```python
+# Nåværende (linje 291):
+candidates[other_doc] = candidates.get(other_doc, 0) + 1
+```
 
 ### Deloppgave B1: Bygg fulltekstindeks ved build-tid
 
-I `build_hypergraph.py`, legg til et `text_snippet`-felt på alle dokumentnoder:
+I `scripts/build_hypergraph.py`, legg til et `text_snippet`-felt på alle dokumentnoder:
 
 1. **For tolkningsuttalelser** (`process_source()`, ca. linje 283-389):
    Markdown-teksten leses allerede (variabelen `text`). Lagre en renset versjon:
@@ -114,71 +147,66 @@ I `build_hypergraph.py`, legg til et `text_snippet`-felt på alle dokumentnoder:
 2. **For Sivilombudet** (`process_sivilombudet()`, ca. linje 709-851):
    Fullteksten finnes i `u["full_tekst"]` fra JSON-filen. Lagre tilsvarende.
 
-### Deloppgave B2: Opprett `scripts/hypergraph_query.py`
+### Deloppgave B2: Utvid `search()` i `byggsok/hypergraph_query.py`
 
-Lag et query-modul som laster `hypergraph.json` og tilbyr:
+Endre `search()`-metoden (linje 304-361) til å søke i `text_snippet` i tillegg til `label`:
 
 ```python
-class HypergraphQuery:
-    def __init__(self, path="hypergraph.json"):
-        """Last hypergraph.json og bygg interne indekser."""
-
-    def search(self, text=None, theme=None, concept=None, law=None,
-               section=None, source=None, limit=20) -> list[dict]:
-        """Søk i dokumenter. Filtrene kan kombineres (AND-logikk).
-        text: Søk i label + text_snippet
-        theme: Filtrer på tema-ID
-        concept: Filtrer på begrep-ID
-        law: Filtrer på lovkilde (pbl, sak10, sivilombudet)
-        section: Filtrer på lovparagraf (f.eks. "20-1")
-        """
-
-    def lookup_section(self, section: str) -> dict:
-        """Hent all info om en lovparagraf.
-        Returnerer: lovtekst-node, tilknyttede dokumenter, temaer, kapittel."""
-
-    def related_documents(self, doc_id: str, limit=10) -> list[dict]:
-        """Finn relaterte dokumenter basert på delte paragrafer og konsepter.
-        Bruk TF-IDF-vekting: sjeldne paragrafer veier mer."""
-
-    def themes(self) -> list[dict]:
-        """List alle temaer med antall dokumenter per tema."""
-
-    def stats(self) -> dict:
-        """Returner statistikk fra hypergrafen."""
+# Erstatt linje 357-359 med:
+if text:
+    pattern = re.compile(re.escape(text), re.IGNORECASE)
+    candidates = {k: v for k, v in candidates.items()
+                  if pattern.search(v.get("label", "") + " " +
+                                    v.get("text_snippet", ""))}
 ```
 
 ### Deloppgave B3: TF-IDF-vekting i `related_documents()`
 
+Endre den eksisterende `related_documents()`-metoden (linje 273-300) til å bruke invers dokumentfrekvens:
+
 ```python
-def related_documents(self, doc_id: str, limit=10) -> list[dict]:
-    own_edge = self._edge_by_doc.get(doc_id)
-    if not own_edge:
+def related_documents(self, doc_id: str, limit: int = 20) -> list[dict]:
+    """Find documents related to a given document.
+
+    Uses TF-IDF-like weighting: rare section references count more
+    than common ones (e.g. § 31-6 in 3 docs > § 1-1 in 40 docs).
+    """
+    if not doc_id.startswith("dok:"):
+        doc_id = f"dok:{doc_id}"
+    edge = self._edges_by_doc.get(doc_id)
+    if not edge:
         return []
 
-    candidates = {}  # doc_id -> score
-    own_sections = set(own_edge.get("sections", []))
+    own_sections = set(edge.get("sections", []))
+    candidates: dict[str, float] = {}
 
     for sec_id in own_sections:
         doc_count = len(self._paragraph_index.get(sec_id, []))
-        idf = 1.0 / max(doc_count, 1)  # sjeldne paragrafer veier mer
-        for other_doc_id in self._paragraph_index.get(sec_id, []):
-            if other_doc_id != doc_id:
-                candidates[other_doc_id] = candidates.get(other_doc_id, 0) + idf
+        idf = 1.0 / max(doc_count, 1)
+        for other_edge in self._edges_by_section.get(sec_id, []):
+            other_doc = other_edge["document"]
+            if other_doc != doc_id:
+                candidates[other_doc] = candidates.get(other_doc, 0) + idf
 
     # Bonus for delte konsepter
-    own_concepts = set(own_edge.get("concepts", []))
-    for edge in self._hyperedges:
-        other_doc = edge["document"]
-        if other_doc != doc_id:
-            shared = own_concepts & set(edge.get("concepts", []))
+    own_concepts = set(edge.get("concepts", []))
+    for other_edge in self._raw.get("hyperedges", []):
+        other_doc = other_edge["document"]
+        if other_doc != doc_id and other_doc in candidates:
+            shared = own_concepts & set(other_edge.get("concepts", []))
             if shared:
-                candidates[other_doc] = candidates.get(other_doc, 0) + len(shared) * 0.1
+                candidates[other_doc] += len(shared) * 0.1
 
-    sorted_candidates = sorted(candidates.items(), key=lambda x: -x[1])
-    return [{"id": doc_id, "score": score, **self._nodes[doc_id]}
-            for doc_id, score in sorted_candidates[:limit]
-            if doc_id in self._nodes]
+    related = []
+    for other_id, score in sorted(candidates.items(), key=lambda x: -x[1]):
+        doc = self._nodes_by_id.get(other_id)
+        if doc:
+            entry = dict(doc)
+            entry["relevance_score"] = round(score, 3)
+            related.append(entry)
+        if len(related) >= limit:
+            break
+    return related
 ```
 
 ### Validering
@@ -186,21 +214,19 @@ def related_documents(self, doc_id: str, limit=10) -> list[dict]:
 1. Kjør `python scripts/build_hypergraph.py` — verifiser at `text_snippet` finnes i dokumentnodene
 2. Test query-modulet:
    ```python
-   from scripts.hypergraph_query import HypergraphQuery
+   from byggsok.hypergraph_query import HypergraphQuery
    hg = HypergraphQuery()
 
-   # Fulltekstsøk
+   # Fulltekstsøk — bør nå treffe dokumenter som nevner korttidsutleie i teksten
    results = hg.search(text="korttidsutleie")
    assert len(results) > 0
 
-   # Paragrafoppslag
-   info = hg.lookup_section("20-1")
-   assert info is not None
-
-   # Relaterte dokumenter med vekting
+   # Relaterte dokumenter med vekting — bør returnere relevance_score
    related = hg.related_documents("dok:18_1639-3")
    assert len(related) > 0
+   assert "relevance_score" in related[0]
    ```
+3. Test via CLI: `python -m byggsok.cli search --text korttidsutleie`
 
 ---
 
@@ -365,12 +391,28 @@ til:
        ...
    ```
 
+4. Oppdater `byggsok/hypergraph_query.py` (EKSISTERENDE FIL) til å håndtere typede sections:
+   I `__init__()` (linje 53-60), indekseringen av edges bruker `sec` direkte:
+   ```python
+   # Nåværende (linje 55-56):
+   for sec in edge.get("sections", []):
+       self._edges_by_section.setdefault(sec, []).append(edge)
+   ```
+   Endre til:
+   ```python
+   for sec in edge.get("sections", []):
+       sec_id = sec["id"] if isinstance(sec, dict) else sec
+       self._edges_by_section.setdefault(sec_id, []).append(edge)
+   ```
+   Gjør tilsvarende i `related_documents()` (linje 285) og `lookup_document()` (linje 156-157).
+
 ### Validering
 
 Kjør `python scripts/build_hypergraph.py` og verifiser:
 1. Alle `sections` i hyperkanter er nå objekter med `id` og `relation`
 2. `paragraph_index` fungerer fortsatt korrekt
 3. Ingen feilmeldinger
+4. `python -m byggsok.cli section 20-1` og `python -m byggsok.cli related 18_1639-3` fungerer fortsatt
 
 ---
 
