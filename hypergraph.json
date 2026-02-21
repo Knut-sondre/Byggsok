@@ -7,13 +7,16 @@
     "sak10"
   ],
   "stats": {
-    "total_nodes": 641,
+    "total_nodes": 767,
     "documents": 327,
     "documents_by_source": {
       "pbl": 300,
       "sak10": 27
     },
-    "law_sections": 236,
+    "chapters": 35,
+    "law_sections": 327,
+    "law_sections_with_documents": 236,
+    "law_sections_without_documents": 91,
     "themes": 26,
     "concepts": 52,
     "hyperedges": 327,
@@ -22,6 +25,662 @@
     "paragraph_index_sections": 236
   },
   "nodes": [
+    {
+      "id": "kap:pbl-1",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 1,
+      "label": "Kapittel 1",
+      "title": "Fellesbestemmelser",
+      "sections": [
+        "lov:pbl§1-1",
+        "lov:pbl§1-2",
+        "lov:pbl§1-3",
+        "lov:pbl§1-4",
+        "lov:pbl§1-5",
+        "lov:pbl§1-6",
+        "lov:pbl§1-7",
+        "lov:pbl§1-8",
+        "lov:pbl§1-9"
+      ],
+      "part": 1,
+      "part_title": "Alminnelige bestemmelser"
+    },
+    {
+      "id": "kap:pbl-10",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 10,
+      "label": "Kapittel 10",
+      "title": "Kommunal planstrategi",
+      "sections": [
+        "lov:pbl§10-1"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-11",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 11,
+      "label": "Kapittel 11",
+      "title": "Kommuneplan",
+      "sections": [
+        "lov:pbl§11-1",
+        "lov:pbl§11-10",
+        "lov:pbl§11-11",
+        "lov:pbl§11-12",
+        "lov:pbl§11-13",
+        "lov:pbl§11-14",
+        "lov:pbl§11-15",
+        "lov:pbl§11-16",
+        "lov:pbl§11-17",
+        "lov:pbl§11-2",
+        "lov:pbl§11-3",
+        "lov:pbl§11-4",
+        "lov:pbl§11-5",
+        "lov:pbl§11-6",
+        "lov:pbl§11-7",
+        "lov:pbl§11-8",
+        "lov:pbl§11-9"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-12",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 12,
+      "label": "Kapittel 12",
+      "title": "Reguleringsplan",
+      "sections": [
+        "lov:pbl§12-1",
+        "lov:pbl§12-10",
+        "lov:pbl§12-11",
+        "lov:pbl§12-12",
+        "lov:pbl§12-13",
+        "lov:pbl§12-14",
+        "lov:pbl§12-15",
+        "lov:pbl§12-2",
+        "lov:pbl§12-3",
+        "lov:pbl§12-4",
+        "lov:pbl§12-5",
+        "lov:pbl§12-6",
+        "lov:pbl§12-7",
+        "lov:pbl§12-8",
+        "lov:pbl§12-9"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-13",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 13,
+      "label": "Kapittel 13",
+      "title": "Midlertidig forbud mot tiltak",
+      "sections": [
+        "lov:pbl§13-1",
+        "lov:pbl§13-2",
+        "lov:pbl§13-3",
+        "lov:pbl§13-4"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-14",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 14,
+      "label": "Kapittel 14",
+      "title": "Konsekvensutredninger",
+      "sections": [
+        "lov:pbl§14-1",
+        "lov:pbl§14-2",
+        "lov:pbl§14-3",
+        "lov:pbl§14-4",
+        "lov:pbl§14-5",
+        "lov:pbl§14-6"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-15",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 15,
+      "label": "Kapittel 15",
+      "title": "Innløsning og ekspropriasjon",
+      "sections": [
+        "lov:pbl§15-1",
+        "lov:pbl§15-2",
+        "lov:pbl§15-3",
+        "lov:pbl§15-4",
+        "lov:pbl§15-5",
+        "lov:pbl§15-6",
+        "lov:pbl§15-7",
+        "lov:pbl§15-8"
+      ],
+      "part": 3,
+      "part_title": "Gjennomføring"
+    },
+    {
+      "id": "kap:pbl-16",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 16,
+      "label": "Kapittel 16",
+      "title": "Utbyggingsavtale",
+      "sections": [
+        "lov:pbl§16-1",
+        "lov:pbl§16-2",
+        "lov:pbl§16-3",
+        "lov:pbl§16-4",
+        "lov:pbl§16-5",
+        "lov:pbl§16-6"
+      ],
+      "part": 3,
+      "part_title": "Gjennomføring"
+    },
+    {
+      "id": "kap:pbl-17",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 17,
+      "label": "Kapittel 17",
+      "title": "Opparbeidelsesplikt",
+      "sections": [
+        "lov:pbl§17-1",
+        "lov:pbl§17-2",
+        "lov:pbl§17-3",
+        "lov:pbl§17-4",
+        "lov:pbl§17-5"
+      ],
+      "part": 3,
+      "part_title": "Gjennomføring"
+    },
+    {
+      "id": "kap:pbl-18",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 18,
+      "label": "Kapittel 18",
+      "title": "Fordeling av utgifter til veg, vann og avløp",
+      "sections": [
+        "lov:pbl§18-1",
+        "lov:pbl§18-10",
+        "lov:pbl§18-11",
+        "lov:pbl§18-2",
+        "lov:pbl§18-3",
+        "lov:pbl§18-4",
+        "lov:pbl§18-5",
+        "lov:pbl§18-6",
+        "lov:pbl§18-7",
+        "lov:pbl§18-8",
+        "lov:pbl§18-9"
+      ],
+      "part": 3,
+      "part_title": "Gjennomføring"
+    },
+    {
+      "id": "kap:pbl-19",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 19,
+      "label": "Kapittel 19",
+      "title": "Dispensasjon",
+      "sections": [
+        "lov:pbl§19-1",
+        "lov:pbl§19-2",
+        "lov:pbl§19-3",
+        "lov:pbl§19-4"
+      ],
+      "part": 3,
+      "part_title": "Gjennomføring"
+    },
+    {
+      "id": "kap:pbl-2",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 2,
+      "label": "Kapittel 2",
+      "title": "Krav om kartgrunnlag, stedfestet informasjon mv.",
+      "sections": [
+        "lov:pbl§2-1",
+        "lov:pbl§2-2",
+        "lov:pbl§2-3"
+      ],
+      "part": 1,
+      "part_title": "Alminnelige bestemmelser"
+    },
+    {
+      "id": "kap:pbl-20",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 20,
+      "label": "Kapittel 20",
+      "title": "Søknadsplikt",
+      "sections": [
+        "lov:pbl§20-1",
+        "lov:pbl§20-10",
+        "lov:pbl§20-2",
+        "lov:pbl§20-3",
+        "lov:pbl§20-4",
+        "lov:pbl§20-5",
+        "lov:pbl§20-6",
+        "lov:pbl§20-7",
+        "lov:pbl§20-8",
+        "lov:pbl§20-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-21",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 21,
+      "label": "Kapittel 21",
+      "title": "Krav til innhold og behandling av søknader",
+      "sections": [
+        "lov:pbl§21-1",
+        "lov:pbl§21-10",
+        "lov:pbl§21-2",
+        "lov:pbl§21-3",
+        "lov:pbl§21-4",
+        "lov:pbl§21-5",
+        "lov:pbl§21-6",
+        "lov:pbl§21-7",
+        "lov:pbl§21-8",
+        "lov:pbl§21-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-22",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 22,
+      "label": "Kapittel 22",
+      "title": "Sentral godkjenning av foretak",
+      "sections": [
+        "lov:pbl§22-1",
+        "lov:pbl§22-2",
+        "lov:pbl§22-3",
+        "lov:pbl§22-4",
+        "lov:pbl§22-5"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-23",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 23,
+      "label": "Kapittel 23",
+      "title": "Ansvar i byggesaker",
+      "sections": [
+        "lov:pbl§23-1",
+        "lov:pbl§23-2",
+        "lov:pbl§23-3",
+        "lov:pbl§23-4",
+        "lov:pbl§23-5",
+        "lov:pbl§23-6",
+        "lov:pbl§23-7",
+        "lov:pbl§23-8",
+        "lov:pbl§23-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-24",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 24,
+      "label": "Kapittel 24",
+      "title": "Kvalitetssikring og kontroll med prosjektering og utførelse av tiltak",
+      "sections": [
+        "lov:pbl§24-1",
+        "lov:pbl§24-2"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-25",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 25,
+      "label": "Kapittel 25",
+      "title": "Tilsyn",
+      "sections": [
+        "lov:pbl§25-1",
+        "lov:pbl§25-2",
+        "lov:pbl§25-3",
+        "lov:pbl§25-4",
+        "lov:pbl§25-5"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-26",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 26,
+      "label": "Kapittel 26",
+      "title": "Opprettelse og endring av eiendom",
+      "sections": [
+        "lov:pbl§26-1"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-27",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 27,
+      "label": "Kapittel 27",
+      "title": "Tilknytning til infrastruktur",
+      "sections": [
+        "lov:pbl§27-1",
+        "lov:pbl§27-2",
+        "lov:pbl§27-3",
+        "lov:pbl§27-4",
+        "lov:pbl§27-5",
+        "lov:pbl§27-6"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-28",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 28,
+      "label": "Kapittel 28",
+      "title": "Krav til byggetomta og ubebygd areal",
+      "sections": [
+        "lov:pbl§28-1",
+        "lov:pbl§28-10",
+        "lov:pbl§28-2",
+        "lov:pbl§28-3",
+        "lov:pbl§28-4",
+        "lov:pbl§28-5",
+        "lov:pbl§28-6",
+        "lov:pbl§28-7",
+        "lov:pbl§28-8",
+        "lov:pbl§28-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-29",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 29,
+      "label": "Kapittel 29",
+      "title": "Krav til tiltaket",
+      "sections": [
+        "lov:pbl§29-1",
+        "lov:pbl§29-10",
+        "lov:pbl§29-11",
+        "lov:pbl§29-12",
+        "lov:pbl§29-2",
+        "lov:pbl§29-3",
+        "lov:pbl§29-4",
+        "lov:pbl§29-5",
+        "lov:pbl§29-6",
+        "lov:pbl§29-7",
+        "lov:pbl§29-7a",
+        "lov:pbl§29-7b",
+        "lov:pbl§29-7c",
+        "lov:pbl§29-8",
+        "lov:pbl§29-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-3",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 3,
+      "label": "Kapittel 3",
+      "title": "Oppgaver og myndighet i planleggingen",
+      "sections": [
+        "lov:pbl§3-1",
+        "lov:pbl§3-2",
+        "lov:pbl§3-3",
+        "lov:pbl§3-4",
+        "lov:pbl§3-5",
+        "lov:pbl§3-6",
+        "lov:pbl§3-7"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-30",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 30,
+      "label": "Kapittel 30",
+      "title": "Krav til særskilte tiltak",
+      "sections": [
+        "lov:pbl§30-1",
+        "lov:pbl§30-2",
+        "lov:pbl§30-3",
+        "lov:pbl§30-4",
+        "lov:pbl§30-5",
+        "lov:pbl§30-6"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-31",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 31,
+      "label": "Kapittel 31",
+      "title": "Krav til eksisterende byggverk og bebygde eiendommer",
+      "sections": [
+        "lov:pbl§31-1",
+        "lov:pbl§31-10",
+        "lov:pbl§31-11",
+        "lov:pbl§31-12",
+        "lov:pbl§31-13",
+        "lov:pbl§31-14",
+        "lov:pbl§31-2",
+        "lov:pbl§31-3",
+        "lov:pbl§31-4",
+        "lov:pbl§31-5",
+        "lov:pbl§31-6",
+        "lov:pbl§31-7",
+        "lov:pbl§31-8",
+        "lov:pbl§31-9"
+      ],
+      "part": 4,
+      "part_title": "Byggesaksdelen"
+    },
+    {
+      "id": "kap:pbl-32",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 32,
+      "label": "Kapittel 32",
+      "title": "Ulovlighetsoppfølging",
+      "sections": [
+        "lov:pbl§32-1",
+        "lov:pbl§32-10",
+        "lov:pbl§32-2",
+        "lov:pbl§32-3",
+        "lov:pbl§32-4",
+        "lov:pbl§32-5",
+        "lov:pbl§32-6",
+        "lov:pbl§32-7",
+        "lov:pbl§32-8",
+        "lov:pbl§32-8a",
+        "lov:pbl§32-9"
+      ],
+      "part": 5,
+      "part_title": "Håndhevings- og gebyrregler"
+    },
+    {
+      "id": "kap:pbl-33",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 33,
+      "label": "Kapittel 33",
+      "title": "Gebyr og undersøkelse på fast eiendom",
+      "sections": [
+        "lov:pbl§33-1",
+        "lov:pbl§33-2"
+      ],
+      "part": 5,
+      "part_title": "Håndhevings- og gebyrregler"
+    },
+    {
+      "id": "kap:pbl-34",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 34,
+      "label": "Kapittel 34",
+      "title": "Ikrafttreden og overgangsbestemmelser",
+      "sections": [
+        "lov:pbl§34-1",
+        "lov:pbl§34-2",
+        "lov:pbl§34-3",
+        "lov:pbl§34-4"
+      ],
+      "part": 6,
+      "part_title": "Sluttbestemmelser"
+    },
+    {
+      "id": "kap:pbl-35",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 35,
+      "label": "Kapittel 35",
+      "title": "Endringer i annet lovverk",
+      "sections": [
+        "lov:pbl§35-1",
+        "lov:pbl§35-2"
+      ],
+      "part": 6,
+      "part_title": "Sluttbestemmelser"
+    },
+    {
+      "id": "kap:pbl-4",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 4,
+      "label": "Kapittel 4",
+      "title": "Generelle utredningskrav",
+      "sections": [
+        "lov:pbl§4-1",
+        "lov:pbl§4-2",
+        "lov:pbl§4-3"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-5",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 5,
+      "label": "Kapittel 5",
+      "title": "Medvirkning i planleggingen",
+      "sections": [
+        "lov:pbl§5-1",
+        "lov:pbl§5-2",
+        "lov:pbl§5-3",
+        "lov:pbl§5-4",
+        "lov:pbl§5-5",
+        "lov:pbl§5-6",
+        "lov:pbl§5-7"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-6",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 6,
+      "label": "Kapittel 6",
+      "title": "Statlige planretningslinjer og planvedtak",
+      "sections": [
+        "lov:pbl§6-1",
+        "lov:pbl§6-2",
+        "lov:pbl§6-3",
+        "lov:pbl§6-4"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-7",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 7,
+      "label": "Kapittel 7",
+      "title": "Regional planstrategi",
+      "sections": [
+        "lov:pbl§7-1",
+        "lov:pbl§7-2"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-8",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 8,
+      "label": "Kapittel 8",
+      "title": "Regional plan og planbestemmelse",
+      "sections": [
+        "lov:pbl§8-1",
+        "lov:pbl§8-2",
+        "lov:pbl§8-3",
+        "lov:pbl§8-4",
+        "lov:pbl§8-5"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-9",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": 9,
+      "label": "Kapittel 9",
+      "title": "Interkommunalt plansamarbeid",
+      "sections": [
+        "lov:pbl§9-1",
+        "lov:pbl§9-2",
+        "lov:pbl§9-3",
+        "lov:pbl§9-4",
+        "lov:pbl§9-5",
+        "lov:pbl§9-6",
+        "lov:pbl§9-7"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
     {
       "id": "begrep:ansvarsrett",
       "type": "concept",
@@ -3884,7 +4543,10 @@
       "type": "law_section",
       "law": "pbl",
       "section": "1-1",
-      "label": "pbl. § 1-1"
+      "label": "pbl. § 1-1",
+      "title": "Lovens formål",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-12",
@@ -3898,168 +4560,420 @@
       "type": "law_section",
       "law": "pbl",
       "section": "1-2",
-      "label": "pbl. § 1-2"
+      "label": "pbl. § 1-2",
+      "title": "Lovens virkeområde",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-3",
       "type": "law_section",
       "law": "pbl",
       "section": "1-3",
-      "label": "pbl. § 1-3"
+      "label": "pbl. § 1-3",
+      "title": "Tiltak som er unntatt fra loven",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-4",
       "type": "law_section",
       "law": "pbl",
       "section": "1-4",
-      "label": "pbl. § 1-4"
+      "label": "pbl. § 1-4",
+      "title": "Plan- og bygningsmyndighetenes oppgaver og andre myndigheters plikter overfor plan- og bygningsmyndighetene",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-5",
       "type": "law_section",
       "law": "pbl",
       "section": "1-5",
-      "label": "pbl. § 1-5"
+      "label": "pbl. § 1-5",
+      "title": "Virkninger av planer",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-6",
       "type": "law_section",
       "law": "pbl",
       "section": "1-6",
-      "label": "pbl. § 1-6"
+      "label": "pbl. § 1-6",
+      "title": "Tiltak",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§1-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "1-7",
+      "label": "pbl. § 1-7",
+      "title": "Felles behandling av plan- og byggesak",
+      "chapter": "kap:pbl-1",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§1-8",
       "type": "law_section",
       "law": "pbl",
       "section": "1-8",
-      "label": "pbl. § 1-8"
+      "label": "pbl. § 1-8",
+      "title": "Forbud mot tiltak mv. langs sjø og vassdrag",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§1-9",
       "type": "law_section",
       "law": "pbl",
       "section": "1-9",
-      "label": "pbl. § 1-9"
+      "label": "pbl. § 1-9",
+      "title": "Forholdet til forvaltningsloven og klage",
+      "chapter": "kap:pbl-1",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§10-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "10-1",
+      "label": "pbl. § 10-1",
+      "title": "Kommunal planstrategi",
+      "chapter": "kap:pbl-10",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§11-1",
       "type": "law_section",
       "law": "pbl",
       "section": "11-1",
-      "label": "pbl. § 11-1"
+      "label": "pbl. § 11-1",
+      "title": "Kommuneplan",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-10",
       "type": "law_section",
       "law": "pbl",
       "section": "11-10",
-      "label": "pbl. § 11-10"
+      "label": "pbl. § 11-10",
+      "title": "Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§11-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-11",
+      "label": "pbl. § 11-11",
+      "title": "Bestemmelser til arealformål etter § 11-7 nr. 5 og 6",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-12",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-12",
+      "label": "pbl. § 11-12",
+      "title": "Behandling av kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-13",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-13",
+      "label": "pbl. § 11-13",
+      "title": "Innsigelse og vedtak av departementet",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-14",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-14",
+      "label": "pbl. § 11-14",
+      "title": "Endring og oppheving av kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-15",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-15",
+      "label": "pbl. § 11-15",
+      "title": "Statlig arealplan",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-16",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-16",
+      "label": "pbl. § 11-16",
+      "title": "Unntak fra plankrav",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-17",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-17",
+      "label": "pbl. § 11-17",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§11-2",
       "type": "law_section",
       "law": "pbl",
       "section": "11-2",
-      "label": "pbl. § 11-2"
+      "label": "pbl. § 11-2",
+      "title": "Kommuneplanens samfunnsdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-3",
       "type": "law_section",
       "law": "pbl",
       "section": "11-3",
-      "label": "pbl. § 11-3"
+      "label": "pbl. § 11-3",
+      "title": "Virkning av kommuneplanens samfunnsdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§11-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-4",
+      "label": "pbl. § 11-4",
+      "title": "Revisjon av kommuneplanens samfunnsdel og kommunedelplan",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§11-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-5",
+      "label": "pbl. § 11-5",
+      "title": "Kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§11-6",
       "type": "law_section",
       "law": "pbl",
       "section": "11-6",
-      "label": "pbl. § 11-6"
+      "label": "pbl. § 11-6",
+      "title": "Rettsvirkning av kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-7",
       "type": "law_section",
       "law": "pbl",
       "section": "11-7",
-      "label": "pbl. § 11-7"
+      "label": "pbl. § 11-7",
+      "title": "Arealformål i kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-8",
       "type": "law_section",
       "law": "pbl",
       "section": "11-8",
-      "label": "pbl. § 11-8"
+      "label": "pbl. § 11-8",
+      "title": "Hensynssoner",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-9",
       "type": "law_section",
       "law": "pbl",
       "section": "11-9",
-      "label": "pbl. § 11-9"
+      "label": "pbl. § 11-9",
+      "title": "Generelle bestemmelser til kommuneplanens arealdel",
+      "chapter": "kap:pbl-11",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§12-1",
       "type": "law_section",
       "law": "pbl",
       "section": "12-1",
-      "label": "pbl. § 12-1"
+      "label": "pbl. § 12-1",
+      "title": "Reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§12-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-10",
+      "label": "pbl. § 12-10",
+      "title": "Behandling av reguleringsplanforslag",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-11",
+      "label": "pbl. § 12-11",
+      "title": "Reguleringsplanforslag fra private",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§12-12",
       "type": "law_section",
       "law": "pbl",
       "section": "12-12",
-      "label": "pbl. § 12-12"
+      "label": "pbl. § 12-12",
+      "title": "Vedtak av reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§12-13",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-13",
+      "label": "pbl. § 12-13",
+      "title": "Innsigelse og vedtak av departementet",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§12-14",
       "type": "law_section",
       "law": "pbl",
       "section": "12-14",
-      "label": "pbl. § 12-14"
+      "label": "pbl. § 12-14",
+      "title": "Endring og oppheving av reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§12-15",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-15",
+      "label": "pbl. § 12-15",
+      "title": "Frist for vedtak av detaljregulering",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§12-2",
       "type": "law_section",
       "law": "pbl",
       "section": "12-2",
-      "label": "pbl. § 12-2"
+      "label": "pbl. § 12-2",
+      "title": "Områderegulering",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§12-3",
       "type": "law_section",
       "law": "pbl",
       "section": "12-3",
-      "label": "pbl. § 12-3"
+      "label": "pbl. § 12-3",
+      "title": "Detaljregulering",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§12-4",
       "type": "law_section",
       "law": "pbl",
       "section": "12-4",
-      "label": "pbl. § 12-4"
+      "label": "pbl. § 12-4",
+      "title": "Rettsvirkning av reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§12-5",
       "type": "law_section",
       "law": "pbl",
       "section": "12-5",
-      "label": "pbl. § 12-5"
+      "label": "pbl. § 12-5",
+      "title": "Arealformål i reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§12-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-6",
+      "label": "pbl. § 12-6",
+      "title": "Hensynssoner i reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§12-7",
       "type": "law_section",
       "law": "pbl",
       "section": "12-7",
-      "label": "pbl. § 12-7"
+      "label": "pbl. § 12-7",
+      "title": "Bestemmelser i reguleringsplan",
+      "chapter": "kap:pbl-12",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§12-8",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-8",
+      "label": "pbl. § 12-8",
+      "title": "Oppstart av reguleringsplanarbeid",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12-9",
+      "label": "pbl. § 12-9",
+      "title": "Behandling av planprogram for reguleringsplaner med vesentlige virkninger",
+      "chapter": "kap:pbl-12",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§13-1",
       "type": "law_section",
       "law": "pbl",
       "section": "13-1",
-      "label": "pbl. § 13-1"
+      "label": "pbl. § 13-1",
+      "title": "Midlertidig forbud mot tiltak",
+      "chapter": "kap:pbl-13",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§13-15",
@@ -4073,14 +4987,30 @@
       "type": "law_section",
       "law": "pbl",
       "section": "13-2",
-      "label": "pbl. § 13-2"
+      "label": "pbl. § 13-2",
+      "title": "Varighet",
+      "chapter": "kap:pbl-13",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§13-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "13-3",
+      "label": "pbl. § 13-3",
+      "title": "Erstatning",
+      "chapter": "kap:pbl-13",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§13-4",
       "type": "law_section",
       "law": "pbl",
       "section": "13-4",
-      "label": "pbl. § 13-4"
+      "label": "pbl. § 13-4",
+      "title": "Forlengelse",
+      "chapter": "kap:pbl-13",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§13-5",
@@ -4097,522 +5027,1174 @@
       "label": "pbl. § 13-9"
     },
     {
+      "id": "lov:pbl§14-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "14-1",
+      "label": "pbl. § 14-1",
+      "title": "Formål",
+      "chapter": "kap:pbl-14",
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§14-2",
       "type": "law_section",
       "law": "pbl",
       "section": "14-2",
-      "label": "pbl. § 14-2"
+      "label": "pbl. § 14-2",
+      "title": "Virkeområde",
+      "chapter": "kap:pbl-14",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§14-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "14-3",
+      "label": "pbl. § 14-3",
+      "title": "Forskrift om konsekvensutredninger",
+      "chapter": "kap:pbl-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§14-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "14-4",
+      "label": "pbl. § 14-4",
+      "title": "Ivaretakelse av naturmangfold",
+      "chapter": "kap:pbl-14",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§14-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "14-5",
+      "label": "pbl. § 14-5",
+      "title": "Oppfyllelse av vedtak om konsekvensutredning",
+      "chapter": "kap:pbl-14",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§14-6",
       "type": "law_section",
       "law": "pbl",
       "section": "14-6",
-      "label": "pbl. § 14-6"
+      "label": "pbl. § 14-6",
+      "title": "Kostnader",
+      "chapter": "kap:pbl-14",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§15-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "15-1",
+      "label": "pbl. § 15-1",
+      "title": "Grunneierens rett til å kreve innløsning ved kommuneplanens arealdel",
+      "chapter": "kap:pbl-15",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§15-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "15-2",
+      "label": "pbl. § 15-2",
+      "title": "Grunneierens rett til å kreve innløsning ved reguleringsplan",
+      "chapter": "kap:pbl-15",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§15-3",
       "type": "law_section",
       "law": "pbl",
       "section": "15-3",
-      "label": "pbl. § 15-3"
+      "label": "pbl. § 15-3",
+      "title": "Ekspropriasjon til gjennomføring av reguleringsplan",
+      "chapter": "kap:pbl-15",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§15-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "15-4",
+      "label": "pbl. § 15-4",
+      "title": "Erstatning",
+      "chapter": "kap:pbl-15",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§15-5",
       "type": "law_section",
       "law": "pbl",
       "section": "15-5",
-      "label": "pbl. § 15-5"
+      "label": "pbl. § 15-5",
+      "title": "Ekspropriasjon i andre tilfeller",
+      "chapter": "kap:pbl-15",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§15-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "15-6",
+      "label": "pbl. § 15-6",
+      "title": "Fredete eiendommer",
+      "chapter": "kap:pbl-15",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§15-7",
       "type": "law_section",
       "law": "pbl",
       "section": "15-7",
-      "label": "pbl. § 15-7"
+      "label": "pbl. § 15-7",
+      "title": "Kommunens rett til å foreta eller besørge opparbeidelse",
+      "chapter": "kap:pbl-15",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§15-8",
       "type": "law_section",
       "law": "pbl",
       "section": "15-8",
-      "label": "pbl. § 15-8"
+      "label": "pbl. § 15-8",
+      "title": "Refusjon",
+      "chapter": "kap:pbl-15",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§16-1",
       "type": "law_section",
       "law": "pbl",
       "section": "16-1",
-      "label": "pbl. § 16-1"
+      "label": "pbl. § 16-1",
+      "title": "Definisjon",
+      "chapter": "kap:pbl-16",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§16-2",
       "type": "law_section",
       "law": "pbl",
       "section": "16-2",
-      "label": "pbl. § 16-2"
+      "label": "pbl. § 16-2",
+      "title": "Forutsetninger for bruk av utbyggingsavtaler",
+      "chapter": "kap:pbl-16",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§16-3",
       "type": "law_section",
       "law": "pbl",
       "section": "16-3",
-      "label": "pbl. § 16-3"
+      "label": "pbl. § 16-3",
+      "title": "Avtalens innhold",
+      "chapter": "kap:pbl-16",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§16-4",
       "type": "law_section",
       "law": "pbl",
       "section": "16-4",
-      "label": "pbl. § 16-4"
+      "label": "pbl. § 16-4",
+      "title": "Saksbehandling og offentlighet",
+      "chapter": "kap:pbl-16",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§16-5",
       "type": "law_section",
       "law": "pbl",
       "section": "16-5",
-      "label": "pbl. § 16-5"
+      "label": "pbl. § 16-5",
+      "title": "Klage",
+      "chapter": "kap:pbl-16",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§16-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "16-6",
+      "label": "pbl. § 16-6",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-16",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§17-1",
       "type": "law_section",
       "law": "pbl",
       "section": "17-1",
-      "label": "pbl. § 17-1"
+      "label": "pbl. § 17-1",
+      "title": "Opparbeidelsesplikt for veg, vann- og avløpsanlegg",
+      "chapter": "kap:pbl-17",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§17-2",
       "type": "law_section",
       "law": "pbl",
       "section": "17-2",
-      "label": "pbl. § 17-2"
+      "label": "pbl. § 17-2",
+      "title": "Kommunens adgang til å stille krav om opparbeidelse av uteoppholdsareal",
+      "chapter": "kap:pbl-17",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§17-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "17-3",
+      "label": "pbl. § 17-3",
+      "title": "Refusjon av opparbeidelseskostnader",
+      "chapter": "kap:pbl-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "17-4",
+      "label": "pbl. § 17-4",
+      "title": "Krav ved opparbeidelse av privat parkerings-, avkjørsels- og snuareal",
+      "chapter": "kap:pbl-17",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "17-5",
+      "label": "pbl. § 17-5",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-17",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§18-1",
       "type": "law_section",
       "law": "pbl",
       "section": "18-1",
-      "label": "pbl. § 18-1"
+      "label": "pbl. § 18-1",
+      "title": "Refusjonsenheten",
+      "chapter": "kap:pbl-18",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§18-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-10",
+      "label": "pbl. § 18-10",
+      "title": "Foreløpig beregning av refusjonsandel",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§18-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-11",
+      "label": "pbl. § 18-11",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§18-2",
       "type": "law_section",
       "law": "pbl",
       "section": "18-2",
-      "label": "pbl. § 18-2"
+      "label": "pbl. § 18-2",
+      "title": "Refusjonsberettigede tiltak",
+      "chapter": "kap:pbl-18",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§18-3",
       "type": "law_section",
       "law": "pbl",
       "section": "18-3",
-      "label": "pbl. § 18-3"
+      "label": "pbl. § 18-3",
+      "title": "Refusjonsgrunnlaget",
+      "chapter": "kap:pbl-18",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§18-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-4",
+      "label": "pbl. § 18-4",
+      "title": "Fastsettelse av refusjonsbeløpet",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§18-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-5",
+      "label": "pbl. § 18-5",
+      "title": "Prinsipper for fordeling",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§18-6",
       "type": "law_section",
       "law": "pbl",
       "section": "18-6",
-      "label": "pbl. § 18-6"
+      "label": "pbl. § 18-6",
+      "title": "Refusjonsvedtak",
+      "chapter": "kap:pbl-18",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§18-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-7",
+      "label": "pbl. § 18-7",
+      "title": "Klage",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§18-8",
       "type": "law_section",
       "law": "pbl",
       "section": "18-8",
-      "label": "pbl. § 18-8"
+      "label": "pbl. § 18-8",
+      "title": "Panterett",
+      "chapter": "kap:pbl-18",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§18-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "18-9",
+      "label": "pbl. § 18-9",
+      "title": "Betaling av refusjon",
+      "chapter": "kap:pbl-18",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§19-1",
       "type": "law_section",
       "law": "pbl",
       "section": "19-1",
-      "label": "pbl. § 19-1"
+      "label": "pbl. § 19-1",
+      "title": "Søknad om dispensasjon",
+      "chapter": "kap:pbl-19",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§19-2",
       "type": "law_section",
       "law": "pbl",
       "section": "19-2",
-      "label": "pbl. § 19-2"
+      "label": "pbl. § 19-2",
+      "title": "Dispensasjonsvedtaket",
+      "chapter": "kap:pbl-19",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§19-3",
       "type": "law_section",
       "law": "pbl",
       "section": "19-3",
-      "label": "pbl. § 19-3"
+      "label": "pbl. § 19-3",
+      "title": "Midlertidig dispensasjon",
+      "chapter": "kap:pbl-19",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "19-4",
+      "label": "pbl. § 19-4",
+      "title": "Dispensasjonsmyndigheten",
+      "chapter": "kap:pbl-19",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§2-1",
       "type": "law_section",
       "law": "pbl",
       "section": "2-1",
-      "label": "pbl. § 2-1"
+      "label": "pbl. § 2-1",
+      "title": "Kart og stedfestet informasjon",
+      "chapter": "kap:pbl-2",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§2-2",
       "type": "law_section",
       "law": "pbl",
       "section": "2-2",
-      "label": "pbl. § 2-2"
+      "label": "pbl. § 2-2",
+      "title": "Krav til kart og geodata fra kommunen",
+      "chapter": "kap:pbl-2",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§2-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "2-3",
+      "label": "pbl. § 2-3",
+      "title": "Krav til den som utfører eller lar utføre tiltak",
+      "chapter": "kap:pbl-2",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§20-1",
       "type": "law_section",
       "law": "pbl",
       "section": "20-1",
-      "label": "pbl. § 20-1"
+      "label": "pbl. § 20-1",
+      "title": "Tiltak som omfattes av byggesaksbestemmelsene",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "20-10",
+      "label": "pbl. § 20-10",
+      "title": "Unntak fra søknadsplikt for oppføring av bygninger mv. til bruk for fordrevne fra Ukraina",
+      "chapter": "kap:pbl-20",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§20-2",
       "type": "law_section",
       "law": "pbl",
       "section": "20-2",
-      "label": "pbl. § 20-2"
+      "label": "pbl. § 20-2",
+      "title": "Søknadsplikt",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§20-3",
       "type": "law_section",
       "law": "pbl",
       "section": "20-3",
-      "label": "pbl. § 20-3"
+      "label": "pbl. § 20-3",
+      "title": "Krav om bruk av ansvarlige foretak",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§20-4",
       "type": "law_section",
       "law": "pbl",
       "section": "20-4",
-      "label": "pbl. § 20-4"
+      "label": "pbl. § 20-4",
+      "title": "Søknadspliktige tiltak som kan forestås av tiltakshaver",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§20-5",
       "type": "law_section",
       "law": "pbl",
       "section": "20-5",
-      "label": "pbl. § 20-5"
+      "label": "pbl. § 20-5",
+      "title": "Tiltak som ikke krever søknad og tillatelse",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§20-6",
       "type": "law_section",
       "law": "pbl",
       "section": "20-6",
-      "label": "pbl. § 20-6"
+      "label": "pbl. § 20-6",
+      "title": "Unntak fra krav i loven for visse tiltak som behandles etter andre lover",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "20-7",
+      "label": "pbl. § 20-7",
+      "title": "Forholdet til Forsvaret",
+      "chapter": "kap:pbl-20",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§20-8",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "20-8",
+      "label": "pbl. § 20-8",
+      "title": "Unntak for tiltak som omfattes av sikkerhetsloven",
+      "chapter": "kap:pbl-20",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§20-9",
       "type": "law_section",
       "law": "pbl",
       "section": "20-9",
-      "label": "pbl. § 20-9"
+      "label": "pbl. § 20-9",
+      "title": "(Opphevet)",
+      "chapter": "kap:pbl-20",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-1",
       "type": "law_section",
       "law": "pbl",
       "section": "21-1",
-      "label": "pbl. § 21-1"
+      "label": "pbl. § 21-1",
+      "title": "Forhåndskonferanse",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-10",
       "type": "law_section",
       "law": "pbl",
       "section": "21-10",
-      "label": "pbl. § 21-10"
+      "label": "pbl. § 21-10",
+      "title": "Sluttkontroll og ferdigattest",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-2",
       "type": "law_section",
       "law": "pbl",
       "section": "21-2",
-      "label": "pbl. § 21-2"
+      "label": "pbl. § 21-2",
+      "title": "Søknad om tillatelse",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-3",
       "type": "law_section",
       "law": "pbl",
       "section": "21-3",
-      "label": "pbl. § 21-3"
+      "label": "pbl. § 21-3",
+      "title": "Nabovarsel",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-4",
       "type": "law_section",
       "law": "pbl",
       "section": "21-4",
-      "label": "pbl. § 21-4"
+      "label": "pbl. § 21-4",
+      "title": "Behandling av søknad i kommunen",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-5",
       "type": "law_section",
       "law": "pbl",
       "section": "21-5",
-      "label": "pbl. § 21-5"
+      "label": "pbl. § 21-5",
+      "title": "Forholdet til andre myndigheter",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-6",
       "type": "law_section",
       "law": "pbl",
       "section": "21-6",
-      "label": "pbl. § 21-6"
+      "label": "pbl. § 21-6",
+      "title": "Privatrettslige forhold",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-7",
       "type": "law_section",
       "law": "pbl",
       "section": "21-7",
-      "label": "pbl. § 21-7"
+      "label": "pbl. § 21-7",
+      "title": "Tidsfrister for saksbehandlingen",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-8",
       "type": "law_section",
       "law": "pbl",
       "section": "21-8",
-      "label": "pbl. § 21-8"
+      "label": "pbl. § 21-8",
+      "title": "Tidsfrister ved forskrift",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§21-9",
       "type": "law_section",
       "law": "pbl",
       "section": "21-9",
-      "label": "pbl. § 21-9"
+      "label": "pbl. § 21-9",
+      "title": "Bortfall av tillatelse",
+      "chapter": "kap:pbl-21",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§22-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "22-1",
+      "label": "pbl. § 22-1",
+      "title": "Sentral godkjenning for ansvarsrett",
+      "chapter": "kap:pbl-22",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§22-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "22-2",
+      "label": "pbl. § 22-2",
+      "title": "Tilbaketrekking av sentral godkjenning",
+      "chapter": "kap:pbl-22",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§22-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "22-3",
+      "label": "pbl. § 22-3",
+      "title": "Forskrift om krav for sentral godkjenning",
+      "chapter": "kap:pbl-22",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§22-4",
       "type": "law_section",
       "law": "pbl",
       "section": "22-4",
-      "label": "pbl. § 22-4"
+      "label": "pbl. § 22-4",
+      "title": "Overtredelsesgebyr",
+      "chapter": "kap:pbl-22",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§22-5",
       "type": "law_section",
       "law": "pbl",
       "section": "22-5",
-      "label": "pbl. § 22-5"
+      "label": "pbl. § 22-5",
+      "title": "Saksbehandling og organisering",
+      "chapter": "kap:pbl-22",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§23-1",
       "type": "law_section",
       "law": "pbl",
       "section": "23-1",
-      "label": "pbl. § 23-1"
+      "label": "pbl. § 23-1",
+      "title": "Tiltakshavers ansvar",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§23-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "23-2",
+      "label": "pbl. § 23-2",
+      "title": "Ansvarlige foretak",
+      "chapter": "kap:pbl-23",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§23-3",
       "type": "law_section",
       "law": "pbl",
       "section": "23-3",
-      "label": "pbl. § 23-3"
+      "label": "pbl. § 23-3",
+      "title": "Kvalifikasjonskrav",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§23-4",
       "type": "law_section",
       "law": "pbl",
       "section": "23-4",
-      "label": "pbl. § 23-4"
+      "label": "pbl. § 23-4",
+      "title": "Ansvarlig søker",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§23-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "23-5",
+      "label": "pbl. § 23-5",
+      "title": "Ansvarlig prosjekterende",
+      "chapter": "kap:pbl-23",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§23-6",
       "type": "law_section",
       "law": "pbl",
       "section": "23-6",
-      "label": "pbl. § 23-6"
+      "label": "pbl. § 23-6",
+      "title": "Ansvarlig utførende",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§23-7",
       "type": "law_section",
       "law": "pbl",
       "section": "23-7",
-      "label": "pbl. § 23-7"
+      "label": "pbl. § 23-7",
+      "title": "Ansvarlig kontrollerende",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§23-8",
       "type": "law_section",
       "law": "pbl",
       "section": "23-8",
-      "label": "pbl. § 23-8"
+      "label": "pbl. § 23-8",
+      "title": "Ansvarsrett",
+      "chapter": "kap:pbl-23",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§23-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "23-9",
+      "label": "pbl. § 23-9",
+      "title": "Register over foretak med ansvarsrett",
+      "chapter": "kap:pbl-23",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§24-1",
       "type": "law_section",
       "law": "pbl",
       "section": "24-1",
-      "label": "pbl. § 24-1"
+      "label": "pbl. § 24-1",
+      "title": "Kvalitetssikring og kontroll med prosjektering og utførelse",
+      "chapter": "kap:pbl-24",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§24-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "24-2",
+      "label": "pbl. § 24-2",
+      "title": "Gjennomføring av kontroll",
+      "chapter": "kap:pbl-24",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§25-1",
       "type": "law_section",
       "law": "pbl",
       "section": "25-1",
-      "label": "pbl. § 25-1"
+      "label": "pbl. § 25-1",
+      "title": "Tilsynsplikt",
+      "chapter": "kap:pbl-25",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§25-2",
       "type": "law_section",
       "law": "pbl",
       "section": "25-2",
-      "label": "pbl. § 25-2"
+      "label": "pbl. § 25-2",
+      "title": "Tilsynets innhold og omfang",
+      "chapter": "kap:pbl-25",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§25-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "25-3",
+      "label": "pbl. § 25-3",
+      "title": "Departementets tilsyn",
+      "chapter": "kap:pbl-25",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§25-4",
       "type": "law_section",
       "law": "pbl",
       "section": "25-4",
-      "label": "pbl. § 25-4"
+      "label": "pbl. § 25-4",
+      "title": "Tilsyn med eksisterende byggverk og arealer",
+      "chapter": "kap:pbl-25",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§25-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "25-5",
+      "label": "pbl. § 25-5",
+      "title": "Plikt til å gi opplysninger og adgang",
+      "chapter": "kap:pbl-25",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§26-1",
       "type": "law_section",
       "law": "pbl",
       "section": "26-1",
-      "label": "pbl. § 26-1"
+      "label": "pbl. § 26-1",
+      "title": "Opprettelse og endring av eiendom",
+      "chapter": "kap:pbl-26",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§27-1",
       "type": "law_section",
       "law": "pbl",
       "section": "27-1",
-      "label": "pbl. § 27-1"
+      "label": "pbl. § 27-1",
+      "title": "Vannforsyning",
+      "chapter": "kap:pbl-27",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§27-2",
       "type": "law_section",
       "law": "pbl",
       "section": "27-2",
-      "label": "pbl. § 27-2"
+      "label": "pbl. § 27-2",
+      "title": "Avløp",
+      "chapter": "kap:pbl-27",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§27-3",
       "type": "law_section",
       "law": "pbl",
       "section": "27-3",
-      "label": "pbl. § 27-3"
+      "label": "pbl. § 27-3",
+      "title": "Tilknytning til private vann- og avløpsanlegg",
+      "chapter": "kap:pbl-27",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§27-4",
       "type": "law_section",
       "law": "pbl",
       "section": "27-4",
-      "label": "pbl. § 27-4"
+      "label": "pbl. § 27-4",
+      "title": "Atkomst",
+      "chapter": "kap:pbl-27",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§27-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "27-5",
+      "label": "pbl. § 27-5",
+      "title": "Fjernvarmeanlegg",
+      "chapter": "kap:pbl-27",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§27-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "27-6",
+      "label": "pbl. § 27-6",
+      "title": "Forskrifter om tilknytning",
+      "chapter": "kap:pbl-27",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§28-1",
       "type": "law_section",
       "law": "pbl",
       "section": "28-1",
-      "label": "pbl. § 28-1"
+      "label": "pbl. § 28-1",
+      "title": "Byggegrunn, miljøforhold mv.",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§28-10",
       "type": "law_section",
       "law": "pbl",
       "section": "28-10",
-      "label": "pbl. § 28-10"
+      "label": "pbl. § 28-10",
+      "title": "Håndtering av overvann",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§28-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "28-2",
+      "label": "pbl. § 28-2",
+      "title": "Sikringstiltak ved bygge- og gravearbeid",
+      "chapter": "kap:pbl-28",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§28-3",
       "type": "law_section",
       "law": "pbl",
       "section": "28-3",
-      "label": "pbl. § 28-3"
+      "label": "pbl. § 28-3",
+      "title": "Tiltak på nabogrunn",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§28-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "28-4",
+      "label": "pbl. § 28-4",
+      "title": "Gjerde",
+      "chapter": "kap:pbl-28",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§28-5",
       "type": "law_section",
       "law": "pbl",
       "section": "28-5",
-      "label": "pbl. § 28-5"
+      "label": "pbl. § 28-5",
+      "title": "Orden på ubebygd areal. Sikringstiltak",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§28-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "28-6",
+      "label": "pbl. § 28-6",
+      "title": "Sikring av basseng, brønn og dam",
+      "chapter": "kap:pbl-28",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§28-7",
       "type": "law_section",
       "law": "pbl",
       "section": "28-7",
-      "label": "pbl. § 28-7"
+      "label": "pbl. § 28-7",
+      "title": "Den ubebygde del av tomta. Fellesareal",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§28-8",
       "type": "law_section",
       "law": "pbl",
       "section": "28-8",
-      "label": "pbl. § 28-8"
+      "label": "pbl. § 28-8",
+      "title": "Forskrifter om ivaretakelse av miljø",
+      "chapter": "kap:pbl-28",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§28-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "28-9",
+      "label": "pbl. § 28-9",
+      "title": "Forskrift om inndeling av campingplasser i parseller og etablering av branngater",
+      "chapter": "kap:pbl-28",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§29-1",
       "type": "law_section",
       "law": "pbl",
       "section": "29-1",
-      "label": "pbl. § 29-1"
+      "label": "pbl. § 29-1",
+      "title": "Utforming av tiltak",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§29-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "29-10",
+      "label": "pbl. § 29-10",
+      "title": "Forskrifter om ivaretakelse av miljø",
+      "chapter": "kap:pbl-29",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§29-11",
       "type": "law_section",
       "law": "pbl",
       "section": "29-11",
-      "label": "pbl. § 29-11"
+      "label": "pbl. § 29-11",
+      "title": "Krav til tiltak som hindrer at tillatelse kan nyttes",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§29-12",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "29-12",
+      "label": "pbl. § 29-12",
+      "title": "Forskrifter",
+      "chapter": "kap:pbl-29",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§29-2",
       "type": "law_section",
       "law": "pbl",
       "section": "29-2",
-      "label": "pbl. § 29-2"
+      "label": "pbl. § 29-2",
+      "title": "Visuelle kvaliteter",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-3",
       "type": "law_section",
       "law": "pbl",
       "section": "29-3",
-      "label": "pbl. § 29-3"
+      "label": "pbl. § 29-3",
+      "title": "Krav til universell utforming og individuelle tilpasninger",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-4",
       "type": "law_section",
       "law": "pbl",
       "section": "29-4",
-      "label": "pbl. § 29-4"
+      "label": "pbl. § 29-4",
+      "title": "Byggverkets plassering, høyde og avstand fra nabogrense",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-5",
       "type": "law_section",
       "law": "pbl",
       "section": "29-5",
-      "label": "pbl. § 29-5"
+      "label": "pbl. § 29-5",
+      "title": "Tekniske krav",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-6",
       "type": "law_section",
       "law": "pbl",
       "section": "29-6",
-      "label": "pbl. § 29-6"
+      "label": "pbl. § 29-6",
+      "title": "Tekniske installasjoner og anlegg",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-7",
       "type": "law_section",
       "law": "pbl",
       "section": "29-7",
-      "label": "pbl. § 29-7"
+      "label": "pbl. § 29-7",
+      "title": "Krav til produkter til byggverk",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§29-7a",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "29-7a",
+      "label": "pbl. § 29-7a",
+      "title": "Tilsyn med produkter til byggverk",
+      "chapter": "kap:pbl-29",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§29-7b",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "29-7b",
+      "label": "pbl. § 29-7b",
+      "title": "Tvangsmulkt",
+      "chapter": "kap:pbl-29",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§29-7c",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "29-7c",
+      "label": "pbl. § 29-7c",
+      "title": "Overtredelsesgebyr",
+      "chapter": "kap:pbl-29",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§29-8",
       "type": "law_section",
       "law": "pbl",
       "section": "29-8",
-      "label": "pbl. § 29-8"
+      "label": "pbl. § 29-8",
+      "title": "Krav til forsvarlig avfallshåndtering",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§29-9",
       "type": "law_section",
       "law": "pbl",
       "section": "29-9",
-      "label": "pbl. § 29-9"
+      "label": "pbl. § 29-9",
+      "title": "Heis, rulletrapp og rullende fortau. Sikkerhetskontroll",
+      "chapter": "kap:pbl-29",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§3-1",
       "type": "law_section",
       "law": "pbl",
       "section": "3-1",
-      "label": "pbl. § 3-1"
+      "label": "pbl. § 3-1",
+      "title": "Oppgaver og hensyn i planlegging etter loven",
+      "chapter": "kap:pbl-3",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§3-11",
@@ -4626,28 +6208,60 @@
       "type": "law_section",
       "law": "pbl",
       "section": "3-2",
-      "label": "pbl. § 3-2"
+      "label": "pbl. § 3-2",
+      "title": "Ansvar og bistand i planleggingen",
+      "chapter": "kap:pbl-3",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§3-3",
       "type": "law_section",
       "law": "pbl",
       "section": "3-3",
-      "label": "pbl. § 3-3"
+      "label": "pbl. § 3-3",
+      "title": "Kommunens planoppgaver og planleggingsmyndighet",
+      "chapter": "kap:pbl-3",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§3-4",
       "type": "law_section",
       "law": "pbl",
       "section": "3-4",
-      "label": "pbl. § 3-4"
+      "label": "pbl. § 3-4",
+      "title": "Regionens planoppgaver og planleggingsmyndighet",
+      "chapter": "kap:pbl-3",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§3-5",
       "type": "law_section",
       "law": "pbl",
       "section": "3-5",
-      "label": "pbl. § 3-5"
+      "label": "pbl. § 3-5",
+      "title": "Statlige planoppgaver og planleggingsmyndighet",
+      "chapter": "kap:pbl-3",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§3-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "3-6",
+      "label": "pbl. § 3-6",
+      "title": "Felles planleggingsoppgaver",
+      "chapter": "kap:pbl-3",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§3-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "3-7",
+      "label": "pbl. § 3-7",
+      "title": "Overføring av planforberedelse til statlig eller regional myndighet",
+      "chapter": "kap:pbl-3",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§3-8",
@@ -4661,7 +6275,10 @@
       "type": "law_section",
       "law": "pbl",
       "section": "30-1",
-      "label": "pbl. § 30-1"
+      "label": "pbl. § 30-1",
+      "title": "Driftsbygninger i landbruket",
+      "chapter": "kap:pbl-30",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§30-11",
@@ -4675,182 +6292,390 @@
       "type": "law_section",
       "law": "pbl",
       "section": "30-2",
-      "label": "pbl. § 30-2"
+      "label": "pbl. § 30-2",
+      "title": "Byggverk som medfører fare eller særlig ulempe",
+      "chapter": "kap:pbl-30",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§30-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "30-3",
+      "label": "pbl. § 30-3",
+      "title": "Skilt- og reklameinnretninger",
+      "chapter": "kap:pbl-30",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§30-4",
       "type": "law_section",
       "law": "pbl",
       "section": "30-4",
-      "label": "pbl. § 30-4"
+      "label": "pbl. § 30-4",
+      "title": "Varige konstruksjoner og anlegg",
+      "chapter": "kap:pbl-30",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§30-5",
       "type": "law_section",
       "law": "pbl",
       "section": "30-5",
-      "label": "pbl. § 30-5"
+      "label": "pbl. § 30-5",
+      "title": "Midlertidige bygninger, konstruksjoner eller anlegg",
+      "chapter": "kap:pbl-30",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§30-6",
       "type": "law_section",
       "law": "pbl",
       "section": "30-6",
-      "label": "pbl. § 30-6"
+      "label": "pbl. § 30-6",
+      "title": "Forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg",
+      "chapter": "kap:pbl-30",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-1",
       "type": "law_section",
       "law": "pbl",
       "section": "31-1",
-      "label": "pbl. § 31-1"
+      "label": "pbl. § 31-1",
+      "title": "Plikt til å holde byggverk og installasjoner i forsvarlig stand",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§31-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-10",
+      "label": "pbl. § 31-10",
+      "title": "Rivningspålegg ved forfall",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§31-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-11",
+      "label": "pbl. § 31-11",
+      "title": "Plan- og bygningsmyndighetenes rett til å sørge for riving og fjerning",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§31-12",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-12",
+      "label": "pbl. § 31-12",
+      "title": "Forskrift om kommunens adgang til å pålegge dokumentasjon og utbedring",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§31-13",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-13",
+      "label": "pbl. § 31-13",
+      "title": "Forskrift med krav om universell utforming",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§31-14",
       "type": "law_section",
       "law": "pbl",
       "section": "31-14",
-      "label": "pbl. § 31-14"
+      "label": "pbl. § 31-14",
+      "title": "Pålegg om tiltak mot overvann på bebygd eiendom",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-2",
       "type": "law_section",
       "law": "pbl",
       "section": "31-2",
-      "label": "pbl. § 31-2"
+      "label": "pbl. § 31-2",
+      "title": "Krav som skal være oppfylt ved tiltak på eksisterende byggverk",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-3",
       "type": "law_section",
       "law": "pbl",
       "section": "31-3",
-      "label": "pbl. § 31-3"
+      "label": "pbl. § 31-3",
+      "title": "Tiltak på eksisterende byggverk som er eller brukes i strid med en senere vedtatt plan",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-4",
       "type": "law_section",
       "law": "pbl",
       "section": "31-4",
-      "label": "pbl. § 31-4"
+      "label": "pbl. § 31-4",
+      "title": "Kommunens adgang til å gi helt eller delvis unntak fra krav",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-5",
       "type": "law_section",
       "law": "pbl",
       "section": "31-5",
-      "label": "pbl. § 31-5"
+      "label": "pbl. § 31-5",
+      "title": "Kommunens adgang til å avslå søknad om riving inntil det foreligger igangsettingstillatelse for nytt tiltak",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-6",
       "type": "law_section",
       "law": "pbl",
       "section": "31-6",
-      "label": "pbl. § 31-6"
+      "label": "pbl. § 31-6",
+      "title": "Plikt til å frakoble vann- og avløpsledninger",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§31-7",
       "type": "law_section",
       "law": "pbl",
       "section": "31-7",
-      "label": "pbl. § 31-7"
+      "label": "pbl. § 31-7",
+      "title": "Pålegg om tiltak for å avverge fare for skade eller vesentlig ulempe",
+      "chapter": "kap:pbl-31",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§31-8",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-8",
+      "label": "pbl. § 31-8",
+      "title": "Øyeblikkelig sikring",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§31-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "31-9",
+      "label": "pbl. § 31-9",
+      "title": "Plan- og bygningsmyndighetenes gjennomføring av sikring",
+      "chapter": "kap:pbl-31",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§32-1",
       "type": "law_section",
       "law": "pbl",
       "section": "32-1",
-      "label": "pbl. § 32-1"
+      "label": "pbl. § 32-1",
+      "title": "Oppfølging av ulovligheter",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-10",
       "type": "law_section",
       "law": "pbl",
       "section": "32-10",
-      "label": "pbl. § 32-10"
+      "label": "pbl. § 32-10",
+      "title": "Samordning av sanksjoner",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-2",
       "type": "law_section",
       "law": "pbl",
       "section": "32-2",
-      "label": "pbl. § 32-2"
+      "label": "pbl. § 32-2",
+      "title": "Forhåndsvarsel",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-3",
       "type": "law_section",
       "law": "pbl",
       "section": "32-3",
-      "label": "pbl. § 32-3"
+      "label": "pbl. § 32-3",
+      "title": "Pålegg om retting og pålegg om stans",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-4",
       "type": "law_section",
       "law": "pbl",
       "section": "32-4",
-      "label": "pbl. § 32-4"
+      "label": "pbl. § 32-4",
+      "title": "Pålegg om stans og opphør med øyeblikkelig virkning",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-5",
       "type": "law_section",
       "law": "pbl",
       "section": "32-5",
-      "label": "pbl. § 32-5"
+      "label": "pbl. § 32-5",
+      "title": "Tvangsmulkt",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-6",
       "type": "law_section",
       "law": "pbl",
       "section": "32-6",
-      "label": "pbl. § 32-6"
+      "label": "pbl. § 32-6",
+      "title": "Forelegg om plikt til å etterkomme pålegg eller forbud",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-7",
       "type": "law_section",
       "law": "pbl",
       "section": "32-7",
-      "label": "pbl. § 32-7"
+      "label": "pbl. § 32-7",
+      "title": "Tvangsfullbyrdelse",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§32-8",
       "type": "law_section",
       "law": "pbl",
       "section": "32-8",
-      "label": "pbl. § 32-8"
+      "label": "pbl. § 32-8",
+      "title": "Overtredelsesgebyr",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§32-8a",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "32-8a",
+      "label": "pbl. § 32-8a",
+      "title": "Overtredelsesgebyr for brudd på reglene om konsekvensutredninger",
+      "chapter": "kap:pbl-32",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§32-9",
       "type": "law_section",
       "law": "pbl",
       "section": "32-9",
-      "label": "pbl. § 32-9"
+      "label": "pbl. § 32-9",
+      "title": "Straff",
+      "chapter": "kap:pbl-32",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§33-1",
       "type": "law_section",
       "law": "pbl",
       "section": "33-1",
-      "label": "pbl. § 33-1"
+      "label": "pbl. § 33-1",
+      "title": "Gebyr",
+      "chapter": "kap:pbl-33",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§33-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "33-2",
+      "label": "pbl. § 33-2",
+      "title": "Undersøkelse på fast eiendom",
+      "chapter": "kap:pbl-33",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§34-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "34-1",
+      "label": "pbl. § 34-1",
+      "title": "Ikrafttreden av plandelen",
+      "chapter": "kap:pbl-34",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§34-2",
       "type": "law_section",
       "law": "pbl",
       "section": "34-2",
-      "label": "pbl. § 34-2"
+      "label": "pbl. § 34-2",
+      "title": "Overgangsbestemmelser til plandelen",
+      "chapter": "kap:pbl-34",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§34-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "34-3",
+      "label": "pbl. § 34-3",
+      "title": "Ikrafttreden av byggesaksdelen",
+      "chapter": "kap:pbl-34",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§34-4",
       "type": "law_section",
       "law": "pbl",
       "section": "34-4",
-      "label": "pbl. § 34-4"
+      "label": "pbl. § 34-4",
+      "title": "Overgangsbestemmelser til byggesaksdelen",
+      "chapter": "kap:pbl-34",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§35-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "35-1",
+      "label": "pbl. § 35-1",
+      "title": "Endringer i andre lover (plandelen)",
+      "chapter": "kap:pbl-35",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§35-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "35-2",
+      "label": "pbl. § 35-2",
+      "title": "Endringer i andre lover (byggesaksdelen)",
+      "chapter": "kap:pbl-35",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§4-1",
       "type": "law_section",
       "law": "pbl",
       "section": "4-1",
-      "label": "pbl. § 4-1"
+      "label": "pbl. § 4-1",
+      "title": "Planprogram",
+      "chapter": "kap:pbl-4",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§4-12",
@@ -4864,14 +6689,20 @@
       "type": "law_section",
       "law": "pbl",
       "section": "4-2",
-      "label": "pbl. § 4-2"
+      "label": "pbl. § 4-2",
+      "title": "Planbeskrivelse og konsekvensutredning",
+      "chapter": "kap:pbl-4",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§4-3",
       "type": "law_section",
       "law": "pbl",
       "section": "4-3",
-      "label": "pbl. § 4-3"
+      "label": "pbl. § 4-3",
+      "title": "Samfunnssikkerhet og risiko- og sårbarhetsanalyse",
+      "chapter": "kap:pbl-4",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§4-4",
@@ -4885,49 +6716,110 @@
       "type": "law_section",
       "law": "pbl",
       "section": "5-1",
-      "label": "pbl. § 5-1"
+      "label": "pbl. § 5-1",
+      "title": "Medvirkning",
+      "chapter": "kap:pbl-5",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§5-2",
       "type": "law_section",
       "law": "pbl",
       "section": "5-2",
-      "label": "pbl. § 5-2"
+      "label": "pbl. § 5-2",
+      "title": "Høring og offentlig ettersyn",
+      "chapter": "kap:pbl-5",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§5-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "5-3",
+      "label": "pbl. § 5-3",
+      "title": "Regionalt planforum",
+      "chapter": "kap:pbl-5",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§5-4",
       "type": "law_section",
       "law": "pbl",
       "section": "5-4",
-      "label": "pbl. § 5-4"
+      "label": "pbl. § 5-4",
+      "title": "Myndigheter med innsigelseskompetanse",
+      "chapter": "kap:pbl-5",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§5-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "5-5",
+      "label": "pbl. § 5-5",
+      "title": "Begrensning i adgangen til å fremme innsigelse",
+      "chapter": "kap:pbl-5",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§5-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "5-6",
+      "label": "pbl. § 5-6",
+      "title": "Mekling og avgjørelse av departementet",
+      "chapter": "kap:pbl-5",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§5-7",
       "type": "law_section",
       "law": "pbl",
       "section": "5-7",
-      "label": "pbl. § 5-7"
+      "label": "pbl. § 5-7",
+      "title": "Overføring av innsigelsesmyndighet til kommunen",
+      "chapter": "kap:pbl-5",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§6-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "6-1",
+      "label": "pbl. § 6-1",
+      "title": "Statlige planretningslinjer",
+      "chapter": "kap:pbl-6",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§6-2",
       "type": "law_section",
       "law": "pbl",
       "section": "6-2",
-      "label": "pbl. § 6-2"
+      "label": "pbl. § 6-2",
+      "title": "Statlige planbestemmelser",
+      "chapter": "kap:pbl-6",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§6-3",
       "type": "law_section",
       "law": "pbl",
       "section": "6-3",
-      "label": "pbl. § 6-3"
+      "label": "pbl. § 6-3",
+      "title": "Statlig arealplan",
+      "chapter": "kap:pbl-6",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§6-4",
       "type": "law_section",
       "law": "pbl",
       "section": "6-4",
-      "label": "pbl. § 6-4"
+      "label": "pbl. § 6-4",
+      "title": "Statlig reguleringsplan",
+      "chapter": "kap:pbl-6",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§6-5",
@@ -4955,7 +6847,10 @@
       "type": "law_section",
       "law": "pbl",
       "section": "7-1",
-      "label": "pbl. § 7-1"
+      "label": "pbl. § 7-1",
+      "title": "Regional planstrategi",
+      "chapter": "kap:pbl-7",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§7-13",
@@ -4969,7 +6864,10 @@
       "type": "law_section",
       "law": "pbl",
       "section": "7-2",
-      "label": "pbl. § 7-2"
+      "label": "pbl. § 7-2",
+      "title": "Behandling av regional planstrategi",
+      "chapter": "kap:pbl-7",
+      "has_documents": true
     },
     {
       "id": "lov:pbl§7-27",
@@ -4993,6 +6891,16 @@
       "label": "pbl. § 7-4"
     },
     {
+      "id": "lov:pbl§8-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "8-1",
+      "label": "pbl. § 8-1",
+      "title": "Regional plan",
+      "chapter": "kap:pbl-8",
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§8-12",
       "type": "law_section",
       "law": "pbl",
@@ -5007,6 +6915,46 @@
       "label": "pbl. § 8-16"
     },
     {
+      "id": "lov:pbl§8-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "8-2",
+      "label": "pbl. § 8-2",
+      "title": "Virkning av regional plan",
+      "chapter": "kap:pbl-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§8-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "8-3",
+      "label": "pbl. § 8-3",
+      "title": "Utarbeiding av regional plan",
+      "chapter": "kap:pbl-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§8-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "8-4",
+      "label": "pbl. § 8-4",
+      "title": "Vedtak av regional plan",
+      "chapter": "kap:pbl-8",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§8-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "8-5",
+      "label": "pbl. § 8-5",
+      "title": "Regional planbestemmelse",
+      "chapter": "kap:pbl-8",
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§8-9",
       "type": "law_section",
       "law": "pbl",
@@ -5014,18 +6962,74 @@
       "label": "pbl. § 8-9"
     },
     {
+      "id": "lov:pbl§9-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "9-1",
+      "label": "pbl. § 9-1",
+      "title": "Interkommunalt plansamarbeid",
+      "chapter": "kap:pbl-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§9-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "9-2",
+      "label": "pbl. § 9-2",
+      "title": "Organisering",
+      "chapter": "kap:pbl-9",
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§9-3",
       "type": "law_section",
       "law": "pbl",
       "section": "9-3",
-      "label": "pbl. § 9-3"
+      "label": "pbl. § 9-3",
+      "title": "Planprosessen",
+      "chapter": "kap:pbl-9",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§9-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "9-4",
+      "label": "pbl. § 9-4",
+      "title": "Planbehandling og klage",
+      "chapter": "kap:pbl-9",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§9-5",
       "type": "law_section",
       "law": "pbl",
       "section": "9-5",
-      "label": "pbl. § 9-5"
+      "label": "pbl. § 9-5",
+      "title": "Gjennomføring",
+      "chapter": "kap:pbl-9",
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§9-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "9-6",
+      "label": "pbl. § 9-6",
+      "title": "Departementets myndighet",
+      "chapter": "kap:pbl-9",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§9-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "9-7",
+      "label": "pbl. § 9-7",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-9",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§9-8",

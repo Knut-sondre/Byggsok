@@ -19,6 +19,7 @@ import yaml
 BASE_DIR = Path(__file__).resolve().parent.parent
 TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
+LAW_STRUCTURE_DIR = BASE_DIR / "data"
 
 # Law source directories to process. Each must contain an _index.yaml.
 LAW_SOURCES = [
@@ -454,6 +455,94 @@ def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
     return dict(sorted(index.items()))
 
 
+def load_law_structure(law_id: str) -> dict | None:
+    """Load a law structure YAML file (e.g. data/pbl_struktur.yaml)."""
+    path = LAW_STRUCTURE_DIR / f"{law_id}_struktur.yaml"
+    if not path.exists():
+        print(f"  WARN: {path} not found, skipping law structure for {law_id}",
+              file=sys.stderr)
+        return None
+    with open(path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
+    """Create chapter nodes and enrich/create section nodes from law structure.
+
+    - Adds chapter nodes (kap:pbl-20) with title and list of sections.
+    - Enriches existing law_section nodes with title and chapter reference.
+    - Creates new law_section nodes for sections in the law that have no
+      tolkningsuttalelser yet (coverage gaps), marked with has_documents=false.
+    """
+    law_id = structure["law"]["id"]
+    chapters = structure.get("chapters", {})
+    parts = structure.get("parts", {})
+
+    # Build part lookup: chapter number → part info
+    chapter_to_part = {}
+    for part_num, part_info in parts.items():
+        for chap_num in part_info.get("chapters", []):
+            chapter_to_part[chap_num] = {
+                "part": int(part_num),
+                "part_title": part_info["title"],
+            }
+
+    chapter_count = 0
+    section_count_new = 0
+    section_count_enriched = 0
+
+    for chap_num, chap_info in chapters.items():
+        chap_num_int = int(chap_num)
+        chap_id = f"kap:{law_id}-{chap_num}"
+        section_ids = []
+
+        for sec_num, sec_title in chap_info.get("sections", {}).items():
+            node_id = f"lov:{law_id}§{sec_num}"
+            section_ids.append(node_id)
+
+            if node_id in nodes:
+                # Enrich existing node with title and chapter
+                nodes[node_id]["title"] = sec_title
+                nodes[node_id]["chapter"] = chap_id
+                has_docs = len(paragraph_index.get(node_id, [])) > 0
+                nodes[node_id]["has_documents"] = has_docs
+                section_count_enriched += 1
+            else:
+                # Create new node for section without tolkningsuttalelser
+                nodes[node_id] = {
+                    "id": node_id,
+                    "type": "law_section",
+                    "law": law_id,
+                    "section": sec_num,
+                    "label": f"pbl. § {sec_num}",
+                    "title": sec_title,
+                    "chapter": chap_id,
+                    "has_documents": False,
+                }
+                section_count_new += 1
+
+        # Create chapter node
+        part_info = chapter_to_part.get(chap_num_int, {})
+        nodes[chap_id] = {
+            "id": chap_id,
+            "type": "chapter",
+            "law": law_id,
+            "chapter": chap_num_int,
+            "label": f"Kapittel {chap_num}",
+            "title": chap_info["title"],
+            "sections": sorted(section_ids),
+            "part": part_info.get("part"),
+            "part_title": part_info.get("part_title"),
+        }
+        chapter_count += 1
+
+    print(f"  Law structure ({law_id}): {chapter_count} chapters, "
+          f"{section_count_enriched} sections enriched, "
+          f"{section_count_new} new sections added")
+
+    return chapter_count, section_count_new
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -472,6 +561,11 @@ def build_hypergraph():
     paragraph_index = build_paragraph_index(hyperedges)
     print(f"  Paragraph index:  {len(paragraph_index)} sections indexed")
 
+    # --- Law structure injection ---
+    pbl_structure = load_law_structure("pbl")
+    if pbl_structure:
+        inject_law_structure(pbl_structure, nodes, paragraph_index)
+
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
 
@@ -482,11 +576,19 @@ def build_hypergraph():
             src = n.get("law_source", "unknown")
             by_source[src] = by_source.get(src, 0) + 1
 
+    law_sections = [n for n in node_list if n["type"] == "law_section"]
     stats = {
         "total_nodes": len(node_list),
         "documents": sum(1 for n in node_list if n["type"] == "document"),
         "documents_by_source": by_source,
-        "law_sections": sum(1 for n in node_list if n["type"] == "law_section"),
+        "chapters": sum(1 for n in node_list if n["type"] == "chapter"),
+        "law_sections": len(law_sections),
+        "law_sections_with_documents": sum(
+            1 for n in law_sections if n.get("has_documents", True)
+        ),
+        "law_sections_without_documents": sum(
+            1 for n in law_sections if not n.get("has_documents", True)
+        ),
         "themes": sum(1 for n in node_list if n["type"] == "theme"),
         "concepts": sum(1 for n in node_list if n["type"] == "concept"),
         "hyperedges": len(hyperedges),
@@ -515,7 +617,10 @@ def build_hypergraph():
     print(f"\nHypergraph written to {OUTPUT_FILE}")
     print(f"  Nodes:      {stats['total_nodes']}")
     print(f"    Documents:    {stats['documents']} ({by_source})")
-    print(f"    Law sections: {stats['law_sections']}")
+    print(f"    Chapters:     {stats['chapters']}")
+    print(f"    Law sections: {stats['law_sections']}"
+          f" ({stats['law_sections_with_documents']} with docs,"
+          f" {stats['law_sections_without_documents']} without)")
     print(f"    Themes:       {stats['themes']}")
     print(f"    Concepts:     {stats['concepts']}")
     print(f"  Hyperedges: {stats['hyperedges']}")
