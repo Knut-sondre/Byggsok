@@ -1,0 +1,165 @@
+# Statsforvalter-kilder identifisert gjennom research
+# Dato: 2026-02-21
+
+dispensasjonsveiledere:
+  - id: "veileder:innlandet-2021"
+    title: "Dispensasjonsrundskriv — plan- og bygningsloven kap. 19"
+    statsforvalter: "Innlandet"
+    date: "2021-09"
+    format: "PDF"
+    url: "https://www.statsforvalteren.no/siteassets/sf-innlandet/09-plan-og-bygg/rundskriv-dispensasjon/dispensasjonsrundskriv-september-2021.pdf"
+    access: "gratis (403 for bots, krever nettleser)"
+    sections:
+      - "lov:pbl§19-2"
+    themes:
+      - "tema:dispensasjon"
+    notes: |
+      Retter seg til alle kommuner i Innlandet.
+      Avløser rundskriv fra 2010 (Hedmark).
+      Begge vilkår i § 19-2 andre ledd må oppfylles.
+      Begrunnelsesplikt etter fvl. §§ 24/25.
+
+  - id: "veileder:innlandet-2020"
+    title: "Dispensasjonsrundskriv 2020"
+    statsforvalter: "Innlandet"
+    date: "2020"
+    format: "PDF"
+    url: "https://www.statsforvalteren.no/siteassets/fm-innlandet/09-plan-og-bygg/dispensasjonsrundskriv-2020.pdf"
+    access: "gratis (403 for bots)"
+
+  - id: "veileder:trondelag-2023"
+    title: "Dispensasjonsveileder — plan- og bygningsloven kapittel 19"
+    statsforvalter: "Trøndelag"
+    date: "2023-10-27"
+    format: "PDF"
+    url: "https://www.statsforvalteren.no/contentassets/04e492d9f1c84ede99e561d8ae4655a0/disp.veiledertrondelag27.10.23_oppdt.pdf"
+    access: "gratis (403 for bots)"
+    sections:
+      - "lov:pbl§19-2"
+    themes:
+      - "tema:dispensasjon"
+
+  - id: "veileder:vestfold-telemark-2020"
+    title: "Veileder for dispensasjoner etter plan- og bygningsloven"
+    statsforvalter: "Vestfold og Telemark"
+    date: "2020-06"
+    format: "PDF"
+    url: "https://www.statsforvalteren.no/siteassets/fm-vestfold-og-telemark/plan-og-bygg/dokumenter/veileder-for-dispensasjoner-etter-plan-og-bygningsloven-fmvt-juni-2020-bokmaal.pdf"
+    access: "gratis (403 for bots)"
+    sections:
+      - "lov:pbl§19-2"
+    themes:
+      - "tema:dispensasjon"
+
+klagevedtak_publisert:
+  - id: "sf:rogaland-stavanger-bjornoy"
+    title: "Dispensasjon fra regulert byggegrense og avstandskrav — Stavanger"
+    statsforvalter: "Rogaland"
+    municipality: "Stavanger"
+    result: "delvis_omgjort"
+    sections:
+      - "lov:pbl§19-2"
+      - "lov:pbl§29-4"
+    themes:
+      - "tema:dispensasjon"
+      - "tema:avstand-hovedregel"
+      - "tema:byggegrense"
+    url_html: "https://www.statsforvalteren.no/rogaland/plan-og-bygg/plan--og-bygningsrett/klagesak-statsforvalteren-avslar-soknad-om-dispensasjon-fra-regulert-byggegrense-og-avstandskrav/"
+    url_pdf: "https://www.statsforvalteren.no/siteassets/fm-rogaland/blokker-rogaland/plan-og-bygg/plan--og-bygningsrett/klageavgjorelse-i-byggesak---stavanger-58-332-58-2183---dispensasjon-enebolig.pdf"
+    access: "gratis (403 for bots på PDF)"
+    summary: |
+      Naboen klaget. Statsforvalteren omgjorde delvis.
+      Fordelene ved dispensasjon var begrensede — 1759 m² tomt ga
+      tilstrekkelig handlingsrom uten dispensasjon.
+
+  - id: "sf:rogaland-sandnes-helikopter"
+    title: "Dispensasjon for helikopterlandingsplass — Sandnes"
+    statsforvalter: "Rogaland"
+    municipality: "Sandnes"
+    result: "delvis_omgjort"
+    sections:
+      - "lov:pbl§19-2"
+    themes:
+      - "tema:dispensasjon"
+      - "tema:arealformaal"
+    url: "https://www.statsforvalteren.no/nn/Rogaland/Plan-og-bygg/Plan--og-bygningsrett/klagesak-statsforvalteren-avslar-soknad-om-midlertidig-dispensasjon-for-etablering-av-helikopterlandingsplass/"
+    access: "gratis"
+    summary: |
+      Stadfestet midlertidig dispensasjon for kai/terreng.
+      Omgjorde til avslag for helikopterlandingsplass.
+      Arealformål og regionale interesser vesentlig tilsidesatt.
+
+vedtakssider:
+  - id: "side:more-og-romsdal-avgjerder"
+    title: "Avgjerder — Statsforvaltaren i Møre og Romsdal"
+    statsforvalter: "Møre og Romsdal"
+    type: "vedtakssamling"
+    url: "https://www.statsforvalteren.no/nb/More-og-Romsdal/Plan-og-bygg/Plan--og-bygningsrett/vedtak/"
+    access: "gratis (403 for bots)"
+    notes: |
+      Eneste embete med dedikert vedtaksside.
+      Publiserer klagevedtak, avgjerder fra andre instanser,
+      og årsstatistikk. Krever manuell nedlasting.
+
+  - id: "side:rogaland-planogbygg"
+    title: "Plan- og bygningsrett — Statsforvalteren i Rogaland"
+    statsforvalter: "Rogaland"
+    type: "oversiktsside"
+    url: "https://www.statsforvalteren.no/nb/rogaland/plan-og-bygg/plan--og-bygningsrett/"
+    access: "gratis"
+
+  - id: "side:more-og-romsdal-aktuelle"
+    title: "Aktuelle saker — Statsforvaltaren i Møre og Romsdal"
+    statsforvalter: "Møre og Romsdal"
+    type: "nyhetssaker"
+    url: "https://www.statsforvalteren.no/more-og-romsdal/plan-og-bygg/plan--og-bygningsrett/aktuelle-saker/"
+    access: "gratis"
+
+prinsipielle_saker:
+  - id: "sak:vestland-praksisendring-2024"
+    title: "Vestland praksisendring dispensasjonshøring 2024"
+    statsforvalter: "Vestland"
+    section: "lov:pbl§19-1"
+    theme: "tema:dispensasjon"
+    summary: |
+      Statsforvalteren sluttet å be om høring i dispensasjonssaker (jan 2024).
+      Sivilombudet fant praksisen lovstridig. Ordningen avviklet.
+    sources:
+      - url: "https://www.sivilombudet.no/uttalelser/statsforvalteren-i-vestlands-praksisomlegging-knyttet-til-horing-av-dispensasjonssaker-etter-plan-og-bygningsloven-%C2%A7-19-1/"
+        type: "sivilombudet_uttalelse"
+      - url: "https://byggmesteren.as/2024/01/08/statsforvalteren-i-vestland-endrer-praksis/"
+        type: "media"
+
+  - id: "sak:agder-strandsone-2026"
+    title: "Agder strandsonekontroll — 80% feil i dispensasjoner"
+    statsforvalter: "Agder"
+    sections:
+      - "lov:pbl§1-8"
+      - "lov:pbl§19-2"
+    themes:
+      - "tema:strandsone"
+      - "tema:dispensasjon"
+      - "tema:lovlighetskontroll"
+    summary: |
+      225 dispensasjonsvedtak gjennomgått, 178 relevante.
+      Ca. 80% med feil/mangler. 23 saker undersøkes nærmere.
+      Kommuner vurderer rettslige skritt.
+    sources:
+      - url: "https://www.statsforvalteren.no/nb/agder/Nyheter/2026/01/gar-videre-med-saker-fra-seks-agder-kommuner"
+        type: "statsforvalter_nyhet"
+      - url: "https://www.nrk.no/sorlandet/statsforvalteren_-har-avdekket-feil-i-80-prosent-av-dispensasjonene-i-strandsonen-i-agder-1.17756541"
+        type: "media"
+
+lovdata_api:
+  url: "https://api.lovdata.no/"
+  launched: "2025-11"
+  license: "NLOD 2.0"
+  free_content:
+    - "Gjeldende lover"
+    - "Sentrale forskrifter"
+  not_included:
+    - "Forvaltningsavgjørelser"
+    - "Rettsavgjørelser"
+    - "Forarbeider"
+  format: "XML-kompatibel HTML"
+  relevance: "Kan holde pbl/SAK10/TEK17 oppdatert i hypergrafen, men gir ikke statsforvaltervedtak."
