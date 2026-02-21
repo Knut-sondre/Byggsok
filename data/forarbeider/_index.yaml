@@ -1,0 +1,58 @@
+title: Forarbeider
+description: >
+  Forarbeider er dokumenter som er utarbeidet i forbindelse med vedtakelse
+  av lover. De gir uttrykk for lovgiverens intensjon og er viktige
+  rettskilder for tolkning av lovbestemmelser. Forarbeider til plan- og
+  bygningsloven omfatter proposisjoner (Ot.prp./Prop. L), NOU-er og
+  innstillinger fra Stortingets komiteer.
+
+sources:
+  - id: regjeringen
+    name: Regjeringen
+    url: https://www.regjeringen.no/no/dokument/id2000006/
+    description: >
+      Proposisjoner og NOU-er publiseres på regjeringen.no.
+
+  - id: stortinget
+    name: Stortinget
+    url: https://www.stortinget.no/no/Saker-og-publikasjoner/
+    description: >
+      Innstillinger fra Stortingets komiteer publiseres på stortinget.no.
+
+documents:
+  - id: ot-prp-32-2007-2008-dispensasjon
+    title: "Ot.prp. nr. 32 (2007-2008) — Dispensasjon (kap. 19)"
+    file: ot-prp-32-2007-2008-dispensasjon.md
+    status: ferdig
+    covers:
+      - pbl-kap19
+
+  - id: prop-169-l-2020-2021
+    title: "Prop. 169 L (2020-2021) — Endring av § 19-2"
+    file: prop-169-l-2020-2021.md
+    status: ferdig
+    covers:
+      - pbl-kap19
+
+planned:
+  - id: ot-prp-45-2007-2008
+    title: "Ot.prp. nr. 45 (2007-2008) — Om planlegging og byggesaksbehandling (plandelen)"
+    priority: hoey
+    covers:
+      - pbl-del-2
+      - pbl-del-3
+
+  - id: prop-99-l-2013-2014
+    title: "Prop. 99 L (2013-2014) — Endringer i pbl (forenklinger)"
+    priority: middels
+    covers:
+      - pbl-kap20
+      - pbl-kap21
+
+  - id: nou-2003-24
+    title: "NOU 2003:24 — Mer effektiv bygningslovgivning"
+    priority: middels
+
+  - id: nou-2005-12
+    title: "NOU 2005:12 — Mer effektiv bygningslovgivning II"
+    priority: middels

@@ -1,0 +1,80 @@
+title: Tolkningsuttalelser
+description: >
+  Tolkningsuttalelser er veiledende uttalelser fra departement (KDD) eller
+  direktorat (DIBK) om forståelsen av plan- og bygningsloven og tilhørende
+  forskrifter. Uttalelsene har ikke bindende virkning som lov, men tillegges
+  betydelig vekt i praksis.
+
+sources:
+  - id: kdd
+    name: Kommunal- og distriktsdepartementet
+    url: https://www.regjeringen.no/no/tema/plan-bygg-og-eiendom/bygningsrett-og-byggesaksbehandling/tolkningsuttalelser/id2612863/
+    description: >
+      Departementet uttaler seg om forståelsen av plan- og bygningsloven
+      og tilhørende forskrifter, særlig byggesaksbestemmelsene.
+
+  - id: dibk
+    name: Direktoratet for byggkvalitet
+    url: https://www.dibk.no
+    description: >
+      DIBK uttaler seg særlig om tekniske krav (TEK17) og
+      byggesaksforskriften (SAK10).
+
+topics:
+  - dispensasjon
+  - strandsone
+  - soeknadssystemet
+  - tilsyn
+  - ansvarsrett
+  - nabovarsling
+  - eksisterende-byggverk
+  - plankrav
+  - ulovlighetsoppfoelging
+
+documents:
+  # Dispensasjon
+  - id: kdd-2024-dispensasjon-relevante-fordeler
+    title: "Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak"
+    file: kdd/dispensasjon/2024-relevante-fordeler.md
+    status: ferdig
+
+  - id: kdd-2025-dispensasjon-samlet-enkeltvis
+    title: "Skal fordelene og ulempene vurderes samlet eller enkeltvis?"
+    file: kdd/dispensasjon/2025-samlet-eller-enkeltvis.md
+    status: ferdig
+
+  - id: kdd-2025-dispensasjon-va-anlegg
+    title: "Dispensasjon fra 100-metersbeltet/LNFR for VA-anlegg"
+    file: kdd/dispensasjon/2025-va-anlegg-100-metersbeltet.md
+    status: ferdig
+
+  - id: kdd-2025-dispensasjon-statlig-reguleringsplan
+    title: "Dispensasjon fra statlig reguleringsplan"
+    file: kdd/dispensasjon/2025-dispensasjon-fra-statlig-reguleringsplan.md
+    status: ferdig
+
+  - id: kdd-2023-dispensasjon-vindkraft
+    title: "Dispensasjonsbehandling av vindkraftsaker"
+    file: kdd/dispensasjon/2023-vindkraft-dispensasjon.md
+    status: ferdig
+
+  - id: kdd-2025-samtykke-regional-planbestemmelse
+    title: "Samtykke fra regional planbestemmelse og forholdet til dispensasjon"
+    file: kdd/dispensasjon/2025-samtykke-regional-planbestemmelse.md
+    status: ferdig
+
+  - id: kdd-2016-vilkaar-dispensasjon-villavogner
+    title: "Vilkår for dispensasjon — villavogner i strandsonen"
+    file: kdd/dispensasjon/2016-vilkaar-dispensasjon-villavogner.md
+    status: ferdig
+
+  # Strandsone
+  - id: kdd-2016-eldre-planer-strandsonen
+    title: "Byggeforbudet i 100-metersbeltet — eldre planer uten byggegrense"
+    file: kdd/strandsone/2016-eldre-reguleringsplaner-uten-byggegrense.md
+    status: ferdig
+
+  - id: kdd-2019-byggegrense-strandsonen
+    title: "Byggegrense i strandsonen etter § 1-8 tredje ledd"
+    file: kdd/strandsone/2019-byggegrense-tredje-ledd.md
+    status: ferdig
