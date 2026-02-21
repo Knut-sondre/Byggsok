@@ -39,25 +39,33 @@ gratis via folkebiblioteker.
 Kommunal- og distriktsdepartementet behandler enkelte klager som
 «overordnet myndighet». Disse finnes på regjeringen.no.
 
-## Søkestrategi
+## Kartlegging av embetene — verifisert
 
-### Fase 1: Kartlegg tilgjengelige embeter
+**Ingen av de 10 embetene publiserer klagevedtak systematisk.**
+Alle har Plan og bygg-sider, men disse inneholder bare prosessinformasjon,
+nyheter og veiledning.
 
-Identifiser hvilke av de 10 statsforvalterembetene som publiserer
-byggesaksvedtak online:
+| Embete | Plan og bygg-side | Publiserer vedtak? |
+|--------|-------------------|--------------------|
+| Østfold, Buskerud, Oslo og Akershus | [Lenke](https://www.statsforvalteren.no/ostfold-buskerud-oslo-og-akershus/plan-og-bygg/) | Nei |
+| Innlandet | [Lenke](https://www.statsforvalteren.no/innlandet/plan-og-bygg/) | Nei (men rundskriv og statistikk) |
+| Vestfold og Telemark | Ja | Nei |
+| Agder | [Lenke](https://www.statsforvalteren.no/agder/Plan-og-bygg/Plan--og-bygningsrett/) | Nei |
+| Rogaland | [Lenke](https://www.statsforvalteren.no/nb/rogaland/plan-og-bygg/plan--og-bygningsrett/) | Nei |
+| Vestland | [Lenke](https://www.statsforvalteren.no/nb/vestland/plan-og-bygg/plan--og-bygningsrett/) | Nei |
+| Møre og Romsdal | Ja | Nei (men veiledning til kommuner) |
+| Trøndelag | Ja | Nei |
+| Nordland | Ja | Nei |
+| Troms og Finnmark | Ja | Nei |
 
-| Embete | Publiserer? | URL |
-|--------|-------------|-----|
-| Oslo og Viken | Undersøkes | — |
-| Innlandet | Undersøkes | — |
-| Vestfold og Telemark | Undersøkes | — |
-| Agder | Undersøkes | — |
-| Rogaland | Undersøkes | — |
-| Vestland | Undersøkes | — |
-| Møre og Romsdal | Undersøkes | — |
-| Trøndelag | Undersøkes | — |
-| Nordland | Undersøkes | — |
-| Troms og Finnmark | Undersøkes | — |
+### Nyttige funn fra embetene
+
+- **Innlandet**: Publiserte et eget [dispensasjonsrundskriv (sept. 2021)](https://www.statsforvalteren.no/innlandet/plan-og-bygg/plan--og-bygningsrett/rundskriv-om-dispensasjon/) — svært relevant for tema:dispensasjon
+- **Vestland**: Ble kritisert av Sivilombudet for praksisomlegging vedr. høring av dispensasjonssaker (§ 19-1)
+- **Møre og Romsdal**: Publiserte [veiledning om klagebehandling (PDF)](https://www.statsforvalteren.no/siteassets/fm-more-og-romsdal/dokument-fmmr/plan-og-bygg/plan--og-bygningsrett/rettleiing-til-kommunen/pdf---veiledning-.pdf)
+- **OBOA**: Departementet fant «alvorlig avvik» i klagebehandlingen
+
+## Søkestrategi — oppdatert
 
 ### Fase 2: Tematisk innhenting
 
@@ -125,10 +133,21 @@ key_points:
 - **Saksbehandler**: Ser hva klageinstansen har omgjort — justerer egen praksis
 - **Investor**: Vurderer dispensasjonsrisiko basert på regional praksis
 
+## Tilgjengelighetsoversikt
+
+| Kilde | Innhold | Tilgang | Systematikk |
+|-------|---------|---------|-------------|
+| eInnsyn | Postjournal/enkeltsaker | Gratis, usortert | Lav |
+| Lovdata Pro | Forvaltningsavgjørelser (SFAV, SFIN...) | Betalt / bibliotek | Høy |
+| regjeringen.no | Tolkningsuttalelser | Gratis | Høy |
+| statsforvalteren.no | Utvalgte nyheter/rundskriv | Gratis | Lav |
+| Sivilombudet | Uttalelser om SF-vedtak | Gratis | Høy |
+
 ## Neste steg
 
-- [ ] Kartlegg publiseringspraksis for alle 10 statsforvalterembeter
-- [ ] Undersøk Lovdata Pro-tilgang og omfang av byggesaksvedtak
-- [ ] Last ned 10 pilot-vedtak fra mest aktive embete
+- [x] Kartlegg publiseringspraksis — ingen publiserer vedtak systematisk
+- [ ] Undersøk Lovdata Pro via bibliotek — forvaltningsavgjørelser per embete
+- [ ] Hent Innlandets dispensasjonsrundskriv som pilot
+- [ ] Søk eInnsyn etter byggesaksvedtak fra 2-3 embeter
+- [ ] Vurder innsynsbegjæring (offentleglova) for tematisk utvalg
 - [ ] Definer metadata-skjema og valider mot faktiske vedtak
-- [ ] Vurder om vi trenger å skille mellom embeter i grafen
