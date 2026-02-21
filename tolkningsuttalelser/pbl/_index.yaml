@@ -57,13 +57,33 @@ themes:
     - kap. 32
   saksbehandling:
     title: Saksbehandling
-    description: Saksbehandlingsregler, tidsfrister, samordning
+    description: Generelle saksbehandlingsregler, vedtakskompetanse, utredningsplikt, samordning
     paragraphs:
     - § 21-2
     - § 21-4
     - § 21-5
-    - § 21-6
+  saksbehandlingstid:
+    title: Saksbehandlingstid
+    description: Saksbehandlingsfrister, forsinkelser, kommunale rutiner
+    paragraphs:
     - § 21-7
+  klagebehandling:
+    title: Klagebehandling
+    description: Klageinstans, prøvingsplikt, sakskostnader, fylkesmannens rolle
+    paragraphs:
+    - § 1-9
+  privatrettslige-forhold:
+    title: Privatrettslige forhold
+    description: Avvisning av søknad pga. privatrettslige forhold, tiltak på fremmed grunn
+    paragraphs:
+    - § 21-6
+  plantolkning:
+    title: Plantolkning
+    description: Tolkning av reguleringsplan, rettsvirkninger, planbestemmelser, tomtegrenser
+    paragraphs:
+    - § 12-4
+    - § 12-7
+    - § 11-6
   infrastruktur-tilknytning:
     title: Infrastruktur og tilknytning
     description: Krav til vei, vann, avløp og atkomst

@@ -30,7 +30,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1250,
+    "total_nodes": 1254,
     "documents": 586,
     "documents_by_source": {
       "pbl": 300,
@@ -51,7 +51,7 @@
     },
     "law_sections_with_documents": 281,
     "law_sections_without_documents": 223,
-    "themes": 26,
+    "themes": 30,
     "concepts": 61,
     "hyperedges": 586,
     "cross_refs_resolved": 121,
@@ -5665,7 +5665,7 @@
       "label": "Riving og gjenoppføring av tilbygg i Grimstad kommune – private rettsforholds betydning for bygningsmyndighetens saksbehandling",
       "reference": "2008/2767",
       "source": "https://www.sivilombudet.no/uttalelser/riving-og-gjenoppforing-av-tilbygg-i-grimstad-kommune-private-rettsforholds-betydning-for-bygningsmyndighetens-saksbehandling/",
-      "theme": "",
+      "theme": "privatrettslige-forhold",
       "year": "2008",
       "date": "2009-12-23"
     },
@@ -5918,7 +5918,7 @@
       "label": "Tilbakekall av godkjenning som lotteriverdig organisasjon – saksbehandlingen, politianmeldelse og uttalelser til media",
       "reference": "2009/535",
       "source": "https://www.sivilombudet.no/uttalelser/tilbakekall-av-godkjenning-som-lotteriverdig-organisasjon-saksbehandlingen-politianmeldelse-og-uttalelser-til-media/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2009",
       "date": "2009-09-14"
     },
@@ -6237,7 +6237,7 @@
       "label": "Olje- og energidepartementets saksbehandling i en sak om konsesjon til vindkraftverk",
       "reference": "2011/522",
       "source": "https://www.sivilombudet.no/uttalelser/olje-og-energidepartementets-saksbehandling-i-en-sak-om-konsesjon-til-vindkraftverk/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2011",
       "date": "2011-04-27"
     },
@@ -7183,7 +7183,7 @@
       "label": "Manglende oppfølging av ulovlig mur",
       "reference": "2017/3924",
       "source": "https://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlig-mur/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2017",
       "date": "2018-11-28"
     },
@@ -7260,7 +7260,7 @@
       "label": "Manglende behandling av klage på dispensasjonsvedtak",
       "reference": "2018/3029",
       "source": "https://www.sivilombudet.no/uttalelser/manglende-behandling-av-klage-pa-dispensasjonsvedtak/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2018",
       "date": "2019-02-06"
     },
@@ -7326,7 +7326,7 @@
       "label": "Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving",
       "reference": "2018/4398",
       "source": "https://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-etter-plan-og-bygningsloven-%c2%a7-32-1-klagerett-og-fylkesmennenes-proving/",
-      "theme": "tilsyn",
+      "theme": "klagebehandling",
       "year": "2018",
       "date": "2019-02-28"
     },
@@ -7447,7 +7447,7 @@
       "label": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid",
       "reference": "2019/1750",
       "source": "https://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2019",
       "date": "2019-10-29"
     },
@@ -7469,7 +7469,7 @@
       "label": "Behandling av klage på reguleringsplan",
       "reference": "2019/3575",
       "source": "https://www.sivilombudet.no/uttalelser/behandling-av-klage-pa-reguleringsplan/",
-      "theme": "plankrav",
+      "theme": "klagebehandling",
       "year": "2019",
       "date": "2020-05-29"
     },
@@ -7480,7 +7480,7 @@
       "label": "Manglende oppfølging av ulovlighetsvarsler",
       "reference": "2019/3688",
       "source": "https://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlighetsvarsler/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2019",
       "date": "2019-11-25"
     },
@@ -7535,7 +7535,7 @@
       "label": "Sakskostnader etter forvaltningsloven § 36",
       "reference": "2019/5140",
       "source": "https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36/",
-      "theme": "",
+      "theme": "klagebehandling",
       "year": "2019",
       "date": "2020-12-18"
     },
@@ -7568,7 +7568,7 @@
       "label": "Saksbehandlingstid i sak om ulovlighetsoppfølging etter plan- og bygningsloven",
       "reference": "2020/1831",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstid-i-sak-om-ulovlighetsoppfolging-etter-plan-og-bygningsloven/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2020",
       "date": "2020-11-02"
     },
@@ -7722,7 +7722,7 @@
       "label": "Eget tiltak – saksbehandlingstid og rutiner for klagebehandlingen i innsynssaker – Statsforvalteren i Troms og Finnmark",
       "reference": "2021/2848",
       "source": "https://www.sivilombudet.no/uttalelser/eget-tiltak-saksbehandlingstid-og-rutiner-for-klagebehandlingen-i-innsynssaker-statsforvalteren-i-troms-og-finnmark/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2021",
       "date": "2021-10-19"
     },
@@ -7909,7 +7909,7 @@
       "label": "Avslag på søknad om konsesjon til sameie i landbrukseiendom",
       "reference": "2022/3926",
       "source": "https://www.sivilombudet.no/uttalelser/avslag-pa-soknad-om-konsesjon-til-sameie-i-landbrukseiendom/",
-      "theme": "",
+      "theme": "privatrettslige-forhold",
       "year": "2022",
       "date": "2022-11-28"
     },
@@ -7931,7 +7931,7 @@
       "label": "Frøya kommunes saksbehandlingstid og rutiner i byggesaker",
       "reference": "2022/4625",
       "source": "https://www.sivilombudet.no/uttalelser/froya-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2022",
       "date": "2023-02-08"
     },
@@ -7997,7 +7997,7 @@
       "label": "Beregning av tvangsmulkt ved innkreving etter ulovlighetsoppfølging – virkningen av utsatt iverksetting for pålegg om retting av tiltaket",
       "reference": "2023/2570",
       "source": "https://www.sivilombudet.no/uttalelser/beregning-av-tvangsmulkt-ved-innkreving-etter-ulovlighetsoppfolging-virkningen-av-utsatt-iverksetting-for-palegg-om-retting-av-tiltaket/",
-      "theme": "saksbehandling",
+      "theme": "saksbehandlingstid",
       "year": "2023",
       "date": "2023-09-20"
     },
@@ -8041,7 +8041,7 @@
       "label": "Saksbehandlingstiden i Tromsø kommunes byggesaksenhet",
       "reference": "2023/617",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-i-tromso-kommunes-byggesaksenhet/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2023",
       "date": "2023-05-15"
     },
@@ -8052,7 +8052,7 @@
       "label": "Mangelfull vurdering etter naturmangfoldloven – reguleringsplan for hytteutbygging på Kjelhovda",
       "reference": "2024/1117",
       "source": "https://www.sivilombudet.no/uttalelser/mangelfull-vurdering-etter-naturmangfoldloven-reguleringsplan-for-hytteutbygging-pa-kjelhovda/",
-      "theme": "plankrav",
+      "theme": "klagebehandling",
       "year": "2024",
       "date": "2024-12-20"
     },
@@ -8074,7 +8074,7 @@
       "label": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven",
       "reference": "2024/197",
       "source": "https://www.sivilombudet.no/uttalelser/kommunens-behandling-og-avslutning-av-en-sak-om-mulige-brudd-pa-plan-og-bygningsloven/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2024",
       "date": "2024-11-14"
     },
@@ -8118,7 +8118,7 @@
       "label": "Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommune 27. februar 2025. Sivilombudet konkluderer blant annet med at saksbehandlingstiden for ulovlighetsvarsler ikke er i tråd med forvaltningslovens krav. Kommunen må derfor vurdere hvilke tiltak som kan få ned restansene til et forsvarlig nivå, og Sivilombudet har bedt kommunen om å sende en redegjørelse.",
       "reference": "2024/5423",
       "source": "https://www.sivilombudet.no/uttalelser/avsluttende-brev-grimstad-kommune-saksbehandlingstiden-i-byggesaksavdelingen-og-kommunens-oppfolging-av-en-konkret-ulovlighetssak/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2024",
       "date": "2025-02-27"
     },
@@ -8151,7 +8151,7 @@
       "label": "Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker",
       "reference": "2025/171",
       "source": "https://www.sivilombudet.no/uttalelser/asker-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker-og-ulovlighetssaker/",
-      "theme": "saksbehandling",
+      "theme": "klagebehandling",
       "year": "2025",
       "date": "2025-09-17"
     },
@@ -13225,6 +13225,15 @@
       ]
     },
     {
+      "id": "tema:klagebehandling",
+      "type": "theme",
+      "label": "Klagebehandling",
+      "description": "Klageinstans, prøvingsplikt, sakskostnader, fylkesmannens rolle",
+      "paragraphs": [
+        "§ 1-9"
+      ]
+    },
+    {
       "id": "tema:midlertidige-tiltak",
       "type": "theme",
       "label": "Midlertidige tiltak",
@@ -13274,6 +13283,26 @@
       ]
     },
     {
+      "id": "tema:plantolkning",
+      "type": "theme",
+      "label": "Plantolkning",
+      "description": "Tolkning av reguleringsplan, rettsvirkninger, planbestemmelser, tomtegrenser",
+      "paragraphs": [
+        "§ 12-4",
+        "§ 12-7",
+        "§ 11-6"
+      ]
+    },
+    {
+      "id": "tema:privatrettslige-forhold",
+      "type": "theme",
+      "label": "Privatrettslige forhold",
+      "description": "Avvisning av søknad pga. privatrettslige forhold, tiltak på fremmed grunn",
+      "paragraphs": [
+        "§ 21-6"
+      ]
+    },
+    {
       "id": "tema:rekkefolgekrav",
       "type": "theme",
       "label": "Rekkefølgekrav",
@@ -13286,12 +13315,19 @@
       "id": "tema:saksbehandling",
       "type": "theme",
       "label": "Saksbehandling",
-      "description": "Saksbehandlingsregler, tidsfrister, samordning",
+      "description": "Generelle saksbehandlingsregler, vedtakskompetanse, utredningsplikt, samordning",
       "paragraphs": [
         "§ 21-2",
         "§ 21-4",
-        "§ 21-5",
-        "§ 21-6",
+        "§ 21-5"
+      ]
+    },
+    {
+      "id": "tema:saksbehandlingstid",
+      "type": "theme",
+      "label": "Saksbehandlingstid",
+      "description": "Saksbehandlingsfrister, forsinkelser, kommunale rutiner",
+      "paragraphs": [
         "§ 21-7"
       ]
     },
@@ -20273,7 +20309,8 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
@@ -20334,7 +20371,8 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -20386,6 +20424,7 @@
         "lov:pbl§8-12"
       ],
       "themes": [
+        "tema:klagebehandling",
         "tema:plankrav",
         "tema:saksbehandling"
       ],
@@ -20419,7 +20458,8 @@
         "tema:estetikk",
         "tema:fradeling",
         "tema:naturfare",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -20451,9 +20491,10 @@
         "tema:bruksendring",
         "tema:dispensasjon",
         "tema:frittliggende-smaabygg",
+        "tema:klagebehandling",
         "tema:midlertidige-tiltak",
         "tema:nabosamtykke-plassering",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
@@ -20478,7 +20519,8 @@
         "lov:sak10§15-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -20506,6 +20548,7 @@
         "tema:eksisterende-byggverk",
         "tema:fradeling",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:saksbehandling"
       ],
       "concepts": [
@@ -20537,6 +20580,7 @@
         "tema:dispensasjon",
         "tema:infrastruktur-tilknytning",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:strandsone"
       ],
       "concepts": [
@@ -20671,7 +20715,7 @@
         "lov:pbl§32-5"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -20724,6 +20768,7 @@
         "tema:frittliggende-smaabygg",
         "tema:nabosamtykke-plassering",
         "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:ulovlighetsoppfoelging",
         "tema:unntak-soknadsplikt"
       ],
@@ -20805,7 +20850,8 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
@@ -20847,7 +20893,8 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
@@ -20889,7 +20936,9 @@
       "id": "he:somb-2022-3926",
       "document": "dok:somb-2022-3926",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:privatrettslige-forhold"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:klage",
@@ -20956,7 +21005,8 @@
         "lov:pbl§8-12"
       ],
       "themes": [
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -21074,7 +21124,7 @@
       "themes": [
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -21159,6 +21209,7 @@
         "tema:frittliggende-smaabygg",
         "tema:nabosamtykke-plassering",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:saksbehandling"
       ],
       "concepts": [
@@ -21187,6 +21238,7 @@
         "tema:fradeling",
         "tema:infrastruktur-tilknytning",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:saksbehandling"
       ],
       "concepts": [
@@ -21281,7 +21333,8 @@
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
         "tema:eksisterende-byggverk",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -21377,7 +21430,7 @@
       "document": "dok:somb-2021-2848",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:klage",
@@ -21397,6 +21450,7 @@
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
         "tema:frittliggende-smaabygg",
+        "tema:klagebehandling",
         "tema:nabosamtykke-plassering",
         "tema:saksbehandling"
       ],
@@ -21413,7 +21467,7 @@
       "sections": [],
       "themes": [
         "tema:gebyr",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -21439,7 +21493,7 @@
         "tema:avstand-spesialtiltak",
         "tema:bortfall-av-tillatelse",
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
@@ -21458,7 +21512,7 @@
       ],
       "themes": [
         "tema:gebyr",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -21490,6 +21544,7 @@
         "tema:frittliggende-smaabygg",
         "tema:grad-av-utnytting",
         "tema:infrastruktur-tilknytning",
+        "tema:klagebehandling",
         "tema:nabosamtykke-plassering",
         "tema:saksbehandling",
         "tema:soknadsplikt"
@@ -21510,7 +21565,9 @@
         "lov:pbl§1-4",
         "lov:pbl§1-9"
       ],
-      "themes": [],
+      "themes": [
+        "tema:klagebehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -21552,7 +21609,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -21570,7 +21628,8 @@
         "lov:pbl§32-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -21624,7 +21683,9 @@
         "tema:fradeling",
         "tema:midlertidige-tiltak",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt"
       ],
       "concepts": [
@@ -21645,6 +21706,7 @@
         "lov:pbl§12-12"
       ],
       "themes": [
+        "tema:klagebehandling",
         "tema:plankrav"
       ],
       "concepts": [
@@ -21665,7 +21727,8 @@
       "themes": [
         "tema:dispensasjon",
         "tema:fradeling",
-        "tema:saksbehandling"
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -21685,7 +21748,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -21726,7 +21790,8 @@
       "themes": [
         "tema:dispensasjon",
         "tema:ferdigattest",
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -21797,7 +21862,8 @@
         "lov:pbl§32-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:strandsone",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
@@ -21854,7 +21920,8 @@
         "lov:pbl§32-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -21907,7 +21974,7 @@
       ],
       "themes": [
         "tema:gebyr",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:gebyr",
@@ -21944,7 +22011,8 @@
       ],
       "themes": [
         "tema:eksisterende-byggverk",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -22031,6 +22099,7 @@
         "lov:pbl§32-3"
       ],
       "themes": [
+        "tema:klagebehandling",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -22068,7 +22137,7 @@
         "lov:sak10§7-1"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -22123,7 +22192,8 @@
         "lov:pbl§32-1"
       ],
       "themes": [
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -22155,7 +22225,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -22196,7 +22266,8 @@
         "tema:avstand-spesialtiltak",
         "tema:frittliggende-smaabygg",
         "tema:nabosamtykke-plassering",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -22232,7 +22303,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bra",
@@ -22280,6 +22351,7 @@
       "themes": [
         "tema:midlertidige-tiltak",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:saksbehandling",
         "tema:unntak-soknadsplikt"
       ],
@@ -22387,7 +22459,7 @@
       ],
       "themes": [
         "tema:ferdigattest",
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:ferdigattest",
@@ -22431,7 +22503,8 @@
         "lov:pbl§4-2"
       ],
       "themes": [
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -22592,7 +22665,7 @@
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
         "tema:nabovarsling",
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:avlop",
@@ -22625,6 +22698,7 @@
         "tema:midlertidige-tiltak",
         "tema:nabosamtykke-plassering",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:soknadsplikt"
       ],
       "concepts": [
@@ -22664,7 +22738,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling",
+        "tema:klagebehandling",
+        "tema:saksbehandlingstid",
         "tema:strandsone",
         "tema:ulovlighetsoppfoelging"
       ],
@@ -22802,7 +22877,8 @@
       ],
       "themes": [
         "tema:infrastruktur-tilknytning",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:klage",
@@ -22844,6 +22920,7 @@
       "themes": [
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
+        "tema:klagebehandling",
         "tema:strandsone"
       ],
       "concepts": [
@@ -23213,6 +23290,7 @@
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:strandsone"
       ],
       "concepts": [
@@ -23233,7 +23311,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -23255,6 +23334,7 @@
         "tema:dispensasjon",
         "tema:midlertidige-tiltak",
         "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt"
       ],
       "concepts": [
@@ -23339,7 +23419,8 @@
         "tema:dispensasjon",
         "tema:frittliggende-smaabygg",
         "tema:nabosamtykke-plassering",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -23359,7 +23440,8 @@
       "themes": [
         "tema:bruksendring",
         "tema:dispensasjon",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -23414,7 +23496,7 @@
       "themes": [
         "tema:fradeling",
         "tema:infrastruktur-tilknytning",
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -23438,7 +23520,7 @@
         "tema:dispensasjon",
         "tema:ferdigattest",
         "tema:midlertidige-tiltak",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:soknadsplikt"
       ],
       "concepts": [
@@ -23500,7 +23582,7 @@
       "themes": [
         "tema:fradeling",
         "tema:infrastruktur-tilknytning",
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -23521,7 +23603,7 @@
       ],
       "themes": [
         "tema:infrastruktur-tilknytning",
-        "tema:saksbehandling",
+        "tema:privatrettslige-forhold",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -23712,7 +23794,8 @@
         "tema:dispensasjon",
         "tema:frittliggende-smaabygg",
         "tema:nabosamtykke-plassering",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:arealformaal",
@@ -23770,7 +23853,7 @@
       ],
       "themes": [
         "tema:gebyr",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -23824,7 +23907,8 @@
         "tema:ansvarsrett",
         "tema:dispensasjon",
         "tema:infrastruktur-tilknytning",
-        "tema:naturfare"
+        "tema:naturfare",
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -23901,7 +23985,8 @@
         "tema:bruksendring",
         "tema:dispensasjon",
         "tema:eksisterende-byggverk",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:plantolkning"
       ],
       "concepts": [
         "begrep:avlop",
@@ -24107,7 +24192,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:eksisterende-byggverk",
-        "tema:saksbehandling",
+        "tema:privatrettslige-forhold",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
@@ -24152,7 +24237,7 @@
       ],
       "themes": [
         "tema:infrastruktur-tilknytning",
-        "tema:saksbehandling"
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -24203,6 +24288,7 @@
         "tema:infrastruktur-tilknytning",
         "tema:midlertidige-tiltak",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
@@ -24356,7 +24442,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:nabovarsling",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:avlop",
@@ -24407,7 +24493,7 @@
         "lov:pbl§6-4"
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:klage",
@@ -24424,7 +24510,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:gebyr",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bya",
@@ -24454,7 +24540,8 @@
         "tema:ferdigattest",
         "tema:nabovarsling",
         "tema:naturfare",
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
@@ -24525,7 +24612,7 @@
       "sections": [],
       "themes": [
         "tema:fradeling",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:strandsone",
         "tema:tilsyn"
       ],
@@ -24553,6 +24640,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:plankrav",
+        "tema:plantolkning",
         "tema:rekkefolgekrav",
         "tema:strandsone"
       ],
@@ -24587,7 +24675,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:rekkefolgekrav",
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:strandsone"
       ],
       "concepts": [
@@ -24663,7 +24751,8 @@
         "tema:avstand-spesialtiltak",
         "tema:dispensasjon",
         "tema:frittliggende-smaabygg",
-        "tema:nabosamtykke-plassering"
+        "tema:nabosamtykke-plassering",
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -24805,7 +24894,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:infrastruktur-tilknytning"
+        "tema:infrastruktur-tilknytning",
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -24848,7 +24938,9 @@
       "id": "he:somb-2008-2767",
       "document": "dok:somb-2008-2767",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:privatrettslige-forhold"
+      ],
       "concepts": [
         "begrep:klage",
         "begrep:privatrettslig"
@@ -24889,7 +24981,7 @@
       "sections": [],
       "themes": [
         "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -24932,7 +25024,7 @@
       "document": "dok:somb-2009-535",
       "sections": [],
       "themes": [
-        "tema:saksbehandling",
+        "tema:saksbehandlingstid",
         "tema:tilsyn"
       ],
       "concepts": [
@@ -24949,7 +25041,8 @@
       "sections": [],
       "themes": [
         "tema:bruksendring",
-        "tema:fradeling"
+        "tema:fradeling",
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -25103,6 +25196,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
+        "tema:privatrettslige-forhold",
         "tema:rekkefolgekrav",
         "tema:strandsone"
       ],
@@ -25154,7 +25248,7 @@
       "sections": [],
       "themes": [
         "tema:gebyr",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bra",
@@ -25251,7 +25345,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:nabovarsling",
-        "tema:saksbehandling"
+        "tema:saksbehandlingstid"
       ],
       "concepts": [
         "begrep:bra",
@@ -25310,6 +25404,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:estetikk",
+        "tema:privatrettslige-forhold",
         "tema:rekkefolgekrav",
         "tema:strandsone"
       ],
@@ -25343,7 +25438,8 @@
       "document": "dok:somb-2007-1345",
       "sections": [],
       "themes": [
-        "tema:bruksendring"
+        "tema:bruksendring",
+        "tema:privatrettslige-forhold"
       ],
       "concepts": [
         "begrep:bruksendring",
