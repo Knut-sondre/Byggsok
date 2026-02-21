@@ -18,6 +18,7 @@ import yaml
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
+SIVILOMBUDET_DIR = BASE_DIR / "sivilombudet"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 
@@ -556,6 +557,161 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+def _sanitize_saksnummer(saksnummer: str) -> str:
+    """Convert saksnummer like '2025/171' to a safe ID fragment 'somb-2025-171'."""
+    return "somb-" + saksnummer.replace("/", "-")
+
+
+def _parse_siv_date(dato_str: str | None) -> str | None:
+    """Parse Sivilombudet date format 'DD.MM.YYYY' to 'YYYY-MM-DD'."""
+    if not dato_str:
+        return None
+    m = RE_DATE_SHORT.search(dato_str)
+    if m:
+        day, month, year = m.groups()
+        return f"{year}-{int(month):02d}-{int(day):02d}"
+    return None
+
+
+def _year_from_saksnummer(saksnummer: str) -> str | None:
+    """Extract 4-digit year from saksnummer like '2025/171'."""
+    parts = saksnummer.split("/")
+    if parts and parts[0].isdigit() and len(parts[0]) == 4:
+        return parts[0]
+    return None
+
+
+def process_sivilombudet(nodes: dict, hyperedges: list, all_files_def: dict):
+    """Process Sivilombudet pbl-uttalelser and add to shared nodes/edges.
+
+    Reads the fulltekst JSON which contains 261 uttalelser with full text.
+    Extracts legal references, concepts, and cross-references using the same
+    regex patterns as tolkningsuttalelser.
+    """
+    fulltekst_path = SIVILOMBUDET_DIR / "pbl-uttalelser-fulltekst.json"
+    if not fulltekst_path.exists():
+        print(f"  WARN: {fulltekst_path} not found, skipping Sivilombudet",
+              file=sys.stderr)
+        return
+
+    with open(fulltekst_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    uttalelser = data.get("uttalelser", [])
+    doc_count = 0
+
+    for entry in uttalelser:
+        saksnummer = entry.get("saksnummer", "")
+        if not saksnummer:
+            continue
+
+        text = entry.get("uttalelse", "")
+        title = entry.get("tittel", "")
+        url = entry.get("url", "")
+        dato = entry.get("dato")
+
+        file_id = _sanitize_saksnummer(saksnummer)
+        doc_id = f"dok:{file_id}"
+
+        # Skip if already present (shouldn't happen, but be safe)
+        if doc_id in nodes:
+            continue
+
+        year = _year_from_saksnummer(saksnummer)
+        doc_date = _parse_siv_date(dato)
+
+        # Extract references from full text using same extractors
+        paragraphs = extract_paragraphs(text) if text else []
+        sak10_refs = extract_sak10(text) if text else []
+        tek_refs = extract_tek(text) if text else []
+        concepts = extract_concepts(text) if text else []
+        cross_refs = extract_cross_refs(text, saksnummer) if text else []
+
+        # Create document node
+        nodes[doc_id] = {
+            "id": doc_id,
+            "type": "document",
+            "law_source": "sivilombudet",
+            "label": title,
+            "reference": saksnummer,
+            "source": url,
+            "theme": "",
+            "year": year,
+            "date": doc_date,
+        }
+
+        # Register in all_files_def for cross-reference resolution
+        all_files_def[file_id] = {
+            "reference": saksnummer,
+            "title": title,
+            "source": url,
+        }
+
+        # Create law section nodes
+        section_ids = []
+        for p in paragraphs:
+            if p["id"] not in nodes:
+                nodes[p["id"]] = {
+                    "id": p["id"],
+                    "type": "law_section",
+                    "law": "pbl",
+                    "section": p["section"],
+                    "label": f"pbl. § {p['section']}",
+                }
+            section_ids.append(p["id"])
+
+        for sak_id in sak10_refs:
+            if sak_id not in nodes:
+                section_num = sak_id.split("§")[1]
+                nodes[sak_id] = {
+                    "id": sak_id,
+                    "type": "law_section",
+                    "law": "sak10",
+                    "section": section_num,
+                    "label": f"SAK10 § {section_num}",
+                }
+            section_ids.append(sak_id)
+
+        for tek_id in tek_refs:
+            if tek_id not in nodes:
+                section_num = tek_id.split("§")[1]
+                nodes[tek_id] = {
+                    "id": tek_id,
+                    "type": "law_section",
+                    "law": "tek17",
+                    "section": section_num,
+                    "label": f"TEK17 § {section_num}",
+                }
+            section_ids.append(tek_id)
+
+        # Create concept nodes
+        for c in concepts:
+            if c not in nodes:
+                label = c.replace("begrep:", "").replace("-", " ").title()
+                nodes[c] = {
+                    "id": c,
+                    "type": "concept",
+                    "label": label,
+                }
+
+        # Build hyperedge
+        hyperedge = {
+            "id": f"he:{file_id}",
+            "document": doc_id,
+            "sections": sorted(set(section_ids)),
+            "themes": [],
+            "concepts": sorted(set(concepts)),
+        }
+
+        if cross_refs:
+            hyperedge["cross_references"] = [f"ref:{cr}" for cr in cross_refs]
+
+        hyperedges.append(hyperedge)
+        doc_count += 1
+
+    print(f"  sivilombudet: {doc_count} documents processed")
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -564,6 +720,9 @@ def build_hypergraph():
 
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
+
+    # --- Sivilombudet integration ---
+    process_sivilombudet(nodes, hyperedges, all_files_def)
 
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
@@ -624,12 +783,13 @@ def build_hypergraph():
 
     from datetime import date
 
-    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
+    all_sources = [s["id"] for s in LAW_SOURCES] + ["sivilombudet"]
+    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES) + " + Sivilombudet"
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
         "generated": date.today().isoformat(),
-        "sources": [s["id"] for s in LAW_SOURCES],
+        "sources": all_sources,
         "regulation_stack": {
             "description": "Hierarki: lov → forskrift → forskrift",
             "layers": [
