@@ -4,7 +4,19 @@ Eckhoff's legal methodology applied to Byggsok retrieval results.
 
 Classifies retrieved documents by Eckhoff's seven legal source factors,
 ranks them by weight hierarchy, detects coverage gaps and conflicts,
-and outputs a structured analysis scaffold.
+applies the full six-step decision algorithm, and outputs a structured
+analysis scaffold.
+
+Covers:
+- Seven legal source factors with weight hierarchy
+- Discretion type classification (rettsanvendelsesskjønn vs. fritt skjønn)
+- Legalitetsprinsippet (Grl. § 113) detection for inngrepshjemler
+- Interpretation result types (presiserende, utvidende, innskrenkende,
+  analogisk, antitetisk)
+- Collision principles (lex superior, lex specialis, lex posterior)
+- Temporal supersession detection
+- Six-step decision algorithm scaffold
+- Confidence grading (A–D)
 
 The output is a plain dict/JSON — no LLM dependency. Any consumer
 (CLI, web API, LLM prompt builder) can use it directly.
@@ -23,12 +35,12 @@ Usage:
     result = analysis.analyze_theme("dispensasjon")
 
     # Analyze a custom set of documents
-    result = analysis.analyze_documents(doc_ids, section_context="19-2")
+    result = analysis.analyze_documents(doc_ids, context="19-2")
 """
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field
 from typing import Any
 
 from byggsok.hypergraph_query import HypergraphQuery
@@ -132,6 +144,351 @@ SOURCE_CATEGORIES: dict[str, SourceCategory] = {
     # Veiledning (mapped to forvaltningspraksis)
     "veiledning": SourceCategory("veiledning", "forvaltningspraksis",
                                  "Veiledning", 0.50),
+}
+
+
+# ── Skjønnstype: discretion type for known sections ──────────────────
+#
+# In byggesaksretten, whether a provision grants fritt skjønn
+# ("kan"-skjønn) or rettsanvendelsesskjønn has profound consequences
+# for how strictly courts will review municipal decisions.
+#
+# - Rettsanvendelsesskjønn: the legal conditions (vilkår) are subject
+#   to full judicial review. The court decides if the conditions are met.
+# - Fritt skjønn: the authority "can" grant/deny — courts only review
+#   for abuse of discretion, not the merits of the decision.
+# - Blandet: the provision has both — vilkår that are reviewable AND
+#   a discretionary element ("kan") once vilkår are met.
+
+@dataclass(frozen=True)
+class DiscretionMeta:
+    """Discretion type metadata for a law section."""
+    type: str                # "rettsanvendelsesskjonn" | "fritt_skjonn" | "blandet"
+    label_no: str            # Norwegian description
+    signal_words: list[str]  # Words in the provision that indicate this type
+    review_intensity: str    # "full" | "begrenset" | "misbrukskontroll"
+    guidance: str            # Short guidance for the interpreter
+
+
+# Known sections with classified discretion type.
+# Key: section number (e.g. "19-2"), not full node ID.
+DISCRETION_BY_SECTION: dict[str, DiscretionMeta] = {
+    # § 19-2: Dispensasjon — blandet (vilkår + "kan")
+    "19-2": DiscretionMeta(
+        type="blandet",
+        label_no="Blandet skjønn (vilkår + kan)",
+        signal_words=["kan", "ikke vesentlig tilsidesatt", "fordelene ved å gi dispensasjon"],
+        review_intensity="full",
+        guidance=(
+            "Andre ledd vilkår (hensynene bak bestemmelsen ikke vesentlig "
+            "tilsidesettes, fordelene ved å gi dispensasjon er klart større "
+            "enn ulempene) er rettsanvendelsesskjønn — full domstolskontroll. "
+            "Første ledd 'kan' er fritt skjønn — bare misbrukskontroll."
+        ),
+    ),
+    # § 20-1: Søknadsplikt — rettsanvendelsesskjønn
+    "20-1": DiscretionMeta(
+        type="rettsanvendelsesskjonn",
+        label_no="Rettsanvendelsesskjønn",
+        signal_words=["skal"],
+        review_intensity="full",
+        guidance=(
+            "Spørsmålet om et tiltak er søknadspliktig er "
+            "rettsanvendelsesskjønn — full domstolsprøving."
+        ),
+    ),
+    # § 20-5: Unntak fra søknadsplikt
+    "20-5": DiscretionMeta(
+        type="rettsanvendelsesskjonn",
+        label_no="Rettsanvendelsesskjønn",
+        signal_words=["er unntatt"],
+        review_intensity="full",
+        guidance=(
+            "Om tiltaket faller innenfor unntaket er "
+            "rettsanvendelsesskjønn. Vilkårene i bokstav a–e vurderes objektivt."
+        ),
+    ),
+    # § 29-4: Byggverkets plassering, høyde og avstand
+    "29-4": DiscretionMeta(
+        type="blandet",
+        label_no="Blandet skjønn (vilkår + godkjenne)",
+        signal_words=["kan", "godkjenne"],
+        review_intensity="full",
+        guidance=(
+            "Avstandskravet (4 meter) er rettsanvendelsesskjønn. "
+            "Kommunens adgang til å 'godkjenne' nærmere plassering "
+            "er fritt skjønn, men bundet av formålene i bestemmelsen."
+        ),
+    ),
+    # § 32-1: Ulovlighetsoppfølging — fritt skjønn (om det skal forfølges)
+    "32-1": DiscretionMeta(
+        type="fritt_skjonn",
+        label_no="Fritt skjønn",
+        signal_words=["kan"],
+        review_intensity="misbrukskontroll",
+        guidance=(
+            "Kommunen 'kan' forfølge ulovligheter — fritt skjønn om "
+            "prioritering. Men dersom kommunen beslutter å forfølge, "
+            "er reaksjonsvalget bundet av forholdsmessighet."
+        ),
+    ),
+    # § 32-3: Pålegg om retting
+    "32-3": DiscretionMeta(
+        type="blandet",
+        label_no="Blandet skjønn",
+        signal_words=["kan", "pålegge"],
+        review_intensity="full",
+        guidance=(
+            "Vilkåret 'i strid med bestemmelser' er rettsanvendelsesskjønn. "
+            "Valget av reaksjon er fritt skjønn, men bundet av "
+            "forholdsmessighetsprinsippet."
+        ),
+    ),
+    # § 32-8: Overtredelsesgebyr
+    "32-8": DiscretionMeta(
+        type="blandet",
+        label_no="Blandet skjønn",
+        signal_words=["kan", "ilegges"],
+        review_intensity="full",
+        guidance=(
+            "Vilkårene for ileggelse er rettsanvendelsesskjønn. "
+            "Utmålingen av gebyret er fritt skjønn innenfor lovens rammer. "
+            "NB: Legalitetsprinsippet setter strenge krav til hjemmelen."
+        ),
+    ),
+    # § 21-4: Behandling av søknad — rettsanvendelsesskjønn
+    "21-4": DiscretionMeta(
+        type="rettsanvendelsesskjonn",
+        label_no="Rettsanvendelsesskjønn",
+        signal_words=["skal"],
+        review_intensity="full",
+        guidance=(
+            "Kommunen 'skal' gi tillatelse når vilkårene er oppfylt. "
+            "Ingen rom for fritt skjønn — rettsanvendelsesskjønn."
+        ),
+    ),
+    # § 12-4: Rettsvirkning av reguleringsplan
+    "12-4": DiscretionMeta(
+        type="rettsanvendelsesskjonn",
+        label_no="Rettsanvendelsesskjønn",
+        signal_words=["i samsvar med"],
+        review_intensity="full",
+        guidance=(
+            "Om et tiltak er 'i samsvar med' planen er "
+            "rettsanvendelsesskjønn — full prøving."
+        ),
+    ),
+    # § 1-8: Forbud mot tiltak mv. langs sjø og vassdrag
+    "1-8": DiscretionMeta(
+        type="rettsanvendelsesskjonn",
+        label_no="Rettsanvendelsesskjønn",
+        signal_words=["forbud", "skal ikke"],
+        review_intensity="full",
+        guidance=(
+            "Byggeforbudet i 100-metersbeltet er rettsanvendelsesskjønn. "
+            "Dispensasjon etter § 19-2 krever at vilkårene er oppfylt."
+        ),
+    ),
+}
+
+
+# ── Legalitetsprinsippet: inngrepshjemler ─────────────────────────────
+#
+# Grunnloven § 113: "Myndighetenes inngrep overfor den enkelte må ha
+# grunnlag i lov." Sections involving inngrep (enforcement, sanctions,
+# restrictions on property rights) must be interpreted strictly.
+# In cases of doubt, the interpretation favoring the citizen prevails.
+#
+# Consequences for interpretation:
+# - Inngrepshjemler tolkes strengt (ordlyden setter yttergrensen)
+# - Ved tolkningstvil: borgervennlig tolkning
+# - Uklare planbestemmelser ≠ tilstrekkelig avslagsgrunnlag
+# - Forskriftshjemler kan ikke tolkes utvidende
+
+@dataclass(frozen=True)
+class LegalitetsprinsippMeta:
+    """Legalitetsprinsippet metadata for a section."""
+    is_inngrepshjemmel: bool
+    severity: str           # "streng" | "moderat" | "lav"
+    description: str
+    interpretation_rule: str  # How this constrains interpretation
+
+
+# Sections where legalitetsprinsippet is especially relevant.
+# Inngrepshjemler: sanctions, enforcement, prohibitions, restrictions.
+LEGALITET_BY_SECTION: dict[str, LegalitetsprinsippMeta] = {
+    "32-1": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Ulovlighetsoppfølging — pålegg og sanksjoner",
+        interpretation_rule="Hjemmelen tolkes strengt. Tvil om vilkårene er oppfylt går i den enkeltes favør.",
+    ),
+    "32-2": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Forhåndsvarsel om pålegg",
+        interpretation_rule="Saksbehandlingsregler som verner borgeren — tolkes til borgerens fordel.",
+    ),
+    "32-3": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Pålegg om retting og stans",
+        interpretation_rule="Vilkåret 'i strid med' tolkes strengt. Tvil om strid → ikke pålegg.",
+    ),
+    "32-4": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Forelegg om plikt til å etterkomme pålegg",
+        interpretation_rule="Inngrep i eiendomsretten — strengt hjemmelskrav.",
+    ),
+    "32-5": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Tvangsmulkt",
+        interpretation_rule="Økonomisk sanksjon — strengt legalitetskrav. Forholdsmessighet.",
+    ),
+    "32-8": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Overtredelsesgebyr",
+        interpretation_rule=(
+            "Pønalt preg — tolkes som straff etter EMK art. 6. "
+            "Strengt legalitetskrav, uskyldspresumpsjon."
+        ),
+    ),
+    "32-9": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Straff",
+        interpretation_rule="Grunnloven § 96 — strengeste legalitetskrav. Ingen analogi.",
+    ),
+    "32-10": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="streng",
+        description="Samordning av sanksjoner",
+        interpretation_rule="Vern mot dobbeltstraff — EMK P7 art. 4.",
+    ),
+    "1-8": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="moderat",
+        description="Byggeforbudet i strandsonen",
+        interpretation_rule="Generelt forbud — inngrep i eiendomsretten. Tolkes i lys av formålet.",
+    ),
+    "28-1": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=True, severity="moderat",
+        description="Byggegrunn og miljøforhold",
+        interpretation_rule="Avslag er inngrep — krav om klar hjemmel for nektelse.",
+    ),
+    "29-4": LegalitetsprinsippMeta(
+        is_inngrepshjemmel=False, severity="lav",
+        description="Avstandskrav — begrenser plassering men ikke byggeretten som sådan",
+        interpretation_rule="Avstandskravet er objektive vilkår, ikke inngrepshjemmel i seg selv.",
+    ),
+}
+
+
+# ── Tolkningsresultater ───────────────────────────────────────────────
+#
+# Eckhoff's five interpretation outcomes, plus collision principles.
+# These are attached to the analysis output so that consumers (LLM or
+# human) know which interpretation methods are available/relevant.
+
+@dataclass(frozen=True)
+class InterpretationType:
+    """A type of legal interpretation result."""
+    id: str
+    label_no: str
+    description: str
+    when_applicable: str    # When this interpretation method is used
+
+
+INTERPRETATION_TYPES: dict[str, InterpretationType] = {
+    "presiserende": InterpretationType(
+        id="presiserende",
+        label_no="Presiserende tolkning",
+        description="Ordlyden er klar og andre rettskilder bekrefter den",
+        when_applicable="Lovteksten gir et klart svar som støttes av forarbeider og praksis",
+    ),
+    "utvidende": InterpretationType(
+        id="utvidende",
+        label_no="Utvidende tolkning",
+        description="Bestemmelsen anvendes på tilfeller utenfor ordlydens kjerne",
+        when_applicable=(
+            "Formålet tilsier at bestemmelsen dekker tilfellet, "
+            "selv om ordlyden ikke direkte omfatter det. "
+            "NB: Ikke tillatt for inngrepshjemler (legalitetsprinsippet)."
+        ),
+    ),
+    "innskrenkende": InterpretationType(
+        id="innskrenkende",
+        label_no="Innskrenkende tolkning",
+        description="Ordlyden begrenses — noen tilfeller som språklig omfattes, utelukkes",
+        when_applicable=(
+            "Forarbeider, formål eller reelle hensyn tilsier at bestemmelsen "
+            "ikke var ment å ramme dette tilfellet."
+        ),
+    ),
+    "analogisk": InterpretationType(
+        id="analogisk",
+        label_no="Analogisk anvendelse",
+        description="Bestemmelsen anvendes analogisk på et tilfelle den ikke direkte gjelder",
+        when_applicable=(
+            "Tilfellet har så sterke likheter med det regulerte tilfellet "
+            "at det ville være urimelig å ikke la regelen gjelde. "
+            "NB: Ikke tillatt for inngrepshjemler."
+        ),
+    ),
+    "antitetisk": InterpretationType(
+        id="antitetisk",
+        label_no="Antitetisk tolkning (e contrario)",
+        description="Motsetningsslutning — fordi lovgiver regulerte A men ikke B, er B utelukket",
+        when_applicable=(
+            "Bestemmelsen er uttømmende oppregning, eller lovgiverviljen "
+            "tilsier at utelatelsen er bevisst."
+        ),
+    ),
+}
+
+
+# ── Collision principles ──────────────────────────────────────────────
+#
+# When legal norms conflict, these principles determine which prevails.
+
+@dataclass(frozen=True)
+class CollisionPrinciple:
+    """A principle for resolving conflicts between legal norms."""
+    id: str
+    label_no: str
+    latin: str
+    description: str
+    applies_when: str
+
+
+COLLISION_PRINCIPLES: dict[str, CollisionPrinciple] = {
+    "lex_superior": CollisionPrinciple(
+        id="lex_superior",
+        label_no="Trinnhøydeprinsippet",
+        latin="Lex superior derogat legi inferiori",
+        description="Normen av høyere rang går foran",
+        applies_when=(
+            "Forskrift strider mot lov, eller kommunal regulering "
+            "strider mot nasjonal lovgivning. "
+            "Hierarki: Grunnlov > lov > forskrift > planbestemmelse > vedtak."
+        ),
+    ),
+    "lex_specialis": CollisionPrinciple(
+        id="lex_specialis",
+        label_no="Spesialitetsprinsippet",
+        latin="Lex specialis derogat legi generali",
+        description="Den spesielle regelen går foran den generelle",
+        applies_when=(
+            "En særbestemmelse regulerer tilfellet mer presist enn "
+            "en generell bestemmelse. F.eks. SAK10 § 4-1 (unntak) "
+            "er lex specialis til pbl § 20-1 (søknadsplikt)."
+        ),
+    ),
+    "lex_posterior": CollisionPrinciple(
+        id="lex_posterior",
+        label_no="Nyere-lov-prinsippet",
+        latin="Lex posterior derogat legi priori",
+        description="Den nyere regelen går foran den eldre",
+        applies_when=(
+            "To bestemmelser av samme rang motstrir hverandre, "
+            "og den nyere lovgiverviljen antas å ha tatt stilling "
+            "til konflikten. Svakere enn lex superior og lex specialis."
+        ),
+    ),
 }
 
 
@@ -337,6 +694,27 @@ def _detect_temporal_supersession(sources: list[dict]) -> list[SourceConflict]:
     return conflicts
 
 
+# ── Normative level classification (for lex superior) ─────────────────
+
+# Hierarchy: Grunnlov (5) > lov (4) > forskrift (3) > planbestemmelse (2) > vedtak (1)
+NORMATIVE_LEVEL: dict[str, int] = {
+    "lov": 4,
+    "forskrift": 3,
+    "hoyesterett": 4,       # Interprets at law level
+    "lagmannsrett": 3,
+    "prop_l": 4,            # Informs law-level intent
+    "nou": 4,
+    "innstilling": 4,
+    "departement": 3,       # Interprets at regulation level
+    "sivilombudet": 3,
+    "dibk_veileder": 2,
+    "rundskriv": 2,
+    "kommunal_praksis": 1,
+    "teori": 0,             # No normative level
+    "veiledning": 1,
+}
+
+
 # ── Main analysis class ───────────────────────────────────────────────
 
 @dataclass
@@ -360,19 +738,46 @@ class FactorGroup:
 
 
 @dataclass
+class CollisionFlag:
+    """A detected collision between normative sources."""
+    principle: str          # Key into COLLISION_PRINCIPLES
+    source_a: str           # Doc ID or label of higher-priority source
+    source_b: str           # Doc ID or label of lower-priority source
+    description: str        # Human-readable explanation
+
+
+@dataclass
+class AlgorithmStep:
+    """One step of Eckhoff's six-step decision algorithm."""
+    step: int               # 1–6
+    label_no: str           # Norwegian label for this step
+    status: str             # "completed" | "needs_human" | "not_applicable"
+    content: dict[str, Any]  # Step-specific structured data
+    guidance: str           # Instructions for the interpreter
+
+
+@dataclass
 class AnalysisResult:
-    """Complete Eckhoff analysis scaffold."""
+    """Complete Eckhoff analysis scaffold with full methodology."""
     context: str                        # What was analyzed (section, theme, etc.)
     factors: dict[str, FactorGroup]     # Keyed by factor ID
     confidence: ConfidenceAssessment
     conflicts: list[SourceConflict]
+    collisions: list[CollisionFlag]     # Normative collision flags
     gaps: list[str]                     # Factor IDs without sources
     total_sources: int
     methodology_note: str               # Short description of method applied
 
+    # New fields from the full Eckhoff methodology
+    algorithm_steps: list[AlgorithmStep]        # 6-step decision scaffold
+    discretion: DiscretionMeta | None           # Skjønnstype if known
+    legalitet: LegalitetsprinsippMeta | None    # Legalitetsprinsippet if relevant
+    available_interpretations: list[str]        # Keys into INTERPRETATION_TYPES
+    flagging: list[str]                         # Warning flags for the interpreter
+
     def to_dict(self) -> dict[str, Any]:
         """Convert to a plain dict suitable for JSON serialization."""
-        return {
+        result: dict[str, Any] = {
             "context": self.context,
             "factors": {
                 fid: {
@@ -406,17 +811,415 @@ class AnalysisResult:
                 }
                 for c in self.conflicts
             ],
+            "collisions": [
+                {
+                    "principle": c.principle,
+                    "principle_label": COLLISION_PRINCIPLES[c.principle].label_no,
+                    "principle_latin": COLLISION_PRINCIPLES[c.principle].latin,
+                    "source_a": c.source_a,
+                    "source_b": c.source_b,
+                    "description": c.description,
+                }
+                for c in self.collisions
+            ],
             "gaps": self.gaps,
             "total_sources": self.total_sources,
             "methodology_note": self.methodology_note,
+            "algorithm": [
+                {
+                    "step": step.step,
+                    "label": step.label_no,
+                    "status": step.status,
+                    "content": step.content,
+                    "guidance": step.guidance,
+                }
+                for step in self.algorithm_steps
+            ],
+            "available_interpretations": [
+                {
+                    "id": iid,
+                    "label": INTERPRETATION_TYPES[iid].label_no,
+                    "description": INTERPRETATION_TYPES[iid].description,
+                    "when_applicable": INTERPRETATION_TYPES[iid].when_applicable,
+                }
+                for iid in self.available_interpretations
+            ],
+            "flagging": self.flagging,
         }
 
+        if self.discretion:
+            result["discretion"] = {
+                "type": self.discretion.type,
+                "label": self.discretion.label_no,
+                "signal_words": list(self.discretion.signal_words),
+                "review_intensity": self.discretion.review_intensity,
+                "guidance": self.discretion.guidance,
+            }
+
+        if self.legalitet:
+            result["legalitetsprinsippet"] = {
+                "is_inngrepshjemmel": self.legalitet.is_inngrepshjemmel,
+                "severity": self.legalitet.severity,
+                "description": self.legalitet.description,
+                "interpretation_rule": self.legalitet.interpretation_rule,
+            }
+
+        return result
+
+
+# ── Collision detection (lex superior / specialis / posterior) ────────
+
+def _detect_collisions(classified: list[ClassifiedSource]) -> list[CollisionFlag]:
+    """Detect normative-level collisions between sources.
+
+    Flags cases where sources at different normative levels may conflict:
+    - Lex superior: lower-rank norm contradicts higher-rank norm
+    - Lex posterior: same-rank norms from different time periods
+    """
+    collisions: list[CollisionFlag] = []
+
+    # Group by normative level
+    by_level: dict[int, list[ClassifiedSource]] = {}
+    for src in classified:
+        level = NORMATIVE_LEVEL.get(src.category.id, 0)
+        by_level.setdefault(level, []).append(src)
+
+    levels = sorted(by_level.keys(), reverse=True)
+
+    # Lex superior: flag if lower-level sources exist without higher-level anchor
+    for i, high_level in enumerate(levels):
+        for low_level in levels[i + 1:]:
+            if high_level - low_level >= 2:
+                for low_src in by_level[low_level]:
+                    collisions.append(CollisionFlag(
+                        principle="lex_superior",
+                        source_a=f"Nivå {high_level} ({by_level[high_level][0].category.label_no})",
+                        source_b=low_src.label,
+                        description=(
+                            f"{low_src.category.label_no} (nivå {low_level}) "
+                            f"bør verifiseres mot overordnet rettskilde "
+                            f"(nivå {high_level}). Trinnhøydeprinsippet: "
+                            f"normen av høyere rang går foran ved motstrid."
+                        ),
+                    ))
+                break  # Only flag the largest gap
+
+    # Lex posterior: same-level sources with large time gaps
+    for level, sources in by_level.items():
+        if len(sources) < 2:
+            continue
+        dated = [(s, s.date[:4]) for s in sources if s.date and s.date[:4].isdigit()]
+        if len(dated) < 2:
+            continue
+        dated.sort(key=lambda x: x[1])
+        oldest, oldest_year = dated[0]
+        newest, newest_year = dated[-1]
+        if int(newest_year) - int(oldest_year) >= 15:
+            collisions.append(CollisionFlag(
+                principle="lex_posterior",
+                source_a=newest.label,
+                source_b=oldest.label,
+                description=(
+                    f"Samme nivå ({level}): {newest.category.label_no} "
+                    f"({newest_year}) vs. {oldest.category.label_no} "
+                    f"({oldest_year}) — nyere kilde kan ha endret "
+                    f"rettstilstanden (lex posterior)."
+                ),
+            ))
+
+    return collisions
+
+
+# ── Six-step decision algorithm ───────────────────────────────────────
+
+def _build_algorithm_steps(
+    section_ids: list[str],
+    factor_groups: dict[str, FactorGroup],
+    classified: list[ClassifiedSource],
+    conflicts: list[SourceConflict],
+    collisions: list[CollisionFlag],
+    confidence: ConfidenceAssessment,
+    discretion: DiscretionMeta | None,
+    legalitet: LegalitetsprinsippMeta | None,
+) -> list[AlgorithmStep]:
+    """Build the six-step Eckhoff decision algorithm scaffold.
+
+    Steps:
+    1. Analyser ordlyden (klar/uklar/taus)
+    2. Kartlegg rettskilder (sources by factor)
+    3. Foreta slutning fra hver rettskilde (direction per source)
+    4. Vurder vekt og motstrid (weight + conflict assessment)
+    5. Harmoniser og konkluder (collision principles + legalitet)
+    6. Angi konfidensgrad (confidence grading)
+    """
+    steps: list[AlgorithmStep] = []
+
+    # ── Step 1: Analyser ordlyden ──
+    has_lovtekst = bool(factor_groups.get("lovtekst", FactorGroup(
+        factor=FACTORS["lovtekst"], sources=[], coverage="missing",
+    )).sources)
+
+    step1_content: dict[str, Any] = {
+        "lovtekst_present": has_lovtekst,
+        "sections_analyzed": section_ids,
+    }
+    if discretion:
+        step1_content["signal_words"] = list(discretion.signal_words)
+        step1_content["discretion_type"] = discretion.type
+
+    step1_guidance = (
+        "Fastslå om ordlyden gir et klart, uklart eller taust svar. "
+        "Se etter signalord: 'skal' (plikt), 'kan' (fritt skjønn), "
+        "'må' (krav). Ved klar ordlyd: presiserende tolkning er "
+        "utgangspunktet."
+    )
+    if legalitet and legalitet.is_inngrepshjemmel:
+        step1_guidance += (
+            " NB: Inngrepshjemmel — ordlyden setter yttergrensen "
+            "for tolkningen (legalitetsprinsippet)."
+        )
+
+    steps.append(AlgorithmStep(
+        step=1,
+        label_no="Analyser ordlyden",
+        status="needs_human" if has_lovtekst else "not_applicable",
+        content=step1_content,
+        guidance=step1_guidance,
+    ))
+
+    # ── Step 2: Kartlegg rettskilder ──
+    factor_summary = {}
+    for fid, fg in factor_groups.items():
+        factor_summary[fid] = {
+            "count": len(fg.sources),
+            "coverage": fg.coverage,
+            "top_source": fg.sources[0].label if fg.sources else None,
+        }
+
+    steps.append(AlgorithmStep(
+        step=2,
+        label_no="Kartlegg rettskilder",
+        status="completed",
+        content={
+            "factors_with_sources": sum(
+                1 for fg in factor_groups.values() if fg.coverage == "present"
+            ),
+            "total_sources": sum(len(fg.sources) for fg in factor_groups.values()),
+            "factor_summary": factor_summary,
+        },
+        guidance=(
+            "Rettskildebildet er kartlagt automatisk. "
+            "Se 'factors' for fullstendig oversikt over kilder "
+            "gruppert etter Eckhoffs syv rettskildefaktorer."
+        ),
+    ))
+
+    # ── Step 3: Foreta slutning fra hver rettskilde ──
+    # This step requires human/LLM reasoning — we provide the scaffold
+    inference_prompts = []
+    for fid, fg in factor_groups.items():
+        if not fg.sources:
+            continue
+        inference_prompts.append({
+            "factor": fg.factor.label_no,
+            "prompt": (
+                f"Hvilken retning trekker {fg.factor.label_no.lower()}? "
+                f"({len(fg.sources)} kilder tilgjengelig)"
+            ),
+            "source_labels": [s.label for s in fg.sources[:3]],
+        })
+
+    steps.append(AlgorithmStep(
+        step=3,
+        label_no="Foreta slutning fra hver rettskilde",
+        status="needs_human",
+        content={"inference_prompts": inference_prompts},
+        guidance=(
+            "For hver rettskildefaktor med dekning: bestem hvilken "
+            "retning kilden trekker. Formuler slutningen som: "
+            "'[Faktor] trekker i retning [konklusjon] fordi [begrunnelse]'. "
+            "Merk eventuelle forbehold eller nyanser."
+        ),
+    ))
+
+    # ── Step 4: Vurder vekt og motstrid ──
+    step4_content: dict[str, Any] = {
+        "temporal_conflicts": len(conflicts),
+        "normative_collisions": len(collisions),
+        "conflict_descriptions": [c.description for c in conflicts],
+        "collision_descriptions": [c.description for c in collisions],
+    }
+    if discretion:
+        step4_content["discretion_type"] = discretion.type
+        step4_content["review_intensity"] = discretion.review_intensity
+
+    step4_guidance = (
+        "Vurder den relative vekten av hver rettskilde. "
+        "Hovedregel: lovtekst > rettspraksis > forarbeider > "
+        "forvaltningspraksis. Men: nyere praksis kan modifisere "
+        "eldre forarbeider."
+    )
+    if conflicts or collisions:
+        step4_guidance += (
+            f" Det er påvist {len(conflicts)} temporale konflikter "
+            f"og {len(collisions)} normative kollisjoner — "
+            f"disse må håndteres eksplisitt."
+        )
+
+    steps.append(AlgorithmStep(
+        step=4,
+        label_no="Vurder vekt og motstrid",
+        status="needs_human" if (conflicts or collisions) else "completed",
+        content=step4_content,
+        guidance=step4_guidance,
+    ))
+
+    # ── Step 5: Harmoniser og konkluder ──
+    step5_content: dict[str, Any] = {
+        "collision_principles_available": list(COLLISION_PRINCIPLES.keys()),
+    }
+    if legalitet:
+        step5_content["legalitetsprinsippet"] = {
+            "is_inngrepshjemmel": legalitet.is_inngrepshjemmel,
+            "severity": legalitet.severity,
+            "interpretation_rule": legalitet.interpretation_rule,
+        }
+    if discretion:
+        step5_content["skjonnstype"] = {
+            "type": discretion.type,
+            "guidance": discretion.guidance,
+        }
+
+    step5_guidance = (
+        "Harmoniser kildene til én konklusjon. Ved motstrid bruk: "
+        "1) Lex superior (høyere rang vinner), "
+        "2) Lex specialis (spesiell regel vinner), "
+        "3) Lex posterior (nyere regel vinner)."
+    )
+    if legalitet and legalitet.is_inngrepshjemmel:
+        step5_guidance += (
+            f" Legalitetsprinsippet er relevant ({legalitet.severity}): "
+            f"{legalitet.interpretation_rule}"
+        )
+
+    steps.append(AlgorithmStep(
+        step=5,
+        label_no="Harmoniser og konkluder",
+        status="needs_human",
+        content=step5_content,
+        guidance=step5_guidance,
+    ))
+
+    # ── Step 6: Angi konfidensgrad ──
+    steps.append(AlgorithmStep(
+        step=6,
+        label_no="Angi konfidensgrad",
+        status="completed",
+        content={
+            "grade": confidence.grade,
+            "label": confidence.label_no,
+            "rationale": confidence.rationale,
+        },
+        guidance=(
+            "Konfidensgraden er satt automatisk basert på "
+            "kildedekning og motstridsnivå. Juster manuelt "
+            "dersom trinn 3–5 avdekker forhold som endrer bildet."
+        ),
+    ))
+
+    return steps
+
+
+def _determine_available_interpretations(
+    legalitet: LegalitetsprinsippMeta | None,
+    has_lovtekst: bool,
+    has_conflicts: bool,
+) -> list[str]:
+    """Determine which interpretation types are available given the context.
+
+    Filters out interpretation types that are not permitted (e.g.
+    utvidende/analogisk tolkning for inngrepshjemler).
+    """
+    available = list(INTERPRETATION_TYPES.keys())
+
+    if legalitet and legalitet.is_inngrepshjemmel and legalitet.severity == "streng":
+        # Inngrepshjemler: no utvidende or analogisk interpretation
+        available = [i for i in available if i not in ("utvidende", "analogisk")]
+
+    if not has_lovtekst:
+        # Without statutory text, presiserende tolkning is not applicable
+        available = [i for i in available if i != "presiserende"]
+
+    return available
+
+
+def _build_flagging(
+    discretion: DiscretionMeta | None,
+    legalitet: LegalitetsprinsippMeta | None,
+    conflicts: list[SourceConflict],
+    collisions: list[CollisionFlag],
+    gaps: list[str],
+    has_fritt_skjonn: bool,
+) -> list[str]:
+    """Build warning flags for the interpreter."""
+    flags: list[str] = []
+
+    if legalitet and legalitet.is_inngrepshjemmel:
+        flags.append(
+            f"LEGALITETSPRINSIPPET: Inngrepshjemmel ({legalitet.severity}). "
+            f"{legalitet.interpretation_rule}"
+        )
+
+    if has_fritt_skjonn:
+        flags.append(
+            "FRITT SKJØNN: Bestemmelsen inneholder et 'kan'-skjønn. "
+            "Domstolskontrollen er begrenset til misbrukslæren."
+        )
+
+    if discretion and discretion.type == "blandet":
+        flags.append(
+            "BLANDET SKJØNN: Bestemmelsen har både rettsanvendelsesskjønn "
+            "(vilkår — full prøving) og fritt skjønn (kan — begrenset prøving). "
+            "Skill mellom disse i analysen."
+        )
+
+    if conflicts:
+        flags.append(
+            f"TEMPORAL MOTSTRID: {len(conflicts)} mulige tidsbaserte "
+            f"konflikter mellom kilder. Vurder om nyere praksis har "
+            f"endret rettstilstanden."
+        )
+
+    if collisions:
+        flags.append(
+            f"NORMATIV KOLLISJON: {len(collisions)} mulige kollisjoner "
+            f"mellom rettskilder på forskjellig nivå. "
+            f"Bruk kollisjonsprinsippene."
+        )
+
+    if len(gaps) >= 4:
+        flags.append(
+            f"MANGELFULLT MATERIALE: {len(gaps)} av 7 rettskildefaktorer "
+            f"mangler dekning. Konklusjonen har begrenset rettskildemessig "
+            f"forankring."
+        )
+
+    return flags
+
+
+# ── Main analysis engine ──────────────────────────────────────────────
 
 class EckhoffAnalysis:
-    """Applies Eckhoff's legal methodology to hypergraph query results.
+    """Applies Eckhoff's full legal methodology to hypergraph query results.
 
     Transforms raw retrieval results into a structured analysis
-    scaffold organized by legal source factor hierarchy.
+    scaffold organized by legal source factor hierarchy, enriched with:
+    - Skjønnstype classification
+    - Legalitetsprinsippet detection
+    - Collision principle analysis
+    - Six-step decision algorithm
+    - Available interpretation types
+    - Warning flags
     """
 
     def __init__(self, hg: HypergraphQuery):
@@ -426,8 +1229,9 @@ class EckhoffAnalysis:
         self,
         doc_ids: list[str],
         context: str,
+        section_numbers: list[str] | None = None,
     ) -> AnalysisResult:
-        """Core method: classify documents and build analysis scaffold."""
+        """Core method: classify documents and build full analysis scaffold."""
         classified: list[ClassifiedSource] = []
 
         for doc_id in doc_ids:
@@ -452,41 +1256,29 @@ class EckhoffAnalysis:
                 practical_weight=category.practical_weight,
             ))
 
-        # Group by factor
+        # Group by factor — sorted by weight desc, then newest first
         factor_groups: dict[str, FactorGroup] = {}
         for factor_id, factor in sorted(FACTORS.items(), key=lambda x: x[1].rank):
             sources = sorted(
                 [s for s in classified if s.factor.id == factor_id],
-                key=lambda s: (-s.practical_weight, s.date),
-                reverse=False,
-            )
-            # Within each factor: sort by weight desc, then date desc
-            sources.sort(key=lambda s: (-s.practical_weight, s.date or ""), reverse=False)
-            # Actually: highest weight first, then newest first
-            sources.sort(key=lambda s: (-s.practical_weight, -(hash(s.date) if s.date else 0)))
-            # Simpler: just sort by weight desc, then date desc (string comparison works for ISO dates)
-            sources.sort(key=lambda s: (-s.practical_weight, s.date or "0000"), reverse=False)
-            # Reverse date so newest first within same weight
-            sources.sort(key=lambda s: (-s.practical_weight, "~" if not s.date else s.date), reverse=False)
-            # Final: for same weight, newer dates should come first = reverse date sort
-            sources = sorted(
-                [s for s in classified if s.factor.id == factor_id],
                 key=lambda s: (-s.practical_weight, _invert_date(s.date)),
             )
-
             factor_groups[factor_id] = FactorGroup(
                 factor=factor,
                 sources=sources,
                 coverage="present" if sources else "missing",
             )
 
-        # Detect conflicts
+        # Detect temporal conflicts
         source_dicts = [
             {"doc": self._hg.node(s.doc_id) or {}, "category": s.category,
              "sections": s.sections}
             for s in classified
         ]
         conflicts = _detect_temporal_supersession(source_dicts)
+
+        # Detect normative collisions
+        collisions = _detect_collisions(classified)
 
         # Coverage gaps
         gaps = [fid for fid, fg in factor_groups.items() if fg.coverage == "missing"]
@@ -498,20 +1290,81 @@ class EckhoffAnalysis:
         has_binding = any(s.factor.binding for s in classified)
         confidence = _assess_confidence(factor_coverage, bool(conflicts), has_binding)
 
+        # Skjønnstype and legalitetsprinsippet from section metadata
+        section_nums = section_numbers or []
+        discretion = None
+        legalitet = None
+        for sec_num in section_nums:
+            if sec_num in DISCRETION_BY_SECTION and not discretion:
+                discretion = DISCRETION_BY_SECTION[sec_num]
+            if sec_num in LEGALITET_BY_SECTION and not legalitet:
+                legalitet = LEGALITET_BY_SECTION[sec_num]
+
+        # Available interpretation types
+        has_lovtekst = bool(factor_groups.get("lovtekst", FactorGroup(
+            factor=FACTORS["lovtekst"], sources=[], coverage="missing",
+        )).sources)
+        available_interps = _determine_available_interpretations(
+            legalitet, has_lovtekst, bool(conflicts),
+        )
+
+        # Section IDs for algorithm
+        section_ids = []
+        for s in classified:
+            for sec in s.sections:
+                sec_id = sec.get("id", sec) if isinstance(sec, dict) else sec
+                if sec_id not in section_ids:
+                    section_ids.append(sec_id)
+
+        # Build 6-step algorithm scaffold
+        algorithm_steps = _build_algorithm_steps(
+            section_ids=section_ids,
+            factor_groups=factor_groups,
+            classified=classified,
+            conflicts=conflicts,
+            collisions=collisions,
+            confidence=confidence,
+            discretion=discretion,
+            legalitet=legalitet,
+        )
+
+        # Build warning flags
+        has_fritt = discretion is not None and discretion.type in ("fritt_skjonn", "blandet")
+        flagging = _build_flagging(
+            discretion, legalitet, conflicts, collisions, gaps, has_fritt,
+        )
+
         return AnalysisResult(
             context=context,
             factors=factor_groups,
             confidence=confidence,
             conflicts=conflicts,
+            collisions=collisions,
             gaps=gaps,
             total_sources=len(classified),
             methodology_note=(
-                "Analyse basert på Eckhoffs rettskildelære. "
-                "Kilder er klassifisert etter de syv rettskildefaktorene "
-                "og vektet etter rettskildemessig hierarki tilpasset "
-                "byggesaksrettens kontekst."
+                "Analyse basert på Eckhoffs rettskildelære (komplett). "
+                "Kilder er klassifisert etter de syv rettskildefaktorene, "
+                "vektet etter rettskildemessig hierarki tilpasset "
+                "byggesaksrettens kontekst, og analysert gjennom "
+                "seks-trinns beslutningsalgoritmen med skjønnstypevurdering, "
+                "legalitetsprinsippet og kollisjonsprinsipper."
             ),
+            algorithm_steps=algorithm_steps,
+            discretion=discretion,
+            legalitet=legalitet,
+            available_interpretations=available_interps,
+            flagging=flagging,
         )
+
+    def _extract_section_numbers(self, section_id: str) -> list[str]:
+        """Extract bare section numbers from a full section ID.
+
+        'lov:pbl§19-2' -> ['19-2']
+        """
+        if "§" in section_id:
+            return [section_id.split("§", 1)[1]]
+        return []
 
     def analyze_section(self, section: str) -> AnalysisResult:
         """Analyze all sources for a law section through Eckhoff's framework.
@@ -522,7 +1375,10 @@ class EckhoffAnalysis:
         """
         section_data = self._hg.lookup_section(section)
         if not section_data:
-            return self._classify_and_group([], f"§ {section} (ingen treff)")
+            return self._classify_and_group(
+                [], f"§ {section} (ingen treff)",
+                section_numbers=[section],
+            )
 
         doc_ids = [d["id"] for d in section_data.get("documents", [])]
 
@@ -533,9 +1389,13 @@ class EckhoffAnalysis:
             if doc_id not in doc_ids:
                 doc_ids.append(doc_id)
 
+        # Extract section numbers for metadata lookup
+        section_numbers = self._extract_section_numbers(section_id)
+
         return self._classify_and_group(
             doc_ids,
             f"Rettskildeanalyse for {section_data.get('label', section)}",
+            section_numbers=section_numbers,
         )
 
     def analyze_theme(self, theme: str) -> AnalysisResult:
@@ -572,9 +1432,16 @@ class EckhoffAnalysis:
                     ):
                         doc_ids.append(enrich_id)
 
+        # Extract all section numbers for metadata lookup
+        section_numbers = []
+        for sec_id in section_ids:
+            nums = self._extract_section_numbers(sec_id)
+            section_numbers.extend(n for n in nums if n not in section_numbers)
+
         return self._classify_and_group(
             doc_ids,
             f"Rettskildeanalyse for tema: {label}",
+            section_numbers=section_numbers,
         )
 
     def analyze_documents(

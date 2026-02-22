@@ -215,9 +215,30 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
     # Human-readable output
     print(f"\n  {result.context}")
     print(f"  {'─' * len(result.context)}")
-    print(f"  Metode: Eckhoffs rettskildelære")
+    print(f"  Metode: Eckhoffs rettskildelære (komplett)")
     print(f"  Kilder: {result.total_sources} dokumenter\n")
 
+    # Warning flags (shown prominently at the top)
+    if result.flagging:
+        for flag in result.flagging:
+            print(f"  ⚠ {flag}")
+        print()
+
+    # Discretion type
+    if result.discretion:
+        print(f"  Skjønnstype: {result.discretion.label_no}")
+        print(f"  Prøvingsintensitet: {result.discretion.review_intensity}")
+        print(f"  {result.discretion.guidance}")
+        print()
+
+    # Legalitetsprinsippet
+    if result.legalitet and result.legalitet.is_inngrepshjemmel:
+        print(f"  Legalitetsprinsippet: {result.legalitet.description}")
+        print(f"  Strenghet: {result.legalitet.severity}")
+        print(f"  {result.legalitet.interpretation_rule}")
+        print()
+
+    # Source factors
     for factor_id, fg in result.factors.items():
         if fg.coverage == "missing":
             print(f"  {fg.factor.rank}. {fg.factor.label_no:25s}  — ingen kilder")
@@ -234,6 +255,29 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
             print(f"      ... og {len(fg.sources) - 5} flere")
         print()
 
+    # Six-step algorithm
+    print(f"  Beslutningsalgoritme (Eckhoffs 6 trinn):")
+    print(f"  {'─' * 45}")
+    for step in result.algorithm_steps:
+        status_icon = {"completed": "+", "needs_human": "?", "not_applicable": "-"}
+        icon = status_icon.get(step.status, " ")
+        print(f"    [{icon}] Trinn {step.step}: {step.label_no}")
+        if step.status == "needs_human":
+            # Show guidance for steps that need human input
+            guidance_lines = textwrap.wrap(step.guidance, width=60)
+            for line in guidance_lines:
+                print(f"        {line}")
+    print()
+
+    # Available interpretation types
+    if result.available_interpretations:
+        from byggsok.methodology import INTERPRETATION_TYPES
+        print(f"  Tilgjengelige tolkningsresultater:")
+        for iid in result.available_interpretations:
+            itype = INTERPRETATION_TYPES[iid]
+            print(f"    - {itype.label_no}")
+        print()
+
     # Confidence
     print(f"  Konfidensgrad: {result.confidence.grade} ({result.confidence.label_no})")
     print(f"  {result.confidence.rationale}")
@@ -243,11 +287,20 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         gap_labels = [result.factors[g].factor.label_no for g in result.gaps]
         print(f"\n  Dekningshull: {', '.join(gap_labels)}")
 
-    # Conflicts
+    # Temporal conflicts
     if result.conflicts:
-        print(f"\n  Mulige konflikter ({len(result.conflicts)}):")
+        print(f"\n  Temporale konflikter ({len(result.conflicts)}):")
         for c in result.conflicts:
             print(f"    ! {c.description}")
+
+    # Normative collisions
+    if result.collisions:
+        from byggsok.methodology import COLLISION_PRINCIPLES
+        print(f"\n  Normative kollisjoner ({len(result.collisions)}):")
+        for c in result.collisions:
+            principle = COLLISION_PRINCIPLES.get(c.principle)
+            latin = f" ({principle.latin})" if principle else ""
+            print(f"    ! {c.description}{latin}")
 
     print()
 
