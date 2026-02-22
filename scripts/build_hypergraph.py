@@ -318,6 +318,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
 
     # Process each document
     doc_count = 0
+    fm_count = 0
     for file_id, file_info in files_def.items():
         file_id_str = str(file_id)
         md_path = source_dir / f"{file_id_str}.md"
@@ -328,7 +329,16 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             continue
 
         text = md_path.read_text(encoding="utf-8")
+
+        # Try to parse YAML frontmatter for enriched metadata
+        fm = _parse_frontmatter(md_path)
+        if fm:
+            fm_count += 1
+
         reference = file_info.get("reference", file_id_str)
+        # Prefer frontmatter case_reference when available
+        if fm and fm.get("case_reference"):
+            reference = fm["case_reference"]
         # Support both "themes" (list) and "theme" (string, backward-compatible)
         theme_ids = file_info.get("themes", None)
         if theme_ids is None:
@@ -342,11 +352,15 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         # Extract year from filename
         year = year_from_filename(file_id_str)
 
-        # Extract date from document text
-        header_text = text[:2000]
-        doc_date = parse_date(header_text)
+        # Extract date: prefer frontmatter, fall back to text parsing
+        doc_date = None
+        if fm and fm.get("date") and fm["date"] != "unknown":
+            doc_date = str(fm["date"])
+        if not doc_date:
+            header_text = text[:2000]
+            doc_date = parse_date(header_text)
 
-        # Extract all the things
+        # Extract all the things from text (for fallback section extraction)
         paragraphs = extract_paragraphs(text)
         sak10_refs = extract_sak10(text)
         tek_refs = extract_tek(text)
@@ -354,13 +368,21 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         cross_refs = extract_cross_refs(text, str(reference))
 
         # Build a clean text snippet for full-text search
-        clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
-        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        # Prefer frontmatter summary for a better snippet when available
+        if fm and fm.get("summary"):
+            summary_prefix = fm["summary"].strip()
+            clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
+            clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+            # Put summary first, then content
+            text_snippet = (summary_prefix + " | " + clean_text)[:3000]
+        else:
+            clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
+            clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+            text_snippet = clean_text[:3000]
 
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
-        nodes[doc_id] = {
+        node_data = {
             "id": doc_id,
             "type": "document",
             "law_source": source_id,
@@ -372,43 +394,93 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "date": doc_date,
             "text_snippet": text_snippet,
         }
+        # Add frontmatter-derived fields
+        if fm:
+            if fm.get("summary"):
+                node_data["summary"] = fm["summary"].strip()
+            if fm.get("recipient"):
+                node_data["recipient"] = fm["recipient"]
+            if fm.get("issuer"):
+                node_data["issuer"] = fm["issuer"]
+        nodes[doc_id] = node_data
 
-        # Create law section nodes (if not already present)
+        # Create law section nodes — use frontmatter law_sections if available
         section_ids = []
-        for p in paragraphs:
-            if p["id"] not in nodes:
-                nodes[p["id"]] = {
-                    "id": p["id"],
-                    "type": "law_section",
-                    "law": "pbl",
-                    "section": p["section"],
-                    "label": f"pbl. § {p['section']}",
-                }
-            section_ids.append(p["id"])
+        if fm and fm.get("law_sections"):
+            # Use structured frontmatter law_sections (e.g. pbl-31-2)
+            for sec_ref in fm["law_sections"]:
+                sec_ref_str = str(sec_ref)
+                node_id = _kdd_law_section_to_node_id(sec_ref_str)
+                if node_id:
+                    if node_id not in nodes:
+                        # Determine law and section for node metadata
+                        for prefix in ("pbl-", "sak10-", "tek17-"):
+                            if sec_ref_str.startswith(prefix):
+                                law = prefix.rstrip("-")
+                                sec_num = sec_ref_str[len(prefix):]
+                                law_labels = {
+                                    "pbl": f"pbl. § {sec_num}",
+                                    "sak10": f"SAK10 § {sec_num}",
+                                    "tek17": f"TEK17 § {sec_num}",
+                                }
+                                nodes[node_id] = {
+                                    "id": node_id,
+                                    "type": "law_section",
+                                    "law": law,
+                                    "section": sec_num,
+                                    "label": law_labels.get(law, f"§ {sec_num}"),
+                                }
+                                break
+                    section_ids.append(node_id)
+                elif sec_ref_str.startswith("pbl-kap"):
+                    # Chapter reference like pbl-kap32
+                    kap_num = sec_ref_str.replace("pbl-kap", "")
+                    chapter_id = f"kap:pbl-{kap_num}"
+                    if chapter_id not in nodes:
+                        nodes[chapter_id] = {
+                            "id": chapter_id,
+                            "type": "chapter",
+                            "law": "pbl",
+                            "chapter": kap_num,
+                            "label": f"pbl. kap. {kap_num}",
+                        }
+                    section_ids.append(chapter_id)
+        else:
+            # Fall back to text-based extraction (original behavior)
+            for p in paragraphs:
+                if p["id"] not in nodes:
+                    nodes[p["id"]] = {
+                        "id": p["id"],
+                        "type": "law_section",
+                        "law": "pbl",
+                        "section": p["section"],
+                        "label": f"pbl. § {p['section']}",
+                    }
+                section_ids.append(p["id"])
 
-        for sak_id in sak10_refs:
-            if sak_id not in nodes:
-                section_num = sak_id.split("§")[1]
-                nodes[sak_id] = {
-                    "id": sak_id,
-                    "type": "law_section",
-                    "law": "sak10",
-                    "section": section_num,
-                    "label": f"SAK10 § {section_num}",
-                }
-            section_ids.append(sak_id)
+            for sak_id in sak10_refs:
+                if sak_id not in nodes:
+                    section_num = sak_id.split("§")[1]
+                    nodes[sak_id] = {
+                        "id": sak_id,
+                        "type": "law_section",
+                        "law": "sak10",
+                        "section": section_num,
+                        "label": f"SAK10 § {section_num}",
+                    }
+                section_ids.append(sak_id)
 
-        for tek_id in tek_refs:
-            if tek_id not in nodes:
-                section_num = tek_id.split("§")[1]
-                nodes[tek_id] = {
-                    "id": tek_id,
-                    "type": "law_section",
-                    "law": "tek17",
-                    "section": section_num,
-                    "label": f"TEK17 § {section_num}",
-                }
-            section_ids.append(tek_id)
+            for tek_id in tek_refs:
+                if tek_id not in nodes:
+                    section_num = tek_id.split("§")[1]
+                    nodes[tek_id] = {
+                        "id": tek_id,
+                        "type": "law_section",
+                        "law": "tek17",
+                        "section": section_num,
+                        "label": f"TEK17 § {section_num}",
+                    }
+                section_ids.append(tek_id)
 
         # Create concept nodes
         for c in concepts:
@@ -458,7 +530,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    print(f"  {source_id}: {doc_count} documents processed")
+    print(f"  {source_id}: {doc_count} documents processed ({fm_count} with frontmatter)")
 
 
 # === Mapping from KDD topic keywords to existing theme IDs ===

@@ -15,19 +15,21 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 410 |
+| Noder i hypergraf | ~1 396 |
 | Hyperkanter | ~630 |
-| Tolkningsuttalelser (pbl/KDD) | ~319 (inkl. 19 nye fra 2024-2025) |
-| Tolkningsuttalelser (KDD kuratert) | 9 (strukturert frontmatter-format) |
+| Tolkningsuttalelser (pbl/KDD) | ~319 (alle med YAML-frontmatter) |
+| Tolkningsuttalelser (KDD kuratert) | 9 (ekstra-rik frontmatter) |
 | Tolkningsuttalelser (SAK10) | 27 |
 | Sivilombudet-uttalelser | 260 (integrert) |
+| Dokumenter med summary-felt | ~332 |
+| Dokumenter med mottaker-felt | ~273 |
 | Lovtekster i hypergraf | 8 |
 | Forskriftstekster i hypergraf | 3 |
 | Forarbeider i hypergraf | 2 |
 | Rundskriv i hypergraf | 2 |
 | Strukturerte innholdsfiler (data/) | ~37 |
 | Kryssreferanser løst | ~51% (128/251) |
-| Kjente konsepter | ~80 regex-mønstre |
+| Kjente konsepter | ~67 |
 
 ### Teknisk stack
 
@@ -173,23 +175,45 @@ intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er nå 
   - `lookup_source()` og `sources_of_type()` i query-laget
   - `summary()` viser alle nye nodetyper
 
+### Restrukturering: YAML-frontmatter på alle pbl-filer — FERDIG
+
+Alle ~319 filer i `tolkningsuttalelser/pbl/` har nå YAML-frontmatter som følger
+`data/schema/frontmatter.schema.json`. `scripts/restructure_pbl.py` utfører
+automatisk konvertering:
+
+**Felter i frontmatter:**
+- `id`: Unik ID (f.eks. `pbl-10-2102-3`)
+- `type`: `tolkningsuttalelse`
+- `title`, `short_title`: Full og kort tittel
+- `summary`: Automatisk generert eller fra **Sammendrag:**
+- `topics`: Fra tema-tilordning i `_index.yaml`
+- `source_url`: URL til originalkilden
+- `date`: Dato (parsert fra innhold)
+- `issuer`: KDD
+- `case_reference`: Saksnummer
+- `law_sections`: Standardiserte paragraf-IDer (f.eks. `pbl-31-2`)
+- `recipient`: Mottaker (der tilgjengelig)
+
+**Resultat i hypergrafen:**
+- 332 dokumentnoder har `summary`-felt
+- 273 har `recipient`-felt
+- Paragrafreferanser bruker nå `law_sections` fra frontmatter (mer presist enn regex)
+- Artefakter som "Aktiver Javascript..." fjernet fra innhold
+
 ### Viktig avklaring: pbl-uttalelsene ER KDD-uttalelser
 
-De ~300 uttalelsene i `tolkningsuttalelser/pbl/` er **rå-scraper** fra regjeringen.no
-og kommer fra samme kilde (KDD/KMD). De 9 under `data/tolkningsuttalelser/kdd/` er et
-parallelt, **kuratert format** med rik metadata (summary, question_summary,
-conclusion_summary, topics, related). De to formatene:
+De ~319 uttalelsene i `tolkningsuttalelser/pbl/` er fra regjeringen.no
+og kommer fra KDD/KMD. De 9 under `data/tolkningsuttalelser/kdd/` er et
+parallelt, **ekstra-kuratert format** med tilleggsfelt (question_summary,
+conclusion_summary, related). De to formatene:
 
 | | `tolkningsuttalelser/pbl/` | `data/tolkningsuttalelser/kdd/` |
 |---|---|---|
-| Antall | ~300 | 9 |
-| Kilde | Rå-scrape fra regjeringen.no | Manuelt kuratert |
-| Metadata | Minimal (tittel, URL, saksnr) | Rik frontmatter |
+| Antall | ~319 | 9 |
+| Kilde | Scrape fra regjeringen.no + YAML-frontmatter | Manuelt kuratert |
+| Metadata | Frontmatter (15+ felt) | Ekstra-rik frontmatter |
 | I hypergraf | Ja (law_source: "pbl") | Ja (law_source: "kdd") |
 | Dekker | Hele pbl-bredden | Kun dispensasjon + strandsone |
-
-**Gap**: ~60-100 nyere uttalelser fra 2024-2025 mangler i rå-formatet (publisert
-etter bulk-nedlastingen). Forskningsagenten identifiserte ~20 spesifikke nye uttalelser.
 
 ### Hva som finnes i data/ i dag
 
@@ -280,7 +304,8 @@ med alle tilgjengelige kildetyper integrert.
 
 | Fil | Linjer | Beskrivelse |
 |-----|--------|-------------|
-| `scripts/build_hypergraph.py` | 856 | Bygger hypergraph.json fra alle kilder |
+| `scripts/build_hypergraph.py` | ~1268 | Bygger hypergraph.json fra alle kilder (med frontmatter-støtte) |
+| `scripts/restructure_pbl.py` | ~450 | Legger til YAML-frontmatter på pbl-filer |
 | `scripts/convert_sivilombudet.py` | ~350 | Konverterer sivilombudet-JSON til markdown |
 | `byggsok/hypergraph_query.py` | 429 | Query-klasse: search, lookup, related, themes |
 | `byggsok/cli.py` | 271 | CLI: `python -m byggsok.cli section 29-4` |
@@ -293,7 +318,7 @@ med alle tilgjengelige kildetyper integrert.
 
 | Fil | Størrelse | Beskrivelse |
 |-----|-----------|-------------|
-| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1410 noder, ~630 kanter) |
+| `hypergraph.json` | ~3.1 MB | Generert hypergraf (~1396 noder, ~630 kanter, med summary/recipient) |
 | `unresolved_references.json` | 15 KB | 123 uløste kryssreferanser |
 
 ### Research
