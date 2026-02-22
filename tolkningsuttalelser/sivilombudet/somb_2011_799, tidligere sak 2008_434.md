@@ -1,3 +1,32 @@
+---
+id: somb-2011-799
+type: tolkningsuttalelse
+title: Kommuneplan for Frogn 2005 – 2017 fornyet planvedtak
+short_title: Sivilombudet om kommuneplan for Frogn 2005 – 2017 fornyet planvedtak
+summary: ""
+topics:
+  - saksbehandling
+source_url: "https://www.sivilombudet.no/uttalelser/kommuneplan-for-frogn-2005-2017-fornyet-planvedtak/"
+source_name: Sivilombudet
+date: 2010-09-20
+last_verified: 2026-02-22
+status: gjeldende
+issuer: Sivilombudet
+case_reference: 2011/799, tidligere sak 2008/434
+question_summary: ""
+conclusion_summary: ""
+law_sections:
+  - pbl-11-6
+  - pbl-16-1
+  - pbl-16-2
+  - pbl-20-5
+  - pbl-20-6
+  - pbl-27-1
+  - pbl-34-2
+  - pbl-4-1
+related: []
+---
+
 # Kommuneplan for Frogn 2005 – 2017 fornyet planvedtak
 
 **Saksnummer:** 2011/799, tidligere sak 2008/434
