@@ -1738,3 +1738,98 @@ files:
     theme: infrastruktur-tilknytning
     reference: ''
     source: https://www.regjeringen.no/no/dokumenter/-27-4-svar-pa-sporsmal-om-atkomst/id2991611/
+  id3017102:
+    title: §§ 18-1, 18-3 og 18-8 – Opparbeidingsplikt og refusjon når plangrunnlaget er endret
+    theme: infrastruktur-tilknytning
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-18-1.-18-3-og-18-8-svar-pa-sporsmal-om-opparbeidingsplikt-og-refusjon-nar-plangrunnlaget-er-endret-mellom-rammetillatelse-og-soknad-om-refusjon-plan-og-bygningsloven-18-1-18-3-og-18-8/id3017102/
+  id3028446:
+    title: § 18-6 tredje ledd – Om tinglyst veierklæring er et vilkår for refusjonskrav
+    theme: infrastruktur-tilknytning
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-18-6-tredje-ledd-departementet-svarer-pa-om-tinglyst-veierklaring-er-et-vilkar-for-refusjonskrav-mot-bebygd-eiendom-etter-pbl.-18-6-tredje-ledd/id3028446/
+  id3030103:
+    title: § 19-2 – Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak
+    theme: dispensasjon
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/
+  id3038102:
+    title: §§ 8-5 og 19-2 – Klagefrist, saksbehandlingstid og gebyr ved dispensasjon for handel
+    theme: dispensasjon
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-8-5-jf.-pbl.-19-2-henvendelse-om-klagefrist-saksbehandlingstid-og-gebyr-dispensasjon-for-etablering-av-handel/id3038102/
+  id3045422:
+    title: §§ 11-9, 11-10 og 11-11 – Kommuneplanbestemmelse som viser til daterte normer/veiledere
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-11-9-11-11-kommuneplanbestemmelse-som-viser-til-daterte-normerveiledere/id3045422/
+  id3058598:
+    title: § 12-14 – Endring av reguleringsplan etter forenklet prosess
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-12-14-andre-og-tredje-ledd-endring-av-reguleringsplan-etter-forenklet-prosess/id3058598/
+  id3059359:
+    title: SAK10 § 4-1 – Om antall tiltak og kombinasjon av tiltak
+    theme: unntak-soknadsplikt
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/sak10-4-1-om-antall-tiltak-og-kombinasjon-av-tiltak/id3059359/
+  id3073746:
+    title: § 5-5 – Nye styringsdokumenter og adgangen til å fremme innsigelse
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-5-5-nye-styringsdokumenter-og-sporsmalet-om-adgangen-til-a-fremme-innsigelse-kan-vare-avskaret/id3073746/
+  id3077776:
+    title: SAK10 § 4-1 – Saksbehandling av tiltak som ikke krever søknad og tillatelse
+    theme: unntak-soknadsplikt
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/sak10-4-1-saksbehandling-av-tiltak-som-ikke-krever-soknad-og-tillatelse/id3077776/
+  id3084652:
+    title: §§ 5-2 og 12-10 – Begrenset høring av detaljregulering, formelle krav til svarbrev
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/pbl.-5-2-og-12-10-sporsmal-om-begrenset-horing-av-detaljregulering-formelle-krav-til-svarbrev/id3084652/
+  id3084653:
+    title: §§ 12-11 og 12-12 – Avslutning av plansak etter høyring og offentleg ettersyn
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/pbl.-12-11-og-12-12-avslutning-av-plansak-etter-hoyring-og-offentleg-ettersyn/id3084653/
+  id3084656:
+    title: § 12-13 – Klagerett på reguleringsplaner med innsigelse
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-12-13-sporsmal-om-klagerett-pa-reguleringsplaner-med-innsigelse/id3084656/
+  id3084709:
+    title: §§ 11-9 og 11-10 – Krav om bruk av tre i bygningskonstruksjoner i planbestemmelse
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/pbl.-11-9-og-11-10-sporsmal-om-det-er-adgang-til-a-stille-krav-i-planbestemmelse-om-bruk-av-tre-i-bygningskonstruksjoner/id3084709/
+  id3101082:
+    title: §§ 1-5 og 11-8 – Forholdet mellom motstridsbestemmelsen og hensynssone f
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-1-5-og-11-8-forholdet-mellom-motstridsbestemmelsen-i-1-5-andre-ledd-og-hensynssone-f/id3101082/
+  id3101847:
+    title: Nullalternativet etter forskrift om konsekvensutredninger § 20
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/tolkningsuttalelse-nullalternativet-etter-forskrift-om-konsekvensutredninger-20/id3101847/
+  id3114202:
+    title: § 11-17 – Prosessuelle krav ved mindre endringer av kommuneplanens arealdel
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-11-17-prosessuelle-krav-ved-mindre-endringer-av-kommuneplanens-arealdel/id3114202/
+  id3119012:
+    title: § 12-12 – Kunngjøring i avis
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-12-12-kunngjoring-i-avis/id3119012/
+  id3138672:
+    title: Forholdet mellom reguleringsplan og kommuneplan
+    theme: plankrav
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/forholdet-mellom-reguleringsplan-og-kommuneplan/id3138672/
+  id3139749:
+    title: § 19-2 – Skal fordeler og ulemper ved dispensasjon vurderes samlet eller enkeltvis?
+    theme: dispensasjon
+    reference: ''
+    source: https://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/

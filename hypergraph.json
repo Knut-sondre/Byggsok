@@ -31,10 +31,10 @@
     ]
   },
   "stats": {
-    "total_nodes": 1393,
-    "documents": 708,
+    "total_nodes": 1410,
+    "documents": 725,
     "documents_by_source": {
-      "pbl": 300,
+      "pbl": 317,
       "kdd": 9,
       "sak10": 27,
       "unknown": 112,
@@ -60,7 +60,7 @@
     "regulation_texts": 3,
     "preparatory_works": 2,
     "circulars": 2,
-    "hyperedges": 611,
+    "hyperedges": 630,
     "cross_refs_resolved": 128,
     "cross_refs_unresolved": 123,
     "paragraph_index_sections": 294
@@ -6423,6 +6423,20 @@
       "text_snippet": "§ 2-1 - Departementet svarer på spørsmål om korttidsutleie Kilde: https://www.regjeringen.no/no/dokumenter/-2-2-departementet-svarer-pa-sporsmal-om-korttidsutleie/id3017031/ Referanse: 23/4123-2 --- Aktiver Javascript i din nettleser for en bedre opplevelse på regjeringen.no Mottaker: Arendal kommune Vår referanse: 23/4123-2 Spørsmål om når kommunen kan kreve bruksendring fra bolig til næringsvirksomhet ved korttidsutleie. Vi viser til e-post av 23. august 2023 med spørsmål om når kommunen kan kreve bruksendring fra bolig til næringsvirksomhet ved korttidsutleie. Departementet beklager lang saksbehandlingstid. Nærmere om søknadspliktig bruksendring og korttidsutleie Plan- og bygningsloven § 20-2, jf. § 20-1 første ledd bokstav d, stiller krav om søknadsplikt ved varig eller tidsbestemt bruksendring. Byggesaksforskriften SAK10 § 2-1 presiserer hva som er en søknadspliktig bruksendring. Hvis en bolig eller leilighet brukes, eller tilrettelegges for bruk, som i større grad tilsvarer hotelldrift eller lignende næringsvirksomhet, kan det være en søknadspliktig bruksendring. Vurderingstemaet etter SAK10 § 2-1 bokstav a er om bruken endrer karakter i forhold til hva bygget er oppført for og hva området var regulert til da det ble bygget. Den nye bruken kan enten innebære at bygget brukes til noe annet enn området er regulert til, for eksempel at bruken endres fra «bolig» til «næringsbebyggelse». Det må vurderes om formålet med den nye bruken/virksomheten hovedsakelig er boligformål eller næringsformål. Etter SAK10 § 2-1 bokstav b er det avgjørende for søknadsplikten om den endrede bruken kan påvirke hensyn som skal ivaretas etter plan- og bygningslovgivningen. Endret bruk etter denne bestemmelsen kan være søknadspliktig, selv om eier ikke har foretatt fysiske endringer. Endret bruk av bolig kan også innebære at bygget/boligen endrer risiko- og brannklasse etter byggteknisk forskrift. I byggteknisk forskrift § 11-2 er bolig plassert i risikoklasse 4, mens overnattingssted og hotell er plassert i risikoklasse 6. Kommunen må derfor vurdere om brannsikkerheten blir påvirket av den endrede bruken. Kommunen må også vurdere om den endrede bruken kan påvirke nabolaget på en negativ måte, for eksempel gjennom økt støy, økt parkeringsbehov og trafikkbelastning. Dersom endring i bruken enten medfører at boligen endrer risiko- og brannklasse etter byggteknisk forskrift eller utløser andre krav etter byggteknisk forskrift, kan det tyde på at det foreligger bruksendring. Momenter det kan legges vekt på ved vurdering av om det foreligger en søknadspliktig bruksendring Som nevnt i vår uttalelse av 16. april 2018 angir ikke regelverket i dag den nærmere grensen for når bruk av bolig endrer karakter til bruk som tilsvarer næringsvirksomhet, og dermed utgjør en søknadspliktig bruksendring. Dette må vurderes konkret på bakgrunn av blant annet formålet med bruken og virkningene på omgivelsene. Korttidsutleie var tema i et høringsnotat med forslag til endringer i plan- og by"
     },
     {
+      "id": "dok:id3017102",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 18-1, 18-3 og 18-8 – Opparbeidingsplikt og refusjon når plangrunnlaget er endret",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-18-1.-18-3-og-18-8-svar-pa-sporsmal-om-opparbeidingsplikt-og-refusjon-nar-plangrunnlaget-er-endret-mellom-rammetillatelse-og-soknad-om-refusjon-plan-og-bygningsloven-18-1-18-3-og-18-8/id3017102/",
+      "themes": [
+        "infrastruktur-tilknytning"
+      ],
+      "year": null,
+      "date": null,
+      "text_snippet": "§§ 18-1, 18-3 og 18-8 – Opparbeidingsplikt og refusjon når plangrunnlaget er endret mellom rammetillatelse og søknad om refusjon Kilde: https://www.regjeringen.no/no/dokumenter/-18-1.-18-3-og-18-8-svar-pa-sporsmal-om-opparbeidingsplikt-og-refusjon-nar-plangrunnlaget-er-endret-mellom-rammetillatelse-og-soknad-om-refusjon-plan-og-bygningsloven-18-1-18-3-og-18-8/id3017102/ --- Tolkningsuttalelse | Dato: 2024 Lovhenvisning: § 18-1, § 18-3, § 18-8 Sammendrag: Spørsmål om opparbeidingsplikt og refusjon når plangrunnlaget er endret mellom rammetillatelse og søknad om refusjon. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
       "id": "dok:id3025750",
       "type": "document",
       "law_source": "sak10",
@@ -6437,6 +6451,76 @@
       "text_snippet": "§ 4-1 Departementet svarer på spørsmål om registrering av tiltak som er unntatt søknadsplikt Kilde: https://www.regjeringen.no/no/dokumenter/-4-1-departementet-svarer-pa-sporsmal-om-registrering-av-tiltak-som-er-unntatt-soknadsplikt/id3025750/ Referanse: 23/3107-3 --- Aktiver Javascript i din nettleser for en bedre opplevelse på regjeringen.no Tolkningsuttalelse | Dato: 23.08.2023 Mottaker: Eidsvoll kommune Vår referanse: 23/3107-3 Opplysninger om tiltak som meldes til kommunen etter SAK10 § 4-1 fjerde ledd, skal som hovedregel registreres i matrikkelen og det offentlige kartgrunnlaget i samsvar med meldingen. Dette gjelder også når kommunen er usikre på om tiltaket ikke oppfyller kriteriene for unntak fra søknadsplikt, eventuelt om det kreves dispensasjon. Vi viser til e-post fra Eidsvoll kommune 6. juni 2023. Henvendelsen gjelder tiltak som er meldt til kommunen etter byggesaksforskriften SAK10 § 4-1 fjerde ledd. Spørsmålet er om kommunen må registrere slike tiltak i matrikkelen, selv om kommunen ser at tiltaket ikke tilfredsstiller kravene til unntak eller krever dispensasjon. Departementet understreker først at vi besvarer henvendelsen på generelt grunnlag, og ikke tar stilling til en konkret sak. Departementets konklusjon Opplysninger om tiltak som meldes til kommunen etter SAK10 § 4-1 fjerde ledd, skal som hovedregel registreres i matrikkelen og det offentlige kartgrunnlaget i samsvar med meldingen. Dette gjelder også når kommunen er usikre på om tiltaket ikke oppfyller kriteriene for unntak fra søknadsplikt, eventuelt om det kreves dispensasjon. Departementets vurdering og begrunnelse SAK10 § 4-1 fjerde ledd angir en plikt for tiltakshaver til å melde fra til kommunen om oppføring av visse tiltak som er unntatt søknadsplikt etter plan- og bygningsloven § 20-5, jf. SAK10 § 4-1. Meldingen skal gjøre at kommunen kan oppdatere kart- og matrikkeldata, og bestemmelsen lister opp opplysninger meldingen skal inneholde. SAK10 § 4-1 retter seg mot tiltakshaver, og angir ikke i seg selv en plikt for kommunen til å registrere tiltaket. Bestemmelsen må imidlertid ses i sammenheng med kommunens plikt til å føre et oppdatert offentlig kartgrunnlag, jf. plan- og bygningsloven § 2-1 første ledd, og kommunens rolle og plikter etter matrikkellova og matrikkelforskriften. Kommunen vil i utgangspunktet være henvist til å basere føringen på hva som opplyses i meldingen. Departementet viser bl.a. til matrikkellova § 25 første ledd, som lyder: «Kommunen skal tildele bygningsnummer og registrere nye bygningar i matrikkelen samtidig med at det blir gitt byggjeløyve. Fullstendige opplysningar om bygningar og bustader skal seinast vere førde inn når bygningen lovleg kan takast i bruk. Matrikkelen skal dessutan oppdaterast når ei byggjesak medfører at opplysningar i matrikkelen må endrast, eller når kommunen på annan måte får kjennskap til at opplysningane om ein bygning ikkje er i samsvar med dei reelle forholda.» Første ledd kommenteres slik i merknadene til bestemm"
     },
     {
+      "id": "dok:id3028446",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 18-6 tredje ledd – Om tinglyst veierklæring er et vilkår for refusjonskrav",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-18-6-tredje-ledd-departementet-svarer-pa-om-tinglyst-veierklaring-er-et-vilkar-for-refusjonskrav-mot-bebygd-eiendom-etter-pbl.-18-6-tredje-ledd/id3028446/",
+      "themes": [
+        "infrastruktur-tilknytning"
+      ],
+      "year": null,
+      "date": null,
+      "text_snippet": "§ 18-6 tredje ledd – Om tinglyst veierklæring er et vilkår for refusjonskrav mot bebygd eiendom Kilde: https://www.regjeringen.no/no/dokumenter/-18-6-tredje-ledd-departementet-svarer-pa-om-tinglyst-veierklaring-er-et-vilkar-for-refusjonskrav-mot-bebygd-eiendom-etter-pbl.-18-6-tredje-ledd/id3028446/ --- Tolkningsuttalelse | Dato: 2024 Lovhenvisning: § 18-6 Sammendrag: Om tinglyst veierklæring er et vilkår for refusjonskrav mot bebygd eiendom etter pbl. § 18-6 tredje ledd. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3030103",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 19-2 – Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/",
+      "themes": [
+        "dispensasjon"
+      ],
+      "year": null,
+      "date": "2025-02-18",
+      "text_snippet": "§ 19-2 – Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak Kilde: https://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/ --- Tolkningsuttalelse | Dato: 18.02.2025 Lovhenvisning: § 19-2 Sammendrag: Hvilke fordeler som kan anses relevante i interesseavveiningen etter § 19-2 når det søkes om dispensasjon for allerede utførte ulovlige tiltak. Departementet konkluderer med at fordelen ved å unngå tilbakeføring ikke er relevant i avveiningen. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3038102",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 8-5 og 19-2 – Klagefrist, saksbehandlingstid og gebyr ved dispensasjon for handel",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-8-5-jf.-pbl.-19-2-henvendelse-om-klagefrist-saksbehandlingstid-og-gebyr-dispensasjon-for-etablering-av-handel/id3038102/",
+      "themes": [
+        "dispensasjon"
+      ],
+      "year": null,
+      "date": "2025-02-18",
+      "text_snippet": "§§ 8-5 og 19-2 – Klagefrist, saksbehandlingstid og gebyr ved dispensasjon for etablering av handel Kilde: https://www.regjeringen.no/no/dokumenter/-8-5-jf.-pbl.-19-2-henvendelse-om-klagefrist-saksbehandlingstid-og-gebyr-dispensasjon-for-etablering-av-handel/id3038102/ --- Tolkningsuttalelse | Dato: 18.02.2025 Lovhenvisning: § 8-5, § 19-2 Sammendrag: Saksbehandlingsregler og gebyrer ved dispensasjon fra regionale handelsbestemmelser. Henvendt til Time kommune. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3045422",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 11-9, 11-10 og 11-11 – Kommuneplanbestemmelse som viser til daterte normer/veiledere",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-11-9-11-11-kommuneplanbestemmelse-som-viser-til-daterte-normerveiledere/id3045422/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": null,
+      "text_snippet": "§§ 11-9, 11-10 og 11-11 – Kommuneplanbestemmelse som viser til daterte normer/veiledere Kilde: https://www.regjeringen.no/no/dokumenter/-11-9-11-11-kommuneplanbestemmelse-som-viser-til-daterte-normerveiledere/id3045422/ --- Tolkningsuttalelse | Dato: 2024 Lovhenvisning: § 11-9, § 11-10, § 11-11 Sammendrag: Om oppdaterte/reviderte normer kan anvendes når kommuneplanen viser til spesifikke daterte versjoner av tekniske normer VA-norm, Veinorm, Overvannsveileder. Konklusjon: planen må endres. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3058598",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 12-14 – Endring av reguleringsplan etter forenklet prosess",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-12-14-andre-og-tredje-ledd-endring-av-reguleringsplan-etter-forenklet-prosess/id3058598/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-02-17",
+      "text_snippet": "§ 12-14 andre og tredje ledd – Endring av reguleringsplan etter forenklet prosess Kilde: https://www.regjeringen.no/no/dokumenter/-12-14-andre-og-tredje-ledd-endring-av-reguleringsplan-etter-forenklet-prosess/id3058598/ --- Tolkningsuttalelse | Dato: 17.02.2025 Lovhenvisning: § 12-14 Sammendrag: Forenklet prosess for endring av reguleringsplaner etter § 12-14. Basert på henvendelse fra Statsforvalteren i Innlandet. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
       "id": "dok:id3059359",
       "type": "document",
       "law_source": "sak10",
@@ -6449,6 +6533,20 @@
       "year": null,
       "date": "2024-05-27",
       "text_snippet": "SAK10 § 4-1 - Om antall tiltak og kombinasjon av tiltak Kilde: https://www.regjeringen.no/no/dokumenter/sak10-4-1-om-antall-tiltak-og-kombinasjon-av-tiltak/id3059359/ Referanse: 24/2213-5 --- Aktiver Javascript i din nettleser for en bedre opplevelse på regjeringen.no Tolkningsuttalelse | Dato: 19.09.2024 Mottaker: Bergen kommune Vår referanse: 24/2213-5 Vi viser til Bergen kommune sin e-post den 27. mai 2024 om tiltak unntatt fra søknadsplikt etter byggesaksforskriften SAK10 § 4-1 jf. plan- og bygningsloven pbl. § 20-5. Kommunen spør om det gjelder en begrensning på antall frittliggende bygninger etter SAK10 § 4-1 bokstav a som kan oppføres på en eiendom, dersom bygningene er i samsvar med arealplan og materielle krav som avstandskrav etter plan- og bygningsloven. Videre spørres det om det er anledning til å kombinere et ubegrenset antall tiltak som er unntatt søknadsplikt etter SAK10 § 4-1 på samme eiendom, og slik at tiltakene også samlet sett er unntatt søknadsplikt. Innledningsvis bemerker vi at departementet ikke tar stilling til konkrete byggesaker, og vår uttalelse gis derfor på generelt grunnlag. Departementets svar - Om det gjelder en begrensning på antall bygninger på en eiendom som kan unntas søknadsplikt etter SAK10 § 4-1 bokstav a Om det gjelder en begrensning på antall bygninger på en eiendom som kan unntas søknadsplikt etter SAK10 § 4-1 bokstav a Unntakene for søknadsplikt for tiltak som nevnt i SAK10 § 4-1 skal forstås slik at tiltakene normalt bare er unntatt søknadsplikt dersom de omfatter ett tiltak som beskrevet i første ledd bokstav a til f.1 Dersom det samtidig oppføres flere frittliggende bygninger som hver for seg er unntatt søknadsplikt etter SAK10 § 4-1 bokstav a, skal bygningene vurderes samlet. To frittliggende bygninger som hver for seg er unntatt søknadsplikt etter SAK10 § 4-1 bokstav a, vil samlet sett falle utenfor unntaket i SAK10 § 4-1 bokstav a. Slike bygninger vil derfor være søknadspliktig dersom de oppføres samtidig. Dette gjelder selv om bygningene ellers er i samsvar med plan- og bygningslovens bestemmelser, tilhørende forskrifter og arealplan. - Om søknadsplikt ved oppføring av flere og ulike tiltak som hver for seg er unntatt søknadsplikt Om søknadsplikt ved oppføring av flere og ulike tiltak som hver for seg er unntatt søknadsplikt Tiltak som nevnt i SAK10 § 4-1 er normalt bare unntatt søknadsplikt dersom det oppføres eller iverksettes ett tiltak som beskrevet bestemmelsens første ledd bokstav a til f, jf. punkt 1. Dette gjelder uavhengig av om det er flere tiltak av samme type og etter samme hjemmelsgrunnlag, eller om det skal etableres ulike tiltak som er unntatt etter forskjellige hjemmelsgrunnlag. Dersom et tiltak som isolert sett er unntatt søknadsplikt etableres samtidig, suksessivt eller i nær tidsmessig sammenheng med et annet tiltak som isolert sett er unntatt søknadsplikt, skal tiltakene omsøkes sammen. Tilsvarende gjelder dersom tiltaket som isolert sett er unntatt søknadsplikt er en del av e"
+    },
+    {
+      "id": "dok:id3073746",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 5-5 – Nye styringsdokumenter og adgangen til å fremme innsigelse",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-5-5-nye-styringsdokumenter-og-sporsmalet-om-adgangen-til-a-fremme-innsigelse-kan-vare-avskaret/id3073746/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-02-18",
+      "text_snippet": "§ 5-5 – Nye styringsdokumenter og spørsmålet om adgangen til å fremme innsigelse kan være avskåret Kilde: https://www.regjeringen.no/no/dokumenter/-5-5-nye-styringsdokumenter-og-sporsmalet-om-adgangen-til-a-fremme-innsigelse-kan-vare-avskaret/id3073746/ --- Tolkningsuttalelse | Dato: 18.02.2025 Lovhenvisning: § 5-5 Sammendrag: Om tiårsfristen for innsigelse etter § 5-5 er absolutt, eller om nye nasjonale styringsdokumenter kan gjenåpne retten. Konklusjon: fristen er ikke absolutt. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
     },
     {
       "id": "dok:id3077776",
@@ -6478,6 +6576,146 @@
       "year": null,
       "date": "2024-04-15",
       "text_snippet": "SAK10 § 3-1 - Om adgangen til å slå sammen mikrohus, krav til avstand og om søknadsplikt for tilbygg Kilde: https://www.regjeringen.no/no/dokumenter/sak10-3-1-om-adgangen-til-a-sla-sammen-mikrohus-krav-til-avstand-og-om-soknadsplikt-for-tilbygg/id3077778/ --- Aktiver Javascript i din nettleser for en bedre opplevelse på regjeringen.no Tolkningsuttalelse | Dato: 27.11.2024 Mottaker: Vizplan arkitekttjenester Vår referanse: 24/3778 Vi viser til din e-post den 15. april 2024 til Direktoratet for byggkvalitet, samt til vårt foreløpige svar den 16. oktober 2024. Du ønsker en vurdering om det er adgang til å slå sammen to mikrohus, eller om det er krav til avstand mellom slike boligbygg. Videre spør du om det uten søknad om tillatelse kan oppføres et tilbygg på inntil 15 m2 til mikrohus. Spørsmålene du stiller gjelder nylig vedtatte forskriftsendringer. Vi ønsker med dette å klargjøre hvilke regler som gjelder for mikrohus. Vår uttalelse gis på generelt grunnlag. Innledningsvis bemerker vi at «mikrohus» ikke er en betegnelse som benyttes i plan- og bygningsloven pbl., byggesaksforskriften SAK10 eller byggteknisk forskrift TEK17. Under forskriftsarbeidet ble det opprinnelig foreslått å innta en definisjon av mikrohus, men forslaget ble ikke fulgt opp. «Mikrohus» er imidlertid en kortfattet og praktisk betegnelse. Når vi i det følgende benytter betegnelsen, så referer mikrohus til tiltak som beskrevet i SAK10 § 3-1 bokstav e, som er «frittliggende boligbygning inntil 30 m2 BRA med én boenhet i én etasje uten kjeller som ikke på noe punkt overstiger en høyde på 4,5 m over bakken.» Mikrohus som er i samsvar med pbl. § 1-6 andre ledd, er tiltak som kan forestås av tiltakshaver selv og uten krav om ansvarlige foretak, jf. pbl. § 20-4 bokstav a. 1. Om adgangen til å oppføre flere mikrohus og slå de sammen På samme eiendom kan det gis tillatelse til flere tiltak etter SAK10 § 3-1 bokstav e, såfremt tiltak ikke er i strid med arealplan og andre bestemmelser i lov og forskrift. For at en boligbygning kan tillates etter SAK10 § 3-1 bokstav e, må boligbygningen være «frittliggende», ikke større enn «30 m2 BRA», kun omfatte «én boenhet i én etasje uten kjeller», og ikke på noe punkt overstige «en høyde på 4,5 m over bakken». Dette innebærer at dersom det samtidig, suksessivt eller i nær tidsmessig sammenheng skal oppføres to boligbygninger eller flere, og som hver for seg er i samsvar med SAK10 § 3-1 bokstav e, så må boligbygningene vurderes samlet og omsøkes sammen.1 I en slik situasjon kan boligbygningene ikke omsøkes etter SAK10 § 3-1 bokstav e, men må omsøkes etter pbl. § 20-1 første ledd bokstav a, jf. § 20-2. Det vil da være krav til bruk av ansvarlig foretak. Departementet har i flere tolkningsuttalelser redegjort for hva som skal til for at tiltak er «frittliggende» etter SAK10 § 4-1 bokstav a.2 Departementet er av den oppfatning at «frittliggende etter SAK10 § 3-1 bokstav e og § 4-1 bokstav a, må forstås likt. Dette innebærer at mikrohus ikke kan være bygn"
+    },
+    {
+      "id": "dok:id3084652",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 5-2 og 12-10 – Begrenset høring av detaljregulering, formelle krav til svarbrev",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/pbl.-5-2-og-12-10-sporsmal-om-begrenset-horing-av-detaljregulering-formelle-krav-til-svarbrev/id3084652/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-01-22",
+      "text_snippet": "§§ 5-2 og 12-10 – Begrenset høring av detaljregulering, formelle krav til svarbrev Kilde: https://www.regjeringen.no/no/dokumenter/pbl.-5-2-og-12-10-sporsmal-om-begrenset-horing-av-detaljregulering-formelle-krav-til-svarbrev/id3084652/ --- Tolkningsuttalelse | Dato: 22.01.2025 Lovhenvisning: § 5-2, § 12-10 Sammendrag: Krav til 'begrenset høring' av detaljreguleringsplaner og formelle krav til svarbrev. Henvendt til Bø kommune. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3084653",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 12-11 og 12-12 – Avslutning av plansak etter høyring og offentleg ettersyn",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/pbl.-12-11-og-12-12-avslutning-av-plansak-etter-hoyring-og-offentleg-ettersyn/id3084653/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-04-28",
+      "text_snippet": "§§ 12-11 og 12-12 – Avslutning av plansak etter høyring og offentleg ettersyn Kilde: https://www.regjeringen.no/no/dokumenter/pbl.-12-11-og-12-12-avslutning-av-plansak-etter-hoyring-og-offentleg-ettersyn/id3084653/ --- Tolkningsuttalelse | Dato: 28.04.2025 Lovhenvisning: § 12-11, § 12-12 Sammendrag: Delegasjonsmyndighet ved avslutning av planarbeid for private planforslag etter offentlig ettersyn. Basert på henvendelse av 11.07.2024. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3084656",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 12-13 – Klagerett på reguleringsplaner med innsigelse",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-12-13-sporsmal-om-klagerett-pa-reguleringsplaner-med-innsigelse/id3084656/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-01-20",
+      "text_snippet": "§ 12-13 – Klagerett på reguleringsplaner med innsigelse Kilde: https://www.regjeringen.no/no/dokumenter/-12-13-sporsmal-om-klagerett-pa-reguleringsplaner-med-innsigelse/id3084656/ --- Tolkningsuttalelse | Dato: 20.01.2025 Lovhenvisning: § 12-13 Sammendrag: Om det foreligger klagerett på reguleringsplaner som har vært gjenstand for innsigelse. Basert på henvendelser fra november og desember 2024. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3084709",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 11-9 og 11-10 – Krav om bruk av tre i bygningskonstruksjoner i planbestemmelse",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/pbl.-11-9-og-11-10-sporsmal-om-det-er-adgang-til-a-stille-krav-i-planbestemmelse-om-bruk-av-tre-i-bygningskonstruksjoner/id3084709/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-03-28",
+      "text_snippet": "§§ 11-9 og 11-10 – Om adgangen til å stille krav i planbestemmelse om bruk av tre i bygningskonstruksjoner Kilde: https://www.regjeringen.no/no/dokumenter/pbl.-11-9-og-11-10-sporsmal-om-det-er-adgang-til-a-stille-krav-i-planbestemmelse-om-bruk-av-tre-i-bygningskonstruksjoner/id3084709/ --- Tolkningsuttalelse | Dato: 28.03.2025 Lovhenvisning: § 11-9, § 11-10 Sammendrag: Om en kommuneplan kan stille krav om bruk av tre i bygningskonstruksjoner. Departementet konkluderer med at det ikke er hjemmel for dette i en kommunal arealplan. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3101082",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§§ 1-5 og 11-8 – Forholdet mellom motstridsbestemmelsen og hensynssone f",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-1-5-og-11-8-forholdet-mellom-motstridsbestemmelsen-i-1-5-andre-ledd-og-hensynssone-f/id3101082/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-05-16",
+      "text_snippet": "§§ 1-5 og 11-8 – Forholdet mellom motstridsbestemmelsen i § 1-5 andre ledd og hensynssone f Kilde: https://www.regjeringen.no/no/dokumenter/-1-5-og-11-8-forholdet-mellom-motstridsbestemmelsen-i-1-5-andre-ledd-og-hensynssone-f/id3101082/ --- Tolkningsuttalelse | Dato: 16.05.2025 Lovhenvisning: § 1-5, § 11-8 Sammendrag: Om hensynssone f kan fastsette at en eldre reguleringsplan går foran en nyere kommuneplan. Departementet konkluderer med at det ikke er hjemmel for slike bestemmelser. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3101847",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "Nullalternativet etter forskrift om konsekvensutredninger § 20",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/tolkningsuttalelse-nullalternativet-etter-forskrift-om-konsekvensutredninger-20/id3101847/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-05-21",
+      "text_snippet": "Nullalternativet etter forskrift om konsekvensutredninger § 20 Kilde: https://www.regjeringen.no/no/dokumenter/tolkningsuttalelse-nullalternativet-etter-forskrift-om-konsekvensutredninger-20/id3101847/ --- Tolkningsuttalelse | Dato: 21.05.2025 Lovhenvisning: KU-forskriften § 20 Sammendrag: Hva som utgjør riktig 'nullalternativ' i en konsekvensutredning – om det er gjeldende reguleringsplan eller den faktiske fysiske situasjonen. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3114202",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 11-17 – Prosessuelle krav ved mindre endringer av kommuneplanens arealdel",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-11-17-prosessuelle-krav-ved-mindre-endringer-av-kommuneplanens-arealdel/id3114202/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": null,
+      "text_snippet": "§ 11-17 – Prosessuelle krav ved mindre endringer av kommuneplanens arealdel Kilde: https://www.regjeringen.no/no/dokumenter/-11-17-prosessuelle-krav-ved-mindre-endringer-av-kommuneplanens-arealdel/id3114202/ --- Tolkningsuttalelse | Dato: 2025 Lovhenvisning: § 11-17 Sammendrag: Prosessuelle krav ved mindre endringer av kommuneplanens arealdel. Basert på henvendelse fra Statsforvalteren i Rogaland. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3119012",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 12-12 – Kunngjøring i avis",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-12-12-kunngjoring-i-avis/id3119012/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": null,
+      "text_snippet": "§ 12-12 – Kunngjøring i avis Kilde: https://www.regjeringen.no/no/dokumenter/-12-12-kunngjoring-i-avis/id3119012/ --- Tolkningsuttalelse | Dato: 2025 Lovhenvisning: § 12-12 Sammendrag: Om begrepet 'avis' i § 12-12 omfatter rent digitale aviser. Konklusjon: papiravisen er påkrevd, men digital kunngjøring kan brukes i tillegg. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3138672",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "Forholdet mellom reguleringsplan og kommuneplan",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/forholdet-mellom-reguleringsplan-og-kommuneplan/id3138672/",
+      "themes": [
+        "plankrav"
+      ],
+      "year": null,
+      "date": "2025-11-10",
+      "text_snippet": "Forholdet mellom reguleringsplan og kommuneplan Kilde: https://www.regjeringen.no/no/dokumenter/forholdet-mellom-reguleringsplan-og-kommuneplan/id3138672/ --- Tolkningsuttalelse | Dato: 10.11.2025 Lovhenvisning: § 1-5 Sammendrag: Avklaring av forholdet mellom reguleringsplaner og kommuneplaner, og begrensninger i adgangen til å vedta kommuneplanbestemmelser som overstyrer eksisterende reguleringsplaner. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
+    },
+    {
+      "id": "dok:id3139749",
+      "type": "document",
+      "law_source": "pbl",
+      "label": "§ 19-2 – Skal fordeler og ulemper ved dispensasjon vurderes samlet eller enkeltvis?",
+      "reference": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/",
+      "themes": [
+        "dispensasjon"
+      ],
+      "year": null,
+      "date": "2025-08-26",
+      "text_snippet": "§ 19-2 – Skal fordelene og ulempene ved dispensasjon vurderes samlet eller enkeltvis? Kilde: https://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/ --- Tolkningsuttalelse | Dato: 26.08.2025 Lovhenvisning: § 19-2 Sammendrag: Om fordeler og ulemper i dispensasjonssaker med flere dispensasjoner skal vurderes samlet eller enkeltvis. Sendt til Statsforvalteren i Rogaland. --- Fulltekst ikke tilgjengelig i dette miljøet. Se kilde-URL for komplett uttalelse."
     },
     {
       "id": "dok:id650376",
@@ -26661,6 +26899,337 @@
       ]
     },
     {
+      "id": "he:id3017102",
+      "document": "dok:id3017102",
+      "sections": [
+        {
+          "id": "lov:pbl§18-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§18-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§18-8",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:rammetillatelse",
+        "begrep:refusjon"
+      ]
+    },
+    {
+      "id": "he:id3028446",
+      "document": "dok:id3028446",
+      "sections": [
+        {
+          "id": "lov:pbl§18-6",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:refusjon"
+      ]
+    },
+    {
+      "id": "he:id3030103",
+      "document": "dok:id3030103",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon"
+      ],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:tilbakeforing"
+      ]
+    },
+    {
+      "id": "he:id3038102",
+      "document": "dok:id3038102",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§8-5",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon"
+      ],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:gebyr"
+      ]
+    },
+    {
+      "id": "he:id3045422",
+      "document": "dok:id3045422",
+      "sections": [
+        {
+          "id": "lov:pbl§11-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§11-11",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:kommuneplan"
+      ]
+    },
+    {
+      "id": "he:id3058598",
+      "document": "dok:id3058598",
+      "sections": [
+        {
+          "id": "lov:pbl§12-14",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:id3059359",
+      "document": "dok:id3059359",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:id3073746",
+      "document": "dok:id3073746",
+      "sections": [
+        {
+          "id": "lov:pbl§5-5",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:id3077776",
+      "document": "dok:id3077776",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:soknadsplikt",
+        "begrep:tillatelse"
+      ]
+    },
+    {
+      "id": "he:id3084652",
+      "document": "dok:id3084652",
+      "sections": [
+        {
+          "id": "lov:pbl§12-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§5-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:id3084653",
+      "document": "dok:id3084653",
+      "sections": [
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§12-12",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:id3084656",
+      "document": "dok:id3084656",
+      "sections": [
+        {
+          "id": "lov:pbl§12-13",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:id3084709",
+      "document": "dok:id3084709",
+      "sections": [
+        {
+          "id": "lov:pbl§11-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:kommuneplan"
+      ]
+    },
+    {
+      "id": "he:id3101082",
+      "document": "dok:id3101082",
+      "sections": [
+        {
+          "id": "lov:pbl§1-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:id3101847",
+      "document": "dok:id3101847",
+      "sections": [],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:id3114202",
+      "document": "dok:id3114202",
+      "sections": [
+        {
+          "id": "lov:pbl§11-17",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:kommuneplan"
+      ]
+    },
+    {
+      "id": "he:id3119012",
+      "document": "dok:id3119012",
+      "sections": [
+        {
+          "id": "lov:pbl§12-12",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:id3138672",
+      "document": "dok:id3138672",
+      "sections": [
+        {
+          "id": "lov:pbl§1-5",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:id3139749",
+      "document": "dok:id3139749",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon"
+      ],
+      "concepts": [
+        "begrep:dispensasjon"
+      ]
+    },
+    {
       "id": "he:id2548448",
       "document": "dok:id2548448",
       "sections": [
@@ -35427,6 +35996,8 @@
     "lov:pbl§1-5": [
       "dok:20_157-2",
       "dok:21_2860-2",
+      "dok:id3101082",
+      "dok:id3138672",
       "dok:somb_2017_3013",
       "dok:somb_2022_4542"
     ],
@@ -35555,11 +36126,14 @@
     ],
     "lov:pbl§11-10": [
       "dok:16_2137",
+      "dok:id3045422",
+      "dok:id3084709",
       "dok:somb_2018_807",
       "dok:somb_2021_4879",
       "dok:somb_2021_894"
     ],
     "lov:pbl§11-11": [
+      "dok:id3045422",
       "dok:somb_2014_2809",
       "dok:somb_2019_994",
       "dok:somb_2021_1831",
@@ -35576,6 +36150,7 @@
       "dok:somb_2022_1377"
     ],
     "lov:pbl§11-17": [
+      "dok:id3114202",
       "dok:somb_2024_1117"
     ],
     "lov:pbl§11-2": [
@@ -35631,6 +36206,7 @@
     ],
     "lov:pbl§11-8": [
       "dok:21_2860-2",
+      "dok:id3101082",
       "dok:somb_2012_1175",
       "dok:somb_2015_2090",
       "dok:somb_2018_4757"
@@ -35649,6 +36225,8 @@
       "dok:23_1848",
       "dok:24_1648",
       "dok:id3004551",
+      "dok:id3045422",
+      "dok:id3084709",
       "dok:id650376",
       "dok:somb_2012_1175",
       "dok:somb_2015_1194",
@@ -35683,18 +36261,22 @@
       "dok:somb_2024_1708"
     ],
     "lov:pbl§12-10": [
+      "dok:id3084652",
       "dok:somb_2016_36",
       "dok:somb_2022_1303",
       "dok:somb_2022_5348",
       "dok:somb_2023_5626"
     ],
     "lov:pbl§12-11": [
+      "dok:id3084653",
       "dok:somb_2014_1359",
       "dok:somb_2018_4498",
       "dok:somb_2020_4737"
     ],
     "lov:pbl§12-12": [
       "dok:18_3055-2",
+      "dok:id3084653",
+      "dok:id3119012",
       "dok:somb_2018_3829",
       "dok:somb_2019_3575",
       "dok:somb_2021_2112",
@@ -35703,10 +36285,12 @@
       "dok:somb_2023_5626"
     ],
     "lov:pbl§12-13": [
+      "dok:id3084656",
       "dok:somb_2015_3504"
     ],
     "lov:pbl§12-14": [
       "dok:24_969",
+      "dok:id3058598",
       "dok:somb_2011_87",
       "dok:somb_2012_783",
       "dok:somb_2015_1365",
@@ -35914,6 +36498,7 @@
       "dok:23_1487",
       "dok:23_2595-4",
       "dok:23_5451",
+      "dok:id3017102",
       "dok:somb_2012_2705",
       "dok:somb_2014_314",
       "dok:somb_2018_3058"
@@ -35926,6 +36511,7 @@
     "lov:pbl§18-3": [
       "dok:14_4467-4",
       "dok:23_2595-4",
+      "dok:id3017102",
       "dok:somb_2012_2705",
       "dok:somb_2015_1194"
     ],
@@ -35933,10 +36519,12 @@
       "dok:22_732-2",
       "dok:23_1487",
       "dok:23_2595-4",
+      "dok:id3028446",
       "dok:somb_2015_1194"
     ],
     "lov:pbl§18-8": [
       "dok:23_2595-4",
+      "dok:id3017102",
       "dok:somb_2019_1262"
     ],
     "lov:pbl§18-9": [
@@ -36007,6 +36595,9 @@
       "dok:data:kdd-2025-dispensasjon-va-anlegg",
       "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
       "dok:id2609622",
+      "dok:id3030103",
+      "dok:id3038102",
+      "dok:id3139749",
       "dok:somb_2011_1023",
       "dok:somb_2011_1167",
       "dok:somb_2011_2256",
@@ -37435,6 +38026,7 @@
       "dok:18_2978-2",
       "dok:20_4715-3",
       "dok:23_1848",
+      "dok:id3084652",
       "dok:somb_2012_1067",
       "dok:somb_2022_1303"
     ],
@@ -37452,6 +38044,7 @@
       "dok:somb_2023_5626"
     ],
     "lov:pbl§5-5": [
+      "dok:id3073746",
       "dok:somb_2011_595"
     ],
     "lov:pbl§5-6": [
@@ -37562,7 +38155,8 @@
       "dok:somb_2015_561"
     ],
     "lov:pbl§8-5": [
-      "dok:data:kdd-2025-samtykke-regional-planbestemmelse"
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "dok:id3038102"
     ],
     "lov:pbl§8-9": [
       "dok:15_5686-3",
