@@ -5,27 +5,32 @@ Many sivilombudet files have all body content on a single line, making them
 hard to search with line-based tools (grep context is useless). This script
 splits the body text into proper paragraphs based on sentence boundaries and
 structural markers.
+
+Can be re-run safely: it only modifies files that have lines longer than
+MAX_LINE_LENGTH in the body section.
 """
 
 import re
 import sys
 from pathlib import Path
 
+MAX_LINE_LENGTH = 500  # Lines longer than this get split
+
 # Patterns that indicate a section/paragraph break
 SECTION_MARKERS = [
-    r"(?:Ombuds(?:mannens?|et(?:s)?)\s+(?:syn|vurdering|undersøkelse|merknader|konklusjon))",
-    r"(?:Sakens?\s+bakgrunn)",
-    r"(?:Klagen?\s+(?:til|og)\s+ombuds)",
-    r"(?:Fylkesmannens?\s+(?:vedtak|vurdering|svar|begrunnelse))",
-    r"(?:Statsforvalterens?\s+(?:vedtak|vurdering|svar|begrunnelse))",
-    r"(?:Kommunens?\s+(?:vedtak|vurdering|svar|begrunnelse))",
-    r"(?:Departementets?\s+(?:vedtak|vurdering|svar|begrunnelse|merknader))",
-    r"(?:Oppsummering)",
-    r"(?:Konklusjon)",
-    r"(?:Forvaltningens?\s+oppfølging)",
-    r"(?:Undersøkelsene?\s+herfra)",
-    r"(?:Mitt\s+syn\s+på\s+saken)",
-    r"(?:\d+\.?\s+(?:Spørsmål|Vurdering|Konklusjon|Bakgrunn))",
+    r"Ombuds(?:mannens?|et(?:s)?)\s+(?:syn|vurdering|undersøkelse|merknader|konklusjon)",
+    r"Sakens?\s+bakgrunn",
+    r"Klagen?\s+(?:til|og)\s+ombuds",
+    r"Fylkesmannens?\s+(?:vedtak|vurdering|svar|begrunnelse)",
+    r"Statsforvalterens?\s+(?:vedtak|vurdering|svar|begrunnelse)",
+    r"Kommunens?\s+(?:vedtak|vurdering|svar|begrunnelse)",
+    r"Departementets?\s+(?:vedtak|vurdering|svar|begrunnelse|merknader)",
+    r"Oppsummering",
+    r"Konklusjon",
+    r"Forvaltningens?\s+oppfølging",
+    r"Undersøkelsene?\s+herfra",
+    r"Mitt\s+syn\s+på\s+saken",
+    r"\d+\.?\s+(?:Spørsmål|Vurdering|Konklusjon|Bakgrunn)",
 ]
 
 RE_SECTION = re.compile(
@@ -33,8 +38,14 @@ RE_SECTION = re.compile(
     re.IGNORECASE,
 )
 
-# Double space after sentence-ending punctuation often indicates paragraph
-RE_DOUBLE_SENTENCE = re.compile(r"([.!?»):])\s{2,}(?=[A-ZÆØÅ«(0-9§])")
+# Sentence boundary: period/question mark/exclamation/closing quote followed
+# by a space and then an uppercase letter, digit, section sign, or opening quote.
+# This is the key pattern for breaking up long lines.
+RE_SENTENCE_BREAK = re.compile(
+    r"([.!?»)])"           # sentence-ending punctuation
+    r"(\s+)"               # whitespace
+    r"(?=[A-ZÆØÅ«(0-9§])" # next sentence starts with uppercase/digit/§/quote
+)
 
 # Specific patterns: "Dato og saksnummer:" at the start
 RE_DATO_SAK = re.compile(r"(Dato\s+og\s+saksnummer:.*?)\s+(Skriv ut)")
@@ -44,20 +55,67 @@ RE_PUBLISERT = re.compile(r"(Publisert:.*?)\s+(Sist oppdatert:.*?)\s+")
 RE_DASH_LIST = re.compile(r"\s+(—|–)\s+")
 
 
+def split_long_line(line: str) -> str:
+    """Split a single long line into paragraph-like chunks at sentence boundaries."""
+    if len(line) <= MAX_LINE_LENGTH:
+        return line
+
+    # First try section markers (strongest signal for paragraph break)
+    line = RE_SECTION.sub(r"\n\n\1", line)
+
+    # Then split at sentence boundaries
+    # We collect segments and merge short ones
+    parts = RE_SENTENCE_BREAK.split(line)
+
+    # RE_SENTENCE_BREAK with groups produces: [text, punct, space, text, punct, space, ...]
+    # Reassemble into sentences
+    sentences = []
+    i = 0
+    while i < len(parts):
+        if i + 2 < len(parts):
+            # text + punctuation + space -> one sentence chunk
+            sentences.append(parts[i] + parts[i + 1])
+            i += 3
+        else:
+            sentences.append(parts[i])
+            i += 1
+
+    # Now group sentences into paragraphs of reasonable length
+    paragraphs = []
+    current = ""
+    for sent in sentences:
+        if not current:
+            current = sent
+        elif len(current) + len(sent) + 1 < MAX_LINE_LENGTH:
+            current = current + " " + sent
+        else:
+            paragraphs.append(current)
+            current = sent
+    if current:
+        paragraphs.append(current)
+
+    return "\n\n".join(paragraphs)
+
+
 def reformat_body(text: str) -> str:
-    """Split a single-line body text into proper paragraphs."""
-    # First, insert breaks before major section headers
-    text = RE_SECTION.sub(r"\n\n\1", text)
-
-    # Split on double-space sentence boundaries
-    text = RE_DOUBLE_SENTENCE.sub(r"\1\n\n", text)
-
+    """Split body text into proper paragraphs."""
     # Clean up metadata header line
     text = RE_DATO_SAK.sub(r"\1\n\n\2", text)
     text = RE_PUBLISERT.sub(r"\1\n\2\n\n", text)
 
     # Turn em-dash lists into actual list items
     text = RE_DASH_LIST.sub(r"\n— ", text)
+
+    # Split each line that's too long
+    lines = text.split("\n")
+    new_lines = []
+    for line in lines:
+        if len(line) > MAX_LINE_LENGTH:
+            new_lines.append(split_long_line(line))
+        else:
+            new_lines.append(line)
+
+    text = "\n".join(new_lines)
 
     # Clean up any triple+ newlines
     text = re.sub(r"\n{3,}", "\n\n", text)
@@ -71,14 +129,9 @@ def process_file(filepath: Path, dry_run: bool = False) -> bool:
     Returns True if file was modified.
     """
     content = filepath.read_text(encoding="utf-8")
-    lines = content.split("\n")
-
-    # Only process files with the known single-line format:
-    # Lines 1-9ish: header/metadata, Line 10/11: entire body
-    if len(lines) > 15:
-        return False  # Already has reasonable formatting
 
     # Find the --- separator
+    lines = content.split("\n")
     sep_idx = None
     for i, line in enumerate(lines):
         if line.strip() == "---":
@@ -96,13 +149,10 @@ def process_file(filepath: Path, dry_run: bool = False) -> bool:
     if not body:
         return False
 
-    # Check if body is essentially one big line (< 5 lines for > 1000 chars)
-    body_line_count = len([l for l in body.split("\n") if l.strip()])
-    if body_line_count > 10:
-        return False  # Already reasonably formatted
-
-    if len(body) < 500:
-        return False  # Too short to bother
+    # Check if any body line exceeds MAX_LINE_LENGTH
+    has_long_line = any(len(l) > MAX_LINE_LENGTH for l in body.split("\n"))
+    if not has_long_line:
+        return False  # Already properly formatted
 
     # Reformat
     new_body = reformat_body(body)
@@ -116,7 +166,9 @@ def process_file(filepath: Path, dry_run: bool = False) -> bool:
     if dry_run:
         old_lines = len(content.split("\n"))
         new_lines = len(new_content.split("\n"))
-        print(f"  {filepath.name}: {old_lines} -> {new_lines} lines")
+        old_max = max(len(l) for l in content.split("\n"))
+        new_max = max(len(l) for l in new_content.split("\n"))
+        print(f"  {filepath.name}: {old_lines}->{new_lines} lines, max {old_max}->{new_max} chars")
         return True
 
     filepath.write_text(new_content, encoding="utf-8")
