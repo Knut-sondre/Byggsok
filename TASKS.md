@@ -441,189 +441,121 @@ Tre statiske alternativer ble vurdert og forkastet (se designlogg 2026-02-22):
 3. **Hybrid** — Kombinasjon av 1 og 2. Forkastet: arver begge problemer,
    dobbel vedlikeholdsbyrde, uklar rutelogikk.
 
-#### Valgt tilnærming: To-trinns LLM-klassifisering
+#### Vurdert og forkastet: To-trinns (del → paragraf)
 
-Bruk Claude (Haiku) i to trinn: først rut spørsmålet til riktig lov/del,
-deretter klassifiser mot paragrafene innenfor valgt del. Lovverket er
-naturlig hierarkisk organisert i deler, og det utnytter vi.
+Et to-trinns-design ble vurdert: først rut spørsmålet til riktig lov/del
+(15 alternativer, ~456 tokens), deretter klassifiser mot paragrafene innenfor
+valgte deler (~400-1500 tokens).
 
-**Trinn 1 — Rut til lov/del (~456 tokens kontekst, 15 alternativer):**
+Forkastet etter dataanalyse:
+
+- **59% av dokumentene i hypergrafen spenner 2+ deler av PBL.** Kryss-del-
+  spørsmål er majoriteten, ikke unntaket. Vanligste kombinasjoner:
+  Del 2+4 (plan+byggesak): 69 dok, Del 3+4 (dispensasjon+byggesak): 49 dok.
+- **29.5% av paragraf-referanser tapes** hvis trinn 1 bare velger primærdelen.
+  Selv med "velg 1-3 deler" er det en reell risiko for å miste relevante deler.
+- **Stille feilmodus**: Hvis trinn 1 overser en del, er det ingen mulighet for
+  korreksjon. Brukeren vet aldri at § 1-8 (strandsone) var relevant.
+- **Token-besparelsen er irrelevant**: ~7000 vs ~1500 tokens = $0.002 vs $0.0005.
+- **Latensen er verre**: To kall á ~300ms = ~600ms, mot 300ms for ett kall.
+
+#### Valgt tilnærming: Ett-trinns LLM-klassifisering
+
+Bruk Claude (Haiku) til å klassifisere brukerens spørsmål direkte mot den
+fullstendige paragrafstrukturen i ett kall. Strukturfilene inneholder
+allerede alt som trengs:
 
 ```
-PBL Del 1: Alminnelige bestemmelser
-  Lovens formål, virkeområde, hva som er et «tiltak», forbud mot
-  bygging langs sjø og vassdrag (100-metersbeltet), forholdet til
-  forvaltningsloven og klage.
-
-PBL Del 2: Plandelen
-  Kommuneplanens arealdel, reguleringsplaner, arealformål, hensynssoner,
-  planbestemmelser, konsekvensutredning, medvirkning, regional planlegging.
-
-PBL Del 3: Gjennomføring
-  Innløsning, ekspropriasjon, utbyggingsavtaler, opparbeidelsesplikt for
-  veg/vann/avløp, refusjon, dispensasjon fra planer og bestemmelser.
-
-PBL Del 4: Byggesaksdelen
-  Søknadsplikt og unntak, nabovarsling, saksbehandling, tidsfrister,
-  ansvar og kontroll, tilsyn, krav til byggetomt, avstand, høyde,
-  tekniske krav, eksisterende byggverk, bruksendring, ferdigattest.
-
-PBL Del 5: Håndhevings- og gebyrregler
-  Ulovlighetsoppfølging, pålegg om retting/riving, tvangsmulkt,
-  overtredelsesgebyr, foreldelse, gebyr for saksbehandling.
-
-PBL Del 6: Sluttbestemmelser
-  Ikrafttreden, overgangsbestemmelser for eldre planer og tillatelser.
-
-SAK10 Del 1: Generelle bestemmelser
-  Virkeområde og definisjoner for byggesaksforskriften.
-
-SAK10 Del 2: Søknadsplikt og saksbehandling
-  Hvilke tiltak krever søknad, hvilke kan tiltakshaver stå for selv,
-  unntak fra søknadsplikt (garasje, bod, tilbygg), krav til søknad
-  og dokumentasjon, kommunens saksbehandling, tidsfrister, ferdigattest.
-
-SAK10 Del 3: Kvalifikasjoner og ansvar
-  Tiltaksklasser, krav til utdanning og praksis, ansvarsrett,
-  sentral godkjenning av foretak.
-
-SAK10 Del 4: Kontroll og tilsyn
-  Uavhengig kontroll, kommunalt tilsyn, overtredelsesgebyr.
-
-SAK10 Del 5: Diverse
-  Refusjon, utbyggingsavtaler, bevaringsverdige bygninger.
-
-TEK17 Del 1: Generelle bestemmelser
-  Dokumentasjonskrav, byggevarer, FDV-dokumentasjon,
-  grad av utnytting (BYA, BRA, %BYA, %TU).
-
-TEK17 Del 2: Natur og uteareal
-  Sikkerhet mot naturfare (flom, skred, kvikkleire), beregnings- og
-  måleregler, krav til uteareal, ytre miljø.
-
-TEK17 Del 3: Krav til byggverk
-  Konstruksjonssikkerhet, brannsikkerhet (risikoklasser, brannklasser),
-  planløsning (universell utforming, romhøyde, trapp), inneklima/helse,
-  energikrav, installasjoner (vann, avløp, ventilasjon).
-
-TEK17 Del 4: Diverse
-  Sikkerhetskontroll av heis, klima og livsløp, ikrafttreden.
+pbl_struktur.yaml:  236 paragrafer med titler
+sak10_struktur.yaml: 100 paragrafer med titler
+tek17_struktur.yaml:  133 paragrafer med titler
+─────────────────────────────────────────────
+Totalt:              469 paragrafer ≈ 7 000 tokens
 ```
 
-Et spørsmål kan matche 1-3 deler. "Garasje i strandsonen" ruter til
-PBL Del 1 (§ 1-8), PBL Del 4 (§ 20-5) og SAK10 Del 2 (§ 4-1).
+7 000 tokens er 3.5% av Haiku's kontekstvindu. Én klassifisering koster
+~$0.002 og tar ~300ms.
 
-**Trinn 2 — Klassifiser mot paragrafene i valgte deler:**
-
-Paragrafene for valgte deler lastes fra strukturfilene. Konteksten
-varierer etter del:
-
-| Del | Paragrafer | Tokens |
-|-----|:----------:|:------:|
-| PBL Del 4 (største) | 93 | ~1 100 |
-| TEK17 Del 3 | 74 | ~890 |
-| PBL Del 2 | 78 | ~940 |
-| SAK10 Del 2 | 30 | ~360 |
-| PBL Del 1 | 12 | ~144 |
-| Typisk (1-3 deler) | 30-130 | ~400-1 500 |
-
-LLM-en returnerer 1-5 spesifikke paragraf-IDer, rangert etter relevans.
-
-**Komplett flyt:**
+**Flyten:**
 
 ```
 Bruker: "Kan jeg bygge ut kjelleren til en leilighet?"
     │
     ▼
-[1] Trinn 1: Ruting (Haiku, ~456 tokens)
-    Kontekst: 15 deler med beskrivelser
-    Resultat: ["PBL Del 4", "TEK17 Del 3"]
-    │
-    ▼
-[2] Trinn 2: Paragrafvalg (Haiku, ~1 100 + 890 tokens)
-    Kontekst: §§ fra PBL Del 4 + TEK17 Del 3
+[1] LLM-klassifisering (Haiku, ~7 000 tokens)
+    Kontekst: Alle 469 paragrafer med titler, gruppert per lov
+    Oppgave: "Returner 1-5 mest relevante paragrafer"
     Resultat: ["pbl§20-1", "pbl§31-2", "tek17§12-7"]
     │
     ▼
-[3] Validering
+[2] Validering
     Sjekk at returnerte IDer finnes i strukturfilene
     Filtrer bort eventuelle hallusinasjoner
     │
     ▼
-[4] Graftraversering (eksisterende)
+[3] Graftraversering (eksisterende)
     hg.lookup_section("20-1")  → lovtekst + tolkningsuttalelser + forarbeider
     hg.lookup_section("31-2")  → lovtekst + Sivilombudet-uttalelser
     │
     ▼
-[5] Resultat til bruker
+[4] Resultat til bruker
     Paragraftekst + tilknyttede kilder, gruppert per paragraf
 ```
 
-**Hvorfor to-trinns er bedre enn ett-trinns:**
+**Hvorfor ett-trinns er bedre enn to-trinns:**
 
-- **Presisjon**: Trinn 1 er en enkel 15-veis klassifisering med rike beskrivelser
-  — nesten umulig å feile. Trinn 2 ser bare 30-130 paragrafer, ikke 469.
-- **Fokusert kontekst**: LLM-en trenger ikke skille mellom PBL § 20-5 (unntak
-  fra søknadsplikt) og SAK10 § 4-1 (detaljene om unntakene) i én omgang —
-  den ser først at begge lov/del er relevante, deretter finner riktig § i hver.
-- **Billigere totalt**: ~456 + ~1000 = ~1 500 tokens, vs. 5 600 tokens for
-  ett-trinns. To Haiku-kall á ~300ms er ~600ms totalt — akseptabelt.
-- **Skalerbar**: Når nye lover legges til (f.eks. naturmangfoldloven), legges
-  de til som nye deler i trinn 1 uten å øke trinn 2-konteksten.
+- **Ingen rutingsfeil**: Alle 469 §§ er alltid i scope. Ingen stille tap
+  av relevante paragrafer pga. feil del-valg.
+- **Raskere**: Ett API-kall (~300ms) vs. to (~600ms).
+- **Enklere**: Én prompt, ingen del-beskrivelser å vedlikeholde.
+- **Tiltrekkelig presisjon**: Paragraftitlene er differensierte nok til at
+  Haiku kan skille dem. "Krav til kart og geodata" forveksles ikke med
+  "Krav til universell utforming" — selv blant 21 titler som starter med "Krav".
 
 **Hvorfor dette er bedre enn statiske alternativer:**
 
 - **Dekning**: Håndterer *alle* formuleringer, inkludert "airbnb", "telt på camping",
   og andre spørsmål ingen YAML-fil ville forutsett
-- **Komposisjon**: "Garasje i strandsonen uten å søke" → PBL Del 1 + Del 4 +
-  SAK10 Del 2 → pbl§1-8 + pbl§20-5 + sak10§4-1
-- **Vedlikeholdsfritt**: Nye paragrafer legges i strukturfilen, nye deler legges
-  i rutingsbeskrivelsen. Ingen triggere, ingen regex.
+- **Komposisjon**: "Garasje i strandsonen uten å søke" → pbl§1-8 + pbl§20-5 +
+  sak10§4-1 — LLM forstår sammensatte spørsmål naturlig
+- **Vedlikeholdsfritt**: Nye paragrafer legges i strukturfilen, ferdig.
+  Ingen triggere, ingen regex, ingen del-beskrivelser.
 - **Validering**: Hallusinerte paragrafnumre filtreres ut mot strukturfilene
 
 **Avhengigheter:**
 
 - Anthropic API-nøkkel (eller annen LLM-tilgang)
-- Nettverkstilgang for API-kall (to kall i sekvens)
+- Nettverkstilgang for API-kall
 - Fallback: eksisterende keyword-søk for offline/feilsituasjoner
 
 #### Implementeringsplan
 
-1. **`data/deler_beskrivelser.yaml`** — Rutingsbeskrivelser (~15 deler)
-   - Én inngang per del med lov-ID, del-nummer, beskrivelse, kapittel-liste
-   - Beskrivelsene skal fange *differensiering* mellom delene, med
-     stikkord en ikke-jurist ville bruke
-   - Vedlikeholdes manuelt, oppdateres ved lovendring
-
-2. **`byggsok/classifier.py`** — Ny modul (~150 linjer)
-   - `classify_parts(question)` — Trinn 1: rut til 1-3 deler
-   - `classify_sections(question, parts)` — Trinn 2: velg 1-5 paragrafer
-   - `classify(question)` — Full pipeline: trinn 1 → trinn 2 → validering
-   - Leser rutingsbeskrivelser fra YAML, paragraf-lister fra strukturfiler
-   - Kaller Haiku via Anthropic SDK, parser JSON-svar
+1. **`byggsok/classifier.py`** — Ny modul (~100 linjer)
+   - Leser de tre strukturfilene og bygger paragraf-kontekst
+   - Konstruerer klassifiseringsprompt med paragraf-listen + brukerens spørsmål
+   - Kaller Haiku via Anthropic SDK
+   - Parser og validerer svaret (JSON-array med paragraf-IDer)
    - Fallback ved API-feil: returner tom liste → eksisterende søk overtar
 
-3. **`byggsok/hypergraph_query.py`** — Ny metode `resolve_question()`
+2. **`byggsok/hypergraph_query.py`** — Ny metode `resolve_question()`
    - Tar brukerens spørsmål som input
    - Kaller classifier → får paragraf-IDer
    - Kjører `lookup_section()` for hver → aggregerer resultat
    - Returnerer samlet kildebilde gruppert per paragraf
 
-4. **`byggsok/cli.py`** — Ny kommando `ask`
+3. **`byggsok/cli.py`** — Ny kommando `ask`
    ```
    python -m byggsok.cli ask "Kan jeg bygge ut kjelleren til leilighet?"
    ```
 
-5. **Prompt-design** — Viktig å få riktig:
-   - Trinn 1: del-beskrivelser som system-kontekst, spørsmål som user-melding,
-     instruks om å returnere 1-3 del-IDer i JSON
-   - Trinn 2: paragraf-liste som system-kontekst, spørsmål som user-melding,
-     instruks om å returnere 1-5 paragraf-IDer i rangert rekkefølge
-   - Begge: eksplisitt instruks om å returnere tom liste ved usikkerhet
+4. **Prompt-design** — Viktig å få riktig:
+   - Paragraf-listen som system-kontekst, gruppert per lov med del-overskrifter
+   - Instruksjon om å returnere 1-5 mest relevante, i rangert rekkefølge i JSON
+   - Eksplisitt instruks om å returnere tom liste ved usikkerhet
+   - Norsk systemprompt for best matching mot norske spørsmål
 
-6. **Testing** — Evalueringsrunde med 20-30 spørsmål:
-   - Verifiser trinn 1 (riktige deler valgt)
-   - Verifiser trinn 2 (riktige paragrafer valgt)
+5. **Testing** — Evalueringsrunde med 20-30 spørsmål:
+   - Verifiser at riktige paragrafer returneres
    - Mål latens og kostnad per spørsmål
    - Test edge cases: tverrfaglige spørsmål, vage spørsmål, nynorsk
 
