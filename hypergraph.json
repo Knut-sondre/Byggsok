@@ -31,7 +31,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1393,
+    "total_nodes": 1397,
     "documents": 708,
     "documents_by_source": {
       "pbl": 300,
@@ -55,7 +55,7 @@
     "law_sections_with_documents": 282,
     "law_sections_without_documents": 222,
     "themes": 26,
-    "concepts": 67,
+    "concepts": 71,
     "law_texts": 8,
     "regulation_texts": 3,
     "preparatory_works": 2,
@@ -1564,6 +1564,11 @@
       "label": "Grensejustering"
     },
     {
+      "id": "begrep:hoveddel",
+      "type": "concept",
+      "label": "Hoveddel"
+    },
+    {
       "id": "begrep:husbaat",
       "type": "concept",
       "label": "Husbaat"
@@ -1614,6 +1619,11 @@
       "label": "Naturfare"
     },
     {
+      "id": "begrep:oppdeling-boenhet",
+      "type": "concept",
+      "label": "Oppdeling Boenhet"
+    },
+    {
       "id": "begrep:overgangsbestemmelser",
       "type": "concept",
       "label": "Overgangsbestemmelser"
@@ -1662,6 +1672,11 @@
       "id": "begrep:rekkefolgekrav",
       "type": "concept",
       "label": "Rekkefolgekrav"
+    },
+    {
+      "id": "begrep:romhojde",
+      "type": "concept",
+      "label": "Romhojde"
     },
     {
       "id": "begrep:samordningsplikt",
@@ -1717,6 +1732,11 @@
       "id": "begrep:tillatelse",
       "type": "concept",
       "label": "Tillatelse"
+    },
+    {
+      "id": "begrep:tilleggsdel",
+      "type": "concept",
+      "label": "Tilleggsdel"
     },
     {
       "id": "begrep:tilsyn",
@@ -16369,10 +16389,12 @@
       "concepts": [
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:hoveddel",
         "begrep:parkering",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
+        "begrep:tilleggsdel",
         "begrep:tiltaksbegrep"
       ]
     },
@@ -17483,6 +17505,7 @@
         "begrep:fradeling",
         "begrep:garasje",
         "begrep:naturfare",
+        "begrep:oppdeling-boenhet",
         "begrep:ras",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -18043,6 +18066,7 @@
         "begrep:eksisterende-byggverk",
         "begrep:hybel",
         "begrep:kommuneplan",
+        "begrep:oppdeling-boenhet",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
@@ -19132,8 +19156,11 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
+        "begrep:hoveddel",
+        "begrep:oppdeling-boenhet",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:tilleggsdel"
       ]
     },
     {
@@ -20393,11 +20420,13 @@
         "begrep:bya",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
+        "begrep:hoveddel",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
         "begrep:tillatelse",
+        "begrep:tilleggsdel",
         "begrep:tiltaksbegrep"
       ]
     },
@@ -21935,7 +21964,9 @@
         "begrep:boenhet",
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
+        "begrep:hoveddel",
         "begrep:hybel",
+        "begrep:oppdeling-boenhet",
         "begrep:parkering",
         "begrep:plankrav",
         "begrep:seksjonering",
@@ -23702,11 +23733,14 @@
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:hoveddel",
+        "begrep:oppdeling-boenhet",
         "begrep:plankrav",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:tilleggsdel"
       ]
     },
     {
@@ -24549,7 +24583,10 @@
         "begrep:boenhet",
         "begrep:bruksendring",
         "begrep:garasje",
-        "begrep:soknadsplikt"
+        "begrep:hoveddel",
+        "begrep:oppdeling-boenhet",
+        "begrep:soknadsplikt",
+        "begrep:tilleggsdel"
       ]
     },
     {
@@ -25035,6 +25072,7 @@
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:oppdeling-boenhet",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tillatelse"
@@ -25364,9 +25402,12 @@
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
+        "begrep:hoveddel",
+        "begrep:romhojde",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:tilleggsdel"
       ]
     },
     {
@@ -26717,6 +26758,7 @@
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
         "begrep:hybel",
+        "begrep:oppdeling-boenhet",
         "begrep:plankrav",
         "begrep:seksjonering",
         "begrep:soknadsplikt",
@@ -26765,6 +26807,7 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:garasje",
+        "begrep:hoveddel",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
@@ -27141,6 +27184,7 @@
         "begrep:boenhet",
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
+        "begrep:oppdeling-boenhet",
         "begrep:soknadsplikt"
       ]
     },
@@ -27377,6 +27421,7 @@
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:garasje",
+        "begrep:oppdeling-boenhet",
         "begrep:parkering",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
@@ -27417,7 +27462,9 @@
         "begrep:boenhet",
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
+        "begrep:hoveddel",
         "begrep:hybel",
+        "begrep:oppdeling-boenhet",
         "begrep:parkering",
         "begrep:plankrav",
         "begrep:seksjonering",
