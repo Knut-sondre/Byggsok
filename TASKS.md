@@ -15,12 +15,16 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 378 |
-| Hyperkanter | ~596 |
+| Noder i hypergraf | ~1 393 |
+| Hyperkanter | ~611 |
 | Tolkningsuttalelser (pbl/KDD) | ~300 (rå-scrape fra regjeringen.no) |
 | Tolkningsuttalelser (KDD kuratert) | 9 (strukturert frontmatter-format) |
 | Tolkningsuttalelser (SAK10) | 27 |
 | Sivilombudet-uttalelser | 260 (integrert) |
+| Lovtekster i hypergraf | 8 |
+| Forskriftstekster i hypergraf | 3 |
+| Forarbeider i hypergraf | 2 |
+| Rundskriv i hypergraf | 2 |
 | Strukturerte innholdsfiler (data/) | ~37 |
 | Kryssreferanser løst | ~51% (128/251) |
 | Kjente konsepter | ~80 regex-mønstre |
@@ -144,11 +148,11 @@ Men dataen er **ikke integrert i hypergrafen ennå**. Det som gjenstår:
 
 ---
 
-## Fase 3: data/-treet → Hypergraf — DELVIS PÅBEGYNT
+## Fase 3: data/-treet → Hypergraf — FERDIG
 
 Oppgave E i den opprinnelige planen beskrev integrasjon av `data/`-treet i hypergrafen.
 Den ble omdefinert til Sivilombudet-integrasjon (som er ferdig), men den opprinnelige
-intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er delvis gjennomført.
+intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er nå gjennomført.
 
 ### Hva er gjort
 
@@ -158,6 +162,16 @@ intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er delv
   - Mapper `topics` til eksisterende temaer
   - Robust frontmatter-parser som håndterer `---` i URLer
   - `lookup_document()` oppdatert med `dok:data:`-prefix fallback
+
+- **Lovtekster, forskrifter, forarbeider og rundskriv (15 stk) integrert** via ny `process_data_tree()`:
+  - 8 lovtekster (type: `law_text`) — pbl kap 1/19/20/21/29/31/32 + nml kap 2
+  - 3 forskriftstekster (type: `regulation_text`) — SAK10 kap 2-4, TEK17 kap 5/11
+  - 2 forarbeider (type: `preparatory_work`) — Ot.prp. 32 (2007-2008), Prop. 169 L (2020-2021)
+  - 2 rundskriv (type: `circular`) — H-2/14, SPR strandsonen
+  - Typede relasjoner: `hjemmel` (lov), `utfyller` (forskrift), `forarbeid-til`, `veileder`
+  - `_resolve_related_to_section_ids()` konverterer frontmatter-referanser til node-IDer
+  - `lookup_source()` og `sources_of_type()` i query-laget
+  - `summary()` viser alle nye nodetyper
 
 ### Viktig avklaring: pbl-uttalelsene ER KDD-uttalelser
 
@@ -203,14 +217,8 @@ data/
 
 ### Hva som gjenstår
 
-1. **`process_data_tree()`** — ny funksjon i `build_hypergraph.py` som leser alle `_index.yaml`-filer i `data/` og oppretter noder:
-   - `data/lov/**` → `type: "law_text"`
-   - `data/forskrift/**` → `type: "regulation_text"`
-   - `data/forarbeider/**` → `type: "preparatory_work"`
-   - `data/rundskriv/**` → `type: "circular"`
-2. **Koble noder** til eksisterende paragraf-noder via `related`-feltet i frontmatter
-3. **Typede relasjoner** — bruk relasjonene fra KATEGORISERING.md (allerede støttet etter Oppgave D)
-4. **Laste ned ~60-100 manglende 2024-2025 uttalelser** fra regjeringen.no til `tolkningsuttalelser/pbl/`
+1. **Laste ned ~60-100 manglende 2024-2025 uttalelser** fra regjeringen.no til `tolkningsuttalelser/pbl/`
+2. **Utvide innholdet** i `data/`-treet (se Fase 4, Prioritet 2)
 
 ---
 
@@ -255,14 +263,14 @@ Mulige tilnærminger:
 | 1 | Integrer Sivilombudet | **FERDIG** | 261 uttalelser i hypergrafen |
 | 2 | Fulltekstsøk | **FERDIG** | text_snippet + search i brødtekst |
 | 3 | Typede relasjoner | **FERDIG** | 7 relasjonstyper, sections er nå objekter |
-| 4 | Integrer data/-treet | **DELVIS** | KDD-tolkningsuttalelser (9 stk) integrert, resten gjenstår |
+| 4 | Integrer data/-treet | **FERDIG** | KDD (9) + lovtekster (8) + forskrifter (3) + forarbeider (2) + rundskriv (2) |
 | 5 | Kryssreferanse-oppløsning | **FERDIG** | Normalisering + fantom-noder |
 | 6 | Multi-tema | **FERDIG** | themes (liste) støttes |
 | 7 | Relevansvekting | **FERDIG** | TF-IDF i related_documents() |
 | 8 | Utvid konseptbiblioteket | **FERDIG** | ~15 nye konsepter |
 
-**6,5 av 8 forbedringspunkter er gjennomført.** Punkt 4 (data/-treet) er påbegynt
-(KDD-uttalelser integrert), men lovtekster, forskrifter, forarbeider og rundskriv gjenstår.
+**7 av 8 forbedringspunkter er gjennomført.** Punkt 4 (data/-treet) er nå komplett
+med alle tilgjengelige kildetyper integrert.
 
 ---
 
@@ -285,7 +293,7 @@ Mulige tilnærminger:
 
 | Fil | Størrelse | Beskrivelse |
 |-----|-----------|-------------|
-| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1378 noder, ~596 kanter) |
+| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1393 noder, ~611 kanter) |
 | `unresolved_references.json` | 15 KB | 123 uløste kryssreferanser |
 
 ### Research
@@ -309,12 +317,12 @@ Mulige tilnærminger:
 
 | Mappe | Filer | Status |
 |-------|-------|--------|
-| `data/lov/pbl/` | 7 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
-| `data/lov/nml/` | 1 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
-| `data/forskrift/sak10/` | 1 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
-| `data/forskrift/tek17/` | 2 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
-| `data/forarbeider/` | 2 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
-| `data/rundskriv/` | 2 md + _index.yaml | Innhold ferdig, ikke i hypergraf |
+| `data/lov/pbl/` | 7 md + _index.yaml | **I hypergrafen** (type: law_text) |
+| `data/lov/nml/` | 1 md + _index.yaml | **I hypergrafen** (type: law_text) |
+| `data/forskrift/sak10/` | 1 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
+| `data/forskrift/tek17/` | 2 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
+| `data/forarbeider/` | 2 md + _index.yaml | **I hypergrafen** (type: preparatory_work) |
+| `data/rundskriv/` | 2 md + _index.yaml | **I hypergrafen** (type: circular) |
 | `data/tolkningsuttalelser/kdd/` | 9 md | **I hypergrafen** (law_source: "kdd") |
 
 ### Tolkningsuttalelser (i hypergraf)
