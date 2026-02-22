@@ -22,6 +22,7 @@ OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 KDD_DIR = BASE_DIR / "data" / "tolkningsuttalelser" / "kdd"
 DATA_DIR = BASE_DIR / "data"
+RETTSPRAKSIS_FILE = BASE_DIR / "research" / "data" / "rettspraksis.yaml"
 
 # Mapping from frontmatter type → hypergraph node type
 FRONTMATTER_TYPE_TO_NODE_TYPE = {
@@ -768,6 +769,129 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
     print(f"  data total: {total} documents processed")
 
 
+def _section_ref_to_node_id(ref: str) -> str:
+    """Convert rettspraksis section ref (e.g. 'pbl§1-8') to node ID ('lov:pbl§1-8').
+
+    Handles pbl, sak10, and tek17 prefixes.
+    """
+    for prefix in ("pbl§", "sak10§", "tek17§"):
+        if ref.startswith(prefix):
+            return f"lov:{ref}"
+    return f"lov:{ref}"
+
+
+def process_rettspraksis(rettspraksis_file: Path, nodes: dict, hyperedges: list):
+    """Process court rulings from rettspraksis.yaml and add to shared nodes/edges.
+
+    Creates court_ruling nodes for each Høyesterett and lagmannsrett ruling,
+    and hyperedges linking them to law sections, themes, and concepts.
+    """
+    if not rettspraksis_file.exists():
+        print(f"  WARN: {rettspraksis_file} not found, skipping rettspraksis",
+              file=sys.stderr)
+        return
+
+    with open(rettspraksis_file, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+
+    hr_count = 0
+    lg_count = 0
+
+    for court_key, source_label in [("hoeyesterett", "hr"), ("lagmannsrett", "lg")]:
+        rulings = data.get(court_key, [])
+        if not rulings:
+            continue
+
+        for ruling in rulings:
+            dom_id = ruling["id"]  # e.g. "dom:hr-2024-2211-a"
+            title = ruling.get("title", "")
+            date_str = ruling.get("date", "")
+            court = ruling.get("court", "")
+            reference = ruling.get("reference", "")
+            url = ruling.get("url", "")
+            result = ruling.get("result", "")
+            dissent = ruling.get("dissent", False)
+            ratio = ruling.get("ratio", "").strip()
+            section_refs = ruling.get("sections", [])
+            theme_ids = ruling.get("themes", [])
+
+            year = date_str[:4] if date_str else None
+
+            # Create court_ruling node
+            nodes[dom_id] = {
+                "id": dom_id,
+                "type": "court_ruling",
+                "court": court,
+                "law_source": source_label,
+                "label": title,
+                "reference": reference,
+                "source": url,
+                "date": date_str,
+                "year": year,
+                "result": result,
+                "dissent": dissent,
+                "ratio": ratio,
+                "themes": theme_ids,
+            }
+
+            # Map section refs to node IDs and ensure section nodes exist
+            section_ids = []
+            for sec_ref in section_refs:
+                node_id = _section_ref_to_node_id(sec_ref)
+                section_ids.append(node_id)
+                if node_id not in nodes:
+                    law, section = node_id.replace("lov:", "").split("§")
+                    nodes[node_id] = {
+                        "id": node_id,
+                        "type": "law_section",
+                        "law": law,
+                        "section": section,
+                        "label": _section_label(law, section),
+                    }
+
+            # Ensure theme nodes exist
+            for tid in theme_ids:
+                tnid = f"tema:{tid}"
+                if tnid not in nodes:
+                    nodes[tnid] = {
+                        "id": tnid,
+                        "type": "theme",
+                        "label": tid.replace("-", " ").title(),
+                        "description": "",
+                        "paragraphs": [],
+                    }
+
+            # Extract concepts from the ratio text
+            concepts = extract_concepts(ratio) if ratio else []
+            for c in concepts:
+                if c not in nodes:
+                    label = c.replace("begrep:", "").replace("-", " ").title()
+                    nodes[c] = {"id": c, "type": "concept", "label": label}
+
+            # Build hyperedge
+            sections_typed = []
+            for sec_id in sorted(set(section_ids)):
+                sections_typed.append({"id": sec_id, "relation": "anvender"})
+
+            theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
+
+            hyperedge = {
+                "id": f"he:{dom_id.replace('dom:', '')}",
+                "document": dom_id,
+                "sections": sections_typed,
+                "themes": theme_node_ids,
+                "concepts": sorted(set(concepts)),
+            }
+            hyperedges.append(hyperedge)
+
+            if source_label == "hr":
+                hr_count += 1
+            else:
+                lg_count += 1
+
+    print(f"  rettspraksis: {hr_count} HR-dommer, {lg_count} LG-dommer processed")
+
+
 def _normalize_ref(ref: str) -> str:
     """Normalize a reference string for matching.
 
@@ -1072,6 +1196,9 @@ def build_hypergraph():
     # --- Structured data tree (lovtekster, forskrifter, forarbeider, rundskriv) ---
     process_data_tree(DATA_SCAN_DIRS, nodes, hyperedges)
 
+    # --- Rettspraksis (court rulings from research data) ---
+    process_rettspraksis(RETTSPRAKSIS_FILE, nodes, hyperedges)
+
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
     resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
@@ -1124,10 +1251,18 @@ def build_hypergraph():
     for n in chapters_list:
         law = n.get("law", "unknown")
         by_law_chapters[law] = by_law_chapters.get(law, 0) + 1
+    court_rulings = [n for n in node_list if n["type"] == "court_ruling"]
+    by_court = {}
+    for n in court_rulings:
+        src = n.get("law_source", "unknown")
+        by_court[src] = by_court.get(src, 0) + 1
+
     stats = {
         "total_nodes": len(node_list),
         "documents": sum(1 for n in node_list if n["type"] == "document"),
         "documents_by_source": by_source,
+        "court_rulings": len(court_rulings),
+        "court_rulings_by_court": by_court,
         "chapters": len(chapters_list),
         "chapters_by_law": by_law_chapters,
         "law_sections": len(law_sections),
@@ -1152,9 +1287,12 @@ def build_hypergraph():
 
     from datetime import date
 
-    all_source_labels = [s["label"] for s in LAW_SOURCES] + ["KDD (Kommunal- og distriktsdepartementet)"]
+    all_source_labels = [s["label"] for s in LAW_SOURCES] + [
+        "KDD (Kommunal- og distriktsdepartementet)",
+        "Rettspraksis (Høyesterett og lagmannsrett)",
+    ]
     sources_desc = " + ".join(all_source_labels)
-    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd"]
+    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "hr", "lg"]
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
@@ -1181,17 +1319,18 @@ def build_hypergraph():
 
     print(f"\nHypergraph written to {OUTPUT_FILE}")
     print(f"  Nodes:      {stats['total_nodes']}")
-    print(f"    Documents:    {stats['documents']} ({by_source})")
-    print(f"    Chapters:     {stats['chapters']}")
-    print(f"    Law sections: {stats['law_sections']}"
+    print(f"    Documents:      {stats['documents']} ({by_source})")
+    print(f"    Court rulings:  {stats['court_rulings']} ({by_court})")
+    print(f"    Chapters:       {stats['chapters']}")
+    print(f"    Law sections:   {stats['law_sections']}"
           f" ({stats['law_sections_with_documents']} with docs,"
           f" {stats['law_sections_without_documents']} without)")
-    print(f"    Themes:       {stats['themes']}")
-    print(f"    Concepts:     {stats['concepts']}")
-    print(f"    Law texts:    {stats['law_texts']}")
-    print(f"    Regulations:  {stats['regulation_texts']}")
-    print(f"    Prep. works:  {stats['preparatory_works']}")
-    print(f"    Circulars:    {stats['circulars']}")
+    print(f"    Themes:         {stats['themes']}")
+    print(f"    Concepts:       {stats['concepts']}")
+    print(f"    Law texts:      {stats['law_texts']}")
+    print(f"    Regulations:    {stats['regulation_texts']}")
+    print(f"    Prep. works:    {stats['preparatory_works']}")
+    print(f"    Circulars:      {stats['circulars']}")
     print(f"  Hyperedges: {stats['hyperedges']}")
     print(f"  Paragraph index: {stats['paragraph_index_sections']} sections")
 
