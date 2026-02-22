@@ -31,7 +31,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1397,
+    "total_nodes": 1442,
     "documents": 708,
     "documents_by_source": {
       "pbl": 300,
@@ -55,7 +55,7 @@
     "law_sections_with_documents": 282,
     "law_sections_without_documents": 222,
     "themes": 26,
-    "concepts": 71,
+    "concepts": 116,
     "law_texts": 8,
     "regulation_texts": 3,
     "preparatory_works": 2,
@@ -1439,6 +1439,11 @@
       "label": "Ansvarsrett"
     },
     {
+      "id": "begrep:arealbruk",
+      "type": "concept",
+      "label": "Arealbruk"
+    },
+    {
       "id": "begrep:atkomst",
       "type": "concept",
       "label": "Atkomst"
@@ -1449,6 +1454,11 @@
       "label": "Avlop"
     },
     {
+      "id": "begrep:avstandskrav",
+      "type": "concept",
+      "label": "Avstandskrav"
+    },
+    {
       "id": "begrep:bod",
       "type": "concept",
       "label": "Bod"
@@ -1457,6 +1467,16 @@
       "id": "begrep:boenhet",
       "type": "concept",
       "label": "Boenhet"
+    },
+    {
+      "id": "begrep:boligbebyggelse",
+      "type": "concept",
+      "label": "Boligbebyggelse"
+    },
+    {
+      "id": "begrep:boligformaal",
+      "type": "concept",
+      "label": "Boligformaal"
     },
     {
       "id": "begrep:bortfall-tillatelse",
@@ -1479,6 +1499,11 @@
       "label": "Bruksendring"
     },
     {
+      "id": "begrep:brukstillatelse",
+      "type": "concept",
+      "label": "Brukstillatelse"
+    },
+    {
       "id": "begrep:bya",
       "type": "concept",
       "label": "Bya"
@@ -1489,6 +1514,21 @@
       "label": "Byggegrense"
     },
     {
+      "id": "begrep:byggegrense-mot-vassdrag",
+      "type": "concept",
+      "label": "Byggegrense Mot Vassdrag"
+    },
+    {
+      "id": "begrep:byggegrense-mot-vei",
+      "type": "concept",
+      "label": "Byggegrense Mot Vei"
+    },
+    {
+      "id": "begrep:byggehojde",
+      "type": "concept",
+      "label": "Byggehojde"
+    },
+    {
       "id": "begrep:campingvogn",
       "type": "concept",
       "label": "Campingvogn"
@@ -1497,6 +1537,16 @@
       "id": "begrep:dispensasjon",
       "type": "concept",
       "label": "Dispensasjon"
+    },
+    {
+      "id": "begrep:dispensasjon-plan",
+      "type": "concept",
+      "label": "Dispensasjon Plan"
+    },
+    {
+      "id": "begrep:dispensasjon-teknisk-krav",
+      "type": "concept",
+      "label": "Dispensasjon Teknisk Krav"
     },
     {
       "id": "begrep:eksisterende-byggverk",
@@ -1512,6 +1562,11 @@
       "id": "begrep:estetikk",
       "type": "concept",
       "label": "Estetikk"
+    },
+    {
+      "id": "begrep:etasjetall",
+      "type": "concept",
+      "label": "Etasjetall"
     },
     {
       "id": "begrep:ferdigattest",
@@ -1534,6 +1589,11 @@
       "label": "Forhandskonferanse"
     },
     {
+      "id": "begrep:forretning",
+      "type": "concept",
+      "label": "Forretning"
+    },
+    {
       "id": "begrep:forvaltningsrett",
       "type": "concept",
       "label": "Forvaltningsrett"
@@ -1542,6 +1602,21 @@
       "id": "begrep:fradeling",
       "type": "concept",
       "label": "Fradeling"
+    },
+    {
+      "id": "begrep:friomraade",
+      "type": "concept",
+      "label": "Friomraade"
+    },
+    {
+      "id": "begrep:fritidsbebyggelse",
+      "type": "concept",
+      "label": "Fritidsbebyggelse"
+    },
+    {
+      "id": "begrep:gang-og-sykkelveg",
+      "type": "concept",
+      "label": "Gang Og Sykkelveg"
     },
     {
       "id": "begrep:garasje",
@@ -1564,6 +1639,21 @@
       "label": "Grensejustering"
     },
     {
+      "id": "begrep:grunnforurensning",
+      "type": "concept",
+      "label": "Grunnforurensning"
+    },
+    {
+      "id": "begrep:havn",
+      "type": "concept",
+      "label": "Havn"
+    },
+    {
+      "id": "begrep:heis",
+      "type": "concept",
+      "label": "Heis"
+    },
+    {
       "id": "begrep:hoveddel",
       "type": "concept",
       "label": "Hoveddel"
@@ -1579,9 +1669,29 @@
       "label": "Hybel"
     },
     {
+      "id": "begrep:idrettsanlegg",
+      "type": "concept",
+      "label": "Idrettsanlegg"
+    },
+    {
       "id": "begrep:igangsettingstillatelse",
       "type": "concept",
       "label": "Igangsettingstillatelse"
+    },
+    {
+      "id": "begrep:industri",
+      "type": "concept",
+      "label": "Industri"
+    },
+    {
+      "id": "begrep:jernbane",
+      "type": "concept",
+      "label": "Jernbane"
+    },
+    {
+      "id": "begrep:kombinert-formaal",
+      "type": "concept",
+      "label": "Kombinert Formaal"
     },
     {
       "id": "begrep:kommuneplan",
@@ -1589,9 +1699,29 @@
       "label": "Kommuneplan"
     },
     {
+      "id": "begrep:kontor",
+      "type": "concept",
+      "label": "Kontor"
+    },
+    {
+      "id": "begrep:konvertering-naering-til-bolig",
+      "type": "concept",
+      "label": "Konvertering Naering Til Bolig"
+    },
+    {
+      "id": "begrep:kulturminner",
+      "type": "concept",
+      "label": "Kulturminner"
+    },
+    {
       "id": "begrep:kvikkleire",
       "type": "concept",
       "label": "Kvikkleire"
+    },
+    {
+      "id": "begrep:lekeareal",
+      "type": "concept",
+      "label": "Lekeareal"
     },
     {
       "id": "begrep:levegg",
@@ -1599,9 +1729,29 @@
       "label": "Levegg"
     },
     {
+      "id": "begrep:lnfr",
+      "type": "concept",
+      "label": "Lnfr"
+    },
+    {
       "id": "begrep:midlertidig-brukstillatelse",
       "type": "concept",
       "label": "Midlertidig Brukstillatelse"
+    },
+    {
+      "id": "begrep:midlertidig-tillatelse",
+      "type": "concept",
+      "label": "Midlertidig Tillatelse"
+    },
+    {
+      "id": "begrep:monehojde",
+      "type": "concept",
+      "label": "Monehojde"
+    },
+    {
+      "id": "begrep:nabogrense",
+      "type": "concept",
+      "label": "Nabogrense"
     },
     {
       "id": "begrep:nabosamtykke",
@@ -1614,9 +1764,19 @@
       "label": "Nabovarsling"
     },
     {
+      "id": "begrep:naeringsbebyggelse",
+      "type": "concept",
+      "label": "Naeringsbebyggelse"
+    },
+    {
       "id": "begrep:naturfare",
       "type": "concept",
       "label": "Naturfare"
+    },
+    {
+      "id": "begrep:naturomraade",
+      "type": "concept",
+      "label": "Naturomraade"
     },
     {
       "id": "begrep:oppdeling-boenhet",
@@ -1634,6 +1794,11 @@
       "label": "Overtredelsesgebyr"
     },
     {
+      "id": "begrep:park",
+      "type": "concept",
+      "label": "Park"
+    },
+    {
       "id": "begrep:parkering",
       "type": "concept",
       "label": "Parkering"
@@ -1642,6 +1807,11 @@
       "id": "begrep:plankrav",
       "type": "concept",
       "label": "Plankrav"
+    },
+    {
+      "id": "begrep:privat-tjenesteyting",
+      "type": "concept",
+      "label": "Privat Tjenesteyting"
     },
     {
       "id": "begrep:privatrettslig",
@@ -1664,6 +1834,11 @@
       "label": "Refusjon"
     },
     {
+      "id": "begrep:reguleringsformaal",
+      "type": "concept",
+      "label": "Reguleringsformaal"
+    },
+    {
       "id": "begrep:reguleringsplan",
       "type": "concept",
       "label": "Reguleringsplan"
@@ -1684,6 +1859,11 @@
       "label": "Samordningsplikt"
     },
     {
+      "id": "begrep:sefrak",
+      "type": "concept",
+      "label": "Sefrak"
+    },
+    {
       "id": "begrep:seksjonering",
       "type": "concept",
       "label": "Seksjonering"
@@ -1692,6 +1872,11 @@
       "id": "begrep:selvbygger",
       "type": "concept",
       "label": "Selvbygger"
+    },
+    {
+      "id": "begrep:sentrumsformaal",
+      "type": "concept",
+      "label": "Sentrumsformaal"
     },
     {
       "id": "begrep:soknadsplikt",
@@ -1704,9 +1889,19 @@
       "label": "Stottemur"
     },
     {
+      "id": "begrep:stoy",
+      "type": "concept",
+      "label": "Stoy"
+    },
+    {
       "id": "begrep:strandsone",
       "type": "concept",
       "label": "Strandsone"
+    },
+    {
+      "id": "begrep:takoppbygg",
+      "type": "concept",
+      "label": "Takoppbygg"
     },
     {
       "id": "begrep:tekniske-krav",
@@ -1722,6 +1917,11 @@
       "id": "begrep:tilbakeforing",
       "type": "concept",
       "label": "Tilbakeforing"
+    },
+    {
+      "id": "begrep:tilgjengelig-boenhet",
+      "type": "concept",
+      "label": "Tilgjengelig Boenhet"
     },
     {
       "id": "begrep:tilgjengelighet",
@@ -1749,6 +1949,16 @@
       "label": "Tiltaksbegrep"
     },
     {
+      "id": "begrep:tiltaksklasse",
+      "type": "concept",
+      "label": "Tiltaksklasse"
+    },
+    {
+      "id": "begrep:tomtedeling",
+      "type": "concept",
+      "label": "Tomtedeling"
+    },
+    {
       "id": "begrep:tomtegrense",
       "type": "concept",
       "label": "Tomtegrense"
@@ -1764,9 +1974,19 @@
       "label": "Universell Utforming"
     },
     {
+      "id": "begrep:unntak-soknadsplikt",
+      "type": "concept",
+      "label": "Unntak Soknadsplikt"
+    },
+    {
       "id": "begrep:utbyggingsavtale",
       "type": "concept",
       "label": "Utbyggingsavtale"
+    },
+    {
+      "id": "begrep:uteareal",
+      "type": "concept",
+      "label": "Uteareal"
     },
     {
       "id": "begrep:uteoppholdsareal",
@@ -1787,6 +2007,11 @@
       "id": "begrep:vannforsyning",
       "type": "concept",
       "label": "Vannforsyning"
+    },
+    {
+      "id": "begrep:veg",
+      "type": "concept",
+      "label": "Veg"
     },
     {
       "id": "dok:08_2303-11",
@@ -16395,7 +16620,8 @@
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
         "begrep:tilleggsdel",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -16411,11 +16637,14 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:dispensasjon",
         "begrep:estetikk",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -16524,6 +16753,7 @@
         "tema:midlertidige-tiltak"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:campingvogn",
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -16561,6 +16791,7 @@
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:overtredelsesgebyr",
@@ -16580,7 +16811,9 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
-        "begrep:bruksendring"
+        "begrep:bruksendring",
+        "begrep:fritidsbebyggelse",
+        "begrep:industri"
       ]
     },
     {
@@ -16612,6 +16845,7 @@
         "begrep:bya",
         "begrep:flytebrygge",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke"
       ]
     },
@@ -16637,7 +16871,8 @@
         "begrep:enkeltvedtak",
         "begrep:refusjon",
         "begrep:utnyttingsgrad",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -16653,6 +16888,7 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:overgangsbestemmelser",
@@ -16736,7 +16972,8 @@
         "begrep:ansvarsrett",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
-        "begrep:terrenginngrep"
+        "begrep:terrenginngrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -16780,6 +17017,7 @@
       ],
       "concepts": [
         "begrep:bruksendring",
+        "begrep:lnfr",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -16824,6 +17062,7 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
+        "begrep:brukstillatelse",
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
@@ -16883,10 +17122,14 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
-        "begrep:terrenginngrep"
+        "begrep:terrenginngrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -16945,6 +17188,8 @@
       "concepts": [
         "begrep:bruksendring",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
@@ -17088,6 +17333,8 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:avstandskrav",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:terrenginngrep",
@@ -17149,9 +17396,11 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
-        "begrep:garasje"
+        "begrep:garasje",
+        "begrep:nabogrense"
       ],
       "cross_references": [
         "dok:missing:87-4835",
@@ -17265,11 +17514,16 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:enkeltvedtak",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
+        "begrep:gang-og-sykkelveg",
         "begrep:husbaat",
         "begrep:overtredelsesgebyr",
         "begrep:privatrettslig",
@@ -17278,6 +17532,7 @@
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
         "begrep:utnyttingsgrad"
       ],
       "cross_references": [
@@ -17307,13 +17562,18 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:enkeltvedtak",
+        "begrep:idrettsanlegg",
+        "begrep:monehojde",
         "begrep:nabovarsling",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:91-3236"
@@ -17393,17 +17653,21 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:campingvogn",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -17460,11 +17724,16 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:estetikk",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:uteareal",
+        "begrep:veg"
       ]
     },
     {
@@ -17539,13 +17808,17 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
+        "begrep:lekeareal",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tilgjengelighet"
+        "begrep:tilgjengelighet",
+        "begrep:veg"
       ]
     },
     {
@@ -17581,8 +17854,12 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:estetikk",
-        "begrep:gesimshojde"
+        "begrep:gesimshojde",
+        "begrep:nabogrense",
+        "begrep:takoppbygg",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -17603,8 +17880,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
-        "begrep:forvaltningsrett"
+        "begrep:forvaltningsrett",
+        "begrep:kontor"
       ],
       "cross_references": [
         "dok:missing:12-1465"
@@ -17643,6 +17922,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:gebyr",
         "begrep:midlertidig-brukstillatelse",
@@ -17683,9 +17963,11 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:lekeareal",
         "begrep:refusjon",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:06-769",
@@ -17733,12 +18015,17 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
+        "begrep:havn",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -17749,9 +18036,13 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:nabogrense",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -17787,9 +18078,12 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
@@ -17877,6 +18171,7 @@
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
+        "begrep:heis",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
@@ -17912,8 +18207,11 @@
         "tema:ferdigattest"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:bruksendring",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
+        "begrep:konvertering-naering-til-bolig",
         "begrep:midlertidig-brukstillatelse",
         "begrep:tillatelse"
       ]
@@ -17955,7 +18253,8 @@
         "begrep:overtredelsesgebyr",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -18061,6 +18360,7 @@
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
+        "begrep:boligformaal",
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
@@ -18068,11 +18368,14 @@
         "begrep:kommuneplan",
         "begrep:oppdeling-boenhet",
         "begrep:parkering",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:03-3724",
@@ -18117,15 +18420,20 @@
         "tema:strandsone"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:havn",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -18167,14 +18475,19 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
         "begrep:tiltaksbegrep",
-        "begrep:va-anlegg"
+        "begrep:unntak-soknadsplikt",
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:12_2853-2",
@@ -18232,10 +18545,13 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:flom",
         "begrep:forhandskonferanse",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:naturfare",
         "begrep:ras",
         "begrep:soknadsplikt",
@@ -18305,15 +18621,21 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:fradeling",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:ras",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:05-2730"
@@ -18332,8 +18654,10 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:fradeling",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -18357,7 +18681,8 @@
       ],
       "concepts": [
         "begrep:estetikk",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -18378,6 +18703,10 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:boligformaal",
+        "begrep:fritidsbebyggelse",
+        "begrep:industri",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -18465,7 +18794,9 @@
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
+        "begrep:midlertidig-tillatelse",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
       ]
@@ -18491,11 +18822,16 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -18506,8 +18842,12 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
@@ -18550,15 +18890,19 @@
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:kvikkleire",
+        "begrep:park",
         "begrep:ras",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:14_6352-3"
@@ -18577,6 +18921,7 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:nabogrense",
         "begrep:nabosamtykke"
       ]
     },
@@ -18588,9 +18933,12 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:dispensasjon",
-        "begrep:eksisterende-byggverk"
+        "begrep:eksisterende-byggverk",
+        "begrep:nabogrense",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:94-6951"
@@ -18631,9 +18979,11 @@
       "concepts": [
         "begrep:bra",
         "begrep:bya",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:parkering",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -18659,8 +19009,10 @@
       "concepts": [
         "begrep:forhandskonferanse",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:tillatelse",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -18712,8 +19064,10 @@
         "begrep:boenhet",
         "begrep:ferdigattest",
         "begrep:forhandskonferanse",
+        "begrep:fritidsbebyggelse",
         "begrep:selvbygger",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse"
       ]
     },
     {
@@ -18745,8 +19099,11 @@
         "begrep:eksisterende-byggverk",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:monehojde",
         "begrep:plankrav",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:uteareal",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -18770,6 +19127,8 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:privatrettslig",
         "begrep:tillatelse"
@@ -18804,6 +19163,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:tekniske-krav",
@@ -18837,7 +19197,8 @@
         "begrep:gebyr",
         "begrep:privatrettslig",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -18857,6 +19218,7 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:avlop",
         "begrep:va-anlegg"
       ]
@@ -19042,7 +19404,8 @@
         "begrep:ansvarsrett",
         "begrep:nabovarsling",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse"
       ]
     },
     {
@@ -19075,6 +19438,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:garasje",
         "begrep:midlertidig-brukstillatelse",
@@ -19114,16 +19478,20 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bruksendring",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:stottemur",
         "begrep:tiltaksbegrep",
-        "begrep:tomtegrense"
+        "begrep:tomtegrense",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:15_5579-2"
@@ -19193,6 +19561,7 @@
       ],
       "concepts": [
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
       ],
@@ -19232,13 +19601,15 @@
         "begrep:atkomst",
         "begrep:avlop",
         "begrep:dispensasjon",
+        "begrep:industri",
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:16_2408-2"
@@ -19281,7 +19652,8 @@
         "tema:ansvarsrett"
       ],
       "concepts": [
-        "begrep:ansvarsrett"
+        "begrep:ansvarsrett",
+        "begrep:tiltaksklasse"
       ]
     },
     {
@@ -19301,8 +19673,11 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:privat-tjenesteyting",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
       ]
@@ -19336,9 +19711,11 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:atkomst",
         "begrep:avlop",
         "begrep:boenhet",
+        "begrep:boligbebyggelse",
         "begrep:bruksendring",
         "begrep:forvaltningsrett",
         "begrep:garasje",
@@ -19347,9 +19724,11 @@
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
+        "begrep:sentrumsformaal",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -19377,12 +19756,16 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:eksisterende-byggverk",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -19425,7 +19808,8 @@
         "begrep:ansvarsrett",
         "begrep:eksisterende-byggverk",
         "begrep:nabovarsling",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -19447,8 +19831,10 @@
       ],
       "concepts": [
         "begrep:brannsikkerhet",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
+        "begrep:midlertidig-tillatelse",
         "begrep:tekniske-krav",
         "begrep:tillatelse",
         "begrep:tilsyn"
@@ -19483,15 +19869,18 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:bruksendring",
         "begrep:bya",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
-        "begrep:tekniske-krav"
+        "begrep:tekniske-krav",
+        "begrep:utnyttingsgrad"
       ],
       "cross_references": [
         "dok:missing:11-1076-3",
@@ -19528,14 +19917,20 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:stottemur",
-        "begrep:terrenginngrep"
+        "begrep:terrenginngrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -19597,12 +19992,18 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:tillatelse",
+        "begrep:uteareal",
         "begrep:vannforsyning"
       ]
     },
@@ -19657,6 +20058,7 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:heis",
         "begrep:soknadsplikt"
       ]
     },
@@ -19695,6 +20097,8 @@
       ],
       "concepts": [
         "begrep:boenhet",
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
@@ -19726,6 +20130,7 @@
         "begrep:estetikk",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:idrettsanlegg",
         "begrep:kommuneplan",
         "begrep:nabosamtykke",
         "begrep:nabovarsling",
@@ -19767,6 +20172,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:heis",
         "begrep:va-anlegg"
       ]
     },
@@ -19793,8 +20199,10 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:bortfall-tillatelse",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
+        "begrep:midlertidig-tillatelse",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
       ],
@@ -19825,6 +20233,7 @@
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
+        "begrep:fritidsbebyggelse",
         "begrep:igangsettingstillatelse",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
@@ -19863,12 +20272,15 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:stottemur",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -19906,15 +20318,20 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:bod",
         "begrep:brannsikkerhet",
         "begrep:campingvogn",
         "begrep:dispensasjon",
+        "begrep:fritidsbebyggelse",
+        "begrep:monehojde",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:unntak-soknadsplikt",
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:96-1615",
@@ -20029,12 +20446,18 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
+        "begrep:kulturminner",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:11_1161-2"
@@ -20079,7 +20502,9 @@
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:stoy",
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ]
     },
     {
@@ -20125,13 +20550,17 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -20165,7 +20594,11 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
-        "begrep:gesimshojde"
+        "begrep:avstandskrav",
+        "begrep:gesimshojde",
+        "begrep:nabogrense",
+        "begrep:takoppbygg",
+        "begrep:utnyttingsgrad"
       ],
       "cross_references": [
         "dok:14_1967"
@@ -20205,8 +20638,10 @@
         "begrep:tekniske-krav",
         "begrep:tillatelse",
         "begrep:tilsyn",
+        "begrep:utnyttingsgrad",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -20238,7 +20673,8 @@
         "begrep:igangsettingstillatelse",
         "begrep:rammetillatelse",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse"
       ],
       "cross_references": [
         "dok:missing:08-1962"
@@ -20269,6 +20705,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -20304,6 +20741,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -20364,10 +20802,16 @@
         "begrep:garasje",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:kontor",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -20422,12 +20866,16 @@
         "begrep:eksisterende-byggverk",
         "begrep:hoveddel",
         "begrep:kommuneplan",
+        "begrep:kontor",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
         "begrep:tillatelse",
         "begrep:tilleggsdel",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -20472,7 +20920,9 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:heis",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:terrenginngrep",
         "begrep:va-anlegg"
       ]
@@ -20517,10 +20967,13 @@
         "begrep:avlop",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:utnyttingsgrad",
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -20554,6 +21007,7 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
+        "begrep:brukstillatelse",
         "begrep:eksisterende-byggverk",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -20595,10 +21049,15 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:16_4200-2"
@@ -20642,7 +21101,8 @@
         "begrep:rammetillatelse",
         "begrep:samordningsplikt",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -20702,7 +21162,8 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
-        "begrep:forvaltningsrett"
+        "begrep:forvaltningsrett",
+        "begrep:nabogrense"
       ]
     },
     {
@@ -20723,7 +21184,8 @@
       ],
       "concepts": [
         "begrep:reguleringsplan",
-        "begrep:tekniske-krav"
+        "begrep:tekniske-krav",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:07-778"
@@ -20742,8 +21204,10 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:enkeltvedtak",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke"
       ]
     },
@@ -20783,7 +21247,8 @@
         "begrep:bod",
         "begrep:levegg",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -20803,7 +21268,9 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:nabogrense",
         "begrep:parkering"
       ]
     },
@@ -20828,8 +21295,11 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:eksisterende-byggverk",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:soknadsplikt"
       ],
       "cross_references": [
@@ -20869,8 +21339,10 @@
         "tema:eksisterende-byggverk"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:reguleringsplan",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:veg"
       ]
     },
     {
@@ -20894,11 +21366,14 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:15_5579-2"
@@ -20971,11 +21446,13 @@
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:rammetillatelse",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:missing:11-2454",
@@ -21026,8 +21503,12 @@
         "tema:grad-av-utnytting"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:estetikk",
-        "begrep:gesimshojde"
+        "begrep:gesimshojde",
+        "begrep:nabogrense",
+        "begrep:takoppbygg",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -21081,7 +21562,9 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ]
     },
@@ -21126,7 +21609,8 @@
         "begrep:eksisterende-byggverk",
         "begrep:gebyr",
         "begrep:nabovarsling",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:missing:18-2600"
@@ -21172,6 +21656,8 @@
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
@@ -21182,7 +21668,8 @@
         "begrep:terrenginngrep",
         "begrep:tillatelse",
         "begrep:tilsyn",
-        "begrep:tvangsmulkt"
+        "begrep:tvangsmulkt",
+        "begrep:veg"
       ]
     },
     {
@@ -21254,6 +21741,7 @@
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:overtredelsesgebyr"
       ],
       "cross_references": [
@@ -21284,6 +21772,7 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:stottemur"
       ]
     },
@@ -21387,6 +21876,7 @@
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
@@ -21435,8 +21925,10 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
-        "begrep:stottemur"
+        "begrep:stottemur",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -21480,12 +21972,16 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:kommuneplan",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:missing:19-2116"
@@ -21530,10 +22026,13 @@
       "concepts": [
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:parkering",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -21586,8 +22085,10 @@
         "begrep:campingvogn",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:havn",
         "begrep:husbaat",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tekniske-krav",
         "begrep:tillatelse",
         "begrep:tvangsmulkt"
@@ -21671,15 +22172,19 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:dispensasjon",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:stottemur",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:13_1178-2",
@@ -21746,11 +22251,15 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
-        "begrep:terrenginngrep"
+        "begrep:terrenginngrep",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:15_2054-3"
@@ -21779,7 +22288,9 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:fradeling",
-        "begrep:rammetillatelse"
+        "begrep:fritidsbebyggelse",
+        "begrep:rammetillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -21799,9 +22310,12 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:reguleringsplan"
       ]
@@ -21845,20 +22359,24 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:flom",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:rammetillatelse",
         "begrep:ras",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:tilsyn",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -21908,7 +22426,8 @@
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:13-1667",
@@ -21934,7 +22453,9 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:tillatelse",
         "begrep:tomtegrense"
@@ -21962,6 +22483,7 @@
       ],
       "concepts": [
         "begrep:boenhet",
+        "begrep:boligformaal",
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
         "begrep:hoveddel",
@@ -21971,7 +22493,8 @@
         "begrep:plankrav",
         "begrep:seksjonering",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ]
     },
     {
@@ -22003,9 +22526,11 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bya",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:tekniske-krav"
       ]
@@ -22095,10 +22620,13 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -22143,6 +22671,7 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:boligbebyggelse",
         "begrep:dispensasjon",
         "begrep:estetikk",
         "begrep:fradeling",
@@ -22177,7 +22706,10 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
-        "begrep:gesimshojde"
+        "begrep:gesimshojde",
+        "begrep:monehojde",
+        "begrep:nabogrense",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -22201,6 +22733,7 @@
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:tillatelse"
       ],
       "cross_references": [
@@ -22228,7 +22761,8 @@
         "begrep:avlop",
         "begrep:eksisterende-byggverk",
         "begrep:forvaltningsrett",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:11_312-2",
@@ -22265,8 +22799,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:kulturminner",
         "begrep:plankrav",
         "begrep:samordningsplikt",
         "begrep:tillatelse"
@@ -22326,6 +22862,7 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:fritidsbebyggelse",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
         "begrep:privatrettslig",
@@ -22376,7 +22913,9 @@
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:samordningsplikt",
         "begrep:tillatelse",
         "begrep:va-anlegg"
@@ -22434,7 +22973,8 @@
         "begrep:parkering",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:veg"
       ]
     },
     {
@@ -22479,11 +23019,14 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:dispensasjon",
         "begrep:garasje",
-        "begrep:soknadsplikt"
+        "begrep:nabogrense",
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -22527,11 +23070,14 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:garasje",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:plankrav",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:13_1705-2",
@@ -22561,6 +23107,7 @@
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
         "begrep:rekkefolgekrav",
         "begrep:tillatelse",
         "begrep:utbyggingsavtale"
@@ -22590,7 +23137,8 @@
         "begrep:ferdigattest",
         "begrep:igangsettingstillatelse",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -22618,16 +23166,22 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:campingvogn",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:flytebrygge",
         "begrep:forhandskonferanse",
+        "begrep:friomraade",
         "begrep:levegg",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:strandsone",
-        "begrep:tilgjengelighet"
+        "begrep:tilgjengelighet",
+        "begrep:veg"
       ]
     },
     {
@@ -22647,7 +23201,10 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tillatelse"
       ]
     },
@@ -22668,9 +23225,12 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
+        "begrep:nabogrense",
         "begrep:utnyttingsgrad"
       ]
     },
@@ -22704,6 +23264,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:overtredelsesgebyr",
@@ -22739,6 +23300,7 @@
         "tema:midlertidige-tiltak"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:campingvogn",
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -22769,7 +23331,8 @@
       ],
       "concepts": [
         "begrep:soknadsplikt",
-        "begrep:tekniske-krav"
+        "begrep:tekniske-krav",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -22822,6 +23385,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:privatrettslig",
@@ -22845,6 +23409,7 @@
         "tema:ferdigattest"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
@@ -22896,6 +23461,7 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:fradeling",
         "begrep:gebyr",
         "begrep:soknadsplikt",
@@ -22951,6 +23517,7 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:igangsettingstillatelse",
         "begrep:midlertidig-brukstillatelse",
@@ -22958,7 +23525,8 @@
         "begrep:tillatelse",
         "begrep:tilsyn",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:16-2873",
@@ -22996,7 +23564,9 @@
       ],
       "concepts": [
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -23024,7 +23594,8 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -23060,11 +23631,14 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:stottemur",
         "begrep:tillatelse"
       ],
@@ -23160,7 +23734,8 @@
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:16_5378-3"
@@ -23205,9 +23780,11 @@
         "tema:estetikk"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -23247,7 +23824,8 @@
       "concepts": [
         "begrep:fradeling",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -23287,11 +23865,13 @@
         "tema:eksisterende-byggverk"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
         "begrep:forhandskonferanse",
         "begrep:kommuneplan",
+        "begrep:konvertering-naering-til-bolig",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
@@ -23389,7 +23969,9 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke"
       ],
       "cross_references": [
@@ -23418,7 +24000,10 @@
         "tema:plankrav"
       ],
       "concepts": [
-        "begrep:soknadsplikt"
+        "begrep:boligformaal",
+        "begrep:lnfr",
+        "begrep:soknadsplikt",
+        "begrep:stoy"
       ]
     },
     {
@@ -23466,7 +24051,10 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:plankrav",
         "begrep:reguleringsplan"
@@ -23503,6 +24091,7 @@
       "concepts": [
         "begrep:avlop",
         "begrep:ferdigattest",
+        "begrep:heis",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tillatelse",
@@ -23526,6 +24115,7 @@
         "tema:ferdigattest"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:tillatelse"
@@ -23568,6 +24158,7 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan",
@@ -23635,9 +24226,11 @@
         "tema:eksisterende-byggverk"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:plankrav",
         "begrep:tekniske-krav"
@@ -23687,18 +24280,23 @@
         "begrep:avlop",
         "begrep:boenhet",
         "begrep:bra",
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
         "begrep:midlertidig-brukstillatelse",
+        "begrep:nabogrense",
         "begrep:overtredelsesgebyr",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:rekkefolgekrav",
+        "begrep:stoy",
         "begrep:tilsyn",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:19-4726"
@@ -23733,6 +24331,7 @@
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:fritidsbebyggelse",
         "begrep:hoveddel",
         "begrep:oppdeling-boenhet",
         "begrep:plankrav",
@@ -23781,6 +24380,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:tillatelse"
       ]
     },
@@ -23809,7 +24409,8 @@
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
         "begrep:rammetillatelse",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:19_1277-2",
@@ -23838,7 +24439,8 @@
         "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
-        "begrep:atkomst"
+        "begrep:atkomst",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:14_4467-4",
@@ -23876,13 +24478,15 @@
         "tema:fradeling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:fradeling",
         "begrep:parkering",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:18_3560-2a",
@@ -23955,10 +24559,13 @@
         "begrep:boenhet",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:heis",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
+        "begrep:tilgjengelig-boenhet",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -23993,10 +24600,13 @@
         "begrep:boenhet",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:heis",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
+        "begrep:tilgjengelig-boenhet",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -24033,11 +24643,14 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
+        "begrep:kontor",
         "begrep:soknadsplikt",
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -24113,12 +24726,16 @@
         "tema:avstand-spesialtiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:reguleringsplan",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt",
+        "begrep:utnyttingsgrad"
       ],
       "cross_references": [
         "dok:19_5689-3"
@@ -24153,12 +24770,15 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:garasje",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:18_4565-2"
@@ -24239,6 +24859,7 @@
       "concepts": [
         "begrep:avlop",
         "begrep:bruksendring",
+        "begrep:forretning",
         "begrep:plankrav",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav"
@@ -24279,6 +24900,7 @@
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:fradeling",
         "begrep:samordningsplikt",
@@ -24376,6 +24998,7 @@
         "begrep:boenhet",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:eksisterende-byggverk",
         "begrep:plankrav",
         "begrep:tekniske-krav",
@@ -24467,9 +25090,11 @@
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
+        "begrep:boligbebyggelse",
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
+        "begrep:fritidsbebyggelse",
         "begrep:refusjon",
         "begrep:tillatelse",
         "begrep:va-anlegg"
@@ -24508,10 +25133,12 @@
         "tema:fradeling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:fradeling",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:tillatelse",
         "begrep:tomtegrense"
@@ -24545,7 +25172,8 @@
       ],
       "concepts": [
         "begrep:atkomst",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:14_4467-4",
@@ -24619,7 +25247,8 @@
       ],
       "concepts": [
         "begrep:nabovarsling",
-        "begrep:privatrettslig"
+        "begrep:privatrettslig",
+        "begrep:stoy"
       ],
       "cross_references": [
         "dok:20_5393"
@@ -24672,8 +25301,11 @@
         "tema:frittliggende-smaabygg"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
-        "begrep:soknadsplikt"
+        "begrep:nabogrense",
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -24697,6 +25329,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:rammetillatelse",
         "begrep:tillatelse"
       ]
@@ -24744,7 +25377,8 @@
         "begrep:ferdigattest",
         "begrep:fradeling",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:23_1487"
@@ -24785,6 +25419,7 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bruksendring",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:garasje",
         "begrep:midlertidig-brukstillatelse",
@@ -24793,7 +25428,10 @@
         "begrep:tekniske-krav",
         "begrep:tilbakeforing",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:utnyttingsgrad"
       ],
       "cross_references": [
         "dok:missing:06-2036-2",
@@ -24857,10 +25495,13 @@
         "begrep:boenhet",
         "begrep:bra",
         "begrep:bya",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:tekniske-krav",
+        "begrep:uteareal",
+        "begrep:utnyttingsgrad",
         "begrep:vannforsyning"
       ]
     },
@@ -24889,8 +25530,10 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ],
       "cross_references": [
@@ -24954,6 +25597,7 @@
         "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:fradeling",
         "begrep:samordningsplikt",
@@ -24991,8 +25635,11 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ],
       "cross_references": [
@@ -25072,6 +25719,7 @@
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:heis",
         "begrep:oppdeling-boenhet",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
@@ -25111,7 +25759,8 @@
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:18-4189",
@@ -25145,6 +25794,7 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:eksisterende-byggverk",
+        "begrep:kontor",
         "begrep:plankrav",
         "begrep:seksjonering",
         "begrep:soknadsplikt",
@@ -25173,6 +25823,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:selvbygger",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -25249,7 +25900,9 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:18_4121-2",
@@ -25277,6 +25930,7 @@
         "tema:nabosamtykke-plassering"
       ],
       "concepts": [
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:privatrettslig",
         "begrep:reguleringsplan",
@@ -25315,8 +25969,10 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bruksendring",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
-        "begrep:selvbygger"
+        "begrep:selvbygger",
+        "begrep:tiltaksklasse"
       ]
     },
     {
@@ -25346,11 +26002,14 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:17_1253-25"
@@ -25403,6 +26062,7 @@
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:hoveddel",
+        "begrep:kulturminner",
         "begrep:romhojde",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
@@ -25431,8 +26091,11 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
+        "begrep:nabogrense",
         "begrep:tekniske-krav",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:16_2147-2"
@@ -25524,7 +26187,10 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
-        "begrep:byggegrense"
+        "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -25548,10 +26214,13 @@
         "begrep:bruksendring",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
+        "begrep:konvertering-naering-til-bolig",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet"
       ]
@@ -25647,13 +26316,16 @@
         "tema:gebyr"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:gebyr",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -25696,7 +26368,8 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:19_3943-4",
@@ -25745,6 +26418,7 @@
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:gebyr",
+        "begrep:naturomraade",
         "begrep:overtredelsesgebyr",
         "begrep:tvangsmulkt"
       ]
@@ -25786,11 +26460,13 @@
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
+        "begrep:forretning",
         "begrep:forvaltningsrett",
         "begrep:rekkefolgekrav",
         "begrep:tillatelse",
         "begrep:tvangsmulkt",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:11_752-2"
@@ -25814,7 +26490,8 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -25863,10 +26540,12 @@
         "begrep:eksisterende-byggverk",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:monehojde",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:strandsone",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:18_5118-2",
@@ -25890,12 +26569,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bya",
         "begrep:forvaltningsrett",
         "begrep:gesimshojde",
+        "begrep:nabogrense",
         "begrep:tekniske-krav",
         "begrep:tillatelse",
         "begrep:tilsyn",
+        "begrep:uteareal",
         "begrep:utnyttingsgrad"
       ],
       "cross_references": [
@@ -25958,9 +26640,11 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -26009,11 +26693,13 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -26048,8 +26734,11 @@
         "begrep:atkomst",
         "begrep:eksisterende-byggverk",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
+        "begrep:lnfr",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:18_3560-2a",
@@ -26134,8 +26823,10 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
-        "begrep:gesimshojde"
+        "begrep:gesimshojde",
+        "begrep:nabogrense"
       ],
       "cross_references": [
         "dok:missing:12-1058-3",
@@ -26177,6 +26868,7 @@
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
+        "begrep:grunnforurensning",
         "begrep:overtredelsesgebyr",
         "begrep:samordningsplikt",
         "begrep:tillatelse"
@@ -26200,7 +26892,9 @@
       ],
       "concepts": [
         "begrep:atkomst",
-        "begrep:strandsone"
+        "begrep:fritidsbebyggelse",
+        "begrep:strandsone",
+        "begrep:veg"
       ]
     },
     {
@@ -26230,7 +26924,9 @@
       "concepts": [
         "begrep:parkering",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:11_1161-2"
@@ -26276,6 +26972,7 @@
         "begrep:avlop",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:lnfr",
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:va-anlegg"
@@ -26332,7 +27029,8 @@
         "begrep:eksisterende-byggverk",
         "begrep:forvaltningsrett",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:00-4857",
@@ -26465,9 +27163,11 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:byggegrense",
         "begrep:dispensasjon",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
@@ -26542,9 +27242,12 @@
         "tema:ferdigattest"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
+        "begrep:fritidsbebyggelse",
         "begrep:midlertidig-brukstillatelse",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:tiltaksklasse"
       ],
       "cross_references": [
         "dok:17_1486-2",
@@ -26596,6 +27299,7 @@
         "tema:ferdigattest"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
         "begrep:soknadsplikt",
@@ -26638,6 +27342,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:tillatelse",
         "begrep:tilsyn"
@@ -26676,8 +27381,11 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
-        "begrep:tiltaksbegrep"
+        "begrep:tiltaksbegrep",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:13-919-2",
@@ -26698,7 +27406,9 @@
       ],
       "concepts": [
         "begrep:atkomst",
-        "begrep:tillatelse"
+        "begrep:gang-og-sykkelveg",
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -26754,6 +27464,7 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:boenhet",
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
@@ -26809,9 +27520,11 @@
         "begrep:garasje",
         "begrep:hoveddel",
         "begrep:kommuneplan",
+        "begrep:kontor",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -26856,7 +27569,8 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
-        "begrep:dispensasjon"
+        "begrep:dispensasjon",
+        "begrep:tiltaksklasse"
       ],
       "cross_references": [
         "dok:missing:04-3790-3"
@@ -26878,7 +27592,9 @@
       "themes": [
         "tema:saksbehandling"
       ],
-      "concepts": [],
+      "concepts": [
+        "begrep:utnyttingsgrad"
+      ],
       "cross_references": [
         "dok:missing:05-1460"
       ]
@@ -26921,7 +27637,8 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse"
       ],
       "cross_references": [
         "dok:missing:17-5724"
@@ -26950,7 +27667,8 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:forvaltningsrett",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:tiltaksklasse"
       ]
     },
     {
@@ -26990,11 +27708,18 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:bra",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:monehojde",
+        "begrep:nabogrense",
+        "begrep:naturomraade",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:15_3470-2",
@@ -27056,8 +27781,11 @@
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tilbakeforing",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:20-2786"
@@ -27089,7 +27817,8 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -27114,6 +27843,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:selvbygger"
       ]
@@ -27140,6 +27870,7 @@
       ],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:selvbygger"
       ]
@@ -27161,7 +27892,8 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -27214,9 +27946,11 @@
       ],
       "concepts": [
         "begrep:forhandskonferanse",
+        "begrep:reguleringsformaal",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -27254,7 +27988,8 @@
       "concepts": [
         "begrep:fradeling",
         "begrep:reguleringsplan",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:22_1813-9"
@@ -27294,6 +28029,7 @@
       ],
       "concepts": [
         "begrep:gebyr",
+        "begrep:kulturminner",
         "begrep:overtredelsesgebyr",
         "begrep:reguleringsplan"
       ]
@@ -27331,11 +28067,15 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:kommuneplan",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -27351,9 +28091,15 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:privat-tjenesteyting",
+        "begrep:reguleringsformaal",
         "begrep:soknadsplikt",
+        "begrep:stoy",
         "begrep:tillatelse",
         "begrep:tilsyn"
       ],
@@ -27418,8 +28164,11 @@
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
+        "begrep:boligformaal",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:oppdeling-boenhet",
         "begrep:parkering",
@@ -27460,6 +28209,7 @@
       ],
       "concepts": [
         "begrep:boenhet",
+        "begrep:boligformaal",
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
         "begrep:hoveddel",
@@ -27469,7 +28219,8 @@
         "begrep:plankrav",
         "begrep:seksjonering",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ]
     },
     {
@@ -27501,9 +28252,13 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:bruksendring",
+        "begrep:naeringsbebyggelse",
         "begrep:soknadsplikt",
-        "begrep:tilsyn"
+        "begrep:stoy",
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -27539,7 +28294,8 @@
         "begrep:ferdigattest",
         "begrep:seksjonering",
         "begrep:soknadsplikt",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -27567,8 +28323,10 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:levegg",
-        "begrep:soknadsplikt"
+        "begrep:soknadsplikt",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:14_1327-2",
@@ -27609,13 +28367,16 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:14_1269-3",
@@ -27691,7 +28452,8 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ],
       "cross_references": [
         "dok:17_1339-2",
@@ -27737,11 +28499,14 @@
         "tema:midlertidige-tiltak"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:campingvogn",
         "begrep:estetikk",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:62-1993"
@@ -27829,16 +28594,25 @@
         "tema:strandsone"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
+        "begrep:fritidsbebyggelse",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:tillatelse",
-        "begrep:tomtegrense"
+        "begrep:tomtegrense",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:19-184"
@@ -27912,12 +28686,16 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -27965,11 +28743,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:reguleringsplan",
-        "begrep:terrenginngrep"
+        "begrep:terrenginngrep",
+        "begrep:veg"
       ]
     },
     {
@@ -28019,12 +28801,16 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
+        "begrep:etasjetall",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:naturfare",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
@@ -28066,6 +28852,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan",
@@ -28104,6 +28891,7 @@
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
         "begrep:tilsyn"
@@ -28134,12 +28922,16 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:fradeling",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
+        "begrep:tomtedeling",
         "begrep:tomtegrense",
         "begrep:utnyttingsgrad"
       ]
@@ -28193,12 +28985,19 @@
         "tema:strandsone"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:boligbebyggelse",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vassdrag",
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:naeringsbebyggelse",
+        "begrep:park",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -28219,10 +29018,13 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:hybel",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:strandsone",
         "begrep:tillatelse"
       ],
@@ -28261,6 +29063,8 @@
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
+        "begrep:boligformaal",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:gebyr",
         "begrep:va-anlegg"
@@ -28303,6 +29107,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:nabovarsling",
         "begrep:plankrav"
@@ -28361,10 +29166,13 @@
         "begrep:ansvarsrett",
         "begrep:forvaltningsrett",
         "begrep:gebyr",
+        "begrep:kulturminner",
         "begrep:overtredelsesgebyr",
+        "begrep:sefrak",
         "begrep:soknadsplikt",
         "begrep:tilbakeforing",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -28415,13 +29223,16 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:boenhet",
+        "begrep:boligbebyggelse",
         "begrep:byggegrense",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:hybel",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
+        "begrep:stoy",
         "begrep:tilgjengelighet",
         "begrep:tomtegrense"
       ]
@@ -28462,6 +29273,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -28489,6 +29301,8 @@
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:idrettsanlegg",
+        "begrep:kontor",
         "begrep:tillatelse"
       ]
     },
@@ -28520,6 +29334,7 @@
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:overgangsbestemmelser",
+        "begrep:privat-tjenesteyting",
         "begrep:reguleringsplan"
       ]
     },
@@ -28560,10 +29375,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:lnfr",
+        "begrep:naturomraade",
         "begrep:reguleringsplan",
-        "begrep:strandsone"
+        "begrep:stoy",
+        "begrep:strandsone",
+        "begrep:veg"
       ]
     },
     {
@@ -28706,10 +29526,12 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:avlop",
         "begrep:bra",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:naeringsbebyggelse",
         "begrep:reguleringsplan",
         "begrep:strandsone"
       ]
@@ -28757,6 +29579,7 @@
         "begrep:bod",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan",
         "begrep:strandsone",
@@ -28800,8 +29623,10 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:stoy"
       ]
     },
     {
@@ -28837,6 +29662,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:tillatelse"
@@ -28887,7 +29713,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
@@ -28918,6 +29746,7 @@
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -28942,11 +29771,13 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:kommuneplan",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -28988,8 +29819,11 @@
       "concepts": [
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
+        "begrep:industri",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
@@ -29020,6 +29854,8 @@
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:kontor",
+        "begrep:lnfr",
         "begrep:tillatelse"
       ]
     },
@@ -29055,11 +29891,14 @@
       "concepts": [
         "begrep:bod",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:monehojde",
         "begrep:parkering",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -29089,11 +29928,18 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:bod",
+        "begrep:boligbebyggelse",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
+        "begrep:idrettsanlegg",
+        "begrep:jernbane",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:naturomraade",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:terrenginngrep",
@@ -29163,16 +30009,20 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:byggegrense",
         "begrep:eksisterende-byggverk",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:rammetillatelse",
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:uteoppholdsareal"
+        "begrep:uteareal",
+        "begrep:uteoppholdsareal",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -29212,13 +30062,17 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:atkomst",
+        "begrep:boligbebyggelse",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:tomtegrense"
@@ -29247,14 +30101,21 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:boenhet",
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:bya",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
+        "begrep:friomraade",
         "begrep:nabovarsling",
+        "begrep:park",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -29274,12 +30135,17 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
         "begrep:parkering",
         "begrep:reguleringsplan",
+        "begrep:stoy",
         "begrep:strandsone"
       ]
     },
@@ -29293,9 +30159,11 @@
       "concepts": [
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
@@ -29339,11 +30207,21 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
+        "begrep:forretning",
+        "begrep:fritidsbebyggelse",
+        "begrep:idrettsanlegg",
         "begrep:igangsettingstillatelse",
+        "begrep:jernbane",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:naeringsbebyggelse",
+        "begrep:naturomraade",
         "begrep:rammetillatelse",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:terrenginngrep"
       ]
@@ -29366,6 +30244,8 @@
       ],
       "concepts": [
         "begrep:boenhet",
+        "begrep:boligformaal",
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
         "begrep:midlertidig-brukstillatelse",
@@ -29420,11 +30300,14 @@
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:strandsone",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -29438,6 +30321,7 @@
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
+        "begrep:naturomraade",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
@@ -29468,7 +30352,9 @@
       "themes": [
         "tema:saksbehandling"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:veg"
+      ]
     },
     {
       "id": "he:somb_2021_1467",
@@ -29491,9 +30377,14 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
+        "begrep:stoy",
         "begrep:tillatelse"
       ]
     },
@@ -29534,12 +30425,16 @@
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:rammetillatelse",
         "begrep:soknadsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -29560,7 +30455,8 @@
         "begrep:forvaltningsrett",
         "begrep:gebyr",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -29598,14 +30494,18 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:samordningsplikt",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -29659,6 +30559,7 @@
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
@@ -29690,8 +30591,12 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:kontor",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ]
     },
@@ -29716,7 +30621,8 @@
         "begrep:tillatelse",
         "begrep:tilsyn",
         "begrep:tomtegrense",
-        "begrep:tvangsmulkt"
+        "begrep:tvangsmulkt",
+        "begrep:veg"
       ]
     },
     {
@@ -29744,13 +30650,19 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:avlop",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
+        "begrep:lnfr",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
@@ -29791,10 +30703,13 @@
         "begrep:bya",
         "begrep:byggegrense",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:plankrav",
         "begrep:rammetillatelse",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
+        "begrep:rekkefolgekrav",
         "begrep:tillatelse",
         "begrep:utnyttingsgrad"
       ]
@@ -29838,6 +30753,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
@@ -29863,6 +30779,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan"
       ]
@@ -29881,7 +30798,8 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
-        "begrep:overtredelsesgebyr"
+        "begrep:overtredelsesgebyr",
+        "begrep:veg"
       ]
     },
     {
@@ -29925,7 +30843,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
         "begrep:forhandskonferanse",
@@ -29966,13 +30886,16 @@
       "concepts": [
         "begrep:avlop",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:gebyr",
         "begrep:kommuneplan",
+        "begrep:naturomraade",
         "begrep:refusjon",
         "begrep:tilsyn",
         "begrep:utbyggingsavtale",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -29995,7 +30918,9 @@
         "begrep:bra",
         "begrep:bruksendring",
         "begrep:fradeling",
+        "begrep:industri",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan"
       ]
     },
@@ -30037,6 +30962,7 @@
         "begrep:boenhet",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
@@ -30060,9 +30986,13 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:tillatelse"
       ]
     },
@@ -30123,8 +31053,10 @@
         "tema:strandsone"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
@@ -30189,7 +31121,8 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:strandsone",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -30217,10 +31150,12 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:eksisterende-byggverk",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan",
-        "begrep:rekkefolgekrav"
+        "begrep:rekkefolgekrav",
+        "begrep:veg"
       ]
     },
     {
@@ -30236,14 +31171,18 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:uteoppholdsareal"
+        "begrep:uteoppholdsareal",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -30309,7 +31248,9 @@
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:nabovarsling",
         "begrep:reguleringsplan",
@@ -30407,9 +31348,11 @@
       ],
       "concepts": [
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -30427,8 +31370,11 @@
       "concepts": [
         "begrep:bra",
         "begrep:bruksendring",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
+        "begrep:industri",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -30455,9 +31401,12 @@
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:forvaltningsrett",
+        "begrep:gang-og-sykkelveg",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -30468,6 +31417,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:naturomraade",
         "begrep:tillatelse",
         "begrep:tilsyn"
       ]
@@ -30486,9 +31436,11 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:kontor",
         "begrep:reguleringsplan"
       ]
     },
@@ -30543,9 +31495,12 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:stottemur",
@@ -30574,7 +31529,8 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -30592,6 +31548,7 @@
       "concepts": [
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:rammetillatelse"
       ]
@@ -30618,15 +31575,19 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
+        "begrep:uteareal",
         "begrep:utnyttingsgrad"
       ]
     },
@@ -30655,12 +31616,20 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:fritidsbebyggelse",
+        "begrep:idrettsanlegg",
+        "begrep:jernbane",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tilgjengelighet",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -30679,7 +31648,9 @@
         "begrep:campingvogn",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:industri",
         "begrep:kommuneplan",
+        "begrep:stoy",
         "begrep:tillatelse"
       ]
     },
@@ -30700,13 +31671,18 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:bya",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:etasjetall",
         "begrep:garasje",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:monehojde",
         "begrep:rammetillatelse",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -30721,7 +31697,8 @@
         "begrep:boenhet",
         "begrep:forvaltningsrett",
         "begrep:rammetillatelse",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -30737,14 +31714,18 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:tomtegrense",
-        "begrep:utnyttingsgrad"
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:17-7250"
@@ -30766,7 +31747,10 @@
         "begrep:bod",
         "begrep:boenhet",
         "begrep:fradeling",
+        "begrep:friomraade",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
+        "begrep:lnfr",
         "begrep:strandsone"
       ]
     },
@@ -30783,6 +31767,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
         "begrep:garasje",
@@ -30792,7 +31777,8 @@
         "begrep:rammetillatelse",
         "begrep:seksjonering",
         "begrep:stottemur",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ]
     },
     {
@@ -30809,10 +31795,14 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
-        "begrep:strandsone"
+        "begrep:lnfr",
+        "begrep:strandsone",
+        "begrep:veg"
       ]
     },
     {
@@ -30844,12 +31834,18 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:boligbebyggelse",
         "begrep:bya",
+        "begrep:byggehojde",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
         "begrep:parkering",
         "begrep:reguleringsplan",
-        "begrep:uteoppholdsareal"
+        "begrep:sentrumsformaal",
+        "begrep:uteoppholdsareal",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -30897,15 +31893,18 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:brannsikkerhet",
         "begrep:bya",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:soknadsplikt",
         "begrep:stottemur",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt"
       ]
     },
     {
@@ -30926,10 +31925,16 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:avstandskrav",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
+        "begrep:etasjetall",
         "begrep:forvaltningsrett",
         "begrep:gesimshojde",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -30943,7 +31948,9 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
-        "begrep:tvangsmulkt"
+        "begrep:stoy",
+        "begrep:tvangsmulkt",
+        "begrep:veg"
       ]
     },
     {
@@ -30965,6 +31972,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan"
       ]
@@ -30988,9 +31996,12 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:lnfr",
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -31014,9 +32025,12 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:bod",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:plankrav",
         "begrep:strandsone",
@@ -31047,7 +32061,9 @@
         "begrep:avlop",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:gesimshojde",
+        "begrep:kombinert-formaal",
         "begrep:nabovarsling",
         "begrep:parkering",
         "begrep:reguleringsplan"
@@ -31090,7 +32106,9 @@
         "tema:fradeling"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:garasje",
@@ -31100,7 +32118,9 @@
         "begrep:tillatelse",
         "begrep:tiltaksbegrep",
         "begrep:tomtegrense",
-        "begrep:uteoppholdsareal"
+        "begrep:uteareal",
+        "begrep:uteoppholdsareal",
+        "begrep:veg"
       ]
     },
     {
@@ -31116,10 +32136,14 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:boligbebyggelse",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:nabogrense",
+        "begrep:reguleringsplan",
+        "begrep:uteareal"
       ]
     },
     {
@@ -31166,6 +32190,7 @@
         "begrep:forvaltningsrett",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
+        "begrep:nabogrense",
         "begrep:overtredelsesgebyr",
         "begrep:rammetillatelse",
         "begrep:terrenginngrep",
@@ -31192,7 +32217,8 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -31225,11 +32251,15 @@
         "begrep:bya",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:gesimshojde",
+        "begrep:monehojde",
         "begrep:reguleringsplan",
         "begrep:stottemur",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -31253,8 +32283,12 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:enkeltvedtak",
+        "begrep:friomraade",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
+        "begrep:park",
         "begrep:reguleringsplan"
       ]
     },
@@ -31277,7 +32311,10 @@
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
-        "begrep:reguleringsplan"
+        "begrep:kulturminner",
+        "begrep:reguleringsplan",
+        "begrep:stoy",
+        "begrep:veg"
       ]
     },
     {
@@ -31320,7 +32357,8 @@
       ],
       "concepts": [
         "begrep:reguleringsplan",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ]
     },
     {
@@ -31341,12 +32379,18 @@
       ],
       "concepts": [
         "begrep:bya",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:garasje",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -31375,11 +32419,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:hybel",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:strandsone"
@@ -31398,7 +32446,9 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
@@ -31430,6 +32480,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
@@ -31468,15 +32519,20 @@
       ],
       "concepts": [
         "begrep:boenhet",
+        "begrep:boligformaal",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
+        "begrep:etasjetall",
         "begrep:forvaltningsrett",
         "begrep:hybel",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:rammetillatelse",
-        "begrep:strandsone"
+        "begrep:strandsone",
+        "begrep:veg"
       ]
     },
     {
@@ -31504,7 +32560,10 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:forvaltningsrett",
         "begrep:midlertidig-brukstillatelse",
         "begrep:rammetillatelse",
@@ -31531,7 +32590,9 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:boligformaal",
         "begrep:ferdigattest",
+        "begrep:park",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
         "begrep:tilsyn",
@@ -31572,10 +32633,13 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:kommuneplan",
+        "begrep:lekeareal",
+        "begrep:park",
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:rekkefolgekrav",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ]
     },
     {
@@ -31586,8 +32650,14 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:fritidsbebyggelse",
+        "begrep:heis",
         "begrep:kommuneplan",
+        "begrep:kontor",
+        "begrep:lnfr",
         "begrep:refusjon",
+        "begrep:reguleringsformaal",
         "begrep:rekkefolgekrav",
         "begrep:utbyggingsavtale"
       ]
@@ -31615,16 +32685,21 @@
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:byggegrense",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:garasje",
         "begrep:gesimshojde",
+        "begrep:monehojde",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:utnyttingsgrad"
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -31659,9 +32734,11 @@
         "begrep:boenhet",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:gebyr",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -31681,8 +32758,11 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:nabovarsling",
         "begrep:tillatelse"
@@ -31715,11 +32795,13 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:boligformaal",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:rammetillatelse",
         "begrep:tillatelse",
-        "begrep:va-anlegg"
+        "begrep:va-anlegg",
+        "begrep:veg"
       ]
     },
     {
@@ -31751,8 +32833,11 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:boligformaal",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:overgangsbestemmelser",
@@ -31776,11 +32861,15 @@
       "concepts": [
         "begrep:bya",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
-        "begrep:garasje"
+        "begrep:garasje",
+        "begrep:uteareal",
+        "begrep:veg"
       ]
     },
     {
@@ -31814,6 +32903,7 @@
         "begrep:kommuneplan",
         "begrep:parkering",
         "begrep:ras",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan"
       ]
     },
@@ -31831,7 +32921,13 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
-        "begrep:reguleringsplan"
+        "begrep:friomraade",
+        "begrep:kontor",
+        "begrep:lekeareal",
+        "begrep:reguleringsformaal",
+        "begrep:reguleringsplan",
+        "begrep:tomtedeling",
+        "begrep:veg"
       ]
     },
     {
@@ -31860,12 +32956,15 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:kommuneplan",
         "begrep:parkering",
         "begrep:plankrav",
         "begrep:reguleringsplan",
+        "begrep:stoy",
         "begrep:strandsone",
         "begrep:tillatelse"
       ]
@@ -31888,8 +32987,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:tillatelse"
       ]
     },
@@ -31919,8 +33020,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:kontor",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -31951,11 +33054,15 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:boligbebyggelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:konvertering-naering-til-bolig",
         "begrep:parkering",
         "begrep:reguleringsplan",
-        "begrep:rekkefolgekrav"
+        "begrep:rekkefolgekrav",
+        "begrep:veg"
       ]
     },
     {
@@ -31975,11 +33082,17 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:kontor",
+        "begrep:nabogrense",
         "begrep:stottemur",
         "begrep:tillatelse",
+        "begrep:uteareal",
         "begrep:uteoppholdsareal"
       ],
       "cross_references": [
@@ -32026,10 +33139,15 @@
         "tema:avstand-hovedregel"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -32054,8 +33172,11 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
-        "begrep:reguleringsplan"
+        "begrep:lnfr",
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -32072,6 +33193,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:plankrav",
         "begrep:reguleringsplan",
@@ -32096,8 +33218,11 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
+        "begrep:fritidsbebyggelse",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
         "begrep:midlertidig-brukstillatelse",
@@ -32124,8 +33249,11 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
+        "begrep:fritidsbebyggelse",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
         "begrep:midlertidig-brukstillatelse",
@@ -32156,7 +33284,8 @@
         "begrep:fradeling",
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -32186,7 +33315,9 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bra",
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
         "begrep:reguleringsplan"
@@ -32219,7 +33350,8 @@
         "begrep:kommuneplan",
         "begrep:plankrav",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:uteareal"
       ],
       "cross_references": [
         "dok:missing:92-4143"
@@ -32239,8 +33371,10 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
         "begrep:kommuneplan",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:stoy"
       ]
     },
     {
@@ -32262,12 +33396,15 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:fradeling",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
         "begrep:tillatelse",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -32289,7 +33426,9 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:tillatelse",
         "begrep:tvangsmulkt",
@@ -32331,13 +33470,15 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:boligbebyggelse",
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:va-anlegg",
-        "begrep:vannforsyning"
+        "begrep:vannforsyning",
+        "begrep:veg"
       ]
     },
     {
@@ -32355,8 +33496,10 @@
       "concepts": [
         "begrep:avlop",
         "begrep:enkeltvedtak",
+        "begrep:forretning",
         "begrep:fradeling",
         "begrep:gebyr",
+        "begrep:kontor",
         "begrep:va-anlegg"
       ]
     },
@@ -32394,8 +33537,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
@@ -32422,10 +33567,17 @@
         "tema:naturfare"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:boligbebyggelse",
+        "begrep:boligformaal",
         "begrep:bya",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
-        "begrep:reguleringsplan"
+        "begrep:kontor",
+        "begrep:lekeareal",
+        "begrep:reguleringsformaal",
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -32450,7 +33602,9 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -32465,11 +33619,14 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
         "begrep:strandsone",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -32486,6 +33643,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:plankrav"
       ]
     },
@@ -32522,8 +33680,11 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -32550,10 +33711,16 @@
       ],
       "concepts": [
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:byggegrense",
+        "begrep:byggehojde",
+        "begrep:etasjetall",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
-        "begrep:tillatelse"
+        "begrep:kontor",
+        "begrep:monehojde",
+        "begrep:tillatelse",
+        "begrep:utnyttingsgrad"
       ],
       "cross_references": [
         "dok:missing:11-1686"
@@ -32572,9 +33739,13 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:byggegrense",
         "begrep:dispensasjon",
-        "begrep:reguleringsplan"
+        "begrep:dispensasjon-plan",
+        "begrep:nabogrense",
+        "begrep:reguleringsplan",
+        "begrep:uteareal"
       ]
     },
     {
@@ -32592,6 +33763,7 @@
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:gebyr",
+        "begrep:kontor",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
@@ -32637,6 +33809,7 @@
         "begrep:bra",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:kontor",
         "begrep:reguleringsplan"
       ]
     },
@@ -32659,8 +33832,10 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
@@ -32697,9 +33872,15 @@
         "tema:dispensasjon"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
+        "begrep:boligbebyggelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:etasjetall",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -32720,12 +33901,15 @@
         "begrep:boenhet",
         "begrep:bya",
         "begrep:byggegrense",
+        "begrep:byggegrense-mot-vei",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:kommuneplan",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
-        "begrep:utnyttingsgrad"
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -32753,14 +33937,22 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:avlop",
+        "begrep:boligformaal",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:friomraade",
+        "begrep:fritidsbebyggelse",
+        "begrep:kontor",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:utnyttingsgrad"
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -32787,6 +33979,7 @@
         "begrep:campingvogn",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
         "begrep:tvangsmulkt"
       ]
     },
@@ -32811,7 +34004,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ]
     },
@@ -32862,8 +34057,10 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:plankrav",
         "begrep:reguleringsplan",
@@ -32880,8 +34077,10 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:bra",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan"
       ]
     },
@@ -32903,9 +34102,11 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan"
       ]
     },
@@ -32923,9 +34124,12 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
-        "begrep:kommuneplan"
+        "begrep:fritidsbebyggelse",
+        "begrep:kommuneplan",
+        "begrep:lnfr"
       ]
     },
     {
@@ -32949,7 +34153,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:plankrav",
         "begrep:reguleringsplan"
       ]
@@ -33001,6 +34207,7 @@
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:rammetillatelse",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -33019,9 +34226,12 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
@@ -33042,10 +34252,15 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33075,8 +34290,10 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:tillatelse",
         "begrep:vannforsyning"
@@ -33107,7 +34324,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
         "begrep:midlertidig-brukstillatelse",
@@ -33157,8 +34376,11 @@
       ],
       "concepts": [
         "begrep:kommuneplan",
+        "begrep:kontor",
         "begrep:overgangsbestemmelser",
-        "begrep:reguleringsplan"
+        "begrep:park",
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -33171,8 +34393,10 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:strandsone"
       ]
@@ -33198,9 +34422,12 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
         "begrep:parkering",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
+        "begrep:rekkefolgekrav",
         "begrep:tillatelse"
       ]
     },
@@ -33214,7 +34441,8 @@
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
-        "begrep:tvangsmulkt"
+        "begrep:tvangsmulkt",
+        "begrep:veg"
       ]
     },
     {
@@ -33242,9 +34470,14 @@
         "tema:naturfare"
       ],
       "concepts": [
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:etasjetall",
         "begrep:forvaltningsrett",
         "begrep:gesimshojde",
+        "begrep:monehojde",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -33258,7 +34491,9 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:fradeling",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan"
       ]
     },
@@ -33271,7 +34506,9 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:tilbakeforing",
         "begrep:tillatelse",
         "begrep:tomtegrense"
@@ -33286,8 +34523,11 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:strandsone"
       ]
     },
@@ -33306,6 +34546,7 @@
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:lnfr",
         "begrep:strandsone",
         "begrep:tillatelse"
       ]
@@ -33320,7 +34561,10 @@
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:friomraade",
         "begrep:igangsettingstillatelse",
+        "begrep:kontor",
         "begrep:levegg",
         "begrep:nabovarsling",
         "begrep:rammetillatelse",
@@ -33368,9 +34612,16 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:forvaltningsrett",
+        "begrep:havn",
+        "begrep:industri",
         "begrep:kommuneplan",
-        "begrep:reguleringsplan"
+        "begrep:kontor",
+        "begrep:lnfr",
+        "begrep:reguleringsformaal",
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -33399,8 +34650,11 @@
       ],
       "concepts": [
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:overgangsbestemmelser",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:stoy",
+        "begrep:veg"
       ]
     },
     {
@@ -33411,18 +34665,23 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forhandskonferanse",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:gebyr",
         "begrep:igangsettingstillatelse",
+        "begrep:kontor",
+        "begrep:kulturminner",
         "begrep:parkering",
         "begrep:plankrav",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33453,8 +34712,10 @@
         "begrep:bortfall-tillatelse",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
         "begrep:forvaltningsrett",
+        "begrep:gang-og-sykkelveg",
         "begrep:igangsettingstillatelse",
         "begrep:kommuneplan",
         "begrep:nabovarsling",
@@ -33473,10 +34734,12 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:tillatelse"
       ]
     },
@@ -33497,9 +34760,14 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -33531,6 +34799,7 @@
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:fradeling",
+        "begrep:kontor",
         "begrep:strandsone",
         "begrep:tilsyn"
       ],
@@ -33557,10 +34826,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:atkomst",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:flytebrygge",
+        "begrep:friomraade",
+        "begrep:park",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -33596,10 +34870,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
@@ -33634,9 +34913,13 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:kontor",
+        "begrep:nabogrense",
         "begrep:tilbakeforing",
         "begrep:tillatelse"
       ]
@@ -33654,6 +34937,7 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:brannsikkerhet",
         "begrep:nabovarsling",
         "begrep:soknadsplikt",
@@ -33678,11 +34962,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:atkomst",
         "begrep:avlop",
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:tillatelse",
         "begrep:va-anlegg"
@@ -33696,14 +34984,21 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:idrettsanlegg",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:parkering",
+        "begrep:reguleringsformaal",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:tomtegrense"
+        "begrep:tomtegrense",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -33723,8 +35018,13 @@
         "tema:naturfare"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
+        "begrep:havn",
+        "begrep:park",
         "begrep:rammetillatelse",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tilbakeforing",
         "begrep:tillatelse"
@@ -33762,7 +35062,9 @@
         "begrep:atkomst",
         "begrep:forvaltningsrett",
         "begrep:igangsettingstillatelse",
-        "begrep:reguleringsplan"
+        "begrep:lekeareal",
+        "begrep:reguleringsplan",
+        "begrep:stoy"
       ]
     },
     {
@@ -33778,14 +35080,17 @@
         "begrep:bya",
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forhandskonferanse",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
+        "begrep:friomraade",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33807,6 +35112,10 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
+        "begrep:fritidsbebyggelse",
+        "begrep:lekeareal",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan",
         "begrep:tilgjengelighet"
       ]
@@ -33829,7 +35138,9 @@
       ],
       "concepts": [
         "begrep:atkomst",
+        "begrep:forretning",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:grensejustering",
         "begrep:tillatelse"
       ]
@@ -33849,12 +35160,15 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:privatrettslig",
         "begrep:rammetillatelse",
         "begrep:refusjon",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:stoy",
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33868,10 +35182,13 @@
         "begrep:atkomst",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:gang-og-sykkelveg",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33883,6 +35200,7 @@
       ],
       "concepts": [
         "begrep:forvaltningsrett",
+        "begrep:reguleringsformaal",
         "begrep:reguleringsplan"
       ]
     },
@@ -33906,9 +35224,12 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:tillatelse"
       ]
     },
@@ -33922,10 +35243,15 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:stoy",
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -33937,10 +35263,12 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forhandskonferanse",
         "begrep:rammetillatelse",
-        "begrep:reguleringsplan"
+        "begrep:reguleringsplan",
+        "begrep:veg"
       ]
     },
     {
@@ -33967,9 +35295,13 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:levegg",
+        "begrep:nabogrense",
         "begrep:stottemur",
         "begrep:tillatelse"
       ]
@@ -33985,7 +35317,8 @@
         "begrep:forvaltningsrett",
         "begrep:soknadsplikt",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -34003,7 +35336,8 @@
         "begrep:parkering",
         "begrep:privatrettslig",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -34016,10 +35350,13 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
         "begrep:gebyr",
+        "begrep:industri",
         "begrep:refusjon",
         "begrep:reguleringsplan",
-        "begrep:utbyggingsavtale"
+        "begrep:utbyggingsavtale",
+        "begrep:veg"
       ]
     },
     {
@@ -34039,8 +35376,11 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:boligformaal",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
+        "begrep:monehojde",
         "begrep:tilbakeforing",
         "begrep:tillatelse",
         "begrep:tilsyn"
@@ -34075,8 +35415,12 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:reguleringsplan",
         "begrep:tomtegrense"
@@ -34095,17 +35439,23 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:atkomst",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:havn",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:strandsone",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -34127,7 +35477,10 @@
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:forvaltningsrett",
+        "begrep:friomraade",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:park",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:tillatelse",
@@ -34147,7 +35500,9 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:tillatelse"
       ]
@@ -34177,14 +35532,18 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forhandskonferanse",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:privatrettslig",
         "begrep:reguleringsplan",
         "begrep:strandsone",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -34204,11 +35563,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:boligformaal",
         "begrep:bra",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:soknadsplikt"
       ]
     },
@@ -34263,13 +35626,17 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tillatelse",
-        "begrep:tilsyn"
+        "begrep:tilsyn",
+        "begrep:veg"
       ]
     },
     {
@@ -34281,8 +35648,11 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:plankrav",
+        "begrep:stoy",
         "begrep:tillatelse"
       ]
     },
@@ -34299,12 +35669,17 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
+        "begrep:boligformaal",
         "begrep:bruksendring",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
+        "begrep:fritidsbebyggelse",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:tillatelse"
       ]
@@ -34324,11 +35699,13 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:strandsone",
         "begrep:tillatelse"
       ]
@@ -34344,6 +35721,7 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:nabovarsling",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
@@ -34369,14 +35747,18 @@
         "tema:gebyr"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
         "begrep:nabovarsling",
         "begrep:plankrav",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -34389,7 +35771,10 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:strandsone",
         "begrep:tilgjengelighet",
         "begrep:tillatelse"
@@ -34413,10 +35798,13 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
         "begrep:flytebrygge",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:nabogrense",
         "begrep:privatrettslig",
         "begrep:soknadsplikt",
         "begrep:strandsone",
@@ -34432,6 +35820,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett"
       ]
@@ -34469,17 +35858,23 @@
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:kontor",
+        "begrep:nabogrense",
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse",
-        "begrep:utnyttingsgrad"
+        "begrep:utnyttingsgrad",
+        "begrep:veg"
       ]
     },
     {
@@ -34507,10 +35902,15 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:byggegrense",
+        "begrep:byggehojde",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
         "begrep:kommuneplan",
+        "begrep:lnfr",
+        "begrep:monehojde",
         "begrep:parkering",
         "begrep:plankrav",
         "begrep:rammetillatelse",
@@ -34535,6 +35935,8 @@
         "begrep:eksisterende-byggverk",
         "begrep:enkeltvedtak",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -34552,10 +35954,14 @@
         "tema:soknadsplikt"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:estetikk",
         "begrep:forvaltningsrett",
-        "begrep:kommuneplan"
+        "begrep:kommuneplan",
+        "begrep:kulturminner",
+        "begrep:lnfr"
       ]
     },
     {
@@ -34569,11 +35975,13 @@
         "begrep:atkomst",
         "begrep:bya",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:refusjon",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:veg"
       ],
       "cross_references": [
         "dok:missing:04-1419-2"
@@ -34615,6 +36023,7 @@
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:gebyr",
+        "begrep:kontor",
         "begrep:tilsyn",
         "begrep:utbyggingsavtale",
         "begrep:va-anlegg"
@@ -34628,7 +36037,10 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:kommuneplan",
@@ -34646,10 +36058,13 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:bod",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:nabogrense",
         "begrep:nabovarsling",
         "begrep:tillatelse",
         "begrep:tomtegrense"
@@ -34665,6 +36080,7 @@
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:garasje",
         "begrep:gebyr",
         "begrep:tillatelse",
@@ -34687,12 +36103,15 @@
         "tema:saksbehandling"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:bra",
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:parkering",
-        "begrep:tilbakeforing"
+        "begrep:tilbakeforing",
+        "begrep:veg"
       ]
     },
     {
@@ -34704,10 +36123,14 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
+        "begrep:lekeareal",
         "begrep:reguleringsplan",
-        "begrep:tillatelse"
+        "begrep:takoppbygg",
+        "begrep:tillatelse",
+        "begrep:veg"
       ]
     },
     {
@@ -34719,9 +36142,13 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
+        "begrep:fritidsbebyggelse",
+        "begrep:monehojde",
         "begrep:nabovarsling",
+        "begrep:naturomraade",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -34741,6 +36168,8 @@
       ],
       "concepts": [
         "begrep:garasje",
+        "begrep:kontor",
+        "begrep:monehojde",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
@@ -34805,6 +36234,7 @@
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
         "begrep:tillatelse"
       ]
@@ -34828,6 +36258,7 @@
       ],
       "concepts": [
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:reguleringsplan"
       ]
     },
@@ -34865,7 +36296,9 @@
         "tema:plankrav"
       ],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
+        "begrep:kulturminner",
         "begrep:tillatelse"
       ]
     },
@@ -34892,6 +36325,7 @@
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:va-anlegg"
@@ -34917,6 +36351,7 @@
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:strandsone"
@@ -34943,6 +36378,7 @@
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:strandsone"
@@ -34968,6 +36404,7 @@
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:kommuneplan",
+        "begrep:lnfr",
         "begrep:reguleringsplan",
         "begrep:strandsone",
         "begrep:tillatelse"
@@ -34988,12 +36425,14 @@
       ],
       "themes": [],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:fradeling",
         "begrep:kommuneplan",
+        "begrep:kulturminner",
         "begrep:plankrav",
         "begrep:reguleringsplan",
         "begrep:strandsone",
@@ -35049,14 +36488,18 @@
       "themes": [],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:avstandskrav",
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:garasje",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:privatrettslig",
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -35075,10 +36518,13 @@
       "themes": [],
       "concepts": [
         "begrep:bortfall-tillatelse",
+        "begrep:brukstillatelse",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-plan",
         "begrep:ferdigattest",
         "begrep:forhandskonferanse",
         "begrep:igangsettingstillatelse",
+        "begrep:lnfr",
         "begrep:midlertidig-brukstillatelse",
         "begrep:nabovarsling",
         "begrep:privatrettslig",
@@ -35117,17 +36563,22 @@
       ],
       "themes": [],
       "concepts": [
+        "begrep:avstandskrav",
         "begrep:boenhet",
         "begrep:dispensasjon",
+        "begrep:dispensasjon-teknisk-krav",
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
         "begrep:garasje",
+        "begrep:heis",
+        "begrep:nabogrense",
         "begrep:nabosamtykke",
         "begrep:reguleringsplan",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
         "begrep:tilsyn",
-        "begrep:universell-utforming"
+        "begrep:universell-utforming",
+        "begrep:veg"
       ]
     },
     {
@@ -35147,6 +36598,8 @@
       "concepts": [
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
+        "begrep:kontor",
+        "begrep:kulturminner",
         "begrep:tekniske-krav",
         "begrep:tillatelse"
       ]
@@ -35195,6 +36648,7 @@
       "themes": [],
       "concepts": [
         "begrep:ansvarsrett",
+        "begrep:avstandskrav",
         "begrep:bra",
         "begrep:bruksendring",
         "begrep:bya",
@@ -35202,11 +36656,15 @@
         "begrep:eksisterende-byggverk",
         "begrep:gesimshojde",
         "begrep:levegg",
+        "begrep:monehojde",
+        "begrep:nabogrense",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
-        "begrep:tillatelse"
+        "begrep:tillatelse",
+        "begrep:unntak-soknadsplikt",
+        "begrep:veg"
       ]
     },
     {
@@ -35229,6 +36687,7 @@
         "begrep:bya",
         "begrep:gesimshojde",
         "begrep:kommuneplan",
+        "begrep:monehojde",
         "begrep:parkering",
         "begrep:reguleringsplan",
         "begrep:tilgjengelighet",
@@ -35252,7 +36711,10 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
-        "begrep:garasje"
+        "begrep:fritidsbebyggelse",
+        "begrep:garasje",
+        "begrep:industri",
+        "begrep:nabogrense"
       ]
     },
     {
@@ -35266,6 +36728,7 @@
       ],
       "themes": [],
       "concepts": [
+        "begrep:arealbruk",
         "begrep:dispensasjon",
         "begrep:plankrav",
         "begrep:reguleringsplan",
@@ -35300,8 +36763,11 @@
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
+        "begrep:kulturminner",
         "begrep:ras",
-        "begrep:strandsone"
+        "begrep:stoy",
+        "begrep:strandsone",
+        "begrep:veg"
       ]
     },
     {
