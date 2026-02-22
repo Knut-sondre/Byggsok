@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-22
+> Sist oppdatert: 2026-02-22 (rettspraksis integrert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -15,12 +15,13 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 393 |
+| Noder i hypergraf | ~1 397 |
 | Hyperkanter | ~611 |
 | Tolkningsuttalelser (pbl/KDD) | ~300 (rå-scrape fra regjeringen.no) |
 | Tolkningsuttalelser (KDD kuratert) | 9 (strukturert frontmatter-format) |
 | Tolkningsuttalelser (SAK10) | 27 |
 | Sivilombudet-uttalelser | 260 (integrert) |
+| Rettspraksis i hypergraf | 36 (20 HR + 16 LR) |
 | Lovtekster i hypergraf | 8 |
 | Forskriftstekster i hypergraf | 3 |
 | Forarbeider i hypergraf | 2 |
@@ -118,7 +119,7 @@ Hva ble gjort:
 |---|--------|--------|----------|
 | 1 | Sivilombudet | **FERDIG** | `tolkningsuttalelser/sivilombudet/` — 261 uttalelser integrert |
 | 2 | Statsforvalteren | **RESEARCH FERDIG** | `research/02_statsforvalteren.md` — konklusjon: ingen sentral gratis database |
-| 3 | Rettspraksis | **RESEARCH FERDIG** | `research/03_rettspraksis.md` + `research/data/rettspraksis.yaml` — 25+ HR-avgjørelser kartlagt |
+| 3 | Rettspraksis | **FERDIG** | `research/03_rettspraksis.md` + `research/data/rettspraksis.yaml` — 36 avgjørelser integrert i hypergrafen |
 | 4 | Rundskriv | **RESEARCH FERDIG** | `research/04_rundskriv.md` + `research/data/rundskriv.yaml` — 20 rundskriv paragrafmappet |
 | 5 | DiBK-veiledninger | **RESEARCH FERDIG** | `research/05_dibk_veiledninger.md` — struktur kartlagt |
 | 6 | Forarbeider | **RESEARCH FERDIG** | `research/06_forarbeider.md` — nøkkelbestemmelser kartlagt |
@@ -128,9 +129,11 @@ Hva ble gjort:
 Research-rapportene kartlegger *hva som finnes* og *hvordan det bør struktureres*.
 Men dataen er **ikke integrert i hypergrafen ennå**. Det som gjenstår:
 
-#### Prompt 3 — Rettspraksis → Integrasjon
-- `research/data/rettspraksis.yaml` inneholder ~25 HR-avgjørelser med YAML-struktur
-- **Gjenstår:** Skrive markdown-filer med sammendrag, opprette noder i hypergrafen
+#### Prompt 3 — Rettspraksis → Integrasjon — FERDIG
+- `research/data/rettspraksis.yaml` inneholder 36 avgjørelser (20 HR + 16 LR)
+- **Gjennomført:** `process_rettspraksis()` i `build_hypergraph.py` oppretter `court_ruling`-noder med typede `anvender`-relasjoner
+- Konsepter ekstraheres automatisk fra `ratio`-tekst via regex
+- Temaer og lovparagrafer kobles via hyperkanter
 
 #### Prompt 4 — Rundskriv → Integrasjon
 - `research/data/rundskriv.yaml` inneholder 20 rundskriv med paragrafmapping
@@ -239,7 +242,7 @@ hg.lookup_section("19-2")
 Bruk research-data til å utvide `data/`-treet:
 - **Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)
 - **Forarbeider**: Fra 2 → 8+ filer (basert på `research/06_forarbeider.md`)
-- **Rettspraksis**: Ny mappe `data/rettspraksis/` med ~25 HR-avgjørelser (basert på `research/data/rettspraksis.yaml`)
+- **Rettspraksis**: ~~Ny mappe~~ → **FERDIG** — 36 avgjørelser integrert som `court_ruling`-noder direkte fra `research/data/rettspraksis.yaml`
 
 ### Prioritet 3: DiBK-veiledninger
 
@@ -293,7 +296,7 @@ med alle tilgjengelige kildetyper integrert.
 
 | Fil | Størrelse | Beskrivelse |
 |-----|-----------|-------------|
-| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1393 noder, ~611 kanter) |
+| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1397 noder, ~611 kanter) |
 | `unresolved_references.json` | 15 KB | 123 uløste kryssreferanser |
 
 ### Research
@@ -304,13 +307,13 @@ med alle tilgjengelige kildetyper integrert.
 | `research/prompts.md` | Referanse | 6 research-prompts |
 | `research/01_sivilombudet.md` | Ferdig | Kartlegging + integrasjon fullført |
 | `research/02_statsforvalteren.md` | Ferdig | Kartlegging — ingen sentral database |
-| `research/03_rettspraksis.md` | Ferdig | ~25 HR-avgjørelser kartlagt |
+| `research/03_rettspraksis.md` | Ferdig + integrert | 36 avgjørelser kartlagt og integrert i hypergrafen |
 | `research/04_rundskriv.md` | Ferdig | 20+ rundskriv kartlagt |
 | `research/05_dibk_veiledninger.md` | Ferdig | Veiledningsstruktur kartlagt |
 | `research/06_forarbeider.md` | Ferdig | Nøkkelforarbeider kartlagt |
-| `research/07_hypergraf-forbedringer.md` | Referanse | 8 forbedringspunkter (6/8 ferdig) |
+| `research/07_hypergraf-forbedringer.md` | Referanse | 8 forbedringspunkter (8/8 ferdig) |
 | `research/airbnb-bruksendring.md` | Ferdig | Case study |
-| `research/data/rettspraksis.yaml` | Data | ~25 HR-avgjørelser med YAML |
+| `research/data/rettspraksis.yaml` | Data (integrert) | 36 avgjørelser (20 HR + 16 LR) — noder i hypergrafen |
 | `research/data/rundskriv.yaml` | Data | 20 rundskriv med paragrafmapping |
 
 ### Data-treet
