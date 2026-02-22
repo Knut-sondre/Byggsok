@@ -1,11 +1,12 @@
 {
-  "$schema": "hypergraph-v2",
-  "description": "Hypergraf over tolkningsuttalelser: Plan- og bygningsloven + Byggesaksforskriften (SAK10) + Sivilombudet",
-  "generated": "2026-02-21",
+  "$schema": "hypergraph-v3",
+  "description": "Hypergraf over norsk byggesakslovgivning: Plan- og bygningsloven + Byggesaksforskriften (SAK10) + Sivilombudet + strukturerte referansefiler",
+  "generated": "2026-02-22",
   "sources": [
     "pbl",
     "sak10",
-    "sivilombudet"
+    "sivilombudet",
+    "data"
   ],
   "regulation_stack": {
     "description": "Hierarki: lov → forskrift → forskrift",
@@ -30,7 +31,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1369,
+    "total_nodes": 1393,
     "documents": 699,
     "documents_by_source": {
       "pbl": 300,
@@ -38,6 +39,14 @@
       "unknown": 112,
       "sivilombudet": 260
     },
+    "data_tree": {
+      "law_text": 8,
+      "regulation_text": 3,
+      "preparatory_work": 2,
+      "circular": 2,
+      "interpretation": 9
+    },
+    "data_tree_total": 24,
     "chapters": 73,
     "chapters_by_law": {
       "pbl": 35,
@@ -50,14 +59,26 @@
       "sak10": 101,
       "tek17": 136
     },
-    "law_sections_with_documents": 281,
-    "law_sections_without_documents": 223,
+    "law_sections_with_documents": 285,
+    "law_sections_without_documents": 219,
     "themes": 26,
     "concepts": 67,
-    "hyperedges": 587,
+    "hyperedges": 611,
     "cross_refs_resolved": 128,
     "cross_refs_unresolved": 123,
-    "paragraph_index_sections": 281
+    "paragraph_index_sections": 285,
+    "nodes_by_type": {
+      "chapter": 73,
+      "circular": 2,
+      "concept": 67,
+      "document": 699,
+      "interpretation": 9,
+      "law_section": 504,
+      "law_text": 8,
+      "preparatory_work": 2,
+      "regulation_text": 3,
+      "theme": 26
+    }
   },
   "nodes": [
     {
@@ -1404,6 +1425,55 @@
       ],
       "part": 2,
       "part_title": "Naturpåkjenninger, uteareal og ytre miljø"
+    },
+    {
+      "id": "dok:data:h-2-14-dispensasjon",
+      "type": "circular",
+      "law_source": "data",
+      "label": "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker etter plan- og bygningsloven",
+      "short_title": "H-2/14 Innsigelse",
+      "summary": "Rundskrivet gir retningslinjer for bruk av innsigelse i plansaker. Relevant for dispensasjon fordi det klargjør hvilke nasjonale og regionale interesser som kan begrunne innsigelse — og dermed også begrense dispensasjonsadgangen. Erstatter tidligere rundskriv T-2/09.\n",
+      "topics": [
+        "innsigelse",
+        "dispensasjon",
+        "statlige interesser",
+        "regionale interesser",
+        "arealplanlegging",
+        "strandsone",
+        "jordvern",
+        "naturmangfold",
+        "kulturminner"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/",
+      "source_name": "Regjeringen",
+      "date": "2014-02-17",
+      "status": "gjeldende",
+      "text_snippet": "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker Merk: Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/. Formål Rundskrivet gir retningslinjer for bruk av innsigelse i plansaker etter plan- og bygningsloven. Det definerer hvilke interesser som er av nasjonal og vesentlig regional betydning og dermed kan begrunne innsigelse. Relevans for dispensasjon Rundskrivet er relevant for dispensasjonsvurderingen fordi: 1. § 19-2 første ledd fastslår at dispensasjon ikke kan gis dersom «nasjonale eller regionale interesser» blir vesentlig tilsidesatt 2. Innsigelsesgrunnene i rundskrivet gir veiledning om hva som utgjør nasjonale og regionale interesser 3. Dersom Statsforvalteren fremmer innsigelse mot en plan med visse bestemmelser, vil dispensasjon fra de samme bestemmelsene normalt heller ikke kunne gis Nasjonale interesser som kan begrunne innsigelse Rundskrivet lister opp følgende hovedkategorier: Strandsone og sjøområder - Bygging i 100-metersbeltet i pressområder jf. SPR strandsonen - Tiltak som hindrer allmennhetens tilgang til sjøen Naturmangfold og miljø - Viktige naturtyper og arter rødlistearter - Verneområder og buffersoner - Vassdrag og våtmarker - Naturmangfoldlovens prinsipper §§ 8-12 Jordvern - Omdisponering av dyrka og dyrkbar jord - Nasjonalt jordvernmål Kulturminner og kulturmiljøer - Automatisk fredete kulturminner kulturminneloven § 3 - Kulturmiljøer av nasjonal interesse Samfunnssikkerhet - Flom- og skredfare - Klimatilpasning - Storulykkerisiko Samferdselsinteresser - Støy langs vei og bane - Fremtidig trasé for infrastruktur Helse og oppvekstmiljø - Luftkvalitet - Støyutsatte områder - Barn og unges oppvekstvilkår Hvem kan fremme innsigelse - Statsforvalteren — overordnet ansvar for å samordne statlige innsigelser - Fagdirektorater — Miljødirektoratet, Riksantikvaren, NVE, Statens vegvesen m.fl. - Fylkeskommunen — regionale kulturminne- og planinteresser - Nabokommuner — der planer har vesentlig betydning over kommunegrensen - Sametinget — samiske kulturminne- og bruksinteresser Begrensning av innsigelsesbruken Rundskrivet understreker at innsigelse skal brukes med varsomhet og kun der det foreligger nasjonale eller vesentlige regionale interesser: - Tidlig dialog mellom kommunen og innsigelsesmyndighetene foretrekkes - Innsigelse bør normalt ikke fremmes i saker som bare har lokal betydning - Kommunalt selvstyre skal tillegges vekt Sammenheng med dispensasjonspraksis Der statlige eller regionale myndigheter uttaler seg negativt om en dispensasjonssøknad jf. pbl. § 19-1 andre ledd, gir innsigelsesgrunnene i dette rundskrivet et rammeverk for å vurdere om dispensasjon likevel kan gis. Hovedregelen er at kommunen bør vise stor varsomhet med å dispensere i strid med slike uttalelser, da de typisk reflekterer nasjonale eller regionale interesser."
+    },
+    {
+      "id": "dok:data:spr-strandsonen",
+      "type": "circular",
+      "law_source": "data",
+      "label": "Statlige planretningslinjer for differensiert forvaltning av strandsonen langs sjøen",
+      "short_title": "SPR strandsonen",
+      "summary": "Statlige planretningslinjer som differensierer strandsoneforvaltningen etter press på arealene. Deler kysten i tre soner med ulike føringer for plan- og dispensasjonspraksis. Sentral ved dispensasjon fra pbl. § 1-8 (byggeforbud i 100-metersbeltet) og fra arealplaner i strandsonen.\n",
+      "topics": [
+        "strandsone",
+        "100-metersbeltet",
+        "dispensasjon",
+        "byggeforbud",
+        "statlige planretningslinjer",
+        "differensiert forvaltning",
+        "pressområder",
+        "friluftsliv",
+        "allemannsrett",
+        "strandsonepolitikk"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/statlige-planretningslinjer-for- differensiert-forvaltning-av-strandsonen-langs-sjoen/id636763/",
+      "source_name": "Regjeringen",
+      "date": "2011-03-25",
+      "status": "gjeldende",
+      "text_snippet": "Statlige planretningslinjer for differensiert forvaltning av strandsonen langs sjøen Merk: Disse planretningslinjene er fastsatt ved kgl.res. 25. mars 2011. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/statlige-planretningslinjer-for-differensiert-forvaltning-av-strandsonen-langs-sjoen/id636763/. Formål Retningslinjene skal: - Tydeliggjøre nasjonal arealpolitikk i strandsonen - Differensiere politikken etter press på arealene - Ivareta allmenne interesser og unngå uheldig bygging langs sjøen Virkeområde Retningslinjene gjelder for 100-metersbeltet langs sjøen jf. pbl. § 1-8, men har også relevans for tilgrensende områder der strandsonehensynet gjør seg gjeldende i arealplanlegging. De tre pressområdene Retningslinjene deler kysten inn i tre soner basert på utbyggingspress: Sone 1 — Kystkommuner med størst press Sentrale områder i Oslofjorden og andre pressområder. - Strengeste restriksjoner for bygging i strandsonen - Dispensasjon bør bare gis i helt spesielle tilfeller - Kommunene bør ha strenge planer for strandsonen - Eksempler: Kommuner langs indre Oslofjord, storbyområdene Sone 2 — Kystkommuner med mindre press Kommuner utenfor de mest sentrale pressområdene. - Strenge restriksjoner, men noe mer rom for dispensasjon - Dispensasjon kan gis etter en konkret vurdering der viktige hensyn taler for - Kommunene bør ha klare planbestemmelser for strandsonen - Eksempler: Store deler av kyststripen utenom storbyene Sone 3 — Kystkommuner med minst press Kommuner med lite utbyggingspress. - Noe romsligere vurdering, men allmenhetens tilgang skal sikres - Dispensasjon kan i større grad gis der tiltaket ikke reduserer allmennhetens tilgang til og ferdsel langs sjøen - Kommunene har større handlingsrom - Eksempler: Deler av Nord-Norge, spredt kystbebyggelse Føringer for dispensasjonspraksis Retningslinjene gir konkrete føringer for vurderingen etter pbl. § 19-2: Generelt - Dispensasjon fra byggeforbud i 100-metersbeltet § 1-8 og fra arealplaner i strandsonen krever at vilkårene i § 19-2 er oppfylt - Kommunene bør være restriktive med dispensasjon i strandsonen - Jo høyere pressone, desto strengere dispensasjonspraksis - Statlige og regionale myndigheter skal høres ved dispensasjon § 19-1 Momenter i vurderingen Ved dispensasjon i strandsonen skal det særlig legges vekt på: 1. Allmenhetens tilgang til sjøen — vil tiltaket hindre eller vanskeliggjøre ferdsel langs strandlinjen? 2. Landskapshensyn — hvordan påvirkes kystlandskapet og naturmiljøet? 3. Biologisk mangfold — er det registrert naturtyper eller arter i området? jf. nml. §§ 8-12 4. Samlet belastning — hva er den samlede virkningen av tiltak i området? jf. nml. § 10 5. Presedens — vil dispensasjonen skape presedens for tilsvarende tiltak? Negativ uttalelse fra statlige/regionale myndigheter Retningslinjene understreker at kommuner bør vise stor varsomhet med å gi dispensasjon når Statsforvalteren eller andre statlige/regionale myndigheter har uttalt seg negativt."
     },
     {
       "id": "begrep:ansvarsrett",
@@ -10793,6 +10863,193 @@
       "text_snippet": "Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker Saksnummer: 2025/171 Dato: 17.09.2025 Kilde: Sivilombudet URL: https://www.sivilombudet.no/uttalelser/asker-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker-og-ulovlighetssaker/ PBL-referanser: plan- og bygningsloven § 1-9, plan- og bygningsloven § 32-1 første ledd --- Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker Dato og saksnummer: 17.9.2025 2025/171 Skriv ut Publisert: 17.9.2025 Sist oppdatert: 18.9.2025 Oppsummering Saken gjelder saksbehandlingstiden for byggesaker og ulovlighetssaker i Asker kommune. På bakgrunn av flere klager hit, ba ombudet kommunen om generell informasjon om restanser og saksbehandlingstid for byggesaker, byggesaksklager og ulovlighetsvarsler. Kommunen har erkjent at de i dag har store utfordringer når det gjelder saksbehandlingstid, og at kommunen oversitter lovbestemte frister i en stor andel byggesaker og byggesaksklager. Kommunen mangler rutiner for fordeling og mottakskontroll, samt manglende oversikt over saksporteføljen. Sivilombudet er enig i at kommunen må etablere rutiner slik at saker ikke ligger ufordelt og uregistrert over tid. Saksbehandlingstiden er i dag ulovlig lang. Asker kommunes oppfølging av varsler om mulige ulovligheter er mangelfull og ikke i henhold til plan og bygningsloven § 1-4 og § 32-1. Saksbehandlingstiden i disse sakene er heller ikke i overenstemmelse med forvaltningslovens krav. Ombudet forutsetter at kommunen sørger for å få oversikt over saksporteføljen både i byggesaksavdelingene og på ulovlighetsfeltet. Videre må kommunen sette byggesaksenheten i stand til å oppfylle kommunens lovpålagte frister og plikter, og legge en plan for å nedarbeide ulovlighetsrestansene og byggesaksrestansene. Ombudet ber om en ny oppdatering innen 31. januar 2026. Innholdsfortegnelse 2025/171 Sakens bakgrunn 17. januar 2025 besluttet Sivilombudet av eget tiltak å undersøke saksbehandlingstiden i byggesaker, klagesaker og ulovlighetssaker etter plan- og bygningsloven i Asker kommune. Bakgrunnen for undersøkelsen var tre konkrete saker om lang saksbehandlingstid og/eller manglende svar som gjaldt Asker kommune. Våre undersøkelser I brev 17. januar 2025 ba vi kommunen redegjøre for saksbehandlingstiden og restansesituasjonen i byggesaksenheten. Vi spurte om kommunen overholdt saksbehandlingsfristene for byggesøknader og klagesaker samt plikten til å påse at plan- og bygningslovgivningen overholdes i kommunen. Vi stilte spørsmål om ressurssituasjonen på avdelingen, og om kommunens rutiner for utsending av foreløpig svar og forsinkelsesmeldinger/orienteringer under sakens gang. Kommunen svarte at den gjennomsnittlige saksbehandlingstiden i byggesaker lå innenfor plan- og bygningslovens frister. Per 14. februar 2025 hadde kommunen 81 ufordelte saker. Kommunen anslo at de «i snitt» hadde 360 saker til behandling, men at det var vanskelig å finne tall for sakene som var fordelt til saksbehandlerne. Kommu"
     },
     {
+      "id": "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Byggeforbudet i 100-metersbeltet — virkning for eldre reguleringsplaner uten byggegrense",
+      "short_title": "KDD om eldre planer uten byggegrense i strandsonen",
+      "summary": "Departementet endrer tolkningspraksis og fastslår at byggeforbudet i pbl. § 1-8 gjelder for byggeområder i eldre reguleringsplaner der det ikke er fastsatt byggegrense mot sjøen. Bygging i samsvar med slike planer krever dispensasjon, planendring eller ny plan med byggegrense.\n",
+      "topics": [
+        "strandsone",
+        "100-metersbeltet",
+        "byggeforbud",
+        "eldre reguleringsplaner",
+        "byggegrense",
+        "dispensasjon",
+        "tolkningsendring"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-1-8-byggeforbudet-i-100-metersbeltet-langs-sjoen",
+      "source_name": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "virkning-for-eldre-reguleringsplaner-uten-byggegrense/id2460440/ sourcename: KDD date: \"2016-06-10\" lastverified: \"2026-02-20\" status: gjeldende issuer: KDD casereference: \"\" questionsummary: Gjelder byggeforbudet i pbl. § 1-8 for byggeområder avsatt i eldre reguleringsplaner der det ikke er fastsatt byggegrense mot sjøen? conclusionsummary: Ja. Byggeforbudet gjelder for eldre reguleringsplaner uten byggegrense. Bygging krever dispensasjon, planendring eller ny plan med byggegrense. Dette er en endring fra tidligere tolkningspraksis. lawsections: - pbl-1-8 - pbl-19-2 related: - pbl-kap19 - spr-strandsonen --- Byggeforbudet i 100-metersbeltet — eldre reguleringsplaner uten byggegrense Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-1-8-byggeforbudet-i-100-metersbeltet-langs-sjoen---virkning-for-eldre-reguleringsplaner-uten-byggegrense/id2460440/. Spørsmål Gjelder byggeforbudet i pbl. § 1-8 andre ledd for byggeområder som er avsatt i reguleringsplaner vedtatt før den nye plan- og bygningsloven trådte i kraft, der det ikke er fastsatt byggegrense mot sjøen? Bakgrunn Etter pbl. § 1-8 tredje ledd gjelder byggeforbudet i 100-metersbeltet ikke der «kommuneplanens arealdel eller reguleringsplan har bestemmelser som tillater» de aktuelle tiltakene, eller der tiltak «er i samsvar med plan etter denne loven». Mange eldre reguleringsplaner vedtatt under loven av 1985 eller tidligere avsetter byggeområder i strandsonen, men inneholder ikke eksplisitte byggegrenser mot sjøen. Spørsmålet er om slike planer «tillater» bygging i 100-metersbeltet etter § 1-8 tredje ledd. Departementets endrede tolkning Departementet endrer sin tidligere tolkningspraksis og fastslår at: 1. Byggeforbudet gjelder: Eldre reguleringsplaner uten byggegrense gir ikke tilstrekkelig grunnlag for å bygge i 100-metersbeltet. Byggeforbudet i § 1-8 andre ledd gjelder dermed. 2. Begrunnelse: § 1-8 tredje ledd krever at planen har «bestemmelser som tillater» tiltaket. En plan som bare avsetter et område til byggeformål uten å forholde seg til strandsonevernet har ikke slike bestemmelser. 3. Konsekvens: Bygging i samsvar med eldre planer uten byggegrense i 100-metersbeltet kan bare tillates etter: - Dispensasjon etter pbl. kapittel 19 - Planendring der byggegrense fastsettes - Ny plan som erstatter den eldre planen Praktisk betydning Tolkningsendringen har stor praktisk betydning fordi mange kommuner langs kysten har eldre reguleringsplaner som avsetter byggeområder i strandsonen uten eksplisitt byggegrense. Etter denne uttalelsen kan kommunene ikke lenger gi byggetillatelse direkte i medhold av slike planer — det kreves enten dispensasjon eller planendring. Overgangsordning Departementet anerkjenner at tolkningsendringen kan skape utfordringer for kommuner og tiltakshavere, men mener at strandsonevernet tilsier en streng praktisering av byggeforbudet. K"
+    },
+    {
+      "id": "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Vilkår for dispensasjon — villavogner i strandsonen",
+      "short_title": "KDD om vilkår for dispensasjon",
+      "summary": "KDD klargjør adgangen til å sette vilkår ved dispensasjon etter pbl. §§ 19-2 og 19-3. Vilkår må ha saklig sammenheng med dispensasjonen, ikke være uforholdsmessig tyngende, og kan ikke endre dispensasjonens karakter. Illustrert med eksempelet villavogner i strandsonen.\n",
+      "topics": [
+        "dispensasjon",
+        "vilkår",
+        "strandsone",
+        "villavogner",
+        "forholdsmessighet",
+        "saklig sammenheng",
+        "midlertidig dispensasjon"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/vilkar-for-dispensasjon/id2506789/",
+      "source_name": "KDD",
+      "date": "2016-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Vilkår for dispensasjon — villavogner i strandsonen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/vilkar-for-dispensasjon/id2506789/. Spørsmål Departementet tar stilling til to spørsmål: 1. Hvilke vilkår kan kommunen sette ved dispensasjon etter pbl. § 19-2? 2. Kan det stilles vilkår om tidsbegrensning midlertidig dispensasjon? Bakgrunn Spørsmålet ble reist i forbindelse med dispensasjon for plassering av villavogner i strandsonen. Kommunen ønsket å gi tidsbegrenset dispensasjon fra byggeforbudet i § 1-8 og arealformålet i kommuneplanens arealdel. Vurdering Rettslig grunnlag for vilkår Adgangen til å stille vilkår ved dispensasjon følger av alminnelige forvaltningsrettslige regler om vilkår vilkårslæren og er forutsatt i pbl. § 19-2 første ledd. Departementet oppstiller tre kumulative krav: 1. Saklig sammenheng: Vilkåret må ha en saklig sammenheng med dispensasjonen — det må relatere seg til de hensyn som begrunner bestemmelsen det dispenseres fra. 2. Ikke uforholdsmessig tyngende: Vilkåret kan ikke være så byrdefullt at det i realiteten opphever den fordelen dispensasjonen gir. 3. Kan ikke endre dispensasjonens karakter: Vilkåret kan ikke gi dispensasjonen et annet innhold enn det som er søkt om og vurdert. Eksempler på lovlige vilkår - Krav om tilbakeføring av terreng ved opphør - Begrensninger i utforming, plassering eller størrelse - Krav om avbøtende tiltak for å redusere ulemper for naboer eller allmennhet - Vilkår om vedlikehold eller tilpasning til omgivelsene - Krav om dokumentasjon av overholdelse Midlertidig dispensasjon tidsbegrensning Departementet bekrefter at det er adgang til å gi tidsbegrenset dispensasjon der dette er saklig begrunnet: - Tidsbegrensning er et vilkår og må oppfylle de samme kravene som andre vilkår - Tidsbegrensning er særlig aktuelt ved tiltak av midlertidig karakter som villavogner, brakker, anleggstiltak - Tidsbegrensning kan også være aktuelt der kommunen ønsker å sikre at dispensasjonen revurderes i lys av en forestående planprosess Vilkår som ikke kan stilles - Vilkår som i realiteten gjør dispensasjonen illusorisk f.eks. så strenge begrensninger at tiltaket ikke kan gjennomføres - Vilkår uten saklig sammenheng med dispensasjonen f.eks. krav om økonomisk bidrag til kommunale prosjekter uten tilknytning til tiltaket - Vilkår som griper inn i andre rettsforhold enn det dispensasjonen gjelder Betydning for villavogner i strandsonen Uttalelsen illustrerer at ved dispensasjon for villavogner i strandsonen: - Kommunen kan sette vilkår om tidsbegrensning, tilbakeføring av terrenget, begrensninger i antall og plassering - Vilkårene bidrar til at dispensasjonen oppfyller kravene i § 19-2 ved å redusere ulempene slik at fordelene kan bli «klart større» - Tidsbegrensning sikrer at kommunen beholder kontrollen og kan revurdere situasjonen Forholdet til § 19-3 Pbl. § 19-3 gir "
+    },
+    {
+      "id": "dok:data:kdd-2019-byggegrense-strandsonen",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Byggegrense i strandsonen etter § 1-8 tredje ledd",
+      "short_title": "KDD om byggegrense i strandsonen",
+      "summary": "KDD klargjør hva som oppfyller kravet til «byggegrense» i pbl. § 1-8 tredje ledd, og endrer sin tidligere tolkning: Ved dispensasjon fra byggegrense i plan er det tilstrekkelig å behandle saken ut fra byggegrensen i planen — det kreves ikke dispensasjon både fra planen og fra § 1-8.\n",
+      "topics": [
+        "strandsone",
+        "100-metersbeltet",
+        "byggegrense",
+        "dispensasjon",
+        "reguleringsplan",
+        "byggeforbud"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-1-8-tredje-ledd",
+      "source_name": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "sporsmal-om-byggegrense-i-strandsonen---plan--og-bygningsloven/id2683527/ sourcename: KDD date: \"2019-01-01\" lastverified: \"2026-02-20\" status: gjeldende issuer: KDD casereference: \"\" questionsummary: Hva oppfyller kravet til «byggegrense» i § 1-8 tredje ledd? Kreves dispensasjon både fra planen og fra forbudet i § 1-8 når byggegrensen i planen skal fravikes? conclusionsummary: Byggegrensen må være fastsatt på en klar og entydig måte. Ved dispensasjon fra byggegrense i plan er det tilstrekkelig å behandle saken ut fra planen — man trenger ikke dispensasjon både fra planen og fra § 1-8. lawsections: - pbl-1-8 - pbl-19-2 related: - pbl-kap19 - kdd-2016-eldre-planer-strandsonen - spr-strandsonen --- Byggegrense i strandsonen etter § 1-8 tredje ledd Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-1-8-tredje-ledd---sporsmal-om-byggegrense-i-strandsonen---plan--og-bygningsloven/id2683527/. Spørsmål Departementet besvarer to spørsmål: 1. Hva oppfyller kravet til «byggegrense» i pbl. § 1-8 tredje ledd? 2. Kreves dispensasjon både fra planen og fra forbudet i § 1-8 når byggegrensen i planen skal fravikes? Bakgrunn Etter pbl. § 1-8 tredje ledd gjelder byggeforbudet i 100-metersbeltet ikke der kommuneplanens arealdel eller reguleringsplan har bestemmelser som tillater de aktuelle tiltakene. Spørsmålet er hva som skal til for at en plan anses å ha en «byggegrense» som oppfyller denne bestemmelsen. Vurdering Hva er en «byggegrense»? Departementet legger til grunn at byggegrensen i planen må være fastsatt på en klar og entydig måte for at kravet i § 1-8 tredje ledd skal være oppfylt. Eksempler på hva som oppfyller kravet: - Eksplisitt byggegrense vist med juridisk bindende linje på plankartet - Bygninger og brygger inntegnet på plankartet med juridisk bindende virkning kan anses å oppfylle kravet Dispensasjon fra byggegrense i plan Departementet endrer sin tidligere tolkning fra brev 31. januar 2018 og finner det riktig å legge til grunn at: Ved dispensasjon fra byggegrense fastsatt i plan, er det tilstrekkelig å behandle saken ut fra byggegrensen i planen. Man behøver altså ikke dispensasjon både fra planen og fra § 1-8. Begrunnelse for tolkningsendringen Det ville vært upraktisk og lite hensiktsmessig å kreve to separate dispensasjoner én fra planen og én fra § 1-8 når formålet er det samme: å tillate et tiltak nærmere sjøen enn planens byggegrense. Planen har allerede tatt stilling til strandsonevernet ved å fastsette en byggegrense, og dispensasjon fra denne grensen fanger opp de samme hensynene. Praktisk betydning Uttalelsen forenkler saksbehandlingen for kommunene: Når en plan har en klar byggegrense i strandsonen og søker ønsker å bygge nærmere sjøen enn grensen, kreves bare én dispensasjon — fra planen — og ikke i tillegg dispensasjon fra det generelle byggeforbudet i § 1-8."
+    },
+    {
+      "id": "dok:data:kdd-2023-dispensasjon-vindkraft",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Dispensasjonsbehandling av vindkraftsaker etter pbl. § 19-2",
+      "short_title": "KDD om vindkraft og dispensasjon",
+      "summary": "KDD besvarer spørsmål om dispensasjonsbehandling av vindkraftsaker etter plan- og bygningsloven § 19-2. Uttalelsen klargjør forholdet mellom dispensasjon og planbehandling for vindkraftanlegg.\n",
+      "topics": [
+        "dispensasjon",
+        "vindkraft",
+        "energianlegg",
+        "planbehandling",
+        "reguleringsplan"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/sporsmal-vedrorende-dispensasjonsbehandling-av-vindkraftsaker-plan-og-bygningsloven-19-2/id2938831/",
+      "source_name": "KDD",
+      "date": "2023-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Dispensasjonsbehandling av vindkraftsaker Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/sporsmal-vedrorende-dispensasjonsbehandling-av-vindkraftsaker-plan-og-bygningsloven-19-2/id2938831/. Spørsmål Det er reist spørsmål om vindkraftanlegg kan behandles gjennom dispensasjon fra arealplaner etter pbl. § 19-2, eller om slike tiltak krever reguleringsplanbehandling. Vurdering Dispensasjon som unntak Departementet understreker at dispensasjon er ment som en snever unntaksregel — en sikkerhetsventil for tilfeller der lovregler og planer ikke kan forutse alle situasjoner. Dispensasjon er ikke et alternativ til ordinær planbehandling. Vindkraftanlegg og planbehandling Vindkraftanlegg er vesentlige tiltak som: - Har store konsekvenser for landskap, natur og naboer - Krever bred medvirkning og utredning av konsekvenser - Normalt bør behandles gjennom reguleringsplan som sikrer offentlighet, samråd og konsekvensutredning Terskel for dispensasjon Selv om loven ikke uttrykkelig forbyr dispensasjon for vindkraftanlegg, vil terskelen være svært høy: - Hensynene bak arealplaner og planbestemmelser vil typisk bli vesentlig tilsidesatt av et vindkraftanlegg som planen ikke har forutsett - Det er vanskelig å argumentere for at fordelene er klart større enn ulempene uten den brede vurderingen som en planprosess gir - «Kan»-skjønnet taler sterkt mot dispensasjon for tiltak av denne størrelsen Konklusjon Vindkraftanlegg bør normalt behandles gjennom reguleringsplan, ikke gjennom dispensasjon. Dispensasjon kan i prinsippet gis dersom vilkårene i § 19-2 er oppfylt, men terskelen er svært høy for tiltak av denne størrelsen og samfunnsmessige betydning."
+    },
+    {
+      "id": "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak",
+      "short_title": "KDD om relevante fordeler ved dispensasjon",
+      "summary": "KDD uttaler seg om hvilke fordeler som er relevante i vurderingen etter pbl. § 19-2, med særlig fokus på tilfeller der tiltaket allerede er utført. Departementet presiserer at det primært er areal- og ressursdisponeringshensyn som er relevante, og at personlige forhold som hovedregel faller utenfor.\n",
+      "topics": [
+        "dispensasjon",
+        "relevante fordeler",
+        "allerede utført tiltak",
+        "areal- og ressursdisponeringshensyn",
+        "personlige forhold"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/",
+      "source_name": "KDD",
+      "date": "2024-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/. Spørsmål Departementet tar opp spørsmålet om hvilke fordeler som er relevante i fordel-/ulempevurderingen etter pbl. § 19-2 andre ledd, og om det gjelder noe særskilt der tiltaket allerede er utført uten tillatelse. Vurdering Relevante fordeler og ulemper Etter pbl. § 19-2 andre ledd skal fordelene ved å gi dispensasjon være klart større enn ulempene. Departementet legger til grunn at det primært er generelle areal- og ressursdisponeringshensyn som er relevante i denne vurderingen. Det innebærer at fordeler og ulemper knyttet til arealbruk, planformål, miljø, landskap, infrastruktur og lignende hensyn er sentrale. Personlige forhold Rent personlige fordeler — som søkerens økonomi, helsetilstand, familieforhold eller andre individuelle omstendigheter — er som hovedregel ikke relevante i dispensasjonsvurderingen. Det er en viss, men snever, adgang til å legge vekt på slike forhold i helt spesielle tilfeller. Allerede utført tiltak Det at et tiltak allerede er utført uten nødvendig tillatelse, er ikke i seg selv en relevant fordel som taler for dispensasjon. Å legge avgjørende vekt på at tiltaket allerede er gjennomført, ville undergrave byggesaksreglene og planbestemmelsene. Konklusjon Departementet presiserer at: 1. Det er generelle areal- og ressursdisponeringshensyn som primært er relevante som fordeler og ulemper i dispensasjonsvurderingen. 2. Personlige forhold faller som hovedregel utenfor, men med en snever unntaksadgang. 3. At tiltaket allerede er utført, er ikke i seg selv en fordel som kan vektlegges i dispensasjonsvurderingen."
+    },
+    {
+      "id": "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Skal fordelene og ulempene ved dispensasjon vurderes samlet eller enkeltvis?",
+      "short_title": "KDD om samlet vs. enkeltvis vurdering",
+      "summary": "KDD vurderer om fordeler og ulemper etter pbl. § 19-2 skal vurderes samlet eller enkeltvis der det søkes om flere dispensasjoner samtidig. Departementet finner at ordlyden etter lovendringen i 2021 ikke gir et klart svar, men peker på relevante tolkningsmomenter.\n",
+      "topics": [
+        "dispensasjon",
+        "fordeler og ulemper",
+        "samlet vurdering",
+        "enkeltvis vurdering",
+        "lovendring 2021"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/",
+      "source_name": "KDD",
+      "date": "2025-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Skal fordelene og ulempene ved dispensasjon vurderes samlet eller enkeltvis? Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/. Spørsmål Departementet tar stilling til om fordelene og ulempene ved dispensasjon etter pbl. § 19-2 andre ledd skal vurderes samlet eller enkeltvis der det søkes om flere dispensasjoner i samme sak. Bakgrunn Før lovendringen i 2021 lød pbl. § 19-2 andre ledd, andre setning: «i tillegg må fordelene ved å gi dispensasjon være klart større enn ulempene etter en samlet vurdering.» Ved lovendringen lov 18. juni 2021 nr. 120, jf. Prop. 169 L 2020-2021 ble formuleringen «etter en samlet vurdering» fjernet. Spørsmålet er om dette innebærer en realitetsendring i hvordan fordeler og ulemper skal vurderes der det foreligger flere dispensasjoner. Vurdering Departementet konstaterer at den nye ordlyden ikke gir et klart svar på om fordeler og ulemper skal vurderes samlet eller enkeltvis der det søkes om flere dispensasjoner. Departementet peker på relevante tolkningsmomenter, herunder: - Formålet bak lovendringen forenkling og klargjøring - Forarbeidenes uttalelser om endringen - Sammenhengen med vilkåret i første ledd om at hensynene bak bestemmelsen ikke skal bli vesentlig tilsidesatt Konklusjon Departementet gir ikke et entydig svar, men drøfter de ulike tolkningsalternativene og peker på momenter som er relevante for kommunens vurdering i den enkelte sak."
+    },
+    {
+      "id": "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Dispensasjon fra statlig reguleringsplan",
+      "short_title": "KDD om dispensasjon fra statlig reguleringsplan",
+      "summary": "KDD uttaler at de vanlige dispensasjonsreglene i pbl. kapittel 19 gjelder også for statlige reguleringsplaner. Søknad om dispensasjon sendes til kommunen, som behandler søknaden etter de alminnelige vilkårene i § 19-2.\n",
+      "topics": [
+        "dispensasjon",
+        "statlig reguleringsplan",
+        "reguleringsplan",
+        "dispensasjonsmyndighet"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-19-2-dispensasjon-fra-statlig-reguleringsplan/id2413301/",
+      "source_name": "KDD",
+      "date": "2025-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Dispensasjon fra statlig reguleringsplan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-19-2-dispensasjon-fra-statlig-reguleringsplan/id2413301/. Spørsmål Det er reist spørsmål om det gjelder særskilte regler for dispensasjon fra statlig reguleringsplan vedtatt etter pbl. § 6-4, og hvem som er rette myndighet til å behandle dispensasjonssøknaden. Vurdering Ingen særregler for statlige planer Departementet konstaterer at det ikke gjelder særskilte regler for dispensasjon fra statlige reguleringsplaner. Pbl. kapittel 19 om dispensasjon gjelder generelt for bestemmelser fastsatt i eller i medhold av loven, og skiller ikke mellom ulike plantyper. Kommunen som dispensasjonsmyndighet Myndigheten til å gi dispensasjon ligger hos kommunen etter pbl. § 19-4 første ledd. Dette gjelder også for statlige reguleringsplaner. Statlige myndigheters uttalelsesrett Selv om kommunen har dispensasjonsmyndigheten, skal statlige myndigheter som er berørt av saken uttale seg før dispensasjon gis, jf. § 19-1 andre ledd. Ved statlige reguleringsplaner vil det organet som fikk planen vedtatt typisk være berørt. Konklusjon De vanlige reglene for dispensasjon i plan- og bygningsloven kapittel 19 gjelder også i forhold til statlige reguleringsplaner. Søknad om dispensasjon skal sendes til kommunen, og kommunen skal behandle søknaden. De materielle vilkårene i § 19-2 må være oppfylt, og statlige myndigheter skal høres etter § 19-1 andre ledd."
+    },
+    {
+      "id": "dok:data:kdd-2025-dispensasjon-va-anlegg",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg",
+      "short_title": "KDD om VA-anlegg i strandsonen",
+      "summary": "KDD vurderer om etablering av VA-anlegg (vann- og avløpsanlegg) i 100-metersbeltet eller LNFR-områder krever dispensasjon fra pbl. § 1-8 og/eller arealplaner, og hvilke vilkår som gjelder.\n",
+      "topics": [
+        "dispensasjon",
+        "100-metersbeltet",
+        "strandsone",
+        "VA-anlegg",
+        "infrastruktur",
+        "LNFR",
+        "teknisk infrastruktur"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/-19-2-sporsmal-om-krav-til-dispensasjon-fra-100-metersbeltet-eller-lnfr-for-etablering-av-va-anlegg/id3126941/",
+      "source_name": "KDD",
+      "date": "2025-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-19-2-sporsmal-om-krav-til-dispensasjon-fra-100-metersbeltet-eller-lnfr-for-etablering-av-va-anlegg/id3126941/. Spørsmål Departementet tar stilling til om etablering av VA-anlegg vann- og avløpsinfrastruktur krever dispensasjon fra byggeforbudet i pbl. § 1-8 når anlegget skal plasseres i 100-metersbeltet langs sjøen, og/eller dispensasjon fra arealplaner der anlegget plasseres i LNFR-område. Bakgrunn VA-anlegg er nødvendig teknisk infrastruktur som ofte må legges i strandsonen eller i LNFR-områder for å betjene eksisterende bebyggelse. Spørsmålet er om slike anlegg er omfattet av byggeforbudet og planenes arealformål, og i så fall om det er grunnlag for dispensasjon. Vurdering Byggeforbudet i § 1-8 Byggeforbudet i pbl. § 1-8 gjelder «andre tiltak» etter § 1-6 i 100-metersbeltet. VA-anlegg er i utgangspunktet et tiltak etter loven og dermed omfattet av byggeforbudet. Unntak gjelder der det er fastsatt byggegrense i kommuneplanens arealdel eller reguleringsplan som åpner for slik infrastruktur. LNFR-områder I LNFR-områder landbruk, natur, friluftsliv og reindrift er det som hovedregel bare tillatt med tiltak som er i samsvar med arealformålet. VA-anlegg som betjener bebyggelse utenfor LNFR-området er normalt ikke i samsvar med formålet og vil kreve dispensasjon. Dispensasjonsvurderingen Dersom dispensasjon er nødvendig, gjelder de alminnelige vilkårene i § 19-2. For VA-anlegg vil vurderingen typisk inkludere: 1. Ikke vesentlig tilsidesetting første ledd: VA-infrastruktur har normalt begrenset visuell og fysisk påvirkning, særlig nedgravde ledninger. Hensynene bak byggeforbudet/arealformålet vil ofte ikke bli vesentlig tilsidesatt. 2. Fordeler klart større enn ulemper andre ledd: Nødvendig infrastruktur for lovlig bebyggelse kan utgjøre en relevant fordel i arealforvaltnings- perspektiv, forutsatt at alternativ plassering er vurdert. Praktisk relevans Uttalelsen er relevant for kommuner som behandler søknader om VA-anlegg i strandsonen og LNFR-områder, og klargjør at dispensasjon normalt kreves selv om anlegget er nødvendig teknisk infrastruktur."
+    },
+    {
+      "id": "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "type": "interpretation",
+      "law_source": "data",
+      "label": "Samtykke fra regional planbestemmelse og forholdet til dispensasjon etter § 19-2",
+      "short_title": "KDD om regional planbestemmelse og dispensasjon",
+      "summary": "KDD klargjør forholdet mellom samtykke etter pbl. § 8-5 (regional planbestemmelse) og dispensasjon etter § 19-2. Regional planbestemmelse med samtykkekrav er et selvstendig rettsgrunnlag — kommunen kan ikke omgå samtykkekravet gjennom ordinær dispensasjon etter § 19-2.\n",
+      "topics": [
+        "dispensasjon",
+        "regional planbestemmelse",
+        "samtykke",
+        "fylkeskommunen",
+        "samordning",
+        "arealforvaltning"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/samtykke-fra-regional-planbestemmelse-og-forholdet-til-dispensasjon/id3052191/",
+      "source_name": "KDD",
+      "date": "2025-01-01",
+      "status": "gjeldende",
+      "text_snippet": "Samtykke fra regional planbestemmelse og forholdet til dispensasjon Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/samtykke-fra-regional-planbestemmelse-og-forholdet-til-dispensasjon/id3052191/. Spørsmål Kan kommunen gi dispensasjon etter pbl. § 19-2 fra tiltak som krever samtykke etter regional planbestemmelse § 8-5, uten å innhente slikt samtykke fra fylkeskommunen? Bakgrunn Etter pbl. § 8-5 kan regional planmyndighet fylkeskommunen vedta regionale planbestemmelser knyttet til retningslinjer for arealbruk i en regional plan. Slike bestemmelser kan inneholde krav om at nærmere angitte tiltak ikke kan iverksettes uten samtykke fra regional planmyndighet. Spørsmålet oppstår når en kommune ønsker å tillate et tiltak gjennom dispensasjon etter § 19-2, uten å innhente det samtykket som den regionale planbestemmelsen krever. Vurdering Regional planbestemmelse som selvstendig rettsgrunnlag Departementet legger til grunn at regional planbestemmelse med samtykkekrav er et selvstendig rettsgrunnlag som gjelder ved siden av — og uavhengig av — kommunens dispensasjonsmyndighet etter § 19-2. Begrunnelsen er: - § 8-5 er en særbestemmelse som gir regional planmyndighet en selvstendig rolle i arealforvaltningen - Samtykkekravet er et prosessuelt vilkår som sikrer at regionale hensyn ivaretas ved tiltak som kan ha regional betydning - Kommunen kan ikke ensidig disponere over regionale interesser gjennom dispensasjon Forholdet mellom § 8-5 og § 19-2 Departementet presiserer: 1. Dispensasjon kan ikke erstatte samtykke: Kommunen kan ikke gi dispensasjon etter § 19-2 som alternativ til å innhente samtykke etter § 8-5. 2. Begge spor kan være nødvendige: Dersom et tiltak både er i strid med kommunal plan og krever samtykke etter regional planbestemmelse, må kommunen både behandle dispensasjonsspørsmålet etter § 19-2 og innhente samtykke etter § 8-5. 3. Samtykke er et nødvendig vilkår: Uten samtykke fra regional planmyndighet kan kommunen ikke gi tillatelse, uansett om vilkårene for dispensasjon etter § 19-2 ellers er oppfylt. Formålet bak ordningen Regionale planbestemmelser er et virkemiddel for å sikre at regionale hensyn — som naturvern, friluftsliv, kulturminner og samordnet areal- og transportplanlegging — blir ivaretatt i kommunale vedtak. Samtykkekravet sikrer at fylkeskommunen får en reell innflytelse på tiltak som kan ha regional betydning. Praktisk betydning Uttalelsen klargjør at kommuner som er underlagt regionale planbestemmelser med samtykkekrav, ikke kan benytte dispensasjon som en «snarveis» forbi den regionale planmyndighetens samtykkeordning. Dette styrker fylkeskommunens rolle i arealforvaltningen og sikrer at regionale hensyn faktisk blir vurdert av det organet som har kompetanse til det. For kommunene innebærer det at de må ha rutiner for å identifisere om et tiltak berøres av regionale planbestemmelser, "
+    },
+    {
       "id": "lov:pbl§1-1",
       "type": "law_section",
       "law": "pbl",
@@ -10951,7 +11208,7 @@
       "label": "pbl. § 11-12",
       "title": "Behandling av kommuneplanens arealdel",
       "chapter": "kap:pbl-11",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-13",
@@ -10961,7 +11218,7 @@
       "label": "pbl. § 11-13",
       "title": "Innsigelse og vedtak av departementet",
       "chapter": "kap:pbl-11",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§11-14",
@@ -13049,7 +13306,7 @@
       "label": "pbl. § 5-3",
       "title": "Regionalt planforum",
       "chapter": "kap:pbl-5",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§5-4",
@@ -13283,7 +13540,7 @@
       "label": "pbl. § 8-5",
       "title": "Regional planbestemmelse",
       "chapter": "kap:pbl-8",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§8-9",
@@ -15726,6 +15983,341 @@
       "title": "Sluttrapport for faktisk disponering av avfall",
       "chapter": "kap:tek17-9",
       "has_documents": true
+    },
+    {
+      "id": "dok:data:nml-kap2-prinsipper",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Alminnelige bestemmelser om bærekraftig bruk — naturmangfoldloven §§ 8-12",
+      "short_title": "nml. §§ 8-12",
+      "summary": "Naturmangfoldloven §§ 8-12 inneholder miljørettslige prinsipper som skal legges til grunn som retningslinjer ved utøving av offentlig myndighet. Prinsippene er sentrale ved dispensasjonsvurderinger etter pbl. § 19-2 og ved vedtak som berører naturmangfold. Manglende vurdering av §§ 8-12 er en saksbehandlingsfeil.\n",
+      "topics": [
+        "naturmangfoldloven",
+        "miljørettslige prinsipper",
+        "kunnskapsgrunnlag",
+        "føre-var",
+        "samlet belastning",
+        "økosystemtilnærming",
+        "dispensasjon",
+        "strandsone",
+        "naturmangfold",
+        "biologisk mangfold",
+        "arealinngrep"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2009-06-19-100/KAPITTEL_2",
+      "source_name": "Lovdata",
+      "date": "2009-06-19",
+      "status": "gjeldende",
+      "text_snippet": "Naturmangfoldloven kapittel II — Alminnelige bestemmelser om bærekraftig bruk Rettslig kontekst: Prinsippene i §§ 8-12 er retningslinjer, ikke absolutte skranker. De skal vurderes ved all utøving av offentlig myndighet som berører naturmangfold, herunder dispensasjonsvedtak etter plan- og bygningsloven. Manglende vurdering av prinsippene er en saksbehandlingsfeil som kan føre til ugyldighet. --- § 8. Kunnskapsgrunnlaget Offentlige beslutninger som berører naturmangfoldet skal så langt det er rimelig bygge på vitenskapelig kunnskap om arters bestandssituasjon, naturtypers utbredelse og økologiske tilstand, samt effekten av påvirkninger. Kravet til kunnskapsgrunnlaget skal stå i et rimelig forhold til sakens karakter og risiko for skade på naturmangfoldet. Myndighetene skal videre legge vekt på kunnskap som er basert på generasjoners erfaringer gjennom bruk av og samspill med naturen, herunder samisk bruk, og som kan bidra til bærekraftig bruk og vern av naturmangfoldet. Betydning for dispensasjonsvurderinger - Kommunen må kartlegge om tiltaket berører kjente naturverdier — registrerte naturtyper, rødlistearter, viktige funksjonsområder. - Kunnskapskravet skal stå i rimelig forhold til sakens karakter: Enkel garasje i etablert boligområde krever mindre enn hytte i urørt strandsone. - Relevante kunnskapskilder: Artsdatabanken, Naturbase Miljødirektoratet, kommunens egne kartlegginger. - Der kunnskapen er mangelfull, skal føre-var-prinsippet i § 9 tillegges vekt. --- § 9. Føre-var-prinsippet Når det treffes en beslutning uten at det foreligger tilstrekkelig kunnskap om hvilke virkninger den kan ha for naturmiljøet, skal det tas sikte på å unngå mulig vesentlig skade på naturmangfoldet. Foreligger en risiko for alvorlig eller irreversibel skade på naturmangfoldet, skal ikke mangel på kunnskap brukes som begrunnelse for å utsette eller unnlate å treffe forvaltningstiltak. Betydning for dispensasjonsvurderinger - Prinsippet aktiveres når kunnskapsgrunnlaget er utilstrekkelig — typisk ved tiltak i lite kartlagte områder. - Ved risiko for alvorlig eller irreversibel skade: Kunnskapsmangel kan ikke begrunne at tillatelse gis. - Praktisk konsekvens: Kommunen kan ikke si «vi vet ikke om det finnes rødlistearter der, så da dispenserer vi» — tvert imot skal tvilen komme naturen til gode. - Prinsippet er mest relevant i strandsone-, LNF- og friluftsområder der naturverdiene er usikre. --- § 10. Økosystemtilnærming og samlet belastning En påvirkning av et økosystem skal vurderes ut fra den samlede belastning som økosystemet er eller vil bli utsatt for. Betydning for dispensasjonsvurderinger - Kommunen kan ikke vurdere det enkelte tiltak isolert — den samlede belastningen i området er avgjørende. - Særlig viktig i strandsonen og LNF-områder: Selv om én enkelt dispensasjon gir begrenset skade, kan summen av mange dispensasjoner over tid gi betydelig samlet belastning. - Dette er en av de bestemmelsene som oftest påberopes av Sivilombudet og fylkesmenn i innsigelse"
+    },
+    {
+      "id": "dok:data:pbl-kap1",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Fellesbestemmelser",
+      "short_title": "pbl. kap. 1",
+      "summary": "Kapittel 1 inneholder lovens formålsbestemmelse (§ 1-1), virkeområde (§ 1-2), forholdet til forvaltningsloven og klage (§ 1-9), samt det alminnelige byggeforbudet i 100-metersbeltet langs sjøen (§ 1-8).\n",
+      "topics": [
+        "formål",
+        "virkeområde",
+        "100-metersbeltet",
+        "strandsone",
+        "byggeforbud",
+        "forvaltningslov",
+        "klage",
+        "bærekraftig utvikling",
+        "universell utforming",
+        "barn og unge",
+        "estetikk"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_1-1",
+      "source_name": "Lovdata",
+      "date": "2021-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 1. Fellesbestemmelser § 1-1. Lovens formål Loven skal fremme bærekraftig utvikling til beste for den enkelte, samfunnet og framtidige generasjoner. Planlegging etter loven skal bidra til å samordne statlige, regionale og kommunale oppgaver og gi grunnlag for vedtak om bruk og vern av ressurser. Byggesaksbehandling etter loven skal sikre at tiltak blir i samsvar med lov, forskrift og planvedtak. Det enkelte tiltak skal utføres forsvarlig. Planlegging og vedtak skal sikre åpenhet, forutsigbarhet og medvirkning for alle berørte interesser og myndigheter. Det skal legges vekt på langsiktige løsninger, og konsekvenser for miljø og samfunn skal beskrives. Prinsippet om universell utforming skal ivaretas i planleggingen og kravene til det enkelte byggetiltak. Det samme gjelder hensynet til barn og unges oppvekstvilkår og estetisk utforming av omgivelsene. Merknader - Formålsbestemmelsen er sentral ved dispensasjonsvurderingen etter § 19-2: hensynene i § 1-1 kan ikke bli vesentlig tilsidesatt. - Bestemmelsen er en retningslinje for skjønnsutøvelsen etter loven. - Universell utforming og barn og unge er løftet frem som særskilte hensyn. --- § 1-2. Lovens virkeområde Loven gjelder for hele landet, herunder vassdrag. For sjøområder gjelder loven ut til én nautisk mil utenfor grunnlinjene. Kongen kan bestemme at loven helt eller delvis skal gjelde for Svalbard. Merknader - Loven gjelder i utgangspunktet overalt — også i sjøområder ut til én nautisk mil. - Forholdet til andre lover f.eks. naboloven, kulturminneloven reguleres i egne bestemmelser. --- § 1-3. Tiltak som er unntatt fra loven Loven gjelder ikke for anlegg for Forsvaret eller for tiltak som behandles etter andre lover så langt det fremgår av vedkommende lov. --- § 1-4. Plan- og bygningsmyndighetenes oppgaver Plan- og bygningsmyndighetene skal utføre de gjøremål som er lagt til dem i denne loven, forskrift og planvedtak. --- § 1-5. Virkninger av planer Der det i denne lov er stilt krav om plan som grunnlag for utbygging, kan arbeid etter § 20-1 ikke finne sted før det foreligger plan som grunnlag for tiltaket. Merknader - Bestemmelsen etablerer plankravet: byggetiltak krever at det foreligger en plan som grunnlag. - Dispensasjon fra plankravet følger reglene i kapittel 19. --- § 1-6. Tiltak Med tiltak etter loven menes oppføring, riving, endring, herunder fasadeendringer, endret bruk og andre tiltak knyttet til bygninger, konstruksjoner og anlegg, samt terrenginngrep og opprettelse og endring av eiendom, jf. § 20-1 første ledd bokstav a til m. Som tiltak regnes også annen virksomhet og endring av arealbruk som er i strid med arealformål, planbestemmelser og hensynssoner. Merknader - Bred definisjon av «tiltak» — omfatter langt mer enn bare nybygg. - Fasadeendringer, bruksendringer, terrenginngrep og eiendomsdeling er alle «tiltak». --- § 1-7. Felles behandling av plan- og byggesak Kommunen kan samordne behandling av reguleringsplanforslag med søknad om byggetillatelse. --- § 1-8. Forbud mo"
+    },
+    {
+      "id": "dok:data:pbl-kap19",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Dispensasjon",
+      "short_title": "pbl. kap. 19",
+      "summary": "Kapittel 19 regulerer kommunens adgang til å gi dispensasjon fra bestemmelser i eller i medhold av plan- og bygningsloven. Dispensasjon krever søknad (§ 19-1), og kan bare gis dersom hensynene bak bestemmelsen ikke blir vesentlig tilsidesatt og fordelene er klart større enn ulempene (§ 19-2). Bestemmelsen ble endret i 2021.\n",
+      "topics": [
+        "dispensasjon",
+        "plankrav",
+        "byggeforbud",
+        "100-metersbeltet",
+        "LNF",
+        "LNFR",
+        "reguleringsplan",
+        "kommuneplan",
+        "kan-skjønn",
+        "midlertidig dispensasjon",
+        "vilkår"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_5-4",
+      "source_name": "Lovdata",
+      "date": "2021-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 19. Dispensasjon § 19-1. Søknad om dispensasjon Dispensasjon krever grunngitt søknad. Før vedtak treffes, skal naboer varsles på den måten som nevnt i § 21-3. Særskilt varsel er likevel ikke nødvendig når dispensasjonssøknad fremmes samtidig med søknad om tillatelse etter kapittel 20, eller når søknaden åpenbart ikke berører naboers interesser. Regionale og statlige myndigheter hvis saksområde blir direkte berørt, skal få mulighet til å uttale seg før det gis dispensasjon fra planer, plankrav og forbudet i § 1-8. Merknader - Søknaden må være grunngitt: Det er søkerens ansvar å begrunne hvorfor dispensasjon bør gis. - Nabovarsling følger reglene i § 21-3, men kan unnlates der dispensasjonssøknaden fremmes sammen med byggesøknad. - Statlige og regionale myndigheter skal alltid høres ved dispensasjon fra planer, plankrav og strandsonereglene i § 1-8. --- § 19-2. Dispensasjonsvedtaket Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen. Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene. Ved dispensasjon fra loven og forskrifter til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet. Vilkår for dispensasjon Bestemmelsen stiller to kumulative vilkår: Vilkår 1 — Ikke vesentlig tilsidesetting: Hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse § 1-1 eller nasjonale eller regionale interesser, kan ikke bli vesentlig tilsidesatt. Dette er en absolutt skranke — er vilkåret ikke oppfylt, kan dispensasjon ikke gis uansett. Vilkår 2 — Fordeler klart større enn ulemper: Fordelene ved å gi dispensasjon skal være klart større enn ulempene. Ordlyden «klart» innebærer at det kreves kvalifisert interesseovervekt. «Kan»-skjønnet Selv om begge vilkår er oppfylt, har kommunen ingen plikt til å gi dispensasjon. Ordet «kan» innebærer at kommunen har et fritt skjønn. Ingen har rettskrav på dispensasjon. Relevante fordeler og ulemper Det er generelle areal- og ressursdisponeringshensyn som primært er relevante som fordeler og ulemper i vurderingen. Rent personlige fordeler f.eks. økonomi, helse, familieforhold er som hovedregel ikke relevante, men det er en snever adgang til å gjøre unntak fra dette. Lovendringen i 2021 Ved lov 18. juni 2021 nr. 120 ble bestemmelsen endret: - Første ledd fikk en presisering om at nasjonale og regionale interesser ikke kan bli vesentlig tilsidesatt. - «Etter en samlet vurdering» ble fjernet fra andre ledd. Departementet la til grunn at dette forenkler praktiseringen. Det er omdiskutert om dette innebærer at fordeler og ulemper ved flere samtidige dispensasjoner skal vurderes enkeltvis eller samlet. - Fjerde ledd om strenger"
+    },
+    {
+      "id": "dok:data:pbl-kap20",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Søknadsplikt",
+      "short_title": "pbl. kap. 20",
+      "summary": "Kapittel 20 definerer hvilke tiltak som krever søknad og tillatelse, og skiller mellom tiltak med krav om ansvarlige foretak (§ 20-3) og tiltak som tiltakshaver selv kan stå ansvarlig for (§ 20-4). § 20-1 gir den sentrale listen over søknadspliktige tiltak, mens § 20-5 angir unntak fra søknadsplikten.\n",
+      "topics": [
+        "søknadsplikt",
+        "tiltak",
+        "ansvarlig foretak",
+        "selvbygger",
+        "unntak fra søknadsplikt",
+        "byggesøknad",
+        "meldingsplikt",
+        "tiltakshaver"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-1",
+      "source_name": "Lovdata",
+      "date": "2015-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 20. Søknadsplikt § 20-1. Tiltak som omfattes av byggesaksbestemmelsene Med mindre annet framgår av §§ 20-3, 20-4 og 20-5, må følgende tiltak, på eller i grunnen, i vassdrag eller i sjøområder, ikke utføres uten at søknad, og eventuelt søknad om dispensasjon, på forhånd er sendt kommunen, og den deretter har gitt tillatelse: a oppføring, tilbygging, påbygging, underbygging eller plassering av bygning, konstruksjon eller anlegg b vesentlig endring eller vesentlig reparasjon av tiltak som nevnt under a c fasadeendring d bruksendring eller vesentlig utvidelse eller vesentlig endring av tidligere drift av tiltak som nevnt under a e riving av tiltak som nevnt under a og tiltak etter § 28-2 f oppføring, endring eller reparasjon av bygningstekniske installasjoner g oppdeling eller sammenføyning av bruksenheter i boliger samt annen ombygging som medfører fravikelse av bolig h oppføring av innhegning mot veg, skilt eller reklameinnretning i plassering av midlertidige bygninger, konstruksjoner eller anlegg j vesentlig terrenginngrep k anlegg av veg, parkeringsplass og landingsplass l opprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, eller opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, eller arealoverføring m endring av løpenummer for matrikkelenhet Merknader - Denne listen er uttømmende for hva som er søknadspliktig etter byggesaksreglene. - «Vesentlig» er et sentralt vurderingstema ved bokstavene b, d og j. - SAK10 §§ 2-1 til 4-1 presiserer nærmere hva som faller innenfor og utenfor søknadsplikten. --- § 20-2. Søknadsplikt for tiltak med krav om ansvarlige foretak For søknadspliktige tiltak etter § 20-1 skal det foreligge ansvarsrett, jf. kapittel 22 til 24, med mindre annet framgår av § 20-4 eller § 20-5. Merknader - Hovedregelen er at søknadspliktige tiltak krever ansvarlige foretak ansvarlig søker, prosjekterende, utførende, kontrollerende. - Unntak finnes i § 20-4 tiltakshaver selv kan stå ansvarlig. --- § 20-3. Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver Opphevet ved lov 20. juni 2014 nr. 52. Bestemmelsens innhold er videreført i § 20-4. --- § 20-4. Søknadspliktige tiltak som kan forestås av tiltakshaver Følgende tiltak er unntatt fra kravene i § 20-2: a mindre tiltak på bebygd eiendom b alminnelig vedlikehold Departementet gir forskrift om hvilke tiltak som omfattes av bokstav a, herunder om begrensninger av tiltakets størrelse og om avstand til nabogrense. Merknader - Tiltakshaver kan selv stå ansvarlig uten bruk av ansvarlige foretak. - SAK10 kap. 3 presiserer nærmere hva som regnes som «mindre tiltak» — f.eks. garasjer, uthus, tilbygg innenfor visse størrelsesbegrensninger. - Søknadsplikt gjelder fortsatt — unntaket er bare fra kravet om ansvarlige foretak. --- § 20-5. Tiltak som er unntatt fra søknadsplikt Departementet kan gi forskrift om unntak fra søknadsplikt etter denne lov for nærmere bestemte tiltak. Departementet kan gi forskrift om at nærmere beste"
+    },
+    {
+      "id": "dok:data:pbl-kap21",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Krav til søknad og tillatelse",
+      "short_title": "pbl. kap. 21",
+      "summary": "Kapittel 21 regulerer kravene til byggesøknaden og kommunens behandling av den, herunder tidsfrister (§ 21-7), forholdet til andre myndigheter (§ 21-5), nabovarsling (§ 21-3), og bortfall av tillatelse etter 3 år (§ 21-9).\n",
+      "topics": [
+        "byggesøknad",
+        "tillatelse",
+        "tidsfrist",
+        "nabovarsling",
+        "rammetillatelse",
+        "igangsettingstillatelse",
+        "ferdigattest",
+        "midlertidig brukstillatelse",
+        "samordning",
+        "bortfall"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-2",
+      "source_name": "Lovdata",
+      "date": "2021-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 21. Krav til søknad og tillatelse § 21-1. Forhåndskonferanse Kommunen skal på anmodning avholde forhåndskonferanse med tiltakshaver, og eventuelt søker, og gi den veiledning som er nødvendig for å kunne gjennomføre tiltaket. Merknader - Forhåndskonferanse er frivillig for tiltakshaver, men kommunen har plikt til å avholde den dersom det bes om det. - God praksis for komplekse prosjekter — avklarer rammer, krav og forventninger tidlig. --- § 21-2. Søknad om tillatelse Søknad om tillatelse skal gi de opplysninger som er nødvendige for at kommunen skal kunne ta stilling til om tiltaket er i samsvar med bestemmelser i eller i medhold av denne lov. Søknaden skal undertegnes av tiltakshaver og ansvarlig søker. Søknad om tillatelse kan deles opp i søknad om rammetillatelse og søknad om igangsettingstillatelse. Merknader - Rammetillatelse avklarer at tiltaket er i samsvar med lov, forskrift og plan ytre rammer. - Igangsettingstillatelse gis når det er dokumentert at kravene til prosjektering og kontroll er ivaretatt. - Oppdelingen er valgfri — man kan også søke om ett-trinns tillatelse. --- § 21-3. Nabovarsel Før søknad sendes inn, skal naboer og gjenboere varsles om innholdet i søknaden. De skal få en frist på minst 2 uker til å uttale seg. Nabovarsel er ikke nødvendig der tiltaket ikke berører naboers interesser, eller der naboene allerede er varslet gjennom planprosess. Merknader - Nabovarsling er en sentral rettssikkerhetsgaranti i byggesaker. - Fristen er minimum 2 uker — kan ikke forkortes av kommunen. - Manglende nabovarsling er en saksbehandlingsfeil som kan føre til ugyldighet. --- § 21-4. Behandling av søknaden i kommunen Kommunen skal gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven. Kommunen kan sette vilkår for tillatelsen. Merknader - Kommunen har ikke fritt skjønn over byggetillatelser — dersom tiltaket oppfyller alle krav, skal tillatelse gis. - Vilkår må ha saklig sammenheng med tiltaket. - Rekkefølgekrav fra reguleringsplan kan pålegges som vilkår. --- § 21-5. Samtykke eller uttalelse fra annen myndighet Kommunen skal forelegge søknaden for de myndigheter som har oppgaver knyttet til tiltaket, og avvente disse myndighetenes samtykke eller uttalelse der dette er bestemt i lov eller forskrift. Merknader - Samordningsplikten: Kommunen har ansvaret for å innhente samtykke/uttalelse. - Typiske myndigheter: vegmyndighet, arbeidstilsyn, brannvesen, kulturminnemyndighet, fylkesmannen strandsone/LNF. - Tiltakshaver skal ikke selv måtte henvende seg til andre myndigheter i byggesaken. --- § 21-6. Privatrettslige forhold Kommunen avgjør søknaden på grunnlag av bestemmelser i eller i medhold av denne lov. Der det framstår som klart at tiltakshaver ikke har de privatrettslige rettigheter søknaden forutsetter, skal kommunen avslå søknaden. Merknader - Hovedregel: kommunen tar ikke stilling til privatrettslige forhold. - Unntak: der det er klart at tiltakshaver mangler rettigheter f.eks. åpe"
+    },
+    {
+      "id": "dok:data:pbl-kap29",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Krav til tiltaket",
+      "short_title": "pbl. kap. 29",
+      "summary": "Kapittel 29 stiller krav til det enkelte byggetiltak, herunder krav til visuelle kvaliteter (§ 29-1), tekniske krav (§ 29-2), krav til helse, miljø og sikkerhet (§ 29-3), avstandskrav til nabogrense (§ 29-4), og krav til tekniske installasjoner (§ 29-6).\n",
+      "topics": [
+        "byggetiltak",
+        "estetikk",
+        "visuelle kvaliteter",
+        "tekniske krav",
+        "avstandskrav",
+        "nabogrense",
+        "4-metersregelen",
+        "helse miljø sikkerhet",
+        "tilgjengelighet",
+        "universell utforming",
+        "installasjoner",
+        "heis"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-6",
+      "source_name": "Lovdata",
+      "date": "2015-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 29. Krav til tiltaket § 29-1. Utforming av tiltak Ethvert tiltak etter kapittel 20 skal prosjekteres og utføres slik at det etter kommunens skjønn innehar gode visuelle kvaliteter både i seg selv og i forhold til dets funksjon og dets bygde og naturlige omgivelser og plassering. Merknader - Kommunen har et skjønn knyttet til estetisk vurdering — «gode visuelle kvaliteter». - Bestemmelsen gir grunnlag for å stille krav til utforming, materialbruk og tilpasning. - Skjønnet er videre enn rent tekniske krav — det er en helhetsvurdering. - Kommunens skjønn kan overprøves av statsforvalteren, men det gis normalt en viss margin. --- § 29-2. Krav til byggetiltak Byggetiltak skal prosjekteres og utføres slik at det ferdige tiltaket oppfyller krav til sikkerhet, helse, miljø, energi, bærekraft og tilgjengelighet. Departementet gir forskrift om tekniske krav til byggverk og byggearbeid. Merknader - TEK17 Byggteknisk forskrift er gitt med hjemmel i denne bestemmelsen. - Alle tekniske krav i TEK17 er dermed krav «i medhold av loven». - Dispensasjon fra tekniske krav følger reglene i kap. 19 eller § 31-2 for eksisterende byggverk. --- § 29-3. Krav til universell utforming og forsvarlighet Tiltak etter kapittel 20 skal innenfor sin funksjon være universelt utformet i samsvar med forskrift. Tiltak skal ikke virke skjemmende, være til fare for eller urimelig ulempe for omgivelsene. Merknader - Universell utforming er et gjennomgående krav for nye tiltak. - TEK17 kap. 12 konkretiserer kravene planløsning, tilgjengelighet. - «Ikke til fare» er en selvstendig bestemmelse utover de tekniske kravene. --- § 29-4. Byggverkets plassering, høyde og avstand fra nabogrense Byggverkets plassering, herunder høydeplassering, og byggverkets høyde skal godkjennes av kommunen. Kommunen skal påse at veglovas bestemmelser om avkjøring og frisiktsoner mot vei er fulgt. Hvis ikke annet er bestemt i plan, skal byggverk ha en avstand fra nabogrense som minst svarer til byggverkets halve høyde og ikke under 4 meter. Kommunen kan godkjenne at byggverk plasseres nærmere nabogrense enn nevnt i andre ledd eller i nabogrense: a når eier av naboeiendommen har gitt skriftlig samtykke, eller b ved oppføring av frittliggende garasje, uthus og lignende mindre tiltak. For garasje, uthus o.l. som kommunen kan godkjenne plassert nærmere nabogrense enn 4 meter eller i nabogrense, gjelder i tillegg tekniske krav fastsatt i forskrift. Merknader - 4-metersregelen er en av de mest praktiserte bestemmelsene i bygningsretten. - Regelen gjelder bare «hvis ikke annet er bestemt i plan» — reguleringsplan kan sette andre avstandskrav. - Nabosamtykke bokstav a gjør det mulig å plassere nærmere enn 4 meter. - Garasje/uthus bokstav b kan godkjennes i nabogrense — med særskilte tekniske krav brann, etc.. - Byggverkets halve høyde kan gi strengere krav enn 4 meter for høye bygg. --- § 29-5. Tekniske krav til eksisterende byggverk Ved tiltak etter § 31-2, jf. § 20-1, kan kommunen sette krav om oppgradering "
+    },
+    {
+      "id": "dok:data:pbl-kap31",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Krav til eksisterende byggverk",
+      "short_title": "pbl. kap. 31",
+      "summary": "Kapittel 31 regulerer krav ved tiltak på eksisterende byggverk. § 31-2 er sentral: ved hovedombygging eller bruksendring kan kommunen kreve oppgradering til gjeldende tekniske krav. § 31-3 gir hjemmel for pålegg om utbedring av bestående byggverk. § 31-6 regulerer bruksendring og riving av bolig.\n",
+      "topics": [
+        "eksisterende byggverk",
+        "hovedombygging",
+        "bruksendring",
+        "oppgradering",
+        "pålegg",
+        "tekniske krav",
+        "tilstandsvurdering",
+        "vedlikehold",
+        "riving av bolig",
+        "TEK17"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-8",
+      "source_name": "Lovdata",
+      "date": "2021-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 31. Krav til eksisterende byggverk § 31-1. Ivaretakelse av kulturell verdi ved arbeid på bestående byggverk Kommunen kan stille krav om at bestående byggverk som har historisk, arkitektonisk eller annen kulturell verdi, ikke skal endres eller rives uten tillatelse. Merknader - Gir vern utover kulturminneloven — kommunen kan stille krav til bevaring. - Krever at det foreligger en konkret kulturell verdi. --- § 31-2. Tiltak på eksisterende byggverk For tiltak på eksisterende byggverk gjelder følgende: Ved hovedombygging, bruksendring og oppføring av tilbygg gjelder kravene i kapittel 29 og 30 og tekniske krav fastsatt i medhold av disse, for den delen av byggverket som tiltaket gjelder. Kommunen kan godkjenne at det settes andre krav enn de som følger av loven med forskrifter, herunder at det settes krav tilpasset byggverkets alder, formål, konstruksjon og plassering, dersom det er forsvarlig ut fra sikkerhet, helse og miljø. Merknader - Hovedombygging: Når tiltaket er så omfattende at hele eller vesentlige deler av byggverket fornyes, utløses krav til gjeldende TEK17. - Bruksendring: Endring fra f.eks. kontor til bolig utløser krav til den nye bruken. - Tilbygg: Kravene gjelder for tilbygget, ikke nødvendigvis for eksisterende del. - Kommunens skjønn: Kommunen kan sette tilpassede krav — lavere enn TEK17 — der det er forsvarlig. Dette er et viktig fleksibilitetsverktøy. - Skillet mellom ordinær oppussing/rehabilitering og hovedombygging er sentralt og ofte omtvistet. --- § 31-3. Pålegg om dokumentasjon og utbedring Kommunen kan gi pålegg om at eier av bestående byggverk skal dokumentere at byggverket er i forsvarlig stand, og om nødvendig utbedre byggverket. Merknader - Gir kommunen hjemmel for tilsynsbaserte pålegg på eksisterende bygg. - Aktuelt ved fare for beboere eller omgivelser. - Eier bærer kostnadene. --- § 31-4. Pålegg om og forbud mot bruk Kommunen kan gi pålegg om at bruk av byggverk som er i strid med bestemmelser gitt i eller i medhold av denne loven, skal opphøre. Kommunen kan i tillegg gi forbud mot bruk av byggverket. Merknader - Bruksforbud er et inngripende tiltak og forutsetter at bruken er ulovlig. - Kan kombineres med pålegg om utbedring § 31-3. --- § 31-5. Hovedombygging Departementet kan gi forskrift om hva som skal regnes som hovedombygging. Merknader - Hovedombygging er et sentralt terskelbegrep som avgjør om gjeldende tekniske krav utløses. - Begrepet er utviklet gjennom praksis og forarbeider, men kan presiseres i forskrift. --- § 31-6. Bruksendring og riving av bolig I boligområder kan kommunen avslå søknad om bruksendring fra bolig til annet formål, og søknad om riving av bolig, dersom det etter kommunens skjønn er behov for boligen. Merknader - Beskytter boligmassen i boligområder. - Kommunen må begrunne avslaget med et konkret behov for boligen. - Politisk skjønn med vekt på boligpolitiske hensyn."
+    },
+    {
+      "id": "dok:data:pbl-kap32",
+      "type": "law_text",
+      "law_source": "data",
+      "label": "Ulovlighetsoppfølging",
+      "short_title": "pbl. kap. 32",
+      "summary": "Kapittel 32 regulerer kommunens plikt til å forfølge ulovlige forhold, herunder pålegg om retting eller stans (§ 32-3), tvangsmulkt (§ 32-5), forelegg (§ 32-6), og overtredelsesgebyr (§ 32-8). Kommunen har som utgangspunkt plikt til å forfølge overtredelser (§ 32-1).\n",
+      "topics": [
+        "ulovlighetsoppfølging",
+        "pålegg",
+        "retting",
+        "stans",
+        "tvangsmulkt",
+        "forelegg",
+        "overtredelsesgebyr",
+        "ulovlig bygging",
+        "håndhevelse",
+        "foreldelsesfrist"
+      ],
+      "source_url": "https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-9",
+      "source_name": "Lovdata",
+      "date": "2021-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 32. Ulovlighetsoppfølging § 32-1. Plikt til å forfølge ulovlige forhold Kommunen skal forfølge overtredelser av bestemmelser gitt i eller i medhold av denne loven med mindre overtredelsen er av bagatellmessig betydning. Merknader - Kommunen har som hovedregel plikt til å forfølge ulovlige forhold — det er ikke valgfritt. - Unntaket er «bagatellmessig betydning» — et snevert unntak. - Plikten gjelder uavhengig av om overtredelsen er oppdaget gjennom tilsyn, naboklager eller på annen måte. --- § 32-2. Forhåndsvarsel Før det treffes vedtak om pålegg, skal kommunen gi forhåndsvarsel etter forvaltningsloven § 16. I forhåndsvarselet skal det gis en frist for å uttale seg. Merknader - Forhåndsvarsel er obligatorisk — manglende varsel er en saksbehandlingsfeil. - Gir den ansvarlige mulighet til å rette frivillig eller komme med innsigelser. --- § 32-3. Pålegg om retting og stans Kommunen kan gi den ansvarlige pålegg om retting av ulovlig forhold. Kommunen kan også gi pålegg om stans av arbeid som er i strid med bestemmelser i eller i medhold av denne lov. I tilfeller der et ulovlig arbeid kan medføre fare eller vesentlig ulempe, kan kommunen kreve umiddelbar stans uten forhåndsvarsel. Merknader - Rettingspålegg: Den ansvarlige må bringe forholdet i lovlig stand, f.eks. rive ulovlig oppført tilbygg. - Stansingspålegg: Pågående ulovlig arbeid skal opphøre. - Umiddelbar stans uten varsel er forbeholdt tilfeller med fare eller vesentlig ulempe. - Adressaten er «den ansvarlige» — kan være tiltakshaver, eier, eller ansvarlig foretak. --- § 32-4. Pålegg om stans og opphør av bruk Der et ulovlig forhold medfører fare, kan kommunen gi pålegg om opphør av bruk og stans av arbeid. Merknader - Supplerer § 32-3 — rettet mot farlige ulovlige forhold. - Kan innebære at bygget ikke kan brukes inntil forholdet er rettet. --- § 32-5. Tvangsmulkt Kommunen kan fastsette tvangsmulkt for å få gjennomført et pålegg etter dette kapitlet. Tvangsmulkten kan fastsettes som en engangsmulkt eller som en løpende mulkt. Merknader - Tvangsmulkt er et pressmiddel for å sikre etterlevelse av pålegg. - Løpende mulkt løper per dag/uke inntil pålegget er oppfylt. - Engangsmulkt forfaller ved en bestemt dato dersom pålegget ikke er oppfylt. - Tvangsmulkt er ikke straff — det er et administrativt pressmiddel. - Kan bli svært kostbart over tid ved løpende mulkt. --- § 32-6. Forelegg om plikt til å etterkomme pålegg Hvis pålegg om retting ikke etterleves, kan kommunen utferdige forelegg etter reglene i tvangsfullbyrdelsesloven. Forelegget kan omfatte rett for kommunen til å gjennomføre tiltaket for den ansvarliges regning. Merknader - Gir kommunen mulighet til å fysisk gjennomføre retting f.eks. rive for eiers regning. - Forutsetter at pålegg og tvangsmulkt ikke har ført frem. - Kostnadene belastes den ansvarlige. --- § 32-7. Opphevet --- § 32-8. Overtredelsesgebyr Kommunen kan ilegge overtredelsesgebyr til den som forsettlig eller uaktsomt overtrer bestemmelser gitt i eller i medhold "
+    },
+    {
+      "id": "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "type": "preparatory_work",
+      "law_source": "data",
+      "label": "Ot.prp. nr. 32 (2007-2008) — Om dispensasjon (kapittel 19)",
+      "short_title": "Ot.prp. nr. 32 (2007-2008) kap. 19",
+      "summary": "Forarbeidene til plan- og bygningslovens dispensasjonsbestemmelser (kap. 19). Proposisjonen drøfter de to kumulative vilkårene i § 19-2, «kan»-skjønnet, relevante fordeler og ulemper, forholdet til plansystemet, og skillet mellom dispensasjon fra planer og fra tekniske krav.\n",
+      "topics": [
+        "dispensasjon",
+        "forarbeider",
+        "kan-skjønn",
+        "vesentlig tilsidesatt",
+        "klart større",
+        "personlige fordeler",
+        "plankrav",
+        "100-metersbeltet",
+        "kommunalt selvstyre"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
+      "source_name": "Regjeringen",
+      "date": "2008-02-29",
+      "status": "gjeldende",
+      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Dispensasjonsbestemmelsene Merk: Dette er et strukturert sammendrag av forarbeidene til plan- og bygningslovens kapittel 19 om dispensasjon. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/. Bakgrunn Ot.prp. nr. 32 2007-2008 er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008. Dispensasjonsbestemmelsene ble plassert her ikke i Ot.prp. nr. 45 om byggesaksdelen fordi de er felles for plan- og byggesaker. Drøftelsen finnes i punkt 5.7 generell diskusjon og punkt 6.19 spesialmerknader til §§ 19-1 til 19-4, s. 242-243. Lovforslaget bygger særlig på: - NOU 2003:14 — Bedre kommunal og regional planlegging Planlovutvalget — ønsket innstramming av dispensasjon fra planer og strandsonevernet - NOU 2003:24 — Mer effektiv bygningslovgivning Bygningslovutvalget - NOU 2005:12 — Mer effektiv bygningslovgivning II — noterte at eldre, utdaterte planer ofte nødvendiggjør dispensasjon Dispensasjonsbestemmelsene ble drøftet inngående fordi de erstatter den tidligere § 7 i plan- og bygningsloven av 1985, som hadde det vage kriteriet «særlige grunner». Proposisjonen representerer en innstramming av dispensasjonsadgangen. Overordnede hensyn Departementet la vekt på å finne en balanse mellom: 1. Fleksibilitet: Dispensasjon er nødvendig fordi lovregler og planer ikke kan forutse alle situasjoner. Rimelighets- og rettferdighetshensyn kan tale for unntak fra strenge regler. 2. Respekt for plansystemet: Dispensasjon skal være et unntak, ikke en alternativ reguleringsform. Utstrakt bruk av dispensasjon undergraver plansystemets legitimitet og forutsigbarhet. 3. Rettssikkerhet: Vilkårene for dispensasjon bør være klarere enn i den tidligere loven, slik at det blir enklere å forutsi utfallet og etterprøve vedtak. § 19-2 — Dispensasjonsvilkårene Første vilkår: Ikke vesentlig tilsidesetting Departementet uttaler at vilkåret om at hensynene bak bestemmelsen ikke kan bli vesentlig tilsidesatt utgjør en absolutt skranke: Det gjelder et overordnet krav om at hensynet bak den bestemmelsen det dispenseres fra ikke må bli vesentlig tilsidesatt. I tillegg må det heller ikke dispenseres dersom hensynene i formålsbestemmelsen settes vesentlig til side. Dette er en rettslig ramme for dispensasjonsmyndigheten som ikke kan fravikes. Praktisk innebærer dette: - Hensynene bak bestemmelsen må identifiseres konkret i det enkelte tilfelle - Vurderingen er om hensynene tilsidesettes vesentlig — en viss tilsidesetting kan aksepteres - Både hensynene bak den aktuelle bestemmelsen og hensynene i formålsbestemmelsen § 1-1 må vurderes - Vilkåret er ment som en sikkerhetsventil som gjør at dispensasjon aldri kan gis der det ville stride fundamentalt mot lovens formål Andre vilkår: Fordeler klart større enn ulemper Departementet hevet terskelen fra alminnelig interesseovervekt som gjaldt under den gamle § 7 til kvalifisert interesseovervekt s. 242: «Dagens § 7 blir praktisert slik at de"
+    },
+    {
+      "id": "dok:data:prop-169-l-2020-2021",
+      "type": "preparatory_work",
+      "law_source": "data",
+      "label": "Prop. 169 L (2020-2021) — Endringer i plan- og bygningsloven m.m. (dispensasjon)",
+      "short_title": "Prop. 169 L (2020-2021)",
+      "summary": "Proposisjonen om endring av dispensasjonsbestemmelsen i pbl. § 19-2. Tre sentrale endringer: «etter en samlet vurdering» fjernes fra andre ledd, fjerde ledd (strengere krav for planer) oppheves, og nasjonale/regionale interesser føyes til som skranke i første ledd. Formålet var forenkling og klargjøring, men endringene har reist tolkningsspørsmål.\n",
+      "topics": [
+        "dispensasjon",
+        "forarbeider",
+        "lovendring 2021",
+        "samlet vurdering",
+        "enkeltvis vurdering",
+        "nasjonale interesser",
+        "regionale interesser",
+        "forenkling"
+      ],
+      "source_url": "https://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2862625/",
+      "source_name": "Regjeringen",
+      "date": "2021-04-16",
+      "status": "gjeldende",
+      "text_snippet": "Prop. 169 L 2020-2021 — Endringer i dispensasjonsbestemmelsen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2862625/. Bakgrunn Regjeringen Solberg fremmet proposisjonen som del av arbeidet med å forenkle plan- og bygningsloven. Målet var å gjøre dispensasjonsbestemmelsen enklere å praktisere, uten å senke terskelen for dispensasjon i strid med nasjonale og regionale interesser. Endringene trådte i kraft 1. juli 2021 lov 18. juni 2021 nr. 120. De tre endringene 1. «Etter en samlet vurdering» fjernes andre ledd Før endringen lød § 19-2 andre ledd, andre setning: «I tillegg må fordelene ved å gi dispensasjon være klart større enn ulempene etter en samlet vurdering.» Etter endringen: «Fordelene ved å gi dispensasjon skal være klart større enn ulempene.» Departementets begrunnelse Departementet mente at formuleringen «etter en samlet vurdering» hadde skapt uklarhet om hvordan flere samtidige dispensasjoner skal behandles. Var det slik at fordeler fra én dispensasjon kunne «veies opp» mot ulemper fra en annen? Departementet ønsket å forenkle: «Departementet mener at fjerning av formuleringen 'etter en samlet vurdering' vil forenkle praktiseringen av bestemmelsen. De materielle kravene i bestemmelsen endres ikke.» Tolkningsspørsmålet som oppstod Fjerningen har imidlertid skapt et nytt tolkningsspørsmål: Skal fordeler og ulemper nå vurderes enkeltvis for hver dispensasjon, eller kan de fortsatt vurderes samlet? KDD har uttalt seg om dette i tolkningsuttalelse av 2025 uten å gi et entydig svar se kdd-2025-dispensasjon-samlet-enkeltvis. 2. Fjerde ledd oppheves Det tidligere fjerde leddet stilte strengere krav ved dispensasjon fra planer, plankrav og strandsonevernet § 1-8: «Ved vurderingen av om det skal gis dispensasjon fra planer skal det legges særlig vekt på statlige og regionale rammer og mål. Kommunen bør heller ikke dispensere fra planer, lovens bestemmelser om plankrav og forbudet i § 1-8 når ... statlig og regional myndighet har uttalt seg negativt om dispensasjonssøknaden.» Departementets begrunnelse Departementet mente at fjerde ledd var overflødig etter at nasjonale og regionale interesser nå er eksplisitt nevnt i første ledd: «Departementet foreslår å oppheve fjerde ledd. ... De hensynene som fjerde ledd var ment å ivareta, ivaretas gjennom endringen i første ledd.» Praktisk betydning Opphevelsen betyr at: - Det formelle skillet mellom dispensasjon fra planer vs. lov/forskrift er redusert - Den eksplisitte «bør»-regelen om å følge statlige/regionale myndigheters negative uttalelser er borte - Men de materielle kravene skal etter departementets syn være de samme 3. Nasjonale og regionale interesser i første ledd Ny formulering i § 19-2 første ledd: «Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig til"
+    },
+    {
+      "id": "dok:data:sak10-kap2-4",
+      "type": "regulation_text",
+      "law_source": "data",
+      "label": "Søknadssystemet — tiltak uten og med søknadsplikt",
+      "short_title": "SAK10 kap. 2-4",
+      "summary": "Kapitlene 2-4 i SAK10 presiserer søknadssystemet i pbl. kap. 20. Kapittel 2 angir hvilke tiltak som er unntatt fra søknadsplikt (f.eks. frittliggende bygning inntil 50 m²). Kapittel 3 regulerer tiltak som tiltakshaver selv kan søke om. Kapittel 4 regulerer tiltak som krever ansvarlige foretak.\n",
+      "topics": [
+        "søknadsplikt",
+        "unntak fra søknadsplikt",
+        "frittliggende bygning",
+        "garasje",
+        "uthus",
+        "tilbygg",
+        "terrasse",
+        "støttemur",
+        "gjerde",
+        "bod",
+        "tiltakshaver",
+        "ansvarlig foretak",
+        "50 kvadratmeter",
+        "15 kvadratmeter",
+        "1 meter fra nabogrense"
+      ],
+      "source_url": "https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_2",
+      "source_name": "Lovdata",
+      "date": "2015-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 2-4. Søknadssystemet Kapittel 2. Tiltak som ikke krever søknad og tillatelse § 4-1. Tiltak som er unntatt fra søknadsplikt Følgende tiltak er unntatt fra kravet om byggesøknad: a Frittliggende bygning inntil 50 m² Oppføring, plassering, vesentlig endring, vesentlig reparasjon eller riving av frittliggende bygning på bebygd eiendom. Bygningen kan ha maks én etasje og kan i tillegg være underbygget med kjeller. Vilkår: - Samlet bruksareal BRA eller bebygd areal BYA skal ikke overstige 50 m² - Mønehøyde maks 4,0 m og gesimshøyde maks 3,0 m - Bygningen kan ikke brukes til beboelse overnatting - Avstand til annen bygning på eiendommen skal ikke være mindre enn 1,0 m - Avstand til nabogrense minimum 1,0 m med mindre kommunen har godkjent plassering i nabogrense - Tiltaket skal ikke plasseres over ledninger i grunnen - Tiltaket skal være i samsvar med plan b Tilbygg inntil 15 m² Oppføring, plassering, vesentlig endring, vesentlig reparasjon eller riving av tilbygg der verken samlet bruksareal eller bebygd areal er over 15 m². Vilkår: - BRA og BYA maks 15 m² - Avstand til nabogrense minimum 4,0 m - I samsvar med plan c Levegger, terrasser og lignende - Levegg med høyde inntil 1,8 m og lengde inntil 10,0 m, plassert inntil 1,0 m fra nabogrense - Levegg med høyde inntil 1,8 m og lengde inntil 5,0 m, plassert i nabogrense - Terrasse med høyde inntil 1,0 m over ferdig planert terreng, ikke nærmere nabogrense enn 1,0 m d Mindre tiltak utendørs - Intern vei og parkeringsplass for eiendommens bruk ikke i strid med plan - Biloppstillingsplasser for eiendommens bruk - Mindre forstøtningsmur inntil 1,0 m høyde, minst 1,0 m fra nabogrense, eller inntil 1,5 m høyde minst 4,0 m fra nabogrense - Mindre fylling eller planering inntil 3,0 m fra nabogrense, maks 1,0 m avvik fra opprinnelig terreng; inntil 1,0 m fra nabogrense, maks 0,5 m avvik - Antenne med høyde inntil 5,0 m - Mindre stålskorstein e Gjerde, skillevegg og innhegning - Gjerde ikke tett med høyde inntil 1,5 m — ikke søknadspliktig - Tette gjerder med inntil 0,5 m åpning med høyde inntil 1,8 m, plassert inntil nabogrense Merknader — Viktige presiseringer - Unntatt søknadsplikt betyr IKKE unntatt fra materielle krav: Tiltaket må fortsatt være i samsvar med plan, tekniske krav og veglova. - Meldeplikt til kommunen: Tiltak etter § 4-1 bokstav a og b skal meldes til kommunen senest 4 uker etter ferdigstillelse for oppdatering av kart og matrikkel. - Kommunen kan i reguleringsplan innskrenke unntakene — f.eks. kreve søknadsplikt for alle tiltak i et bevaringsområde. - Tiltaket må ikke stride mot plan: Dersom reguleringsplanen setter strengere krav enn SAK10, gjelder plankravene. - Unntakene gjelder bare for bebygd eiendom — man kan ikke sette opp en 50 m²-bygning på ubebygd tomt uten søknad. --- Kapittel 3. Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver § 3-1. Tiltak som kan forestås av tiltakshaver Følgende tiltak kan forestås av tiltakshaver selv uten bruk av ansvarlige for"
+    },
+    {
+      "id": "dok:data:tek17-kap11",
+      "type": "regulation_text",
+      "law_source": "data",
+      "label": "Sikkerhet ved brann",
+      "short_title": "TEK17 kap. 11",
+      "summary": "Kapittel 11 stiller krav til brannsikkerhet i byggverk, herunder brannklasser og risikoklasser (§ 11-2/11-3), bæreevne ved brann (§ 11-4), brannseksjonering (§ 11-7), rømningsveier (§ 11-11 til 11-16), og brannalarmanlegg og slokkeutstyr (§ 11-12). Reglene er sentrale for alle byggetiltak og krever ofte brannteknisk prosjektering.\n",
+      "topics": [
+        "brann",
+        "brannsikkerhet",
+        "brannklasse",
+        "risikoklasse",
+        "rømningsvei",
+        "brannseksjonering",
+        "bæreevne",
+        "brannalarm",
+        "sprinkler",
+        "branncelleInndeling",
+        "brannmotstand",
+        "brannteknisk prosjektering",
+        "preaksepterte ytelser"
+      ],
+      "source_url": "https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_6",
+      "source_name": "Lovdata",
+      "date": "2022-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 11. Sikkerhet ved brann § 11-1. Sikkerhet ved brann Byggverk skal prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet ved brann for personer som oppholder seg i eller på byggverket, og for materielle verdier. Merknader - Overordnet formålsbestemmelse for hele kapitlet. - Kravene gjelder for alle byggverk, men omfanget varierer med brannklasse og risikoklasse. --- § 11-2. Risikoklasser Byggverk, eller del av byggverk, skal ut fra den trussel en brann kan innebære for skade på liv og helse og ut fra den forutsatte bruken, plasseres i risikoklasser etter tabellen i VTEK17. Risikoklasser 1-6: - Risikoklasse 1: Liten risiko garasje, lager uten fast arbeidsplass - Risikoklasse 2: Kontorer, industri med fast arbeidsplass - Risikoklasse 3: Bolig, fritidsbolig - Risikoklasse 4: Barnehage, skole, forsamlingslokale dagbruk - Risikoklasse 5: Hotell, sykehjem, overnattingssteder - Risikoklasse 6: Sykehus, fengsel personer som ikke kan rømme selv Merknader - Risikoklassen avgjør kravsnivået for rømning, branncelleinndeling, brannalarm etc. - Blandet bruk gir den høyeste risikoklassen for den relevante delen. --- § 11-3. Brannklasser Byggverk skal ut fra konsekvensen en brann kan innebære, plasseres i brannklasser etter tabellen i VTEK17. Brannklasser 1-4: - Brannklasse 1 BKL 1: Liten konsekvens småhus, garasje - Brannklasse 2 BKL 2: Middels konsekvens boligblokk inntil 4 etasjer - Brannklasse 3 BKL 3: Stor konsekvens store bygg, høyhus - Brannklasse 4 BKL 4: Særlig stor konsekvens sykehus, høyhus over 23 m Merknader - Brannklassen avgjør krav til bærende konstruksjoners brannmotstand og materialbruk. - Høyere brannklasse = strengere krav til brannmotstand REI-krav. - Etasjeantall og risikoklass i kombinasjon bestemmer brannklassen. --- § 11-4. Bæreevne og stabilitet Hovedbæresystemet skal dimensjoneres for å opprettholde sin bæreevne i den tiden som er nødvendig for å rømme og redde personer i og på byggverket. Merknader - Bæreevne ved brann angis som R-krav f.eks. R 30, R 60, R 90, R 120. - R 30 betyr at konstruksjonen skal beholde sin bæreevne i minst 30 minutter ved brann. - Kravsnivået avhenger av brannklassen BKL 1 = lavere, BKL 4 = høyere krav. --- § 11-5. Sikkerhet ved eksplosjon Der det er fare for eksplosjon, skal byggverket prosjekteres og utføres slik at skade begrenses. --- § 11-6. Tiltak mot brannspredning mellom byggverk Byggverk skal plasseres eller utføres slik at。。det er liten fare for brannspredning mellom byggverk. Der den innbyrdes avstanden mellom byggverk er mindre enn 8 meter, skal det dokumenteres at det er liten fare for brannspredning. Merknader - 8-metersregelen: Avstand under 8 meter krever dokumentasjon brannvegg, materialkrav e.l.. - Særlig aktuelt ved plassering i nabogrense sammenheng med pbl. § 29-4. - Brannteknisk prosjektering kan vise at kortere avstand er forsvarlig. --- § 11-7. Brannseksjonering Byggverk skal deles i brannseksjoner slik at brann innenfor en seksjon ikke skal gi urimelig store øk"
+    },
+    {
+      "id": "dok:data:tek17-kap5",
+      "type": "regulation_text",
+      "law_source": "data",
+      "label": "Grad av utnytting",
+      "short_title": "TEK17 kap. 5",
+      "summary": "Kapittel 5 definerer beregningsreglene for grad av utnytting, herunder bebygd areal (BYA), bruksareal (BRA), prosent bebygd areal (%-BYA), prosent bruksareal (%-BRA) og tillatt bruksareal (T-BRA). Reglene er avgjørende for å fastslå om et tiltak er i samsvar med planbestemmelser om utnyttingsgrad.\n",
+      "topics": [
+        "grad av utnytting",
+        "BYA",
+        "BRA",
+        "bebygd areal",
+        "bruksareal",
+        "utnyttingsgrad",
+        "tomteutnyttelse",
+        "prosent bebygd areal",
+        "etasjeantall",
+        "gesimshøyde",
+        "mønehøyde",
+        "parkeringsareal"
+      ],
+      "source_url": "https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_3",
+      "source_name": "Lovdata",
+      "date": "2022-07-01",
+      "status": "gjeldende",
+      "text_snippet": "Kapittel 5. Grad av utnytting § 5-1. Definisjoner I dette kapittel menes med: a Bebygd areal BYA: Det areal som byggverk, overbygd åpent areal og konstruksjoner over bakken opptar av terrenget. Bebygd areal beregnes etter Norsk Standard NS-3940. b Bruksareal BRA: Bruttoareal minus arealet som opptas av yttervegger. Bruksareal beregnes etter NS-3940. c Prosent bebygd areal %-BYA: Forholdet mellom bebygd areal og tomtens areal, angitt i prosent. d Prosent bruksareal %-BRA: Forholdet mellom bruksareal og tomtens areal, angitt i prosent. e Tillatt bruksareal T-BRA: En øvre grense for tillatt bruksareal på en tomt. Merknader - Beregningsreglene i TEK17 kap. 5 er avgjørende for å tolke planbestemmelser om utnyttingsgrad. - Reguleringsplaner angir typisk maksimal BYA f.eks. «%-BYA = 30 %» eller BRA. - NS-3940 er den underliggende standarden for arealberegning. --- § 5-2. Bebygd areal BYA Bebygd areal beregnes etter NS-3940 og omfatter: - Bygningens fotavtrykk projisert areal - Overbygde åpne arealer f.eks. carport, overbygget terrasse - Konstruksjoner over bakken som dekker underliggende terreng Følgende medregnes ikke i BYA: - Takutstikk inntil 1,0 m - Åpent balkongutspring - Nødvendige konstruksjoner for tilgjengelighet ramper o.l. Merknader - BYA måles som projeksjon av bygningens yttervegg ned på terrenget. - Kjelleretasje under terreng teller normalt ikke med i BYA. - Carport teller som BYA den dekker terrenget selv om den er åpen. --- § 5-3. Bruksareal BRA Bruksareal beregnes etter NS-3940 og omfatter arealet innenfor ytterveggenes innside for alle plan og etasjer. Følgende medregnes i BRA: - Alle oppholdsrom - Bodarealer - Tekniske rom - Felles kommunikasjonsareal trapper, korridorer - Innglassede balkonger Følgende medregnes ikke i BRA: - Arealer med takhøyde under 1,9 m men under 0,6 m teller aldri - Åpne balkonger Merknader - BRA er det mest brukte arealbergepet i byggesaker. - Skillet mellom P-ROM primærrom og S-ROM sekundærrom er relevant for boligsalg, men ikke for TEK17s beregningsregler. --- § 5-4. Etasjeantall, gesims- og mønehøyde Gesimshøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til skjæringen mellom ytterveggens ytre flate og takflaten. Mønehøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til mønet. Merknader - Gesims- og mønehøyde er ofte regulert i planbestemmelser. - «Planert terrengs gjennomsnittsnivå» er utgangspunktet — ikke opprinnelig terreng og ikke ferdig terreng. - På skrå tomter kan beregningen bli kompleks. - Etasjeantall teller alle etasjer inkludert kjeller og loft der disse oppfyller kravene i § 5-4. --- § 5-5. Parkering Parkeringsareal beregnes etter NS-3940. Kommunen fastsetter krav til parkering i arealplan. Merknader - Parkeringskrav følger av reguleringsplan eller kommuneplanens arealdel. - TEK17 gir beregningsreglene, men selve kravet antall plasser per boenhet/areal fastsettes i plan. - Parkeringsareal kan inngå i BYA og/eller BRA avhengig av utforming."
     },
     {
       "id": "tema:ansvarsrett",
@@ -34367,6 +34959,970 @@
         "begrep:reguleringsplan",
         "begrep:tillatelse"
       ]
+    },
+    {
+      "id": "he:data:ot-prp-32-2007-2008-dispensasjon",
+      "document": "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "sections": [
+        {
+          "id": "lov:pbl§1-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:plankrav",
+        "begrep:reguleringsplan",
+        "begrep:tilgjengelighet"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:prop-169-l-2020-2021",
+        "dok:data:kdd-2024-dispensasjon-relevante-fordeler"
+      ]
+    },
+    {
+      "id": "he:data:prop-169-l-2020-2021",
+      "document": "dok:data:prop-169-l-2020-2021",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:plankrav"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:ot-prp-32-2007-2008-dispensasjon",
+        "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis"
+      ]
+    },
+    {
+      "id": "he:data:sak10-kap2-4",
+      "document": "dok:data:sak10-kap2-4",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:ansvarsrett",
+        "begrep:bra",
+        "begrep:bruksendring",
+        "begrep:bya",
+        "begrep:dispensasjon",
+        "begrep:eksisterende-byggverk",
+        "begrep:gesimshojde",
+        "begrep:levegg",
+        "begrep:parkering",
+        "begrep:reguleringsplan",
+        "begrep:soknadsplikt",
+        "begrep:tekniske-krav",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap20",
+        "dok:data:pbl-kap21",
+        "dok:data:pbl-kap29"
+      ]
+    },
+    {
+      "id": "he:data:tek17-kap5",
+      "document": "dok:data:tek17-kap5",
+      "sections": [
+        {
+          "id": "lov:pbl§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§5-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§5-5",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:boenhet",
+        "begrep:bra",
+        "begrep:bya",
+        "begrep:gesimshojde",
+        "begrep:kommuneplan",
+        "begrep:parkering",
+        "begrep:reguleringsplan",
+        "begrep:tilgjengelighet",
+        "begrep:utnyttingsgrad"
+      ],
+      "related": [
+        "dok:data:pbl-kap29",
+        "dok:data:pbl-kap20"
+      ]
+    },
+    {
+      "id": "he:data:tek17-kap11",
+      "document": "dok:data:tek17-kap11",
+      "sections": [
+        {
+          "id": "lov:pbl§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-11",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:boenhet",
+        "begrep:brannsikkerhet",
+        "begrep:garasje"
+      ],
+      "related": [
+        "dok:data:pbl-kap29",
+        "dok:data:vtek17-kap11"
+      ]
+    },
+    {
+      "id": "he:data:nml-kap2-prinsipper",
+      "document": "dok:data:nml-kap2-prinsipper",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§8-12",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:eksisterende-byggverk",
+        "begrep:forvaltningsrett",
+        "begrep:garasje",
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan",
+        "begrep:strandsone",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:pbl-1-8",
+        "dok:data:spr-strandsonen"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap1",
+      "document": "dok:data:pbl-kap1",
+      "sections": [
+        {
+          "id": "lov:pbl§1-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-6",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-7",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-9",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:bruksendring",
+        "begrep:dispensasjon",
+        "begrep:enkeltvedtak",
+        "begrep:forvaltningsrett",
+        "begrep:fradeling",
+        "begrep:kommuneplan",
+        "begrep:plankrav",
+        "begrep:reguleringsplan",
+        "begrep:strandsone",
+        "begrep:terrenginngrep",
+        "begrep:universell-utforming"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:nml-kap2-prinsipper",
+        "dok:data:spr-strandsonen",
+        "dok:data:kdd-2016-eldre-planer-strandsonen",
+        "dok:data:kdd-2019-byggegrense-strandsonen",
+        "dok:data:kdd-2025-dispensasjon-va-anlegg"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap19",
+      "document": "dok:data:pbl-kap19",
+      "sections": [
+        {
+          "id": "lov:pbl§1-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§19-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§19-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:bruksendring",
+        "begrep:dispensasjon",
+        "begrep:nabovarsling",
+        "begrep:plankrav",
+        "begrep:tilbakeforing",
+        "begrep:tilgjengelighet",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-1-1",
+        "dok:data:pbl-kap1",
+        "dok:data:nml-kap2-prinsipper",
+        "dok:data:ot-prp-32-2007-2008-dispensasjon",
+        "dok:data:prop-169-l-2020-2021",
+        "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+        "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+        "dok:data:kdd-2025-dispensasjon-va-anlegg",
+        "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+        "dok:data:kdd-2023-dispensasjon-vindkraft",
+        "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+        "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+        "dok:data:kdd-2019-byggegrense-strandsonen",
+        "dok:data:kdd-2016-eldre-planer-strandsonen",
+        "dok:data:spr-strandsonen",
+        "dok:data:h-2-14-innsigelse"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap20",
+      "document": "dok:data:pbl-kap20",
+      "sections": [
+        {
+          "id": "lov:pbl§2-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§20-6",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§28-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:ansvarsrett",
+        "begrep:bruksendring",
+        "begrep:dispensasjon",
+        "begrep:garasje",
+        "begrep:parkering",
+        "begrep:privatrettslig",
+        "begrep:soknadsplikt",
+        "begrep:terrenginngrep",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap21",
+        "dok:data:pbl-kap1",
+        "dok:data:sak10-kap2-4"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap21",
+      "document": "dok:data:pbl-kap21",
+      "sections": [
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-6",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-8",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§21-9",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:bortfall-tillatelse",
+        "begrep:dispensasjon",
+        "begrep:ferdigattest",
+        "begrep:forhandskonferanse",
+        "begrep:igangsettingstillatelse",
+        "begrep:midlertidig-brukstillatelse",
+        "begrep:nabovarsling",
+        "begrep:privatrettslig",
+        "begrep:rammetillatelse",
+        "begrep:reguleringsplan",
+        "begrep:rekkefolgekrav",
+        "begrep:samordningsplikt",
+        "begrep:strandsone",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap20",
+        "dok:data:pbl-kap1"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap29",
+      "document": "dok:data:pbl-kap29",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-6",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-7",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§29-9",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:boenhet",
+        "begrep:dispensasjon",
+        "begrep:eksisterende-byggverk",
+        "begrep:estetikk",
+        "begrep:garasje",
+        "begrep:nabosamtykke",
+        "begrep:reguleringsplan",
+        "begrep:tekniske-krav",
+        "begrep:tilgjengelighet",
+        "begrep:tilsyn",
+        "begrep:universell-utforming"
+      ],
+      "related": [
+        "dok:data:pbl-kap20",
+        "dok:data:pbl-kap21",
+        "dok:data:tek17-kap5",
+        "dok:data:tek17-kap11",
+        "dok:data:tek17-kap12"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap31",
+      "document": "dok:data:pbl-kap31",
+      "sections": [
+        {
+          "id": "lov:pbl§31-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§31-6",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:bruksendring",
+        "begrep:eksisterende-byggverk",
+        "begrep:tekniske-krav",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap29",
+        "dok:data:pbl-kap20"
+      ]
+    },
+    {
+      "id": "he:data:pbl-kap32",
+      "document": "dok:data:pbl-kap32",
+      "sections": [
+        {
+          "id": "lov:pbl§32-1",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-10",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-2",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-3",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-4",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-5",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-6",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-7",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-8",
+          "relation": "hjemmel"
+        },
+        {
+          "id": "lov:pbl§32-9",
+          "relation": "hjemmel"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:forvaltningsrett",
+        "begrep:gebyr",
+        "begrep:overtredelsesgebyr",
+        "begrep:tekniske-krav",
+        "begrep:tillatelse",
+        "begrep:tilsyn",
+        "begrep:tvangsmulkt"
+      ],
+      "related": [
+        "dok:data:pbl-kap25",
+        "dok:data:pbl-kap20"
+      ]
+    },
+    {
+      "id": "he:data:h-2-14-dispensasjon",
+      "document": "dok:data:h-2-14-dispensasjon",
+      "sections": [
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§8-12",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:flom",
+        "begrep:ras",
+        "begrep:strandsone"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:spr-strandsonen"
+      ]
+    },
+    {
+      "id": "he:data:spr-strandsonen",
+      "document": "dok:data:spr-strandsonen",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§8-12",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:strandsone"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:pbl-1-8",
+        "dok:data:nml-kap2-prinsipper"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "document": "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-3",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:kommuneplan",
+        "begrep:strandsone",
+        "begrep:tilbakeforing"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:ot-prp-32-2007-2008-dispensasjon",
+        "dok:data:spr-strandsonen"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2023-dispensasjon-vindkraft",
+      "document": "dok:data:kdd-2023-dispensasjon-vindkraft",
+      "sections": [
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:reguleringsplan"
+      ],
+      "related": [
+        "dok:data:pbl-kap19"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "document": "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap19"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "document": "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "sections": [
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§6-4",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:reguleringsplan"
+      ],
+      "related": [
+        "dok:data:pbl-kap19"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+      "document": "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+        "dok:data:prop-169-l-2020-2021"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "document": "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§8-5",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:tillatelse"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:h-2-14-innsigelse"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2025-dispensasjon-va-anlegg",
+      "document": "dok:data:kdd-2025-dispensasjon-va-anlegg",
+      "sections": [
+        {
+          "id": "lov:pbl§1-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:dispensasjon",
+        "begrep:eksisterende-byggverk",
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan",
+        "begrep:strandsone",
+        "begrep:va-anlegg"
+      ],
+      "related": [
+        "dok:data:pbl-kap19",
+        "dok:data:spr-strandsonen"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2016-eldre-planer-strandsonen",
+      "document": "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:dispensasjon",
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan",
+        "begrep:strandsone"
+      ]
+    },
+    {
+      "id": "he:data:kdd-2019-byggegrense-strandsonen",
+      "document": "dok:data:kdd-2019-byggegrense-strandsonen",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [],
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:dispensasjon",
+        "begrep:kommuneplan",
+        "begrep:reguleringsplan",
+        "begrep:strandsone"
+      ]
     }
   ],
   "paragraph_index": {
@@ -34381,6 +35937,9 @@
       "dok:23_412-3",
       "dok:23_5177",
       "dok:24_969",
+      "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:pbl-kap1",
+      "dok:data:pbl-kap19",
       "dok:somb_2007_928",
       "dok:somb_2012_136",
       "dok:somb_2014_1190",
@@ -34419,6 +35978,7 @@
       "dok:22_3796-3",
       "dok:22_4566-6",
       "dok:23_4274-3",
+      "dok:data:pbl-kap1",
       "dok:id3077778",
       "dok:somb_2007_928",
       "dok:somb_2011_522",
@@ -34431,6 +35991,7 @@
       "dok:21_790-3",
       "dok:22_5049-8",
       "dok:23_5218",
+      "dok:data:pbl-kap1",
       "dok:id3004551",
       "dok:id3005348",
       "dok:somb_2007_928",
@@ -34441,6 +36002,7 @@
       "dok:17_1253-25",
       "dok:23_5218",
       "dok:24_969",
+      "dok:data:pbl-kap1",
       "dok:somb_2017_3924",
       "dok:somb_2019_1750",
       "dok:somb_2019_3688",
@@ -34459,6 +36021,7 @@
     "lov:pbl§1-5": [
       "dok:20_157-2",
       "dok:21_2860-2",
+      "dok:data:pbl-kap1",
       "dok:somb_2017_3013",
       "dok:somb_2022_4542"
     ],
@@ -34490,6 +36053,8 @@
       "dok:23_931-2",
       "dok:24_1648",
       "dok:24_3279",
+      "dok:data:kdd-2025-dispensasjon-va-anlegg",
+      "dok:data:pbl-kap1",
       "dok:id2971041",
       "dok:id2979859",
       "dok:id3077778",
@@ -34501,6 +36066,7 @@
       "dok:somb_2021_1831"
     ],
     "lov:pbl§1-7": [
+      "dok:data:pbl-kap1",
       "dok:somb_2012_1166",
       "dok:somb_2019_994"
     ],
@@ -34517,6 +36083,15 @@
       "dok:21_1713-3",
       "dok:23_5591-2",
       "dok:24_3279",
+      "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "dok:data:kdd-2019-byggegrense-strandsonen",
+      "dok:data:kdd-2025-dispensasjon-va-anlegg",
+      "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:pbl-kap1",
+      "dok:data:pbl-kap19",
+      "dok:data:prop-169-l-2020-2021",
+      "dok:data:spr-strandsonen",
       "dok:id2979859",
       "dok:somb_2011_2155",
       "dok:somb_2011_2256",
@@ -34540,6 +36115,7 @@
       "dok:16_2408-2",
       "dok:21_1713-3",
       "dok:23_5218",
+      "dok:data:pbl-kap1",
       "dok:somb_2014_3266",
       "dok:somb_2016_419",
       "dok:somb_2017_3924",
@@ -34577,6 +36153,7 @@
       "dok:somb_2011_591"
     ],
     "lov:pbl§11-1": [
+      "dok:data:tek17-kap11",
       "dok:id2609622",
       "dok:id2668777"
     ],
@@ -34587,11 +36164,18 @@
       "dok:somb_2021_894"
     ],
     "lov:pbl§11-11": [
+      "dok:data:tek17-kap11",
       "dok:somb_2014_2809",
       "dok:somb_2019_994",
       "dok:somb_2021_1831",
       "dok:somb_2021_4879",
       "dok:somb_2021_894"
+    ],
+    "lov:pbl§11-12": [
+      "dok:data:tek17-kap11"
+    ],
+    "lov:pbl§11-13": [
+      "dok:data:tek17-kap11"
     ],
     "lov:pbl§11-15": [
       "dok:somb_2015_3565"
@@ -34607,17 +36191,21 @@
     ],
     "lov:pbl§11-2": [
       "dok:16_5523-2",
+      "dok:data:tek17-kap11",
       "dok:id2609622",
       "dok:id2668777",
       "dok:id2668778"
     ],
     "lov:pbl§11-3": [
+      "dok:data:tek17-kap11",
       "dok:id2668777"
     ],
     "lov:pbl§11-4": [
+      "dok:data:tek17-kap11",
       "dok:somb_2015_1370"
     ],
     "lov:pbl§11-5": [
+      "dok:data:tek17-kap11",
       "dok:somb_2012_1175",
       "dok:somb_2012_956",
       "dok:somb_2017_1921",
@@ -34637,6 +36225,7 @@
       "dok:23_5177",
       "dok:24_797",
       "dok:25_920-2",
+      "dok:data:tek17-kap11",
       "dok:somb_2011_799, tidligere sak 2008_434",
       "dok:somb_2014_1065",
       "dok:somb_2017_142",
@@ -34651,6 +36240,7 @@
       "dok:22_3796-3",
       "dok:24_3279",
       "dok:24_797",
+      "dok:data:tek17-kap11",
       "dok:somb_2021_1831",
       "dok:somb_2021_4879",
       "dok:somb_2021_894",
@@ -34658,6 +36248,8 @@
     ],
     "lov:pbl§11-8": [
       "dok:21_2860-2",
+      "dok:data:spr-strandsonen",
+      "dok:data:tek17-kap11",
       "dok:somb_2012_1175",
       "dok:somb_2015_2090",
       "dok:somb_2018_4757"
@@ -34675,6 +36267,7 @@
       "dok:22_3796-3",
       "dok:23_1848",
       "dok:24_1648",
+      "dok:data:tek17-kap11",
       "dok:id3004551",
       "dok:id650376",
       "dok:somb_2012_1175",
@@ -34692,6 +36285,8 @@
       "dok:21_2119-3",
       "dok:21_790-3",
       "dok:24_1648",
+      "dok:data:kdd-2023-dispensasjon-vindkraft",
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
       "dok:somb_2011_2413",
       "dok:somb_2012_1852",
       "dok:somb_2018_3829",
@@ -34976,6 +36571,11 @@
       "dok:21_1713-3",
       "dok:21_790-3",
       "dok:22_734-2",
+      "dok:data:h-2-14-dispensasjon",
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:pbl-kap19",
+      "dok:data:spr-strandsonen",
       "dok:somb_2011_2256",
       "dok:somb_2011_709",
       "dok:somb_2014_314",
@@ -35022,6 +36622,20 @@
       "dok:24_2387",
       "dok:24_3279",
       "dok:24_4458",
+      "dok:data:h-2-14-dispensasjon",
+      "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "dok:data:kdd-2023-dispensasjon-vindkraft",
+      "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "dok:data:kdd-2025-dispensasjon-va-anlegg",
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "dok:data:nml-kap2-prinsipper",
+      "dok:data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:pbl-kap1",
+      "dok:data:pbl-kap19",
+      "dok:data:prop-169-l-2020-2021",
+      "dok:data:spr-strandsonen",
       "dok:id2609622",
       "dok:somb_2011_1023",
       "dok:somb_2011_1167",
@@ -35085,10 +36699,14 @@
     "lov:pbl§19-3": [
       "dok:14_1269-3",
       "dok:23_1487",
+      "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "dok:data:pbl-kap19",
       "dok:somb_2014_314",
       "dok:somb_2020_4737"
     ],
     "lov:pbl§19-4": [
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "dok:data:pbl-kap19",
       "dok:somb_2011_2256",
       "dok:somb_2018_4012",
       "dok:somb_2020_4737"
@@ -35104,6 +36722,7 @@
       "dok:21_790-3",
       "dok:22_2520-2",
       "dok:22_7365-2",
+      "dok:data:pbl-kap20",
       "dok:id3017031",
       "dok:id3025750",
       "dok:somb_2008_2300",
@@ -35214,6 +36833,10 @@
       "dok:24_2555",
       "dok:24_3279",
       "dok:24_562",
+      "dok:data:pbl-kap1",
+      "dok:data:pbl-kap20",
+      "dok:data:pbl-kap29",
+      "dok:data:sak10-kap2-4",
       "dok:id2922478",
       "dok:id2959512",
       "dok:id2971041",
@@ -35297,6 +36920,7 @@
       "dok:24_3279",
       "dok:24_562",
       "dok:24_797",
+      "dok:data:pbl-kap20",
       "dok:id2609601",
       "dok:id2922478",
       "dok:id2959512",
@@ -35340,6 +36964,7 @@
       "dok:22_6745-2",
       "dok:23_1820",
       "dok:23_2723-2",
+      "dok:data:pbl-kap20",
       "dok:id2917905",
       "dok:id2989935",
       "dok:id3059359",
@@ -35365,6 +36990,8 @@
       "dok:22_5989-2",
       "dok:22_6745-2",
       "dok:23_1820",
+      "dok:data:pbl-kap20",
+      "dok:data:pbl-kap21",
       "dok:id2917905",
       "dok:id3077778",
       "dok:somb_2007_2389",
@@ -35409,6 +37036,7 @@
       "dok:22_6745-2",
       "dok:24_1648",
       "dok:24_2555",
+      "dok:data:pbl-kap20",
       "dok:id2609601",
       "dok:id2917905",
       "dok:id2922478",
@@ -35433,6 +37061,7 @@
       "dok:21_790-3",
       "dok:22_1813-9",
       "dok:24_1648",
+      "dok:data:pbl-kap20",
       "dok:id2922478",
       "dok:id2971041",
       "dok:somb_2007_1086",
@@ -35448,7 +37077,8 @@
       "dok:24_744"
     ],
     "lov:pbl§21-1": [
-      "dok:08_2303-11"
+      "dok:08_2303-11",
+      "dok:data:pbl-kap21"
     ],
     "lov:pbl§21-10": [
       "dok:11_1426-3",
@@ -35469,7 +37099,8 @@
       "dok:24_2400-2",
       "dok:24_4458",
       "dok:25_359-4",
-      "dok:25_584-3"
+      "dok:25_584-3",
+      "dok:data:pbl-kap21"
     ],
     "lov:pbl§21-2": [
       "dok:12_5919",
@@ -35503,6 +37134,7 @@
       "dok:23_3505-4",
       "dok:23_4688-3",
       "dok:24_1787",
+      "dok:data:pbl-kap21",
       "dok:somb_2011_2256",
       "dok:somb_2018_4012"
     ],
@@ -35513,6 +37145,8 @@
       "dok:22_1002-2",
       "dok:22_675-2",
       "dok:22_7494-2",
+      "dok:data:pbl-kap19",
+      "dok:data:pbl-kap21",
       "dok:somb_2011_2256",
       "dok:somb_2024_246"
     ],
@@ -35548,6 +37182,7 @@
       "dok:24_1648",
       "dok:24_183-4",
       "dok:24_969",
+      "dok:data:pbl-kap21",
       "dok:id3004551",
       "dok:somb_2011_1557",
       "dok:somb_2011_1557b",
@@ -35580,6 +37215,7 @@
       "dok:22_6571-3",
       "dok:23_2199-2",
       "dok:23_4413-2",
+      "dok:data:pbl-kap21",
       "dok:somb_2020_4411",
       "dok:somb_2024_246"
     ],
@@ -35599,6 +37235,7 @@
       "dok:22_729-4b",
       "dok:23_3505-4",
       "dok:24_969",
+      "dok:data:pbl-kap21",
       "dok:somb_2011_1482",
       "dok:somb_2011_237",
       "dok:somb_2012_2545",
@@ -35642,6 +37279,8 @@
       "dok:24_4130",
       "dok:24_797",
       "dok:25_920-2",
+      "dok:data:pbl-kap21",
+      "dok:data:sak10-kap2-4",
       "dok:somb_2012_2498",
       "dok:somb_2013_2962",
       "dok:somb_2013_964, 2013_1686 og 2013_1687",
@@ -35655,6 +37294,7 @@
     ],
     "lov:pbl§21-8": [
       "dok:16_2557-2",
+      "dok:data:pbl-kap21",
       "dok:somb_2019_1262"
     ],
     "lov:pbl§21-9": [
@@ -35673,6 +37313,7 @@
       "dok:22_5049-8",
       "dok:24_183-4",
       "dok:24_969",
+      "dok:data:pbl-kap21",
       "dok:somb_2011_730",
       "dok:somb_2018_4760",
       "dok:somb_2020_5073",
@@ -35893,6 +37534,7 @@
       "dok:23_5906-2"
     ],
     "lov:pbl§28-2": [
+      "dok:data:pbl-kap20",
       "dok:somb_2007_450",
       "dok:somb_2007_506",
       "dok:somb_2010_108"
@@ -35919,6 +37561,7 @@
     "lov:pbl§29-1": [
       "dok:20_6671-4",
       "dok:22_4185-2",
+      "dok:data:pbl-kap29",
       "dok:id650376",
       "dok:somb_2015_561"
     ],
@@ -35936,6 +37579,7 @@
       "dok:22_1719-2",
       "dok:22_4185-2",
       "dok:23_5177",
+      "dok:data:pbl-kap29",
       "dok:id2922478",
       "dok:id3077776",
       "dok:somb_2012_215",
@@ -35944,6 +37588,7 @@
       "dok:somb_2024_5496"
     ],
     "lov:pbl§29-3": [
+      "dok:data:pbl-kap29",
       "dok:id2922478"
     ],
     "lov:pbl§29-4": [
@@ -36015,6 +37660,9 @@
       "dok:23_5591-2",
       "dok:24_2387",
       "dok:24_797",
+      "dok:data:pbl-kap20",
+      "dok:data:pbl-kap29",
+      "dok:data:tek17-kap11",
       "dok:id3077776",
       "dok:id650376",
       "dok:somb_2009_533",
@@ -36049,14 +37697,17 @@
       "dok:18_5344-13",
       "dok:22_3414-2",
       "dok:23_2527",
+      "dok:data:pbl-kap29",
       "dok:id2922478"
     ],
     "lov:pbl§29-6": [
       "dok:17_2108-2",
       "dok:18_3055-2",
-      "dok:22_3414-2"
+      "dok:22_3414-2",
+      "dok:data:pbl-kap29"
     ],
     "lov:pbl§29-7": [
+      "dok:data:pbl-kap29",
       "dok:id2922478"
     ],
     "lov:pbl§29-8": [
@@ -36067,12 +37718,14 @@
       "dok:18_3055-2",
       "dok:22_3414-2",
       "dok:22_5620-3a",
-      "dok:22_5620-3b"
+      "dok:22_5620-3b",
+      "dok:data:pbl-kap29"
     ],
     "lov:pbl§3-1": [
       "dok:21_790-3",
       "dok:22_1813-9",
       "dok:24_969",
+      "dok:data:sak10-kap2-4",
       "dok:id2609601",
       "dok:id3077778",
       "dok:somb_2014_1190",
@@ -36168,6 +37821,7 @@
     ],
     "lov:pbl§31-1": [
       "dok:23_5177",
+      "dok:data:pbl-kap31",
       "dok:somb_2022_6138"
     ],
     "lov:pbl§31-14": [
@@ -36195,6 +37849,8 @@
       "dok:23_4274-3",
       "dok:23_4597-2",
       "dok:23_5591-2",
+      "dok:data:pbl-kap29",
+      "dok:data:pbl-kap31",
       "dok:id3077778"
     ],
     "lov:pbl§31-3": [
@@ -36202,6 +37858,7 @@
       "dok:15_1054-2",
       "dok:18_5344-13",
       "dok:19_5053-3",
+      "dok:data:pbl-kap31",
       "dok:somb_2011_40",
       "dok:somb_2012_1175",
       "dok:somb_2022_6138"
@@ -36212,15 +37869,18 @@
       "dok:23_2527",
       "dok:23_2680-2",
       "dok:23_4274-3",
-      "dok:24_744"
+      "dok:24_744",
+      "dok:data:pbl-kap31"
     ],
     "lov:pbl§31-5": [
       "dok:13_1048-2",
-      "dok:18_3451-2"
+      "dok:18_3451-2",
+      "dok:data:pbl-kap31"
     ],
     "lov:pbl§31-6": [
       "dok:15_1439-2",
-      "dok:18_1639-3"
+      "dok:18_1639-3",
+      "dok:data:pbl-kap31"
     ],
     "lov:pbl§31-7": [
       "dok:19_5053-3"
@@ -36238,6 +37898,7 @@
       "dok:23_5218",
       "dok:24_183-4",
       "dok:25_584-3",
+      "dok:data:pbl-kap32",
       "dok:somb_2008_1561",
       "dok:somb_2015_8",
       "dok:somb_2016_419",
@@ -36262,12 +37923,14 @@
       "dok:18_2402-6",
       "dok:20_4795-3",
       "dok:22_2641-4",
+      "dok:data:pbl-kap32",
       "dok:id2978090"
     ],
     "lov:pbl§32-2": [
       "dok:12_1894-5",
       "dok:17_3005-2",
       "dok:19_5102-2",
+      "dok:data:pbl-kap32",
       "dok:somb_2012_823"
     ],
     "lov:pbl§32-3": [
@@ -36284,6 +37947,7 @@
       "dok:23_5218",
       "dok:23_5451",
       "dok:24_183-4",
+      "dok:data:pbl-kap32",
       "dok:somb_2012_823",
       "dok:somb_2018_4398",
       "dok:somb_2022_5706"
@@ -36293,6 +37957,7 @@
       "dok:17_4867-2",
       "dok:19_2614-8",
       "dok:19_4093-4",
+      "dok:data:pbl-kap32",
       "dok:id3025750"
     ],
     "lov:pbl§32-5": [
@@ -36302,15 +37967,18 @@
       "dok:20_568-2",
       "dok:23_5218",
       "dok:23_5451",
+      "dok:data:pbl-kap32",
       "dok:somb_2021_2501",
       "dok:somb_2023_2570"
     ],
     "lov:pbl§32-6": [
       "dok:20_6894-2",
-      "dok:23_5451"
+      "dok:23_5451",
+      "dok:data:pbl-kap32"
     ],
     "lov:pbl§32-7": [
-      "dok:22_3756-2"
+      "dok:22_3756-2",
+      "dok:data:pbl-kap32"
     ],
     "lov:pbl§32-8": [
       "dok:11_1426-3",
@@ -36328,6 +37996,7 @@
       "dok:21_2992-6",
       "dok:21_5393-2",
       "dok:23_5218",
+      "dok:data:pbl-kap32",
       "dok:id2978090",
       "dok:somb_2016_593",
       "dok:somb_2022_6138"
@@ -36335,7 +38004,8 @@
     "lov:pbl§32-9": [
       "dok:11_1426-3",
       "dok:19_1856-8",
-      "dok:20_4795-3"
+      "dok:20_4795-3",
+      "dok:data:pbl-kap32"
     ],
     "lov:pbl§33-1": [
       "dok:14_1269-3",
@@ -36390,6 +38060,7 @@
       "dok:21_3636-3",
       "dok:21_4245-2",
       "dok:22_6331-4",
+      "dok:data:sak10-kap2-4",
       "dok:id2609601",
       "dok:id2917905",
       "dok:id2959989",
@@ -36443,6 +38114,7 @@
     "lov:pbl§5-1": [
       "dok:15_5686-3",
       "dok:20_3746-4",
+      "dok:data:tek17-kap5",
       "dok:somb_2022_1303"
     ],
     "lov:pbl§5-2": [
@@ -36450,8 +38122,12 @@
       "dok:18_2978-2",
       "dok:20_4715-3",
       "dok:23_1848",
+      "dok:data:tek17-kap5",
       "dok:somb_2012_1067",
       "dok:somb_2022_1303"
+    ],
+    "lov:pbl§5-3": [
+      "dok:data:tek17-kap5"
     ],
     "lov:pbl§5-4": [
       "dok:15_3058-22",
@@ -36460,6 +38136,7 @@
       "dok:18_2456-2b",
       "dok:18_3013-2",
       "dok:20_3814-4",
+      "dok:data:tek17-kap5",
       "dok:somb_2022_1374",
       "dok:somb_2022_1377",
       "dok:somb_2022_3102",
@@ -36467,6 +38144,7 @@
       "dok:somb_2023_5626"
     ],
     "lov:pbl§5-5": [
+      "dok:data:tek17-kap5",
       "dok:somb_2011_595"
     ],
     "lov:pbl§5-6": [
@@ -36504,6 +38182,7 @@
       "dok:20_2310-2",
       "dok:21_790-3",
       "dok:22_1353-2",
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
       "dok:somb_2011_522",
       "dok:somb_2017_839",
       "dok:somb_2020_4737"
@@ -36560,6 +38239,9 @@
     ],
     "lov:pbl§8-12": [
       "dok:17_549-2",
+      "dok:data:h-2-14-dispensasjon",
+      "dok:data:nml-kap2-prinsipper",
+      "dok:data:spr-strandsonen",
       "dok:somb_2018_1219",
       "dok:somb_2022_1374",
       "dok:somb_2022_1377",
@@ -36575,6 +38257,9 @@
     ],
     "lov:pbl§8-3": [
       "dok:somb_2015_561"
+    ],
+    "lov:pbl§8-5": [
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse"
     ],
     "lov:pbl§8-9": [
       "dok:15_5686-3",
@@ -36671,6 +38356,7 @@
       "dok:22_4570-2",
       "dok:22_5620-3a",
       "dok:22_5620-3b",
+      "dok:data:pbl-kap20",
       "dok:id3004551",
       "dok:id3017031"
     ],
@@ -36683,6 +38369,7 @@
       "dok:id3005348"
     ],
     "lov:sak10§3-1": [
+      "dok:data:sak10-kap2-4",
       "dok:id3077778"
     ],
     "lov:sak10§3-2": [
@@ -36721,6 +38408,7 @@
       "dok:23_5028",
       "dok:23_5591-2",
       "dok:24_3279",
+      "dok:data:sak10-kap2-4",
       "dok:id2609601",
       "dok:id2917905",
       "dok:id2922478",

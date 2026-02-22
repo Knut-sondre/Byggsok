@@ -22,6 +22,12 @@ from typing import Any
 
 DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
 
+# Node types that represent document-like content (searchable, have hyperedges)
+DOCUMENT_TYPES = frozenset({
+    "document", "law_text", "regulation_text", "preparatory_work",
+    "circular", "interpretation", "guidance",
+})
+
 
 class HypergraphQuery:
     """In-memory query engine over the Byggsok regulatory hypergraph."""
@@ -139,16 +145,20 @@ class HypergraphQuery:
     def lookup_document(self, doc_id: str) -> dict | None:
         """Look up a document by its full ID or reference code.
 
+        Supports all document-like types: document, law_text,
+        regulation_text, preparatory_work, circular, interpretation, guidance.
+
         Returns the document node enriched with:
         - sections: law section nodes this document references
         - theme_node: full theme node
         - concepts: concept nodes found in this document
         - cross_references: resolved cross-referenced document nodes
+        - related: related data/ tree documents (if any)
         """
         if not doc_id.startswith("dok:"):
             doc_id = f"dok:{doc_id}"
         node = self._nodes_by_id.get(doc_id)
-        if not node or node["type"] != "document":
+        if not node or node["type"] not in DOCUMENT_TYPES:
             return None
 
         result = dict(node)
@@ -178,6 +188,13 @@ class HypergraphQuery:
                 unresolved.append(xr)
         result["cross_references_resolved"] = resolved
         result["cross_references_unresolved"] = unresolved
+
+        # Related data/ tree documents (from frontmatter 'related' field)
+        related_ids = edge.get("related", [])
+        if related_ids:
+            result["related_documents"] = [
+                self._nodes_by_id[r] for r in related_ids if r in self._nodes_by_id
+            ]
 
         return result
 
@@ -334,8 +351,11 @@ class HypergraphQuery:
 
         All parameters are optional and combined with AND logic.
         """
-        # Start with all documents
-        candidates = {n["id"]: n for n in self._nodes_by_type.get("document", [])}
+        # Start with all document-like nodes (includes data/ tree types)
+        candidates = {}
+        for dtype in DOCUMENT_TYPES:
+            for n in self._nodes_by_type.get(dtype, []):
+                candidates[n["id"]] = n
 
         # Filter by section
         if section:
@@ -407,6 +427,12 @@ class HypergraphQuery:
             f"Byggsok Hypergraf",
             f"  Noder:         {s.get('total_nodes', '?')}",
             f"  Dokumenter:    {s.get('documents', '?')}",
+        ]
+        data_tree = s.get("data_tree", {})
+        if data_tree:
+            lines.append(f"  Data-treet:    {s.get('data_tree_total', 0)}"
+                         f" ({', '.join(f'{k}: {v}' for k, v in data_tree.items())})")
+        lines += [
             f"  Kapitler:      {s.get('chapters', '?')}",
             f"  Paragrafer:    {s.get('law_sections', '?')} "
             f"({s.get('law_sections_with_documents', '?')} med dokumenter, "

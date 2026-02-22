@@ -19,6 +19,7 @@ import yaml
 BASE_DIR = Path(__file__).resolve().parent.parent
 TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
+DATA_DIR = BASE_DIR / "data"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 
 # Law source directories to process. Each must contain an _index.yaml.
@@ -729,6 +730,203 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+# === data/ tree integration ===
+
+# Map from frontmatter type → hypergraph node type
+DATA_NODE_TYPE_MAP = {
+    "lov": "law_text",
+    "forskrift": "regulation_text",
+    "forarbeid": "preparatory_work",
+    "rundskriv": "circular",
+    "tolkningsuttalelse": "interpretation",
+    "veiledning": "guidance",
+    "temaveileder": "guidance",
+}
+
+# Map from frontmatter type → relation to law sections
+DATA_RELATION_MAP = {
+    "lov": "hjemmel",
+    "forskrift": "utfyller",
+    "forarbeid": "forarbeid-til",
+    "rundskriv": "veileder",
+    "tolkningsuttalelse": "tolker",
+    "veiledning": "veileder",
+    "temaveileder": "veileder",
+}
+
+
+def parse_frontmatter(text: str) -> tuple[dict, str]:
+    """Parse YAML frontmatter from markdown text."""
+    if text.startswith("---"):
+        parts = text.split("---", 2)
+        if len(parts) >= 3:
+            meta = yaml.safe_load(parts[1])
+            body = parts[2].strip()
+            return meta or {}, body
+    return {}, text
+
+
+def _frontmatter_ref_to_section_id(ref: str) -> str | None:
+    """Convert a frontmatter law_sections reference to a section node ID.
+
+    Examples:
+        "pbl-19-2"  → "lov:pbl§19-2"
+        "pbl-1-8"   → "lov:pbl§1-8"
+        "sak10-4-1" → "lov:sak10§4-1"
+        "tek17-5-2" → "lov:tek17§5-2"
+    """
+    for prefix in ("pbl-", "sak10-", "tek17-"):
+        if ref.startswith(prefix):
+            law = prefix.rstrip("-")
+            section = ref[len(prefix):]
+            # section is like "19-2" or "1-8"
+            return f"lov:{law}§{section}"
+    return None
+
+
+def process_data_tree(nodes: dict, hyperedges: list):
+    """Process the data/ tree and add structured reference files to the hypergraph.
+
+    Reads all markdown files under data/ (excluding schema/ and KATEGORISERING.md),
+    parses YAML frontmatter, creates typed nodes, extracts paragraph references,
+    and builds hyperedges linking documents to law sections.
+    """
+    md_files = [
+        p for p in DATA_DIR.rglob("*.md")
+        if "schema" not in p.parts and p.name != "KATEGORISERING.md"
+    ]
+
+    doc_count = 0
+    for md_path in sorted(md_files):
+        text = md_path.read_text(encoding="utf-8")
+        meta, body = parse_frontmatter(text)
+
+        if not meta or "id" not in meta:
+            continue
+
+        doc_id_raw = meta["id"]
+        doc_type = meta.get("type", "unknown")
+        node_type = DATA_NODE_TYPE_MAP.get(doc_type, "document")
+        relation = DATA_RELATION_MAP.get(doc_type, "relatert")
+
+        # Prefix with "data:" to avoid ID collisions with tolkningsuttalelser
+        doc_id = f"dok:data:{doc_id_raw}"
+
+        if doc_id in nodes:
+            continue
+
+        # Clean text for full-text search
+        clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
+        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+
+        nodes[doc_id] = {
+            "id": doc_id,
+            "type": node_type,
+            "law_source": "data",
+            "label": meta.get("title", doc_id_raw),
+            "short_title": meta.get("short_title", ""),
+            "summary": meta.get("summary", ""),
+            "topics": meta.get("topics", []),
+            "source_url": meta.get("source_url", ""),
+            "source_name": meta.get("source_name", ""),
+            "date": str(meta.get("date", "")),
+            "status": meta.get("status", ""),
+            "text_snippet": clean_text[:3000],
+        }
+
+        # Extract paragraph references from body text
+        paragraphs = extract_paragraphs(body)
+        sak10_refs = extract_sak10(body)
+        tek_refs = extract_tek(body)
+        concepts = extract_concepts(body)
+
+        # Build section IDs from text extraction
+        section_ids = []
+        for p in paragraphs:
+            if p["id"] not in nodes:
+                nodes[p["id"]] = {
+                    "id": p["id"],
+                    "type": "law_section",
+                    "law": "pbl",
+                    "section": p["section"],
+                    "label": f"pbl. § {p['section']}",
+                }
+            section_ids.append(p["id"])
+
+        for sak_id in sak10_refs:
+            if sak_id not in nodes:
+                section_num = sak_id.split("§")[1]
+                nodes[sak_id] = {
+                    "id": sak_id,
+                    "type": "law_section",
+                    "law": "sak10",
+                    "section": section_num,
+                    "label": f"SAK10 § {section_num}",
+                }
+            section_ids.append(sak_id)
+
+        for tek_id in tek_refs:
+            if tek_id not in nodes:
+                section_num = tek_id.split("§")[1]
+                nodes[tek_id] = {
+                    "id": tek_id,
+                    "type": "law_section",
+                    "law": "tek17",
+                    "section": section_num,
+                    "label": f"TEK17 § {section_num}",
+                }
+            section_ids.append(tek_id)
+
+        # Also use law_sections from frontmatter (tolkningsuttalelser have this)
+        for law_sec in meta.get("law_sections", []):
+            sec_id = _frontmatter_ref_to_section_id(law_sec)
+            if sec_id and sec_id not in section_ids:
+                section_ids.append(sec_id)
+                if sec_id not in nodes:
+                    sec_num = sec_id.split("§")[1] if "§" in sec_id else ""
+                    law = sec_id.split(":")[1].split("§")[0] if ":" in sec_id else "pbl"
+                    nodes[sec_id] = {
+                        "id": sec_id,
+                        "type": "law_section",
+                        "law": law,
+                        "section": sec_num,
+                        "label": _section_label(law, sec_num),
+                    }
+
+        # Concept nodes
+        for c in concepts:
+            if c not in nodes:
+                label = c.replace("begrep:", "").replace("-", " ").title()
+                nodes[c] = {
+                    "id": c,
+                    "type": "concept",
+                    "label": label,
+                }
+
+        # Build typed sections for hyperedge
+        sections_typed = []
+        for sec_id in sorted(set(section_ids)):
+            sections_typed.append({"id": sec_id, "relation": relation})
+
+        hyperedge = {
+            "id": f"he:data:{doc_id_raw}",
+            "document": doc_id,
+            "sections": sections_typed,
+            "themes": [],
+            "concepts": sorted(set(concepts)),
+        }
+
+        # Store related document references for cross-document traversal
+        related = meta.get("related", [])
+        if related:
+            hyperedge["related"] = [f"dok:data:{r}" for r in related]
+
+        hyperedges.append(hyperedge)
+        doc_count += 1
+
+    print(f"  data/ tree: {doc_count} documents processed")
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -737,6 +935,9 @@ def build_hypergraph():
 
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
+
+    # --- data/ tree: structured reference files ---
+    process_data_tree(nodes, hyperedges)
 
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
@@ -775,8 +976,11 @@ def build_hypergraph():
 
     # Statistics
     by_source = {}
+    by_type = {}
     for n in node_list:
-        if n["type"] == "document":
+        ntype = n["type"]
+        by_type[ntype] = by_type.get(ntype, 0) + 1
+        if ntype == "document":
             src = n.get("law_source", "unknown")
             by_source[src] = by_source.get(src, 0) + 1
 
@@ -790,10 +994,18 @@ def build_hypergraph():
     for n in chapters_list:
         law = n.get("law", "unknown")
         by_law_chapters[law] = by_law_chapters.get(law, 0) + 1
+
+    # Count data/ tree node types
+    data_node_types = ("law_text", "regulation_text", "preparatory_work",
+                       "circular", "interpretation", "guidance")
+    data_counts = {t: by_type.get(t, 0) for t in data_node_types if by_type.get(t, 0) > 0}
+
     stats = {
         "total_nodes": len(node_list),
         "documents": sum(1 for n in node_list if n["type"] == "document"),
         "documents_by_source": by_source,
+        "data_tree": data_counts,
+        "data_tree_total": sum(data_counts.values()),
         "chapters": len(chapters_list),
         "chapters_by_law": by_law_chapters,
         "law_sections": len(law_sections),
@@ -810,16 +1022,17 @@ def build_hypergraph():
         "cross_refs_resolved": resolved,
         "cross_refs_unresolved": unresolved,
         "paragraph_index_sections": len(paragraph_index),
+        "nodes_by_type": by_type,
     }
 
     from datetime import date
 
     sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
     hypergraph = {
-        "$schema": "hypergraph-v2",
-        "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
+        "$schema": "hypergraph-v3",
+        "description": f"Hypergraf over norsk byggesakslovgivning: {sources_desc} + strukturerte referansefiler",
         "generated": date.today().isoformat(),
-        "sources": [s["id"] for s in LAW_SOURCES],
+        "sources": [s["id"] for s in LAW_SOURCES] + ["data"],
         "regulation_stack": {
             "description": "Hierarki: lov → forskrift → forskrift",
             "layers": [
@@ -842,6 +1055,8 @@ def build_hypergraph():
     print(f"\nHypergraph written to {OUTPUT_FILE}")
     print(f"  Nodes:      {stats['total_nodes']}")
     print(f"    Documents:    {stats['documents']} ({by_source})")
+    if data_counts:
+        print(f"    Data tree:    {stats['data_tree_total']} ({data_counts})")
     print(f"    Chapters:     {stats['chapters']}")
     print(f"    Law sections: {stats['law_sections']}"
           f" ({stats['law_sections_with_documents']} with docs,"
