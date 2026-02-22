@@ -1,0 +1,569 @@
+# Rundskriv fra KDD/KMD — kartlegging for Byggsok-hypergrafen
+# Generert: 2026-02-22
+# Kilde: regjeringen.no, dibk.no, statsforvalteren.no
+# Paragrafkartlegging: Kun sentrale pbl-paragrafer
+
+---
+
+# ============================================================
+# GJELDENDE RUNDSKRIV
+# ============================================================
+
+gjeldende:
+
+  # --- § 29-4 AVSTANDSKRAV ---
+
+  - id: "rundskriv:h-8-15"
+    title: "Rundskriv H-8/15 — Til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense"
+    date: "2015-06-01"
+    department: "KMD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-til-plan--og-bygningsloven--29-4.-byggverks-plassering-hoyde-og-avstand-fra-nabogrense/id2425382/"
+    pdf_url: "https://www.regjeringen.no/contentassets/109bbfc9591b47919c88c016a5eacab6/rundskriv_h_8_15_byggverks_plassering_hoyde_avstand.pdf"
+    status: "gjeldende"
+    replaces: "rundskriv:h-18-90"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+      - frittliggende-smaabygg
+      - nabosamtykke-plassering
+      - avstand-spesialtiltak
+    summary: >
+      Oppdatert redegjørelse for § 29-4 om 4-metersregelen, unntak ved
+      nabosamtykke (3. ledd bokstav a) og kommunens godkjenning av mindre
+      byggverk inntil 50 m² (3. ledd bokstav b). Drøfter forholdet til
+      arealplan, terrenginngrep og dispensasjon.
+    key_points:
+      - "Avstandskravet på 4 meter gjelder hele byggverket, også under terreng"
+      - "For bygg over 8 m: avstand minst halve byggets høyde"
+      - "Unntak bokstav b gjelder kun frittliggende byggverk inntil 50 m²"
+      - "Der plan fastsetter avstand, går plan foran § 29-4"
+      - "Erstatter H-18/90 av 1990"
+    page_count: 24
+
+  # --- IKRAFTSETTING BYGGESAKSDELEN ---
+
+  - id: "rundskriv:h-1-10"
+    title: "Rundskriv H-1/10 — Ikraftsetting av byggesaksdelen i plan- og bygningsloven"
+    date: "2010-06-22"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/ikraftsetting-av-byggesaksdelen-i-plan--/id607665/"
+    status: "gjeldende"
+    replaces: "rundskriv:h-20-86"
+    sections:
+      - "pbl§1-6"
+      - "pbl§20-1"
+      - "pbl§20-2"
+      - "pbl§20-3"
+      - "pbl§20-4"
+      - "pbl§20-5"
+      - "pbl§21-1"
+      - "pbl§21-2"
+      - "pbl§21-4"
+      - "pbl§21-6"
+      - "pbl§21-7"
+      - "pbl§21-9"
+      - "pbl§21-10"
+      - "pbl§22-1"
+      - "pbl§23-1"
+      - "pbl§23-3"
+      - "pbl§23-6"
+      - "pbl§23-7"
+      - "pbl§24-1"
+      - "pbl§24-2"
+      - "pbl§26-1"
+      - "pbl§29-1"
+      - "pbl§29-4"
+      - "pbl§29-5"
+      - "pbl§30-1"
+      - "pbl§31-1"
+      - "pbl§31-2"
+    themes:
+      - saksbehandling
+      - soknadsplikt
+      - unntak-soknadsplikt
+      - ansvarsrett
+      - ferdigattest
+      - tilsyn
+    summary: >
+      Hovedrundskrivet for ny pbl byggesaksdel. Gjennomgår alle nye
+      bestemmelser som trådte i kraft 1. juli 2010. Eldre rundskriv
+      (etter pbl 1985) gjelder fortsatt så langt de passer.
+    key_points:
+      - "Tiltaksbegrepet i § 1-6 er videre enn søknadsplikten i kap. 20"
+      - "Eldre rundskriv fra pbl 1985 fortsatt aktuelle med mindre annet fremgår"
+      - "Klagebehandling delegert til Statsforvalteren (tidl. Fylkesmannen)"
+      - "Utbyggingsavtaler videreføres uendret fra pbl 1985"
+    page_count: 80
+
+  # --- LOVENDRINGER 2017 ---
+
+  - id: "rundskriv:h-6-17"
+    title: "Rundskriv H-6/17 — Ikrafttredelse av endringer i plan- og bygningsloven og matrikkellova"
+    date: "2017-07-01"
+    department: "KMD"
+    url: "https://www.regjeringen.no/no/dokumenter/ikrafttredelse-av-endringer-i-plan--og-bygningsloven-og-matrikkellova/id2563841/"
+    status: "gjeldende"
+    sections:
+      - "pbl§19-2"
+      - "pbl§21-7"
+    themes:
+      - dispensasjon
+      - saksbehandling
+    summary: >
+      Omtaler lovendringene vedtatt i 2017: tilføyelse av jordvern i
+      dispensasjonsvilkåret (§ 19-2), presisering av tidsfrister for
+      rammetillatelse (§ 21-7), og presisering om overtredelsesgebyr.
+    key_points:
+      - "Jordvern tilføyd som hensyn i § 19-2"
+      - "Fristen for rammetillatelse presisert"
+
+  # --- LADEPUNKTER ELBIL ---
+
+  - id: "rundskriv:h-4-21"
+    title: "Rundskriv H-4/21 — Etablering av ladepunkter og ladestasjoner for elbiler"
+    date: "2021-09-30"
+    department: "KDD"
+    url: "https://www.regjeringen.no/no/dokumenter/h-421-etablering-av-ladepunkter-og-ladestasjoner-for-elektrisk-drevne-kjoretoy-elbiler-og-fartoy-med-batterielektrisk-fremdrift-forholdet-til-plan-og-bygningsloven-mv/id2871435/"
+    pdf_url: "https://www.regjeringen.no/contentassets/0f7775fad0bd48cfa808e74e9a2731df/rundskriv-h-4-2021-etablering-av-ladepunkter-for-elkjoretoy-mv.pdf"
+    status: "gjeldende"
+    replaces: "rundskriv:h-6-20"
+    sections:
+      - "pbl§20-1"
+      - "pbl§20-2"
+    themes:
+      - soknadsplikt
+      - unntak-soknadsplikt
+    summary: >
+      Frittstående ladepunkt for elkjøretøy anses ikke som tiltak etter
+      byggesaksdelen. Større ladestasjoner kan være søknadspliktige.
+      Ladestasjoner er nødvendig teknisk utrustning til parkering.
+    key_points:
+      - "Frittstående ladepunkt er ikke tiltak etter pbl"
+      - "Ladestasjoner kan plasseres der plan åpner for parkering"
+      - "Erstatter H-6/20"
+
+  # --- SAMFUNNSSIKKERHET / NATURFARE ---
+
+  - id: "rundskriv:h-5-18"
+    title: "Rundskriv H-5/18 — Samfunnssikkerhet i planlegging og byggesaksbehandling"
+    date: "2018-09-28"
+    department: "KMD"
+    url: "https://www.regjeringen.no/no/dokumenter/samfunnssikkerhet-i-planlegging-og-byggesaksbehandling/id2616041/"
+    status: "gjeldende"
+    sections:
+      - "pbl§4-3"
+      - "pbl§11-8"
+      - "pbl§12-6"
+      - "pbl§28-1"
+      - "pbl§28-2"
+      - "pbl§28-3"
+    themes:
+      - naturfare
+      - plankrav
+    summary: >
+      Samlet gjennomgang av krav til ROS-analyser i arealplanlegging og
+      byggesaksbehandling. § 28-1 er sikkerhetsventil uavhengig av
+      planstatus. Dekker flom, skred, kvikkleire, radon og støy.
+    key_points:
+      - "§ 28-1 gjelder uavhengig av planstatus — sikkerhetsventil"
+      - "§ 28-1 er materiell bestemmelse, gjelder også søknadsfrie tiltak"
+      - "Naturfare skal primært avklares i plan (hensynssoner)"
+      - "TEK17 kap. 7 konkretiserer kravene"
+    page_count: 60
+
+  # --- STRANDSONE / KYSTNÆRE SJØOMRÅDER ---
+
+  - id: "rundskriv:h-6-18"
+    title: "Rundskriv H-6/18 — Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder"
+    date: "2018-09-28"
+    department: "KMD"
+    url: "https://www.regjeringen.no/en/documents/h-618--laws-and-guidelines-for-planning-and-resource-utilisation-in-coastal-marine-areas/id2616581/"
+    status: "gjeldende"
+    sections:
+      - "pbl§1-8"
+      - "pbl§11-7"
+      - "pbl§12-5"
+    themes:
+      - strandsone
+      - plankrav
+    summary: >
+      Samordning av pbl med sektorlovgivning i kystnære sjøområder.
+      Kommuneplanens arealdel i sjø, strandsoneforvaltning og
+      100-metersbeltet.
+    key_points:
+      - "Avklaring av arealbruk i strandsonen skal skje gjennom plan, ikke dispensasjon"
+      - "Streng praksis ved dispensasjoner i 100-metersbeltet"
+      - "Differensiert forvaltning etter utbyggingspress"
+    page_count: 50
+
+  # --- INNSIGELSE ---
+
+  - id: "rundskriv:h-2-14"
+    title: "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker etter plan- og bygningsloven"
+    date: "2014-02-17"
+    department: "KMD"
+    url: "https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/"
+    status: "gjeldende"
+    replaces: "rundskriv:t-2-13"
+    sections:
+      - "pbl§5-4"
+      - "pbl§5-5"
+      - "pbl§5-6"
+      - "pbl§12-12"
+    themes:
+      - plankrav
+    summary: >
+      Overordnede retningslinjer for innsigelsesordningen. Hvem kan
+      fremme innsigelse, grunnlag, prosedyre og departementets behandling.
+    key_points:
+      - "Erstatter T-2/13, T-5/95 og T-4/95"
+      - "Innsigelse kun ved nasjonale eller vesentlige regionale interesser"
+    page_count: 20
+
+  # --- PLANDELEN IKRAFTSETTING ---
+
+  - id: "rundskriv:t-2-09"
+    title: "Rundskriv T-2/09 — Ikraftsetting av ny plandel i plan- og bygningsloven"
+    date: "2009-06-23"
+    department: "MD"
+    url: "https://www.regjeringen.no/no/dokumenter/ikraftsetting-plandel-plan-bygningslov/id571076/"
+    status: "gjeldende"
+    sections:
+      - "pbl§1-6"
+      - "pbl§1-8"
+      - "pbl§11-5"
+      - "pbl§11-7"
+      - "pbl§11-8"
+      - "pbl§11-9"
+      - "pbl§11-10"
+      - "pbl§11-11"
+      - "pbl§12-1"
+      - "pbl§12-4"
+      - "pbl§12-6"
+      - "pbl§12-7"
+      - "pbl§12-12"
+      - "pbl§12-14"
+      - "pbl§19-1"
+      - "pbl§19-2"
+      - "pbl§19-4"
+    themes:
+      - plankrav
+      - strandsone
+      - dispensasjon
+    summary: >
+      Hovedrundskrivet for ny plandel i pbl 2008. Gjennomgår alle nye
+      planbestemmelser fra plandelen som trådte i kraft 1. juli 2009.
+    page_count: 45
+
+  # --- MILJØFORVALTNINGENS INNSIGELSESPRAKSIS ---
+
+  - id: "rundskriv:t-2-16"
+    title: "Rundskriv T-2/16 — Nasjonale og vesentlige regionale interesser på miljøområdet"
+    date: "2016-01-01"
+    department: "KLD"
+    url: "https://www.regjeringen.no/no/dokumenter/miljoforvaltningens-innsigelsespraksis/id2504971/"
+    status: "gjeldende"
+    note: "Revidert 2021-02-17. Fra KLD, ikke KDD."
+    sections:
+      - "pbl§1-8"
+      - "pbl§5-4"
+    themes:
+      - strandsone
+      - plankrav
+    summary: >
+      Spesifiserer hvilke nasjonale og regionale miljøinteresser som
+      utløser innsigelse. Biologisk mangfold, kulturminner, friluftsliv,
+      strandsone og landskap.
+    page_count: 30
+
+  # --- FRILUFTSLOVEN / STRANDSONE ---
+
+  - id: "rundskriv:t-3-07"
+    title: "Rundskriv T-3/07 — Om lov om friluftslivet"
+    date: "2007-07-01"
+    department: "MD"
+    url: "https://www.regjeringen.no/globalassets/upload/md/vedlegg/rundskriv/t-3-07.pdf"
+    status: "gjeldende"
+    replaces: "rundskriv:t-6-97"
+    sections:
+      - "pbl§1-8"
+    themes:
+      - strandsone
+    summary: >
+      Veiledning om friluftslovens regler, med særlig fokus på friluftsliv
+      i strandsonen. Viktig bakgrunn for § 1-8-vurderinger.
+    page_count: 80
+
+
+# ============================================================
+# DELVIS OPPDATERTE RUNDSKRIV (pbl 1985, fortsatt relevante)
+# ============================================================
+
+delvis_oppdatert:
+
+  # --- ULOVLIGHETSOPPFØLGING ---
+
+  - id: "rundskriv:h-03-01"
+    title: "Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven"
+    date: "2001-01-01"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-0301/id279074/"
+    status: "delvis_oppdatert"
+    note: "Skrevet for pbl 1985 kap. XIX, men prinsipper videreført i pbl 2008 kap. 32."
+    sections:
+      - "pbl§32-1"
+      - "pbl§32-3"
+      - "pbl§32-5"
+      - "pbl§32-8"
+      - "pbl§32-9"
+      - "pbl§32-10"
+    themes:
+      - ulovlighetsoppfoelging
+      - ansvarsrett
+    summary: >
+      Virkemidler mot ulovligheter: pålegg om retting, tvangsmulkt,
+      overtredelsesgebyr, straff, tilbaketrekking av ansvarsrett.
+      Forholdsmessighet og saksbehandlingskrav.
+    key_points:
+      - "Fortsatt det mest detaljerte rundskrivet om ulovlighetsoppfølging"
+      - "Prinsipper videreført i pbl 2008 kap. 32"
+      - "Forholdsmessighetskrav ved sanksjoner"
+    page_count: 40
+
+  # --- OPPARBEIDELSE / INFRASTRUKTUR ---
+
+  - id: "rundskriv:h-01-06"
+    title: "Rundskriv H-01/06 — Opparbeidingsreglene i plan- og bygningsloven § 67"
+    date: "2006-01-01"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-0106/id109579/"
+    status: "delvis_oppdatert"
+    note: "Skrevet for pbl 1985 § 67. Tilsvarer pbl 2008 §§ 18-1 og 27-1 til 27-4."
+    sections:
+      - "pbl§18-1"
+      - "pbl§27-1"
+      - "pbl§27-2"
+      - "pbl§27-4"
+    themes:
+      - infrastruktur-tilknytning
+    summary: >
+      Opparbeidingsregler for vei, vann og avløp. Vilkår for tilknytning,
+      refusjonsregler og fordeling mellom kommunen og tiltakshaver.
+    key_points:
+      - "Bestemmelsene om vei, vann, avløp har stor økonomisk betydning"
+      - "Prinsipper videreført i pbl 2008"
+    page_count: 30
+
+  # --- UTBYGGINGSAVTALER ---
+
+  - id: "rundskriv:h-05-02"
+    title: "Rundskriv H-05/02 — Juridiske spørsmål vedrørende utbyggingsavtaler"
+    date: "2002-12-18"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-0502/id109013/"
+    pdf_url: "https://www.regjeringen.no/globalassets/upload/kilde/krd/rus/2002/0002/ddd/pdfv/167530-rundskrivh5-02.pdf"
+    status: "delvis_oppdatert"
+    note: "Skrevet før lovfesting av kap. 17 i 2005. Rettslige prinsipper fortsatt relevante."
+    sections:
+      - "pbl§17-1"
+      - "pbl§17-3"
+      - "pbl§17-4"
+    themes:
+      - rekkefolgekrav
+      - infrastruktur-tilknytning
+    summary: >
+      Juridiske spørsmål om utbyggingsavtaler: hva kan avtales, grenser
+      for kommunens krav, forholdsmessighet og offentlighetskrav.
+    key_points:
+      - "Avtaler kan ikke gå ut over det plan- og bygningsloven hjemler"
+      - "Kostnadene må stå i forhold til utbyggingens belastning"
+      - "Deloppfyllelse av rekkefølgekrav ikke tilstrekkelig"
+
+  # --- TIDSFRISTER ---
+
+  - id: "rundskriv:h-13-03"
+    title: "Rundskriv H-13/03 — Lovendringer om tidsfrister i byggesaker"
+    date: "2003-07-01"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-1303/id109203/"
+    status: "delvis_oppdatert"
+    note: "Tidsfristbestemmelsene videreført i pbl 2008 § 21-7."
+    sections:
+      - "pbl§21-7"
+    themes:
+      - saksbehandling
+    summary: >
+      Innfører 12-ukers behandlingsfrist for byggesaker. Flere saker
+      behandles som enkle tiltak.
+    page_count: 15
+
+  - id: "rundskriv:h-13-04"
+    title: "Rundskriv H-13/04 — Tidsfrister og sanksjoner i byggesaker"
+    date: "2004-07-01"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-1304/id109347/"
+    status: "delvis_oppdatert"
+    sections:
+      - "pbl§21-7"
+    themes:
+      - saksbehandling
+      - gebyr
+    summary: >
+      12-ukersfristen gjelder kun «rene» byggesaker i samsvar med plan.
+      25 % gebyrreduksjon per uke kommunen overskrider fristen.
+    page_count: 10
+
+  # --- ESTETIKK ---
+
+  - id: "rundskriv:h-07-97"
+    title: "Rundskriv H-07/97 — Om endringer av estetikkbestemmelser i plan- og bygningsloven"
+    date: "1997-01-01"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-0797/id108136/"
+    status: "delvis_oppdatert"
+    note: "Pbl 1985 § 74 nr. 2 tilsvarer pbl 2008 § 29-2."
+    sections:
+      - "pbl§29-2"
+    themes:
+      - estetikk
+    summary: >
+      Estetiske hensyn skal vektlegges sterkere. Kommunen vurderer god
+      byggeskikk lokalt — ingen statlig standard.
+    key_points:
+      - "God byggeskikk defineres lokalt, ikke nasjonalt"
+      - "Estetikkvurdering er rettsanvendelsesskjønn"
+    page_count: 15
+
+  # --- KLAGE OG UTSATT IVERKSETTING ---
+
+  - id: "rundskriv:h-17-92"
+    title: "Rundskriv H-17/92 — Forvaltningslovens § 42 ved klage på vedtak i byggesaker"
+    date: "1992-01-01"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-1792/id107838/"
+    status: "delvis_oppdatert"
+    sections:
+      - "pbl§21-4"
+      - "pbl§21-6"
+    themes:
+      - saksbehandling
+    summary: >
+      Utsatt iverksetting ved klage. Tiltakshaver bygger på eget ansvar
+      dersom byggearbeider igangsettes før klage er behandlet.
+    key_points:
+      - "Vedtak kan iverksettes straks — hovedregel"
+      - "Bygger på eget ansvar ved igangsetting under klagebehandling"
+    page_count: 5
+
+  # --- EKSPROPRIASJON ---
+
+  - id: "rundskriv:h-14-02"
+    title: "Rundskriv H-14/02 — Ekspropriasjon på plan- og bygningsrettens område"
+    date: "2002-01-01"
+    department: "KRD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-1402/id109004/"
+    pdf_url: "https://www.regjeringen.no/contentassets/c6add8258bdd4500a3a95ebbbbd4a4f2/rundskriv_h_14_02_jnr_02_4065b.pdf"
+    status: "delvis_oppdatert"
+    sections:
+      - "pbl§16-2"
+    themes:
+      - plankrav
+    summary: >
+      Ekspropriasjonshjemler i plan- og bygningsloven. Forholdet til
+      oreigningsloven, forholdsmessighetsprinsippet.
+    page_count: 20
+
+  # --- SAMLERUNDSKRIV BYGGESAK ---
+
+  - id: "rundskriv:h-20-95"
+    title: "Rundskriv H-20/95 — Samlerundskriv for byggesaksbehandling"
+    date: "1995-01-01"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-2095/id107998/"
+    status: "delvis_oppdatert"
+    sections:
+      - "pbl§20-1"
+      - "pbl§29-4"
+    themes:
+      - saksbehandling
+      - soknadsplikt
+    summary: >
+      Samlerundskriv som trekker sammen aktuelle emner fra eldre rundskriv.
+    page_count: 30
+
+  # --- SKILT OG REKLAME ---
+
+  - id: "rundskriv:h-50-93"
+    title: "Rundskriv H-50/93 — Skilt og reklameinnretninger (§ 107)"
+    date: "1993-09-12"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-5093/id107845/"
+    status: "delvis_oppdatert"
+    note: "Pbl 1985 § 107. Videreført i pbl 2008 § 30-3."
+    sections:
+      - "pbl§30-3"
+    themes:
+      - estetikk
+      - soknadsplikt
+    summary: >
+      Søknadsplikt, vedtekter og sanksjoner for skilt og reklame.
+    page_count: 15
+
+
+# ============================================================
+# OPPHEVEDE RUNDSKRIV (historisk referanse)
+# ============================================================
+
+opphevet:
+
+  - id: "rundskriv:h-18-90"
+    title: "Rundskriv H-18/90 — Bygningers plassering, høyde og avstand (§ 70)"
+    date: "1990-07-01"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-1890/id107826/"
+    status: "opphevet"
+    replaced_by: "rundskriv:h-8-15"
+    sections:
+      - "pbl§29-4"
+    themes:
+      - avstand-hovedregel
+    summary: "Erstattet av H-8/15."
+
+  - id: "rundskriv:h-20-86"
+    title: "Rundskriv H-20/86 — Ny plan- og bygningslov (byggesaksreglene)"
+    date: "1986-07-01"
+    department: "KAD"
+    url: "https://www.regjeringen.no/no/dokumenter/rundskriv-h-2086/id107803/"
+    status: "opphevet"
+    replaced_by: "rundskriv:h-1-10"
+    sections: []
+    themes:
+      - saksbehandling
+    summary: "Erstattet av H-1/10."
+
+  - id: "rundskriv:t-5-84"
+    title: "Rundskriv T-5/84 — Dispensasjon"
+    date: "1984-01-01"
+    department: "MD"
+    url: "https://www.regjeringen.no/no/dokumenter/t-584-dispensasjon/id107800/"
+    status: "opphevet"
+    note: "Erstattet av pbl 2008 kap. 19 med helt nye dispensasjonsvilkår."
+    sections:
+      - "pbl§19-2"
+    themes:
+      - dispensasjon
+    summary: "Dispensasjon etter pbl 1985 § 7. Kriteriet 'særlige grunner' sløyfet i ny lov."
+
+  - id: "rundskriv:h-6-20"
+    title: "Rundskriv H-6/20 — Ladepunkter og ladestasjoner for elbiler"
+    date: "2020-07-03"
+    department: "KDD"
+    url: "https://www.regjeringen.no/no/dokumenter/etablering-av-ladepunkter-og-ladestasjoner-for-elbiler---forholdet-til-plan--og-bygningsloven-mv/id2722019/"
+    status: "opphevet"
+    replaced_by: "rundskriv:h-4-21"
+    sections:
+      - "pbl§20-1"
+    themes:
+      - soknadsplikt
+    summary: "Erstattet av H-4/21."
