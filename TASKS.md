@@ -15,14 +15,16 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 254 |
-| Hyperkanter | ~586 |
-| Tolkningsuttalelser (pbl) | ~300 |
+| Noder i hypergraf | 1 393 |
+| Hyperkanter | 611 |
+| Tolkningsuttalelser (pbl) | 300 |
 | Tolkningsuttalelser (SAK10) | 27 |
-| Sivilombudet-uttalelser | 261 (integrert) |
-| Strukturerte innholdsfiler (data/) | ~28 |
-| Kryssreferanser løst | ~48% (121/251) |
-| Kjente konsepter | ~80 regex-mønstre |
+| Sivilombudet-uttalelser | 260 (integrert) |
+| Data-treet (lov/forskrift/forarbeid/rundskriv/tolkn.) | 24 (integrert) |
+| Lovparagrafer indeksert | 285 |
+| Kryssreferanser løst | 128 løst, 123 uløst |
+| Kjente konsepter | 67 |
+| Temaer | 26 |
 
 ### Teknisk stack
 
@@ -173,32 +175,20 @@ data/
     └── strandsone/ (2 filer)
 ```
 
-### Hva som gjenstår
+### Status: FERDIG (2026-02-22)
 
-1. **`process_data_tree()`** — ny funksjon i `build_hypergraph.py` som leser alle `_index.yaml`-filer i `data/` og oppretter noder:
-   - `data/lov/**` → `type: "law_text"`
-   - `data/forskrift/**` → `type: "regulation_text"`
-   - `data/forarbeider/**` → `type: "preparatory_work"`
-   - `data/rundskriv/**` → `type: "circular"`
-   - `data/tolkningsuttalelser/**` → `type: "document"` med `law_source: "kdd"`
-2. **Koble noder** til eksisterende paragraf-noder via `related`-feltet i frontmatter
-3. **Typede relasjoner** — bruk relasjonene fra KATEGORISERING.md (allerede støttet etter Oppgave D)
+`process_data_tree()` implementert og integrert. 24 dokumenter fra data/-treet
+er nå noder i hypergrafen med typede relasjoner:
+- 8 `law_text`, 3 `regulation_text`, 2 `preparatory_work`, 2 `circular`, 9 `interpretation`
+- Koblet til lovparagrafer via tekstekstraksjon + frontmatter
+- Kryssreferanser via `related`-feltet
+- Query-laget oppdatert: `DOCUMENT_TYPES` utvides, search() inkluderer alle kildetyper
 
 ---
 
 ## Fase 4: Neste steg — Prioritert
 
-### Prioritet 1: Integrer data/-treet (Fase 3 ovenfor)
-
-Gir størst umiddelbar verdi fordi det kobler lovtekster, forskrifter, forarbeider
-og rundskriv inn i hypergrafen slik at et paragrafoppslag gir komplett kildebilde:
-
-```python
-hg.lookup_section("19-2")
-# → lovtekst + tolkningsuttalelser + forarbeider + rundskriv + sivilombudet
-```
-
-### Prioritet 2: Utvid innhold i data/
+### Prioritet 1: Utvid innhold i data/
 
 Bruk research-data til å utvide `data/`-treet:
 - **Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)
@@ -227,14 +217,15 @@ Mulige tilnærminger:
 | 1 | Integrer Sivilombudet | **FERDIG** | 261 uttalelser i hypergrafen |
 | 2 | Fulltekstsøk | **FERDIG** | text_snippet + search i brødtekst |
 | 3 | Typede relasjoner | **FERDIG** | 7 relasjonstyper, sections er nå objekter |
-| 4 | Integrer data/-treet | **IKKE PÅBEGYNT** | Se Fase 3 ovenfor |
+| 4 | Integrer data/-treet | **FERDIG** | 24 dokumenter, 5 nodetyper, typede relasjoner |
 | 5 | Kryssreferanse-oppløsning | **FERDIG** | Normalisering + fantom-noder |
 | 6 | Multi-tema | **FERDIG** | themes (liste) støttes |
 | 7 | Relevansvekting | **FERDIG** | TF-IDF i related_documents() |
 | 8 | Utvid konseptbiblioteket | **FERDIG** | ~15 nye konsepter |
 
-**6 av 8 forbedringspunkter er gjennomført.** Punkt 4 (data/-treet) er det viktigste
-gjenstående arbeidet.
+**7 av 8 forbedringspunkter er gjennomført.** Punkt 4 (data/-treet) ble ferdigstilt
+2026-02-22. Det eneste gjenstående punktet er eventuell videre utvidelse av
+innholdet (flere rundskriv, forarbeider, rettspraksis).
 
 ---
 
