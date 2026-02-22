@@ -324,6 +324,51 @@ class HypergraphQuery:
                 break
         return related
 
+    # ---- Source material lookups (law texts, regulations, preparatory works, circulars) ----
+
+    def lookup_source(self, source_id: str) -> dict | None:
+        """Look up a source material node (law text, regulation, preparatory work, circular).
+
+        Accepts IDs like 'data:pbl-kap19', 'pbl-kap19', etc.
+        Returns the node enriched with linked sections/chapters and concepts.
+        """
+        if not source_id.startswith("data:"):
+            source_id = f"data:{source_id}"
+        node = self._nodes_by_id.get(source_id)
+        if not node or node["type"] not in (
+            "law_text", "regulation_text", "preparatory_work", "circular",
+            "guidance", "topic_guide",
+        ):
+            return None
+
+        result = dict(node)
+        edge = self._edges_by_doc.get(source_id, {})
+
+        # Linked sections/chapters
+        raw_sections = edge.get("sections", [])
+        linked = []
+        for s in raw_sections:
+            sec_id = s["id"] if isinstance(s, dict) else s
+            sec_node = self._nodes_by_id.get(sec_id)
+            if sec_node:
+                entry = dict(sec_node)
+                entry["relation"] = s.get("relation", "relatert") if isinstance(s, dict) else "relatert"
+                linked.append(entry)
+        result["linked_sections"] = linked
+
+        # Concepts
+        concept_ids = edge.get("concepts", [])
+        result["concepts"] = [self._nodes_by_id[c] for c in concept_ids if c in self._nodes_by_id]
+
+        return result
+
+    def sources_of_type(self, node_type: str) -> list[dict]:
+        """Get all source material nodes of a given type.
+
+        Valid types: law_text, regulation_text, preparatory_work, circular
+        """
+        return self._nodes_by_type.get(node_type, [])
+
     # ---- Search ----
 
     def search(
@@ -420,6 +465,10 @@ class HypergraphQuery:
             f"{s.get('law_sections_without_documents', '?')} uten)",
             f"  Temaer:        {s.get('themes', '?')}",
             f"  Begreper:      {s.get('concepts', '?')}",
+            f"  Lovtekster:    {s.get('law_texts', 0)}",
+            f"  Forskrifter:   {s.get('regulation_texts', 0)}",
+            f"  Forarbeider:   {s.get('preparatory_works', 0)}",
+            f"  Rundskriv:     {s.get('circulars', 0)}",
             f"  Hyperkanter:   {s.get('hyperedges', '?')}",
             f"  Kryssref:      {s.get('cross_refs_resolved', '?')} løst, "
             f"{s.get('cross_refs_unresolved', '?')} uløst",

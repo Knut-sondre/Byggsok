@@ -21,6 +21,26 @@ TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 KDD_DIR = BASE_DIR / "data" / "tolkningsuttalelser" / "kdd"
+DATA_DIR = BASE_DIR / "data"
+
+# Mapping from frontmatter type → hypergraph node type
+FRONTMATTER_TYPE_TO_NODE_TYPE = {
+    "lov": "law_text",
+    "forskrift": "regulation_text",
+    "forarbeid": "preparatory_work",
+    "rundskriv": "circular",
+    "veiledning": "guidance",
+    "temaveileder": "topic_guide",
+}
+
+# Directories in data/ to scan for frontmatter-based files (excludes tolkningsuttalelser/kdd
+# which is handled separately by process_kdd_source)
+DATA_SCAN_DIRS = [
+    DATA_DIR / "lov",
+    DATA_DIR / "forskrift",
+    DATA_DIR / "forarbeider",
+    DATA_DIR / "rundskriv",
+]
 
 # Law source directories to process. Each must contain an _index.yaml.
 LAW_SOURCES = [
@@ -601,6 +621,149 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
     print(f"  kdd: {doc_count} documents processed")
 
 
+def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
+    """Convert related IDs from frontmatter to existing section node IDs.
+
+    Handles formats like:
+      'pbl-kap19'  → 'kap:pbl-19' (chapter node)
+      'pbl-19-2'   → 'lov:pbl§19-2' (section node)
+      'pbl-1-8'    → 'lov:pbl§1-8'
+      'nml-8'      → 'lov:nml§8'  (single-number section)
+      'sak10-kap2' → 'kap:sak10-2'
+    """
+    result = []
+    for ref in related:
+        # Chapter references: xxx-kapNN
+        if "-kap" in ref:
+            parts = ref.split("-kap", 1)
+            law = parts[0]
+            chap = parts[1]
+            result.append(f"kap:{law}-{chap}")
+            continue
+
+        # Section references: law-section (e.g. pbl-19-2, nml-8, sak10-4-1)
+        node_id = _kdd_law_section_to_node_id(ref)
+        if node_id:
+            result.append(node_id)
+            continue
+
+        # NML or other unknown prefix — try as-is
+        for prefix in ("nml-",):
+            if ref.startswith(prefix):
+                section = ref[len(prefix):]
+                result.append(f"lov:{prefix.rstrip('-')}§{section}")
+                break
+
+    return result
+
+
+def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
+    """Process structured data files (lovtekster, forskrifter, forarbeider, rundskriv).
+
+    Walks each directory recursively for .md files with YAML frontmatter,
+    creates typed nodes and hyperedges linking them to law sections.
+    """
+    total = 0
+    by_type: dict[str, int] = {}
+
+    for scan_dir in scan_dirs:
+        if not scan_dir.exists():
+            continue
+
+        for md_path in sorted(scan_dir.rglob("*.md")):
+            fm = _parse_frontmatter(md_path)
+            if fm is None:
+                continue
+
+            fm_type = fm.get("type", "")
+            node_type = FRONTMATTER_TYPE_TO_NODE_TYPE.get(fm_type)
+            if node_type is None:
+                continue
+
+            file_id = fm["id"]
+            doc_id = f"data:{file_id}"
+            title = fm.get("title", "")
+            short_title = fm.get("short_title", "")
+            summary = fm.get("summary", "")
+            source_url = fm.get("source_url", "")
+            date_str = str(fm.get("date", ""))
+
+            # Read body for text_snippet
+            text = md_path.read_text(encoding="utf-8")
+            fm_end = RE_FRONTMATTER_END.search(text, 4)
+            body = text[fm_end.end():] if fm_end else text
+            clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
+            clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+            text_snippet = clean_text[:3000]
+
+            # Resolve related references to section/chapter IDs
+            related_refs = fm.get("related", [])
+            section_ids = _resolve_related_to_section_ids(related_refs)
+
+            # Determine the relation type based on document type
+            if fm_type == "lov":
+                relation = "hjemmel"
+            elif fm_type == "forskrift":
+                relation = "utfyller"
+            elif fm_type == "forarbeid":
+                relation = "forarbeid-til"
+            elif fm_type == "rundskriv":
+                relation = "veileder"
+            else:
+                relation = "relatert"
+
+            # Create the node
+            nodes[doc_id] = {
+                "id": doc_id,
+                "type": node_type,
+                "label": title,
+                "short_title": short_title,
+                "summary": summary,
+                "source": source_url,
+                "date": date_str,
+                "status": fm.get("status", ""),
+                "text_snippet": text_snippet,
+            }
+
+            # Add type-specific fields
+            if fm_type == "lov":
+                nodes[doc_id]["law"] = file_id.split("-")[0]  # e.g. "pbl"
+                nodes[doc_id]["chapter"] = fm.get("chapter", "")
+            elif fm_type == "forskrift":
+                nodes[doc_id]["chapter"] = fm.get("chapter", "")
+            elif fm_type == "forarbeid":
+                nodes[doc_id]["document_type"] = fm.get("document_type", "")
+                nodes[doc_id]["parliament_session"] = fm.get("parliament_session", "")
+
+            # Build hyperedge linking this document to law sections/chapters
+            sections_typed = []
+            for sec_id in sorted(set(section_ids)):
+                sections_typed.append({"id": sec_id, "relation": relation})
+
+            # Extract concepts from body
+            concepts = extract_concepts(body)
+            for c in concepts:
+                if c not in nodes:
+                    label = c.replace("begrep:", "").replace("-", " ").title()
+                    nodes[c] = {"id": c, "type": "concept", "label": label}
+
+            hyperedge = {
+                "id": f"he:data:{file_id}",
+                "document": doc_id,
+                "sections": sections_typed,
+                "themes": [],
+                "concepts": sorted(set(concepts)),
+            }
+            hyperedges.append(hyperedge)
+
+            by_type[node_type] = by_type.get(node_type, 0) + 1
+            total += 1
+
+    for nt, count in sorted(by_type.items()):
+        print(f"  data/{nt}: {count} documents processed")
+    print(f"  data total: {total} documents processed")
+
+
 def _normalize_ref(ref: str) -> str:
     """Normalize a reference string for matching.
 
@@ -902,6 +1065,9 @@ def build_hypergraph():
     # --- KDD tolkningsuttalelser (frontmatter-based) ---
     process_kdd_source(KDD_DIR, nodes, hyperedges)
 
+    # --- Structured data tree (lovtekster, forskrifter, forarbeider, rundskriv) ---
+    process_data_tree(DATA_SCAN_DIRS, nodes, hyperedges)
+
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
     resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
@@ -970,6 +1136,10 @@ def build_hypergraph():
         ),
         "themes": sum(1 for n in node_list if n["type"] == "theme"),
         "concepts": sum(1 for n in node_list if n["type"] == "concept"),
+        "law_texts": sum(1 for n in node_list if n["type"] == "law_text"),
+        "regulation_texts": sum(1 for n in node_list if n["type"] == "regulation_text"),
+        "preparatory_works": sum(1 for n in node_list if n["type"] == "preparatory_work"),
+        "circulars": sum(1 for n in node_list if n["type"] == "circular"),
         "hyperedges": len(hyperedges),
         "cross_refs_resolved": resolved,
         "cross_refs_unresolved": unresolved,
@@ -1014,6 +1184,10 @@ def build_hypergraph():
           f" {stats['law_sections_without_documents']} without)")
     print(f"    Themes:       {stats['themes']}")
     print(f"    Concepts:     {stats['concepts']}")
+    print(f"    Law texts:    {stats['law_texts']}")
+    print(f"    Regulations:  {stats['regulation_texts']}")
+    print(f"    Prep. works:  {stats['preparatory_works']}")
+    print(f"    Circulars:    {stats['circulars']}")
     print(f"  Hyperedges: {stats['hyperedges']}")
     print(f"  Paragraph index: {stats['paragraph_index_sections']} sections")
 
