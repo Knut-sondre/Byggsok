@@ -407,9 +407,9 @@ referanse til hvilken paragraf konflikten gjelder.
 dokumenter som *nevner* samme paragraf, man må vurdere om de faktisk spriker.
 Start med dispensasjon der vi har best dekning.
 
-### Oppgave H: Spørsmål-til-paragraf mellomlag (scenarioindeks)
+### Oppgave H: Spørsmål-til-paragraf mellomlag (LLM-klassifisering)
 
-**Status:** Ikke startet — krever designbeslutning
+**Status:** Ikke startet — designbeslutning tatt
 **Prioritet:** Høy
 **Kompleksitet:** Middels
 
@@ -424,79 +424,111 @@ juridisk terminologi. Men selv advokater stiller ofte spørsmål i naturlig spr�
 - "Kommunen svarer ikke på byggesøknaden" (→ § 21-7, tidsfrister, SAK10 § 7-4)
 - "Vil leie ut på Airbnb" (→ § 20-1 d, bruksendring, boenhet)
 
-Konseptbiblioteket (71 begreper) fanger noe av dette, men kun med juridisk
-terminologi. Det trengs et mellomlag som mapper *scenarioer og hverdagsspråk*
-til paragrafklynger, uten å innføre embedding-infrastruktur.
+#### Vurderte og forkastede tilnærminger
 
-#### Mulige tilnærminger
+Tre statiske alternativer ble vurdert og forkastet (se designlogg 2026-02-22):
 
-**Alternativ 1: Scenarioindeks (YAML-basert)**
+1. **Scenarioindeks (YAML)** — Kuratert mapping av triggere til paragrafer.
+   Forkastet: høy presisjon men dekker bare forutsette spørsmål, trigger-matching
+   er sprø, komposisjon (garasje + strandsone + søknadsfritak) er uløst,
+   og vedlikeholdsbyrden skalerer lineært.
 
-En kuratert `data/scenarioer.yaml` som mapper vanlige spørsmål til paragrafer:
+2. **Utvidet konseptbibliotek** — Hverdagsspråk-regex i KNOWN_CONCEPTS.
+   Forkastet: fan-out-problemet gjør det ubrukelig. Konsept→dokument→paragraf
+   gir for mange treff (f.eks. "garasje" → 109 paragrafer via dokumentkoblinger).
+   Blander dessuten fagbegreper og brukerintenter i samme abstraksjon.
 
-```yaml
-scenarios:
-  - id: kjeller-til-leilighet
-    triggers:
-      - "bygge ut kjeller"
-      - "kjellerleilighet"
-      - "leilighet i kjeller"
-      - "omgjøre kjeller til boenhet"
-    sections:
-      - pbl§20-1   # søknadsplikt for bruksendring
-      - pbl§31-2   # tiltak på eksisterende byggverk
-    concepts: [bruksendring, boenhet, tekniske-krav]
-    themes: [bruksendring, eksisterende-byggverk]
+3. **Hybrid** — Kombinasjon av 1 og 2. Forkastet: arver begge problemer,
+   dobbel vedlikeholdsbyrde, uklar rutelogikk.
 
-  - id: bygge-garasje
-    triggers:
-      - "bygge garasje"
-      - "garasje uten å søke"
-      - "ny garasje"
-    sections:
-      - pbl§20-5   # unntak fra søknadsplikt
-      - sak10§4-1  # tiltak unntatt søknadsplikt
-    concepts: [garasje, soknadsplikt]
-    themes: [soknadsplikt]
+#### Valgt tilnærming: LLM-klassifisering mot paragrafstruktur
+
+Bruk Claude (Haiku) til å klassifisere brukerens spørsmål mot den fullstendige
+paragrafstrukturen. Strukturfilene inneholder allerede alt som trengs:
+
+```
+pbl_struktur.yaml:  236 paragrafer med titler
+sak10_struktur.yaml: 100 paragrafer med titler
+tek17_struktur.yaml:  133 paragrafer med titler
+─────────────────────────────────────────────
+Totalt:              469 paragrafer ≈ 5 600 tokens
 ```
 
-\+ Transparent, auditerbar, redigerbar, ingen ML-avhengighet
-\+ Kan bli noder i grafen (type: `scenario`) med egne hyperkanter
-\− Dekker bare det som er forutsett — skalerer lineært med kurasjonsarbeid
-\− Trigger-matching krever enten regex eller enkel fuzzy-matching
+5 600 tokens er neglisjerbart som kontekst. Én klassifisering koster <$0.001
+med Haiku og tar ~300ms.
 
-**Alternativ 2: Utvidet konseptbibliotek med hverdagsspråk**
+**Flyten:**
 
-Utvid KNOWN_CONCEPTS med ikke-juridiske synonymer og fraser:
-
-```python
-"kjeller-til-bolig": r"\b(?:bygge ut|omgjøre|innrede)\s+kjeller",
-"bygge-uten-soknad": r"\b(?:bygge|sette opp).*(?:uten|trenger.*søknad)",
+```
+Bruker: "Kan jeg bygge ut kjelleren til en leilighet?"
+    │
+    ▼
+[1] LLM-klassifisering (Haiku)
+    Kontekst: 469 paragrafer med titler
+    Oppgave: "Returner 1-5 mest relevante paragrafer for dette spørsmålet"
+    Resultat: ["pbl§20-1", "pbl§31-2", "tek17§12-7"]
+    │
+    ▼
+[2] Validering
+    Sjekk at returnerte IDer finnes i strukturfilene
+    Filtrer bort eventuelle hallusinasjoner
+    │
+    ▼
+[3] Graftraversering (eksisterende)
+    hg.lookup_section("20-1")  → lovtekst + tolkningsuttalelser + forarbeider
+    hg.lookup_section("31-2")  → lovtekst + Sivilombudet-uttalelser
+    │
+    ▼
+[4] Resultat til bruker
+    Paragraftekst + tilknyttede kilder, gruppert per paragraf
 ```
 
-Deretter en ny indeks: konsept → mest relevante paragrafer (vektet).
+**Hvorfor dette er bedre enn statiske alternativer:**
 
-\+ Minimalt med endringer — bygger på eksisterende infra
-\+ Dekker automatisk nye dokumenter som matcher konseptet
-\− Regex-basert, sprø ved uventede formuleringer
-\− Blander "fagbegreper" og "hverdagsspørsmål" i samme liste
+- **Dekning**: Håndterer *alle* formuleringer, inkludert "airbnb", "telt på camping",
+  og andre spørsmål ingen YAML-fil ville forutsett
+- **Komposisjon**: "Garasje i strandsonen uten å søke" → pbl§20-5 + pbl§1-8 +
+  SAK10§4-1 — LLM forstår sammensatte spørsmål naturlig
+- **Vedlikeholdsfritt**: Ingen triggere, ingen regex, ingen manuell kurasjon.
+  Nye paragrafer legges til i strukturfilen, resten løser seg selv
+- **Validering**: Hallusinerte paragrafnumre filtreres ut mot strukturfilene
+- **Presisjon**: Returnerer 1-5 paragrafer, ikke 44 (som tekstsøk) eller 109
+  (som konseptindeksen)
 
-**Alternativ 3: Hybrid — scenarioindeks + konseptutvidelse**
+**Avhengigheter:**
 
-Scenarioer i YAML for strukturerte spørsmål, utvidet konseptbibliotek for
-enkeltord-matching. Scenarioer gir høy-presisjon treff ("kjellerleilighet"
-→ nøyaktig paragrafklynge), konseptutvidelsen gir bredere dekning.
+- Anthropic API-nøkkel (eller annen LLM-tilgang)
+- Nettverkstilgang for API-kall
+- Fallback: eksisterende keyword-søk for offline/feilsituasjoner
 
-#### Hva som bør avklares
+#### Implementeringsplan
 
-1. **Antall scenarioer**: ~30-50 scenarioer dekker trolig 80% av vanlige
-   byggesaksspørsmål. Er det realistisk å kuratere dette?
-2. **Trigger-matching**: Enkel substring-match, regex, eller noe smartere?
-   Fuzzy matching (Levenshtein) er ett alternativ.
-3. **Integrasjon i grafen**: Skal scenarioer bli egne noder med hyperkanter
-   (da får de gratis traversering), eller et separat oppslag utenom grafen?
-4. **Oppdateringsansvar**: Hvem vedlikeholder scenariomappingen etter hvert
-   som nye tolkningsuttalelser kommer inn?
+1. **`byggsok/classifier.py`** — Ny modul (~100 linjer)
+   - Leser de tre strukturfilene og bygger paragraf-kontekst
+   - Konstruerer klassifiseringsprompt med paragraf-listen + brukerens spørsmål
+   - Kaller Haiku via Anthropic SDK
+   - Parser og validerer svaret (JSON-array med paragraf-IDer)
+   - Fallback ved API-feil: returner tom liste → eksisterende søk overtar
+
+2. **`byggsok/hypergraph_query.py`** — Ny metode `resolve_question()`
+   - Tar brukerens spørsmål som input
+   - Kaller classifier → får paragraf-IDer
+   - Kjører `lookup_section()` for hver → aggregerer resultat
+   - Returnerer samlet kildebilde gruppert per paragraf
+
+3. **`byggsok/cli.py`** — Ny kommando `ask`
+   ```
+   python -m byggsok.cli ask "Kan jeg bygge ut kjelleren til leilighet?"
+   ```
+
+4. **Prompt-design** — Viktig å få riktig:
+   - Paragraf-listen som system-kontekst
+   - Instruksjon om å returnere 1-5 mest relevante, i rangert rekkefølge
+   - JSON-format for enkel parsing
+   - Eksplisitt instruks om å returnere tom liste ved usikkerhet
+
+5. **Testing** — Lag en testfil med 20-30 vanlige spørsmål med forventede
+   paragraftreff, kjør som evalueringsrunde
 
 ---
 
