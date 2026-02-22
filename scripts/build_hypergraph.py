@@ -119,6 +119,20 @@ KNOWN_CONCEPTS = {
     "uteoppholdsareal": r"\buteoppholdsareal(?:et|ene)?\b",
     "byggegrense": r"\bbyggegrense(?:n|r)?\b",
     "tomtegrense": r"\btomtegrense(?:n|r)?\b",
+    # Property subdivision and lot size concepts
+    "tomtestorrelse": r"\btomtestørrelse(?:n|r)?\b",
+    "minsteareal": r"\bminsteareal(?:et)?\b|minste\s+(?:tomt(?:e(?:størrelse|areal))?|areal)",
+    "tomteinndeling": r"\btomteinndeling(?:en)?\b",
+    "egnethet": r"\begnet(?:het(?:en)?|e?)?\s+til\s+bebyggelse\b|\begnethetsvilkår(?:et)?\b",
+    "resttomt": r"\brest(?:eiendom(?:men)?|tomt(?:en|a)?|areal(?:et)?)\b",
+    # Legal principles relevant to building law
+    "legalitetsprinsippet": r"\blegalitetsprinsipp(?:et)?\b",
+    "forutberegnelighet": r"\bforutberegnelighet(?:en)?\b",
+    "utenforliggende-hensyn": r"\butenforliggende\s+hensyn\b",
+    "ulovlig-hensyn": r"\bulovlig(?:e)?\s+(?:og\s+)?utenforliggende\s+hensyn\b",
+    "rettsanvendelsesskjonn": r"\brettsanvendelsesskjønn(?:et)?\b",
+    "fritt-skjonn": r"\bfritt?\s+skjønn(?:et)?\b",
+    "skjonnsmessig": r"\bskjønnsmessig(?:e)?\s+(?:krav|vurdering|bestemmelse)\b",
 }
 
 

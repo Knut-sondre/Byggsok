@@ -149,7 +149,9 @@ files:
     title: Rettsvirkningene av inntegnede tomtegrenser og bygningssymboler i eldre reguleringsplan
     reference: 2024/284
     source: https://www.sivilombudet.no/uttalelser/rettsvirkningene-av-inntegnede-tomtegrenser-og-bygningssymboler-i-eldre-reguleringsplan/
-    theme: saksbehandling
+    themes:
+      - fradeling
+      - saksbehandling
   somb_2023_5626:
     title: Vedtakelse av byggegrense mot sjø – reguleringsplan for Reinefjorden Sjøhus
     reference: 2023/5626
@@ -312,7 +314,9 @@ files:
     title: Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser
     reference: 2021/2112
     source: https://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-sporsmal-om-bindende-tomtegrenser/
-    theme: dispensasjon
+    themes:
+      - fradeling
+      - dispensasjon
   somb_2021_1456:
     title: Dispensasjon til fradeling i regulert park og friareal – vesentlighetsvilkåret i pbl. § 19-2
     reference: 2021/1456
@@ -422,7 +426,9 @@ files:
       boliger med carporter
     reference: 2019/4292
     source: https://www.sivilombudet.no/uttalelser/dispensasjon-fra-krav-om-reguleringsplan-%e2%80%92-riving-av-eksisterende-bolig-deling-av-eiendom-og-oppforing-av-to-nye-boliger-med-carporter/
-    theme: dispensasjon
+    themes:
+      - fradeling
+      - dispensasjon
   somb_2019_1839:
     title: Bebyggelsesplan uten grad av utnytting
     reference: 2019/1839
@@ -942,7 +948,9 @@ files:
     title: Sak om oppføring av enebolig – tolkning av kommuneplan i Bærum kommune
     reference: 2012/956
     source: https://www.sivilombudet.no/uttalelser/sak-om-oppforing-av-enebolig-tolkning-av-kommuneplan-i-baerum-kommune/
-    theme: saksbehandling
+    themes:
+      - fradeling
+      - saksbehandling
   somb_2012_136:
     title: Barn og unges interesser i reguleringsplan
     reference: 2012/136
