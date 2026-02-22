@@ -15,9 +15,9 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 393 |
-| Hyperkanter | ~611 |
-| Tolkningsuttalelser (pbl/KDD) | ~300 (rå-scrape fra regjeringen.no) |
+| Noder i hypergraf | ~1 410 |
+| Hyperkanter | ~630 |
+| Tolkningsuttalelser (pbl/KDD) | ~319 (inkl. 19 nye fra 2024-2025) |
 | Tolkningsuttalelser (KDD kuratert) | 9 (strukturert frontmatter-format) |
 | Tolkningsuttalelser (SAK10) | 27 |
 | Sivilombudet-uttalelser | 260 (integrert) |
@@ -293,7 +293,7 @@ med alle tilgjengelige kildetyper integrert.
 
 | Fil | Størrelse | Beskrivelse |
 |-----|-----------|-------------|
-| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1393 noder, ~611 kanter) |
+| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1410 noder, ~630 kanter) |
 | `unresolved_references.json` | 15 KB | 123 uløste kryssreferanser |
 
 ### Research
