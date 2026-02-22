@@ -19,7 +19,6 @@ from __future__ import annotations
 
 import argparse
 import sys
-import textwrap
 
 from byggsok.hypergraph_query import HypergraphQuery
 
@@ -262,11 +261,6 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         status_icon = {"completed": "+", "needs_human": "?", "not_applicable": "-"}
         icon = status_icon.get(step.status, " ")
         print(f"    [{icon}] Trinn {step.step}: {step.label_no}")
-        if step.status == "needs_human":
-            # Show guidance for steps that need human input
-            guidance_lines = textwrap.wrap(step.guidance, width=60)
-            for line in guidance_lines:
-                print(f"        {line}")
     print()
 
     # Available interpretation types
@@ -274,8 +268,7 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         from byggsok.methodology import INTERPRETATION_TYPES
         print(f"  Tilgjengelige tolkningsresultater:")
         for iid in result.available_interpretations:
-            itype = INTERPRETATION_TYPES[iid]
-            print(f"    - {itype.label_no}")
+            print(f"    - {INTERPRETATION_TYPES[iid]}")
         print()
 
     # Confidence
@@ -299,7 +292,7 @@ def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         print(f"\n  Normative kollisjoner ({len(result.collisions)}):")
         for c in result.collisions:
             principle = COLLISION_PRINCIPLES.get(c.principle)
-            latin = f" ({principle.latin})" if principle else ""
+            latin = f" ({principle[1]})" if principle else ""
             print(f"    ! {c.description}{latin}")
 
     print()
