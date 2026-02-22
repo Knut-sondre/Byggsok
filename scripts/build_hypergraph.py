@@ -157,6 +157,43 @@ MONTH_MAP = {
     "september": "09", "oktober": "10", "november": "11", "desember": "12",
 }
 
+# Mapping from pbl85 (old law) section numbers to new pbl (2008) sections.
+# Used to link sivilombudet statements about old-law provisions to the
+# corresponding new-law sections in the hypergraph.
+PBL85_TO_NEW_PBL = {
+    "7": "19-2",       # dispensasjon
+    "33": "20-5",      # midlertidig forbud
+    "49": "18-1",      # refusjon
+    "63": "26-1",      # fradeling
+    "66": "27-1",      # vei/vann/avløp tilknytning
+    "67": "27-2",      # vann og avløp
+    "67a": "27-3",     # fellesareal
+    "70": "29-4",      # avstandskrav / plassering
+    "74": "29-2",      # estetikk
+    "78": "28-1",      # naturfare
+    "81": "20-3",      # meldepliktige tiltak
+    "84": "21-9",      # bortfall av tillatelse
+    "85": "21-10",     # ferdigattest
+    "86": "20-5",      # unntak fra søknadsplikt
+    "87": "31-2",      # tiltak på eksisterende byggverk
+    "89": "23-1",      # ansvarsrett
+    "93": "20-1",      # søknadsplikt
+    "94": "21-2",      # saksbehandling / tillatelse
+    "95": "21-4",      # tidsfrister
+    "96": "21-5",      # samordning
+    "97": "23-3",      # sluttkontroll
+    "98": "21-7",      # klage
+    "99": "20-2",      # meldepliktige tiltak
+    "104": "32-1",     # ulovlighetsoppfølging
+    "109": "32-8",     # overtredelsesgebyr
+    "113": "32-3",     # pålegg / tvangsmulkt
+    "116a": "32-5",    # overtredelsesgebyr (tillegg)
+    "116b": "32-6",    # tvangsmulkt beregning
+}
+
+# Match old-law references like "§ 70", "§ 87 nr. 2", "§ 93"
+RE_OLD_PBL = re.compile(r"§\s*(\d{1,3}\s*[a-z]?)\b")
+
 
 def parse_date(text: str) -> str | None:
     """Try to extract the first date from text."""
@@ -170,6 +207,26 @@ def parse_date(text: str) -> str | None:
         day, month, year = m.groups()
         return f"{year}-{int(month):02d}-{int(day):02d}"
     return None
+
+
+def extract_old_pbl_refs(text: str) -> list[dict]:
+    """Extract old pbl85 § references and map them to new pbl sections."""
+    results = []
+    seen = set()
+    for m in RE_OLD_PBL.finditer(text):
+        old_sec = m.group(1).strip()
+        new_sec = PBL85_TO_NEW_PBL.get(old_sec)
+        if new_sec:
+            node_id = f"lov:pbl§{new_sec}"
+            if node_id not in seen:
+                seen.add(node_id)
+                results.append({
+                    "id": node_id,
+                    "section": new_sec,
+                    "ledd": None,
+                    "bokstav": None,
+                })
+    return results
 
 
 def extract_paragraphs(text: str) -> list[dict]:
@@ -201,6 +258,13 @@ def extract_paragraphs(text: str) -> list[dict]:
                 "ledd": ledd,
                 "bokstav": bokstav,
             })
+
+    # Also extract old pbl85 references (mapped to new sections)
+    for ref in extract_old_pbl_refs(text):
+        if ref["id"] not in seen:
+            seen.add(ref["id"])
+            results.append(ref)
+
     return results
 
 
@@ -263,6 +327,46 @@ def year_from_filename(filename: str) -> str | None:
     return None
 
 
+def _build_section_to_themes(themes_def: dict) -> dict[str, list[str]]:
+    """Build a mapping from normalized section IDs to theme IDs.
+
+    Parses the 'paragraphs' list in each theme definition to create
+    lookups like: "20-1" -> ["soknadsplikt", "bruksendring"]
+    """
+    mapping: dict[str, list[str]] = {}
+    for theme_id, theme_info in themes_def.items():
+        for para_str in theme_info.get("paragraphs", []):
+            # Normalize: "§ 20-1 bokstav d" -> "20-1", "kap. 32" -> "kap32"
+            para_str = para_str.strip()
+            m = re.search(r"§\s*(\d{1,2}-\d{1,2})", para_str)
+            if m:
+                sec = m.group(1)
+                mapping.setdefault(sec, []).append(theme_id)
+            elif para_str.startswith("kap"):
+                # "kap. 31" -> chapter 31
+                m2 = re.search(r"(\d+)", para_str)
+                if m2:
+                    mapping.setdefault(f"kap{m2.group(1)}", []).append(theme_id)
+    return mapping
+
+
+def infer_themes_from_sections(section_ids: list[str],
+                               section_to_themes: dict[str, list[str]]) -> list[str]:
+    """Infer additional themes from a document's section references."""
+    inferred = set()
+    for sec_id in section_ids:
+        # sec_id is like "lov:pbl§20-1" -> extract "20-1"
+        if "§" in sec_id:
+            sec_num = sec_id.split("§")[1]
+            for theme_id in section_to_themes.get(sec_num, []):
+                inferred.add(theme_id)
+            # Also check chapter-level: "29-4" -> chapter 29
+            chap = sec_num.split("-")[0]
+            for theme_id in section_to_themes.get(f"kap{chap}", []):
+                inferred.add(theme_id)
+    return sorted(inferred)
+
+
 def process_source(source_config: dict, nodes: dict, hyperedges: list,
                    all_files_def: dict):
     """Process a single law source directory and add to shared nodes/edges."""
@@ -294,6 +398,17 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                 "description": theme_info.get("description", ""),
                 "paragraphs": theme_info.get("paragraphs", []),
             }
+
+    # Build section→theme mapping for auto-theme inference
+    # Merge theme definitions from all sources (pbl themes are the primary ones)
+    all_themes_def = {}
+    for src in LAW_SOURCES:
+        idx_path = src["dir"] / "_index.yaml"
+        if idx_path.exists():
+            with open(idx_path, "r", encoding="utf-8") as tf:
+                src_idx = yaml.safe_load(tf)
+            all_themes_def.update(src_idx.get("themes", {}))
+    section_to_themes = _build_section_to_themes(all_themes_def)
 
     # Process each document
     doc_count = 0
@@ -332,10 +447,19 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         concepts = extract_concepts(text)
         cross_refs = extract_cross_refs(text, str(reference))
 
-        # Build a clean text snippet for full-text search
+        # Auto-infer additional themes from section references
+        all_section_ids = ([p["id"] for p in paragraphs]
+                           + sak10_refs + tek_refs)
+        inferred = infer_themes_from_sections(all_section_ids, section_to_themes)
+        for t in inferred:
+            if t not in theme_ids:
+                theme_ids.append(t)
+
+        # Build clean text for full-text search (strip markdown formatting)
         clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        # Store full text — no truncation, enables complete full-text search
+        text_snippet = clean_text
 
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
