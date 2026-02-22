@@ -20,6 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
+KDD_DIR = BASE_DIR / "data" / "tolkningsuttalelser" / "kdd"
 
 # Law source directories to process. Each must contain an _index.yaml.
 LAW_SOURCES = [
@@ -440,6 +441,166 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
     print(f"  {source_id}: {doc_count} documents processed")
 
 
+# === Mapping from KDD topic keywords to existing theme IDs ===
+KDD_TOPIC_TO_THEME = {
+    "dispensasjon": "dispensasjon",
+    "strandsone": "strandsone",
+    "100-metersbeltet": "strandsone",
+    "byggeforbud": "strandsone",
+    "vilkår": "dispensasjon",
+    "midlertidig dispensasjon": "dispensasjon",
+    "vindkraft": "dispensasjon",
+    "VA-anlegg": "infrastruktur-tilknytning",
+    "infrastruktur": "infrastruktur-tilknytning",
+    "teknisk infrastruktur": "infrastruktur-tilknytning",
+    "allerede utført tiltak": "ulovlighetsoppfoelging",
+    "reguleringsplan": "plankrav",
+    "statlig reguleringsplan": "plankrav",
+    "planbehandling": "plankrav",
+    "arealforvaltning": "plankrav",
+    "byggegrense": "strandsone",
+}
+
+
+RE_FRONTMATTER_END = re.compile(r"^---\s*$", re.MULTILINE)
+
+
+def _parse_frontmatter(md_path: Path) -> dict | None:
+    """Parse YAML frontmatter from a markdown file (between --- delimiters).
+
+    The closing --- must appear at the start of a line to avoid false matches
+    with --- inside URLs or other content.
+    """
+    text = md_path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return None
+    m = RE_FRONTMATTER_END.search(text, 4)
+    if m is None:
+        return None
+    try:
+        return yaml.safe_load(text[3:m.start()])
+    except yaml.YAMLError:
+        return None
+
+
+def _kdd_law_section_to_node_id(section_ref: str) -> str | None:
+    """Convert KDD law_section format (e.g. 'pbl-19-2') to node ID ('lov:pbl§19-2').
+
+    Supports pbl, sak10, and tek17 prefixes.
+    """
+    for prefix in ("pbl-", "sak10-", "tek17-"):
+        if section_ref.startswith(prefix):
+            law = prefix.rstrip("-")
+            section = section_ref[len(prefix):]
+            return f"lov:{law}§{section}"
+    return None
+
+
+def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
+    """Process KDD tolkningsuttalelser that use YAML frontmatter (no _index.yaml).
+
+    Walks kdd_dir recursively for .md files, reads frontmatter, and creates
+    document nodes + hyperedges following the same conventions as process_source.
+    """
+    if not kdd_dir.exists():
+        print(f"  WARN: {kdd_dir} not found, skipping KDD source", file=sys.stderr)
+        return
+
+    md_files = sorted(kdd_dir.rglob("*.md"))
+    doc_count = 0
+
+    for md_path in md_files:
+        fm = _parse_frontmatter(md_path)
+        if fm is None or fm.get("type") != "tolkningsuttalelse":
+            continue
+
+        file_id = fm["id"]
+        doc_id = f"dok:data:{file_id}"
+        title = fm.get("title", "")
+        source_url = fm.get("source_url", "")
+        date_str = str(fm.get("date", ""))
+        year = date_str[:4] if date_str else None
+
+        # Full text for extraction
+        text = md_path.read_text(encoding="utf-8")
+        # Strip frontmatter for text processing
+        end = text.find("---", 3)
+        body = text[end + 3:] if end != -1 else text
+
+        # Build text snippet
+        clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
+        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
+        text_snippet = clean_text[:3000]
+
+        # Map law_sections from frontmatter to node IDs
+        section_ids = []
+        for sec_ref in fm.get("law_sections", []):
+            node_id = _kdd_law_section_to_node_id(sec_ref)
+            if node_id is None:
+                continue
+            section_ids.append(node_id)
+            if node_id not in nodes:
+                law, section = node_id.split("§")
+                law = law.replace("lov:", "")
+                nodes[node_id] = {
+                    "id": node_id,
+                    "type": "law_section",
+                    "law": law,
+                    "section": section,
+                    "label": _section_label(law, section),
+                }
+
+        # Map topics to existing themes
+        theme_ids = []
+        seen_themes = set()
+        for topic in fm.get("topics", []):
+            theme = KDD_TOPIC_TO_THEME.get(topic)
+            if theme and theme not in seen_themes:
+                seen_themes.add(theme)
+                theme_ids.append(theme)
+
+        # Extract concepts from body text
+        concepts = extract_concepts(body)
+        for c in concepts:
+            if c not in nodes:
+                label = c.replace("begrep:", "").replace("-", " ").title()
+                nodes[c] = {"id": c, "type": "concept", "label": label}
+
+        # Create document node
+        nodes[doc_id] = {
+            "id": doc_id,
+            "type": "document",
+            "law_source": "kdd",
+            "label": title,
+            "reference": fm.get("case_reference", ""),
+            "source": source_url,
+            "themes": theme_ids,
+            "year": year,
+            "date": date_str,
+            "text_snippet": text_snippet,
+        }
+
+        # Build hyperedge
+        sections_typed = []
+        for sec_id in sorted(set(section_ids)):
+            relation = "utfyller" if ("sak10" in sec_id or "tek17" in sec_id) else "tolker"
+            sections_typed.append({"id": sec_id, "relation": relation})
+
+        theme_node_ids = [f"tema:{tid}" for tid in theme_ids]
+
+        hyperedge = {
+            "id": f"he:kdd:{file_id}",
+            "document": doc_id,
+            "sections": sections_typed,
+            "themes": theme_node_ids,
+            "concepts": sorted(set(concepts)),
+        }
+        hyperedges.append(hyperedge)
+        doc_count += 1
+
+    print(f"  kdd: {doc_count} documents processed")
+
+
 def _normalize_ref(ref: str) -> str:
     """Normalize a reference string for matching.
 
@@ -738,6 +899,9 @@ def build_hypergraph():
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
 
+    # --- KDD tolkningsuttalelser (frontmatter-based) ---
+    process_kdd_source(KDD_DIR, nodes, hyperedges)
+
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
     resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
@@ -814,12 +978,14 @@ def build_hypergraph():
 
     from datetime import date
 
-    sources_desc = " + ".join(s["label"] for s in LAW_SOURCES)
+    all_source_labels = [s["label"] for s in LAW_SOURCES] + ["KDD (Kommunal- og distriktsdepartementet)"]
+    sources_desc = " + ".join(all_source_labels)
+    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd"]
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
         "generated": date.today().isoformat(),
-        "sources": [s["id"] for s in LAW_SOURCES],
+        "sources": all_source_ids,
         "regulation_stack": {
             "description": "Hierarki: lov → forskrift → forskrift",
             "layers": [

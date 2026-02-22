@@ -148,6 +148,13 @@ class HypergraphQuery:
         if not doc_id.startswith("dok:"):
             doc_id = f"dok:{doc_id}"
         node = self._nodes_by_id.get(doc_id)
+        # Fallback: try dok:data: prefix (used by KDD and other data/ sources)
+        if (not node or node["type"] != "document") and not doc_id.startswith("dok:data:"):
+            node = self._nodes_by_id.get(f"dok:data:{doc_id[4:]}")
+            if node and node["type"] == "document":
+                doc_id = node["id"]
+            else:
+                node = None
         if not node or node["type"] != "document":
             return None
 
