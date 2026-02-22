@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-22
+> Sist oppdatert: 2026-02-22 (Fase 5 lagt til)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -332,6 +332,171 @@ med alle tilgjengelige kildetyper integrert.
 | `tolkningsuttalelser/pbl/` | ~300 md + _index.yaml | I hypergrafen |
 | `tolkningsuttalelser/SAK10/` | 27 md + _index.yaml | I hypergrafen |
 | `tolkningsuttalelser/sivilombudet/` | 261 md + _index.yaml | I hypergrafen |
+
+---
+
+## Fase 5: Grafkvalitet og spørsmålsruting
+
+> Bakgrunn: Arkitekturvurdering (2026-02-22) identifiserte tre forbedringer
+> som styrker grafens tolkningsverdi uten å kreve ny teknologistack.
+
+### Oppgave F: Splitt `tolker` i finere kanttyper
+
+**Status:** Ikke startet
+**Prioritet:** Middels
+**Kompleksitet:** Lav
+
+Relasjonstypen `tolker` er for grov. Når en tolkningsuttalelse "tolker" en paragraf,
+kan det bety vidt forskjellige ting: presisering av ordlyd, innskrenking av
+anvendelsesområdet, eller utvidelse av bestemmelsens rekkevidde. Denne forskjellen
+er avgjørende for tolkningsresultatet.
+
+**Nye kanttyper:**
+
+| Kanttype | Beskrivelse | Eksempel |
+|----------|-------------|----------|
+| `presiserer` | Kilden klargjør innholdet i bestemmelsen | KDD-uttalelse som forklarer "vesentlig ulempe" |
+| `innskrenker` | Kilden begrenser bestemmelsens rekkevidde | Sivilombudet som avgrenser dispensasjonsadgang |
+| `utvider` | Kilden gir bestemmelsen videre anvendelse | Tolkningsuttalelse som inkluderer nye tiltak |
+
+`tolker` beholdes som fallback for tilfeller der retningen er uklar.
+
+**Implementeringsplan:**
+1. Utvid `RELATION_TYPES` i `build_hypergraph.py` med de tre nye typene
+2. Gå gjennom de 9 kuraterte KDD-uttalelsene og sett riktig relasjonstype manuelt
+   (frontmatter-felt `relation_type` per `law_sections`-oppføring)
+3. Oppdater `hypergraph_query.py` til å eksponere relasjonstype i oppslag
+4. Dokumenter i `KATEGORISERING.md`
+
+Resten av dokumentene (rå pbl-uttalelser, Sivilombudet) beholder `tolker` inntil
+de eventuelt kurateres.
+
+### Oppgave G: Konflikt-kanter for nøkkelparagrafer
+
+**Status:** Ikke startet
+**Prioritet:** Lav
+**Kompleksitet:** Middels (krever juridisk vurdering)
+
+Når to kilder spriker i sin tolkning av samme bestemmelse, bør grafen eksplisitt
+modellere dette som en `konflikt`-kant. Uten dette kan en agent eller bruker trekke
+ut én kilde og tro den er representativ, uten å vite at det finnes en motstridende
+tolkning.
+
+**Ny kanttype:**
+
+| Kanttype | Beskrivelse |
+|----------|-------------|
+| `konflikt` | To kilder gir motstridende tolkninger av samme bestemmelse |
+
+Konflikt-kanter er en *kant mellom to dokumenter* (ikke dokument→paragraf), med
+referanse til hvilken paragraf konflikten gjelder.
+
+**Kandidatparagrafer for første runde:**
+- **§ 19-2** (dispensasjon) — KDD vs. Sivilombudet om terskelen for "vesentlig ulempe"
+- **§ 29-4** (plassering/høyde/avstand) — ulike tolkninger av avstandskrav
+- **§ 1-8** (strandsone) — varierende praksis for eldre reguleringsplaner
+
+**Implementeringsplan:**
+1. Legg til ny kantstruktur i `hypergraph.json`: `conflicts`-array med
+   `{"doc_a": "...", "doc_b": "...", "section": "...", "description": "..."}`
+2. Identifiser og kuratere konflikter manuelt for de tre paragrafene ovenfor
+3. Eksponer i query-laget: `lookup_section()` returnerer eventuelle konflikter
+4. CLI: vis konflikter tydelig i oppslag
+
+**Merknad:** Denne oppgaven krever juridisk vurdering — det er ikke nok å finne
+dokumenter som *nevner* samme paragraf, man må vurdere om de faktisk spriker.
+Start med dispensasjon der vi har best dekning.
+
+### Oppgave H: Spørsmål-til-paragraf mellomlag (scenarioindeks)
+
+**Status:** Ikke startet — krever designbeslutning
+**Prioritet:** Høy
+**Kompleksitet:** Middels
+
+#### Problemet
+
+Nåværende søk krever at brukeren kjenner paragrafnummeret eller bruker riktig
+juridisk terminologi. Men selv advokater stiller ofte spørsmål i naturlig språk:
+
+- "Kan jeg bygge ut kjelleren til en leilighet?" (→ § 20-1 d, § 31-2, bruksendring)
+- "Naboen har bygd for nær tomtegrensen" (→ § 29-4, avstandskrav, tilsyn)
+- "Trengs det søknad for å rive et uthus?" (→ § 20-1 e, § 20-5, SAK10 § 4-1)
+- "Kommunen svarer ikke på byggesøknaden" (→ § 21-7, tidsfrister, SAK10 § 7-4)
+- "Vil leie ut på Airbnb" (→ § 20-1 d, bruksendring, boenhet)
+
+Konseptbiblioteket (71 begreper) fanger noe av dette, men kun med juridisk
+terminologi. Det trengs et mellomlag som mapper *scenarioer og hverdagsspråk*
+til paragrafklynger, uten å innføre embedding-infrastruktur.
+
+#### Mulige tilnærminger
+
+**Alternativ 1: Scenarioindeks (YAML-basert)**
+
+En kuratert `data/scenarioer.yaml` som mapper vanlige spørsmål til paragrafer:
+
+```yaml
+scenarios:
+  - id: kjeller-til-leilighet
+    triggers:
+      - "bygge ut kjeller"
+      - "kjellerleilighet"
+      - "leilighet i kjeller"
+      - "omgjøre kjeller til boenhet"
+    sections:
+      - pbl§20-1   # søknadsplikt for bruksendring
+      - pbl§31-2   # tiltak på eksisterende byggverk
+    concepts: [bruksendring, boenhet, tekniske-krav]
+    themes: [bruksendring, eksisterende-byggverk]
+
+  - id: bygge-garasje
+    triggers:
+      - "bygge garasje"
+      - "garasje uten å søke"
+      - "ny garasje"
+    sections:
+      - pbl§20-5   # unntak fra søknadsplikt
+      - sak10§4-1  # tiltak unntatt søknadsplikt
+    concepts: [garasje, soknadsplikt]
+    themes: [soknadsplikt]
+```
+
+\+ Transparent, auditerbar, redigerbar, ingen ML-avhengighet
+\+ Kan bli noder i grafen (type: `scenario`) med egne hyperkanter
+\− Dekker bare det som er forutsett — skalerer lineært med kurasjonsarbeid
+\− Trigger-matching krever enten regex eller enkel fuzzy-matching
+
+**Alternativ 2: Utvidet konseptbibliotek med hverdagsspråk**
+
+Utvid KNOWN_CONCEPTS med ikke-juridiske synonymer og fraser:
+
+```python
+"kjeller-til-bolig": r"\b(?:bygge ut|omgjøre|innrede)\s+kjeller",
+"bygge-uten-soknad": r"\b(?:bygge|sette opp).*(?:uten|trenger.*søknad)",
+```
+
+Deretter en ny indeks: konsept → mest relevante paragrafer (vektet).
+
+\+ Minimalt med endringer — bygger på eksisterende infra
+\+ Dekker automatisk nye dokumenter som matcher konseptet
+\− Regex-basert, sprø ved uventede formuleringer
+\− Blander "fagbegreper" og "hverdagsspørsmål" i samme liste
+
+**Alternativ 3: Hybrid — scenarioindeks + konseptutvidelse**
+
+Scenarioer i YAML for strukturerte spørsmål, utvidet konseptbibliotek for
+enkeltord-matching. Scenarioer gir høy-presisjon treff ("kjellerleilighet"
+→ nøyaktig paragrafklynge), konseptutvidelsen gir bredere dekning.
+
+#### Hva som bør avklares
+
+1. **Antall scenarioer**: ~30-50 scenarioer dekker trolig 80% av vanlige
+   byggesaksspørsmål. Er det realistisk å kuratere dette?
+2. **Trigger-matching**: Enkel substring-match, regex, eller noe smartere?
+   Fuzzy matching (Levenshtein) er ett alternativ.
+3. **Integrasjon i grafen**: Skal scenarioer bli egne noder med hyperkanter
+   (da får de gratis traversering), eller et separat oppslag utenom grafen?
+4. **Oppdateringsansvar**: Hvem vedlikeholder scenariomappingen etter hvert
+   som nye tolkningsuttalelser kommer inn?
 
 ---
 
