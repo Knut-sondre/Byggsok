@@ -250,7 +250,9 @@ class HypergraphQuery:
         # Collect all sections referenced by documents in this theme
         section_ids = set()
         for edge in self._edges_by_theme.get(theme, []):
-            section_ids.update(edge.get("sections", []))
+            for sec in edge.get("sections", []):
+                sec_id = sec["id"] if isinstance(sec, dict) else sec
+                section_ids.add(sec_id)
         result["sections"] = [
             self._nodes_by_id[s] for s in sorted(section_ids) if s in self._nodes_by_id
         ]

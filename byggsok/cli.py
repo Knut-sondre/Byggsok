@@ -9,6 +9,8 @@ Usage:
     python -m byggsok.cli doc 24_797
     python -m byggsok.cli chapter pbl-20
     python -m byggsok.cli related 24_797
+    python -m byggsok.cli analyze 19-2
+    python -m byggsok.cli analyze --theme dispensasjon
     python -m byggsok.cli gaps
     python -m byggsok.cli stats
 """
@@ -192,6 +194,64 @@ def cmd_gaps(hg: HypergraphQuery, args: argparse.Namespace) -> None:
     print()
 
 
+def cmd_analyze(hg: HypergraphQuery, args: argparse.Namespace) -> None:
+    from byggsok.methodology import EckhoffAnalysis
+
+    ea = EckhoffAnalysis(hg)
+
+    if args.theme:
+        result = ea.analyze_theme(args.theme)
+    elif args.section:
+        result = ea.analyze_section(args.section)
+    else:
+        print("Oppgi enten paragraf eller --theme")
+        sys.exit(1)
+
+    if args.json:
+        import json
+        print(json.dumps(result.to_dict(), ensure_ascii=False, indent=2))
+        return
+
+    # Human-readable output
+    print(f"\n  {result.context}")
+    print(f"  {'─' * len(result.context)}")
+    print(f"  Metode: Eckhoffs rettskildelære")
+    print(f"  Kilder: {result.total_sources} dokumenter\n")
+
+    for factor_id, fg in result.factors.items():
+        if fg.coverage == "missing":
+            print(f"  {fg.factor.rank}. {fg.factor.label_no:25s}  — ingen kilder")
+            continue
+
+        binding = "bindende" if fg.factor.binding else "ikke bindende"
+        print(f"  {fg.factor.rank}. {fg.factor.label_no:25s}  ({binding}, {len(fg.sources)} kilder)")
+        for src in fg.sources[:5]:  # Show max 5 per factor
+            weight_bar = "█" * int(src.practical_weight * 10)
+            date_str = src.date[:4] if src.date else "?"
+            print(f"      [{date_str}] {weight_bar:10s}  {_trunc(src.label, 55)}")
+            print(f"             {src.category.label_no}")
+        if len(fg.sources) > 5:
+            print(f"      ... og {len(fg.sources) - 5} flere")
+        print()
+
+    # Confidence
+    print(f"  Konfidensgrad: {result.confidence.grade} ({result.confidence.label_no})")
+    print(f"  {result.confidence.rationale}")
+
+    # Gaps
+    if result.gaps:
+        gap_labels = [result.factors[g].factor.label_no for g in result.gaps]
+        print(f"\n  Dekningshull: {', '.join(gap_labels)}")
+
+    # Conflicts
+    if result.conflicts:
+        print(f"\n  Mulige konflikter ({len(result.conflicts)}):")
+        for c in result.conflicts:
+            print(f"    ! {c.description}")
+
+    print()
+
+
 def cmd_stats(hg: HypergraphQuery, _args: argparse.Namespace) -> None:
     print()
     print(hg.summary())
@@ -240,6 +300,14 @@ def main() -> None:
     p = sub.add_parser("related", aliases=["r"], help="Finn relaterte dokumenter")
     p.add_argument("doc_id", help="Dokument-ID")
 
+    # analyze (Eckhoff methodology)
+    p = sub.add_parser("analyze", aliases=["a"], help="Eckhoff-analyse av rettskilder")
+    p.add_argument("section", nargs="?", default=None,
+                   help="Paragrafnummer, f.eks. 19-2")
+    p.add_argument("--theme", "-t", help="Analyser tema i stedet for paragraf")
+    p.add_argument("--json", action="store_true",
+                   help="Skriv ut som JSON (for maskinlesing)")
+
     # gaps
     p = sub.add_parser("gaps", help="Vis paragrafer uten tolkningsuttalelser")
     p.add_argument("--law", "-l", default="pbl", help="Lovkilde (standard: pbl)")
@@ -261,6 +329,7 @@ def main() -> None:
         "doc": cmd_doc, "d": cmd_doc,
         "chapter": cmd_chapter, "kap": cmd_chapter,
         "related": cmd_related, "r": cmd_related,
+        "analyze": cmd_analyze, "a": cmd_analyze,
         "gaps": cmd_gaps,
         "stats": cmd_stats,
     }
