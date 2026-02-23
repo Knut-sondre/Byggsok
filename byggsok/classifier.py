@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""
+One-step LLM classifier for mapping natural-language questions
+to relevant law sections in PBL, SAK10 and TEK17.
+
+Sends all 469 section titles as context to Claude Haiku in a single
+call (~7 000 tokens) and gets back 1-5 ranked section IDs.
+
+Usage:
+    from byggsok.classifier import classify
+    sections = classify("Kan jeg bygge garasje uten å søke?")
+    # -> ["lov:pbl§20-5", "lov:sak10§4-1", "lov:pbl§20-1"]
+"""
+
+from __future__ import annotations
+
+import json
+import os
+from pathlib import Path
+from typing import Any
+
+try:
+    import yaml
+except ImportError:
+    yaml = None  # type: ignore[assignment]
+
+try:
+    import anthropic
+except ImportError:
+    anthropic = None  # type: ignore[assignment]
+
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+STRUCTURE_FILES = {
+    "pbl": DATA_DIR / "pbl_struktur.yaml",
+    "sak10": DATA_DIR / "sak10_struktur.yaml",
+    "tek17": DATA_DIR / "tek17_struktur.yaml",
+}
+
+LAW_LABELS = {
+    "pbl": "Plan- og bygningsloven (PBL)",
+    "sak10": "Byggesaksforskriften (SAK10)",
+    "tek17": "Byggteknisk forskrift (TEK17)",
+}
+
+SYSTEM_PROMPT = """\
+Du er en ekspert på norsk byggesakslovgivning. Gitt et spørsmål fra en bruker,
+skal du identifisere hvilke lovparagrafer som er mest relevante.
+
+Nedenfor er en komplett liste over alle paragrafer i Plan- og bygningsloven (PBL),
+Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
+
+{section_list}
+
+INSTRUKSJONER:
+- Returner 1-5 paragrafer som er mest relevante for brukerens spørsmål.
+- Ranger dem med den viktigste først.
+- Bruk formatet: ["lov:pbl§20-5", "lov:sak10§4-1"]
+- Returner KUN en JSON-array med strenger. Ingen annen tekst.
+- Hvis spørsmålet ikke handler om byggesak, returner en tom array: []
+"""
+
+
+def _load_structure(law_id: str) -> dict:
+    """Load a YAML structure file."""
+    if yaml is None:
+        raise ImportError("PyYAML is required: pip install pyyaml")
+    path = STRUCTURE_FILES[law_id]
+    with open(path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def build_section_context() -> str:
+    """Build the full section list for the system prompt.
+
+    Returns a formatted string with all sections grouped by law and chapter.
+    """
+    lines: list[str] = []
+    for law_id in ("pbl", "sak10", "tek17"):
+        data = _load_structure(law_id)
+        label = LAW_LABELS[law_id]
+        lines.append(f"=== {label} ===")
+
+        chapters = data.get("chapters", {})
+        for ch_num in sorted(chapters.keys(), key=lambda x: int(x)):
+            ch = chapters[ch_num]
+            lines.append(f"Kap. {ch_num}: {ch['title']}")
+            for sec_num, sec_title in ch.get("sections", {}).items():
+                lines.append(f"  {law_id} § {sec_num}: {sec_title}")
+
+        lines.append("")
+
+    return "\n".join(lines)
+
+
+def _valid_section_ids() -> set[str]:
+    """Build a set of all valid section IDs from structure files."""
+    ids: set[str] = set()
+    for law_id in ("pbl", "sak10", "tek17"):
+        data = _load_structure(law_id)
+        for ch in data.get("chapters", {}).values():
+            for sec_num in ch.get("sections", {}):
+                ids.add(f"lov:{law_id}§{sec_num}")
+    return ids
+
+
+def _parse_response(text: str, valid_ids: set[str]) -> list[str]:
+    """Parse and validate the LLM response.
+
+    Extracts a JSON array of section IDs, filters out any that
+    don't exist in the structure files.
+    """
+    # Find the JSON array in the response
+    text = text.strip()
+    start = text.find("[")
+    end = text.rfind("]")
+    if start == -1 or end == -1:
+        return []
+
+    try:
+        raw = json.loads(text[start:end + 1])
+    except json.JSONDecodeError:
+        return []
+
+    if not isinstance(raw, list):
+        return []
+
+    result = []
+    for item in raw:
+        if not isinstance(item, str):
+            continue
+        # Normalise: ensure lov: prefix
+        sid = item if item.startswith("lov:") else f"lov:{item}"
+        if sid in valid_ids and sid not in result:
+            result.append(sid)
+
+    return result[:5]
+
+
+def classify(
+    question: str,
+    *,
+    model: str = "claude-haiku-4-5-20251001",
+    api_key: str | None = None,
+) -> list[str]:
+    """Classify a question to 1-5 relevant section IDs.
+
+    Returns a list of section IDs like ["lov:pbl§20-5", "lov:sak10§4-1"],
+    ranked by relevance. Returns [] on error or irrelevant questions.
+    """
+    if anthropic is None:
+        raise ImportError("anthropic SDK is required: pip install anthropic")
+
+    section_context = build_section_context()
+    system = SYSTEM_PROMPT.format(section_list=section_context)
+    valid_ids = _valid_section_ids()
+
+    key = api_key or os.environ.get("ANTHROPIC_API_KEY")
+    client = anthropic.Anthropic(api_key=key)
+
+    try:
+        response = client.messages.create(
+            model=model,
+            max_tokens=200,
+            system=system,
+            messages=[{"role": "user", "content": question}],
+        )
+    except Exception:
+        return []
+
+    text = response.content[0].text if response.content else ""
+    return _parse_response(text, valid_ids)

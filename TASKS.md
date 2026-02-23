@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-22 (Fase 5 lagt til)
+> Sist oppdatert: 2026-02-23 (Oppgave H delvis implementert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -35,8 +35,9 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 |-----------|-----------|
 | Språk | Python 3 |
 | Byggesystem | `scripts/build_hypergraph.py` (856 linjer) |
-| Query-lag | `byggsok/hypergraph_query.py` (429 linjer) |
-| CLI | `byggsok/cli.py` (271 linjer) |
+| Query-lag | `byggsok/hypergraph_query.py` (514 linjer) |
+| Klassifiserer | `byggsok/classifier.py` (174 linjer) |
+| CLI | `byggsok/cli.py` (313 linjer) |
 | Dataformat | JSON (hypergraf), YAML (indekser), Markdown (innhold) |
 
 ---
@@ -282,8 +283,9 @@ med alle tilgjengelige kildetyper integrert.
 |-----|--------|-------------|
 | `scripts/build_hypergraph.py` | 856 | Bygger hypergraph.json fra alle kilder |
 | `scripts/convert_sivilombudet.py` | ~350 | Konverterer sivilombudet-JSON til markdown |
-| `byggsok/hypergraph_query.py` | 429 | Query-klasse: search, lookup, related, themes |
-| `byggsok/cli.py` | 271 | CLI: `python -m byggsok.cli section 29-4` |
+| `byggsok/hypergraph_query.py` | 514 | Query-klasse: search, lookup, related, themes, resolve_question |
+| `byggsok/classifier.py` | 174 | Ett-trinns LLM-klassifisering av spørsmål til §§ |
+| `byggsok/cli.py` | 313 | CLI: `python -m byggsok.cli section 29-4` / `ask "..."` |
 | `byggsok/__init__.py` | — | Pakkedeklarasjon |
 | `byggsok/__main__.py` | — | Entry point |
 | `generate_index.py` | ~600 | Genererer _index.yaml for tolkningsuttalelser |
@@ -407,9 +409,9 @@ referanse til hvilken paragraf konflikten gjelder.
 dokumenter som *nevner* samme paragraf, man må vurdere om de faktisk spriker.
 Start med dispensasjon der vi har best dekning.
 
-### Oppgave H: Spørsmål-til-paragraf mellomlag (scenarioindeks)
+### Oppgave H: Spørsmål-til-paragraf mellomlag (LLM-klassifisering)
 
-**Status:** Ikke startet — krever designbeslutning
+**Status:** DELVIS IMPLEMENTERT — kjerne ferdig, gjenstår evaluering og integrasjon
 **Prioritet:** Høy
 **Kompleksitet:** Middels
 
@@ -424,84 +426,189 @@ juridisk terminologi. Men selv advokater stiller ofte spørsmål i naturlig spr�
 - "Kommunen svarer ikke på byggesøknaden" (→ § 21-7, tidsfrister, SAK10 § 7-4)
 - "Vil leie ut på Airbnb" (→ § 20-1 d, bruksendring, boenhet)
 
-Konseptbiblioteket (71 begreper) fanger noe av dette, men kun med juridisk
-terminologi. Det trengs et mellomlag som mapper *scenarioer og hverdagsspråk*
-til paragrafklynger, uten å innføre embedding-infrastruktur.
+#### Vurderte og forkastede tilnærminger
 
-#### Mulige tilnærminger
+Tre statiske alternativer ble vurdert og forkastet (se designlogg 2026-02-22):
 
-**Alternativ 1: Scenarioindeks (YAML-basert)**
+1. **Scenarioindeks (YAML)** — Kuratert mapping av triggere til paragrafer.
+   Forkastet: høy presisjon men dekker bare forutsette spørsmål, trigger-matching
+   er sprø, komposisjon (garasje + strandsone + søknadsfritak) er uløst,
+   og vedlikeholdsbyrden skalerer lineært.
 
-En kuratert `data/scenarioer.yaml` som mapper vanlige spørsmål til paragrafer:
+2. **Utvidet konseptbibliotek** — Hverdagsspråk-regex i KNOWN_CONCEPTS.
+   Forkastet: fan-out-problemet gjør det ubrukelig. Konsept→dokument→paragraf
+   gir for mange treff (f.eks. "garasje" → 109 paragrafer via dokumentkoblinger).
+   Blander dessuten fagbegreper og brukerintenter i samme abstraksjon.
 
-```yaml
-scenarios:
-  - id: kjeller-til-leilighet
-    triggers:
-      - "bygge ut kjeller"
-      - "kjellerleilighet"
-      - "leilighet i kjeller"
-      - "omgjøre kjeller til boenhet"
-    sections:
-      - pbl§20-1   # søknadsplikt for bruksendring
-      - pbl§31-2   # tiltak på eksisterende byggverk
-    concepts: [bruksendring, boenhet, tekniske-krav]
-    themes: [bruksendring, eksisterende-byggverk]
+3. **Hybrid** — Kombinasjon av 1 og 2. Forkastet: arver begge problemer,
+   dobbel vedlikeholdsbyrde, uklar rutelogikk.
 
-  - id: bygge-garasje
-    triggers:
-      - "bygge garasje"
-      - "garasje uten å søke"
-      - "ny garasje"
-    sections:
-      - pbl§20-5   # unntak fra søknadsplikt
-      - sak10§4-1  # tiltak unntatt søknadsplikt
-    concepts: [garasje, soknadsplikt]
-    themes: [soknadsplikt]
+#### Vurdert og forkastet: To-trinns (del → paragraf)
+
+Et to-trinns-design ble vurdert: først rut spørsmålet til riktig lov/del
+(15 alternativer, ~456 tokens), deretter klassifiser mot paragrafene innenfor
+valgte deler (~400-1500 tokens).
+
+Forkastet etter dataanalyse:
+
+- **59% av dokumentene i hypergrafen spenner 2+ deler av PBL.** Kryss-del-
+  spørsmål er majoriteten, ikke unntaket. Vanligste kombinasjoner:
+  Del 2+4 (plan+byggesak): 69 dok, Del 3+4 (dispensasjon+byggesak): 49 dok.
+- **29.5% av paragraf-referanser tapes** hvis trinn 1 bare velger primærdelen.
+  Selv med "velg 1-3 deler" er det en reell risiko for å miste relevante deler.
+- **Stille feilmodus**: Hvis trinn 1 overser en del, er det ingen mulighet for
+  korreksjon. Brukeren vet aldri at § 1-8 (strandsone) var relevant.
+- **Token-besparelsen er irrelevant**: ~7000 vs ~1500 tokens = $0.002 vs $0.0005.
+- **Latensen er verre**: To kall á ~300ms = ~600ms, mot 300ms for ett kall.
+
+#### Valgt tilnærming: Ett-trinns LLM-klassifisering
+
+Bruk Claude (Haiku) til å klassifisere brukerens spørsmål direkte mot den
+fullstendige paragrafstrukturen i ett kall. Strukturfilene inneholder
+allerede alt som trengs:
+
+```
+pbl_struktur.yaml:  236 paragrafer med titler
+sak10_struktur.yaml: 100 paragrafer med titler
+tek17_struktur.yaml:  133 paragrafer med titler
+─────────────────────────────────────────────
+Totalt:              469 paragrafer ≈ 7 000 tokens
 ```
 
-\+ Transparent, auditerbar, redigerbar, ingen ML-avhengighet
-\+ Kan bli noder i grafen (type: `scenario`) med egne hyperkanter
-\− Dekker bare det som er forutsett — skalerer lineært med kurasjonsarbeid
-\− Trigger-matching krever enten regex eller enkel fuzzy-matching
+7 000 tokens er 3.5% av Haiku's kontekstvindu. Én klassifisering koster
+~$0.002 og tar ~300ms.
 
-**Alternativ 2: Utvidet konseptbibliotek med hverdagsspråk**
+**Flyten:**
 
-Utvid KNOWN_CONCEPTS med ikke-juridiske synonymer og fraser:
+```
+Bruker: "Kan jeg bygge ut kjelleren til en leilighet?"
+    │
+    ▼
+[1] LLM-klassifisering (Haiku, ~7 000 tokens)
+    Kontekst: Alle 469 paragrafer med titler, gruppert per lov
+    Oppgave: "Returner 1-5 mest relevante paragrafer"
+    Resultat: ["pbl§20-1", "pbl§31-2", "tek17§12-7"]
+    │
+    ▼
+[2] Validering
+    Sjekk at returnerte IDer finnes i strukturfilene
+    Filtrer bort eventuelle hallusinasjoner
+    │
+    ▼
+[3] Graftraversering (eksisterende)
+    hg.lookup_section("20-1")  → lovtekst + tolkningsuttalelser + forarbeider
+    hg.lookup_section("31-2")  → lovtekst + Sivilombudet-uttalelser
+    │
+    ▼
+[4] Resultat til bruker
+    Paragraftekst + tilknyttede kilder, gruppert per paragraf
+```
+
+**Hvorfor ett-trinns er bedre enn to-trinns:**
+
+- **Ingen rutingsfeil**: Alle 469 §§ er alltid i scope. Ingen stille tap
+  av relevante paragrafer pga. feil del-valg.
+- **Raskere**: Ett API-kall (~300ms) vs. to (~600ms).
+- **Enklere**: Én prompt, ingen del-beskrivelser å vedlikeholde.
+- **Tiltrekkelig presisjon**: Paragraftitlene er differensierte nok til at
+  Haiku kan skille dem. "Krav til kart og geodata" forveksles ikke med
+  "Krav til universell utforming" — selv blant 21 titler som starter med "Krav".
+
+**Hvorfor dette er bedre enn statiske alternativer:**
+
+- **Dekning**: Håndterer *alle* formuleringer, inkludert "airbnb", "telt på camping",
+  og andre spørsmål ingen YAML-fil ville forutsett
+- **Komposisjon**: "Garasje i strandsonen uten å søke" → pbl§1-8 + pbl§20-5 +
+  sak10§4-1 — LLM forstår sammensatte spørsmål naturlig
+- **Vedlikeholdsfritt**: Nye paragrafer legges i strukturfilen, ferdig.
+  Ingen triggere, ingen regex, ingen del-beskrivelser.
+- **Validering**: Hallusinerte paragrafnumre filtreres ut mot strukturfilene
+
+**Avhengigheter:**
+
+- Anthropic API-nøkkel (eller annen LLM-tilgang)
+- Nettverkstilgang for API-kall
+- Fallback: eksisterende keyword-søk for offline/feilsituasjoner
+
+#### Implementeringsplan — Status
+
+| # | Deloppgave | Status | Merknad |
+|---|-----------|--------|---------|
+| 1 | `byggsok/classifier.py` — Ny modul | **FERDIG** | 174 linjer. Leser strukturfiler, bygger prompt, kaller Haiku, parser/validerer JSON-svar. Fallback ved API-feil. |
+| 2 | `hypergraph_query.py` — `resolve_question()` | **FERDIG** | Tar spørsmål → classifier → lookup_section() for hver → aggregert resultat. |
+| 3 | `cli.py` — `ask`-kommando | **FERDIG** | `python -m byggsok.cli ask "Kan jeg bygge garasje?"` — viser paragrafer + kilder. |
+| 4 | Prompt-design | **FERDIG** | Norsk systemprompt, 469 §§ gruppert per lov/kapittel, JSON-array output, tom-array for irrelevant. |
+| 5 | Enhetstester (mock) | **FERDIG** | 7/7 parsing-edgecases, API-feilhåndtering, 6 end-to-end-scenarioer med mock. |
+| 6 | Live evaluering (20-30 spørsmål) | **GJENSTÅR** | Krever ANTHROPIC_API_KEY. Verifiser presisjon, latens, kost. |
+| 7 | System-instruks i CLAUDE.md | **FERDIG** | CLAUDE.md oppdatert med spørsmålsruting-instruks. |
+| 8 | MCP-server (neste steg) | **GJENSTÅR** | Eksponer resolve_question() som MCP-verktøy. |
+
+#### Gjenstående arbeid for Oppgave H
+
+**H.6 — Live evaluering med ekte API**
+
+Kjør 20-30 spørsmål mot ekte Haiku og verifiser:
+- Returnerer riktige paragrafer (precision/recall)
+- Latens per spørsmål (~300ms forventet)
+- Kostnad per spørsmål (~$0.002 forventet)
+- Edge cases: tverrfaglige, vage, nynorsk, irrelevante spørsmål
+
+Evalueringssett (forslag):
+
+| # | Spørsmål | Forventede §§ |
+|---|----------|---------------|
+| 1 | Kan jeg bygge garasje uten å søke? | pbl§20-5, sak10§4-1 |
+| 2 | Naboen har bygd for nær tomtegrensen | pbl§29-4 |
+| 3 | Trengs det søknad for å rive et uthus? | pbl§20-1, pbl§20-5, sak10§4-1 |
+| 4 | Kommunen svarer ikke på byggesøknaden | pbl§21-7, sak10§7-4 |
+| 5 | Vil leie ut på Airbnb | pbl§20-1 (bruksendring) |
+| 6 | Garasje i strandsonen uten å søke | pbl§1-8, pbl§20-5, sak10§4-1 |
+| 7 | Brannkrav for kontorbygg | tek17§11-2, tek17§11-4 |
+| 8 | Hvordan søke dispensasjon fra reguleringsplan | pbl§19-1, pbl§19-2 |
+| 9 | Avstand til nabogrense for tilbygg | pbl§29-4 |
+| 10 | Bygge ut kjeller til leilighet | pbl§20-1, pbl§31-2, tek17§12-7 |
+| 11 | Hva er hovedstaden i Norge? | [] (irrelevant) |
+| 12 | Kan eg bygge utan å søke? (nynorsk) | pbl§20-5, sak10§4-1 |
+| 13 | Krav til universell utforming i bolig | tek17§12-1, pbl§29-3 |
+| 14 | Ulovlig byggetiltak av nabo | pbl§32-1, pbl§32-3 |
+| 15 | Sette opp terrasse | pbl§20-5, sak10§4-1, pbl§20-1 |
+
+**H.7 — System-instruks i CLAUDE.md** — **FERDIG**
+
+CLAUDE.md er oppdatert med en dedikert «Spørsmålsruting»-seksjon som
+instruerer AI-assistenter om å ALLTID bruke `resolve_question()` før
+de søker i hypergrafen. Inkluderer kodeeksempel, forklaring av hvorfor
+direkte søk ikke holder, og fallback-strategi.
+
+**H.8 — MCP-server (neste steg)**
+
+Eksponer `resolve_question()` som et MCP-verktøy slik at Claude Code
+og andre MCP-klienter kan bruke det direkte:
 
 ```python
-"kjeller-til-bolig": r"\b(?:bygge ut|omgjøre|innrede)\s+kjeller",
-"bygge-uten-soknad": r"\b(?:bygge|sette opp).*(?:uten|trenger.*søknad)",
+# byggsok/mcp_server.py (planlagt)
+@mcp.tool()
+def byggsok_ask(question: str) -> list[dict]:
+    """Klassifiser et byggesaksspørsmål og returner relevante paragrafer med kilder."""
+    hg = HypergraphQuery()
+    return hg.resolve_question(question)
 ```
 
-Deretter en ny indeks: konsept → mest relevante paragrafer (vektet).
+Fordeler over CLI:
+- Strukturert JSON-output direkte til agenten (ingen tekst-parsing)
+- Tool-description gir agenten kontekst om når verktøyet skal brukes
+- Kan kombineres med andre MCP-verktøy (f.eks. `byggsok_section`, `byggsok_search`)
 
-\+ Minimalt med endringer — bygger på eksisterende infra
-\+ Dekker automatisk nye dokumenter som matcher konseptet
-\− Regex-basert, sprø ved uventede formuleringer
-\− Blander "fagbegreper" og "hverdagsspørsmål" i samme liste
-
-**Alternativ 3: Hybrid — scenarioindeks + konseptutvidelse**
-
-Scenarioer i YAML for strukturerte spørsmål, utvidet konseptbibliotek for
-enkeltord-matching. Scenarioer gir høy-presisjon treff ("kjellerleilighet"
-→ nøyaktig paragrafklynge), konseptutvidelsen gir bredere dekning.
-
-#### Hva som bør avklares
-
-1. **Antall scenarioer**: ~30-50 scenarioer dekker trolig 80% av vanlige
-   byggesaksspørsmål. Er det realistisk å kuratere dette?
-2. **Trigger-matching**: Enkel substring-match, regex, eller noe smartere?
-   Fuzzy matching (Levenshtein) er ett alternativ.
-3. **Integrasjon i grafen**: Skal scenarioer bli egne noder med hyperkanter
-   (da får de gratis traversering), eller et separat oppslag utenom grafen?
-4. **Oppdateringsansvar**: Hvem vedlikeholder scenariomappingen etter hvert
-   som nye tolkningsuttalelser kommer inn?
+Implementeringsplan:
+1. `byggsok/mcp_server.py` — MCP-server med `byggsok_ask`, `byggsok_section`, `byggsok_search`
+2. `pyproject.toml` eller entry-point for `byggsok-mcp` kommando
+3. Konfigurasjon i `.claude/mcp.json` for lokal bruk
+4. Testing med Claude Code som klient
 
 ---
 
 ## Git-status
 
 - **master**: Alle 5 oppgaver (A-E) merget, hypergraph.json rebuildt
-- **claude/research-prompt-4-7xWIv**: Rundskriv-research (denne branchen)
+- **claude/legal-hypergraph-design-glfSD**: Oppgave H kjerne (classifier + CLI ask)
 - Alle task-brancher (complete-task-a/b/c/d/e) er merget og lukket

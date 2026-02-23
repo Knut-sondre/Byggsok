@@ -1,102 +1,141 @@
 # CLAUDE.md — Byggsok
 
-> This file provides context for AI assistants working on this repository.
-> Update it as the project evolves.
+> Kontekst for AI-assistenter som jobber med dette repositoriet.
+> Oppdater denne filen når prosjektet endres.
 
-## Project Overview
+## Prosjektoversikt
 
-**Byggsok** is a project under the **Minervapra** organization. The name suggests a Swedish-language application related to building/construction search ("bygg" = building/construction, "sök" = search).
+**Byggsok** er en hypergraf over norsk byggesakslovgivning. Systemet kobler
+tolkningsuttalelser, lovtekster, forskrifter, forarbeider, rundskriv og
+sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (PBL),
+Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 **Repository**: `Minervapra/Byggsok`
-**Status**: Initial setup — no application code has been committed yet.
 
-## Repository Structure
+### Nøkkeltall
+
+| Metrikk | Verdi |
+|---------|-------|
+| Noder i hypergraf | ~1 393 |
+| Hyperkanter | ~611 |
+| Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
+| Tolkningsuttalelser | ~600 (PBL ~300, Sivilombudet 261, SAK10 27, KDD 9) |
+| Strukturerte innholdsfiler | ~37 |
+
+## Spørsmålsruting — VIKTIG
+
+Når en bruker stiller et spørsmål om byggesak i naturlig språk:
+
+1. **Klassifiser ALLTID først.** Bruk `resolve_question()` eller CLI `ask`
+   for å identifisere relevante paragrafer FØR du søker i hypergrafen.
+
+   ```python
+   from byggsok.hypergraph_query import HypergraphQuery
+   hg = HypergraphQuery()
+   results = hg.resolve_question("Kan jeg bygge garasje uten å søke?")
+   ```
+
+   Dette kaller classifier.py som sender alle 469 paragraftitler til
+   Haiku i ett kall og får tilbake 1-5 rangerte paragraf-IDer.
+
+2. **Bruk resultatene.** Hver paragraf kommer med tilknyttede kilder
+   (tolkningsuttalelser, forarbeider, rundskriv, sivilombudet).
+
+3. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
+   gir for bred treffmengde og mangler juridisk forståelse. Klassifiseringen
+   forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
+   pbl§1-8 + pbl§20-5 + sak10§4-1).
+
+4. **Fallback.** Hvis klassifiseringen returnerer tom liste (API-feil,
+   irrelevant spørsmål), bruk `hg.search(text=...)` som reserve.
+
+**Krever**: `ANTHROPIC_API_KEY` miljøvariabel for LLM-klassifisering.
+
+## Repositorystruktur
 
 ```
 Byggsok/
-├── CLAUDE.md          # AI assistant context (this file)
-└── .git/              # Git configuration
+├── CLAUDE.md                    # AI-assistentkontekst (denne filen)
+├── TASKS.md                     # Oppgaveoversikt og status
+├── hypergraph.json              # Generert hypergraf (~2.9 MB)
+├── byggsok/                     # Python-pakke
+│   ├── classifier.py            # LLM-klassifisering (spørsmål → §§)
+│   ├── hypergraph_query.py      # Query-lag over hypergrafen
+│   ├── cli.py                   # CLI-grensesnitt
+│   ├── __init__.py
+│   └── __main__.py
+├── scripts/
+│   ├── build_hypergraph.py      # Bygger hypergraph.json
+│   └── convert_sivilombudet.py  # Konverterer sivilombudet-data
+├── data/                        # Strukturert innhold
+│   ├── pbl_struktur.yaml        # PBL paragrafstruktur (236 §§)
+│   ├── sak10_struktur.yaml      # SAK10 paragrafstruktur (100 §§)
+│   ├── tek17_struktur.yaml      # TEK17 paragrafstruktur (133 §§)
+│   ├── lov/                     # Lovtekster (pbl, nml)
+│   ├── forskrift/               # Forskriftstekster (sak10, tek17)
+│   ├── forarbeider/             # Proposisjoner
+│   ├── rundskriv/               # Rundskriv
+│   └── tolkningsuttalelser/kdd/ # Kuraterte KDD-uttalelser
+├── tolkningsuttalelser/         # Rå tolkningsuttalelser
+│   ├── pbl/                     # ~300 fra regjeringen.no
+│   ├── SAK10/                   # 27 stk
+│   └── sivilombudet/            # 261 stk
+└── research/                    # Research-rapporter
 ```
 
-> **Note**: This section should be updated once source code is added. Document the
-> directory layout, key modules, and entry points here.
+## Teknisk stack
 
-## Tech Stack
+| Komponent | Teknologi |
+|-----------|-----------|
+| Språk | Python 3 |
+| Dataformat | JSON (hypergraf), YAML (strukturfiler), Markdown (innhold) |
+| LLM | Claude Haiku via Anthropic SDK |
+| Avhengigheter | `pyyaml`, `anthropic` |
 
-> To be determined. Update this section when the tech stack is chosen.
->
-> Example fields to fill in:
-> - **Language(s)**: (e.g., TypeScript, Python, Rust)
-> - **Framework**: (e.g., Next.js, Django, Actix)
-> - **Database**: (e.g., PostgreSQL, SQLite)
-> - **Package manager**: (e.g., npm, pnpm, pip, cargo)
-
-## Development Workflow
-
-### Getting Started
+## CLI-kommandoer
 
 ```bash
-# Clone the repository
-git clone <repo-url>
-cd Byggsok
+# Slå opp en paragraf
+python -m byggsok.cli section 29-4
 
-# Install dependencies (update when package manager is chosen)
-# npm install / pip install -r requirements.txt / cargo build
+# Still et spørsmål (krever ANTHROPIC_API_KEY)
+python -m byggsok.cli ask "Kan jeg bygge garasje uten å søke?"
+
+# Vis tema
+python -m byggsok.cli theme dispensasjon
+
+# Søk med filtre
+python -m byggsok.cli search --section 29-4 --theme avstand-hovedregel
+
+# Vis dokument
+python -m byggsok.cli doc 24_797
+
+# Vis kapittel
+python -m byggsok.cli chapter pbl-20
+
+# Relaterte dokumenter
+python -m byggsok.cli related 24_797
+
+# Paragrafer uten tolkningsuttalelser
+python -m byggsok.cli gaps
+
+# Statistikk
+python -m byggsok.cli stats
 ```
 
-### Common Commands
+## Konvensjoner
 
-> Fill in as the project takes shape:
->
-> | Command | Description |
-> |---------|-------------|
-> | `<build>` | Build the project |
-> | `<dev>` | Run in development mode |
-> | `<test>` | Run tests |
-> | `<lint>` | Run linter |
-> | `<format>` | Format code |
+- **Språk i kode**: Engelsk (variabelnavn, docstrings). Norsk i brukervendt output.
+- **Node-IDer**: `lov:pbl§29-4`, `dok:24_797`, `tema:dispensasjon`, `begrep:garasje`
+- **Relasjonstyper**: hjemmel, utfyller, veileder, tolker, forarbeid-til, endret-ved, relatert
+- **Filformat**: Markdown med YAML-frontmatter for innholdsfiler
+- **Commit-meldinger**: Norsk, beskrivende, forklarer *hvorfor*
 
-### Branch Conventions
+## AI-assistentretningslinjer
 
-- Feature branches should be descriptive: `feature/<description>`
-- Bug fix branches: `fix/<description>`
-- AI-generated branches use the `claude/` prefix
-
-## Code Conventions
-
-> Document project-specific conventions here as they are established:
->
-> - **Naming**: (e.g., camelCase for variables, PascalCase for components)
-> - **File organization**: (e.g., feature-based, layer-based)
-> - **Import order**: (e.g., stdlib, third-party, local)
-> - **Error handling**: (e.g., Result types, try/catch patterns)
-> - **Testing**: (e.g., colocated tests, test directory, naming conventions)
-
-## Architecture
-
-> Document high-level architecture decisions here:
->
-> - Data flow
-> - Key abstractions
-> - External integrations
-> - API design patterns
-
-## Environment & Configuration
-
-> Document required environment variables and configuration:
->
-> | Variable | Description | Required |
-> |----------|-------------|----------|
-> | _TBD_ | _TBD_ | _TBD_ |
-
-## AI Assistant Guidelines
-
-When working on this codebase:
-
-1. **Read before writing** — Always read existing files before proposing changes.
-2. **Minimal changes** — Make only the changes necessary to accomplish the task. Avoid unrelated refactors.
-3. **Follow existing patterns** — Match the style, naming, and structure already present in the codebase.
-4. **Test your changes** — Run the test suite after making changes. If no tests exist yet, consider adding them.
-5. **Update this file** — When you establish new patterns, add dependencies, or change the project structure, update this CLAUDE.md to keep it accurate.
-6. **Commit messages** — Use clear, descriptive commit messages that explain *why*, not just *what*.
-7. **No secrets** — Never commit API keys, passwords, or other sensitive values. Use environment variables.
+1. **Les før du skriver** — Les eksisterende filer før du foreslår endringer.
+2. **Minimale endringer** — Bare det som trengs for oppgaven.
+3. **Følg eksisterende mønstre** — Match stil og struktur i kodebasen.
+4. **Klassifiser først** — Ved byggesaksspørsmål, bruk alltid `resolve_question()`.
+5. **Oppdater denne filen** — Ved nye mønstre eller avhengigheter.
+6. **Ingen hemmeligheter** — Aldri commit API-nøkler. Bruk miljøvariabler.
