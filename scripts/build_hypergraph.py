@@ -578,7 +578,8 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         # Map topics to existing themes
         theme_ids = []
         seen_themes = set()
-        for topic in fm.get("topics", []):
+        topics = fm.get("topics", []) or []
+        for topic in topics:
             theme = KDD_TOPIC_TO_THEME.get(topic)
             if theme and theme not in seen_themes:
                 seen_themes.add(theme)
