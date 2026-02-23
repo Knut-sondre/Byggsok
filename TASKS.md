@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-23 (Rettspraksis integrert, Oppgave H delvis implementert)
+> Sist oppdatert: 2026-02-23 (Rundskriv integrert, Oppgave H delvis implementert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -15,8 +15,8 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 393 |
-| Hyperkanter | ~611 |
+| Noder i hypergraf | ~1 836 |
+| Hyperkanter | ~1 358 |
 | Tolkningsuttalelser (pbl/KDD) | 301 (rå-scrape fra regjeringen.no) + 704 (konvertert til strukturert KDD-format) |
 | Tolkningsuttalelser (KDD strukturert) | 704 (konvertert fra PBL med LLM-sammendrag) |
 | Tolkningsuttalelser (SAK10) | 27 |
@@ -24,8 +24,8 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 | Lovtekster i hypergraf | 8 |
 | Forskriftstekster i hypergraf | 3 |
 | Forarbeider i hypergraf | 2 |
-| Rundskriv i hypergraf | 2 |
-| Strukturerte innholdsfiler (data/) | ~73 |
+| Rundskriv i hypergraf | 21 |
+| Strukturerte innholdsfiler (data/) | ~92 |
 | Kryssreferanser løst | ~51% (128/251) |
 | Kjente konsepter | ~80 regex-mønstre |
 
@@ -120,7 +120,7 @@ Hva ble gjort:
 | 1 | Sivilombudet | **FERDIG** | `tolkningsuttalelser/sivilombudet/` — 261 uttalelser integrert |
 | 2 | Statsforvalteren | **RESEARCH FERDIG** | `research/02_statsforvalteren.md` — konklusjon: ingen sentral gratis database |
 | 3 | Rettspraksis | **INTEGRERT** | `data/rettspraksis/` — 36 dommer (20 HR + 16 LG) med markdown + hypergrafnoder |
-| 4 | Rundskriv | **RESEARCH FERDIG** | `research/04_rundskriv.md` + `research/data/rundskriv.yaml` — 20 rundskriv paragrafmappet |
+| 4 | Rundskriv | **INTEGRERT** | `data/rundskriv/` — 21 rundskriv (10 gjeldende + 10 delvis oppdatert + SPR) med markdown + hypergrafnoder |
 | 5 | DiBK-veiledninger | **RESEARCH FERDIG** | `research/05_dibk_veiledninger.md` — struktur kartlagt |
 | 6 | Forarbeider | **RESEARCH FERDIG** | `research/06_forarbeider.md` — nøkkelbestemmelser kartlagt |
 
@@ -137,10 +137,13 @@ Men dataen er **ikke integrert i hypergrafen ennå**. Det som gjenstår:
 - ✅ Relasjonstype `anvender` brukes for koblinger mellom dommer og lovparagrafer
 - ✅ Hypergraf rebuildet med 36 court_ruling-noder, tema-kobling og konseptekstraksjon
 
-#### Prompt 4 — Rundskriv → Integrasjon
+#### Prompt 4 — Rundskriv → Integrasjon — FERDIG
 - `research/data/rundskriv.yaml` inneholder 20 rundskriv med paragrafmapping
-- `data/rundskriv/` har allerede 2 ferdige markdown-filer (H-2/14, SPR strandsonen)
-- **Gjenstår:** Utvide `data/rundskriv/` med de 18 resterende rundskrivene, integrere i hypergrafen
+- ✅ 21 markdown-filer opprettet i `data/rundskriv/` (2 opprinnelige + 19 nye)
+- ✅ `_index.yaml` oppdatert med alle 21 dokumenter
+- ✅ `build_hypergraph.py` prosesserer alle som `circular`-noder med `veileder`-relasjoner
+- ✅ Hypergraf rebuildet: 21 circular-noder, 87 paragrafkoblinger, 90 konsepter
+- Dekker gjeldende (10) og delvis oppdaterte (10) rundskriv + SPR strandsonen
 
 #### Prompt 5 — DiBK-veiledninger → Integrasjon
 - Struktur kartlagt i `research/05_dibk_veiledninger.md`
@@ -172,7 +175,7 @@ intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er nå 
   - 8 lovtekster (type: `law_text`) — pbl kap 1/19/20/21/29/31/32 + nml kap 2
   - 3 forskriftstekster (type: `regulation_text`) — SAK10 kap 2-4, TEK17 kap 5/11
   - 2 forarbeider (type: `preparatory_work`) — Ot.prp. 32 (2007-2008), Prop. 169 L (2020-2021)
-  - 2 rundskriv (type: `circular`) — H-2/14, SPR strandsonen
+  - 21 rundskriv (type: `circular`) — 10 gjeldende + 10 delvis oppdatert + SPR strandsonen
   - Typede relasjoner: `hjemmel` (lov), `utfyller` (forskrift), `forarbeid-til`, `veileder`
   - `_resolve_related_to_section_ids()` konverterer frontmatter-referanser til node-IDer
   - `lookup_source()` og `sources_of_type()` i query-laget
@@ -243,7 +246,7 @@ hg.lookup_section("19-2")
 ### Prioritet 2: Utvid innhold i data/
 
 Bruk research-data til å utvide `data/`-treet:
-- **Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)
+- ~~**Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)~~ — **FERDIG** (21 rundskriv integrert)
 - **Forarbeider**: Fra 2 → 8+ filer (basert på `research/06_forarbeider.md`)
 - ~~**Rettspraksis**: Ny mappe `data/rettspraksis/` med ~25 HR-avgjørelser~~ — **FERDIG** (36 dommer integrert)
 
@@ -300,7 +303,7 @@ med alle tilgjengelige kildetyper integrert.
 
 | Fil | Størrelse | Beskrivelse |
 |-----|-----------|-------------|
-| `hypergraph.json` | ~2.9 MB | Generert hypergraf (~1393 noder, ~611 kanter) |
+| `hypergraph.json` | ~3.1 MB | Generert hypergraf (~1836 noder, ~1358 kanter) |
 | `unresolved_references.json` | 15 KB | 123 uløste kryssreferanser |
 
 ### Research
@@ -329,7 +332,7 @@ med alle tilgjengelige kildetyper integrert.
 | `data/forskrift/sak10/` | 1 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
 | `data/forskrift/tek17/` | 2 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
 | `data/forarbeider/` | 2 md + _index.yaml | **I hypergrafen** (type: preparatory_work) |
-| `data/rundskriv/` | 2 md + _index.yaml | **I hypergrafen** (type: circular) |
+| `data/rundskriv/` | 21 md + _index.yaml | **I hypergrafen** (type: circular) |
 | `data/rettspraksis/` | 36 md + _index.yaml | **I hypergrafen** (type: court_ruling) |
 | `data/tolkningsuttalelser/kdd/` | 9 md | **I hypergrafen** (law_source: "kdd") |
 
