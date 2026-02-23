@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-23 (Oppgave H delvis implementert)
+> Sist oppdatert: 2026-02-23 (Rettspraksis integrert, Oppgave H delvis implementert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -25,7 +25,7 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 | Forskriftstekster i hypergraf | 3 |
 | Forarbeider i hypergraf | 2 |
 | Rundskriv i hypergraf | 2 |
-| Strukturerte innholdsfiler (data/) | ~37 |
+| Strukturerte innholdsfiler (data/) | ~73 |
 | Kryssreferanser løst | ~51% (128/251) |
 | Kjente konsepter | ~80 regex-mønstre |
 
@@ -119,7 +119,7 @@ Hva ble gjort:
 |---|--------|--------|----------|
 | 1 | Sivilombudet | **FERDIG** | `tolkningsuttalelser/sivilombudet/` — 261 uttalelser integrert |
 | 2 | Statsforvalteren | **RESEARCH FERDIG** | `research/02_statsforvalteren.md` — konklusjon: ingen sentral gratis database |
-| 3 | Rettspraksis | **RESEARCH FERDIG** | `research/03_rettspraksis.md` + `research/data/rettspraksis.yaml` — 25+ HR-avgjørelser kartlagt |
+| 3 | Rettspraksis | **INTEGRERT** | `data/rettspraksis/` — 36 dommer (20 HR + 16 LG) med markdown + hypergrafnoder |
 | 4 | Rundskriv | **RESEARCH FERDIG** | `research/04_rundskriv.md` + `research/data/rundskriv.yaml` — 20 rundskriv paragrafmappet |
 | 5 | DiBK-veiledninger | **RESEARCH FERDIG** | `research/05_dibk_veiledninger.md` — struktur kartlagt |
 | 6 | Forarbeider | **RESEARCH FERDIG** | `research/06_forarbeider.md` — nøkkelbestemmelser kartlagt |
@@ -129,9 +129,13 @@ Hva ble gjort:
 Research-rapportene kartlegger *hva som finnes* og *hvordan det bør struktureres*.
 Men dataen er **ikke integrert i hypergrafen ennå**. Det som gjenstår:
 
-#### Prompt 3 — Rettspraksis → Integrasjon
-- `research/data/rettspraksis.yaml` inneholder ~25 HR-avgjørelser med YAML-struktur
-- **Gjenstår:** Skrive markdown-filer med sammendrag, opprette noder i hypergrafen
+#### Prompt 3 — Rettspraksis → Integrasjon — FERDIG
+- `research/data/rettspraksis.yaml` inneholder 36 avgjørelser (20 HR + 16 LG) med YAML-struktur
+- ✅ 36 markdown-filer med sammendrag opprettet i `data/rettspraksis/`
+- ✅ `_index.yaml` opprettet med alle 36 dokumenter
+- ✅ `build_hypergraph.py` oppdatert: `process_data_tree()` håndterer `type: rettspraksis` → `court_ruling`-noder
+- ✅ Relasjonstype `anvender` brukes for koblinger mellom dommer og lovparagrafer
+- ✅ Hypergraf rebuildet med 36 court_ruling-noder, tema-kobling og konseptekstraksjon
 
 #### Prompt 4 — Rundskriv → Integrasjon
 - `research/data/rundskriv.yaml` inneholder 20 rundskriv med paragrafmapping
@@ -211,6 +215,7 @@ data/
 │   └── tek17/                 # 2 forskriftstekster + _index.yaml
 ├── forarbeider/               # 2 ferdige markdown-filer + _index.yaml
 ├── rundskriv/                 # 2 ferdige markdown-filer + _index.yaml
+├── rettspraksis/              # 36 dommer (20 HR + 16 LG) + _index.yaml ✅ I HYPERGRAF
 └── tolkningsuttalelser/kdd/   # 9 strukturerte tolkningsuttalelser ✅ I HYPERGRAF
     ├── dispensasjon/ (7 filer)
     └── strandsone/ (2 filer)
@@ -240,7 +245,7 @@ hg.lookup_section("19-2")
 Bruk research-data til å utvide `data/`-treet:
 - **Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)
 - **Forarbeider**: Fra 2 → 8+ filer (basert på `research/06_forarbeider.md`)
-- **Rettspraksis**: Ny mappe `data/rettspraksis/` med ~25 HR-avgjørelser (basert på `research/data/rettspraksis.yaml`)
+- ~~**Rettspraksis**: Ny mappe `data/rettspraksis/` med ~25 HR-avgjørelser~~ — **FERDIG** (36 dommer integrert)
 
 ### Prioritet 3: DiBK-veiledninger
 
@@ -325,6 +330,7 @@ med alle tilgjengelige kildetyper integrert.
 | `data/forskrift/tek17/` | 2 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
 | `data/forarbeider/` | 2 md + _index.yaml | **I hypergrafen** (type: preparatory_work) |
 | `data/rundskriv/` | 2 md + _index.yaml | **I hypergrafen** (type: circular) |
+| `data/rettspraksis/` | 36 md + _index.yaml | **I hypergrafen** (type: court_ruling) |
 | `data/tolkningsuttalelser/kdd/` | 9 md | **I hypergrafen** (law_source: "kdd") |
 
 ### Tolkningsuttalelser (i hypergraf)

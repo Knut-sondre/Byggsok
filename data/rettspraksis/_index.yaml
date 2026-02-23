@@ -1,0 +1,280 @@
+title: Rettspraksis
+description: Rettspraksis fra Høyesterett og lagmannsrettene om plan- og bygningsrett. Avgjørelsene tolker
+  og anvender bestemmelser i plan- og bygningsloven (pbl), byggesaksforskriften (SAK10) og byggteknisk
+  forskrift (TEK17). Høyesterettsdommer har prejudikatsverdi og er tungtveiende rettskilder.
+sources:
+- id: domstol
+  name: domstol.no
+  url: https://www.domstol.no/
+  description: Norges domstoler — avgjørelser publiseres her.
+- id: lovdata
+  name: Lovdata
+  url: https://lovdata.no/
+  description: Lovdata publiserer rettspraksis i fulltekst (delvis bak betalingsmur).
+documents:
+- id: hr-2024-2211-a
+  title: HR-2024-2211-A — Bryggesaken — ulovlighetsoppfølging av brygge i strandsonen
+  file: hr-2024-2211-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - strandsone
+  - ulovlighetsoppfoelging
+- id: hr-2020-1353-a
+  title: HR-2020-1353-A — Grimstad strandsone — straff for ulovlig bygging
+  file: hr-2020-1353-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - strandsone
+  - ulovlighetsoppfoelging
+- id: rt-2007-257
+  title: Rt-2007-257 — Trallfa-dommen — dispensasjon fra LNF
+  file: rt-2007-257.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - dispensasjon
+- id: rt-2010-291
+  title: Rt-2010-291 — Vangen Eiendom — bruksendring og søknadsplikt
+  file: rt-2010-291.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - bruksendring
+  - soknadsplikt
+- id: rt-1983-1067
+  title: Rt-1983-1067 — Bruksendring — definisjon og grenser
+  file: rt-1983-1067.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - bruksendring
+  - soknadsplikt
+- id: hr-2025-1840-a
+  title: HR-2025-1840-A — Sande-saken — bortfall av byggetillatelse ved svak fremdrift
+  file: hr-2025-1840-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - bortfall-av-tillatelse
+- id: rt-2002-209
+  title: Rt-2002-209 — Sæther-dommen — forholdsmessighet ved ulovlighetsoppfølging
+  file: rt-2002-209.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ulovlighetsoppfoelging
+- id: hr-2022-234-a
+  title: HR-2022-234-A — Vei i LNF — ulovlighetsoppfølging og forholdet til landbrukslovgivning
+  file: hr-2022-234-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ulovlighetsoppfoelging
+  - soknadsplikt
+- id: hr-2021-797-a
+  title: HR-2021-797-A — Overtredelsesgebyr og EMK — krav om uaktsomhet
+  file: hr-2021-797-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ulovlighetsoppfoelging
+- id: hr-2021-953-a
+  title: HR-2021-953-A — Mortensrud-saken — grenser for rekkefølgekrav
+  file: hr-2021-953-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - rekkefolgekrav
+  - plankrav
+- id: hr-2021-2364-a
+  title: HR-2021-2364-A — Utbyggingsavtaler — bristende forutsetninger
+  file: hr-2021-2364-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - rekkefolgekrav
+- id: hr-2024-2308-a
+  title: HR-2024-2308-A — Skårersletta — refusjon for infrastruktur
+  file: hr-2024-2308-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - infrastruktur-tilknytning
+- id: rt-2015-276
+  title: Rt-2015-276 — Bori I — tredjepartsansvar for ansvarlige foretak
+  file: rt-2015-276.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ansvarsrett
+- id: hr-2017-1834-a
+  title: HR-2017-1834-A — Bori II / Branncelle — ansvarlig utførende
+  file: hr-2017-1834-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ansvarsrett
+- id: hr-2020-312-a
+  title: HR-2020-312-A — Bori III / Solem — ansvarlig søker
+  file: hr-2020-312-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ansvarsrett
+- id: hr-2021-2201-a
+  title: HR-2021-2201-A — Bori IV / Kruse Smith — terskel for tredjepartsansvar
+  file: hr-2021-2201-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - ansvarsrett
+- id: hr-2010-412-a
+  title: HR-2010-412-A — Vangen Eiendom — kommunens erstatningsansvar
+  file: hr-2010-412-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - saksbehandling
+  - bruksendring
+- id: hr-2016-2229-a
+  title: HR-2016-2229-A — Hol kommune — Sivilombudets rettskildevekt
+  file: hr-2016-2229-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - saksbehandling
+- id: rt-2008-362
+  title: Rt-2008-362 — Naturbetong I — negativ servitutt vs. reguleringsplan
+  file: rt-2008-362.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - plankrav
+- id: rt-2011-228
+  title: Rt-2011-228 — Naturbetong II — erstatning for brudd på servitutt
+  file: rt-2011-228.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - plankrav
+- id: lg-2023-37886
+  title: LG-2023-37886 — Parkering 'bestemt i plan' — avstandskrav i nabogrense
+  file: lg-2023-37886.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - avstand-hovedregel
+- id: le-2015-186577
+  title: LE-2015-186577 — Veranda på støttemur — nytt tiltak etter § 29-4
+  file: le-2015-186577.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - avstand-hovedregel
+- id: lf-2012-071027
+  title: LF-2012-071027 — Plassering av byggverk — fritt skjønn etter § 29-4
+  file: lf-2012-071027.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - avstand-hovedregel
+- id: lb-2004-11610
+  title: LB-2004-11610 — Avstandskrav — begrenset domstolsprøving av fritt skjønn
+  file: lb-2004-11610.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - avstand-hovedregel
+- id: le-2010-201599
+  title: LE-2010-201599 — Avstandskrav nabogrense — fritt skjønn
+  file: le-2010-201599.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - avstand-hovedregel
+- id: lb-2024-8424
+  title: LB-2024-8424 — Brygge i Bærum — dispensasjon i nedbygget strandsone
+  file: lb-2024-8424.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - dispensasjon
+  - strandsone
+- id: la-2022-95573
+  title: LA-2022-95573 — Etterhåndsgodkjennelse i strandsone — allerede utført tiltak
+  file: la-2022-95573.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - dispensasjon
+  - strandsone
+- id: la-2019-8060
+  title: LA-2019-8060 — Sjøbod i strandsone — presedenseffekt
+  file: la-2019-8060.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - dispensasjon
+  - strandsone
+- id: lb-2019-183702
+  title: LB-2019-183702 — Presedens som relevant ulempe ved dispensasjon
+  file: lb-2019-183702.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - dispensasjon
+- id: lb-2022-20040
+  title: LB-2022-20040 — Overtredelse av mindre betydning
+  file: lb-2022-20040.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - ulovlighetsoppfoelging
+- id: lb-2016-76112
+  title: LB-2016-76112 — Overtredelsesgebyr opphevet — manglende uaktsomhet
+  file: lb-2016-76112.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - ulovlighetsoppfoelging
+- id: lf-2024-88140
+  title: LF-2024-88140 — Ulovlig utleie — straff for bruksendring uten søknad
+  file: lf-2024-88140.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - bruksendring
+  - ulovlighetsoppfoelging
+- id: lb-2009-6346
+  title: LB-2009-6346 — Erstatning for manglende kontroll ved brukstillatelse
+  file: lb-2009-6346.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - ulovlighetsoppfoelging
+  - tilsyn
+- id: lb-2020-19894
+  title: LB-2020-19894 — Drammensveien 41 — hovedombygging vs. rehabilitering
+  file: lb-2020-19894.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - eksisterende-byggverk
+  - bruksendring
+- id: lg-2020-29681
+  title: LG-2020-29681 — Bortfall — suspensjon av frist ved forhold utenfor kontroll
+  file: lg-2020-29681.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - bortfall-av-tillatelse
+- id: lb-2010-40764
+  title: LB-2010-40764 — Bortfall — betydning av manglende underretning
+  file: lb-2010-40764.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - bortfall-av-tillatelse
+  - saksbehandling
