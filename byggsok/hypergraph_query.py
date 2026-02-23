@@ -433,6 +433,33 @@ class HypergraphQuery:
 
         return sorted(candidates.values(), key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
 
+    # ---- Question resolution (LLM-powered) ----
+
+    def resolve_question(
+        self,
+        question: str,
+        *,
+        model: str = "claude-haiku-4-5-20251001",
+        api_key: str | None = None,
+    ) -> list[dict]:
+        """Resolve a natural-language question to enriched section results.
+
+        Uses LLM classification to identify relevant sections, then
+        looks up each via the hypergraph.
+
+        Returns a list of enriched section dicts (same as lookup_section),
+        ranked by relevance. Returns [] on error or irrelevant questions.
+        """
+        from byggsok.classifier import classify
+
+        section_ids = classify(question, model=model, api_key=api_key)
+        results = []
+        for sid in section_ids:
+            section = self.lookup_section(sid)
+            if section:
+                results.append(section)
+        return results
+
     # ---- Coverage analysis ----
 
     def coverage_gaps(self, law: str = "pbl") -> list[dict]:

@@ -192,6 +192,42 @@ def cmd_gaps(hg: HypergraphQuery, args: argparse.Namespace) -> None:
     print()
 
 
+def cmd_ask(hg: HypergraphQuery, args: argparse.Namespace) -> None:
+    question = " ".join(args.question)
+    if not question.strip():
+        print("Bruk: byggsok ask \"Kan jeg bygge garasje uten å søke?\"")
+        sys.exit(1)
+
+    print(f"\n  Spørsmål: {question}")
+    print("  Klassifiserer …")
+
+    results = hg.resolve_question(question)
+    if not results:
+        print("  Fant ingen relevante paragrafer.")
+        print("  (Mangler ANTHROPIC_API_KEY? Sjekk at den er satt.)")
+        print()
+        return
+
+    print(f"  Fant {len(results)} relevante paragrafer:\n")
+    for i, sec in enumerate(results, 1):
+        print(f"  {i}. {sec['label']} — {sec.get('title', '')}")
+
+        docs = sec.get("documents", [])
+        if docs:
+            print(f"     Tolkningsuttalelser ({len(docs)}):")
+            for doc in docs[:3]:
+                year = doc.get("year", "?")
+                label = _trunc(doc.get("label", doc["id"]), 65)
+                print(f"       [{year}] {label}")
+            if len(docs) > 3:
+                print(f"       … og {len(docs) - 3} til")
+
+        themes = sec.get("themes", [])
+        if themes:
+            print(f"     Temaer: {', '.join(t['label'] for t in themes)}")
+        print()
+
+
 def cmd_stats(hg: HypergraphQuery, _args: argparse.Namespace) -> None:
     print()
     print(hg.summary())
@@ -244,6 +280,10 @@ def main() -> None:
     p = sub.add_parser("gaps", help="Vis paragrafer uten tolkningsuttalelser")
     p.add_argument("--law", "-l", default="pbl", help="Lovkilde (standard: pbl)")
 
+    # ask
+    p = sub.add_parser("ask", help="Still et spørsmål om byggesak (LLM-klassifisering)")
+    p.add_argument("question", nargs="+", help="Spørsmålet, f.eks. \"Kan jeg bygge garasje uten å søke?\"")
+
     # stats
     sub.add_parser("stats", help="Vis statistikk")
 
@@ -262,6 +302,7 @@ def main() -> None:
         "chapter": cmd_chapter, "kap": cmd_chapter,
         "related": cmd_related, "r": cmd_related,
         "gaps": cmd_gaps,
+        "ask": cmd_ask,
         "stats": cmd_stats,
     }
     commands[args.command](hg, args)
