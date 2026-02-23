@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-22 (Fase 5 lagt til)
+> Sist oppdatert: 2026-02-23 (Oppgave H delvis implementert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -35,8 +35,9 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 |-----------|-----------|
 | Språk | Python 3 |
 | Byggesystem | `scripts/build_hypergraph.py` (856 linjer) |
-| Query-lag | `byggsok/hypergraph_query.py` (429 linjer) |
-| CLI | `byggsok/cli.py` (271 linjer) |
+| Query-lag | `byggsok/hypergraph_query.py` (514 linjer) |
+| Klassifiserer | `byggsok/classifier.py` (174 linjer) |
+| CLI | `byggsok/cli.py` (313 linjer) |
 | Dataformat | JSON (hypergraf), YAML (indekser), Markdown (innhold) |
 
 ---
@@ -282,8 +283,9 @@ med alle tilgjengelige kildetyper integrert.
 |-----|--------|-------------|
 | `scripts/build_hypergraph.py` | 856 | Bygger hypergraph.json fra alle kilder |
 | `scripts/convert_sivilombudet.py` | ~350 | Konverterer sivilombudet-JSON til markdown |
-| `byggsok/hypergraph_query.py` | 429 | Query-klasse: search, lookup, related, themes |
-| `byggsok/cli.py` | 271 | CLI: `python -m byggsok.cli section 29-4` |
+| `byggsok/hypergraph_query.py` | 514 | Query-klasse: search, lookup, related, themes, resolve_question |
+| `byggsok/classifier.py` | 174 | Ett-trinns LLM-klassifisering av spørsmål til §§ |
+| `byggsok/cli.py` | 313 | CLI: `python -m byggsok.cli section 29-4` / `ask "..."` |
 | `byggsok/__init__.py` | — | Pakkedeklarasjon |
 | `byggsok/__main__.py` | — | Entry point |
 | `generate_index.py` | ~600 | Genererer _index.yaml for tolkningsuttalelser |
@@ -409,7 +411,7 @@ Start med dispensasjon der vi har best dekning.
 
 ### Oppgave H: Spørsmål-til-paragraf mellomlag (LLM-klassifisering)
 
-**Status:** Ikke startet — designbeslutning tatt
+**Status:** DELVIS IMPLEMENTERT — kjerne ferdig, gjenstår evaluering og integrasjon
 **Prioritet:** Høy
 **Kompleksitet:** Middels
 
@@ -528,41 +530,73 @@ Bruker: "Kan jeg bygge ut kjelleren til en leilighet?"
 - Nettverkstilgang for API-kall
 - Fallback: eksisterende keyword-søk for offline/feilsituasjoner
 
-#### Implementeringsplan
+#### Implementeringsplan — Status
 
-1. **`byggsok/classifier.py`** — Ny modul (~100 linjer)
-   - Leser de tre strukturfilene og bygger paragraf-kontekst
-   - Konstruerer klassifiseringsprompt med paragraf-listen + brukerens spørsmål
-   - Kaller Haiku via Anthropic SDK
-   - Parser og validerer svaret (JSON-array med paragraf-IDer)
-   - Fallback ved API-feil: returner tom liste → eksisterende søk overtar
+| # | Deloppgave | Status | Merknad |
+|---|-----------|--------|---------|
+| 1 | `byggsok/classifier.py` — Ny modul | **FERDIG** | 174 linjer. Leser strukturfiler, bygger prompt, kaller Haiku, parser/validerer JSON-svar. Fallback ved API-feil. |
+| 2 | `hypergraph_query.py` — `resolve_question()` | **FERDIG** | Tar spørsmål → classifier → lookup_section() for hver → aggregert resultat. |
+| 3 | `cli.py` — `ask`-kommando | **FERDIG** | `python -m byggsok.cli ask "Kan jeg bygge garasje?"` — viser paragrafer + kilder. |
+| 4 | Prompt-design | **FERDIG** | Norsk systemprompt, 469 §§ gruppert per lov/kapittel, JSON-array output, tom-array for irrelevant. |
+| 5 | Enhetstester (mock) | **FERDIG** | 7/7 parsing-edgecases, API-feilhåndtering, 6 end-to-end-scenarioer med mock. |
+| 6 | Live evaluering (20-30 spørsmål) | **GJENSTÅR** | Krever ANTHROPIC_API_KEY. Verifiser presisjon, latens, kost. |
+| 7 | MCP/agent-integrasjon | **GJENSTÅR** | Se «Gjenstående arbeid» nedenfor. |
 
-2. **`byggsok/hypergraph_query.py`** — Ny metode `resolve_question()`
-   - Tar brukerens spørsmål som input
-   - Kaller classifier → får paragraf-IDer
-   - Kjører `lookup_section()` for hver → aggregerer resultat
-   - Returnerer samlet kildebilde gruppert per paragraf
+#### Gjenstående arbeid for Oppgave H
 
-3. **`byggsok/cli.py`** — Ny kommando `ask`
-   ```
-   python -m byggsok.cli ask "Kan jeg bygge ut kjelleren til leilighet?"
-   ```
+**H.6 — Live evaluering med ekte API**
 
-4. **Prompt-design** — Viktig å få riktig:
-   - Paragraf-listen som system-kontekst, gruppert per lov med del-overskrifter
-   - Instruksjon om å returnere 1-5 mest relevante, i rangert rekkefølge i JSON
-   - Eksplisitt instruks om å returnere tom liste ved usikkerhet
-   - Norsk systemprompt for best matching mot norske spørsmål
+Kjør 20-30 spørsmål mot ekte Haiku og verifiser:
+- Returnerer riktige paragrafer (precision/recall)
+- Latens per spørsmål (~300ms forventet)
+- Kostnad per spørsmål (~$0.002 forventet)
+- Edge cases: tverrfaglige, vage, nynorsk, irrelevante spørsmål
 
-5. **Testing** — Evalueringsrunde med 20-30 spørsmål:
-   - Verifiser at riktige paragrafer returneres
-   - Mål latens og kostnad per spørsmål
-   - Test edge cases: tverrfaglige spørsmål, vage spørsmål, nynorsk
+Evalueringssett (forslag):
+
+| # | Spørsmål | Forventede §§ |
+|---|----------|---------------|
+| 1 | Kan jeg bygge garasje uten å søke? | pbl§20-5, sak10§4-1 |
+| 2 | Naboen har bygd for nær tomtegrensen | pbl§29-4 |
+| 3 | Trengs det søknad for å rive et uthus? | pbl§20-1, pbl§20-5, sak10§4-1 |
+| 4 | Kommunen svarer ikke på byggesøknaden | pbl§21-7, sak10§7-4 |
+| 5 | Vil leie ut på Airbnb | pbl§20-1 (bruksendring) |
+| 6 | Garasje i strandsonen uten å søke | pbl§1-8, pbl§20-5, sak10§4-1 |
+| 7 | Brannkrav for kontorbygg | tek17§11-2, tek17§11-4 |
+| 8 | Hvordan søke dispensasjon fra reguleringsplan | pbl§19-1, pbl§19-2 |
+| 9 | Avstand til nabogrense for tilbygg | pbl§29-4 |
+| 10 | Bygge ut kjeller til leilighet | pbl§20-1, pbl§31-2, tek17§12-7 |
+| 11 | Hva er hovedstaden i Norge? | [] (irrelevant) |
+| 12 | Kan eg bygge utan å søke? (nynorsk) | pbl§20-5, sak10§4-1 |
+| 13 | Krav til universell utforming i bolig | tek17§12-1, pbl§29-3 |
+| 14 | Ulovlig byggetiltak av nabo | pbl§32-1, pbl§32-3 |
+| 15 | Sette opp terrasse | pbl§20-5, sak10§4-1, pbl§20-1 |
+
+**H.7 — Agent/MCP-integrasjon: Sørge for at Claude alltid klassifiserer først**
+
+Dette er det kritiske steget for å gjøre strategien **automatisk** — slik at
+en AI-agent (f.eks. Claude i en chat) *alltid* starter med klassifisering
+før den søker i hypergrafen.
+
+Mulige tilnærminger:
+
+1. **MCP-server med `ask`-tool** — Eksponer `resolve_question()` som et
+   MCP-verktøy. Agenten kaller `byggsok_ask(question=...)` og får tilbake
+   strukturerte paragraf-resultater. Agenten trenger ikke vite om
+   klassifiseringslaget — det skjer automatisk inni verktøyet.
+
+2. **System-instruks i CLAUDE.md / MCP-tool description** — Instruer agenten:
+   "Når brukeren stiller et spørsmål om byggesak, kall ALLTID `byggsok_ask`
+   først for å identifisere relevante paragrafer."
+
+3. **Kombinert svar-pipeline** — Utvid `resolve_question()` til å returnere
+   et ferdig sammensatt svar med paragraftekst + kilder, klar for agenten
+   å presentere direkte.
 
 ---
 
 ## Git-status
 
 - **master**: Alle 5 oppgaver (A-E) merget, hypergraph.json rebuildt
-- **claude/research-prompt-4-7xWIv**: Rundskriv-research (denne branchen)
+- **claude/legal-hypergraph-design-glfSD**: Oppgave H kjerne (classifier + CLI ask)
 - Alle task-brancher (complete-task-a/b/c/d/e) er merget og lukket
