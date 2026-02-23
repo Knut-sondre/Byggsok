@@ -12,6 +12,8 @@ sources:
       Rundskriv om plan- og bygningsrett, kommunalrett og distriktsforvaltning.
 
 documents:
+  # === GJELDENDE RUNDSKRIV ===
+
   - id: h-2-14-dispensasjon
     title: "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker"
     file: h-2-14-innsigelse.md
@@ -30,7 +32,154 @@ documents:
       - 100-metersbeltet
       - dispensasjon
 
-planned:
-  - id: h-5-18
-    title: "Rundskriv H-5/18 — Kommuneplanens arealdel"
-    priority: middels
+  - id: h-8-15-avstandskrav
+    title: "Rundskriv H-8/15 — Byggverks plassering, høyde og avstand fra nabogrense"
+    file: h-8-15-avstandskrav.md
+    status: ferdig
+    topics:
+      - avstand-hovedregel
+      - frittliggende-smaabygg
+      - nabosamtykke-plassering
+
+  - id: h-1-10-byggesaksdelen
+    title: "Rundskriv H-1/10 — Ikraftsetting av byggesaksdelen i plan- og bygningsloven"
+    file: h-1-10-byggesaksdelen.md
+    status: ferdig
+    topics:
+      - saksbehandling
+      - soknadsplikt
+      - ansvarsrett
+      - ferdigattest
+
+  - id: h-6-17-lovendringer
+    title: "Rundskriv H-6/17 — Ikrafttredelse av endringer i pbl og matrikkellova"
+    file: h-6-17-lovendringer.md
+    status: ferdig
+    topics:
+      - dispensasjon
+      - saksbehandling
+
+  - id: h-4-21-ladepunkter
+    title: "Rundskriv H-4/21 — Etablering av ladepunkter og ladestasjoner for elbiler"
+    file: h-4-21-ladepunkter.md
+    status: ferdig
+    topics:
+      - soknadsplikt
+      - unntak-soknadsplikt
+
+  - id: h-5-18-samfunnssikkerhet
+    title: "Rundskriv H-5/18 — Samfunnssikkerhet i planlegging og byggesaksbehandling"
+    file: h-5-18-samfunnssikkerhet.md
+    status: ferdig
+    topics:
+      - naturfare
+      - plankrav
+
+  - id: h-6-18-kystnaere-sjoomraader
+    title: "Rundskriv H-6/18 — Planlegging og ressursutnytting i kystnære sjøområder"
+    file: h-6-18-kystnaere-sjoomraader.md
+    status: ferdig
+    topics:
+      - strandsone
+      - plankrav
+
+  - id: t-2-09-plandelen
+    title: "Rundskriv T-2/09 — Ikraftsetting av ny plandel i plan- og bygningsloven"
+    file: t-2-09-plandelen.md
+    status: ferdig
+    topics:
+      - plankrav
+      - strandsone
+      - dispensasjon
+
+  - id: t-2-16-miljoforvaltningen
+    title: "Rundskriv T-2/16 — Nasjonale og vesentlige regionale interesser på miljøområdet"
+    file: t-2-16-miljoforvaltningen.md
+    status: ferdig
+    topics:
+      - strandsone
+      - plankrav
+
+  - id: t-3-07-friluftsloven
+    title: "Rundskriv T-3/07 — Om lov om friluftslivet"
+    file: t-3-07-friluftsloven.md
+    status: ferdig
+    topics:
+      - strandsone
+
+  # === DELVIS OPPDATERTE RUNDSKRIV (pbl 1985, fortsatt relevante) ===
+
+  - id: h-03-01-ulovlighetsoppfoelging
+    title: "Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven"
+    file: h-03-01-ulovlighetsoppfoelging.md
+    status: ferdig
+    topics:
+      - ulovlighetsoppfoelging
+      - ansvarsrett
+
+  - id: h-01-06-opparbeidelse
+    title: "Rundskriv H-01/06 — Opparbeidingsreglene i plan- og bygningsloven"
+    file: h-01-06-opparbeidelse.md
+    status: ferdig
+    topics:
+      - infrastruktur-tilknytning
+
+  - id: h-05-02-utbyggingsavtaler
+    title: "Rundskriv H-05/02 — Juridiske spørsmål vedrørende utbyggingsavtaler"
+    file: h-05-02-utbyggingsavtaler.md
+    status: ferdig
+    topics:
+      - rekkefolgekrav
+      - infrastruktur-tilknytning
+
+  - id: h-13-03-tidsfrister
+    title: "Rundskriv H-13/03 — Lovendringer om tidsfrister i byggesaker"
+    file: h-13-03-tidsfrister.md
+    status: ferdig
+    topics:
+      - saksbehandling
+
+  - id: h-13-04-tidsfrister-sanksjoner
+    title: "Rundskriv H-13/04 — Tidsfrister og sanksjoner i byggesaker"
+    file: h-13-04-tidsfrister-sanksjoner.md
+    status: ferdig
+    topics:
+      - saksbehandling
+      - gebyr
+
+  - id: h-07-97-estetikk
+    title: "Rundskriv H-07/97 — Om endringer av estetikkbestemmelser i pbl"
+    file: h-07-97-estetikk.md
+    status: ferdig
+    topics:
+      - estetikk
+
+  - id: h-17-92-klage-utsatt-iverksetting
+    title: "Rundskriv H-17/92 — Forvaltningslovens § 42 ved klage på vedtak i byggesaker"
+    file: h-17-92-klage-utsatt-iverksetting.md
+    status: ferdig
+    topics:
+      - saksbehandling
+
+  - id: h-14-02-ekspropriasjon
+    title: "Rundskriv H-14/02 — Ekspropriasjon på plan- og bygningsrettens område"
+    file: h-14-02-ekspropriasjon.md
+    status: ferdig
+    topics:
+      - plankrav
+
+  - id: h-20-95-samlerundskriv
+    title: "Rundskriv H-20/95 — Samlerundskriv for byggesaksbehandling"
+    file: h-20-95-samlerundskriv.md
+    status: ferdig
+    topics:
+      - saksbehandling
+      - soknadsplikt
+
+  - id: h-50-93-skilt-reklame
+    title: "Rundskriv H-50/93 — Skilt og reklameinnretninger"
+    file: h-50-93-skilt-reklame.md
+    status: ferdig
+    topics:
+      - estetikk
+      - soknadsplikt

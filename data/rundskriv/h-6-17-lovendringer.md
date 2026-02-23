@@ -1,0 +1,53 @@
+---
+id: h-6-17-lovendringer
+type: rundskriv
+title: "Rundskriv H-6/17 — Ikrafttredelse av endringer i plan- og bygningsloven og matrikkellova"
+short_title: "H-6/17 Lovendringer 2017"
+summary: >
+  Omtaler lovendringene vedtatt i 2017: tilføyelse av jordvern i
+  dispensasjonsvilkåret (§ 19-2), presisering av tidsfrister for
+  rammetillatelse (§ 21-7), og presisering om overtredelsesgebyr.
+topics:
+  - dispensasjon
+  - saksbehandling
+source_url: https://www.regjeringen.no/no/dokumenter/ikrafttredelse-av-endringer-i-plan--og-bygningsloven-og-matrikkellova/id2563841/
+source_name: Regjeringen
+date: "2017-07-01"
+last_verified: "2026-02-23"
+status: gjeldende
+related:
+  - pbl-19-2
+  - pbl-21-7
+---
+
+# Rundskriv H-6/17 — Ikrafttredelse av endringer i plan- og bygningsloven og matrikkellova
+
+> **Merk**: Fullstendig tekst finnes på
+> [regjeringen.no](https://www.regjeringen.no/no/dokumenter/ikrafttredelse-av-endringer-i-plan--og-bygningsloven-og-matrikkellova/id2563841/).
+
+## Formål
+
+Rundskrivet redegjør for lovendringene som trådte i kraft 1. juli 2017 i
+plan- og bygningsloven og matrikkellova.
+
+## Endring i dispensasjonsbestemmelsen (§ 19-2)
+
+- **Jordvern** er tilføyd som et selvstendig hensyn i dispensasjonsvurderingen
+- Ved dispensasjon fra planer som berører dyrka eller dyrkbar jord, skal
+  jordvern tillegges særlig vekt
+- Tilføyelsen styrker jordvernhensynet i dispensasjonspraksis
+
+## Endring i tidsfristbestemmelsen (§ 21-7)
+
+- Fristen for behandling av rammetillatelse er **presisert**
+- Klargjør beregning av saksbehandlingsfristen i flertrinnssaker
+
+## Overtredelsesgebyr
+
+- Presiseringer om overtredelsesgebyr i plan- og bygningsloven
+- Tydeliggjøring av vilkår for ileggelse
+
+## Nøkkelpunkter
+
+- Jordvern tilføyd som hensyn i § 19-2
+- Fristen for rammetillatelse presisert
