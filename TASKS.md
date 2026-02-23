@@ -540,7 +540,8 @@ Bruker: "Kan jeg bygge ut kjelleren til en leilighet?"
 | 4 | Prompt-design | **FERDIG** | Norsk systemprompt, 469 §§ gruppert per lov/kapittel, JSON-array output, tom-array for irrelevant. |
 | 5 | Enhetstester (mock) | **FERDIG** | 7/7 parsing-edgecases, API-feilhåndtering, 6 end-to-end-scenarioer med mock. |
 | 6 | Live evaluering (20-30 spørsmål) | **GJENSTÅR** | Krever ANTHROPIC_API_KEY. Verifiser presisjon, latens, kost. |
-| 7 | MCP/agent-integrasjon | **GJENSTÅR** | Se «Gjenstående arbeid» nedenfor. |
+| 7 | System-instruks i CLAUDE.md | **FERDIG** | CLAUDE.md oppdatert med spørsmålsruting-instruks. |
+| 8 | MCP-server (neste steg) | **GJENSTÅR** | Eksponer resolve_question() som MCP-verktøy. |
 
 #### Gjenstående arbeid for Oppgave H
 
@@ -572,26 +573,37 @@ Evalueringssett (forslag):
 | 14 | Ulovlig byggetiltak av nabo | pbl§32-1, pbl§32-3 |
 | 15 | Sette opp terrasse | pbl§20-5, sak10§4-1, pbl§20-1 |
 
-**H.7 — Agent/MCP-integrasjon: Sørge for at Claude alltid klassifiserer først**
+**H.7 — System-instruks i CLAUDE.md** — **FERDIG**
 
-Dette er det kritiske steget for å gjøre strategien **automatisk** — slik at
-en AI-agent (f.eks. Claude i en chat) *alltid* starter med klassifisering
-før den søker i hypergrafen.
+CLAUDE.md er oppdatert med en dedikert «Spørsmålsruting»-seksjon som
+instruerer AI-assistenter om å ALLTID bruke `resolve_question()` før
+de søker i hypergrafen. Inkluderer kodeeksempel, forklaring av hvorfor
+direkte søk ikke holder, og fallback-strategi.
 
-Mulige tilnærminger:
+**H.8 — MCP-server (neste steg)**
 
-1. **MCP-server med `ask`-tool** — Eksponer `resolve_question()` som et
-   MCP-verktøy. Agenten kaller `byggsok_ask(question=...)` og får tilbake
-   strukturerte paragraf-resultater. Agenten trenger ikke vite om
-   klassifiseringslaget — det skjer automatisk inni verktøyet.
+Eksponer `resolve_question()` som et MCP-verktøy slik at Claude Code
+og andre MCP-klienter kan bruke det direkte:
 
-2. **System-instruks i CLAUDE.md / MCP-tool description** — Instruer agenten:
-   "Når brukeren stiller et spørsmål om byggesak, kall ALLTID `byggsok_ask`
-   først for å identifisere relevante paragrafer."
+```python
+# byggsok/mcp_server.py (planlagt)
+@mcp.tool()
+def byggsok_ask(question: str) -> list[dict]:
+    """Klassifiser et byggesaksspørsmål og returner relevante paragrafer med kilder."""
+    hg = HypergraphQuery()
+    return hg.resolve_question(question)
+```
 
-3. **Kombinert svar-pipeline** — Utvid `resolve_question()` til å returnere
-   et ferdig sammensatt svar med paragraftekst + kilder, klar for agenten
-   å presentere direkte.
+Fordeler over CLI:
+- Strukturert JSON-output direkte til agenten (ingen tekst-parsing)
+- Tool-description gir agenten kontekst om når verktøyet skal brukes
+- Kan kombineres med andre MCP-verktøy (f.eks. `byggsok_section`, `byggsok_search`)
+
+Implementeringsplan:
+1. `byggsok/mcp_server.py` — MCP-server med `byggsok_ask`, `byggsok_section`, `byggsok_search`
+2. `pyproject.toml` eller entry-point for `byggsok-mcp` kommando
+3. Konfigurasjon i `.claude/mcp.json` for lokal bruk
+4. Testing med Claude Code som klient
 
 ---
 
