@@ -32,6 +32,7 @@ FRONTMATTER_TYPE_TO_NODE_TYPE = {
     "rundskriv": "circular",
     "veiledning": "guidance",
     "temaveileder": "topic_guide",
+    "rettspraksis": "court_ruling",
 }
 
 # Directories in data/ to scan for frontmatter-based files (excludes tolkningsuttalelser/kdd
@@ -41,6 +42,7 @@ DATA_SCAN_DIRS = [
     DATA_DIR / "forskrift",
     DATA_DIR / "forarbeider",
     DATA_DIR / "rundskriv",
+    DATA_DIR / "rettspraksis",
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
@@ -664,7 +666,7 @@ def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
 
 
 def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
-    """Process structured data files (lovtekster, forskrifter, forarbeider, rundskriv).
+    """Process structured data files (lovtekster, forskrifter, forarbeider, rundskriv, rettspraksis).
 
     Walks each directory recursively for .md files with YAML frontmatter,
     creates typed nodes and hyperedges linking them to law sections.
@@ -715,6 +717,8 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 relation = "forarbeid-til"
             elif fm_type == "rundskriv":
                 relation = "veileder"
+            elif fm_type == "rettspraksis":
+                relation = "anvender"
             else:
                 relation = "relatert"
 
@@ -740,6 +744,11 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             elif fm_type == "forarbeid":
                 nodes[doc_id]["document_type"] = fm.get("document_type", "")
                 nodes[doc_id]["parliament_session"] = fm.get("parliament_session", "")
+            elif fm_type == "rettspraksis":
+                nodes[doc_id]["court"] = fm.get("court", "")
+                nodes[doc_id]["reference"] = fm.get("reference", "")
+                nodes[doc_id]["result"] = fm.get("result", "")
+                nodes[doc_id]["dissent"] = fm.get("dissent", False)
 
             # Build hyperedge linking this document to law sections/chapters
             sections_typed = []
@@ -753,11 +762,26 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                     label = c.replace("begrep:", "").replace("-", " ").title()
                     nodes[c] = {"id": c, "type": "concept", "label": label}
 
+            # Build theme node IDs from topics (used by rettspraksis)
+            theme_node_ids = []
+            if fm_type == "rettspraksis":
+                for tid in fm.get("topics", []):
+                    tnid = f"tema:{tid}"
+                    theme_node_ids.append(tnid)
+                    if tnid not in nodes:
+                        nodes[tnid] = {
+                            "id": tnid,
+                            "type": "theme",
+                            "label": tid.replace("-", " ").title(),
+                            "description": "",
+                            "paragraphs": [],
+                        }
+
             hyperedge = {
                 "id": f"he:data:{file_id}",
                 "document": doc_id,
                 "sections": sections_typed,
-                "themes": [],
+                "themes": theme_node_ids,
                 "concepts": sorted(set(concepts)),
             }
             hyperedges.append(hyperedge)
@@ -1197,8 +1221,7 @@ def build_hypergraph():
     # --- Structured data tree (lovtekster, forskrifter, forarbeider, rundskriv) ---
     process_data_tree(DATA_SCAN_DIRS, nodes, hyperedges)
 
-    # --- Rettspraksis (court rulings from research data) ---
-    process_rettspraksis(RETTSPRAKSIS_FILE, nodes, hyperedges)
+    # --- Rettspraksis is now processed via process_data_tree() from data/rettspraksis/ ---
 
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)

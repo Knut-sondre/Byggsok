@@ -44,8 +44,7 @@
     },
     "court_rulings": 36,
     "court_rulings_by_court": {
-      "hr": 20,
-      "lg": 16
+      "unknown": 36
     },
     "chapters": 73,
     "chapters_by_law": {
@@ -59,8 +58,8 @@
       "sak10": 101,
       "tek17": 136
     },
-    "law_sections_with_documents": 339,
-    "law_sections_without_documents": 216,
+    "law_sections_with_documents": 338,
+    "law_sections_without_documents": 217,
     "themes": 26,
     "concepts": 71,
     "law_texts": 8,
@@ -1796,630 +1795,544 @@
       "label": "Vannforsyning"
     },
     {
-      "id": "dom:hr-2010-412-a",
+      "id": "data:hr-2010-412-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Vangen Eiendom — kommunens erstatningsansvar",
-      "reference": "HR-2010-412-A",
+      "short_title": "HR-2010-412-A",
+      "summary": "Ikke objektivt erstatningsansvar for kommunen ved ugyldig avslag på bruksendringssøknad. Avgjørende er om kommunens lovforståelse var forsvarlig. Kommunen frifunnet fordi lovforståelsen var forsvarlig på vedtakstidspunktet.\n",
       "source": "https://lovdata.no/artikkel/dom_i_hoyesterett_-_kommunes_erstatningsansvar_for_forvaltningsvedtak_etter_plan-_og_bygningsloven/330",
       "date": "2010-03-05",
-      "year": "2010",
+      "status": "gjeldende",
+      "text_snippet": "HR-2010-412-A — Vangen Eiendom — kommunens erstatningsansvar Domstol: Høyesterett | Dato: 2010-03-05 | Resultat: Frifinnelse Referanse: HR-2010-412-Ahttps://lovdata.no/artikkel/domihoyesterett-kommuneserstatningsansvarforforvaltningsvedtaketterplan-ogbygningsloven/330 Berørte bestemmelser - pbl. § 20-1 Sammendrag ratio decidendi Ikke objektivt erstatningsansvar for kommunen ved ugyldig avslag på bruksendringssøknad. Avgjørende er om kommunens lovforståelse var forsvarlig. Kommunen frifunnet fordi lovforståelsen var forsvarlig på vedtakstidspunktet. Temaer - Saksbehandling - Bruksendring",
+      "court": "Høyesterett",
+      "reference": "HR-2010-412-A",
       "result": "frifinnelse",
-      "dissent": false,
-      "ratio": "Ikke objektivt erstatningsansvar for kommunen ved ugyldig avslag på bruksendringssøknad. Avgjørende er om kommunens lovforståelse var forsvarlig. Kommunen frifunnet fordi lovforståelsen var forsvarlig på vedtakstidspunktet.",
-      "themes": [
-        "saksbehandling",
-        "bruksendring"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2016-2229-a",
+      "id": "data:hr-2016-2229-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Hol kommune — Sivilombudets rettskildevekt",
-      "reference": "HR-2016-2229-A",
+      "short_title": "HR-2016-2229-A",
+      "summary": "Rettskildevekten av Sivilombudets uttalelser varierer. Betydelig vekt dersom forvaltningspraksis har fulgt opp, eller lovgiver har gitt tilslutning. Ellers vekt basert på argumentenes overbevisningskraft, sett i sammenheng med det øvrige rettskildebildet.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2016-2229-a",
       "date": "2016-10-31",
-      "year": "2016",
+      "status": "gjeldende",
+      "text_snippet": "HR-2016-2229-A — Hol kommune — Sivilombudets rettskildevekt Domstol: Høyesterett | Dato: 2016-10-31 | Resultat: Stadfestet Referanse: HR-2016-2229-Ahttps://lovdata.no/avgjorelse/hr-2016-2229-a Sammendrag ratio decidendi Rettskildevekten av Sivilombudets uttalelser varierer. Betydelig vekt dersom forvaltningspraksis har fulgt opp, eller lovgiver har gitt tilslutning. Ellers vekt basert på argumentenes overbevisningskraft, sett i sammenheng med det øvrige rettskildebildet. Temaer - Saksbehandling",
+      "court": "Høyesterett",
+      "reference": "HR-2016-2229-A",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Rettskildevekten av Sivilombudets uttalelser varierer. Betydelig vekt dersom forvaltningspraksis har fulgt opp, eller lovgiver har gitt tilslutning. Ellers vekt basert på argumentenes overbevisningskraft, sett i sammenheng med det øvrige rettskildebildet.",
-      "themes": [
-        "saksbehandling"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2017-1834-a",
+      "id": "data:hr-2017-1834-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bori II / Branncelle — ansvarlig utførende",
-      "reference": "HR-2017-1834-A",
+      "short_title": "HR-2017-1834-A",
+      "summary": "Tømmerer som brøt branncellekrav ble erstatningsansvarlig overfor leilighetskjøper. Grov uaktsomhet og grunnleggende sikkerhets-/ helseforhold gir sterkere vern for tredjemann. Presiserer terskelen fra Bori I.\n",
       "source": "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2017/avgjorelser-september-2017/sak-2017-193-anonymisert.pdf",
       "date": "2017-09-28",
-      "year": "2017",
+      "status": "gjeldende",
+      "text_snippet": "HR-2017-1834-A — Bori II / Branncelle — ansvarlig utførende Domstol: Høyesterett | Dato: 2017-09-28 | Resultat: Domfellelse Referanse: HR-2017-1834-Ahttps://www.domstol.no/globalassets/upload/hret/avgjorelser/2017/avgjorelser-september-2017/sak-2017-193-anonymisert.pdf Berørte bestemmelser - pbl. § 23-1 Sammendrag ratio decidendi Tømmerer som brøt branncellekrav ble erstatningsansvarlig overfor leilighetskjøper. Grov uaktsomhet og grunnleggende sikkerhets-/ helseforhold gir sterkere vern for tredjemann. Presiserer terskelen fra Bori I. Temaer - Ansvarsrett",
+      "court": "Høyesterett",
+      "reference": "HR-2017-1834-A",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Tømmerer som brøt branncellekrav ble erstatningsansvarlig overfor leilighetskjøper. Grov uaktsomhet og grunnleggende sikkerhets-/ helseforhold gir sterkere vern for tredjemann. Presiserer terskelen fra Bori I.",
-      "themes": [
-        "ansvarsrett"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2020-1353-a",
+      "id": "data:hr-2020-1353-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Grimstad strandsone — straff for ulovlig bygging",
-      "reference": "HR-2020-1353-A",
+      "short_title": "HR-2020-1353-A",
+      "summary": "Første HR-sak om straffeutmåling etter forhøyet strafferamme i § 32-9 (2 år). Ulovlig utsprengning, terrenginngrep og tennisbane i strandsonen. 45 dagers ubetinget fengsel. Skjerping av praksis — allmennpreventive hensyn veier tungt ved privatisering av strandsone.\n",
       "source": "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2020/juni-2020/hr-2020-1353-a.pdf",
       "date": "2020-06-26",
-      "year": "2020",
+      "status": "gjeldende",
+      "text_snippet": "HR-2020-1353-A — Grimstad strandsone — straff for ulovlig bygging Domstol: Høyesterett | Dato: 2020-06-26 | Resultat: Domfellelse Referanse: HR-2020-1353-Ahttps://www.domstol.no/globalassets/upload/hret/avgjorelser/2020/juni-2020/hr-2020-1353-a.pdf Berørte bestemmelser - pbl. § 1-8 - pbl. § 32-9 Sammendrag ratio decidendi Første HR-sak om straffeutmåling etter forhøyet strafferamme i § 32-9 2 år. Ulovlig utsprengning, terrenginngrep og tennisbane i strandsonen. 45 dagers ubetinget fengsel. Skjerping av praksis — allmennpreventive hensyn veier tungt ved privatisering av strandsone. Temaer - Strandsone - Ulovlighetsoppfølging",
+      "court": "Høyesterett",
+      "reference": "HR-2020-1353-A",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Første HR-sak om straffeutmåling etter forhøyet strafferamme i § 32-9 (2 år). Ulovlig utsprengning, terrenginngrep og tennisbane i strandsonen. 45 dagers ubetinget fengsel. Skjerping av praksis — allmennpreventive hensyn veier tungt ved privatisering av strandsone.",
-      "themes": [
-        "strandsone",
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2020-312-a",
+      "id": "data:hr-2020-312-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bori III / Solem — ansvarlig søker",
-      "reference": "HR-2020-312-A",
+      "short_title": "HR-2020-312-A",
+      "summary": "Ansvarlig søker har en overordnet kontrollfunksjon og selvstendig ansvar for at offentligrettslige krav oppfylles. Brudd på plikten til å påse at ansvarsretter dekker alle oppgaver er alene tilstrekkelig for erstatningsansvar. Grov uaktsomhet er ikke vilkår — alminnelig uaktsomhet er tilstrekkelig.\n",
       "source": "https://lovdata.no/dokument/HRSIV/avgjorelse/hr-2020-312-a",
       "date": "2020-02-14",
-      "year": "2020",
+      "status": "gjeldende",
+      "text_snippet": "HR-2020-312-A — Bori III / Solem — ansvarlig søker Domstol: Høyesterett | Dato: 2020-02-14 | Resultat: Domfellelse Referanse: HR-2020-312-Ahttps://lovdata.no/dokument/HRSIV/avgjorelse/hr-2020-312-a Berørte bestemmelser - pbl. § 23-4 Sammendrag ratio decidendi Ansvarlig søker har en overordnet kontrollfunksjon og selvstendig ansvar for at offentligrettslige krav oppfylles. Brudd på plikten til å påse at ansvarsretter dekker alle oppgaver er alene tilstrekkelig for erstatningsansvar. Grov uaktsomhet er ikke vilkår — alminnelig uaktsomhet er tilstrekkelig. Temaer - Ansvarsrett",
+      "court": "Høyesterett",
+      "reference": "HR-2020-312-A",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Ansvarlig søker har en overordnet kontrollfunksjon og selvstendig ansvar for at offentligrettslige krav oppfylles. Brudd på plikten til å påse at ansvarsretter dekker alle oppgaver er alene tilstrekkelig for erstatningsansvar. Grov uaktsomhet er ikke vilkår — alminnelig uaktsomhet er tilstrekkelig.",
-      "themes": [
-        "ansvarsrett"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2021-2201-a",
+      "id": "data:hr-2021-2201-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bori IV / Kruse Smith — terskel for tredjepartsansvar",
-      "reference": "HR-2021-2201-A",
+      "short_title": "HR-2021-2201-A",
+      "summary": "Tredjepartsansvar er en sikkerhetsventil — det kreves at tredjemann er påført et betydelig tap og satt i en vanskelig situasjon, og at pliktbruddet er grovt. Utbedringskostnader på ca. 650 000 kr var «beskjedent i den store sammenheng». Frifinnelse for Kruse Smith.\n",
       "source": "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/november-2021/hr-2021-2201-a.pdf",
       "date": "2021-11-12",
-      "year": "2021",
+      "status": "gjeldende",
+      "text_snippet": "HR-2021-2201-A — Bori IV / Kruse Smith — terskel for tredjepartsansvar Domstol: Høyesterett | Dato: 2021-11-12 | Resultat: Frifinnelse Referanse: HR-2021-2201-Ahttps://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/november-2021/hr-2021-2201-a.pdf Berørte bestemmelser - pbl. § 23-4 - pbl. § 23-1 Sammendrag ratio decidendi Tredjepartsansvar er en sikkerhetsventil — det kreves at tredjemann er påført et betydelig tap og satt i en vanskelig situasjon, og at pliktbruddet er grovt. Utbedringskostnader på ca. 650 000 kr var «beskjedent i den store sammenheng». Frifinnelse for Kruse Smith. Temaer - Ansvarsrett",
+      "court": "Høyesterett",
+      "reference": "HR-2021-2201-A",
       "result": "frifinnelse",
-      "dissent": false,
-      "ratio": "Tredjepartsansvar er en sikkerhetsventil — det kreves at tredjemann er påført et betydelig tap og satt i en vanskelig situasjon, og at pliktbruddet er grovt. Utbedringskostnader på ca. 650 000 kr var «beskjedent i den store sammenheng». Frifinnelse for Kruse Smith.",
-      "themes": [
-        "ansvarsrett"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2021-2364-a",
+      "id": "data:hr-2021-2364-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Utbyggingsavtaler — bristende forutsetninger",
-      "reference": "HR-2021-2364-A",
+      "short_title": "HR-2021-2364-A",
+      "summary": "Utbyggingsavtale der betalingsplikt var ugyldig på grunnlag av bristende forutsetninger. Avklarer forholdet mellom pbl § 17-3 tredje ledd og avtalerettslig ugyldighet. Kommunen måtte tilbakebetale kontantbidraget.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2021-2364-a",
       "date": "2021-11-26",
-      "year": "2021",
+      "status": "gjeldende",
+      "text_snippet": "HR-2021-2364-A — Utbyggingsavtaler — bristende forutsetninger Domstol: Høyesterett | Dato: 2021-11-26 | Resultat: Opphevet dissens Referanse: HR-2021-2364-Ahttps://lovdata.no/avgjorelse/hr-2021-2364-a Berørte bestemmelser - pbl. § 17-3 Sammendrag ratio decidendi Utbyggingsavtale der betalingsplikt var ugyldig på grunnlag av bristende forutsetninger. Avklarer forholdet mellom pbl § 17-3 tredje ledd og avtalerettslig ugyldighet. Kommunen måtte tilbakebetale kontantbidraget. Temaer - Rekkefølgekrav",
+      "court": "Høyesterett",
+      "reference": "HR-2021-2364-A",
       "result": "opphevet",
-      "dissent": true,
-      "ratio": "Utbyggingsavtale der betalingsplikt var ugyldig på grunnlag av bristende forutsetninger. Avklarer forholdet mellom pbl § 17-3 tredje ledd og avtalerettslig ugyldighet. Kommunen måtte tilbakebetale kontantbidraget.",
-      "themes": [
-        "rekkefolgekrav"
-      ]
+      "dissent": true
     },
     {
-      "id": "dom:hr-2021-797-a",
+      "id": "data:hr-2021-797-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Overtredelsesgebyr og EMK — krav om uaktsomhet",
-      "reference": "HR-2021-797-A",
+      "short_title": "HR-2021-797-A",
+      "summary": "Objektivt ansvar for foretaksstraff/-gebyr er uforenlig med straffebegrepet i EMK. Plan- og bygningsloven § 32-8 femte ledd må innfortolkes krav om alminnelig uaktsomhet. Kommunene kan ikke lenger ilegge overtredelsesgebyr på rent objektivt grunnlag.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2021-797-a",
       "date": "2021-04-15",
-      "year": "2021",
+      "status": "gjeldende",
+      "text_snippet": "HR-2021-797-A — Overtredelsesgebyr og EMK — krav om uaktsomhet Domstol: Høyesterett | Dato: 2021-04-15 | Resultat: Domfellelse Referanse: HR-2021-797-Ahttps://lovdata.no/avgjorelse/hr-2021-797-a Berørte bestemmelser - pbl. § 32-8 Sammendrag ratio decidendi Objektivt ansvar for foretaksstraff/-gebyr er uforenlig med straffebegrepet i EMK. Plan- og bygningsloven § 32-8 femte ledd må innfortolkes krav om alminnelig uaktsomhet. Kommunene kan ikke lenger ilegge overtredelsesgebyr på rent objektivt grunnlag. Temaer - Ulovlighetsoppfølging",
+      "court": "Høyesterett",
+      "reference": "HR-2021-797-A",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Objektivt ansvar for foretaksstraff/-gebyr er uforenlig med straffebegrepet i EMK. Plan- og bygningsloven § 32-8 femte ledd må innfortolkes krav om alminnelig uaktsomhet. Kommunene kan ikke lenger ilegge overtredelsesgebyr på rent objektivt grunnlag.",
-      "themes": [
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2021-953-a",
+      "id": "data:hr-2021-953-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Mortensrud-saken — grenser for rekkefølgekrav",
-      "reference": "HR-2021-953-A",
+      "short_title": "HR-2021-953-A",
+      "summary": "Rekkefølgetiltak må dekke reelle behov som utløses eller forsterkes av utbyggingen. Påvirkningen må være konkret, reell og signifikant. Adgangen til rekkefølgebestemmelser ses i sammenheng med reglene om utbyggingsavtaler i kapittel 17.\n",
       "source": "https://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/mai-2021/hr-2021-953-a.pdf",
       "date": "2021-05-04",
-      "year": "2021",
+      "status": "gjeldende",
+      "text_snippet": "HR-2021-953-A — Mortensrud-saken — grenser for rekkefølgekrav Domstol: Høyesterett | Dato: 2021-05-04 | Resultat: Opphevet dissens Referanse: HR-2021-953-Ahttps://www.domstol.no/globalassets/upload/hret/avgjorelser/2021/mai-2021/hr-2021-953-a.pdf Berørte bestemmelser - pbl. § 12-7 Sammendrag ratio decidendi Rekkefølgetiltak må dekke reelle behov som utløses eller forsterkes av utbyggingen. Påvirkningen må være konkret, reell og signifikant. Adgangen til rekkefølgebestemmelser ses i sammenheng med reglene om utbyggingsavtaler i kapittel 17. Temaer - Rekkefølgekrav - Plankrav",
+      "court": "Høyesterett",
+      "reference": "HR-2021-953-A",
       "result": "opphevet",
-      "dissent": true,
-      "ratio": "Rekkefølgetiltak må dekke reelle behov som utløses eller forsterkes av utbyggingen. Påvirkningen må være konkret, reell og signifikant. Adgangen til rekkefølgebestemmelser ses i sammenheng med reglene om utbyggingsavtaler i kapittel 17.",
-      "themes": [
-        "rekkefolgekrav",
-        "plankrav"
-      ]
+      "dissent": true
     },
     {
-      "id": "dom:hr-2022-234-a",
+      "id": "data:hr-2022-234-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Vei i LNF — ulovlighetsoppfølging og forholdet til landbrukslovgivning",
-      "reference": "HR-2022-234-A",
+      "short_title": "HR-2022-234-A",
+      "summary": "Unntak fra søknadsplikt etter pbl § 20-6 / SAK10 § 4-3 for landbruksvei gjelder kun dersom tillatelse er gitt etter landbrukslovgivningen. Det er ikke tilstrekkelig at tiltaket er regulert i annen lovgivning. Forholdsmessighetskrav ved ulovlighetsoppfølging understreket.\n",
       "source": "https://www.domstol.no/no/hoyesterett/avgjorelser/2022/hoyesterett---sivil/hr-2022-234-a/",
       "date": "2022-01-27",
-      "year": "2022",
+      "status": "gjeldende",
+      "text_snippet": "HR-2022-234-A — Vei i LNF — ulovlighetsoppfølging og forholdet til landbrukslovgivning Domstol: Høyesterett | Dato: 2022-01-27 | Resultat: Stadfestet Referanse: HR-2022-234-Ahttps://www.domstol.no/no/hoyesterett/avgjorelser/2022/hoyesterett---sivil/hr-2022-234-a/ Berørte bestemmelser - pbl. § 20-6 - pbl. § 32-3 Sammendrag ratio decidendi Unntak fra søknadsplikt etter pbl § 20-6 / SAK10 § 4-3 for landbruksvei gjelder kun dersom tillatelse er gitt etter landbrukslovgivningen. Det er ikke tilstrekkelig at tiltaket er regulert i annen lovgivning. Forholdsmessighetskrav ved ulovlighetsoppfølging understreket. Temaer - Ulovlighetsoppfølging - Søknadsplikt",
+      "court": "Høyesterett",
+      "reference": "HR-2022-234-A",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Unntak fra søknadsplikt etter pbl § 20-6 / SAK10 § 4-3 for landbruksvei gjelder kun dersom tillatelse er gitt etter landbrukslovgivningen. Det er ikke tilstrekkelig at tiltaket er regulert i annen lovgivning. Forholdsmessighetskrav ved ulovlighetsoppfølging understreket.",
-      "themes": [
-        "ulovlighetsoppfoelging",
-        "soknadsplikt"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2024-2211-a",
+      "id": "data:hr-2024-2211-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bryggesaken — ulovlighetsoppfølging av brygge i strandsonen",
-      "reference": "HR-2024-2211-A",
+      "short_title": "HR-2024-2211-A",
+      "summary": "Bygningsloven av 1965 § 84 ga ikke meldeplikt for en enkel trekonstruksjon (brygge på 76 kvm) fundamentert på betongpåler. Legalitetsprinsippet i Grunnloven § 113 krever klar lovhjemmel for inngrep i borgernes rettsstilling. Rivningspålegget og tvangsmulkten var ugyldig.\n",
       "source": "https://www.domstol.no/no/hoyesterett/saksliste/henviste/24-084038SIV-HRET/",
       "date": "2024-12-06",
-      "year": "2024",
+      "status": "gjeldende",
+      "text_snippet": "HR-2024-2211-A — Bryggesaken — ulovlighetsoppfølging av brygge i strandsonen Domstol: Høyesterett | Dato: 2024-12-06 | Resultat: Opphevet Referanse: HR-2024-2211-Ahttps://www.domstol.no/no/hoyesterett/saksliste/henviste/24-084038SIV-HRET/ Berørte bestemmelser - pbl. § 1-8 - pbl. § 32-3 Sammendrag ratio decidendi Bygningsloven av 1965 § 84 ga ikke meldeplikt for en enkel trekonstruksjon brygge på 76 kvm fundamentert på betongpåler. Legalitetsprinsippet i Grunnloven § 113 krever klar lovhjemmel for inngrep i borgernes rettsstilling. Rivningspålegget og tvangsmulkten var ugyldig. Temaer - Strandsone - Ulovlighetsoppfølging",
+      "court": "Høyesterett",
+      "reference": "HR-2024-2211-A",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Bygningsloven av 1965 § 84 ga ikke meldeplikt for en enkel trekonstruksjon (brygge på 76 kvm) fundamentert på betongpåler. Legalitetsprinsippet i Grunnloven § 113 krever klar lovhjemmel for inngrep i borgernes rettsstilling. Rivningspålegget og tvangsmulkten var ugyldig.",
-      "themes": [
-        "strandsone",
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2024-2308-a",
+      "id": "data:hr-2024-2308-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Skårersletta — refusjon for infrastruktur",
-      "reference": "HR-2024-2308-A",
+      "short_title": "HR-2024-2308-A",
+      "summary": "Kostnader til infrastruktur låses i det første refusjonsvedtaket etter kapittel 18 og kan ikke økes ved nytt vedtak etter opphevelse. Sikrer forutsigbarhet for grunneiere. Bare feilene som begrunnet opphevelsen kan korrigeres.\n",
       "source": "https://va-jus.no/wp-content/uploads/2024/12/HR-2024-2308-a.pdf",
       "date": "2024-12-16",
-      "year": "2024",
+      "status": "gjeldende",
+      "text_snippet": "HR-2024-2308-A — Skårersletta — refusjon for infrastruktur Domstol: Høyesterett | Dato: 2024-12-16 | Resultat: Stadfestet Referanse: HR-2024-2308-Ahttps://va-jus.no/wp-content/uploads/2024/12/HR-2024-2308-a.pdf Berørte bestemmelser - pbl. § 18-6 - pbl. § 18-7 - pbl. § 18-8 Sammendrag ratio decidendi Kostnader til infrastruktur låses i det første refusjonsvedtaket etter kapittel 18 og kan ikke økes ved nytt vedtak etter opphevelse. Sikrer forutsigbarhet for grunneiere. Bare feilene som begrunnet opphevelsen kan korrigeres. Temaer - Infrastruktur og tilknytning",
+      "court": "Høyesterett",
+      "reference": "HR-2024-2308-A",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Kostnader til infrastruktur låses i det første refusjonsvedtaket etter kapittel 18 og kan ikke økes ved nytt vedtak etter opphevelse. Sikrer forutsigbarhet for grunneiere. Bare feilene som begrunnet opphevelsen kan korrigeres.",
-      "themes": [
-        "infrastruktur-tilknytning"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:hr-2025-1840-a",
+      "id": "data:hr-2025-1840-a",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Sande-saken — bortfall av byggetillatelse ved svak fremdrift",
-      "reference": "HR-2025-1840-A",
+      "short_title": "HR-2025-1840-A",
+      "summary": "Plan- og bygningsloven krever ikke at byggetiltaket gjennomføres «innen rimelig tid». Bortfall etter § 21-9 vurderes ut fra sammenhengende toårsperioder — ikke kumulering av perioder med stillstand. Arbeidet som utføres må gi et reelt bidrag til fremdrift, men terskelen er lav. Dissens 3-2. Oppfordring til lovgiver om å revidere bestemmelsen.\n",
       "source": "https://www.domstol.no/no/hoyesterett/avgjorelser/avgjorelser-2025/hoyesterett---sivil/HR-2025-1840-A/",
       "date": "2025-09-23",
-      "year": "2025",
+      "status": "gjeldende",
+      "text_snippet": "HR-2025-1840-A — Sande-saken — bortfall av byggetillatelse ved svak fremdrift Domstol: Høyesterett | Dato: 2025-09-23 | Resultat: Stadfestet dissens Referanse: HR-2025-1840-Ahttps://www.domstol.no/no/hoyesterett/avgjorelser/avgjorelser-2025/hoyesterett---sivil/HR-2025-1840-A/ Berørte bestemmelser - pbl. § 21-9 Sammendrag ratio decidendi Plan- og bygningsloven krever ikke at byggetiltaket gjennomføres «innen rimelig tid». Bortfall etter § 21-9 vurderes ut fra sammenhengende toårsperioder — ikke kumulering av perioder med stillstand. Arbeidet som utføres må gi et reelt bidrag til fremdrift, men terskelen er lav. Dissens 3-2. Oppfordring til lovgiver om å revidere bestemmelsen. Temaer - Bortfall av tillatelse",
+      "court": "Høyesterett",
+      "reference": "HR-2025-1840-A",
       "result": "stadfestet",
-      "dissent": true,
-      "ratio": "Plan- og bygningsloven krever ikke at byggetiltaket gjennomføres «innen rimelig tid». Bortfall etter § 21-9 vurderes ut fra sammenhengende toårsperioder — ikke kumulering av perioder med stillstand. Arbeidet som utføres må gi et reelt bidrag til fremdrift, men terskelen er lav. Dissens 3-2. Oppfordring til lovgiver om å revidere bestemmelsen.",
-      "themes": [
-        "bortfall-av-tillatelse"
-      ]
+      "dissent": true
     },
     {
-      "id": "dom:la-2019-8060",
+      "id": "data:la-2019-8060",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Sjøbod i strandsone — presedenseffekt",
-      "reference": "LA-2019-8060",
+      "short_title": "LA-2019-8060",
+      "summary": "Presedenseffekten ved dispensasjon i strandsonen er «høyst reell» i pressområder definert i de statlige planretningslinjene. Innvilgelse kan skape forventninger hos andre grunneiere.\n",
       "source": "https://lovdata.no/avgjorelse/la-2019-8060",
       "date": "2019",
-      "year": "2019",
+      "status": "gjeldende",
+      "text_snippet": "LA-2019-8060 — Sjøbod i strandsone — presedenseffekt Domstol: Lagmannsrett | Dato: 2019 | Resultat: Opphevet Referanse: LA-2019-8060https://lovdata.no/avgjorelse/la-2019-8060 Berørte bestemmelser - pbl. § 19-2 - pbl. § 1-8 Sammendrag ratio decidendi Presedenseffekten ved dispensasjon i strandsonen er «høyst reell» i pressområder definert i de statlige planretningslinjene. Innvilgelse kan skape forventninger hos andre grunneiere. Temaer - Dispensasjon - Strandsone",
+      "court": "Lagmannsrett",
+      "reference": "LA-2019-8060",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Presedenseffekten ved dispensasjon i strandsonen er «høyst reell» i pressområder definert i de statlige planretningslinjene. Innvilgelse kan skape forventninger hos andre grunneiere.",
-      "themes": [
-        "dispensasjon",
-        "strandsone"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:la-2022-95573",
+      "id": "data:la-2022-95573",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Etterhåndsgodkjennelse i strandsone — allerede utført tiltak",
-      "reference": "LA-2022-95573",
+      "short_title": "LA-2022-95573",
+      "summary": "Etterhåndsgodkjennelse skal i utgangspunktet behandles som om tiltaket ennå ikke er gjennomført. Miljø- og ressursbesparelse ved å ikke rette ulovlig tiltak er ikke relevante momenter av vekt i interesseavveiningen.\n",
       "source": "https://lovdata.no/avgjorelse/la-2022-95573",
       "date": "2023-01-30",
-      "year": "2023",
+      "status": "gjeldende",
+      "text_snippet": "LA-2022-95573 — Etterhåndsgodkjennelse i strandsone — allerede utført tiltak Domstol: Lagmannsrett | Dato: 2023-01-30 | Resultat: Stadfestet Referanse: LA-2022-95573https://lovdata.no/avgjorelse/la-2022-95573 Berørte bestemmelser - pbl. § 19-2 - pbl. § 1-8 Sammendrag ratio decidendi Etterhåndsgodkjennelse skal i utgangspunktet behandles som om tiltaket ennå ikke er gjennomført. Miljø- og ressursbesparelse ved å ikke rette ulovlig tiltak er ikke relevante momenter av vekt i interesseavveiningen. Temaer - Dispensasjon - Strandsone",
+      "court": "Lagmannsrett",
+      "reference": "LA-2022-95573",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Etterhåndsgodkjennelse skal i utgangspunktet behandles som om tiltaket ennå ikke er gjennomført. Miljø- og ressursbesparelse ved å ikke rette ulovlig tiltak er ikke relevante momenter av vekt i interesseavveiningen.",
-      "themes": [
-        "dispensasjon",
-        "strandsone"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2004-11610",
+      "id": "data:lb-2004-11610",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Avstandskrav — begrenset domstolsprøving av fritt skjønn",
-      "reference": "LB-2004-11610",
+      "short_title": "LB-2004-11610",
+      "summary": "Kommunens skjønn ved plassering nærmere nabogrense er fritt forvaltningsskjønn som i begrenset grad kan overprøves ved klage og søksmål.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2004-11610",
       "date": "2004",
-      "year": "2004",
+      "status": "gjeldende",
+      "text_snippet": "LB-2004-11610 — Avstandskrav — begrenset domstolsprøving av fritt skjønn Domstol: Lagmannsrett | Dato: 2004 | Resultat: Stadfestet Referanse: LB-2004-11610https://lovdata.no/avgjorelse/lb-2004-11610 Berørte bestemmelser - pbl. § 29-4 Sammendrag ratio decidendi Kommunens skjønn ved plassering nærmere nabogrense er fritt forvaltningsskjønn som i begrenset grad kan overprøves ved klage og søksmål. Temaer - Avstandskrav",
+      "court": "Lagmannsrett",
+      "reference": "LB-2004-11610",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Kommunens skjønn ved plassering nærmere nabogrense er fritt forvaltningsskjønn som i begrenset grad kan overprøves ved klage og søksmål.",
-      "themes": [
-        "avstand-hovedregel"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2009-6346",
+      "id": "data:lb-2009-6346",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Erstatning for manglende kontroll ved brukstillatelse",
-      "reference": "LB-2009-6346",
+      "short_title": "LB-2009-6346",
+      "summary": "Oslo kommune erstatningsansvarlig for kostnader sameiere ble påført som følge av at kommunen hadde gitt brukstillatelse uten noen kontroll i form av besiktigelse.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2009-6346",
       "date": "2009",
-      "year": "2009",
+      "status": "gjeldende",
+      "text_snippet": "LB-2009-6346 — Erstatning for manglende kontroll ved brukstillatelse Domstol: Lagmannsrett | Dato: 2009 | Resultat: Domfellelse Referanse: LB-2009-6346https://lovdata.no/avgjorelse/lb-2009-6346 Berørte bestemmelser - pbl. § 32-1 Sammendrag ratio decidendi Oslo kommune erstatningsansvarlig for kostnader sameiere ble påført som følge av at kommunen hadde gitt brukstillatelse uten noen kontroll i form av besiktigelse. Temaer - Ulovlighetsoppfølging - Tilsyn",
+      "court": "Lagmannsrett",
+      "reference": "LB-2009-6346",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Oslo kommune erstatningsansvarlig for kostnader sameiere ble påført som følge av at kommunen hadde gitt brukstillatelse uten noen kontroll i form av besiktigelse.",
-      "themes": [
-        "ulovlighetsoppfoelging",
-        "tilsyn"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2010-40764",
+      "id": "data:lb-2010-40764",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Bortfall — betydning av manglende underretning",
-      "reference": "LB-2010-40764",
+      "short_title": "LB-2010-40764",
+      "summary": "Manglende underretning etter forvaltningsloven § 27 kan ha betydning for vurderingen av om en byggetillatelse er bortfalt.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2010-40764",
       "date": "2010",
-      "year": "2010",
+      "status": "gjeldende",
+      "text_snippet": "LB-2010-40764 — Bortfall — betydning av manglende underretning Domstol: Lagmannsrett | Dato: 2010 | Resultat: Stadfestet Referanse: LB-2010-40764https://lovdata.no/avgjorelse/lb-2010-40764 Berørte bestemmelser - pbl. § 21-9 Sammendrag ratio decidendi Manglende underretning etter forvaltningsloven § 27 kan ha betydning for vurderingen av om en byggetillatelse er bortfalt. Temaer - Bortfall av tillatelse - Saksbehandling",
+      "court": "Lagmannsrett",
+      "reference": "LB-2010-40764",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Manglende underretning etter forvaltningsloven § 27 kan ha betydning for vurderingen av om en byggetillatelse er bortfalt.",
-      "themes": [
-        "bortfall-av-tillatelse",
-        "saksbehandling"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2016-76112",
+      "id": "data:lb-2016-76112",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Overtredelsesgebyr opphevet — manglende uaktsomhet",
-      "reference": "LB-2016-76112",
+      "short_title": "LB-2016-76112",
+      "summary": "Overtredelsesgebyr gitt til grunneier opphevet fordi kravet til uaktsomhet ikke var oppfylt.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2016-76112",
       "date": "2016",
-      "year": "2016",
+      "status": "gjeldende",
+      "text_snippet": "LB-2016-76112 — Overtredelsesgebyr opphevet — manglende uaktsomhet Domstol: Lagmannsrett | Dato: 2016 | Resultat: Opphevet Referanse: LB-2016-76112https://lovdata.no/avgjorelse/lb-2016-76112 Berørte bestemmelser - pbl. § 32-8 Sammendrag ratio decidendi Overtredelsesgebyr gitt til grunneier opphevet fordi kravet til uaktsomhet ikke var oppfylt. Temaer - Ulovlighetsoppfølging",
+      "court": "Lagmannsrett",
+      "reference": "LB-2016-76112",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Overtredelsesgebyr gitt til grunneier opphevet fordi kravet til uaktsomhet ikke var oppfylt.",
-      "themes": [
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2019-183702",
+      "id": "data:lb-2019-183702",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Presedens som relevant ulempe ved dispensasjon",
-      "reference": "LB-2019-183702",
+      "short_title": "LB-2019-183702",
+      "summary": "Eventuell «presedens for senere saker» er en relevant ulempe å ta i betraktning ved interesseavveiningen etter § 19-2 andre ledd andre punktum.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2019-183702",
       "date": "2019",
-      "year": "2019",
+      "status": "gjeldende",
+      "text_snippet": "LB-2019-183702 — Presedens som relevant ulempe ved dispensasjon Domstol: Lagmannsrett | Dato: 2019 | Resultat: Stadfestet Referanse: LB-2019-183702https://lovdata.no/avgjorelse/lb-2019-183702 Berørte bestemmelser - pbl. § 19-2 Sammendrag ratio decidendi Eventuell «presedens for senere saker» er en relevant ulempe å ta i betraktning ved interesseavveiningen etter § 19-2 andre ledd andre punktum. Temaer - Dispensasjon",
+      "court": "Lagmannsrett",
+      "reference": "LB-2019-183702",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Eventuell «presedens for senere saker» er en relevant ulempe å ta i betraktning ved interesseavveiningen etter § 19-2 andre ledd andre punktum.",
-      "themes": [
-        "dispensasjon"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2020-19894",
+      "id": "data:lb-2020-19894",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Drammensveien 41 — hovedombygging vs. rehabilitering",
-      "reference": "LB-2020-19894",
+      "short_title": "LB-2020-19894",
+      "summary": "Vurderingen av om tiltak på eksisterende bygg er hovedombygging er rettsanvendelsesskjønn som domstolene kan prøve fullt ut. Relevanskravet innebærer at det må være sammenheng mellom tiltaket og kravet — det er ikke et vilkår at det er gjort fysisk inngrep i elementet kravet gjelder.\n",
       "source": "https://lovdata.no/dokument/LBSIV/avgjorelse/lb-2020-19894",
       "date": "2020",
-      "year": "2020",
+      "status": "gjeldende",
+      "text_snippet": "LB-2020-19894 — Drammensveien 41 — hovedombygging vs. rehabilitering Domstol: Lagmannsrett | Dato: 2020 | Resultat: Stadfestet Referanse: LB-2020-19894https://lovdata.no/dokument/LBSIV/avgjorelse/lb-2020-19894 Berørte bestemmelser - pbl. § 31-2 - pbl. § 20-1 Sammendrag ratio decidendi Vurderingen av om tiltak på eksisterende bygg er hovedombygging er rettsanvendelsesskjønn som domstolene kan prøve fullt ut. Relevanskravet innebærer at det må være sammenheng mellom tiltaket og kravet — det er ikke et vilkår at det er gjort fysisk inngrep i elementet kravet gjelder. Temaer - Eksisterende byggverk - Bruksendring",
+      "court": "Lagmannsrett",
+      "reference": "LB-2020-19894",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Vurderingen av om tiltak på eksisterende bygg er hovedombygging er rettsanvendelsesskjønn som domstolene kan prøve fullt ut. Relevanskravet innebærer at det må være sammenheng mellom tiltaket og kravet — det er ikke et vilkår at det er gjort fysisk inngrep i elementet kravet gjelder.",
-      "themes": [
-        "eksisterende-byggverk",
-        "bruksendring"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2022-20040",
+      "id": "data:lb-2022-20040",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Overtredelse av mindre betydning",
-      "reference": "LB-2022-20040",
+      "short_title": "LB-2022-20040",
+      "summary": "Referert av departementet for vurderingen av hva som er en «overtredelse av mindre betydning» etter § 32-1 andre ledd.\n",
       "source": "https://lovdata.no/avgjorelse/lb-2022-20040",
       "date": "2022",
-      "year": "2022",
+      "status": "gjeldende",
+      "text_snippet": "LB-2022-20040 — Overtredelse av mindre betydning Domstol: Lagmannsrett | Dato: 2022 | Resultat: Stadfestet Referanse: LB-2022-20040https://lovdata.no/avgjorelse/lb-2022-20040 Berørte bestemmelser - pbl. § 32-1 Sammendrag ratio decidendi Referert av departementet for vurderingen av hva som er en «overtredelse av mindre betydning» etter § 32-1 andre ledd. Temaer - Ulovlighetsoppfølging",
+      "court": "Lagmannsrett",
+      "reference": "LB-2022-20040",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Referert av departementet for vurderingen av hva som er en «overtredelse av mindre betydning» etter § 32-1 andre ledd.",
-      "themes": [
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lb-2024-8424",
+      "id": "data:lb-2024-8424",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Brygge i Bærum — dispensasjon i nedbygget strandsone",
-      "reference": "LB-2024-8424",
+      "short_title": "LB-2024-8424",
+      "summary": "I allerede sterkt nedbyggede og privatiserte strandsonområder kan vilkårene for dispensasjon lettere oppfylles. Statsforvalterens avslag bygget på uriktig rettsanvendelse. Kontroversielt — kritisert for å tilsynelatende senke terskelen i strid med forarbeidene.\n",
       "source": "https://www.holthogwinge.no/blog/ny-lagmannsrettsavgjorelse-om-dispensasjon-i-strandsonen",
       "date": "2025-05-09",
-      "year": "2025",
+      "status": "gjeldende",
+      "text_snippet": "LB-2024-8424 — Brygge i Bærum — dispensasjon i nedbygget strandsone Domstol: Lagmannsrett | Dato: 2025-05-09 | Resultat: Opphevet dissens Referanse: LB-2024-8424https://www.holthogwinge.no/blog/ny-lagmannsrettsavgjorelse-om-dispensasjon-i-strandsonen Berørte bestemmelser - pbl. § 19-2 - pbl. § 1-8 Sammendrag ratio decidendi I allerede sterkt nedbyggede og privatiserte strandsonområder kan vilkårene for dispensasjon lettere oppfylles. Statsforvalterens avslag bygget på uriktig rettsanvendelse. Kontroversielt — kritisert for å tilsynelatende senke terskelen i strid med forarbeidene. Temaer - Dispensasjon - Strandsone",
+      "court": "Lagmannsrett",
+      "reference": "LB-2024-8424",
       "result": "opphevet",
-      "dissent": true,
-      "ratio": "I allerede sterkt nedbyggede og privatiserte strandsonområder kan vilkårene for dispensasjon lettere oppfylles. Statsforvalterens avslag bygget på uriktig rettsanvendelse. Kontroversielt — kritisert for å tilsynelatende senke terskelen i strid med forarbeidene.",
-      "themes": [
-        "dispensasjon",
-        "strandsone"
-      ]
+      "dissent": true
     },
     {
-      "id": "dom:le-2010-201599",
+      "id": "data:le-2010-201599",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Avstandskrav nabogrense — fritt skjønn",
-      "reference": "LE-2010-201599",
+      "short_title": "LE-2010-201599",
+      "summary": "Bekrefter at kommunens avgjørelse om avstandskrav er fritt forvaltningsskjønn med begrenset overprøvingsmulighet.\n",
       "source": "https://lovdata.no/avgjorelse/le-2010-201599",
       "date": "2010",
-      "year": "2010",
+      "status": "gjeldende",
+      "text_snippet": "LE-2010-201599 — Avstandskrav nabogrense — fritt skjønn Domstol: Lagmannsrett | Dato: 2010 | Resultat: Stadfestet Referanse: LE-2010-201599https://lovdata.no/avgjorelse/le-2010-201599 Berørte bestemmelser - pbl. § 29-4 Sammendrag ratio decidendi Bekrefter at kommunens avgjørelse om avstandskrav er fritt forvaltningsskjønn med begrenset overprøvingsmulighet. Temaer - Avstandskrav",
+      "court": "Lagmannsrett",
+      "reference": "LE-2010-201599",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Bekrefter at kommunens avgjørelse om avstandskrav er fritt forvaltningsskjønn med begrenset overprøvingsmulighet.",
-      "themes": [
-        "avstand-hovedregel"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:le-2015-186577",
+      "id": "data:le-2015-186577",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Veranda på støttemur — nytt tiltak etter § 29-4",
-      "reference": "LE-2015-186577",
+      "short_title": "LE-2015-186577",
+      "summary": "Veranda etablert oppå godkjent støttemur er et nytt tiltak som krever selvstendig vurdering etter § 29-4 andre ledd, selv om verandaen ikke er nærmere naboeiendommen enn støttemuren.\n",
       "source": "https://lovdata.no/avgjorelse/le-2015-186577",
       "date": "2016-05-25",
-      "year": "2016",
+      "status": "gjeldende",
+      "text_snippet": "LE-2015-186577 — Veranda på støttemur — nytt tiltak etter § 29-4 Domstol: Lagmannsrett | Dato: 2016-05-25 | Resultat: Opphevet Referanse: LE-2015-186577https://lovdata.no/avgjorelse/le-2015-186577 Berørte bestemmelser - pbl. § 29-4 Sammendrag ratio decidendi Veranda etablert oppå godkjent støttemur er et nytt tiltak som krever selvstendig vurdering etter § 29-4 andre ledd, selv om verandaen ikke er nærmere naboeiendommen enn støttemuren. Temaer - Avstandskrav",
+      "court": "Lagmannsrett",
+      "reference": "LE-2015-186577",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Veranda etablert oppå godkjent støttemur er et nytt tiltak som krever selvstendig vurdering etter § 29-4 andre ledd, selv om verandaen ikke er nærmere naboeiendommen enn støttemuren.",
-      "themes": [
-        "avstand-hovedregel"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lf-2012-071027",
+      "id": "data:lf-2012-071027",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Plassering av byggverk — fritt skjønn etter § 29-4",
-      "reference": "LF-2012-071027",
+      "short_title": "LF-2012-071027",
+      "summary": "Kommunens avgjørelse om plassering nærmere nabogrense enn hovedregelen er fritt forvaltningsskjønn. Domstolene kan kun prøve etter myndighetsmisbrukslæren. Avveining mellom hensyn til nabo og tiltakshaver.\n",
       "source": "https://lovdata.no/avgjorelse/lf-2012-71027",
       "date": "2012",
-      "year": "2012",
+      "status": "gjeldende",
+      "text_snippet": "LF-2012-071027 — Plassering av byggverk — fritt skjønn etter § 29-4 Domstol: Lagmannsrett | Dato: 2012 | Resultat: Stadfestet Referanse: LF-2012-071027https://lovdata.no/avgjorelse/lf-2012-71027 Berørte bestemmelser - pbl. § 29-4 Sammendrag ratio decidendi Kommunens avgjørelse om plassering nærmere nabogrense enn hovedregelen er fritt forvaltningsskjønn. Domstolene kan kun prøve etter myndighetsmisbrukslæren. Avveining mellom hensyn til nabo og tiltakshaver. Temaer - Avstandskrav",
+      "court": "Lagmannsrett",
+      "reference": "LF-2012-071027",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Kommunens avgjørelse om plassering nærmere nabogrense enn hovedregelen er fritt forvaltningsskjønn. Domstolene kan kun prøve etter myndighetsmisbrukslæren. Avveining mellom hensyn til nabo og tiltakshaver.",
-      "themes": [
-        "avstand-hovedregel"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lf-2024-88140",
+      "id": "data:lf-2024-88140",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Ulovlig utleie — straff for bruksendring uten søknad",
-      "reference": "LF-2024-88140",
+      "short_title": "LF-2024-88140",
+      "summary": "Bot kr 35 000 for ulovlig utleie av lokaler til boligformål over 5 år uten bruksendringstillatelse. Lagmannsretten fastsetter vurderings- momenter for straff etter plan- og bygningsloven.\n",
       "source": "https://lovdata.no/avgjorelse/lf-2024-88140",
       "date": "2024",
-      "year": "2024",
+      "status": "gjeldende",
+      "text_snippet": "LF-2024-88140 — Ulovlig utleie — straff for bruksendring uten søknad Domstol: Lagmannsrett | Dato: 2024 | Resultat: Domfellelse Referanse: LF-2024-88140https://lovdata.no/avgjorelse/lf-2024-88140 Berørte bestemmelser - pbl. § 20-1 - pbl. § 32-9 Sammendrag ratio decidendi Bot kr 35 000 for ulovlig utleie av lokaler til boligformål over 5 år uten bruksendringstillatelse. Lagmannsretten fastsetter vurderings- momenter for straff etter plan- og bygningsloven. Temaer - Bruksendring - Ulovlighetsoppfølging",
+      "court": "Lagmannsrett",
+      "reference": "LF-2024-88140",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Bot kr 35 000 for ulovlig utleie av lokaler til boligformål over 5 år uten bruksendringstillatelse. Lagmannsretten fastsetter vurderings- momenter for straff etter plan- og bygningsloven.",
-      "themes": [
-        "bruksendring",
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lg-2020-29681",
+      "id": "data:lg-2020-29681",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Bortfall — suspensjon av frist ved forhold utenfor kontroll",
-      "reference": "LG-2020-29681",
+      "short_title": "LG-2020-29681",
+      "summary": "Forhold utenfor tiltakshavers kontroll kan føre til at en rammetillatelse vurderes som avbrutt (suspendert), selv om det ikke er satt i gang fysiske arbeider innen fristen.\n",
       "source": "https://lovdata.no/avgjorelse/lg-2020-29681",
       "date": "2020",
-      "year": "2020",
+      "status": "gjeldende",
+      "text_snippet": "LG-2020-29681 — Bortfall — suspensjon av frist ved forhold utenfor kontroll Domstol: Lagmannsrett | Dato: 2020 | Resultat: Stadfestet Referanse: LG-2020-29681https://lovdata.no/avgjorelse/lg-2020-29681 Berørte bestemmelser - pbl. § 21-9 Sammendrag ratio decidendi Forhold utenfor tiltakshavers kontroll kan føre til at en rammetillatelse vurderes som avbrutt suspendert, selv om det ikke er satt i gang fysiske arbeider innen fristen. Temaer - Bortfall av tillatelse",
+      "court": "Lagmannsrett",
+      "reference": "LG-2020-29681",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Forhold utenfor tiltakshavers kontroll kan føre til at en rammetillatelse vurderes som avbrutt (suspendert), selv om det ikke er satt i gang fysiske arbeider innen fristen.",
-      "themes": [
-        "bortfall-av-tillatelse"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:lg-2023-37886",
+      "id": "data:lg-2023-37886",
       "type": "court_ruling",
-      "court": "Lagmannsrett",
-      "law_source": "lg",
       "label": "Parkering 'bestemt i plan' — avstandskrav i nabogrense",
-      "reference": "LG-2023-37886",
+      "short_title": "LG-2023-37886",
+      "summary": "Inntegning av parkeringsplass i nabogrensen i reguleringsplankartet er tilstrekkelig til at tiltaket er «bestemt i plan» etter § 29-4, selv om inntegningen er i strid med juridisk linje for byggegrense.\n",
       "source": "https://lovdata.no/avgjorelse/lg-2023-37886",
       "date": "2023",
-      "year": "2023",
+      "status": "gjeldende",
+      "text_snippet": "LG-2023-37886 — Parkering 'bestemt i plan' — avstandskrav i nabogrense Domstol: Lagmannsrett | Dato: 2023 | Resultat: Stadfestet Referanse: LG-2023-37886https://lovdata.no/avgjorelse/lg-2023-37886 Berørte bestemmelser - pbl. § 29-4 Sammendrag ratio decidendi Inntegning av parkeringsplass i nabogrensen i reguleringsplankartet er tilstrekkelig til at tiltaket er «bestemt i plan» etter § 29-4, selv om inntegningen er i strid med juridisk linje for byggegrense. Temaer - Avstandskrav",
+      "court": "Lagmannsrett",
+      "reference": "LG-2023-37886",
       "result": "stadfestet",
-      "dissent": false,
-      "ratio": "Inntegning av parkeringsplass i nabogrensen i reguleringsplankartet er tilstrekkelig til at tiltaket er «bestemt i plan» etter § 29-4, selv om inntegningen er i strid med juridisk linje for byggegrense.",
-      "themes": [
-        "avstand-hovedregel"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-1983-1067",
+      "id": "data:rt-1983-1067",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bruksendring — definisjon og grenser",
-      "reference": "Rt-1983-1067",
+      "short_title": "Rt-1983-1067",
+      "summary": "Det skal ikke trekkes vide grenser for adgangen til uten tillatelse fra bygningsmyndighetene å foreta bruksendringer. Avgjørende er om det foretas en forandring av virksomhetens karakter som er av betydning ut fra de formål bygningsloven skal tjene.\n",
       "source": "https://lovdata.no/avgjorelse/hr-1983-1067",
       "date": "1983-10-14",
-      "year": "1983",
+      "status": "gjeldende",
+      "text_snippet": "Rt-1983-1067 — Bruksendring — definisjon og grenser Domstol: Høyesterett | Dato: 1983-10-14 | Resultat: Domfellelse Referanse: Rt-1983-1067https://lovdata.no/avgjorelse/hr-1983-1067 Berørte bestemmelser - pbl. § 20-1 Sammendrag ratio decidendi Det skal ikke trekkes vide grenser for adgangen til uten tillatelse fra bygningsmyndighetene å foreta bruksendringer. Avgjørende er om det foretas en forandring av virksomhetens karakter som er av betydning ut fra de formål bygningsloven skal tjene. Temaer - Bruksendring - Søknadsplikt",
+      "court": "Høyesterett",
+      "reference": "Rt-1983-1067",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Det skal ikke trekkes vide grenser for adgangen til uten tillatelse fra bygningsmyndighetene å foreta bruksendringer. Avgjørende er om det foretas en forandring av virksomhetens karakter som er av betydning ut fra de formål bygningsloven skal tjene.",
-      "themes": [
-        "bruksendring",
-        "soknadsplikt"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-2002-209",
+      "id": "data:rt-2002-209",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Sæther-dommen — forholdsmessighet ved ulovlighetsoppfølging",
-      "reference": "Rt-2002-209",
+      "short_title": "Rt-2002-209",
+      "summary": "Sanksjoner ved ulovlighetsoppfølging er underlagt et forholdsmessighets- krav som er strengere enn den alminnelige myndighetsmisbrukslæren. Terskelen for hvor urimelige vedtak kan være er lavere ved ulovlighetsoppfølging enn på andre forvaltningsrettslige områder.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2002-209",
       "date": "2002-02-19",
-      "year": "2002",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2002-209 — Sæther-dommen — forholdsmessighet ved ulovlighetsoppfølging Domstol: Høyesterett | Dato: 2002-02-19 | Resultat: Opphevet Referanse: Rt-2002-209https://lovdata.no/avgjorelse/hr-2002-209 Berørte bestemmelser - pbl. § 32-3 - pbl. § 32-10 Sammendrag ratio decidendi Sanksjoner ved ulovlighetsoppfølging er underlagt et forholdsmessighets- krav som er strengere enn den alminnelige myndighetsmisbrukslæren. Terskelen for hvor urimelige vedtak kan være er lavere ved ulovlighetsoppfølging enn på andre forvaltningsrettslige områder. Temaer - Ulovlighetsoppfølging",
+      "court": "Høyesterett",
+      "reference": "Rt-2002-209",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Sanksjoner ved ulovlighetsoppfølging er underlagt et forholdsmessighets- krav som er strengere enn den alminnelige myndighetsmisbrukslæren. Terskelen for hvor urimelige vedtak kan være er lavere ved ulovlighetsoppfølging enn på andre forvaltningsrettslige områder.",
-      "themes": [
-        "ulovlighetsoppfoelging"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-2007-257",
+      "id": "data:rt-2007-257",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Trallfa-dommen — dispensasjon fra LNF",
-      "reference": "Rt-2007-257",
+      "short_title": "Rt-2007-257",
+      "summary": "Dispensasjon beror på en avveining etter fritt skjønn. Glidende overgang mellom vurderingen av om «særlige grunner» foreligger og om dispensasjon bør gis. Dersom en overvekt av hensyn taler for dispensasjon, har bygningsmyndighetene plikt til å avgjøre saken i samsvar med avveiningen.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2007-316-a",
       "date": "2007-02-15",
-      "year": "2007",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2007-257 — Trallfa-dommen — dispensasjon fra LNF Domstol: Høyesterett | Dato: 2007-02-15 | Resultat: Opphevet Referanse: Rt-2007-257https://lovdata.no/avgjorelse/hr-2007-316-a Berørte bestemmelser - pbl. § 19-2 Sammendrag ratio decidendi Dispensasjon beror på en avveining etter fritt skjønn. Glidende overgang mellom vurderingen av om «særlige grunner» foreligger og om dispensasjon bør gis. Dersom en overvekt av hensyn taler for dispensasjon, har bygningsmyndighetene plikt til å avgjøre saken i samsvar med avveiningen. Temaer - Dispensasjon",
+      "court": "Høyesterett",
+      "reference": "Rt-2007-257",
       "result": "opphevet",
-      "dissent": false,
-      "ratio": "Dispensasjon beror på en avveining etter fritt skjønn. Glidende overgang mellom vurderingen av om «særlige grunner» foreligger og om dispensasjon bør gis. Dersom en overvekt av hensyn taler for dispensasjon, har bygningsmyndighetene plikt til å avgjøre saken i samsvar med avveiningen.",
-      "themes": [
-        "dispensasjon"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-2008-362",
+      "id": "data:rt-2008-362",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Naturbetong I — negativ servitutt vs. reguleringsplan",
-      "reference": "Rt-2008-362",
+      "short_title": "Rt-2008-362",
+      "summary": "Negativ servitutt om «villabebyggelse» bortfaller ikke automatisk når reguleringsplan åpner for annen bebyggelse. Ingen lovbestemmelse regulerer spørsmålet direkte. Dissens 3-2.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2008-362",
       "date": "2008-03-14",
-      "year": "2008",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2008-362 — Naturbetong I — negativ servitutt vs. reguleringsplan Domstol: Høyesterett | Dato: 2008-03-14 | Resultat: Stadfestet dissens Referanse: Rt-2008-362https://lovdata.no/avgjorelse/hr-2008-362 Berørte bestemmelser - pbl. § 12-4 Sammendrag ratio decidendi Negativ servitutt om «villabebyggelse» bortfaller ikke automatisk når reguleringsplan åpner for annen bebyggelse. Ingen lovbestemmelse regulerer spørsmålet direkte. Dissens 3-2. Temaer - Plankrav",
+      "court": "Høyesterett",
+      "reference": "Rt-2008-362",
       "result": "stadfestet",
-      "dissent": true,
-      "ratio": "Negativ servitutt om «villabebyggelse» bortfaller ikke automatisk når reguleringsplan åpner for annen bebyggelse. Ingen lovbestemmelse regulerer spørsmålet direkte. Dissens 3-2.",
-      "themes": [
-        "plankrav"
-      ]
+      "dissent": true
     },
     {
-      "id": "dom:rt-2010-291",
+      "id": "data:rt-2010-291",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Vangen Eiendom — bruksendring og søknadsplikt",
-      "reference": "Rt-2010-291",
+      "short_title": "Rt-2010-291",
+      "summary": "Terskelen for å kunne kreve søknad om bruksendring er svært lav. Det er tilstrekkelig at den nye bruken skaper behov for bygningsmyndighetene å vurdere forhold som plan- og bygningsloven skal ivareta.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2010-412-a",
       "date": "2010-03-05",
-      "year": "2010",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2010-291 — Vangen Eiendom — bruksendring og søknadsplikt Domstol: Høyesterett | Dato: 2010-03-05 | Resultat: Frifinnelse Referanse: Rt-2010-291https://lovdata.no/avgjorelse/hr-2010-412-a Berørte bestemmelser - pbl. § 20-1 Sammendrag ratio decidendi Terskelen for å kunne kreve søknad om bruksendring er svært lav. Det er tilstrekkelig at den nye bruken skaper behov for bygningsmyndighetene å vurdere forhold som plan- og bygningsloven skal ivareta. Temaer - Bruksendring - Søknadsplikt",
+      "court": "Høyesterett",
+      "reference": "Rt-2010-291",
       "result": "frifinnelse",
-      "dissent": false,
-      "ratio": "Terskelen for å kunne kreve søknad om bruksendring er svært lav. Det er tilstrekkelig at den nye bruken skaper behov for bygningsmyndighetene å vurdere forhold som plan- og bygningsloven skal ivareta.",
-      "themes": [
-        "bruksendring",
-        "soknadsplikt"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-2011-228",
+      "id": "data:rt-2011-228",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Naturbetong II — erstatning for brudd på servitutt",
-      "reference": "Rt-2011-228",
+      "short_title": "Rt-2011-228",
+      "summary": "Utbygger som brøt negativ servitutt ved å oppføre leilighetsbygg i strid med villaklausul måtte avgi del av fortjenesten som erstatning. Bygge- tillatelse fra kommunen fritar ikke for privatrettslig ansvar.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2011-228",
       "date": "2011-02-23",
-      "year": "2011",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2011-228 — Naturbetong II — erstatning for brudd på servitutt Domstol: Høyesterett | Dato: 2011-02-23 | Resultat: Domfellelse Referanse: Rt-2011-228https://lovdata.no/avgjorelse/hr-2011-228 Berørte bestemmelser - pbl. § 12-4 Sammendrag ratio decidendi Utbygger som brøt negativ servitutt ved å oppføre leilighetsbygg i strid med villaklausul måtte avgi del av fortjenesten som erstatning. Bygge- tillatelse fra kommunen fritar ikke for privatrettslig ansvar. Temaer - Plankrav",
+      "court": "Høyesterett",
+      "reference": "Rt-2011-228",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Utbygger som brøt negativ servitutt ved å oppføre leilighetsbygg i strid med villaklausul måtte avgi del av fortjenesten som erstatning. Bygge- tillatelse fra kommunen fritar ikke for privatrettslig ansvar.",
-      "themes": [
-        "plankrav"
-      ]
+      "dissent": false
     },
     {
-      "id": "dom:rt-2015-276",
+      "id": "data:rt-2015-276",
       "type": "court_ruling",
-      "court": "Høyesterett",
-      "law_source": "hr",
       "label": "Bori I — tredjepartsansvar for ansvarlige foretak",
-      "reference": "Rt-2015-276",
+      "short_title": "Rt-2015-276",
+      "summary": "Ansvarlig kontrollerende og utførende foretak kan bli erstatningsansvarlig overfor boligkjøpere etter alminnelige erstatningsregler for brudd på offentligrettslige plikter etter plan- og bygningsloven. Supplerer kontraktsrettslig ansvar.\n",
       "source": "https://lovdata.no/avgjorelse/hr-2015-537-a",
       "date": "2015-03-05",
-      "year": "2015",
+      "status": "gjeldende",
+      "text_snippet": "Rt-2015-276 — Bori I — tredjepartsansvar for ansvarlige foretak Domstol: Høyesterett | Dato: 2015-03-05 | Resultat: Domfellelse Referanse: Rt-2015-276https://lovdata.no/avgjorelse/hr-2015-537-a Berørte bestemmelser - pbl. § 23-1 Sammendrag ratio decidendi Ansvarlig kontrollerende og utførende foretak kan bli erstatningsansvarlig overfor boligkjøpere etter alminnelige erstatningsregler for brudd på offentligrettslige plikter etter plan- og bygningsloven. Supplerer kontraktsrettslig ansvar. Temaer - Ansvarsrett",
+      "court": "Høyesterett",
+      "reference": "Rt-2015-276",
       "result": "domfellelse",
-      "dissent": false,
-      "ratio": "Ansvarlig kontrollerende og utførende foretak kan bli erstatningsansvarlig overfor boligkjøpere etter alminnelige erstatningsregler for brudd på offentligrettslige plikter etter plan- og bygningsloven. Supplerer kontraktsrettslig ansvar.",
-      "themes": [
-        "ansvarsrett"
-      ]
+      "dissent": false
     },
     {
       "id": "dok:08_2303-11",
@@ -16556,7 +16469,7 @@
       "label": "pbl. § 18-7",
       "title": "Klage",
       "chapter": "kap:pbl-18",
-      "has_documents": true
+      "has_documents": false
     },
     {
       "id": "lov:pbl§18-8",
@@ -53030,29 +52943,51 @@
       ]
     },
     {
-      "id": "he:hr-2024-2211-a",
-      "document": "dom:hr-2024-2211-a",
+      "id": "he:data:hr-2010-412-a",
+      "document": "data:hr-2010-412-a",
       "sections": [
         {
-          "id": "lov:pbl§1-8",
-          "relation": "anvender"
-        },
-        {
-          "id": "lov:pbl§32-3",
+          "id": "lov:pbl§20-1",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:strandsone",
-        "tema:ulovlighetsoppfoelging"
+        "tema:saksbehandling",
+        "tema:bruksendring"
       ],
       "concepts": [
-        "begrep:tvangsmulkt"
+        "begrep:bruksendring"
       ]
     },
     {
-      "id": "he:hr-2020-1353-a",
-      "document": "dom:hr-2020-1353-a",
+      "id": "he:data:hr-2016-2229-a",
+      "document": "data:hr-2016-2229-a",
+      "sections": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:hr-2017-1834-a",
+      "document": "data:hr-2017-1834-a",
+      "sections": [
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
+      "concepts": [
+        "begrep:ansvarsrett",
+        "begrep:brannsikkerhet"
+      ]
+    },
+    {
+      "id": "he:data:hr-2020-1353-a",
+      "document": "data:hr-2020-1353-a",
       "sections": [
         {
           "id": "lov:pbl§1-8",
@@ -53073,91 +53008,97 @@
       ]
     },
     {
-      "id": "he:rt-2007-257",
-      "document": "dom:rt-2007-257",
+      "id": "he:data:hr-2020-312-a",
+      "document": "data:hr-2020-312-a",
       "sections": [
         {
-          "id": "lov:pbl§19-2",
+          "id": "lov:pbl§23-4",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:dispensasjon"
+        "tema:ansvarsrett"
       ],
       "concepts": [
-        "begrep:dispensasjon"
+        "begrep:ansvarsrett"
       ]
     },
     {
-      "id": "he:rt-2010-291",
-      "document": "dom:rt-2010-291",
+      "id": "he:data:hr-2021-2201-a",
+      "document": "data:hr-2021-2201-a",
       "sections": [
         {
-          "id": "lov:pbl§20-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:bruksendring",
-        "tema:soknadsplikt"
-      ],
-      "concepts": [
-        "begrep:bruksendring"
-      ]
-    },
-    {
-      "id": "he:rt-1983-1067",
-      "document": "dom:rt-1983-1067",
-      "sections": [
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:bruksendring",
-        "tema:soknadsplikt"
-      ],
-      "concepts": [
-        "begrep:bruksendring",
-        "begrep:tillatelse"
-      ]
-    },
-    {
-      "id": "he:hr-2025-1840-a",
-      "document": "dom:hr-2025-1840-a",
-      "sections": [
-        {
-          "id": "lov:pbl§21-9",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:bortfall-av-tillatelse"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:rt-2002-209",
-      "document": "dom:rt-2002-209",
-      "sections": [
-        {
-          "id": "lov:pbl§32-10",
+          "id": "lov:pbl§23-1",
           "relation": "anvender"
         },
         {
-          "id": "lov:pbl§32-3",
+          "id": "lov:pbl§23-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
+      "concepts": [
+        "begrep:ansvarsrett"
+      ]
+    },
+    {
+      "id": "he:data:hr-2021-2364-a",
+      "document": "data:hr-2021-2364-a",
+      "sections": [
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:rekkefolgekrav"
+      ],
+      "concepts": [
+        "begrep:rekkefolgekrav",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:hr-2021-797-a",
+      "document": "data:hr-2021-797-a",
+      "sections": [
+        {
+          "id": "lov:pbl§32-8",
           "relation": "anvender"
         }
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:gebyr",
+        "begrep:overtredelsesgebyr"
+      ]
     },
     {
-      "id": "he:hr-2022-234-a",
-      "document": "dom:hr-2022-234-a",
+      "id": "he:data:hr-2021-953-a",
+      "document": "data:hr-2021-953-a",
+      "sections": [
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:rekkefolgekrav",
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:plankrav",
+        "begrep:rekkefolgekrav",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:hr-2022-234-a",
+      "document": "data:hr-2022-234-a",
       "sections": [
         {
           "id": "lov:pbl§20-6",
@@ -53178,58 +53119,30 @@
       ]
     },
     {
-      "id": "he:hr-2021-797-a",
-      "document": "dom:hr-2021-797-a",
+      "id": "he:data:hr-2024-2211-a",
+      "document": "data:hr-2024-2211-a",
       "sections": [
         {
-          "id": "lov:pbl§32-8",
+          "id": "lov:pbl§1-8",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§32-3",
           "relation": "anvender"
         }
       ],
       "themes": [
+        "tema:strandsone",
         "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
-        "begrep:gebyr",
-        "begrep:overtredelsesgebyr"
+        "begrep:strandsone",
+        "begrep:tvangsmulkt"
       ]
     },
     {
-      "id": "he:hr-2021-953-a",
-      "document": "dom:hr-2021-953-a",
-      "sections": [
-        {
-          "id": "lov:pbl§12-7",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:rekkefolgekrav",
-        "tema:plankrav"
-      ],
-      "concepts": [
-        "begrep:utbyggingsavtale"
-      ]
-    },
-    {
-      "id": "he:hr-2021-2364-a",
-      "document": "dom:hr-2021-2364-a",
-      "sections": [
-        {
-          "id": "lov:pbl§17-3",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:rekkefolgekrav"
-      ],
-      "concepts": [
-        "begrep:utbyggingsavtale"
-      ]
-    },
-    {
-      "id": "he:hr-2024-2308-a",
-      "document": "dom:hr-2024-2308-a",
+      "id": "he:data:hr-2024-2308-a",
+      "document": "data:hr-2024-2308-a",
       "sections": [
         {
           "id": "lov:pbl§18-6",
@@ -53247,242 +53160,30 @@
       "themes": [
         "tema:infrastruktur-tilknytning"
       ],
-      "concepts": []
-    },
-    {
-      "id": "he:rt-2015-276",
-      "document": "dom:rt-2015-276",
-      "sections": [
-        {
-          "id": "lov:pbl§23-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:hr-2017-1834-a",
-      "document": "dom:hr-2017-1834-a",
-      "sections": [
-        {
-          "id": "lov:pbl§23-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:hr-2020-312-a",
-      "document": "dom:hr-2020-312-a",
-      "sections": [
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:hr-2021-2201-a",
-      "document": "dom:hr-2021-2201-a",
-      "sections": [
-        {
-          "id": "lov:pbl§23-1",
-          "relation": "anvender"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:hr-2010-412-a",
-      "document": "dom:hr-2010-412-a",
-      "sections": [
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:saksbehandling",
-        "tema:bruksendring"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:hr-2016-2229-a",
-      "document": "dom:hr-2016-2229-a",
-      "sections": [],
-      "themes": [
-        "tema:saksbehandling"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:rt-2008-362",
-      "document": "dom:rt-2008-362",
-      "sections": [
-        {
-          "id": "lov:pbl§12-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:plankrav"
-      ],
       "concepts": [
-        "begrep:reguleringsplan"
+        "begrep:refusjon"
       ]
     },
     {
-      "id": "he:rt-2011-228",
-      "document": "dom:rt-2011-228",
+      "id": "he:data:hr-2025-1840-a",
+      "document": "data:hr-2025-1840-a",
       "sections": [
         {
-          "id": "lov:pbl§12-4",
+          "id": "lov:pbl§21-9",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:plankrav"
+        "tema:bortfall-av-tillatelse"
       ],
       "concepts": [
+        "begrep:bortfall-tillatelse",
         "begrep:tillatelse"
       ]
     },
     {
-      "id": "he:lg-2023-37886",
-      "document": "dom:lg-2023-37886",
-      "sections": [
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:avstand-hovedregel"
-      ],
-      "concepts": [
-        "begrep:byggegrense",
-        "begrep:parkering"
-      ]
-    },
-    {
-      "id": "he:le-2015-186577",
-      "document": "dom:le-2015-186577",
-      "sections": [
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:avstand-hovedregel"
-      ],
-      "concepts": [
-        "begrep:stottemur"
-      ]
-    },
-    {
-      "id": "he:lf-2012-071027",
-      "document": "dom:lf-2012-071027",
-      "sections": [
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:avstand-hovedregel"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:lb-2004-11610",
-      "document": "dom:lb-2004-11610",
-      "sections": [
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:avstand-hovedregel"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:le-2010-201599",
-      "document": "dom:le-2010-201599",
-      "sections": [
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:avstand-hovedregel"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:lb-2024-8424",
-      "document": "dom:lb-2024-8424",
-      "sections": [
-        {
-          "id": "lov:pbl§1-8",
-          "relation": "anvender"
-        },
-        {
-          "id": "lov:pbl§19-2",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:dispensasjon",
-        "tema:strandsone"
-      ],
-      "concepts": [
-        "begrep:dispensasjon"
-      ]
-    },
-    {
-      "id": "he:la-2022-95573",
-      "document": "dom:la-2022-95573",
-      "sections": [
-        {
-          "id": "lov:pbl§1-8",
-          "relation": "anvender"
-        },
-        {
-          "id": "lov:pbl§19-2",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:dispensasjon",
-        "tema:strandsone"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:la-2019-8060",
-      "document": "dom:la-2019-8060",
+      "id": "he:data:la-2019-8060",
+      "document": "data:la-2019-8060",
       "sections": [
         {
           "id": "lov:pbl§1-8",
@@ -53503,22 +53204,44 @@
       ]
     },
     {
-      "id": "he:lb-2019-183702",
-      "document": "dom:lb-2019-183702",
+      "id": "he:data:la-2022-95573",
+      "document": "data:la-2022-95573",
       "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "anvender"
+        },
         {
           "id": "lov:pbl§19-2",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:dispensasjon"
+        "tema:dispensasjon",
+        "tema:strandsone"
+      ],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:strandsone"
+      ]
+    },
+    {
+      "id": "he:data:lb-2004-11610",
+      "document": "data:lb-2004-11610",
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:avstand-hovedregel"
       ],
       "concepts": []
     },
     {
-      "id": "he:lb-2022-20040",
-      "document": "dom:lb-2022-20040",
+      "id": "he:data:lb-2009-6346",
+      "document": "data:lb-2009-6346",
       "sections": [
         {
           "id": "lov:pbl§32-1",
@@ -53526,13 +53249,35 @@
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:tilsyn"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:tilsyn"
+      ]
     },
     {
-      "id": "he:lb-2016-76112",
-      "document": "dom:lb-2016-76112",
+      "id": "he:data:lb-2010-40764",
+      "document": "data:lb-2010-40764",
+      "sections": [
+        {
+          "id": "lov:pbl§21-9",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
+      "concepts": [
+        "begrep:bortfall-tillatelse",
+        "begrep:forvaltningsrett",
+        "begrep:tillatelse"
+      ]
+    },
+    {
+      "id": "he:data:lb-2016-76112",
+      "document": "data:lb-2016-76112",
       "sections": [
         {
           "id": "lov:pbl§32-8",
@@ -53547,42 +53292,24 @@
       ]
     },
     {
-      "id": "he:lf-2024-88140",
-      "document": "dom:lf-2024-88140",
+      "id": "he:data:lb-2019-183702",
+      "document": "data:lb-2019-183702",
       "sections": [
         {
-          "id": "lov:pbl§20-1",
-          "relation": "anvender"
-        },
-        {
-          "id": "lov:pbl§32-9",
+          "id": "lov:pbl§19-2",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:bruksendring",
-        "tema:ulovlighetsoppfoelging"
+        "tema:dispensasjon"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:dispensasjon"
+      ]
     },
     {
-      "id": "he:lb-2009-6346",
-      "document": "dom:lb-2009-6346",
-      "sections": [
-        {
-          "id": "lov:pbl§32-1",
-          "relation": "anvender"
-        }
-      ],
-      "themes": [
-        "tema:ulovlighetsoppfoelging",
-        "tema:tilsyn"
-      ],
-      "concepts": []
-    },
-    {
-      "id": "he:lb-2020-19894",
-      "document": "dom:lb-2020-19894",
+      "id": "he:data:lb-2020-19894",
+      "document": "data:lb-2020-19894",
       "sections": [
         {
           "id": "lov:pbl§20-1",
@@ -53598,12 +53325,114 @@
         "tema:bruksendring"
       ],
       "concepts": [
+        "begrep:bruksendring",
         "begrep:eksisterende-byggverk"
       ]
     },
     {
-      "id": "he:lg-2020-29681",
-      "document": "dom:lg-2020-29681",
+      "id": "he:data:lb-2022-20040",
+      "document": "data:lb-2022-20040",
+      "sections": [
+        {
+          "id": "lov:pbl§32-1",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:lb-2024-8424",
+      "document": "data:lb-2024-8424",
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:strandsone"
+      ],
+      "concepts": [
+        "begrep:dispensasjon",
+        "begrep:strandsone"
+      ]
+    },
+    {
+      "id": "he:data:le-2010-201599",
+      "document": "data:le-2010-201599",
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:le-2015-186577",
+      "document": "data:le-2015-186577",
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
+      "concepts": [
+        "begrep:stottemur"
+      ]
+    },
+    {
+      "id": "he:data:lf-2012-071027",
+      "document": "data:lf-2012-071027",
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:lf-2024-88140",
+      "document": "data:lf-2024-88140",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§32-9",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:bruksendring",
+        "tema:ulovlighetsoppfoelging"
+      ],
+      "concepts": [
+        "begrep:bruksendring"
+      ]
+    },
+    {
+      "id": "he:data:lg-2020-29681",
+      "document": "data:lg-2020-29681",
       "sections": [
         {
           "id": "lov:pbl§21-9",
@@ -53614,24 +53443,147 @@
         "tema:bortfall-av-tillatelse"
       ],
       "concepts": [
-        "begrep:rammetillatelse"
+        "begrep:bortfall-tillatelse",
+        "begrep:rammetillatelse",
+        "begrep:tillatelse"
       ]
     },
     {
-      "id": "he:lb-2010-40764",
-      "document": "dom:lb-2010-40764",
+      "id": "he:data:lg-2023-37886",
+      "document": "data:lg-2023-37886",
       "sections": [
         {
-          "id": "lov:pbl§21-9",
+          "id": "lov:pbl§29-4",
           "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:bortfall-av-tillatelse",
-        "tema:saksbehandling"
+        "tema:avstand-hovedregel"
       ],
       "concepts": [
-        "begrep:forvaltningsrett"
+        "begrep:byggegrense",
+        "begrep:parkering"
+      ]
+    },
+    {
+      "id": "he:data:rt-1983-1067",
+      "document": "data:rt-1983-1067",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:bruksendring",
+        "begrep:soknadsplikt",
+        "begrep:tillatelse"
+      ]
+    },
+    {
+      "id": "he:data:rt-2002-209",
+      "document": "data:rt-2002-209",
+      "sections": [
+        {
+          "id": "lov:pbl§32-10",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§32-3",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:rt-2007-257",
+      "document": "data:rt-2007-257",
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon"
+      ],
+      "concepts": [
+        "begrep:dispensasjon"
+      ]
+    },
+    {
+      "id": "he:data:rt-2008-362",
+      "document": "data:rt-2008-362",
+      "sections": [
+        {
+          "id": "lov:pbl§12-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:plankrav",
+        "begrep:reguleringsplan"
+      ]
+    },
+    {
+      "id": "he:data:rt-2010-291",
+      "document": "data:rt-2010-291",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:bruksendring",
+        "begrep:soknadsplikt"
+      ]
+    },
+    {
+      "id": "he:data:rt-2011-228",
+      "document": "data:rt-2011-228",
+      "sections": [
+        {
+          "id": "lov:pbl§12-4",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:plankrav"
+      ],
+      "concepts": [
+        "begrep:plankrav",
+        "begrep:tillatelse"
+      ]
+    },
+    {
+      "id": "he:data:rt-2015-276",
+      "document": "data:rt-2015-276",
+      "sections": [
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "anvender"
+        }
+      ],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
+      "concepts": [
+        "begrep:ansvarsrett"
       ]
     }
   ],
@@ -53858,6 +53810,11 @@
       "dok:somb_2019_994"
     ],
     "lov:pbl§1-8": [
+      "data:hr-2020-1353-a",
+      "data:hr-2024-2211-a",
+      "data:la-2019-8060",
+      "data:la-2022-95573",
+      "data:lb-2024-8424",
       "data:nml-kap2-prinsipper",
       "data:spr-strandsonen",
       "dok:11_1161-2",
@@ -53897,12 +53854,7 @@
       "dok:somb_2022_2305",
       "dok:somb_2023_5626",
       "dok:somb_2024_246",
-      "dok:somb_2024_5496",
-      "dom:hr-2020-1353-a",
-      "dom:hr-2024-2211-a",
-      "dom:la-2019-8060",
-      "dom:la-2022-95573",
-      "dom:lb-2024-8424"
+      "dok:somb_2024_5496"
     ],
     "lov:pbl§1-9": [
       "dok:16_2408-2",
@@ -54160,6 +54112,8 @@
       "dok:somb_2022_1343"
     ],
     "lov:pbl§12-4": [
+      "data:rt-2008-362",
+      "data:rt-2011-228",
       "dok:14_6652-2",
       "dok:17_1530-2",
       "dok:22_6460-3",
@@ -54177,9 +54131,7 @@
       "dok:somb_2021_1831",
       "dok:somb_2021_2112",
       "dok:somb_2023_5332",
-      "dok:somb_2024_284",
-      "dom:rt-2008-362",
-      "dom:rt-2011-228"
+      "dok:somb_2024_284"
     ],
     "lov:pbl§12-5": [
       "dok:15_1439-2",
@@ -54191,6 +54143,7 @@
       "dok:data:kdd-2016-16-3856-2"
     ],
     "lov:pbl§12-7": [
+      "data:hr-2021-953-a",
       "dok:11_1161-2",
       "dok:14_1518",
       "dok:14_1518-7",
@@ -54222,8 +54175,7 @@
       "dok:somb_2019_1839",
       "dok:somb_2021_2112",
       "dok:somb_2023_5626",
-      "dok:somb_2024_284",
-      "dom:hr-2021-953-a"
+      "dok:somb_2024_284"
     ],
     "lov:pbl§12-8": [
       "dok:somb_2023_5626"
@@ -54372,8 +54324,8 @@
       "dok:somb_2024_5496"
     ],
     "lov:pbl§17-3": [
-      "dok:somb_2015_1194",
-      "dom:hr-2021-2364-a"
+      "data:hr-2021-2364-a",
+      "dok:somb_2015_1194"
     ],
     "lov:pbl§17-4": [
       "dok:somb_2009_2897"
@@ -54414,20 +54366,20 @@
       "dok:somb_2015_1194"
     ],
     "lov:pbl§18-6": [
+      "data:hr-2024-2308-a",
       "dok:22_732-2",
       "dok:23_1487",
       "dok:23_2595-4",
       "dok:data:kdd-2023-23-1487",
-      "dok:somb_2015_1194",
-      "dom:hr-2024-2308-a"
+      "dok:somb_2015_1194"
     ],
     "lov:pbl§18-7": [
-      "dom:hr-2024-2308-a"
+      "data:hr-2024-2308-a"
     ],
     "lov:pbl§18-8": [
+      "data:hr-2024-2308-a",
       "dok:23_2595-4",
-      "dok:somb_2019_1262",
-      "dom:hr-2024-2308-a"
+      "dok:somb_2019_1262"
     ],
     "lov:pbl§18-9": [
       "dok:somb_2019_1262"
@@ -54453,6 +54405,11 @@
       "dok:somb_2024_246"
     ],
     "lov:pbl§19-2": [
+      "data:la-2019-8060",
+      "data:la-2022-95573",
+      "data:lb-2019-183702",
+      "data:lb-2024-8424",
+      "data:rt-2007-257",
       "dok:12_2853-2",
       "dok:14_1269-3",
       "dok:14_6652-2",
@@ -54570,12 +54527,7 @@
       "dok:somb_2023_5332",
       "dok:somb_2024_221",
       "dok:somb_2024_246",
-      "dok:somb_2024_5496",
-      "dom:la-2019-8060",
-      "dom:la-2022-95573",
-      "dom:lb-2019-183702",
-      "dom:lb-2024-8424",
-      "dom:rt-2007-257"
+      "dok:somb_2024_5496"
     ],
     "lov:pbl§19-3": [
       "dok:14_1269-3",
@@ -54628,6 +54580,11 @@
       "dok:somb_2009_1608"
     ],
     "lov:pbl§20-1": [
+      "data:hr-2010-412-a",
+      "data:lb-2020-19894",
+      "data:lf-2024-88140",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
       "dok:10_2102-3",
       "dok:11_975-2",
       "dok:11_988-2",
@@ -54812,12 +54769,7 @@
       "dok:somb_2019_1839",
       "dok:somb_2022_1387",
       "dok:somb_2022_6138",
-      "dok:somb_2024_682",
-      "dom:hr-2010-412-a",
-      "dom:lb-2020-19894",
-      "dom:lf-2024-88140",
-      "dom:rt-1983-1067",
-      "dom:rt-2010-291"
+      "dok:somb_2024_682"
     ],
     "lov:pbl§20-2": [
       "dok:11_2390-2",
@@ -55092,6 +55044,7 @@
       "dok:somb_2017_839"
     ],
     "lov:pbl§20-6": [
+      "data:hr-2022-234-a",
       "dok:17_1398-2",
       "dok:18_5344-13",
       "dok:19_1277-2",
@@ -55112,8 +55065,7 @@
       "dok:somb_2010_108",
       "dok:somb_2011_709",
       "dok:somb_2011_799, tidligere sak 2008_434",
-      "dok:somb_2018_4757",
-      "dom:hr-2022-234-a"
+      "dok:somb_2018_4757"
     ],
     "lov:pbl§20-9": [
       "dok:24_744",
@@ -55420,6 +55372,9 @@
       "dok:somb_2019_1262"
     ],
     "lov:pbl§21-9": [
+      "data:hr-2025-1840-a",
+      "data:lb-2010-40764",
+      "data:lg-2020-29681",
       "dok:11_1426-3",
       "dok:15_3974-2",
       "dok:17_4707-2",
@@ -55452,10 +55407,7 @@
       "dok:somb_2018_4760",
       "dok:somb_2020_5073",
       "dok:somb_2020_573",
-      "dok:somb_2022_2305",
-      "dom:hr-2025-1840-a",
-      "dom:lb-2010-40764",
-      "dom:lg-2020-29681"
+      "dok:somb_2022_2305"
     ],
     "lov:pbl§22-4": [
       "dok:21_5393-2"
@@ -55465,6 +55417,9 @@
       "dok:id2668777"
     ],
     "lov:pbl§23-1": [
+      "data:hr-2017-1834-a",
+      "data:hr-2021-2201-a",
+      "data:rt-2015-276",
       "dok:11_975-2",
       "dok:14_1269-3",
       "dok:15_4533-2",
@@ -55493,10 +55448,7 @@
       "dok:data:kdd-2022-22-6571-3",
       "dok:data:kdd-2023-23-1820",
       "dok:data:kdd-2023-23-4413-2",
-      "dok:data:kdd-2023-23-4688-3",
-      "dom:hr-2017-1834-a",
-      "dom:hr-2021-2201-a",
-      "dom:rt-2015-276"
+      "dok:data:kdd-2023-23-4688-3"
     ],
     "lov:pbl§23-3": [
       "dok:11_752-2",
@@ -55509,12 +55461,12 @@
       "dok:id2548448"
     ],
     "lov:pbl§23-4": [
+      "data:hr-2020-312-a",
+      "data:hr-2021-2201-a",
       "dok:20_3746-4",
       "dok:23_4688-3",
       "dok:data:kdd-2020-20-3746-4",
-      "dok:id2548448",
-      "dom:hr-2020-312-a",
-      "dom:hr-2021-2201-a"
+      "dok:id2548448"
     ],
     "lov:pbl§23-6": [
       "dok:16_3856-2",
@@ -55843,6 +55795,11 @@
       "dok:id2922478"
     ],
     "lov:pbl§29-4": [
+      "data:lb-2004-11610",
+      "data:le-2010-201599",
+      "data:le-2015-186577",
+      "data:lf-2012-071027",
+      "data:lg-2023-37886",
       "dok:10_2664-2",
       "dok:11_2417-2",
       "dok:12_2853-2",
@@ -55997,12 +55954,7 @@
       "dok:somb_2021_894",
       "dok:somb_2022_5706",
       "dok:somb_2024_5496",
-      "dok:somb_2024_682",
-      "dom:lb-2004-11610",
-      "dom:le-2010-201599",
-      "dom:le-2015-186577",
-      "dom:lf-2012-071027",
-      "dom:lg-2023-37886"
+      "dok:somb_2024_682"
     ],
     "lov:pbl§29-5": [
       "dok:16_524-2",
@@ -56168,6 +56120,7 @@
       "dok:23_5906-2"
     ],
     "lov:pbl§31-2": [
+      "data:lb-2020-19894",
       "dok:10_2102-3",
       "dok:10_818-2",
       "dok:14_6652-2",
@@ -56202,8 +56155,7 @@
       "dok:data:kdd-2023-23-2680-2",
       "dok:data:kdd-2023-23-4274-3",
       "dok:data:kdd-2023-23-4597-2",
-      "dok:id3077778",
-      "dom:lb-2020-19894"
+      "dok:id3077778"
     ],
     "lov:pbl§31-3": [
       "dok:13_1048-2",
@@ -56245,6 +56197,8 @@
       "dok:data:kdd-2017-17-1557-2"
     ],
     "lov:pbl§32-1": [
+      "data:lb-2009-6346",
+      "data:lb-2022-20040",
       "dok:14_2837-2",
       "dok:16_3588-2",
       "dok:17_1486-2",
@@ -56280,18 +56234,16 @@
       "dok:somb_2024_197",
       "dok:somb_2024_5423",
       "dok:somb_2024_682",
-      "dok:somb_2025_171",
-      "dom:lb-2009-6346",
-      "dom:lb-2022-20040"
+      "dok:somb_2025_171"
     ],
     "lov:pbl§32-10": [
+      "data:rt-2002-209",
       "dok:18_2402-6",
       "dok:20_4795-3",
       "dok:22_2641-4",
       "dok:data:kdd-2020-20-4795-3",
       "dok:data:kdd-2022-22-2641-4",
-      "dok:id2978090",
-      "dom:rt-2002-209"
+      "dok:id2978090"
     ],
     "lov:pbl§32-2": [
       "dok:12_1894-5",
@@ -56302,6 +56254,9 @@
       "dok:somb_2012_823"
     ],
     "lov:pbl§32-3": [
+      "data:hr-2022-234-a",
+      "data:hr-2024-2211-a",
+      "data:rt-2002-209",
       "dok:08_2303-11",
       "dok:12_1894-5",
       "dok:12_893-4",
@@ -56325,10 +56280,7 @@
       "dok:data:kdd-2024-24-183-4",
       "dok:somb_2012_823",
       "dok:somb_2018_4398",
-      "dok:somb_2022_5706",
-      "dom:hr-2022-234-a",
-      "dom:hr-2024-2211-a",
-      "dom:rt-2002-209"
+      "dok:somb_2022_5706"
     ],
     "lov:pbl§32-4": [
       "dok:17_3005-2",
@@ -56359,6 +56311,8 @@
       "dok:22_3756-2"
     ],
     "lov:pbl§32-8": [
+      "data:hr-2021-797-a",
+      "data:lb-2016-76112",
       "dok:11_1426-3",
       "dok:13_1162-2",
       "dok:13_1672-2",
@@ -56386,18 +56340,16 @@
       "dok:data:kdd-2021-21-5393-2",
       "dok:id2978090",
       "dok:somb_2016_593",
-      "dok:somb_2022_6138",
-      "dom:hr-2021-797-a",
-      "dom:lb-2016-76112"
+      "dok:somb_2022_6138"
     ],
     "lov:pbl§32-9": [
+      "data:hr-2020-1353-a",
+      "data:lf-2024-88140",
       "dok:11_1426-3",
       "dok:19_1856-8",
       "dok:20_4795-3",
       "dok:data:kdd-2019-19-1856-8",
-      "dok:data:kdd-2020-20-4795-3",
-      "dom:hr-2020-1353-a",
-      "dom:lf-2024-88140"
+      "dok:data:kdd-2020-20-4795-3"
     ],
     "lov:pbl§33-1": [
       "dok:14_1269-3",
