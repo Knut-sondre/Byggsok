@@ -1,0 +1,137 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 13/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 11/312-2
+TITLE: § 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven
+BODY: Vi viser til brev fra Fylkesmannen i Hedmark datert 21. januar 2011, og beklager at det har tatt så lang tid å besvare henvendelsen. I henvendelsen ber Fylkesmannen om en avklaring av reglene i plan- og bygningsloven §§ 27-1 – 27-3, herunder begrepene ”nærliggende areal”, ”uforholdsmessig stor kostnad” og ”særlige hensyn” samt i hvilken grad og eventuelt under hvilke forutsetninger kommunen kan kreve tilknytning til offentlige ledningsnett via private anlegg/ledningsnett. Departementet forstår det slik at henvendelsen gjelder krav om tilknytning for eksisterende bebyggelse.
+
+Vi bemerker at departementet ikke tar stilling til konkrete saker, men kun gir generelle merknader til hvordan regelverket skal forstås.
+
+Tilknytningsplikt til offentlig ledning etter §§ 27-1 og 27-2
+
+Reglene i plan- og bygningsloven kapittel 27 skal sikre forsvarlige avløpsløsninger og tilgang til tilstrekkelig drikkevann. Reglene retter seg mot så vel nybygg som eksisterende bebyggelse.  Det sentrale hensynet er
+---
+FILE 2: 16/1447-2
+TITLE: § 27-1 - Departementets tolkningsuttalelse - spørsmål til pbl. § 27-1
+BODY: Henvendelsen av 18. mars 2016
+
+Departementet viser til henvendelse mottatt 18. mars 2016. Departementet bes i henvendelsen om å redegjøre for hva departementet mener må til for å dokumentere at den tomten som ønskes fradelt, har "forsvarlig adgang til hygienisk betryggende drikkevann, samt slokkevann", jf. pbl. § 27-1 ledd første og annet punktum. Bakgrunnen for kommunens henvendelse er at det ved fradeling til hyttetomter i kommunen må lages vei før boring og dokumentasjon i området kan skje, et arbeid som vil være kostbart og uhensiktsmessig dersom deletillatelse ikke gis.
+
+Departementets svar
+
+Pbl. § 27-1 første ledd første og annet punktum lyder:
+
+Bygning må ikke føres opp eller tas i bruk til opphold for mennesker eller dyr med mindre det er forsvarlig adgang til hygienisk betryggende og tilstrekkelig drikkevann, samt slokkevann. Det samme gjelder opprettelse eller endring av eiendom for slik bebyggelse.
+
+Departementet bemerker først at § 27-1 første ledd gjelder for fritidsbebygg
+---
+FILE 3: 17/1722-2
+TITLE: § 27-2 - Om krav til avløp ifm. oppføring av fritidseiendom
+BODY: Vi viser til henvendelse av 24.03.2017. I henvendelsen spørres det om kommunen har hjemmel til å kreve rensing av avløp ifm. oppføring av fritidshus. Det spørres også om det kan være lov av kraftselskapet å kreve at du betaler andel av etablering av ny transformator fordi eksisterende transformator ikke har stor nok kapasitet.
+
+Departementet er øverste bygningsmyndighet med ansvar for plan- og bygningsloven med tilhørende forskrifter, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå.  Myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er delegert til kommunene og fylkesmennene.
+
+Etter pbl. § 27-2 første ledd må bortledning av avløpsvann være sikret i samsvar med forurensningsloven før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent. Der offentlig avløpsledning ligger i nærhet av eiendommen, skal bygningen knyttes til denne. I områder uten offentlig avløp
+---
+FILE 4: 18/2389-2
+TITLE: § 27-1 - Om vannforsyning og slokkevann skal være sikret før godkjennelse
+BODY: Vi viser til brev av 9. mai 2018 der det stilles spørsmål om vannforsyning og slokkevann skal være sikret før det gis byggetillatelse. Departementet gjør oppmerksom på at uttalelsen gis på generelt grunnlag.
+
+- Skal pbl. § 27-1 forstås slik at vannforsyning skal være juridisk og teknisk sikret før tiltaket godkjennes?
+
+I henvendelsen vises det til at det fremgår av pbl. §§ 27-2 og 27-4 at et byggetiltak skal være juridisk og teknisk sikret tilknytning til infrastruktur før tiltaket godkjennes, mens pbl. § 27-1 har ingen tilsvarende formulering om dokumentasjon før godkjennelse.
+
+Det følger av lovens system at kommunen ved søknad om rammetillatelse skal vurdere de ytre rammer av tiltaket. Dette gjelder eksempelvis størrelse på bebyggelsen, antall bruksenheter og grad av utnytting, og avklaring av formelle tillatelser om veg, vann og avløp. Kravene er videre utdypet i byggesaksforskriften (SAK10) der det blant annet fremgår av      § 6-4 bokstav g at rammetillatelsen skal omfatte sikkerh
+---
+FILE 5: 18/3424-2
+TITLE: § 27-2 - Om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad
+BODY: Vi viser til e-post av 1. august 2018 der det stilles spørsmål om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad. Bakgrunnen for henvendelsen knytter seg til en konkret byggesak i Gjerdrum kommune, der Fylkesmannen i sin klagebehandling uttalte følgende: "Det fremgår, ifølge klagen, at overvann skal føres til terreng. Der håndtering av overvann skal skje på egen eiendom, vil kravet til sikring være oppfylt. Fylkesmannen kan heller ikke se at pbl. § 27-2 gir hjemmel for å kreve ansvarserklæring for prosjektering av overvann ved rammesøknad".
+
+Departementet gjør oppmerksom på at vi ikke kan ta stilling til eller gi anbefalinger om hvordan konkrete enkeltsaker bør håndteres. Vår uttalelse gis derfor på generelt grunnlag.
+
+Tiltakshaver eller ansvarlig søker kan velge å få behandlet tiltaket under ett eller dele søknaden i to trinn; rammetillatelse og igangsettingstillatelse, jf. plan- og bygningsloven (pbl.) § 21-2 femte ledd. Hovedbegrunnelsen for innfør
+---
+FILE 6: 20/2620-2
+TITLE: § 27-1 - Departementet svarer på spørsmål om drikke- og slokkevann - plan- og bygningsloven § 27-1
+BODY: Vi viser til e-post av 6. mai 2020 om drikke- og slokkevann i plan- og bygningsloven § 27-1. Du skal bygge et hus på en gammel landbrukseiendom og spør om det er riktig tolket at du må bore etter vann før kommunen kan behandle søknaden din. Du spør også om hvordan du skal finne referanser om akseptabel løsning for slokkevann i et tilfelle som ditt.
+
+Vi gjør innledningsvis oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Departementets svar
+
+I et typetilfelle der drikkevann skal sikres ved en privat brønn, må det kunne dokumenteres at slik vannkilde lar seg etablere før kommunen kan behandle søknad om tillatelse. Det er opp til kommunen som bygningsmyndighet å vurdere om dokumentasjo
+---
+FILE 7: 20/2888-4
+TITLE: § 27-4 - Om sikret adkomst til byggetomt
+BODY: Vi viser til dine e-poster datert 18. og 19. mai 2020 hvor du stiller flere spørsmål om kravet til sikret adkomst til veg i plan- og bygningsloven (pbl.) § 27-4 første ledd.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Bestemmelsen i pbl. § 27-4 første ledd lyder:
+
+"Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal byggetomta enten være sikret lovlig atkomst til veg som er åpen for alminnelig ferdsel eller ved tinglyst dokument eller på annen måte være sikret vegforbindelse som kommunen godtar som tilfredsstillende. Avkjørsel fra offentlig veg må være godkjent av vedkommende vegmyndighet, jf. veglova §§ 40 til 43".
+
+Etter pbl. § 27-4 første ledd er det et ufravikelig vilkår for ramme- og byggetillatelse at tomten er sikret lovlig adkomst til veg som er åpen for alminnelig ferdsel. Formålet bak regelen er hensynet til at alle tomter skal ha lovlig ad
+---
+FILE 8: 20/3814-4
+TITLE: § 27-4 - Om krav til atkomst
+BODY: Vi viser til deres brev datert 2. juli 2020, der dere stiller flere spørsmål om tolkningen av plan- og bygningsloven (pbl.) § 27-4, som gjelder atkomst til byggetomten. Departementet beklager lang saksbehandlingstid.
+
+Departementet vil besvare spørsmålene i den rekkefølgen de er stilt. Vi opplyser innledningsvis om at departementets svar gis på generelt grunnlag.
+
+- Spørsmål knyttet til vilkåret "veg åpen for alminnelig ferdsel"
+
+Spørsmål 1:
+
+Hvis vegen er registrert som privat og den private eiendomsgrensen går til midten av vegen, men tiltakshaver hevder vegen er åpen for alminnelig ferdsel: Hvordan skal Plan- og bygningsetaten ta stilling til om kravet etter § 27-4 er oppfylt? Skal bygningsmyndighetene be tiltakshaver fremlegge dokumentasjon på at allmennheten har rett til å ferdes på den private vegen?
+
+Departementets svar:
+
+Det følger av pbl. § 27-4 første ledd at:
+
+"Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal byggetomta e
+---
+FILE 9: 20/6897-2
+TITLE: § 27-2 - Om pbl. § 27-2 kan anvendes overfor eksisterende abonnenter mv.
+BODY: Vi viser til henvendelse til departementet datert 18. desember 2020, og beklager at det har tatt tid å besvare henvendelsen.
+
+Departementet bemerker at vi ikke tar stilling til en konkret sak, og således besvarer henvendelsen på generelt grunnlag. Videre bemerkes at dette svaret gjelder plan- og bygningsloven. Spørsmål vedrørende forurensingsloven kan stilles til Klima- og miljødepartementet.
+
+Departementets merknader
+
+Tilknytningsplikt for eiendommer som er tilknyttet eksisterende offentlig ledning
+
+Etter plan- og bygningsloven (pbl.) § 27-2 andre ledd skal eksisterende bebyggelse knyttes til offentlig avløpsledning som går overeiendommen, ligger i tilstøtende vei eller går over nærliggende areal.  I henvendelsen spørres det om bestemmelsen kan gjøres gjeldende for eiendommer som allerede er tilknyttet et eksisterende offentlig anlegg, mao. eksisterende abonnenter.
+
+Slik departementet ser det gjelder tilknytningsplikten for alle eiendommer som oppfyller kravene til nærhet til en offen
+---
+FILE 10: 21/2119-3
+TITLE: § 27-2 Departementet svarer på spørsmål om forståelsen av "i samsvar med forurensningsloven" etter pbl. § 27-2
+BODY: Vi viser til deres e-post av 30. mars 2021, der det stilles flere spørsmål om forståelsen av vilkåret "i samsvar med forurensningsloven" i plan- og bygningsloven (pbl.) § 27-2 første ledd.
+
+Departementets svar
+
+Departementet mener at vilkåret "i samsvar med forurensningsloven" i pbl. § 27-2 første ledd innebærer at det skal være en sikkerhet for at akseptable løsninger for avløp foreligger før tiltak tillates. Det påhviler bygningsmyndighetene å forsikre seg om dette i  byggesaksbehandlingen. Bestemmelsen må derfor ses i nær sammenheng med samordningsplikten i pbl. § 21-5 og kravet til dokumentasjon i byggesøknaden etter pbl. § 21-2. Vilkåret innebærer at dersom det etter forurensningsloven er krav om samtykke eller vedtak for bortledning av avløpsvann, må dette ligge med byggesøknaden for at vilkåret i pbl. § 27-2 første ledd skal være oppfylt. Når det er et krav om samtykke eller vedtak etter forurensningsloven for bortledning av avløpsvann, må besvares nærmere av forurensningsmyndig
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

@@ -1,0 +1,139 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 14/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 22/1011-3
+TITLE: § 21-4, § 27-1 og § 27-2 - Om bygningsmyndighetenes adgang til å stille vilkår om tilkopling til VA
+BODY: Tilknytningsplikt til offentlig vann- og avløpsledning følger direkte av loven. Det er derfor ikke nødvendig å stille vilkår om dette i tillatelse. Bygningsmyndighetene kan ikke i tillatelsen stille vilkår om krav som følger av bestemmelser kommunen som eier av vann- og avløpsanlegg har utarbeidet.
+
+Vi viser til deres e-post datert 4. januar 2022 og vårt foreløpige svarbrev i saken datert 20. januar 2022. I e-posten viser dere til en praksis der kommunen i ett-trinnstillatelser, ramme- og igangsettingstillatelser stiller vilkår om tilkopling til kommunale vann- og avløpsledninger. Dere redegjør for at det i vilkåret fremgår at det må søkes om sanitærabonnement før arbeidene kan settes i gang. Det stilles også krav om ferdigmelding som viser plassering av ledninger og tilkoblingspunkt dokumentert med bilder. Ferdigmeldingen skal godkjennes av kommunen før bygningsmyndighetene kan gi midlertidig brukstillatelse eller ferdigattest.
+
+Dere spør om denne praksisen har hjemmel i plan- og bygn
+---
+FILE 2: 22/1407-2
+TITLE: § 18-1 og § 27-4 - Oppfølgingsspørsmål til sak 16/5378 - forholdet mellom § 18-1 og § 27-4 - opparbeidelsesplikt for veg og kravet til atkomst for den enkelte eiendom
+BODY: Departementet mener at kravet om atkomst etter pbl. § 27-4 gjelder uavhengig av og ved siden av opparbeidingsplikten for veg etter pbl. § 18-1 første ledd bokstav a.
+
+Departementet viser til din e-post av 17. januar 2022 med oppfølgingsspørsmål til uttalelse i sak 16/5378. Vi beklager lang sakbehandlingstid.
+
+Slik vi forstår spørsmålet spør du om plan- og bygningsloven (pbl.) § 27-4 om atkomst også gjelder i tilfeller der opparbeidelsesplikten i pbl. § 18-1 kommer til anvendelse og kommunen krever opparbeidelse av vei.
+
+Departementet gjør oppmerksom på at vi ikke svarer på konkrete saker, og at vi dermed uttaler oss på generelt grunnlag.
+
+Departementets svar
+
+1. Generelt om forholdet mellom pbl. § 27-4 og pbl. § 18-1
+
+Departementet har i sak 16/5378 lagt til grunn at de materielle bestemmelsene i kapittel 27 gjelder parallelt med reglene om opparbeidelsesplikt. Opparbeidelsesplikten i pbl. § 18-1 første ledd bokstav a, som gjelder krav om opparbeiding offentlig vei, må dermed suppleres
+---
+FILE 3: 22/4016-2
+TITLE: § 27-1 og 27-2 - Om rettighet til å koble seg på private vann- og avløpsledninger ved fradeling
+BODY: Vi viser til e-post av 27. april 2022 med spørsmål om tilkobling til private vann- og avløpsledninger på annen manns grunn ved deling av boligeiendommer. Dere spør om en av ledningseierne kan stoppe delingssaken ved å ikke gi sitt samtykke til at den nye eiendommen kan koble seg på ledningen. Departementet beklager den lange saksbehandlingstiden.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Privatrettslige forhold og plan- og bygningsloven §§ 27-1 og 27-2
+
+Hovedregelen i plan- og bygningsloven (pbl.) er at bygningsmyndighetene ikke skal ta stilling til eller vurdere privatrettslige forhold ved behandling av søknad om tillatelse. Deres oppgave er avgrenset til å påse at tiltaket ikke strider mot bestemmelser gitt i eller i medhold av plan- og bygningsloven. Bygningsmyndighetene har med andre ord ikke noen alminnelig plikt til å undersøke eller vurdere privatrettslige forhold annet enn i de tilfellene der dette fremgår dire
+---
+FILE 4: 22/5196-6
+TITLE: § 21-7 - Svar på spørsmål om løyve til å oppføre ein bustad etter plan- og bygningsloven når tilkomstvegen har mellombels bruksløyve
+BODY: Vi viser til din e-post datert 26. juni 2022. Departementet beklagar lang saksbehandlingstid.
+
+Slik vi forstår e-posten er spørsmålet ditt om kommunen kan gi løyve til å oppføre ein bustad når tilkomstvegen er regulert til offentleg veg og det er gitt mellombels bruksløyve til vegen. Det blir elles føresett at vilkåra for å gi byggjeløyve er oppfylt. Om svaret er ja, ønsker du at departementet klargjer kva for vurderingar som kommunen skal legge til grunn.
+
+Departementet kan ikkje ta stilling til konkrete enkeltsaker, og vi svarer derfor på generelt grunnlag.
+
+Departementets svar
+
+Innleiing og problemstilling
+
+Vi går ut ifrå at spørsmålet må løysast på bakgrunn av ei tolking av plan- og bygningsloven (pbl.) § 27-4, som stiller krav om tilkomst i byggjesaka. Spørsmålet her blir om tilkomstkravet kan være oppfylt, når den aktuelle byggjetomta har tilkomst via ein offentleg veg som har fått mellombels bruksløyve.
+
+Kravet om tilkomst i plan- og bygningsloven § 27-4
+
+Det følger av pbl. § 27
+---
+FILE 5: 22/5998-3
+TITLE: § 27-2 - Departementet svarer på spørsmål om tilknytningsplikten i pbl. § 27-2 andre ledd må ses i sammenheng med første ledd i samme bestemmelse
+BODY: Vi viser til henvendelse fra deg i e-post av 30. august 2022.
+
+Spørsmålet ditt er om andre ledd i plan- og bygningsloven (pbl.) § 27-2 om tilknytningsplikt til avløpsledning må leses i lys av første ledd, slik at også andre ledd krever at «offentlig avløpsledning» sikrer «bortledning av avløpsvann […] i samsvar med forurensningsloven».
+
+Departementet viser innledningsvis til at vi kun tar stilling til hvordan plan- og bygningslovgivningen er å forstå. Spørsmål om tolkning av forurensingsregelverket må besvares av Klima- og miljødepartementet.
+
+Departementet svarer
+
+Hensynene bak regelen i pbl. § 27-2 er å unngå forurensning og å sørge for helsemessige betryggende forhold.[1] Kravene i pbl. § 27-2 innebærer at det skal være en sikkerhet for at akseptable løsninger for avløp foreligger før tiltak tillates, og etter vår vurdering tilsier dette at pbl. § 27-2 første og andre ledd må ses i sammenheng. Hovedregelen er at det for bygning foreligger en tilknytningsplikt til offentlig avløpsled
+---
+FILE 6: 22/6544-2
+TITLE: § 27-2 Departementet svarer på i kva grad føresegna gjeld ved bruksendringar
+BODY: Vi viser til brev frå dykk datert 3. oktober 2022 med spørsmål om i kva grad plan- og bygningslova (pbl.) § 27-2 første ledd gir heimel til å avslå ein søknad om bruksendring.
+
+Kommunal- og distriktsdepartementet tek ikkje stilling til konkrete einskildsaker anna enn når desse ligg til oss for klagesaksbehandling, eller når vi mottek spørsmål om omgjøring av einskildvedtak. I vår fråsegn uttalar vi oss på generelt grunnlag om korleis plan- og bygningslovgivinga er å forstå.
+
+Vurderinga til departementet
+
+- Generelt om krav til tiltak på eksisterande byggverk
+
+Pbl. § 20-1 første ledd bokstav d, jf. § 20-2 stiller krav om søknadsplikt ved bruksendring. Det sentrale omsynet bak søknadsplikta er at kommunen skal få moglegheit til å vurdere om den planlagde bruken rører ved omsyn plan- og bygningslova skal ivareteke. Pbl. § 31-2 regulerer kva for krav som gjeld ved arbeid på eksisterande byggverk, blant anna ved bruksendring. Føresegna slår fast at tiltak på eksisterande bygg skal utførast
+---
+FILE 7: 22/6571-3
+TITLE: § 27-2 - Departementet svarer på spørsmål om krav til avløp etter pbl. § 27-2 ved endring og oppretting av eiendom
+BODY: Vi viser til e-post fra deg mottatt av oss 4. oktober 2022 med spørsmål om krav til avløp etter plan- og bygningsloven (pbl.) § 27-2 ved oppretting og endring av eiendom.
+
+Departementet informerer innledningsvis om at vi ikke tar stilling til konkrete enkeltsaker, bortsett fra i de tilfeller disse ligger hos oss til ordinær klagesaksbehandling eller der det er begjært omgjøring av enkeltvedtak. Vi uttaler oss derfor på generelt grunnlag om hvordan plan- og bygningslovgivningen er å forstå.
+
+Departementets svar
+
+- Bortledning av avløpsvann må være i samsvar med forurensningsloven ved fradeling
+
+Pbl. § 27-2 første ledd sier:
+
+«Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal bortleding av avløpsvann være sikret og i samsvar med forurensningsloven. Rettighet til å føre avløpsledning over annens grunn, alternativt til å knytte seg til felles ledningsnett, skal være sikret ved tinglyst dokument eller på annen måte som kommunen godtar som
+---
+FILE 8: 22/732-2
+TITLE: § 18-1 - Om opparbeiding av hovedledninger for vann og avløp i strøk regulert til fritidsbebyggelse (§ 30-6)
+BODY: Innledning
+
+I brev av 9. juni 2021 rettet Sivilombudet en undersøkelse til Kommunal- og moderniseringsdepartementet, der det ble stilt spørsmål om plikt til opparbeiding av offentlig hovedledning for vann og avløp etter plan- og bygningsloven (pbl.) § 18-1 i strøk regulert til fritidsbebyggelse. Hovedspørsmålet var om plikten til opparbeiding i slike strøk forutsetter at den aktuelle fritidsbebyggelsen er pålagt tilknytning til det offentlige vann- og avløpsnettet gjennom bestemmelse i plan, jf. pbl. § 30-6, jf. §§ 27-1 og 27-2 andre til fjerde ledd.
+
+Departementet konkluderte med at det må komme frem av planbestemmelser til arealplan at det skal være en tilknytningsplikt for fritidsbebyggelse for at det også skal være en opparbeidingsplikt.
+
+Sivilombudet var enig med departementet at en slik regel har de beste grunner for seg. Etter deres syn var det imidlertid usikkert om en slik forståelse har tilstrekkelig forankring i rettskildene. Sivilombudet viste, i likhet med departementet, t
+---
+FILE 9: 22/735-2
+TITLE: § 27-4 – Departementet svarer på om utbyggingsavtalar kan nyttast for å dokumentere kravet til tilkomst for den einskilde eigedomen
+BODY: Vi viser til e-post frå dykk av 15. desember 2021. I e-posten vert det vist til at det i rekkefølgjekrav til arealplan er sagt at det ikkje vert gitt mellombels bruksløyve til nye tiltak innanfor ei krins eigedomar før ny tilkomst er etablert og den gamle er stengd. Dette av omsyn til trafikktryggleik. Utbyggar har gjort ein utbyggingsavtale med kommunen om kontantbidrag og kommunen skal bygge ut tilkomsten. Vi oppfattar at hovudspørsmålet er om utbyggingsavtalen kan nyttast til å dokumentere kravet til tilkomst i plan- og bygningslova (pbl.) § 27-4.
+
+Vi gjer merksam på at departementet som overordna plan- og bygningsstyresmakt i hovudsak gir generelle fråsegner om korleis plan- og bygningslovgivinga er å forstå. Vi går berre inn i einskildsaker som ligg hos departementet til ordinær klagesaksbehandling eller der det er bede om omgjering av vedtak etter reglane i forvaltningslova. Vi tek ikkje stilling til korleis planføresegner etter arealplanar vedtekne av kommunen er å forstå, da ko
+---
+FILE 10: 23/2199-2
+TITLE: § 27-1 - Departementet svarer på spørsmål om hvordan kravet til vannforsyning er sikret ved delingstillatelse der det skal grunnbores etter vann
+BODY: Vi viser til avdelingsingeniør Hilde Kibsgaard sin e-post av 19. april 2023 der det stilles spørsmål om hvordan kravet til vannforsyning etter plan- og bygningsloven (pbl.) § 27-1 skal oppfylles ved fradelingstillatelse der vanntilførselen skal komme fra brønn. Konkret spørres det om det må bores etter vann og tas prøve av vannet før delingstillatelsen, eller om det holder å vise til vannprøve ved brukstillatelse/ferdigattest.
+
+Vi tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets vurderinger
+
+Etter pbl. § 27-1 første ledd er det et krav om «forsvarlig adgang til hygienisk betryggende og tilstrekkelig drikkevann, samt slokkevann», før bygning kan føres opp eller bli tatt til bruk for mennesker og dyr. Det samme kravet gjelder ved oppretting og endring av eiendom (fradeling) ment til bebyggelse for mennesker og dyr. Kravene må være oppfylt før delingstillatelse gis, jf. byggesaksforskriften (SAK 10) § 5-4 tredje ledd bokstav j,
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

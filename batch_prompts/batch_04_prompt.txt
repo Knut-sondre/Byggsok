@@ -1,0 +1,145 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 4/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 17/1253-25
+TITLE: § 29-11 - Kommunal- og moderniseringsdepartementets avgjørelse - Henvendelse om omgjøring av Fylkesmannen i Vestfold sitt vedtak i sak 2016/5809, Baglergaten 4b, Tønsberg kommune
+BODY: i viser til departementets brev av 10. april der det ble varslet om mulig omgjøring av Fylkesmannen i Vestfold sitt vedtak.
+
+VEDTAK
+
+Kommunal- og moderniseringsdepartementet omgjør Fylkesmannen i Vestfold sitt vedtak av 17. februar 2017, jf. forvaltningsloven § 35 andre ledd jf. første ledd bokstav c). Saken sendes tilbake til Fylkesmannen i Vestfold for ny behandling.
+
+Sakshistorikk
+
+Saksforholdet forutsettes kjent og departementet viser derfor bare til hovedtrekkene i den tidligere behandlingen.
+
+På vegne av tiltakshaver, Baglergaten AS, søkte Kristiansen & Bernhardt arkitekter 29. april 2016 om mindre reguleringsendring og rammetillatelse til oppføring av bygning som skal brukes som operasjonssentral for politiet på gbnr. 1002/0084. I møte 15. juni 2016 delegerte Utvalg for bygge- og arealsaker (UBA) myndighet til administrasjonen for å ta stilling til denne søknaden.
+
+Kristiansen & Bernhardt arkitekter søkte deretter 9. juni 2016 om tillatelse til riving av garasjeanlegg på gbnr. 1
+---
+FILE 2: 17/1530-2
+TITLE: § 31-2 - Om når er et påbygg er i samsvar med planen
+BODY: Vi viser til brev av 16. mars 2017 fra advokat Zimmerman i Advokatfirmaet Hjort DA, brev fra Fylkesmannen i Oslo og Akershus datert 3. mai 2017 og kommentarer i brev fra Plan- og bygningsetaten i Oslo kommune av 1. november 2017. Henvendelsene, som er vedlagt, viser til departementets uttalelse av 13. oktober 2016 (16/2173-4) og ber departementet presisere sin tidligere tolkningsuttalelse.
+
+Da henvendelsene av 16. mars, 3. mai og 1.november 2017 i stor grad gjelder samme problemstillinger, finner departementet det hensiktsmessig å besvare henvendelsene i et felles brev. Vi beklager den lange saksbehandlingstiden.
+
+Departementets uttalelse av 13. oktober 2016 gjaldt spørsmål om et tiltak som i seg selv ikke medfører en økning i bebygd areal, men som er i strid med senere vedtatt reguleringsplan, kan sies å være "i samsvar med planen", jf. ordlyden i plan- og bygningsloven (pbl.) § 31-2 første ledd andre punktum. Tolkningsuttalelsen omfattet alle tiltakene som er nevnt i pbl. § 31-2 førs
+---
+FILE 3: 20/281-2
+TITLE: § 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er "lignende mindre tiltak"
+BODY: Vi viser til e-post av 10. januar 2020.
+
+Slik vi forstår henvendelsen spør du om Ringerike kommune tolker plan- og bygningsloven (pbl.) riktig når dere legger til grunn at pbl. § 29-4 gjelder for spredegrøfter for mindre avløpsanlegg. Du spør også om hvorfor det er et avstandskrav på 4 meter for spredegrøfter, når avstandskravet for mindre fyllinger og planering av terreng er 1 meter, jf. byggesaksforskriften (SAK10) § 4-1 bokstav e nr. 7.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+1. Om avstandskravet i pbl. § 29-4 gjelder for spredegrøfter for mindre avløpsanlegg beror på en konkret vurdering
+
+For at kravene i pbl. § 29-4 skal gjelde, må spredegrøften for det første være et tiltak som er omfattet av byggesaksbestemmelsene, jf. pbl. § 20-1. Både søknadspliktige tiltak og tiltak som er unntatt fra søknadsplikt etter byggesaksforskriften må som utgangspunkt overholde de materielle reglene i plan- og
+---
+FILE 4: 20/4288-3
+TITLE: § 29-4 - Om gjenboer må samtykke til plassering av forstøtningsmur nærmere enn 4 meter fra tomtegrense
+BODY: Vi viser til din e-post av 18. august 2020 hvor du stiller spørsmål om varsling av gjenboer og samtykke til plassering av forstøtningsmur.
+
+Departementets svar
+
+- Generelt om nabovarsel
+
+Utgangspunktet i plan- og bygningsloven (pbl.) § 21-3 første ledd er at før byggesøknad kan sendes kommunen, skal alle eiere og festere av nabo- og gjenboereiendommer varsles, hvis ikke de skriftlig har sagt fra at de ikke har noe å bemerke til søknaden. Det er søker som har ansvaret for å varsle. Formålet med et nabovarsel er at de som vil bli berørt av tiltaket skal varsles på forhånd slik at eventuelle innvendinger kan vurderes før tillatelse gis eller avslås.
+
+- Hvem omfattes av begrepene nabo og gjenboer?
+
+Nabobegrepet omfatter eierne og eventuelle festere av de eiendommene som grenser til søkers tomt. Gjenboere er grunneiere og eventuelle festere av eiendom på den andre siden av gaten eller lignende, som ikke grenser til søkerens eiendom.[1] Gjenboereiendom kan også være skilt med elv eller annet
+---
+FILE 5: 21/4861-2
+TITLE: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for påbygg over eksisterende byggverk som tidligere er godkjent oppført nærmere nabogrensen
+BODY: Vi viser til e-post av 14. september 2021, der saksbehandler Marianne Walczyk ber departementet uttale seg om et byggverk, som opprinnelig ble søkt og godkjent med dispensasjon fra plan- og bygningsloven (pbl.) § 29-4 for plassering inntil nabogrensen, krever ny dispensasjon fra pbl. § 29-4 når byggverket delvis skal påbygges.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Plan- og bygningsloven § 31-2 regulerer hvilke materielle krav som gjelder ved tiltak på eksisterende byggverk. Det følger av første ledd første punktum at tiltak på eksisterende byggverk skal "prosjekteres og utføres i samsvar med bestemmelser gitt i eller i medhold av loven". Kravene som kan settes til tiltaket begrenses i forarbeidene til å omfatte de deler av byggverket som tiltaket gjelder.[1] Selv om det ikke følger direkte av ordlyden, er det lagt til grunn at det kun er relevante krav som gjelder for tiltaket.[2]
+
+Etter depart
+---
+FILE 6: 22/1353-2
+TITLE: § 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om plassering av støttemur i nabogrense
+BODY: Tiltakshaver kan søke om tillatelse til oppføring og plassering av støttemur i nabogrense. Kommunen må vurdere konkret om støttemuren er et "lignende mindre tiltak" etter pbl. § 29-4 tredje ledd bokstav b, og om godkjenning til nærmere plassering enn hovedregelen i pbl. § 29-4 andre ledd skal gis i det aktuelle tilfellet. Dersom vilkårene ikke er oppfylt, er støttemuren avhengig av dispensasjon, jf. pbl. § 19-2.
+
+Vi viser til e-post av 7. desember 2021. Du spør om tiltakshaver kan søke om tillatelse til oppføring og plassering av 0,8 meter høy støttemur langs felles grense mot nabo etter plan- og bygningsloven (pbl.) § 20-4, slik at det vil være opp til kommunen å vurdere om tiltaket kan godkjennes etter pbl. § 29-4 tredje ledd bokstav b, eller om en slik støttemur er avhengig av dispensasjon etter pbl. § 19-2.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Tiltakshaver kan søke om tillatelse til oppfør
+---
+FILE 7: 22/6331-4
+TITLE: § 29-4 og SAK § 4-1 - Departementet svarer på spørsmål om måling av avstand mellom frittliggende bygninger på en eiendom
+BODY: Vi viser til din e-post av 20. september 2022, der du spør om hvordan avstanden mellom bygninger inne på samme eiendom skal måles, jf. byggesaksforskriften (SAK10) § 4-1, plan- og bygningsloven (pbl.) § 29-4 og byggteknisk forskrift (TEK17) § 6-5. Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Det følger av SAK10 § 4-1 første ledd bokstav a, jf. plan- og bygningsloven § 20-5 første ledd bokstav a, at «frittliggende» bygning som oppfyller nærmere vilkår for å unntas fra søknadsplikt må plasseres «minst 1,0 m fra nabogrense og annen bygning på eiendommen». Vilkåret «frittliggende» gjelder også for tiltak som er omfattet av pbl. § 29-4 tredje ledd bokstav b.
+
+Videre er det i TEK17 § 6-5 presisert at «frittliggende» bygning etter pbl. § 29-4 tredje ledd bokstav b skal plasseres «minst 1,0 m fra andre bygninger på eiendommen» og «avstanden måles fra bygningens fasadeliv». Reglene for måling og beregning av av
+---
+FILE 8: 23/412-3
+TITLE: § 29-11 - Om plan- og bygningsloven har avslagshjemmel for søknad om om tiltak der tiltaket vil hindre byggtekniske krav på naboeiendom
+BODY: Vår referanse:
+
+23/412-3
+
+Statsforvalteren har reist spørsmål om plan- og bygningsloven har avslagshjemmel for søknad om tiltak der det nye tiltaket medfører at krav etter byggteknisk forskrift (TEK 17) ikke oppfylles på naboeiendommen. Som eksempel vises det til kravet om dagslys i TEK 17 § 13-3 andre ledd.
+
+Vi viser til e-post 16. januar 2023 fra Statsforvalteren i Trøndelag. I e-posten stilles det spørsmål om plan- og bygningsloven (pbl.) har avslagshjemmel for søknad om tiltak der det nye tiltaket medfører at krav etter byggteknisk forskrift (TEK 17) ikke oppfylles på naboeiendommen. Som eksempel vises det til kravet om dagslys i TEK 17 § 13-3 andre ledd.
+
+Departementets svar
+
+Formålet med pbl. § 29-11 er å sikre at bygningsmyndighetene har hjemmel til å avslå søknad om tiltak dersom dette tiltaket fører til at krav som det offentlige har stilt i tidligere gitte tillatelser ikke lenger oppfylles, med den konsekvens at det oppstår ulovlige forhold etter plan- og bygningsloven på f.e
+---
+FILE 9: 11/1426-3
+TITLE: § 21-9 - Om bortfall av tillatelse og spørsmål om ferdigattest
+BODY: Vi viser til e-post av 26.05.2011 med purring av 19.10.2011. Henvendelsen gjelder spørsmål om ferdigattest og bruk av bolig, bl.a. hvilken hjemmel man har i ny lov til å nekte noen å ta i bruk et tiltak uten at det foreligger midlertidig brukstillatelse eller ferdigattest. I tillegg spørres det om hva som blir fristen for igangsetting etter plan- og bygningsloven (pbl.) § 21-9 i tilfeller hvor tiltakshaver søker om endring av en allerede gitt tillatelse. Dersom fristen løper fra det opprinnelige vedtaket, stilles det også spørsmål om hvor dette fremkommer i loven. Departementet beklager den sene tilbakemeldingen.
+
+Det gjøres oppmerksom på at Departementet uttaler seg kun på generelt grunnlag.
+
+Pbl. § 21-9 bortfall av tillatelseHensynet bak bestemmelsen i § 21-9 er at man skal sikre at godkjente byggearbeider kommer i gang innen rimelig tid etter at byggetillatelsen er gitt. Virkningen av overskridelsen av fristen er først og fremst at det må søkes på nytt.
+
+Selv om søknad om endring ik
+---
+FILE 10: 15/3974-2
+TITLE: § 21-9 - Om bortfall av tillatelse og begjæring om omgjøring
+BODY: Vi viser til brev av 7. september 2015 fra Fylkesmannen i Oslo og Akershus. Henvendelsen gjelder forståelsen av plan- og bygningsloven (pbl.) § 21-9 om bortfall av tillatelse. Departementet beklager sen tilbakemelding.
+
+Det følger av pbl. § 21-9 at en tillatelse faller bort der tiltaket ikke er satt i gang senest 3 år etter at tillatelsen er "gitt". Spørsmålet Fylkesmannen ønsker tilbakemelding på er om det løper en ny treårsfrist der Fylkesmannen har fattet beslutning om å ikke etterkomme begjæring om omgjøring etter forvaltningsloven (fvl.) § 35. Fylkesmannen har vist til et konkret tilfelle der de vurderte en sak på nytt, men traff beslutning om ikke å omgjøre vedtaket. Asker kommune la da til grunn at sterke rimelighetshensyn tilsa at treårsfristen beregnes fra Fylkesmannens beslutning om ikke å omgjøre tillatelsen.
+
+Departementets vurdering:
+
+Oppheving av vedtak – ny tidsfrist gjelder
+
+Situasjonen som Fylkesmannen tar opp reguleres ikke særskilt av plan- og bygningsloven. Departem
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

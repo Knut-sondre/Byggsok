@@ -1,0 +1,69 @@
+{
+  "batch_number": 27,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "20/568-2",
+    "20/6894-2",
+    "21/2992-6",
+    "21/5393-2",
+    "22/2641-4",
+    "24/183-4",
+    "11/2390-2",
+    "11/975-2",
+    "14/1518-7",
+    "17/1339-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-568-2.md",
+      "case_reference": "20/568-2",
+      "title": "§ 32-5 - Departementet svarer på spørsmål om fakturering av løpende mulkt ved oversittet pålegg om retting med tvangsmulkt etter plan- og bygningsloven § 32-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-6894-2.md",
+      "case_reference": "20/6894-2",
+      "title": "§§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven §§ 32-3 og 32-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2021-21-2992-6.md",
+      "case_reference": "21/2992-6",
+      "title": "§ 32-8 - Bruk av administrativ foretakssanksjon (overtredelsesgebyr) - Orientering om dom fra Høyesterett"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2021-21-5393-2.md",
+      "case_reference": "21/5393-2",
+      "title": "§ 32-8 første ledd bokstav f, jf. byggesaksforskriften (SAK10) § 16-1 første ledd bokstav h - Svar på henvendelse om overtredelsesgebyr"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2022-22-2641-4.md",
+      "case_reference": "22/2641-4",
+      "title": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2024-24-183-4.md",
+      "case_reference": "24/183-4",
+      "title": "§ 32-3 og § 21-10 - Om adgangen til å gi pålegg om innsending av søknad om ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2011-11-2390-2.md",
+      "case_reference": "11/2390-2",
+      "title": "§ 20-2 - Om hva som er bebygd eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2011-11-975-2.md",
+      "case_reference": "11/975-2",
+      "title": "§ 20-1 - Unntak fra søknadsplikt for etablering av drikkevanns- og energibrønner"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2014-14-1518-7.md",
+      "case_reference": "14/1518-7",
+      "title": "§ 20-5 - Om muligheten for å unnta mindre tiltak fra søknadsplikt, og om festegrunn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2017-17-1339-2.md",
+      "case_reference": "17/1339-2",
+      "title": "Generelt om forenklinger og regelverket om unntak fra søknadsplikt, og særlig om garasje, tilbygg, veranda, terrasse og balkong."
+    }
+  ]
+}

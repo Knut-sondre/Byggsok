@@ -1,0 +1,164 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 1/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 
+TITLE: §§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1
+BODY: Vår referanse:
+
+23/5451
+
+Kommunal- og distriktsdepartementet viser til henvendelse fra Karmøy kommune i e-post datert 07.11.2023.
+
+I henvendelsen stilles det spørsmål om kommunen kan fremme krav om utbedring av et mangelfullt veianlegg til utbygger med hjemmel i plan- og bygningslovens (pbl.) § 23-3 syvende ledd. Det stilles også spørsmål om pbl. § 23-3 syvende ledd er en selvstendig påleggshjemmel. Videre stilles det spørsmål om kommunen kan kreve bankgaranti ved overtakelse av veianlegg.
+
+Vi vil bemerke at vi svarer på henvendelsen på generelt grunnlag, og tar utgangspunkt i kommunens rolle som plan- og bygningsmyndighet når vi svarer på spørsmålene.
+
+Departementets svar
+
+1. Kan kommunen fremme krav om utbedring eller retting av veianlegg til utbygger?
+
+Pbl. § 23-3 gjelder krav til ansvarlig foretak og ansvarets omfang og varighet. Utgangspunktet er at ansvarsretten opphører når ferdigattest er gitt. Pbl. § 23-3 syvende ledd, som kommunen viser til, er et unntak fra dette utgangspunk
+---
+FILE 2: 11/752-2
+TITLE: § 23-3 - Om fristen på fem år for å gi pålegg om retting eller utbedring etter at ferdigattest er gitt
+BODY: Som du viser til i din e-post er ikke dette omtalt i forarbeidene til ny lov. Etter departementets oppfatning er utgangspunktet at det er den endelige ferdigattesten som gjelder. Før dette tidspunktet er det etter departementets oppfatning verken formelt eller reelt gitt en gyldig ferdigattest dersom denne trekkes tilbake. Et vedtak om utstedelse av ferdigattest kan omgjøres dersom det anses som ugyldig, jf. forvaltningsloven § 35 første ledd bokstav c. En relevant ugyldighetsgrunn kan være at utstedelsen av ferdigattesten er basert på feil faktum, for eksempel feil sluttdokumentasjon. Dersom vedtak om å utstede ferdigattest anses å være ugyldig, kan kommunen gi pålegg til det ansvarlige foretak uavhengig av femårsregelen.
+
+Hvis en ferdigattest er trukket tilbake på feil grunnlag, og dette repareres i en klageomgang, vil det være den opprinnelige ferdigattesten som er utgangspunktet for fristberegningen. Dette fordi denne da anses som gyldig.
+
+Vårt standpunkt er således at det etablere
+---
+FILE 3: 15/4533-2
+TITLE: § 23-1 Tilbakemelding på henvendelse om muligheten for å unnta fra krav om ansvarsrett ved etablering av asylmottak
+BODY: 15/4533-2
+
+Vi viser til din e-post og telefonhenvendelse av 8. oktober.
+
+I forbindelse med bruksendring av sykehus til asylmottak, stiller du spørsmål om kommunen kan/bør frita fra krav om ansvarlige foretak for blant annet prosjektering av brannsikkerhet, kontroll av denne, samt eventuell utførelse. Det er opplyst at formålet med å frita fra kravet om ansvarsrett er å sikre hurtigere behandling av søknaden.
+
+Ansvaret for å behandle saker etter plan- og bygningsloven er gjennom plan- og bygningsloven delegert til kommunene. Vi gjør derfor oppmerksom på at vi ikke har anledning til å gå inn i vurderinger av saker som ligger til behandling i kommunen, herunder hvordan en konkret byggesak skal løses. Vi vil i det følgende gi noen generelle merknader til henvendelsen.
+
+Kommunen har adgang til å unnta fra krav om ansvarsrett der dette er "unødvendig".
+
+Utgangspunktet etter plan- og bygningsloven er at søknadspliktige tiltak skal forestås av foretak med ansvarsrett, se pbl. § 20-3. Det er ik
+---
+FILE 4: 16/1798-2
+TITLE: § 23-8 - Departementets tolkingsuttalelse om personlig ansvarsrett som selvbygger, jf. pbl. § 23-8 andre ledd og SAK §§ 6-8 og 12-1
+BODY: Vi viser til henvendelse av 16.04.2016. I henvendelsen ønsker Oslo kommune, Plan- og bygningsetaten en uttalelse om hvilke krav som stilles for personlig ansvarsrett som selvbygger. Henvendelsen har sin bakgrunn i Fylkesmannen i Oslo og Akershus sitt vedtak av 08.03.2016 hvor fylkesmannen opphevet kommunens avslag på søknad om personlig ansvarsrett som selvbygger. Departementet beklager lang saksbehandlingstid.
+
+Departementet er øverste bygningsmyndighet med ansvar for plan- og bygningsloven med tilhørende forskrifter, og gir generell veiledning og fortolkning om hvordan plan- og bygningslovgivningen er å forstå.
+
+Innledningsvis vil vi kort gjengi hovedtrekkene i ansvarsrettsystemet og gjeldende regelverk:
+
+Ansvarsrettsystemet er en sentral bærebjelke i bygningslovgivningen, og ble innført ved endringer av plan- og bygningsloven, iverksatt 1. juli 1997. Systemet er videreført i ny lov om planlegging og byggesaksbehandling (plan- og bygningsloven), iverksatt 1. juli 2010. Hovedregelen e
+---
+FILE 5: 16/5523-2
+TITLE: Departementet besvarer henvendelse om sentral godkjenning ifm. avslag på fornyelse av godkjenningsområder for bl.a. utførelse
+BODY: Vi viser til din henvendelse av 29.12.2016, stilet til statsråd Jan-Tore Sanner. I forståelse med politisk ledelse besvares henvendelsen administrativt. Vi beklager den sene tilbakemeldingen.
+
+Du beskriver at ett av dine foretak har fått avslag på godkjenningsområder i forbindelse med søknad om fornying av sentral godkjenning, innenfor bl.a. funksjonen utførende. Det vises til at DiBK i sitt vedtak har lagt til grunn at for å kunne få sentral godkjenning for utførelse av arbeider i tiltaksklasse 1, er det ikke tilstrekkelig at foretaket har personell med ingeniørutdanning, men at det i tillegg kreves fag-/svennebrev. Etter din mening er dette uttrykk for en ny praksis i den sentrale godkjenningsordningen.
+
+Departementet er øverste bygningsmyndighet med ansvar for plan- og bygningsloven med tilhørende forskrifter, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå.
+
+Departementet bemerker
+
+1. Endringer i sentral godkjenning
+---
+FILE 6: 17/4308-2
+TITLE: Departementet besvarer henvendelse om ansvarsrett for prosjektering og utførelse ifm. leveranse av utstyr
+BODY: Vi viser til telefonsamtale og e-post av 22. september 2017. I henvendelsen fremkommer det at foretaket opplever problemer i forbindelse med leveranse av maskiner iht. entreprise, i dette tilfelle kraner og løftebord. Foretaket blir møtt med krav om å søke ansvarsrett for prosjektering og utførelse. Det opplyses at foretaket er maskinleverandør av produkter iht. maskinforskriften.
+
+Departementet er sentral bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag.
+
+Det følger av plan- og bygningsloven (pbl.) § 23-1 at tiltakshaver er ansvarlig for at tiltak utføres i samsvar med de krav som følger av bestemmelser gitt i eller i medhold av denne lov. Videre følger det at tiltak som omf
+---
+FILE 7: 18/1449-2
+TITLE: § 24-1 - Om forhåndsvarsel av uavhengig kontroll etter SAK10 § 14-3
+BODY: Departementet uttaler at det må vurderes konkret i hver enkelt sak om det er behov for forhåndsvarsling eller nærmere utredning før krav om uavhengig kontroll fra kommunen, jf. pbl. § 24-1 første ledd bokstav b) og SAK10 § 14-3. Departementet presiserer at krav om uavhengig kontroll er å anse som et enkeltvedtak.
+
+Vi viser til e-post 7. mars 2018, videresendt av DiBK. I e-posten spør kommunen om krav om uavhengig kontroll etter SAK10 § 14-3 skal forhåndsvarsles.
+
+Generelt om SAK10 § 14-3 Kommunen kan stille krav om  uavhengig kontroll etter en konkret vurdering, jf. pbl § 24-1 første ledd b) og SAK10 § 14-3. Krav om uavhengig kontroll etter SAK10 § 14-3 er å anse som et enkeltvedtak.
+
+Kravet til forhåndsvarsling
+
+Hovedregelen er at enkeltvedtak skal forhåndsvarsles hvis ikke parten "ved søknad eller på annen måte" allerede har uttalt seg i saken, jf. forvaltningsloven (fvl.) § 16 første ledd. Videre skal saken være tilstrekkelig opplyst/utredet til at saken kan avgjøres, jf. fvl. § 17.
+---
+FILE 8: 18/2402-6
+TITLE: §§ 23-3 og 32-10 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 02.05.2019. Fratagelse av ansvarsrett - Majorstuveien - Oslo kommune
+BODY: Vi viser til oversendelse av 13. desember 2019 fra Fylkesmannen i Oslo og Viken.
+
+AVGJØRELSE
+
+Kommunal- og moderniseringsdepartementet tar ikke til følge anmodning om å omgjøre Fylkesmannen i Oslo og Viken sitt vedtak av 2. mai 2019.
+
+Sakens bakgrunn
+
+Vi legger til grunn at saksforholdet er kjent for partene, og gjengir derfor kun hovedtrekkene i den tidligere behandlingen.
+
+Tillatelse til bruksendring og erklæring av ansvarsrett
+
+Kommunen ga 9. juli 2013 rammetillatelse til bruksendring av loft til bolig og fasadeendring i Majorstuveien ... . I igangsettingstillatelser for deler av tiltaket, datert 19. oktober 2015, fremgår det at ... Arkitekter AS (heretter ...) hadde ansvarsrett for følgende områder:
+
+- Kontroll: PRO bygningsfysikk. Tkl.2.
+- Kontroll: PRO konstruksjonssikkerhet. Tkl. 2.
+- Kontroll: PRO brannsikkerhet. Tkl. 2.
+- Kontroll: UTF brannsikkerhet. Tkl. 2
+
+Tilsyn med ...
+
+Plan- og bygningsetaten i Oslo (heretter PBE) gjennomførte 2. mars 2017 tilsyn med ... . I tilsynsrappo
+---
+FILE 9: 23/3661-3
+TITLE: § 23-8 og SAK10 § 6-8 - Departementet svarer på spørsmål om selvbyggerinstituttet
+BODY: Vi viser til deres henvendelse av 20. juni 2023, oversendt til oss fra Direktoratet for byggkvalitet den 7. juli 2023.
+
+Henvendelsen gjelder selvbyggerinstituttet. Dere stiller spørsmål om reglene for kommunens adgang til å godkjenne person for ansvarsrett som selvbygger også gjelder ved bruksendring fra «annen bygningstype» til enebolig eller fritidsbolig.
+
+Departementet gjør innledningvis oppmerksom på at vi ikke tar stilling til enkeltsaker som ikke er til behandling i departementet. Vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+- Innledning
+
+Det følger av byggesaksforskriften (SAK10) § 6-8 første ledd, jf. plan- og bygningsloven (pbl.) § 23-8 annet ledd at kommunen, på nærmere bestemte vilkår, kan godkjenne person for ansvarsrett som selvbygger av egen bolig eller fritidsbolig. Det fremgår av forarbeidene til loven at det må være tale om ene- eller fritidsbolig til eget bruk[1]. Videre fremgår det av SAK10 § 6-8 annet ledd at ansvarsrett kun kan gis for fagom
+---
+FILE 10: 
+TITLE: § 29-4 - Måling av avstand til nabogrense og TEK17 § 6-2
+BODY: Vår referanse:
+
+24/2387
+
+Vi viser til e-post av 5. juni 2024, der du ber departementet avklare to problemstillinger knyttet til tolkningen av plan- og bygningsloven (pbl.) § 29-4 andre ledd, jf. byggteknisk forskrift (TEK17) §§ 6-2 og 6-3. Du har lagt ved en utredning fra Sintef som redegjør for problemstillingene. Departementet beklager lang saksbehandlingstid.
+
+Vi gjør innledningsvis oppmerksom på at vi ikke kan uttale oss om en pågående sak som ikke er til klage- eller omgjøringsbehandling i departementet. Vi svarer på generelt grunnlag.
+
+Departementets svar
+
+1. Byggverk med avtrapping
+
+Du spør for det første om et bygg med avtrapping, der gesimshøyden fire meter fra nabogrensen er åtte meter, og gesimshøyden seks meter fra nabogrensen er tolv meter, vil være i samsvar med avstandskravet i pbl. § 29-4 andre ledd.
+
+Departementet har tidligere avgitt en uttalelse (sak 12/1058-3) som avklarer dette spørsmålet. Uttalelsen ligger vedlagt. Der står det blant annet:
+
+«Ved tilbaketrukket ta
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

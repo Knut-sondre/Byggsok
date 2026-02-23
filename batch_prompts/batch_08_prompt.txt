@@ -1,0 +1,149 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 8/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 13/1048-2
+TITLE: § 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving
+BODY: Vi viser til henvendelse av 10. april vedrørende ovennevnte. Departementet beklager sen tilbakemelding.
+
+Henvendelsen gjelder spørsmål om hvem som er rett adressat for et pålegg om sikring/riving etter plan- og bygningsloven (pbl) § 31-3. Det er tre ulike parter i saken, hhv. grunneier, den opprinnelige eier av den aktuelle bygningen samt kjøper av arealet som bygningen er oppført på. Samtlige parter er tilskrevet og har i sine svar opprettholdt uenigheten om hvem som i dag er eier av den aktuelle bygningen.
+
+Departementet gjør innledningsvis oppmerksom på at vi ikke kan uttale oss om konkrete byggesaker som er til behandling hos kommunen eller Fylkesmannen. Vårt svar gis derfor på generelt grunnlag.
+
+Hjemmelsgrunnlag for pålegg om riving
+
+Vi har merket oss at det er opplyst at det er gitt pålegg om sikring/riving etter pbl § 31-3. For ordens skyld gjør vi oppmerksom på at påleggshjemmelen i § 31-3 annet ledd ikke omfatter riving, kun sikring og istandsetting, dvs. iverksetting av tilt
+---
+FILE 2: 14/6652-2
+TITLE: § 31-2  - Om uforholdmessige kostnader og forståelsen av fjerde ledd
+BODY: Vi viser til henvendelse av 23. oktober fra Plan- og bygningsetaten i Oslo (PBE) hvor det anmodes om uttalelse til plan- og bygningsloven (pbl.) § 31-2 fjerde ledd, herunder terskelen for hva som anses å være uforholdsmessige kostnader etter pbl. § 31-2 fjerde ledd.
+
+Henvendelsen har sin bakgrunn i en søknad om fritak fra krav om trinnfri atkomst til 1. etg. i form av installasjon av trappeheis i St. Halvards gate 12, jf. byggteknisk forskrift (TEK10) § 12-4. Kommunen avslo søknaden da vilkårene for å gi unntak fra TEK10 § 12-4 i medhold av pbl. § 31-2 fjerde ledd ikke ble ansett for å være oppfylt. Etter klage fra tiltakshaver på avslaget kom Fylkesmannen til at kravet til trinnfri adkomst i TEK 10 § 12-4 kunne utelates i denne saken og opphevet kommunens vedtak. Fylkesmannen la til grunn at kravet om trinnfri adkomst, som utgjorde 9 % av de totale kostnadene av tiltaket, var en uforholdsmessig kostnad i den konkrete saken, og kom dermed til at vilkårene for å unntak fra tekniske krav
+---
+FILE 3: 15/1054-2
+TITLE: §§ 31-3 og 33-1 - Departementet besvarer spørsmål om forståelsen av plan- og bygningsloven §§ 31-3 (sikring og istandsetting) og 31-3 (gebyr)
+BODY: Svar på to spørsmål om lovens hjemmel til å gebyrlegge arbeid med å gi pålegg om sikring og istandsetting, og mulighet til å gi tvangsmulkt. Merk at saken er omtalt i to brev - disse er lenket til hverandre (se 'relasjon' i margen på hvert brev).
+
+Departementet viser til e-post av 24. februar 2015. I e-posten bes departementet om å besvare to spørsmål.  Vi beklager at det har tatt lengre tid å besvare henvendelsen enn det som ble forespeilet.
+
+Spørsmål 1
+
+Spørsmålet er om kommunen med hjemmel i pbl. § 33-1 kan gebyrlegge arbeid med å gi pålegg om sikring og istandsetting, jf. § 31-3 annet ledd.
+
+Bestemmelsens ordlyd
+
+Av ordlyden i § 33-1 fremkommer det at følgende arbeid kan gebyrbelegges:
+
+1)     Behandling av søknad om tillatelse
+
+2)     Utferdigelse av kart og attester
+
+3)     Andre arbeid som det etter plan- og bygningsloven eller forskrift påhviler kommunen å utføre, herunder behandling av private planforslag.
+
+I og med at kommunen har en plikt til å følge opp ulovligheter jf. pbl
+---
+FILE 4: 18/5344-13
+TITLE: § 31-3 Departementet besvarer spørsmål om pbl § 31-3 gjelder for offentlig veganlegg (vegbane, vegfylling mv)
+BODY: Vi viser til din e-post datert 27. februar 2019.
+
+Spørsmålet er om kommunen kan bruke plan- og bygningsloven (pbl.) § 31-3 til å pålegge eier av en fylkesveg å sikre veganlegget, eventuelt bare vegfyllingen. Det stilles i denne forbindelse spørsmål ved om veganlegget/vegfyllingen omfattes av vilkåret "byggverk", jf. pbl. § 31-3 første ledd.
+
+Bakgrunnen for spørsmålet er etter det opplyste en fylkesveg der vegfyllingen er ustabil og det er fare for utrasinger mot boligbebyggelse som ligger ved foten av fyllingen.
+
+Vi orienterer innledningsvis om at departementets uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+- Innledning
+
+Vi viser innledningsvis til vårt tidligere svar på deres spørsmål om kommunen har hjemmel i plan- og bygningsloven til å pålegge eier av en fylkesveg å utføre sikringstiltak dersom veganlegget utgjør en fare for omgivelsene. Svaret er datert 20. desember 2018.
+
+I uttalelsen la vi til grunn at plan- og bygningsloven § 31-3 ikke gir hjemmel for å pålegge sikr
+---
+FILE 5: 22/1943-2
+TITLE: § 20-1 - Om bruksendring av eldre bygning og mulighet for unntak fra tekniske krav etter § 31-2
+BODY: Vi viser til dine e-poster av 2. og 4. februar 2022 med spørsmål om bruksendring av bygning og hvilke krav som gjelder.
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er derimot lagt til kommunene og statsforvalterne. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Bruksendring er søknadspliktig
+
+Plan- og bygningsloven (pbl.) §§ 20-2, jf. 20-1 første ledd bokstav d stiller krav om søknadsplikt ved bruksendring. Det sentrale hensynet bak søknadsplikten for bruksendring er at kommunen skal få mulighet til å vurdere om den påtenkte bruken berører hensyn som plan- og bygningsloven skal ivareta. Ny bruk kan medføre nye krav til tiltaket eller bruken av byggverket, for eksempel knyttet til brannsikkerhet eller påvirkning på omgivelsene. Kommunens terskel for å kun
+---
+FILE 6: 22/4185-2
+TITLE: § 31-2 - Om § 29-1, § 29-2 og § 29-4 er relevante krav ved oppføring av tilbygg
+BODY: Vi viser til e-post av 5. mai 2022 med spørsmål om plan- og bygningsloven §§ 29-1, 29-2 og 29-4 ved oppføring av et tilbygg.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Relevante krav gjelder ved tilbygg
+
+Plan- og bygningsloven (pbl.) § 31-2 regulerer hvilke krav som gjelder ved arbeid på eksisterende bygg, og fastslår at tiltak på eksisterende bygg skal utføres i samsvar med regelverket. Bestemmelsen må ses i sammenheng med pbl. § 20-1 som nevner hvilke type tiltak som er omfattet av byggesaksbestemmelsene. Lovgivningens materielle krav, herunder byggesaksregler, plankrav og tekniske krav må følges dersom tiltaket er omfattet av pbl. 20-1. Tilbygg er et slikt tiltak, jf. pbl. § 20-1 første ledd bokstav a.
+
+Utgangspunktet etter pbl. § 31-2 er at lovens materielle krav gjelder for de deler av byggverket som det aktuelle tiltaket omfatter så langt de er relevante. Hva som er relevante krav må vurderes konkret. Oppfyllelsen
+---
+FILE 7: 22/6880-2
+TITLE: § 31-2 - Om hvilke tiltak som omfattes fjerde ledd
+BODY: Spørsmål om hvilke tiltak som omfattes av plan- og bygningsloven § 31-2 fjerde ledd.
+
+Vi viser til e-post av 24. oktober 2022 med spørsmål om hvilke tiltak som omfattes av plan- og bygningsloven § 31-2 fjerde ledd.
+
+Departementet tar ikke stilling til konkrete saker, og svarer på generelt grunnlag.
+
+Relevante tekniske krav gjelder ved tiltak på eksisterende bygg
+
+Plan- og bygningsloven (pbl.) § 31-2 regulerer hvilke krav som stilles ved arbeid på eksisterende bygg, og fastslår at tiltak skal utføres i samsvar med regelverket. Bestemmelsen må ses i sammenheng med pbl. § 20-1. Lovgivningens materielle krav, herunder byggesaksregler, plankrav og tekniske krav må følges dersom tiltaket er omfattet av pbl. § 20-1. Oppdeling eller sammenføyning av bruksenheter i bolig er et tiltak etter pbl. § 20-1 første ledd bokstav g. Utgangspunktet er da at tekniske krav gjelder for de deler av byggverket som det aktuelle tiltaket omfatter så langt de er relevante. Hva som er relevante krav må vurderes k
+---
+FILE 8: 22/7841-2
+TITLE: Departementet svarer på henvendelse om ikrafttreden av nye bestemmelser i plan- og bygningsloven kapittel 31
+BODY: Spørsmål om hvilken virkning den nye unntaksbestemmelsen i pbl. § 31-4 får for byggesøknader som allerede er innsendt, men først blir behandlet etter at lovendringen trer i kraft.
+
+Vi viser til e-poster av 12. og 19. desember 2022. Du viser til at nye bestemmelser i plan- og bygningsloven (pbl.) kapittel 31 trer i kraft fra 1. januar 2023, og spør om hvilken virkning den nye unntaksbestemmelsen i pbl. § 31-4 får for byggesøknader som allerede er innsendt, men først blir behandlet etter at lovendringen trer i kraft.
+
+Det er ikke gitt overgangsbestemmelse for lovendringene i pbl. kapittel 31. Utgangspunktet er da at det er rettstilstanden på vedtakstidspunktet som skal legges til grunn i byggesaken. Regelverket som gjelder på dette tidspunktet, må da oppfylles. Ved behandling av søknader som er delt opp i søknad om rammetillatelse og igangsettingstillatelse, vil vedtakstidspunktet for rammetillatelsen være avgjørende også for hvilke krav som kan stilles til en igangsettingstillatelse[1].
+---
+FILE 9: 23/5906-2
+TITLE: § 31-14 - Om kommunens mulighet for å koordinere og pålegge tiltak for å ivareta overvann i bebygde områder
+BODY: Vår referanse:
+
+23/5906-2
+
+Vi viser til brev datert 29. november 2023. I henvendelsen stilles en rekke spørsmål om kommunens muligheter for å kreve tiltak for håndtering av overvann i allerede bebygde områder.
+
+Departementet informerer innledningsvis om at vi ikke tar stilling til konkrete enkeltsaker, men uttaler oss på generelt grunnlag om hvordan plan- og bygningslovgivningen er å forstå.
+
+1. Generelt om ny § 31-14 i plan- og bygningsloven
+
+1.1. Innledning
+
+Plan- og bygningsloven (pbl.) § 31-14 gir kommunen hjemmel til å pålegge eier eller fester av en helt eller delvis bebygd eiendom å gjennomføre tiltak mot overvann, der overvann fra bebyggelsen kan medføre fare for skade eller vesentlig ulempe på person, eiendom eller miljø. Utgangspunktet etter plan- og bygningsloven er at et tiltak oppført i tråd med regelverket og tillatelsen (eksisterende bebyggelse), lovlig kan benyttes slik de ble godkjent. Ny pbl. § 31-14 bryter med dette utgangspunktet, og det er derfor klare, lovfestede
+---
+FILE 10: 
+TITLE: § 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan
+BODY: Vår referanse:
+
+23/5177
+
+Vi viser til brev av 24. oktober 2023 fra Statsforvalteren i Oslo og Viken med spørsmål om plan- og bygningsloven (pbl.) § 29-2 gir hjemmel for å avslå et tiltak som sådan, i tilfeller der plangrunnlaget ikke inneholder angitt formål eller objektive bestemmelser som er til hinder for tiltaket. Spørsmålet knytter seg i hovedsak til fasadeendringer og mindre tilbygg som etablering av utvendige heisløsninger, balkonger etc. Videre viser vi til merknader fra Plan- og bygningsetaten i Oslo kommune datert 17. januar 2024, og e-poster fra beboere i Sars’ gate 2A og 2B datert 29. februar 2024 og 24. mai 2024. Vi viser også til Statsforvalteren sitt brev av 15. juni 2024 med spørsmål om status for lovtolkning. Departementet beklager lang saksbehandlingstid.
+
+Departementet kan bistå med generell fortolkning av lover som tilhører vårt ansvarsomårde, blant annet plan- og bygningsloven. Vi tar imidlertid ikke stilling til enkeltsaker, og svarer derfor på henvendelsen på gen
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

@@ -1,0 +1,69 @@
+{
+  "batch_number": 26,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "13/1672-2",
+    "13/2629-2",
+    "14/2837-2",
+    "14/6631-7",
+    "17/3005-2",
+    "18/3286-2",
+    "19/1856-8",
+    "19/4093-4",
+    "20/157-2",
+    "20/4795-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-1672-2.md",
+      "case_reference": "13/1672-2",
+      "title": "§ 32-8 - Klargjøring av forholdet mellom pbl. § 32-8 og byggesaksforskriften § 16-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-2629-2.md",
+      "case_reference": "13/2629-2",
+      "title": "§ 32-8 og § 34-4 - Varsling av overtredelsesgebyr og organisering av kommunen for tilsyn og ilegging av overtredelsesgebyr etter pbl."
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2014-14-2837-2.md",
+      "case_reference": "14/2837-2",
+      "title": "§ 32-1 - Om adgangen til å unnlate å forfølge overtredelser av mindre betydning og om klageinstansens kompetanse (NB! Historisk)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2014-14-6631-7.md",
+      "case_reference": "14/6631-7",
+      "title": "§ 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2017-17-3005-2.md",
+      "case_reference": "17/3005-2",
+      "title": "§§ 32-2, 32-3 og 32-4 - Departementet besvarer spørsmål om pbl. §§ 32-2, 32-3 og 32-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2018-18-3286-2.md",
+      "case_reference": "18/3286-2",
+      "title": "§ 32-1 - Om adgangen til å omgjøre en avgjørelse om å ikke forfølge ulovlighet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2019-19-1856-8.md",
+      "case_reference": "19/1856-8",
+      "title": "§§ 32-8 og 32-9 - Departementet svarer på spørsmål om ansvar etter plan- og bygningsloven § 32-8 og § 32-9"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2019-19-4093-4.md",
+      "case_reference": "19/4093-4",
+      "title": "§ 32-3 m.fl. - Departementet besvarer spørsmål om adressat for forhåndsvarsel og vedtak etter plan- og bygningsloven kapittel 32"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-157-2.md",
+      "case_reference": "20/157-2",
+      "title": "§ 32-5 og SAK § 1-5 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.10.2017 - Pålegg og tvangsmulkt for plassering av husbåt - Oslo kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-4795-3.md",
+      "case_reference": "20/4795-3",
+      "title": "§ 32-10 Svar på spørsmål om plan- og bygningsloven § 32-10 første ledd gjelder ved pålegg og tvangsmulkt"
+    }
+  ]
+}

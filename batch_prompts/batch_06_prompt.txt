@@ -1,0 +1,123 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 6/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 22/5049-8
+TITLE: § 21-9 - Departementet besvarer spørsmål om suspensjon av frist for bortfall av tillatelse etter plan- og bygningsloven § 21-9 første ledd
+BODY: Vi viser til Statsforvalterens henvendelse av 16. juni 2022, og til kommentarer fra Advokatfirmaet Thommessen AS av 1. juli 2022 og Arntzen de Besche Advokatfirma AS av 27. september 2022. Departementet beklager lang saksbehandlingstid.
+
+Henvendelsen gjelder plan- og bygningsloven (pbl.) § 21-9 første ledd første punktum om bortfall av tillatelse. Statsforvalteren spør om fristen for bortfall av en rammetillatelse kan suspenderes der kommunen i vedtaket om igangsettingstillatelse beslutter utsatt iverksetting av denne i medhold av forvaltningsloven (fvl.) § 42.
+
+Spørsmålet har oppstått i forbindelse med en konkret sak som ligger til klagebehandling hos Statsforvalteren. Departementet bemerker at uttalelsen gis på generelt grunnlag, og at vi ikke tar stilling til den konkrete saken.
+
+Departementets konklusjon
+
+Departementet legger under tvil til grunn at fristen for bortfall av en rammetillatelse anses som avbrutt der kommunen i vedtaket om igangsettingstillatelse beslutter utsatt iverk
+---
+FILE 2: 10/818-2
+TITLE: § 31-2 - Om videreføring av pbl.85 § 87
+BODY: Vi viser til Miljøverndepartementets oversendelse av henvendelse fra Fylkesmannen i Oslo og Akershus av 15.03.10.
+
+Kommunal- og regionaldepartementet anser i utgangspunktet Miljøverndepartementet  å være øverste myndighet når det gjelder forhold knyttet til tiltak i strid med gjeldende reguleringsplan. Vi forholder oss derfor til avgrensningen som Miljøverndepartementet har foretatt i sitt oversendelsesbrev, og uttaler oss om forståelsen av plan- og bygningsloven av 1985 (pbl.85) § 87 nr. 1 og 2. Vi gjør oppmerksom på at departementet kun uttaler seg på generelt grunnlag og ikke kan ta stilling til konkrete saker som ikke foreligger til behandling gjennom ordinær klage.
+
+Departementet avgrenser uttalelsen til hvorvidt et ”påbygg” som i seg selv ikke medfører en økning i bebygd areal (BYA) vil kunne medføre at et eksisterende bygg, som i seg selv er i strid med en reguleringsplan, kommer ”ytterligere i strid med reguleringsplan” etter pbl § 87 nr. 1 og 2.
+
+Bestemmelsen i pbl § 87 nr. 1
+---
+FILE 3: 11/751-2
+TITLE: § 34-4 fjerde ledd tredje punktum - Overgangsbestemmelsen i plan- og bygningsloven - søknad om endring
+BODY: Spørsmålet dreier seg om tilfeller der en sak er startet etter plan- og bygningsloven av 1985 (pbl.85), eksempelvis med en tillatelse etter pbl.85 § 93, og det etter 1. juli 2010 sendes en søknad om endring av det godkjente tiltaket. Skal slik endringssøknad behandles etter pbl.85 eller pbl.2008?
+
+Det følger av pbl. § 34-4 fjerde ledd tredje punktum at ”(s)aker om tillatelse etter §§ 93 eller 106a sendt kommunen før loven er trådt i kraft, skal for hele tiltaket behandles etter de tidligere reglene for behandling av slikte saker.”  Som påpekt i e-posten uttales det i rundskriv H-01/10 at "[s]øknader som kommunen mottar fra og med 1. juli 2010 skal behandles etter saksbehandlingsreglene i ny byggesaksdel av plan- og bygningsloven", og at det her ikke gjøres unntak for endringssøknader. Videre at det i rundskrivet uttales at "[n]ye søknader i eksisterende byggesaker påbegynt før 1. juli 2010, herunder søknad om ferdigattest og midlertidig brukstillatelse, behandles etter bestemmelsene i
+---
+FILE 4: 12/1270-3
+TITLE: § 20-1 - Om praksis ved ombygging/ bruksendring av bu/ uthus som ligger i LNF-område og i strandsonen
+BODY: Vi viser til Deres e-post av 11. september 2013. Med henvisning til en konkret sak knyttet til bruksendring av bu/uthus i et LNF-område viser De til at kommunen opererer med ulik praksis i samme typer saker. Slik vi forstår henvendelsen Deres anmoder De i den forbindelse om en generell uttalelse om hvordan reglene om bruksendring skal forstås.
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke tar stilling til konkrete saker som ikke foreligger til behandling i departementet gjennom ordinær klage. Departementet griper således ikke inn i enkeltsaker.
+
+Søknadspliktig bruksendring
+
+Krav til søknad om bruksendring er regulert plan- og bygningsloven § 20-1 første ledd bokstav d. Selve begrepet bruksendring er ikke definert i loven, men nærmere presisert i byggesaksforskriften (SAK10) § 2-1. Utgangspunktet er at når et bygg er oppført, skal det brukes til det formålet og på den måten det er gitt byggetillatelse til. Hvis byggverket skal brukes på en annen måte enn tidligere forutsat
+---
+FILE 5: 14/7093-2
+TITLE: § 20-1 - Om bruksendring og midlertidig brukstillatelse/ferdigattest
+BODY: Vi viser til henvendelse av 18. november 2014 med spørsmål knyttet til bruksendring.
+
+Slik vi forstår henvendelsen dreier det som en bygning, som opprinnelig var godkjent som bolig, og som deretter ble søkt bruksendret til næringsbygg etter plan- og bygningsloven av 1985. Det ble gitt tillatelse til bruksendring, herunder nødvendige ombygginger. Det ble imidlertid aldri søkt om midlertidig brukstillatelse eller ferdigattest. Til tross for dette ble bygget tatt i bruk som næringsbygg. Etter flere år har nå bygningen blitt tatt i bruk igjen som bolig. Det er i denne forbindelse stilt spørsmål om dette krever bruksendring av hele enheten, eller kun av de rom som ble oppført i forbindelse med den senere bruksendringen.
+
+Departementet har det sentrale forvaltningsansvaret for plan- bygningslovgivningen og gir generell veiledning og fortolkning om hvordan denne lovgivningen er å forstå. Vi gjør oppmerksom på at vi ikke kan ta stilling til konkrete enkeltsaker. Vårt svar er derfor gitt på gen
+---
+FILE 6: 15/1439-2
+TITLE: § 20-1 - Om hyblifisering og bruksendring
+BODY: 15/1439-2
+
+Vi viser til e-post av 17. mars. Henvendelsen knytter seg til en konkret sak som kommunen for tiden har til vurdering, som i korte trekk gjelder spørsmålet om endring fra bolighus til hybelhus er søknadspliktig etter plan- og bygningsloven.
+
+Ansvaret for å behandle saker etter plan- og bygningsloven er gjennom plan- og bygningsloven delegert til kommunene. Vi gjør derfor oppmerksom på at vi ikke har anledning til å gå inn i vurderinger av saker som ligger til behandling i kommunen, herunder  hvordan en konkret byggesak skal løses. Vi vil i det følgende gi noen generelle merknader til henvendelsen.
+
+1. Begrepene hybel/hybelhus/hyblifisering er ikke definert i byggteknisk forskrift
+
+I e-posten er det gitt uttrykk for at kommunen har problemer med å finne definisjon av begrepene hybel/hybelhus/hyblifisering. Det finnes ingen offisiell definisjon i byggteknisk forskrift av disse begrepene. Begrepet hybelhus ble tidligere brukt i byggeforskriftene av hhv. 1985 og 1987[1], men ute
+---
+FILE 7: 15/5579-2
+TITLE: Pbl.85 § 70 og § 87 - Om bruksendring fra tak til terrasse
+BODY: Vi viser til deres henvendelse datert 04.12.2015. Departementet beklager at det har tatt lang tid å besvare henvendelsen.
+
+Spørsmålet er om avstandskravet i plan- og bygningsloven av 1985 (pbl.) § 70 nr. 2 kommer til anvendelse på eksisterende bygning ved bruksendring fra tak til takterrasse i medhold av pbl. § 87 nr. 2 første ledd bokstav e.
+
+Fylkesmannen viser til en upublisert uttalelse fra Sivilombudsmannen, datert 13.11.2015, der Ombudsmannen har konkludert med at avstandskravet i pbl. 85 § 70 nr. 2 ikke kommer til anvendelse ved bruksendring av deler av eksisterende byggverk (fra tak til takterrasse) etter pbl. 85 § 87 nr. 2 første ledd, bokstav e. Ombudsmannen synes å legge til grunn at avstandsbestemmelsen gjelder for hele bygningen og at kravet dermed ikke er relevant når kun deler av bygningen bruksendres. Fylkesmannen har i denne forbindelse anmodet departementet om å redegjøre for sin tolkning av bestemmelsen.
+
+Departementet tar ikke stilling til konkrete enkeltsaker og utt
+---
+FILE 8: 16/524-2
+TITLE: § 29-5 - Om krav til forsvarlig planløsning ved bruksendring
+BODY: Vi viser til brev til Direktoratet for byggkvalitet datert 9. november 2015. Brevet ble oversendt til Kommunal- og moderniseringsdepartementet for besvarelse 28. januar 2016. Henvendelsen gjelder forståelsen av kravet til forsvarlig planløsning i plan- og bygningsloven (pbl.) § 29-5. Dere ber om en nærmere avklaring av hva som ligger i vilkåret "forsvarlig planløsning", herunder om en planløsning kan anses som forsvarlig dersom arealet ikke har intern forbindelse.
+
+Nærmere om kravet til forsvarlig planløsning
+
+Plan- og bygningsloven § 29-5 annet ledd lyder som følger: "Bygning med oppholdsrom for mennesker skal prosjekteres og utføres slik at krav til forsvarlig energibruk, planløsning og innemiljø, herunder utsyn, lysforhold, isolasjon, oppvarming, ventilasjon og brannsikring mv., blir oppfylt."
+
+Det generelle kravet til "forsvarlig planløsning" henger nært sammen med kravet til innemiljø, herunder utsyn og lysforhold. Forsvarlig planløsning er også viktig for å ivareta personsikkerhe
+---
+FILE 9: 16/603-2
+TITLE: § 20-1 - Om bruksendring av bygninger til asylmottak
+BODY: Vi viser til e-post av 3. februar 2016. Henvendelsen har sin bakgrunn i en sak hvor plassene i et desentralisert asylmottak er opplyst å skulle være en kombinasjon av både faste plasser og såkalte stykkprisplasser/variable plasser.
+
+Problemstillingen i e-posten er noe uklart formulert. Slik vi forstår den kan det synes som om kommunen mener at en kombinasjon med faste plasser og stykkprisplasser vil føre til at bruken med bare faste plasser, vil være i tråd med arealformålet boligbebyggelse. I kombinasjon med stykkprisplasser, vil derimot bruken måtte anses å falle inn under arealformålet offentlig og privat tjenesteyting. Departementet er i den forbindelse spurt om vi har noen erfaring med hvordan dette gjøres i praksis for å unngå bruksendring/dispensasjon hver gang det skjer endringer.
+
+Det er gitt sparsomt med opplysninger i e-posten. Det er derfor ikke klart for departementet hva som er kommunens nærmere begrunnelse for å skille mellom faste plasser og stykkprisplasser.
+
+Etter det
+---
+FILE 10: 17/3912-2
+TITLE: Svar på henvendelse om lovlig etablert bruk ved seksjonering av boenhet
+BODY: Vi viser til e-post av 31. august 2017 hvor du bl.a. ber om presisering av hvordan man dokumenterer lovlig etablert bruk ved søknad om seksjonering av boenhet. Departementet beklager sen tilbakemelding.
+
+Bakgrunnen for henvendelsen er innføringen av koblingsregelen mellom eierseksjonsloven og plan- og bygningsloven[1]. Koblingsregelen innebærer at ved søknad om seksjonering av boenhet må den som søker kunne dokumentere at boenheten er lovlig etter plan- og bygningsloven. Slik vi forstår e-posten din ønsker du avklaringer knyttet til hvordan man vurderer om langvarig bruk er lovlig, og i hvilken grad det kan stilles krav om oppgradering av bygningstekniske forhold.
+
+Vi gjør innledningsvis oppmerksom på at vår uttalelse er gitt på generelt grunnlag.
+
+1.     Langvarig bruk er ikke ensbetydende med lovlig bruk
+
+Spørsmål om lovligheten av gamle byggverk, herunder også opprettede boenheter[2], er en problemstilling som tidvis dukker opp. Det er i denne forbindelse viktig å være oppmerksom på
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

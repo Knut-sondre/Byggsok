@@ -1,0 +1,69 @@
+{
+  "batch_number": 22,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "23/5655-3",
+    "25/920-2",
+    "",
+    "11/814-2",
+    "11/988-2",
+    "12/1934-2",
+    "14/1327-2",
+    "14/5428-2",
+    "14/6352-3",
+    "14/7246-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-5655-3.md",
+      "case_reference": "23/5655-3",
+      "title": "§ 21-4 - Om kontroll av utregning av ytre rammer er byggesaksbehandling eller tilsyn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2025-25-920-2.md",
+      "case_reference": "25/920-2",
+      "title": "Om hvilket plangrunnlag som gjelder ved endringssøknad"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2010-.md",
+      "case_reference": "",
+      "title": "§ 20-1 - Om mur under 0,5 meter er tiltak etter plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2011-11-814-2.md",
+      "case_reference": "11/814-2",
+      "title": "§ 20-3 - Søknadsplikt ved omlegging av eksisterende privat stikkledning for vann og avløp"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2011-11-988-2.md",
+      "case_reference": "11/988-2",
+      "title": "§ 20-1 første ledd bokstav m - Om opprettelse og endring av eiendom, og særlig om grensejustering"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2012-12-1934-2.md",
+      "case_reference": "12/1934-2",
+      "title": "§ 20-1 - Om søknadsplikt for flytebrygge, og forskjellen mellom bygninger og byggverk"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-1327-2.md",
+      "case_reference": "14/1327-2",
+      "title": "§ 20-1 - Om \"anlegg\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-5428-2.md",
+      "case_reference": "14/5428-2",
+      "title": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-6352-3.md",
+      "case_reference": "14/6352-3",
+      "title": "§ 1-6, § 20-1, § 20-3 og § 29-4 - Hvilke regler i pbl. som gjelder ved bygging av terrasser og plattinger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-7246-2.md",
+      "case_reference": "14/7246-2",
+      "title": "§ 20-4 - Om bruk av overtredelsesgebyr etter pbl. dersom tiltaket behandles etter forskrift om veier for landbruksformål"
+    }
+  ]
+}

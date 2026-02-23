@@ -1,0 +1,69 @@
+{
+  "batch_number": 18,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "15/4970-2",
+    "16/5325-2",
+    "19/5053-3",
+    "",
+    "17/549-2",
+    "21/2860-2",
+    "",
+    "14/4467-4",
+    "",
+    "10/3101-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2015-15-4970-2.md",
+      "case_reference": "15/4970-2",
+      "title": "§ 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel 20 og vegloven § 30"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2016-16-5325-2.md",
+      "case_reference": "16/5325-2",
+      "title": "§ 28-1 Tilbakemelding på henvendelse om krav til grunnundersøkelser ved fradeling av tomter for boliger og fritidsboliger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2019-19-5053-3.md",
+      "case_reference": "19/5053-3",
+      "title": "§ 28-5 - Departementet svarer på spørsmål om tolking av plan- og bygningsloven § 28-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2010-.md",
+      "case_reference": "",
+      "title": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2017-17-549-2.md",
+      "case_reference": "17/549-2",
+      "title": "Forholdet mellom naturmangfoldloven § 44 og plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2021-21-2860-2.md",
+      "case_reference": "21/2860-2",
+      "title": "§§ 1-5 og 11-6 - Overgangsbestemmelse i kommuneplan"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/rekkefolgekrav/2010-.md",
+      "case_reference": "",
+      "title": "Svar på spørsmål om oppfyllelse av vilkår/rekkefølgekrav gjennom avtaler om økonomiske bidrag"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/rekkefolgekrav/2014-14-4467-4.md",
+      "case_reference": "14/4467-4",
+      "title": "§ 18-2  - Om vilkår for tillatelse til opprettelse av ny grunneiendom, og sammenhengen med  § 16-5 og § 27-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-6 - Om endring av reguleringsplan og oppheving av vedak i strid med privatrettslige rettigheter"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2010-10-3101-3.md",
+      "case_reference": "10/3101-3",
+      "title": "§ 21-6 - Privatrettslige forhold"
+    }
+  ]
+}

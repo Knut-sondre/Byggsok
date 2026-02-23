@@ -1,0 +1,141 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 24/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 21/4304-2
+TITLE: § 20-1 - Om søknadsplikt for å sette opp en "dome"
+BODY: Vi viser til e-post av 5. august 2021 med spørsmål om søknadsplikt for å sette opp en "dome".
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er derimot lagt til kommunene og statsforvalterne. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Tiltak som omfattes av byggesaksbestemmelsene i plan- og bygningsloven
+
+Plan- og bygningsloven (pbl.) § 20-1 bestemmer hvilke tiltak som er omfattet av byggesaksbestemmelsene. Etter første ledd bokstav a) omfattes blant annet plassering av bygning, konstruksjon eller anlegg. Det følger av samme bestemmelse bokstav j) at også midlertidig plassering av slike tiltak omfattes. Et tiltak som plasseres inntil 2 år anses som et midlertidig tiltak, mens et tiltak som plasseres over 2 år regnes som et permanent tiltak. Som hovedreg
+---
+FILE 2: 21/4613-2
+TITLE: § 20-1 - Om søknadsplikt for birøkt/biehold i boligområder
+BODY: Vi viser til e-post av 27. august med spørsmål om når birøkt/biehold går fra hobby til næring, og om det omfattes av søknadsplikt.
+
+Vi innledningsvis oppmerksom på at vi ikke tar stilling til konkrete enkeltsaker. Uttalelsen vår er gitt på generelt grunnlag.
+
+1. Grensen mellom hobbyvirksomhet og næringsvirksomhet
+
+Det er vanskelig å trekke en klar grense for når biehold går fra hobby til næring. Dette vil nødvendigvis måtte avhenge av en konkret vurdering. Etter vår oppfatning vil det være naturlig å ta utgangspunkt i vurderingsmomentene som Skatteetaten har lagt for grensedragning mellom hobby og næring, som blant annet omfatter omfang, varighet og om virksomheten er egnet til å gi overskudd.[1]
+
+Stort omfang vil være et forhold som trekker i retning av næring. Departementet registrerer at Norges birøkterlag tidligere har anslått at kubetall på 20 til 30 kuber (100 til 200 timer) trolig vil tilsi at aktivitetskravet til næring er dekket.[2] Med varighet menes at virksomheten ikke er k
+---
+FILE 3: 21/593-3
+TITLE: § 20-1 - Om søknadsplikt for mesanin
+BODY: Vi viser til e-post av 9. november 2020 fra Industrifabrikken, e-post av 11. november 2020 fra Nordic Racking Group og e-post av 24. november 2020 fra Lager & Industrisystemer til Direktoratet for byggkvalitet. Alle e-postene ble oversendt til departementet for besvarelse 26. januar 2021. Dere spør om en frittstående mesanin er et søknadspliktig tiltak etter plan- og bygningsloven.
+
+Vi gjør oppmerksom på at vi ikke tar stilling til eller utaler oss om konkrete saker. Vår uttalelse gis på generelt grunnlag.
+
+Begrepet "mesanin"
+
+Begrepet "mesanin" er ikke definert i plan- og bygningslovgivningen. Begrepet er nevnt i veiledningen til byggteknisk forskrift § 6-1 om etasjeantall der det fremgår at "Mellometasje/mesanin er et plan som ligger med åpen forbindelse til underliggende plan". En lignende forståelse av mesanin er lagt til grunn i veiledningen "Grad av utnytting - Beregnings- og måleregler" s. 42.
+
+Oppføring av en mesanin kan være vesentlig endring av bygning
+
+Etter plan- og bygning
+---
+FILE 4: 22/1025-2
+TITLE: § 20-1 - Om søknadsplikt for oppføring av gjerde
+BODY: Vi viser til din e-post av 5. januar 2022. Du viser til muntlig korrespondanse med kommunen om oppsetting av et 1,8 meter høyt gjerde rundt deler av eiendommen. Du opplyser at kommunen har informert om at du kan sende forenklet byggemelding uten ansvar for oppføring av gjerdet, men at du nå etter 15 måneder har fått beskjed fra kommunen om at gjerdet er ulovlig og må omsøkes på nytt. Du spør om hvilke rettigheter du har i denne saken.
+
+Departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og statsforvalterne. Vi forstår det slik at henvendelsen gjelder en pågående sak med kommunen din. Slik forvaltningen av bygningslovgivningen er organisert, har vi ikke mulighet til å uttale oss om, ta stilling til eller instruere kommunen eller statsforvalteren i saker som er under deres behandling.
+
+Den enkelte har rett til å kla
+---
+FILE 5: 22/1813-9
+TITLE: § 20-6 - Om søknadsplikt for eiendomsendringer i konsesjonsgitte vindkraftområder og om SAK10 § 4-3
+BODY: Vi viser til brev av 2. november 2021, som ble oversendt til departementet fra Direktoratet for byggkvalitet (DiBK) 28. januar 2022. I brevet stilles det spørsmål om opprettelse av festetomt til vindkraftanlegg som er gitt konsesjon etter energiloven, omfattes av unntaket fra søknadsplikt i byggesaksforskriften (SAK10) § 4-3. Bakgrunnen for henvendelsen er en tolkningsuttalelse fra DiBK, der direktoratet gir uttrykk for at opprettelse av ny grunneiendom (fradeling) eller opprettelse av festetomt til vindkraftanlegg er omfattet av unntaket i SAK10 § 4-3 første ledd bokstav c, forutsatt at alle andre krav i loven er oppfylt. Motvind Norge er uenig i DiBK sin fortolkning og ber derfor departementet om å avklare tolkningsspørsmålet.
+
+Departementet gjør innledningsvis oppmerksom på at vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Verken opprettelse av ny grunneiendom eller opprettelse av festetomt til bruk for vindkraftanlegg som er gitt konsesjon etter energiloven, er omfat
+---
+FILE 6: 22/2520-2
+TITLE: Departementet svarer på spørsmål om definisjon av anneks og uthus
+BODY: Vi viser til e-post av 21. februar 2022 med spørsmål om forskjellen på anneks og uthus, og kva som er avgjerande for om eit bygg er til varig opphald eller ikkje.
+
+Departementet tek ikkje stilling til konkrete saker, og svarer generelt på spørsmåla.
+
+Omgrepa «anneks» og «uthus»
+
+Omgrepa «anneks» og «uthus» er ikkje definerte i plan- og bygningsregelverket. I eit brev av 3. juli 2020 (sak 20/2798) uttaler likevel departementet at: «Plan- og bygningslovgivningen har ingen definisjon av «anneks». Et anneks vil ofte være en frittliggende bygning i tilknytning til en bolig eller en hytte. Et anneks er som regel beregnet på beboelse, og kan i så fall brukes til overnatting. Dersom bygningen inneholder alle hovedfunksjoner, det vil si både stue/soverom, kjøkken og wc/bad regnes den imidlertid ikke som et anneks, men som en egen boenhet. Det betyr at bygningen fortsatt kan anses som et anneks dersom den enten har kjøkken eller bad i tillegg til overnattingsmulighet.»
+
+Kommunen sitt ansvar i by
+---
+FILE 7: 22/3796-3
+TITLE: § 20-1 og § 20-2 - Om det er søknadsplikt for moring og bøye med forankringspunkt til land og om kommunen kan regulere antall private moringer innenfor et avgrenset område
+BODY: Vi viser til e-post av 12. april 2022 med spørsmål om søknadsplikt for plassering av private moringer og bøyer, og om det har betydning at disse har forankring til land. Dere spør også om kommunen har anledning til å stille krav til antall private moringer/bøyer innenfor et avgrenset område.
+
+Departementet vil innledningsvis informere om at vi som overordnet plan- og bygningsmyndighet uttaler oss generelt om hvordan plan- og bygningslovgivningen er å forstå. Vi går kun inn i enkeltsaker som ligger hos oss til ordinær klagesaksbehandling eller der det er begjært omgjøring av enkeltvedtak etter reglene i forvaltningsloven.
+
+- Utlegging av moringer/bøyer er ikke søknadspliktig etter byggesaksdelen av plan- og bygningsloven
+
+Problemstillingen du tar opp er tidligere besvart av departementet, se uttalelse i sak 10/399 vedlagt. Vi gjengir følgende fra uttalelsen:
+
+«Slik departementet ser det, er oppføring av moringar ikkje søknadspliktige tiltak etter den nye plan- og bygningslova. Dette må
+---
+FILE 8: 22/5620-3
+TITLE: § 20-1 - Om søknadsplikt for avvikling av heis
+BODY: Vi viser til kommunens brev datert 29.07.2022, samt etterfølgende e-post 05.08.2022 med svar på oppfølgingsspørsmål fra departementet. Saken gjelder hvorvidt avviklingen av en heis i et toetasjers bygg er søknadspliktig etter plan- og bygningsloven.
+
+Vi gjør innledningsvis oppmerksom på at vi ikke tar stilling til konkrete enkeltsaker. Vår uttalelse er gitt på generelt grunnlag.
+
+Kort gjengivelse av henvendelsen
+
+Som bakgrunn for spørsmålet viser Trondheim kommune til et bolighus / leilighetsbygg fra 1996 i to etasjer, med 8 boenheter. Boenheter i første etasje har inngang fra terreng, og boenheter i andre etasje har inngang fra svalgang. Adkomst til svalgang i andre etasje er en utvendig trapp og et heisbygg. Heisbygget er separat fra boligbygningen, på den andre siden av svalgangen.
+
+Boligene ble i sin tid oppført for eldre, og alle boenheter ble da utført som tilgjengelige boenheter, hvor alle har trinnfri adkomst. Det er spesifisert i kommunens godkjenningsvedtak at det er godkjent
+---
+FILE 9: 23/3414-2
+TITLE: § 12-7 og SAK 10 § 4-1 Departementet svarer på spørsmål om søknadsplikt for innhegning mot vei
+BODY: Vi viser til e-post fra deg av 23. juni 2023 med spørsmål om reguleringsplaner i en kommune kan ha egne bestemmelser om søknadsplikt for innhegning mot vei. Du viser til at veilederen til SAK 10 gjør oppmerksom på at planbestemmelser kan ha regler om innhegning som går foran reglene i byggesaksforskriften § 4-1.
+
+Departementet tar ikke stilling til enkeltsaker, vi utaler oss derfor på generelt grunnlag om hvordan plan- og bygningslovgivningen er å forstå.
+
+Departementets svar
+
+Etter departementets vurdering kan det i planbestemmelser til arealplaner ikke gis bestemmelser om søknadsplikt for innhegning mot vei. Søknadsplikt, og unntak for søknadsplikt for slike tiltak, er regulert av plan- og bygningsloven kapittel 20 og byggesaksforskriften (SAK 10) § 4-1.
+
+Vi viser til at dette fremkommer i klagesak, sak UMD-2007-778 inntatt i Planjuss 1/2012 s. 19, der Miljøverndepartementet har uttalt:
+
+«Miljøverndepartementet legger til grunn at pbl. § 26 ikke gir adgang til å gi bestemmelser om sa
+---
+FILE 10: 23/931-2
+TITLE: § 20-1 - Om tiltaksbegrepet og hva som er et tiltak etter plan- og bygningsloven
+BODY: Vi viser til din e-post av 10. februar 2023 med spørsmål om hva som er et tiltak etter plan- og bygningsloven. Videre har du spørsmål om reglene for terrenginngrep.
+
+Vi gjør oppmerksom på at vi ikke tar stilling til eller uttaler oss om konkrete saker. Vår uttalelse gis på generelt grunnlag.
+
+Kommunen vurderer hvilke tiltak som skal byggesaksbehandles
+
+Myndigheten til å avgjøre om et konkret tiltak omfattes av plan- og bygningsloven, og om det er søknadspliktig, er lagt til kommunen. Kommunens vurdering må basere seg på plan- og bygningsloven (pbl.) §§ 1-6 og 20-1, som definerer hva som er et tiltak etter loven.
+
+Tiltak etter lovens byggesaksdel
+
+Plan- og bygningsloven § 20-1 første ledd bokstav a-n gir en uttømmende opplisting av hvilke tiltak som er omfattet av lovens byggesaksdel. Hvis tiltaket som ønskes oppført faller inn under ett av alternativene i bestemmelsen, er det i utgangspunktet søknadspliktig, og må vurderes og godkjennes av bygningsmyndighetene. Disse tiltakene skal føl
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

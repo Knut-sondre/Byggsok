@@ -1,0 +1,154 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 7/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 18/1639-3
+TITLE: § 20-2, jf § 20-1 og Byggsaksforskriften § 2-1 - Henvendelse om korttidsutleie av bolig
+BODY: Vi viser til e-post av 22. mars 2018 med spørsmål om plan- og bygningslovens regler ved korttidsutleie av bolig.
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Utleie reguleres som hovedregel ikke av plan- og bygningsloven
+
+Utgangspunktet etter plan- og bygningsloven (pbl.) er at det kan forekomme ulike former for bruk av en boenhet innenfor formålet bolig, uten at dette krever søknad og tillatelse etter loven. Det er ikke lovens intensjon å detaljregulere husstandens bruk av egen bolig. Hel eller delvis utleie av egen bolig vedgår i utgangspunktet ikke bygningsmyndighetene, så lenge arealet som leies ut er godkjent boligareal.
+
+Omfattende korttidsutleie kan være en søkna
+---
+FILE 2: 20/4414-3
+TITLE: Departementet svarer på spørsmål om grensen mellom hybel og boenhet i nytt boligbygg
+BODY: Vi viser til din e-post av 27. august 2020. Du viser til en sak som gjelder oppføring av ny bolig, og spør om nye enheter i kjelleren er å anse som hybler eller egne boenheter.
+
+Vi gjør oppmerksom på at departementet bistår med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er derimot lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker som ikke foreligger til behandling gjennom ordinær klage. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+- Om begrepet boenhet
+
+Departementet registrerer at begrepene (selvstendig) boenhet, utleiedel, hybel, hybelleilighet og sekundærleilighet til dels brukes om hverandre, og at kommunene også legger til grunn noe ulik forståelse av begrepene. Det er kun begrepet boenhet som er definert og regulert i plan- og bygningsloven, og vårt svar tar utgangspunkt i denne lovs forståelse av boenhet.
+
+Begr
+---
+FILE 3: 22/4570-2
+TITLE: § 20-1 - Om bruksendring i boenhet  og om SAK10 § 2-1
+BODY: Om bruksendring fra hoveddel til hoveddel er søknadspliktig.
+
+Vi viser til brev av 18. mai 2022 med spørsmål om bruksendring fra hoveddel til hoveddel. Dere har mottatt flere henvendelser om tematikken, og ber departementet vurdere og avklare problemstillingene som tas opp.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag. Vårt svar knytter seg til forståelsen av plan- og bygningsloven og byggesaksforskriften (SAK10). Dette betyr at vi i det følgende avgrenser mot eventuelle spørsmål dere har mottatt som gjelder «Veiviseren for bruksendring».
+
+Å endre et rom kan omfattes av ulike alternativ i plan- og bygningsloven § 20-1
+
+Plan- og bygningsloven (pbl.) § 20-1 første ledd nevner hvilke type tiltak som er omfattet av byggesaksbestemmelsene. Dersom en boligeier vil endre et eller flere rom i boligen sin, kan arbeidet etter en konkret vurdering omfattes av ulike alternativ i pbl. § 20-1. Et tiltak kan også være omfattet av flere al
+---
+FILE 4: 22/7365-2
+TITLE: § 20-1 bokstav d - Departementet svarer på spørsmål om våtrom i naust
+BODY: Spørsmål om våtrom/toalett i naust og hva som utløser søknadsplikt etter plan- og bygningsloven
+
+Vi viser til e-post av 17. november 2022 med spørsmål om våtrom/WC i naust og kva som utløyser søknadsplikt etter plan- og bygningslova.
+
+Vi tek ikkje stilling til konkrete enkeltsaker, og uttaler oss derfor på generelt grunnlag.
+
+Plan- og bygningslova (pbl.) § 20-1 fyrste ledd nemner kva type tiltak som er omfatta av byggjesaksføresegnene. Arbeid som inneber å endre eit areal eller rom i eit byggverk, kan etter ei konkret vurdering omfattast av fleire alternativ i pbl. § 20-1. Å endre eit areal eller rom kan vere ei bruksendring etter bokstav d i føresegna. Dersom endringa utløyser behov for større byggjearbeidar, kan dei fysiske arbeida i seg sjølv falle inn under bokstav a, b eller c i føresegna. Endringa kan vidare vere oppføring eller endring av bygningstekniske installasjonar som for eksempel vatn- og avløpsanlegg etter bokstav f, eller medføre ei oppdeling av boenhet etter bokstav g.
+---
+FILE 5: 23/2680-2
+TITLE: § 20-1 bokstav g - Om sammenføyning av to bruksenheter innebærer opprettelse av en ny bruksenhet
+BODY: Vi viser til e-post av 16. mai 2023 med spørsmål om en sammenslåing av to boenheter vil innebære opprettelse av en ny boenhet etter plan- og bygningsretten, og hvilke krav som i så fall gjelder.
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Relevante tekniske krav gjelder ved sammenføyning av bruksenheter i bolig
+
+Etter plan- og bygningsloven (pbl.) § 31-2 skal tiltak etter pbl. § 20-1 på eksisterende byggverk prosjekteres og utføres i samsvar med krav gitt i eller med hjemmel i loven. Sammenføyning av bruksenheter i bolig er et søknadspliktig tiltak etter pbl. § 20-1 første ledd bokstav g og § 20-2. Ved slike tiltak gjelder relevante krav i loven for de delene av byggve
+---
+FILE 6: 23/4274-3
+TITLE: § 31-2 - Om underbygging og bruksendring, og om TEK17 § 1-2 (8) og § 12-7
+BODY: Vi viser til e-post av 4. september 2023, der kommunen spør om plan- og bygningsloven (pbl.) § 31-2 og byggteknisk forskrift (TEK17) § 1-2 (8) åpner for at tiltak som tilbygg, påbygg og underbygg kan benyttes som hoveddel med romhøyde ned til 2 meter. Bakgrunnen er at kommunen tidvis mottar søknader om bruksendring av kjellerarealer som har vært gravd ut og innredet for flere tiår siden, uten at tiltakene er omsøkt og godkjent som underbygging.
+
+Departementet gjør innledningsvis oppmerksom på at vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+- Krav til romhøyde er vanligvis et relevant krav ved søknad om underbygging
+
+Ulovlig oppførte tiltak må omsøkes og godkjennes i ettertid for å bli lovlige. Ved søknad om etterfølgende tillatelse skal tiltaket vurderes som om det ennå ikke er oppført, jf. SOM-2015-1370. Det vil si at tiltaket som utgangspunkt må oppfylle kravene i gjeldende regelverk.
+
+Plan- og bygningsloven § 31-2 første ledd regulerer hvilke krav som gjelder ved ar
+---
+FILE 7: 23/4597-2
+TITLE: § 31-2 - Om behov for nye dispensasjoner ved bruksendring
+BODY: Vi viser til e-post av 21. september 2023 der det stilles følgende spørsmål: «Dersom det er gitt dispensasjon fra bestemmelser i reguleringsplan om tillatt utnyttelsesgrad og etasjeantall for oppføring av en bygning, vil det likevel måtte kreves ny dispensasjon fra regulert utnyttelsesgrad eller etasjeantall dersom bygningen senere skal bruksendres?».
+
+Departementets svar
+
+Bruksendring er et søknadspliktig tiltak[1]. Plan- og bygningsloven (pbl.) § 31-2 første ledd første punktum regulerer hvilke krav som gjelder ved arbeid på eksisterende bygg. I Prop. 64 L (2020-2021)[2] er det lagt til grunn at «Ved hovedombygging og bruksendring av hele byggverket, vil derimot de materielle kravene som et utgangspunkt gjelde i sin helhet.». Det betyr at byggesaksregler, plankrav, materielle krav og tekniske krav må oppfylles der et byggverk i sin helhet skal bruksendres.
+
+Videre fremgår det av pbl. § 31-2 første ledd andre punktum at dersom byggverk endres ved blant annet bruksendring, må lovlighet
+---
+FILE 8: 
+TITLE: § 86 - Dispensasjon etter plan- og bygningsloven § 86 B
+BODY: Tolkningsuttalelse fra lovavdelingen
+
+Saksnummer: 98/6718 E ATO/ESi
+
+Dato: 03.07.1998
+
+Dispensasjon etter plan- og bygningsloven § 86 B
+
+Vi viser til Kommunal- og regionaldepartementets brev 24 juli 1998, der Lovavdelingen blir stilt enkelte spørsmål knyttet til reglene om dispensasjon fra plan- og bygningsloven kap XVI om byggetillatelse og kontroll, jf plan- og bygningsloven § 86 b. Spørsmålene har betydning for vurderingen av en konkret sak. I møte 26 juni 1998 ble det enighet om at Lovavdelingen går inn på spørsmålet om en nektelse av å gi dispensasjon vil kunne innebære en usaklig forskjellsbehandling i forhold til departementets tidligere praksis. For det andre skal Lovavdelingen vurdere enkelte spørsmål knyttet til adgangen til å stille vilkår for dispensasjon.
+
+I. Spørsmålet om usaklig forskjellsbehandling
+
+1       For å avgjøre om det vil være usaklig forskjellsbehandling å avslå søknaden om dispensasjon fra plan- og bygningsloven kap XVI, må de faktiske forholdene i foreligge
+---
+FILE 9: 21/790-3
+TITLE: § 19-2 - Dispensasjonsbehandling av vindkraftsaker
+BODY: Deres referanse:
+16/9318 
+
+ Vår referanse:
+
+21/790-3
+
+Departementet viser til e-post 3. februar 2020 fra Statsforvalteren i Agder, med anmodning om å prioritere henvendelsen.
+
+Henvendelsen gjelder behov for veiledning knyttet til behandling av dispensasjon fra arealplan i forbindelse med utbygging av vindkraftverk.
+
+Kommunal- og moderniseringsdepartementet vil påpeke at uttalelsen knytter seg til behandlingen av vindkraftverk etter plan- og bygningsloven, og i svært liten grad går inn på forhold knyttet til reglene i energiloven og energiforskriften. Sistnevnte regler hører under Olje- og energidepartementets saksområde.
+
+Departementet viser til at planlovutvalget (NOU 2003:14) var delt i synet på behandlingen av energisaker. Dette forholdet førte til at energisaker har fått en særstilling i plan- og bygningsloven, jf. bl.a. unntaket i § 1-3.
+
+Vindkraftverk er unntatt fra kravet til reguleringsplikt etter plan- og bygningsloven § 12-1, se bestemmelsens tredje ledd siste setning. I till
+---
+FILE 10: 
+TITLE: § 31-2 - Om relevansvurderingen av krav til automatisk slokkeanlegg ved etablering av nye boenheter på loft
+BODY: Vår referanse:
+
+23/2527
+
+Kommunal- og distriktsdepartementet viser til Oslo kommunes henvendelse i brev datert 09.05.2023. I brevet bes det om en tolkningsuttalelse knyttet til relevansvurderingen i plan- og bygningsloven (pbl.) § 31-2 første ledd. Dere spør om tekniske krav til automatisk slokkeanlegg må anses å være et «relevant krav» ved bruksendring og oppføring av nye boenheter på loft der det er tilgang til to uavhengige rømningsveier. Videre spørres det om kravet i slike tilfeller gjelder uavhengig av antall nye boenheter, eller om kravet til automatisk slokkeanlegg anses kun å være relevant ved oppføring av tre eller flere boenheter. Vi beklager lang saksbehandlingstid.
+
+Departementet besvarer henvendelsen på generelt grunnlag. Vi tar ikke stilling til enkeltsaker, og kan derfor ikke vurdere de konkrete tilfellene hvor kommunen anser at krav til automatisk slokkeanlegg er et relevant krav.
+
+Departementets svar
+
+1. Rettslig utgangspunkt
+
+Utgangspunktet er at nye tiltak, som omfa
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

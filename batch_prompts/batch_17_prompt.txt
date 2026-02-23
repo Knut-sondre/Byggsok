@@ -1,0 +1,143 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 17/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 22/3277-3
+TITLE: § 29-4 tredje ledd - Departementet svarer på spørsmål om rekkevidden av bestemmelsen og forholdet til avstandskrav i plan
+BODY: Hvis kommunen som planmyndighet har tatt eksplisitt stilling til hvilken avstand som skal kreves i reguleringsplan, i dette tilfellet 4 meter, vil plankravet gå foran.
+
+Vi viser til e-post av 22. mars 2022, der fagdirektør Magne Djup spør om kommunen etter nabosamtykke kan godkjenne nærmere plassering enn 4 meter, jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b), dersom reguleringsplanen oppgir 4 meter som avstandskrav, eller om det i et slikt tilfelle må søkes om dispensasjon fra plankravet. Dere spør videre om kommunen kan unnlate å kreve dispensasjonssøknad der den mener planen bare viser til 4 meter avstand som en «illustrasjon», og ikke basert på en «planfaglig vurdering».
+
+Departementets svar
+
+Hvis kommunen som planmyndighet har tatt eksplisitt stilling til hvilken avstand som skal kreves i reguleringsplan, i dette tilfellet 4 meter, vil plankravet gå foran kravet i pbl. § 29-4 andre ledd. Det er fordi planen innskrenker lovens utgangspunkt.
+
+Etter pbl. § 29-4 andr
+---
+FILE 2: 23/1999-2
+TITLE: § 29-4 tredje ledd bokstav b - Svar på spørsmål om tidsfrist for søknad der det bes om at kommunen godkjenner plassering nærmere nabogrense med hjemmel i plan- og bygningsloven § 29-4 tredje ledd bokstav b
+BODY: Vi viser til e-post av 3. april 2023 fra Kim Nepstad der det stilles spørsmål om en søknad om tiltak etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b skal behandles av kommunen innen 3 eller 12 uker.
+
+Departementets svar
+
+Etter departementets vurdering skal en søknad om tiltak, der det bes om at kommunen gjør unntak fra hovedregelen i pbl. § 29-4 andre ledd og godkjenner plassering nærmere nabogrense med hjemmel i pbl. § 29-4 tredje ledd bokstav b, avgjøres av kommunen innen 12 uker.
+
+Departementets vurdering og begrunnelse
+
+Søknad om unntak fra hovedregelen i pbl. § 29-4 andre ledd må avgjøres innen 12 uker
+
+Pbl. § 21-7 første ledd slår fast at søknad om tillatelse etter pbl. § 20-2 skal avgjøres av kommunen innen tolv uker etter at fullstendig søknad foreligger, med mindre annet følger av andre eller tredje ledd. Av andre og tredje ledd fremgår det at behandlingsfristen er 3 uker, dersom vilkårene for dette er oppfylt. Det er et vilkår og en forutsetning, både etter a
+---
+FILE 3: 23/2210-2
+TITLE: § 21-7 og 29-4 tredje ledd - Svar på spørsmål om tidsfrist for søknad der nabo har samtykket til plasseringen etter plan- og bygningsloven § 29-4 tredje ledd bokstav a
+BODY: Vi viser til din e-post av 20. april 2023 der dere ber departementet revurdere sitt standpunkt i vår tidligere uttalelse i sak 18/2052-2 om at saksbehandlingsfristen er 12 uker for tiltak der nabo har gitt samtykke til plasseringen etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav a.
+
+Departementets svar
+
+Departementet opprettholder tidligere vurdering om at saksbehandlingsfristen er 12 uker for tiltak som søkes plassert i strid med avstandskravet i pbl. § 29-4 andre ledd, selv om nabo har gitt samtykke til plasseringen, jf. pbl. § 29-4 tredje ledd bokstav a.
+
+Departementets vurdering og begrunnelse
+
+Søknad om unntak fra hovedregelen i pbl. § 29-4 andre ledd må avgjøres innen 12 uker
+
+Pbl. § 21-7 første ledd slår fast at søknad om tillatelse etter pbl. § 20-2 skal avgjøres av kommunen innen tolv uker etter at fullstendig søknad foreligger, med mindre annet følger av andre eller tredje ledd. Av andre og tredje ledd fremgår det at behandlingsfristen er 3 uker, dersom vilkåre
+---
+FILE 4: 23/3505-4
+TITLE: § 29-4 - Om nabosamtykke ved uklare eiendomsgrenser etter tredje ledd bokstav a
+BODY: Vi viser til e-post av 29. juni 2023 fra rådgiver Malin Østvik. Dere spør om kommunen på eget initiativ kan lage et skjema for nabosamtykke, jf. plan- og bygningsloven (pbl.) § 29-4, i tilfeller der tiltakshaver og nabo er enige om plassering av tiltaket selv om det kan være noe avvik i eiendomsgrensene. Dere forklarer at naboene i skjemaet vil kunne erklære at de er kjent med det potensielle avviket i eiendomsgrensene og gir samtykke til plassering uavhengig av framtidig endring av grensene. Dere spør om et slikt skjema vil være i tråd med hensynene bak pbl. § 29-4 tredje ledd.
+
+Vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Hovedregelen i pbl. § 29-4 andre ledd er at byggverk skal plasseres 4 meter fra nabogrensen, med mindre annet følger av reguleringsplan, lov eller forskrift. Pbl. § 29-4 tredje ledd oppstiller unntak i to tilfeller: ved skriftlig nabosamtykke (bokstav a) og ved at kommunen godkjenner plassering av mindre byggverk (bokstav b).
+
+Departementet har i fl
+---
+FILE 5: 
+TITLE: § 21-3 - Om nabovarsel i sameier
+BODY: Vår referanse:
+
+20/5393
+
+Vi viser til e-post av 14. oktober 2020. Du viser til at det er søkt om oppføring av tiltak på en seksjonert eiendom, og spør om seksjonseiere skal varsles, og om kommunen kan fatte vedtak hvis det ikke foreligger samtykke fra seksjonseierne.
+
+Vi tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+En seksjonseier som ønsker å gjennomføre et byggetiltak, har både et privatrettslig ansvar i forhold til sameiet (som reguleres av eierseksjonsloven) og et offentligrettslig ansvar som reguleres av plan- og bygningsloven. Det er ansvaret etter plan- og bygningsloven (pbl.) som her er tema.
+
+Etter pbl. § 21-3 er hovedregelen at søker skal varsle naboer[1] og gjenboere[2] før søknad sendes inn til kommunen. Sameiere i et tingsrettslig sameie, enten det er et personlig sameie eller et realsameie, regnes ikke som naboer eller gjenboere i forhold til hverandre etter pbl. § 21-3[3]. Dette gjelder selv om hver av sameierne har rett
+---
+FILE 6: 16/3679-2
+TITLE: § 21-4 m.fl - Departementets tolkingsuttalelse - nabovarsel til panthaver og fastsettelse av tiltaksklasse
+BODY: Svar til Direktoratet for byggkvalitet på spørsmål knyttet til to problemstillinger: 1) Nabovarsel til panthaver. 2) Fastsettelse av tiltaksklasse.
+
+Vi viser til brev av 1. september 2016 der det bes om bistand fra departementet for å avklare rettslige spørsmål som har aktualisert seg i forbindelse med prosjekt om digitalisering av byggesaksprosessen. Det er i henvendelsen presentert to problemstillinger som Direktoratet for byggkvalitet (DiBK) ønsker tilbakemelding på.
+
+- Nabovarsel til panthaver
+
+DiBK ber om departementets syn på hvilke følger en protest fra panthaver har ved søknad om riving, og hvilke hensyn kravet om varsling av panthaver skal ivareta.
+
+Det følger av plan- og bygningsloven (pbl.) § 21-4 at kommunen skal gi tillatelse til tiltak som ikke er i strid med loven eller bestemmelser hjemlet i loven. Hensikten med bestemmelsen er å klargjøre at kommunen har plikt til å gi tillatelse, så fremt det ikke foreligger avslagsgrunn eller det vedtas midlertidig forbud mot tiltak,
+---
+FILE 7: 22/675-2
+TITLE: § 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen
+BODY: Vi viser til Direktoratet for byggkvalitet sin henvendelse av 20. september 2021 med spørsmål om nabovarsel kan unnlates der mottaker av varselet er død, og dødsboet eller boets adresse ikke fremgår av matrikkelen. Vi beklager lang saksbehandlingstid.
+
+Departementet gjør oppmerksom på at vårt svar gis på generelt grunnlag, og at vi med dette ikke tar stilling til løsningen av en konkret sak.
+
+Departementets svar
+
+Det følger av plan- og bygningsloven (pbl.) § 21-3 første ledd siste punktum at nabovarsel kan unnlates dersom grunneiers adresse ikke er kjent eller ikke finnes i matrikkelen. Tilfellet der mottaker av nabovarselet er død, og dødsboet eller boets adresse ikke fremgår av matrikkelen, reguleres ikke uttrykkelig av bestemmelsens ordlyd.
+
+Departementet viser til vurderingene gjort av direktoratet og er enig i at lovens forarbeider til pbl. § 21-3 første ledd siste punktum [1], gir støtte for at det er mulig å unnlate nabovarsling der mottaker av varselet er død, og dødsboet eller
+---
+FILE 8: 22/7494-2
+TITLE: § 21-3 - Om kommunen kan kreve at borettslaget varsler andelseierne i borettslaget når borettslaget selv er tiltakshaver
+BODY: Vi viser til din e-post av 24. november 2022 og beklager lang saksbehandlingstid.
+
+Du spør om plan- og bygningsloven (pbl.) § 21-3 annet ledd tredje punktum gir kommunen hjemmel til å kreve varsling av andelseiere i et borettslag. Bakgrunnen for henvendelsen er at et borettslag, som er tiltakshaver, har vedtatt oppføring av balkonger i borettslaget. Kommunen har krevd at beboerne i de underliggende leilighetene til de som får balkong varsles særskilt.
+
+Departementet gjør innledningsvis oppmerksom på at vårt svar gis på generelt grunnlag, og at vi med dette ikke tar stilling til den konkrete saken.
+
+Departementets svar
+
+Den som ønsker å gjennomføre et byggetiltak i et borettslag, har både et privatrettslig ansvar i forhold til borettslaget (som reguleres av burettslagslova) og et offentligrettslig ansvar som reguleres av plan- og bygningsloven. Bygningsmyndighetene skal kun vurdere om det omsøkte tiltaket er i tråd med plan- og bygningslovgivningen.
+
+Andelseiere i borettslag regnes ikke
+---
+FILE 9: 
+TITLE: § 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt
+BODY: Vi viser til Fylkesmannens henvendelse av 28. april 2016. Departementet beklager sen tilbakemelding. Dette skyldes at vi har hatt behov for dialog med Justis- og politidepartementet, som har ansvaret for tomtefesteloven.
+
+Fylkesmannen viser i sin henvendelse til en tidligere uttalelse fra Miljøverndepartementet av 19. mars 2013 hvor det legges til grunn at "omgjøring av festegrunn til grunneiendom alltid krever søknad og tillatelse etter plan- og bygningsloven § 20-1 første ledd bokstav m. Det gjelder også ved innløsing omfattet av tomtefesteloven § 32 tredje ledd.". Det fremgår videre av uttalelsen at "kommunen ikke kan nekte omgjøring av lovlig opprettet festegrunn til grunneiendom ved innløsning omfattet av tomtefesteloven § 32 tredje ledd. Det gjelder også om omgjøringen skulle være i strid med gjeldende arealplan."
+
+Videre viser Fylkesmannen til en tidligere utgave av temaveiledning HO-1/2008  "Utbygging i fareområder", utgitt av Direktoratet for byggkvalitet (DiBK), hvor det gis
+---
+FILE 10: 15/3058-7
+TITLE: § 28-1 - Fråsegn om plan- og bygningslova § 28-1 fyrste ledd - Søknad om frådeling til bustad i fareområde
+BODY: Departementet syner til brev av 26. juni 2015 frå Ørsta kommune. Kommunen har oppmoda om ei prinsipiell vurdering av problemstillingar knytt til plan- og bygningslova (pbl.) § 28-1.
+
+Brevet har si bakgrunn i handsaminga av to søknader om dispensasjon frå kommuneplanen sin arealdel (LNF) for frådeling av tomt omkring eksisterande bustad som ligg i eit skredfarleg område.
+
+Slik vi forstår det, er kommunen og Fylkesmannen i Møre og Romsdal samde om at pbl. § 28-1 fyrste ledd gjeld både på tidspunktet for bygging og frådeling. Kommunen har lagt til grunn at ved frådeling må det dokumenterast at tryggleiken er tilstrekkeleg i høve det føremål det vert frådelt til. Det syns derimot å vere usemje mellom kommunen og Fylkesmannen om pbl. § 28-1 fyrste ledd gjeld ved frådeling av tomt omkring eksisterande bustad. Kommunen meiner at ein ikkje legg til rette for ny utbygging ut over det som allereie vil gjelde for bygget som står der. Etter deira oppfatning stadfestar såleis løyve til frådeling be
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

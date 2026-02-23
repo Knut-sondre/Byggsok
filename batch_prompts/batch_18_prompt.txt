@@ -1,0 +1,138 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 18/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 15/4970-2
+TITLE: § 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel 20 og vegloven § 30
+BODY: Vi viser til henvendelse av 5. november 2015 fra Samferdselsdepartementet. Departementet beklager sen tilbakemelding.
+
+Henvendelsen har sin bakgrunn i at Vegdirektoratet har bedt Samferdselsdepartementet avklare om vegloven § 30 om byggegrenser hjemler søknadsplikt for mindre gravetiltak. Dette har igjen betydning for å kune avgjøre hvilket hjemmelsgrunnlag direktoratet har for å  sikre veginfrastruktur mot kvikkleireskred forårsaket av mindre anleggstiltak langs vegnettet. Det sentrale spørsmålet, slik vi oppfatter det, er om det er en nedre terskel for søknadsplikt for terrenginngrep i kvikkeireområder.
+
+Vesentlige terrenginngrep etter byggesaksdelen
+
+Vesentlige terrenginngrep er et søknadspliktig tiltak etter pbl. § 20-2 jf § 20-1 første ledd bokstav k). Eksempler på vesentlig terrenginngrep er hovedsakelig tiltak som innebærer omarbeiding av terreng så som gruvevirksomhet, steinbrudd og andre masseuttak, mudring og etablering av kunstig sandstrand, utgraving og oppfylling, bakkepla
+---
+FILE 2: 16/5325-2
+TITLE: § 28-1 Tilbakemelding på henvendelse om krav til grunnundersøkelser ved fradeling av tomter for boliger og fritidsboliger
+BODY: Vi viser til e-post av 14. desember. Det er i e-posten vist til at kommunen opplever økt forespørsel om fradeling av tomter i områder der det ikke er utført grunnundersøkelser tidligere. I den forbindelse ønsker kommunen avklaring/veiledning om når kommunen skal og bør kreve en grunnundersøkelse før tomten fradeles.
+
+Departementet bemerker
+
+Sikkerhet mot naturpåkjenninger er nærmere regulert i pbl. § 28-1. Det følger av bestemmelsen at grunn bare kan bebygges eller fradeles dersom det foreligger tilstrekkelig sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold, jf. også pbl. § 26-1.
+
+Dersom kommunen har opplysninger om at området er utsatt for fare eller ulempe som omfattes av pbl. § 28-1, legger bestemmelsen opp til at søknaden enten må avslås eller sikringstiltak påbys. For ordens skyld minner vi om at pbl. § 28-1 er en selvstendig avslagshjemmel og gjelder uavhengig av om planen åpner for utbygging. Med andre ord, en tiltakshaver kan ikke påberope seg re
+---
+FILE 3: 19/5053-3
+TITLE: § 28-5 - Departementet svarer på spørsmål om tolking av plan- og bygningsloven § 28-5
+BODY: Vi viser til deres brev av 14. oktober 2019. Dere ber departementet uttale seg om flere problemstillinger knyttet til forståelsen av plan- og bygningsloven (pbl.) § 28-5. Bakgrunnen er at Plan- og bygningsetaten (PBE) mottar stadig flere henvendelser som gjelder sikring av ubebygd areal. Departementet beklager lang saksbehandlingstid.
+
+Vi tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+- § 28-5 har som utgangspunkt et bredt anvendelsesområde
+
+Dere spør innledningsvis om kommunen har lagt riktig forståelse av pbl. § 28-5 til grunn. PBE sin vurdering er at bestemmelsen har et bredt anvendelsesområde. Ved problemstillinger knyttet til sikring av ubebygd areal legger dere til grunn at pbl. § 28-5 er riktig hjemmel for å pålegge eier å iverksette sikringstiltak, i motsetning til pbl. § 31-3, som gjelder sikring av byggverk og installasjoner.
+
+Bestemmelsen i pbl. § 28-5 innebærer en plikt til å holde "ubebygd areal" i ryddig
+---
+FILE 4: 
+TITLE: § 12-1 - Søknadsplikt for reguleringspliktige landbruksveier
+BODY: Vår referanse:
+
+24/1648
+
+Departementet viser til Statsforvalteren i Troms og Finnmarks brev 22.03.2024 med forespørsel om tolkning av plan- og bygningsloven (pbl.) § 12-1 tredje ledd og byggesaksforskriften (SAK10) § 4-3 første ledd bokstav e om unntak for søknadsplikt for landbruksveier. Overordnet spørsmål er om landbruksveier som utløser reguleringsplikt kan gjennomføres før det er utarbeidet en reguleringsplan eller gitt dispensasjon fra plankravet.Vi gjør oppmerksom på at departementet kun kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Vi uttaler oss ikke om konkrete saker og vår uttalelse er derfor gitt på generelt grunnlag.
+
+Henvendelsen fra Statsforvalteren
+
+Henvendelsen fra Statsforvalteren knytter seg til departementets tolkningsuttalelse 19.12.2023 om reguleringsplikt for landbruksveier.
+
+Statsforvalteren har bedt departementet klargjøre hvorvidt landbruksveier som utløser et plankrav etter pbl. § 12-1 tredje l
+---
+FILE 5: 17/549-2
+TITLE: Forholdet mellom naturmangfoldloven § 44 og plan- og bygningsloven
+BODY: Vi viser til e-postkorrespondanse om forholdet mellom naturmangfoldloven § 44 og plan- og bygningsloven. Bakgrunnen er spørsmål fra Fylkesmannen i Oppland om hvem som er rett klageinstans når kommunen har avslått et tiltak med hjemmel i naturmangfoldloven § 44. Kommunal- og moderniseringsdepartementet har også vært i dialog med Klima- og miljødepartementet om spørsmålet.
+
+Bygningsmyndighetenes oppgave under byggesaksbehandlingen er å ta standpunkt til om søknaden er i samsvar med plan- og bygningslovgivningen. Er det tilfelle, følger det av plan- og bygningsloven (pbl.) § 21-4 første ledd første punktum at tillatelse skal gis. Dersom tiltaket er betinget av samtykke eller tillatelse fra annen myndighet, kan bygningsmyndighetene ifølge pbl. § 21-5 første ledd annet punktum bare gi rammetillatelse med forbehold om at igangsettingstillatelse ikke vil bli gitt før forholdet til vedkommende myndigheter er brakt i orden. Men ellers plikter bygningsmyndighetene å innvilge søknaden dersom tilt
+---
+FILE 6: 21/2860-2
+TITLE: §§ 1-5 og 11-6 - Overgangsbestemmelse i kommuneplan
+BODY: Deres referanse:
+2021/14418 
+
+ Vår referanse:
+
+21/2860-2
+
+Vi viser til brev 6. mai 2021.
+
+I brevet bes om departementets syn på en overgangsbestemmelse i kommuneplanen om at søknader om tiltak skal behandles i forhold til planer som gjaldt på søknadstidspunktet. Etter statsforvalternes syn avviker overgangsbestemmelsen fra utgangspunktene i plan- og bygningsloven, og statsforvalteren er usikker på om kommunen kan ha en slik overgangsbestemmelse.
+
+Statsforvalteren kan ikke se at plan- og bygningsloven § 1-5 åpner for at det kan gis en slik overgangsbestemmelse. § 1-5 henviser til § 11-6, som angir at rettsvirkninger av kommuneplanens arealdel inntreffer når den den er vedtatt. Hvilke forhold kommunen kan vedta bestemmelser om framgår av §§ 11-8 til 11-11. Statsforvalteren viser til at utgangspunktet er at søknader skal avgjøres ut fra plangrunnlaget som gjelder på vedtakstidspunktet. Unntak fra dette er gitt i § 21-7 femte ledd, hvor det framgår at ved fristoversittelse skal plangrunnla
+---
+FILE 7: 
+TITLE: Svar på spørsmål om oppfyllelse av vilkår/rekkefølgekrav gjennom avtaler om økonomiske bidrag
+BODY: 2016/9318 
+
+ Vår referanse:
+
+21/3943
+
+Vi viser til henvendelse 24. juni 2021 vedrørende vilkår/rekkefølgekrav og oppfyllelse gjennom avtaler om innbetaling av økonomiske bidrag. Vi beklager lang saksbehandlingstid.
+
+Sakens bakgrunn
+
+Dere ber departementet avklare om det er i samsvar med lovens system at en kommune, som alternativ til oppfyllelse av vilkår/rekkefølgekrav i kommuneplan, har en ordning der tiltakshaver i stedet avtaler innbetaling av et fastsatt beløp til en konto som brukes til å oppfylle rekkefølgekravet når beløpet er høyt nok.
+
+Forutsatt at en slik ordning er ulovlig ber dere departementet avklare hvorvidt det vil oppstå tilbakebetalingsplikt for kommunen uavhengig av om bygge- eller delingstillatelsen med det ugyldige vilkåret oppheves som ugyldig.
+
+Bakgrunnen for spørsmålene er en konkret sak der det til en delingstillatelse er stilt vilkår om at fortau i området skulle være ferdig opparbeidet, og at sandlek og kvartalslekeplass måtte oppgraderes i henhold til kommu
+---
+FILE 8: 14/4467-4
+TITLE: § 18-2  - Om vilkår for tillatelse til opprettelse av ny grunneiendom, og sammenhengen med  § 16-5 og § 27-4
+BODY: Vi viser til brev av 14. mai 2014 fra Asker kommune, og beklager at det har tatt lang tid å besvare henvendelsen.
+
+Asker kommune ber Kommunal- og moderniseringsdepartementet uttale seg om den nærmere forståelsen av plan- og bygningsloven (pbl.) § 18-2, sett i sammenheng med pbl. § 16-5, samt forståelsen av pbl. § 27-4. I brevet vises det til at kommunen i mange år har hatt en veletablert praksis hvor det ved tillatelse til opprettelse av ny grunneiendom etter pbl. § 20-1 bokstav m, i regulerte områder stilles vilkår etter pbl. § 18-2 om opparbeidelse, og/eller erverv, og/eller sikring av regulerte fellesarealer (felles avkjørsel, felles lekeareal med mer) i samsvar med vedtatt plan, der dette er aktuelt. Bakgrunnen for henvendelsen er at Fylkesmannen i Oslo og Akershus i en konkret klagesak omgjorde kommunens vedtak der et slikt vilkår var stilt. I klagevedtaket kom Fylkesmannen til at kommunen ikke kunne stille som vilkår i delingstillatelsen at ny tomt skal sikres bruksrett til eksis
+---
+FILE 9: 
+TITLE: § 21-6 - Om endring av reguleringsplan og oppheving av vedak i strid med privatrettslige rettigheter
+BODY: Vår referanse:
+
+24/969
+
+Vi viser til e-post av 27. februar 2024 der du ber om veiledning om hvordan en reguleringsplan kan endres slik at den samsvarer med privatrettslige rettigheter. Videre ber du om veiledning om hvordan du kan få opphevet byggetillatelser som er i strid med privatrettslige rettigheter. Etter din vurdering skulle kommunen ha avvist søknadene etter plan- og bygningsloven (pbl.) § 21-6.
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke tar stilling til konkrete enkeltsaker. Denne uttalelsen gis derfor på generelt grunnlag.
+
+Departementets svar
+
+1. Generelt om privatrettslige forhold plan- og byggesaker
+
+Plan- og bygningsloven er primært en lov for offentlig styring av samfunns- og arealutviklingen, og en lov for offentlig kontroll av byggevirksomheten. Plan- og bygningsmyndighetene skal utføre de oppgaver som følger av plan- og bygningsloven med forskrifter, jf. pbl. § 1-4.
+
+Planmyndighetene skal ivareta en mengde hensyn og oppgaver i planleggingen, jf. pbl.
+---
+FILE 10: 10/3101-3
+TITLE: § 21-6 - Privatrettslige forhold
+BODY: Saksforholdet forutsettes kjent og departementet viser kort til hovedtrekkene i den tidligere behandlingen. Ved Fredrikstad kommunes vedtak av 24. juni 2009 fikk sameiet Steinbryggen Saltnes tillatelse til å utvide brygge på eiendommen gbnr. 125/72. I vedtaket ble det gitt dispensasjon fra plankravet i kommuneplanens arealdel, og sameiets privatrettslige rettigheter ble ansett å være tilstrekkelig dokumentert. Dette vedtaket ble påklagd av grunneierne til eiendommen gbnr. 125/72. I vedtak av 11. mai 2010 avviste Fylkesmannen i Østfold søknaden om byggetillatelse/dispensasjon da fylkesmannen la til grunn at det ikke var tilstrekkelig sannsynliggjort at sameiet hadde privatrettslig adgang til å utvide bryggen.  I vedtak av 6. oktober 2010 opphevet Miljøverndepartementet (MD) fylkesmannens vedtak av 11. mai 2010. MD viste til at Fredrikstad kommune hadde gitt tillatelse til å utvide eksisterende brygge, og at denne byggetillatelsen gjaldt inntil den eventuelt ble opphevet eller omgjort. P
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

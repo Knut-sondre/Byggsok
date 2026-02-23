@@ -1,0 +1,137 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 19/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 11/1082-2
+TITLE: § 21-5 - Om samordningsplikt og SAK10 § 6-2
+BODY: Vi viser til e-post av 08.04.2011. I e-posten blir det stilt spørsmål om tolking av byggjesakshandsamingsforskrifta (SAK10) § 6-2, andre ledd.
+
+Det følgjer av plan- og bygningslova (pbl.) § 21-5 fyrste ledd at når det er eit vilkår at tiltaket skal ha løyve eller samtykkje frå anna styresmakt, eller når planar for tiltaket skal leggjast fram for slik styresmakt, kan kommunen vente med å avgjere saka inntil det ligg føre avgjerd eller samtykke som nemnt. Kommunen kan også gi rammeløyve innanfor ansvarsområdet sitt, med atterhald om at igangsetjingsløyve ikkje vil bli gitt før forholdet til andre styresmakter er bringa i orden, jf. pbl. § 21-4 fjerde ledd. Kommunen skal i tilfelle som nemnt leggje saka fram for dei styresmaktene som følgjer av forskrift, dersom ikkje avgjerd eller fråsegn er innhenta på førehand.
+
+Det følgjer vidare av tredje ledd at andre styresmakter innan 4 veker frå oversending må fatte avgjerd eller gi fråsegn. I særlege tilfelle kan kommunen forlengje fristen før d
+---
+FILE 2: 14/4385-2
+TITLE: §§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven
+BODY: 14/4385-2
+
+Vi viser til brev av 19. mai 2014 fra Oslo kommune og beklager at det har tatt lang tid å besvare henvendelsen.
+
+Oslo kommune ber Kommunal- og moderniseringsdepartementet uttale seg om beregning av saksbehandlingstid etter plan- og bygningsloven (pbl.) § 21-7 i tilknytning til reduksjon av gebyr etter byggesaksforskriften (SAK10) § 7-4, og reduksjon av gebyr etter Oslo kommunes gebyrregulativ for Plan- og bygningsetaten § 1-4  (åpenbart urimelig gebyr). Bakgrunnen for henvendelsen er at Fylkesmannen i Oslo og Akershus i en konkret klagesak omgjorde Oslo kommunes vedtak om ikke å redusere et byggesaksgebyr.
+
+Oslo kommune har tatt Fylkesmannens beslutning i den konkrete saken til etterretning, men mener at Fylkesmannens vedtak reiser noen spørsmål som krever nærmere avklaring. Vi understreker at vår uttalelse gis på generelt grunnlag. I det følgende besvares spørsmålene kronologisk.
+
+1.      Innebærer det at et gebyr ikke skulle vært utstedt på grunn av kommunens fristoversitt
+---
+FILE 3: 14/5639-2
+TITLE: Tilbakemelding på henvendelse om kommunenes ansvar for feil ansvarlig søker har gjort under byggesaksbehandlingen
+BODY: Vi viser til brev av 14. august 2014.
+
+Det følger av henvendelsen at De representerte Ringebu kommune i forbindelse med en erstatningssak som var reist mot kommunen for påståtte feil begått i byggesaksbehandlingen av Kvitfjell Lodge. Kommunen ble frifunnet for erstatningsansvaret. I henvendelsen gir De uttrykk for at denne saken illustrerer at feil kan føre til et betydelig ansvar for kommunene, og at saken således gir foranledning til å reise spørsmål om kommunene er tilstrekkelig vernet mot ansvar for feil begått av andre.
+
+Kommunens oppgaver i saksbehandlingen er blant annet tydeliggjort gjennom plan- og bygningslovens regler om tidsfrister. En viktig del av ansvarsrettsreformen, som ble gjennomført i 1995, var at kommunene fikk tilsynsfunksjon, men ikke lenger ansvaret for bygningskontroll. Ansvaret ble plassert hos aktørene som har mulighet til å unngå og avhjelpe at feil oppstår, dvs. de ansvarlige foretakene.
+
+I etterkant av gjennomføringen av ansvarsrettsreformen ble det tatt t
+---
+FILE 4: 16/2279-2
+TITLE: § 21-4 og SAK10 § 12-5 - Om uavhengig kontroll
+BODY: Vi viser til e-posthenvendelse 12.05.2016. I henvendelsen stilles det spørsmålet om, og i hvilken grad, kommunen kan eller skal overprøve de avviksvurderingene som det uavhengige kontrollforetaket har foretatt. Det spørres videre om kommunen skal legge kontrollrapporten til grunn for videre oppfølgning av saken, med eventuelle pålegg og sanksjoner, eller om kommunen skal foreta en egen selvstendig avviksvurdering av tiltaket.
+
+Departementet er den sentrale bygningsmyndigheten med ansvar for plan- og bygningsloven med tilhørende forskrifter, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå.
+
+Fra plan- og bygningsloven (pbl.) § 21-4 1. ledd om  behandling av søknaden i kommunen fremkommer:  "Når søknaden er fullstendig, skal kommunen snarest mulig og senest innen den frist som framgår av § 21-7, gi tillatelse dersom tiltaket ikke er i strid med bestemmelser gitt i eller i medhold av denne loven. Kommunen skal i saksbehandl
+---
+FILE 5: 16/2408-2
+TITLE: § 21-6 - Om bygningsmyndighetenes plikt til å avvise søknader som følge av privatrettslige forhold
+BODY: Vi viser til brev av 13. mai 2016 med spørsmål om hvordan plan- og bygningsloven (pbl.) § 21-6 om privatrettslige forhold skal anvendes etter lovendringen som trådte i kraft 1. juli 2015. Det er i henvendelsen presentert flere problemstillinger som Fylkesmannen i Oslo og Akershus ønsker tilbakemelding på.Departementets vurdering
+
+1.           Innledning
+
+Som vist til i Fylkesmannens henvendelse la departementet til grunn at lovendringen som tråde i kraft 1. juli 2015 vil innebære en høyere terskel for avvisning, og medføre både en forenkling og klargjøring uten store administrative eller økonomiske ulemper. Ordlyden i bestemmelsen ble endret fra "kan" til "skal" og fra "klart" til "åpenbart" for å tydeliggjøre at terskelen for å kunne avvise søknader, er høy.
+
+Endringene i bestemmelsen har vært i kraft i ca. ett år, noe som er for liten tid til å få et fullstendig bilde av hvordan bestemmelsen virker. Det er likevel departementets oppfatning at endringene generelt har medført at den to
+---
+FILE 6: 16/2557-2
+TITLE: § 21-7 - Om tidsfrist for behandling av søknad om rammetillatelse
+BODY: Saksbehandlingsfristen for søknad om rammetillatelse er 12 uker
+
+Vi viser til din e-post datert 27.05.2016. Spørsmålet er om 3-ukersfristen i pbl. § 21-7 andre ledd kan komme til anvendelse ved søknad om rammetillatelse.
+
+Frist for å behandle søknad om rammetillatelse
+
+I plan- og bygningsloven av 1985 (pbl.85) fremgikk reglene om kommunenes tidsfrister av ulike bestemmelser. Etter pbl.85 § 95b gjaldt 3-ukersfristen for såkalte "enkle tiltak". For søknader om rammetillatelse var fristen 12 uker fra fullstendig søknad, jf. pbl.85 § 95.
+
+I dag er lovens tidsfrister samlet i to bestemmelser. Pbl. § 21-7 regulerer tidsfrister med rettsvirkning og § 21-8 regulerer tidsfrister uten rettsvirkning.
+
+Hovedregelen i gjeldende pbl. § 21-7 er at søknader skal behandles innen 12 uker etter at fullstendig søknad foreligger. Dersom vilkårene i andre eller tredje ledd er oppfylt skal imidlertid søknaden behandles innen 3 uker. Vilkårene for at 3-ukersfristen i andre ledd (tiltak med ansvarsrett) skal g
+---
+FILE 7: 16/2572-2
+TITLE: § 21-7 og SAK § 7-1 - Tidsfrist for behandling av søknad om endring
+BODY: Saksbehandlingsfristen for søknad om endring av rammetillatelse er 12 uker
+
+Vi viser til deres brev datert 30.05.2016. I henvendelsen stilles det spørsmål om hvilken saksbehandlingsfrist som gjelder ved søknader om endring av tillatelse.
+
+Frist ved søknad om endring av tillatelse
+
+Plan- og bygningsloven regulerer ikke eksplisitt hvilken frist som gjelder ved søknad om endring av en tillatelse. Vi bemerker innledningsvis at en søknad om endring er ikke en egen søknadsform og skal derfor i utgangspunktet vurderes som en ny søknad.
+
+Som det vises til i henvendelsen fra kommunen har departementet i en uttalelse fra 2014 (sak 14/5773) uttalt følgende:
+
+"Departementet bemerker at en ”endringssøknad” ikke er en egen søknadsform. En søknad om endring er i realiteten en ny søknad og omfattes av samme regelverk som den opprinnelige søknaden. Dette innebærer at dersom vilkårene for behandling av søknaden etter pbl. § 21-7 andre ledd er oppfylt, skal den avgjøres innen 3 uker. Dersom kommunen ikke
+---
+FILE 8: 16/3302-2
+TITLE: § 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel på personell
+BODY: Vi viser til e-post av 15. juli 2016. Slik vi oppfatter e-posten stiller kommunen spørsmål om forholdet mellom bestemmelsene i forvaltningslovforskriften om fristberegning og reglene om tidsfrister i plan- og bygningslovgivningen, herunder om reglene i plan- og bygningslovgivningen er ment å være uttømmende.
+
+Kommunen viser til at det følger av forvaltningslovforskriften § 39 at dersom saksbehandlingen blir forsinket på grunn av særegne forhold som forvaltningsorganet ikke kan klandres for, så løper ikke saksbehandlingsfristene. Etter § 39 første ledd bokstav e) kan dette gjelde "vesentlige endringer i bemanningen som gjør det uforholdsmessig vanskelig å oppfylle fristen".
+
+For det tilfellet at reglene i plan- og bygningslovgivningen er ment å være uttømmende, ønsker kommunen tilbakemelding på om byggesaksforskriften § 7-3, som åpner for at kommunen kan forlenge fristen i "særlige tilfeller", også kan anvendes ved personelle forhold, så som vesentlige endringer i arbeidsstyrken, langva
+---
+FILE 9: 16/3588-2
+TITLE: § 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5
+BODY: Vi viser til e-post av 25. august 2016 med spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket. Det er i e-posten opplyst at kommunen har en pågående sak hvor Jernbaneverket ikke vil inngå avtale med tiltakshaver om at tiltakshaver kan føre opp en bygning nærmere enn 30 meter fra nærmeste spors linje, jf. jernbaneloven § 10.
+
+Departementets vurdering
+
+1. Innledning
+
+Jernbaneverket er en av myndighetene kommunen skal samordne seg med, jf. plan- og bygningsloven (pbl.) § 21-5 første ledd og byggesaksforskriften § 6-6 første ledd bokstav o.
+
+Spørsmålet er hvordan bygningsmyndighetene skal behandle en innkommet byggesøknad, når det er på det rene at Jernbaneverket som særlovsmyndighet avslår (ikke gir nødvendig samtykke til at tiltaket lovlig kan gjennomføres) etter jernbaneloven.
+
+2. Skal søknaden innvilges eller avslås dersom den realitetsbehandles?
+
+Utgangspunktet og hovedregelen etter plan- og bygningsloven er at søknader skal avg
+---
+FILE 10: 16/5378-3
+TITLE: § 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4
+BODY: Vi viser til deres e-poster datert 16. og 19. desember 2016.
+
+E-posten datert 16. desember 2016 gjelder spørsmål om det er adgang til å avvise en søknad om opparbeidelse etter pbl. §§ 18-1 eller 18-2 i medhold av pbl. § 21-6.
+
+I e-posten datert 19. desember 2016 er det, etter det departementet forstår, stilt spørsmål om det i noen situasjoner kan være særlige hensyn som taler for at bygningsmyndighetene kan legge til grunn at atkomst er sikret i henhold til pbl. § 27-4 uten at det privatrettslige er avklart. Vi legger til grunn at Fylkesmannen viser til tilfeller der atkomsten til en eiendom som ønskes bebygd er privat, men regulert til offentlig vei. Veigrunnen er i disse tilfellene ikke fullt opparbeidet og overtatt av det offentlige, slik at (deler av) atkomstveien dermed går over annen manns eiendom.
+
+1. Spørsmål om forholdet mellom pbl. § 21-6 og pbl. §§ 18-1 og 18-2
+
+1.1. Bakgrunnen for henvendelsen fra Fylkesmannen
+
+Fylkesmannen ønsker en avklaring fra departementet på spørsmåle
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.
