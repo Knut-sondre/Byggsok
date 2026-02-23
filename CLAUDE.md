@@ -21,7 +21,8 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 | Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
 | Tolkningsuttalelser | ~600 (PBL ~300, Sivilombudet 261, SAK10 27, KDD 9) |
 | Rettspraksis | 36 (HR 20, Lagmannsrett 16) |
-| Strukturerte innholdsfiler | ~73 |
+| Forarbeider | 7 proposisjoner |
+| Strukturerte innholdsfiler | ~78 |
 
 ## Spørsmålsruting — VIKTIG
 

@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt og status
 
-> Sist oppdatert: 2026-02-23 (Rettspraksis integrert, Oppgave H delvis implementert)
+> Sist oppdatert: 2026-02-23 (Forarbeider utvidet til 7, Rettspraksis integrert, Oppgave H delvis implementert)
 > Formål: Holde oversikt over hva som er gjort, hva som gjenstår, og hva neste steg er.
 
 ---
@@ -23,7 +23,7 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (pbl), SAK10 og 
 | Sivilombudet-uttalelser | 260 (integrert) |
 | Lovtekster i hypergraf | 8 |
 | Forskriftstekster i hypergraf | 3 |
-| Forarbeider i hypergraf | 2 |
+| Forarbeider i hypergraf | 7 |
 | Rundskriv i hypergraf | 2 |
 | Strukturerte innholdsfiler (data/) | ~73 |
 | Kryssreferanser løst | ~51% (128/251) |
@@ -122,7 +122,7 @@ Hva ble gjort:
 | 3 | Rettspraksis | **INTEGRERT** | `data/rettspraksis/` — 36 dommer (20 HR + 16 LG) med markdown + hypergrafnoder |
 | 4 | Rundskriv | **RESEARCH FERDIG** | `research/04_rundskriv.md` + `research/data/rundskriv.yaml` — 20 rundskriv paragrafmappet |
 | 5 | DiBK-veiledninger | **RESEARCH FERDIG** | `research/05_dibk_veiledninger.md` — struktur kartlagt |
-| 6 | Forarbeider | **RESEARCH FERDIG** | `research/06_forarbeider.md` — nøkkelbestemmelser kartlagt |
+| 6 | Forarbeider | **INTEGRERT** | `data/forarbeider/` — 7 proposisjoner med markdown + hypergrafnoder |
 
 ### Hva «research ferdig» betyr vs. hva som gjenstår
 
@@ -146,10 +146,19 @@ Men dataen er **ikke integrert i hypergrafen ennå**. Det som gjenstår:
 - Struktur kartlagt i `research/05_dibk_veiledninger.md`
 - **Gjenstår:** Alt — ingen data er hentet inn ennå. Krever web-scraping av dibk.no
 
-#### Prompt 6 — Forarbeider → Integrasjon
+#### Prompt 6 — Forarbeider → Integrasjon — FERDIG
 - Nøkkelforarbeider kartlagt i `research/06_forarbeider.md`
-- `data/forarbeider/` har allerede 2 ferdige markdown-filer (Ot.prp. 32, Prop. 169 L)
-- **Gjenstår:** Utvide med flere proposisjoner (Ot.prp. 45, Prop. 99 L, Prop. 110 L, m.fl.)
+- ✅ `data/forarbeider/` har 7 ferdige markdown-filer:
+  - Ot.prp. nr. 32 (2007-2008) — Dispensasjon (kap. 19)
+  - Ot.prp. nr. 45 (2007-2008) — Byggesaksdelen (kap. 20-32)
+  - Prop. 99 L (2013-2014) — Forenklinger søknadsplikt
+  - Prop. 110 L (2016-2017) — Effektive planprosesser
+  - Prop. 122 L (2009-2010) — Justeringer byggesaksdelen
+  - Prop. 169 L (2020-2021) — Endring av § 19-2
+  - Prop. 64 L (2020-2021) — Eksisterende byggverk
+- ✅ `_index.yaml` oppdatert med alle 7 dokumenter
+- **Merknad:** Prop. 64 L (2012-2013) i research-rapporten var feil referanse (gjelder vassdragsreguleringsloven). Erstattet med Prop. 64 L (2020-2021) som er den korrekte proposisjonen om eksisterende byggverk/§ 31-2.
+- **Gjenstår:** NOU 2003:24 og NOU 2005:12 (lavere prioritet)
 
 ---
 
@@ -171,7 +180,7 @@ intensjonen — at **alle filer i `data/`** blir noder i hypergrafen — er nå 
 - **Lovtekster, forskrifter, forarbeider og rundskriv (15 stk) integrert** via ny `process_data_tree()`:
   - 8 lovtekster (type: `law_text`) — pbl kap 1/19/20/21/29/31/32 + nml kap 2
   - 3 forskriftstekster (type: `regulation_text`) — SAK10 kap 2-4, TEK17 kap 5/11
-  - 2 forarbeider (type: `preparatory_work`) — Ot.prp. 32 (2007-2008), Prop. 169 L (2020-2021)
+  - 7 forarbeider (type: `preparatory_work`) — Ot.prp. 32, Ot.prp. 45, Prop. 99 L, Prop. 110 L, Prop. 122 L, Prop. 169 L, Prop. 64 L (2020-2021)
   - 2 rundskriv (type: `circular`) — H-2/14, SPR strandsonen
   - Typede relasjoner: `hjemmel` (lov), `utfyller` (forskrift), `forarbeid-til`, `veileder`
   - `_resolve_related_to_section_ids()` konverterer frontmatter-referanser til node-IDer
@@ -244,7 +253,7 @@ hg.lookup_section("19-2")
 
 Bruk research-data til å utvide `data/`-treet:
 - **Rundskriv**: Fra 2 → 20 filer (basert på `research/data/rundskriv.yaml`)
-- **Forarbeider**: Fra 2 → 8+ filer (basert på `research/06_forarbeider.md`)
+- ~~**Forarbeider**: Fra 2 → 8+ filer (basert på `research/06_forarbeider.md`)~~ — **FERDIG** (7 forarbeider integrert)
 - ~~**Rettspraksis**: Ny mappe `data/rettspraksis/` med ~25 HR-avgjørelser~~ — **FERDIG** (36 dommer integrert)
 
 ### Prioritet 3: DiBK-veiledninger
@@ -328,7 +337,7 @@ med alle tilgjengelige kildetyper integrert.
 | `data/lov/nml/` | 1 md + _index.yaml | **I hypergrafen** (type: law_text) |
 | `data/forskrift/sak10/` | 1 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
 | `data/forskrift/tek17/` | 2 md + _index.yaml | **I hypergrafen** (type: regulation_text) |
-| `data/forarbeider/` | 2 md + _index.yaml | **I hypergrafen** (type: preparatory_work) |
+| `data/forarbeider/` | 7 md + _index.yaml | **I hypergrafen** (type: preparatory_work) |
 | `data/rundskriv/` | 2 md + _index.yaml | **I hypergrafen** (type: circular) |
 | `data/rettspraksis/` | 36 md + _index.yaml | **I hypergrafen** (type: court_ruling) |
 | `data/tolkningsuttalelser/kdd/` | 9 md | **I hypergrafen** (law_source: "kdd") |
