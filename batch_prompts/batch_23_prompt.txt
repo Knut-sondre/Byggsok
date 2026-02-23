@@ -1,0 +1,135 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 23/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 15/3516-2
+TITLE: § 20-1 og § 20-2 - Om søknadsplikt for oppankring av rigg
+BODY: 15/3516-2
+
+Departementet viser til e-poster mottatt den 16. juli 2015 og 3. august 2015 og purring i e-post den 23. september 2015. I e-posten blir departementet særlig bedt om å vurdere om oppankring av rigg i kommunens sjøareal er søknadspliktig etter plan- og bygningsloven.
+
+Departementet beklager de ulemper det har medført for kommunen og øvrige involverte at forespeilet saksbehandlingstid ikke har blitt overholdt.
+
+Departementets svar
+
+Spørsmålet er om oppankring av rigg omfattes av pbl. § 20-1 første ledd bokstav a) eller j) og dermed er søknadspliktig, jf. pbl. § 20-2.
+
+Etter departementets syn må forarbeidene (Ot.prp. nr. 45 (2007-2008) s. 311), rundskrivet H-09/05 "Båt på land og hus på vann" og departementets uttalelse av 28. oktober 2014 (sak 14/5428-2) tolkes slik at den klare hovedregelen er at oppankring av skip ikke er omfattet av § 20-1. Dette må gjelde tilsvarende ved oppankring av en rigg.
+
+Departementet presiserer at selv om et tiltak ikke er omfattet av byggesaksbes
+---
+FILE 2: 15/4686-2
+TITLE: Bygging av via ferrata/klatresti
+BODY: Det vises til deres brev av 20. oktober 2015 der dere ber om en rask avklaring av krav til planprosess etter plan- og bygningsloven for etablering av klatrestier.
+
+Det framgår av vår tidligere uttalelse på e-post den 1. oktober 2015 at nødvendig saksbehandling for denne type anlegg beror på en konkret vurdering av det enkelte anlegg. Det er kommunen som skal vurdere hvilken saksbehandling som er nødvendig.
+
+Kommuneplanens arealdel og reguleringsplaner gir rammer for arealbruken gjennom arealformål, hensynssoner og bestemmelser. Er tiltaket i strid med kommuneplanen eller reguleringsplan, kreves det dispensasjon fra planen eller reguleringsplan, eventuelt endring av reguleringsplanen. Det må også vurderes om tiltaket krever byggetillatelse. Mange av de samme vurderingene som gjelder for etablering av turstier vil gjelde for klatrestier. Hvor mye opparbeidelse er nødvendig? Er det behov for å anlegge en parkeringsplass, servicebygg eller annen tilrettelegging? Dette vil ofte være søknads
+---
+FILE 3: 18/2978-2
+TITLE: §§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer, pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)
+BODY: Vi viser til e-post av 06.06.2018. Saken er oversendt fra Direktoratet for byggkvalitet (DiBK) til departementet for besvarelse. I henvendelsen vises det til et produkt i markedet som kalles "pergola", men som dere mener i praksis både kan defineres som pergola og som hagestue. Spørsmålet som stilles er om dette er et søknadspliktig tiltak og om tiltakets fotavtrykk skal inngå i beregningen av grad av utnytting, herunder bebygd areal (BYA).
+
+Av beskrivelsen fremgår videre at produktet har en fast konstruksjon, med skyvbare lameller i taket, og fås med skyvbare glassfelt. Lamellene kan legges ned og danner da et overbygget areal, eller de kan ha en stående posisjon, lignende da en tradisjonell pergola[1]. Lamellene kan også skyves helt til siden, slik at taket åpnes i sin helhet, som oftest med mulighet for elektrisk styring ved hjelp av fjernkontroll.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og
+---
+FILE 4: 18/3013-2
+TITLE: §§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)
+BODY: Vi viser til e-post av 01.06.2018. I henvendelsen stilles det spørsmål om innglassing av balkonger er søknadspliktig eller om det holder at sameiet/borettslaget avgjør i slike saker. Videre spørres det om kommunen kan kreve innglassingen fjernet eller omgjort, der tiltaket på forhånd ikke er søknadsbehandlet.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag.
+
+Departementet bemerker
+
+- Søknadsplikten og unntak fra søknadsplikten
+
+Utgangspunktet er at alle tiltak[1] som etter § 20-1 er omfattet av byggesaksbestemmelsene er søknadspliktige, jf.  plan- og bygningsloven (pbl.) § 20-2. Dette med unntak av tiltak som er unntatt fra søknadsplikten og som er
+---
+FILE 5: 18/3055-2
+TITLE: § 20-1 - Om etablering av søppelsuganlegg er tiltak som omfattes av byggesaksdelen av plan- og bygningsloven
+BODY: Vi viser til e-post av 4. mai 2018 sendt til Direktoratet for Byggkvalitet. Henvendelsen ble videresendt til departementet 25. juni 2018.
+
+I e-posten stilles det spørsmål om etablering av søppelsuganlegg er et søknadspliktig tiltak etter plan- og bygningsloven. Bakgrunnen for henvendelsen er at Direktoratet for byggkvalitet (daværende Statens bygningstekniske etat) ved avdeling for Sentral godkjenning, i vedtak av 28. juni 2010 avslo søknad om sentral godkjenning fra en av aktørene i søppelsugbransjen. Begrunnelsen for avslaget var at "(d)e installasjoner og anlegg som foretaket leverer anses å være prosessanlegg og –installasjoner som faller utenfor plan- og bygningslovens saklige virkeområde".
+
+Departementets vurdering
+
+Slik departementet ser det er etablering av et søppelsuganlegg et tiltak som reguleres av byggesaksdelen av plan- og bygningsloven. Er anlegget nødvendig for byggverkets drift, er det nærliggende å vurdere dette som en bygningsteknisk installasjon. Dersom søppelsuganl
+---
+FILE 6: 18/3480-3
+TITLE: § 29-4 - Om søknadsplikt for fasadeendring på omsøkt og godkjent garasje
+BODY: Vi viser til din e-post datert 8. august 2018. Departementet beklager sent svar.
+
+Spørsmålet er om fasadeendring (innsetting av vindu) i en garasje er et søknadspliktig tiltak. Garasjen er omsøkt etter plan- og bygningsloven (pbl.) § 20-4 og godkjent plassert 1 meter fra nabogrensen etter pbl. § 29-4 tredje ledd bokstav a (nabosamtykke).
+
+Departementets vurdering
+
+Vi opplyser innledningsvis om at departementets uttalelse gis på generelt grunnlag.
+
+- Hjemmel for søknadsplikt og unntak fra søknadsplikt
+
+Det fremgår av pbl. § 20-2, jf.pbl.  § 20-1 første ledd bokstav c at fasadeendring er et søknadspliktig tiltak. Det følger imidlertid av pbl. § 20-5 første ledd bokstav f at "fasadeendring som ikke fører til at bygningens karakter endres" er unntatt fra søknadsplikt.
+
+For at fasadeendringer skal være untatt  fra søknadsplikt må endringen være i samsvar med plan og de krav som følger av plan- og bygningsloven med tilhørende forskrifter, jf. pbl. § 20-5 femte ledd.
+
+- Avstandskravet i pbl.
+---
+FILE 7: 19/2549-2
+TITLE: § 20-1 bokstav f - Om rehabilitering av skorstein/piper
+BODY: Vi viser til e-post av 10.05.2019. I henvendelsen vises det til at noen kommuner sier at rehabilitering av skorstein er søknadspliktig, mens andre kommuner har gått vekk fra søknadsplikt og dermed søknadsgebyr. Dere skriver at dere mener at dette ikke skal være søknadspliktig og kunne kreve byggesaksgebyr fordi det ikke er en fasadeforandring, men derimot store fordeler for huseiers sikkerhet. Dere stiller spørsmål om hva som er departementets mening om rehabilitering av piper og søknadsplikt.
+
+Departementet er øverste bygningsmyndighet med ansvar for plan- og bygningsloven med tilhørende forskrifter, og vi gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå.
+
+Departementets svar Oppføring, endring og reparasjon av bygningstekniske installasjoner er søknadspliktige tiltak etter pbl. § 20-1 bokstav f. og § 20-2 første ledd. I forarbeidene til loven, Ot. prp. nr. 45 (2007-2008) pkt. 27.4, er det presisert at skorstein / ”pipe” e
+---
+FILE 8: 20/4715-3
+TITLE: § 20-1 - Om definisjon av påbygg
+BODY: Vi viser til din e-post av 11. september 2020 med spørsmål om definisjonen av påbygg. Vi viser også til vårt foreløpige svar av 22. september 2020.
+
+Departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi forstår det slik at henvendelsen din knytter seg til en konkret byggesak i Stavanger kommune. Dersom du mener kommunens vedtak lider av feil, kan du påklage vedtaket til Fylkesmannen. Slik forvaltningen av bygningslovgivningen er organisert, har departementet ikke mulighet til å uttale seg om, ta stilling til eller instruere kommunen eller Fylkesmannen i saker som er under deres behandling. Vi kan derfor ikke ta stilling til om tiltaket i din sak er å anse som et påbygg etter plan- og bygningsloven.
+
+På generelt grunnlag vil vi nevne at et påbygg er definert som en utvidelse av en bygning uten at
+---
+FILE 9: 20/6033-2
+TITLE: § 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand
+BODY: Vi viser til brev av 11. november 2020 hvor dere ber om departementets vurdering av om unntaket for tilbygg i byggesaksforskriften (SAK10) § 4-1 første ledd bokstav b kan brukes når det oppføres et tilbygg til en frittliggende bygning, som selv ble oppført uten krav om søknadsplikt etter SAK10 § 4-1 første ledd bokstav a, og dette fører til at bygningen til sammen blir over 50 m2. Vi beklager sen tilbakemelding.
+
+Departementets vurdering
+
+Etter vår vurdering vil oppføring av tilbygg til en bygning som til sammen blir over 50 m2, ikke omfattet av unntaket i byggesaksforskriften § 4-1 første ledd bokstav a eller b. Det vil med andre ord være nødvendig med søknad om tillatelse. Tiltaket som er beskrevet her vil ikke være i samsvar med pbl. § 29-4 om avstand til nabogrense, slik at det også vil kreves dispensasjon fra avstandskravet. Kommunen må i forbindelse med saksbehandlingen vurdere om vilkårene for å gi dispensasjon fra avstandskravet er oppfylt.
+
+Nærmere begrunnelse
+
+Hvilke tiltak s
+---
+FILE 10: 21/2929-3
+TITLE: § 20-1 - Om sherpatrapper
+BODY: Vi viser til din e-post av 10. mai og purring i e-post av 21. mai. Du har i e-posten spurt om departementet har uttalelser om etablering av såkalte "sherpa-trapper" og forholdet til plan- og bygningslov og TEK17 kapittel 7, eventuelt lignende/tilsvarende tiltak. Videre spør du om utbedring av sti i form av trappelegging uten rekkverk er å anse som "tiltak" etter plan- og bygningsloven (pbl.) § 20-1, med den følge av TEK17 kapittel 7 om naturpåkjenninger også gjelder.
+
+Vi gjør oppmerksom på at vår uttalelse er gitt på generelt grunnlag.
+
+Departementets vurderinger
+
+Departementet har ikke tidligere mottatt og besvart henvendelser om etablering av sherpatrapper (steinlegging av stier). Departementet har derimot uttalt seg om etablering av såkalte via ferrata, som er et tiltak vi mener har overføringsverdi til etablering av sherpatrapper. Kopi av uttalelsen er lagt ved.
+
+Pbl. § 20-1 regulerer hvilke tiltak som omfattes av byggesaksbestemmelsene. Etter departementets vurdering kan etablerin
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

@@ -1,0 +1,69 @@
+{
+  "batch_number": 12,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "22/916-4",
+    "",
+    "15/1054-7",
+    "20/130-2",
+    "22/4566-6",
+    "",
+    "15/5686-3",
+    "19/1316-2",
+    "22/7831-2",
+    ""
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2022-22-916-4.md",
+      "case_reference": "22/916-4",
+      "title": "§ 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om tiltak unntatt fra søknadsplikt og forholdet til plan- og bygningsloven § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2010-.md",
+      "case_reference": "",
+      "title": "Klageadgang på gebyr i saker etter plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2015-15-1054-7.md",
+      "case_reference": "15/1054-7",
+      "title": "§ 33-1 Departementet besvarer henvendelse om pbl. § 33-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2020-20-130-2.md",
+      "case_reference": "20/130-2",
+      "title": "§ 33-1 Departementet svarer på spørsmål om kommunen kan gebyrlegge veiledning - plan- og bygningsloven § 33-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2022-22-4566-6.md",
+      "case_reference": "22/4566-6",
+      "title": "§ 33-1 - Departementets svar på anmodning om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak i klagesak om byggesaksgebyr - gnr. 240 bnr. 326 - Kantorbekken terrasse - Nordre Follo kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2010-.md",
+      "case_reference": "",
+      "title": "§ 28-7, § 30-6 - Parkeringskrav og beregning av utnytting for fritidsbebyggelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2015-15-5686-3.md",
+      "case_reference": "15/5686-3",
+      "title": "§ 30-6 - Parkeringsareal og beregning av utnytting for fritidsboliger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2019-19-1316-2.md",
+      "case_reference": "19/1316-2",
+      "title": "Departementets besvarer henvendelse om grad av utnytting - Altan i skrå flate og fastsetting av gesimshøyde"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2022-22-7831-2.md",
+      "case_reference": "22/7831-2",
+      "title": "Svar på henvendelse om når gesimshøyde ble endret i bygningsloven av 1965"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2010-.md",
+      "case_reference": "",
+      "title": "§ 27-4 - Svar på spørsmål om atkomst"
+    }
+  ]
+}

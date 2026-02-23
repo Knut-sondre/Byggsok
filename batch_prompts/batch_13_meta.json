@@ -1,0 +1,69 @@
+{
+  "batch_number": 13,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "11/312-2",
+    "16/1447-2",
+    "17/1722-2",
+    "18/2389-2",
+    "18/3424-2",
+    "20/2620-2",
+    "20/2888-4",
+    "20/3814-4",
+    "20/6897-2",
+    "21/2119-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2011-11-312-2.md",
+      "case_reference": "11/312-2",
+      "title": "§ 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2016-16-1447-2.md",
+      "case_reference": "16/1447-2",
+      "title": "§ 27-1 - Departementets tolkningsuttalelse - spørsmål til pbl. § 27-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2017-17-1722-2.md",
+      "case_reference": "17/1722-2",
+      "title": "§ 27-2 - Om krav til avløp ifm. oppføring av fritidseiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2018-18-2389-2.md",
+      "case_reference": "18/2389-2",
+      "title": "§ 27-1 - Om vannforsyning og slokkevann skal være sikret før godkjennelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2018-18-3424-2.md",
+      "case_reference": "18/3424-2",
+      "title": "§ 27-2 - Om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-2620-2.md",
+      "case_reference": "20/2620-2",
+      "title": "§ 27-1 - Departementet svarer på spørsmål om drikke- og slokkevann - plan- og bygningsloven § 27-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-2888-4.md",
+      "case_reference": "20/2888-4",
+      "title": "§ 27-4 - Om sikret adkomst til byggetomt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-3814-4.md",
+      "case_reference": "20/3814-4",
+      "title": "§ 27-4 - Om krav til atkomst"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-6897-2.md",
+      "case_reference": "20/6897-2",
+      "title": "§ 27-2 - Om pbl. § 27-2 kan anvendes overfor eksisterende abonnenter mv."
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2021-21-2119-3.md",
+      "case_reference": "21/2119-3",
+      "title": "§ 27-2 Departementet svarer på spørsmål om forståelsen av \"i samsvar med forurensningsloven\" etter pbl. § 27-2"
+    }
+  ]
+}

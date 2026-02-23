@@ -1,0 +1,69 @@
+{
+  "batch_number": 15,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "23/2429-2",
+    "23/2595-4",
+    "23/4413-2",
+    "24/2400-2",
+    "24/4205-5",
+    "",
+    "11/1161-2",
+    "14/1269-3",
+    "14/1518-6",
+    "18/1556-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-2429-2.md",
+      "case_reference": "23/2429-2",
+      "title": "§§ 27-1 og 27-2 - Om krav til vann og avløp ved fradeling"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-2595-4.md",
+      "case_reference": "23/2595-4",
+      "title": "§§ 18-3 og 18-1 - Svar på spørsmål om adgangen til å fremme private refusjonskrav for opparbeidelse når reguleringsplanen er endret mellom rammetillatelse og søknad om ferdigattest - pbl §§ 18-3 og 18-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-4413-2.md",
+      "case_reference": "23/4413-2",
+      "title": "§ 27-2 - Om søknad om ferdigattest kan avslås fordi tiltaket mangler utslippstillatelse etter etter forurensningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2024-24-2400-2.md",
+      "case_reference": "24/2400-2",
+      "title": "§ 29-8 - Om avfallshåndtering, og særlig om overskuddsmasser/gravemasser"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2024-24-4205-5.md",
+      "case_reference": "24/4205-5",
+      "title": "§ 27-1 og § 27-2 - Om tilknytningsplikten til kommunal vann- og avløpsledning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2010-.md",
+      "case_reference": "",
+      "title": "§ 20-9 - Om varigheten av midlertidige unntak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2011-11-1161-2.md",
+      "case_reference": "11/1161-2",
+      "title": "§ 30-5 - Reguleringsplanens virkning på midlertidige tiltak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2014-14-1269-3.md",
+      "case_reference": "14/1269-3",
+      "title": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2014-14-1518-6.md",
+      "case_reference": "14/1518-6",
+      "title": "§ 20-1, § 20-2 og § 20-3 - Om søknadsplikt for campingvogner, villavogner og spikertelt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2018-18-1556-2.md",
+      "case_reference": "18/1556-2",
+      "title": "§ 20-1 - Om hvilke regler som gjelder for midlertidige mobile knuseverk"
+    }
+  ]
+}

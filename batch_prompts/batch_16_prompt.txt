@@ -1,0 +1,145 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 16/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 21/5812-2
+TITLE: § 30-5 Departementet besvarer henvendelse om camping på privat grunn
+BODY: Vi viser til din henvendelse av 11. november 2021 med spørsmål om regler for camping på privat grunn, samt hva som definerer en campingplass.
+
+Vi gjør oppmerksom på at uttalelsen gis ut fra en generell vurdering av tolkningsspørsmålet som er reist, og at vi med dette ikke tar standpunkt til løsningen av en konkret sak.
+
+Departementets svar
+
+Du spør om hva som definerer en campingplass, herunder hvor mange utleieenheter som kreves for å bli vurdert som en campingplass.
+
+Hva som er en campingplass er ikke definert i plan- og bygningsloven
+
+Plan- og bygningsloven (pbl.) inneholder ikke en definisjon eller nærmere angivelse av hva som er en campingplass, utover at kommunen kan regulere områder til campingplass/fritidsformål. Om et område er å anse som en campingplass, avhenger derfor av hva det aktuelle arealet er regulert til. Campingplass inngår i underformålet «fritids- og turistformål» under hovedformålet «Bebyggelse og anlegg», jf. pbl. § 11-7 annet ledd nr. 1. Dersom kommunen benytte
+---
+FILE 2: 22/5989-2
+TITLE: § 20-2 m.fl. - Departementet besvarer henvendelse om søknadsplikt for kontorvogn
+BODY: Svar på spørsmål om søknadsplikt etter plan- og bygningsloven for kontorvogn (mobilt kontor med spiseplass og toalett). Følgende bestemmelser nevnes i uttalelsen: pbl. § 20-1 første ledd bokstav j, pbl. § 20-5 tredje ledd, pbl. § 20-4 første ledd bokstav c, pbl. § 30-5, SAK10§ 4-2 første ledd bokstav a.
+
+Vi viser til henvendelse fra Lebesby kommune av 30. august 2022 vedrørende spørsmål om søknadsplikt etter plan- og bygningsloven for kontorvogn (mobilt kontor med spiseplass og toalett).
+
+Departementet tar ikke stilling til enkeltsaker ved besvarelse av tolkningshenvendelser, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Hovedregelen er søknadsplikt
+
+Midlertidige bygninger, konstruksjoner og anlegg er omfattet av tiltaksbegrepet i plan- og bygningsloven (pbl)., jf. § 20-1 første ledd bokstav j, og er i utgangspunktet søknadspliktige, jf. § 20-2 første ledd. Bestemmelsen ble innført i 2008 for at det ikke skulle være tvil om at midlertidige tiltak var underlagt
+---
+FILE 3: 22/6745-2
+TITLE: § 20-1 - Om søknadsplikt for gjentagende eller sesongbaserte midlertidige tiltak
+BODY: Vi viser til deres henvendelse datert 14. oktober 2022. Departementet beklager svært lang saksbehandlingstid.
+
+Henvendelsen gjelder søknadsplikt for tiltak som oppføres regelmessig/sesongmessig over flere år, men som kun plasseres sammenhengende i opptil 2 måneder per år.
+
+Vi bemerker innledningsvis at svaret vårt gis på generelt grunnlag.
+
+Departementets vurdering
+
+- Generelt om søknadsplikt for midlertidige og varige tiltak
+
+Plan- og bygningsloven (pbl.) skiller mellom midlertidige og varige tiltak. Med varige tiltak menes tiltak med varighet over 2 år.[1] Disse er underlagt krav om søknad, og må være i samsvar med arealplan. Ved varige tiltak er det som hovedregel også krav om bruk av ansvarlige foretak, jf. pbl. § 20-3.
+
+Midlertidige tiltak som skal plasseres i en periode fra 2 måneder og inntil 2 år, er også underlagt søknadsplikt, men kan forestås av tiltakshaver selv, jf. pbl. jf. pbl. § 20-1 første ledd bokstav j, jf. § 20-4 første ledd bokstav c. Midlertidige tiltak som nevnt
+---
+FILE 4: 15/4556-2
+TITLE: § 29-4 Departementets tolkingsuttalelse - Forholdet mellom plan- og bygningsloven § 29-4, byggteknisk forskrift (TEK 10) § 6-3 og avstand til regulert byggegrense
+BODY: Vi viser til telefonsamtale og e-post av 12. oktober 2015. I henvendelsen bes det om en fortolking av hvorvidt avstandsreglene i byggteknisk forskrift (TEK10) § 6-3 også vil omfatte avstand til regulert byggegrense som ikke er mot vei. Departementet beklager sent svar.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven med tilhørende forskrifter. Departementet gir generell veiledning og fortolkning av hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi tar ikke stilling til konkrete saker som ikke foreligger til ordinær saks- eller klagebehandling i departementet. Departementet uttaler seg således kun på generelt grunnlag.
+
+Avstandskrav etter plan- og bygningsloven § 29-4 og TEK10 § 6-3
+
+Hoveregelen i plan- og bygningsloven (pbl.) § 29-4 andre ledd sier at  byggverk skal ha en avstand fra nabogrense som angitt i forskrift eller som minst svarer til byggverkets halve høyde og ikke under 4 meter.
+
+Formålet bak pbl. § 29-4 er opprinnelig bl.a br
+---
+FILE 5: 15/5258-2
+TITLE: § 29-4 tredje ledd bokstav a - Spørsmål om hvor nær nabogrensen et tiltak kan plasseres når nabo gir samtykke
+BODY: Departementet viser til e-post av 18. november 2015, og beklager sen tilbakemelding. I e-posten stilles det spørsmål om det er noen nedre grense på hvor nærme et tiltak kan plasseres en nabogrense når det gis nabosamtykke.
+
+Etter plan- og bygningsloven (pbl.) § 29-4 andre ledd er hovedregelen at byggverk skal ha en avstand på 4 meter fra nabogrense. Bestemmelsen gir imidlertid i tredje ledd anvisning på unntak fra hovedregelen i to tilfeller; nemlig ved nabosamtykke (bokstav a) og ved at kommunen kan godkjenne plassering nærmere enn 4 meter for visse mindre bygninger (bokstav b).
+
+Det følger av ordlyden i pbl. § 29-4 tredje ledd at "kommunen kan godkjenne at byggverk plasseres nærmere nabogrense enn nevnt i andre ledd eller i nabogrense". Dette betyr at det det ikke foreligger noen nedre grense på hvor nærme nabogrensen et tiltak kan plasseres når det gis samtykke, jf. ordlyden "i nabogrense". Imidlertid bør kommunen ved godkjenning av plassering nær nabogrensen se hen til naborettslig
+---
+FILE 6: 18/4018-2
+TITLE: § 29-4 Departementets svar på spørsmål om betydningen av at et samtykke er trukket i klageomgangen ved behandlingen av en sak
+BODY: Vi viser til brev fra Fylkesmannen datert 17.09.18. I henvendelsen stilles spørsmål om konsekvensen av at en nabo har trukket sitt samtykke etter pbl § 29-4 etter at kommunen har fattet vedtak i byggesaken, men før klage over vedtaket er behandlet.
+
+Det følger av § 29-4 tredje ledd at kommunen bl.a. kan tillate at byggverk plasseres nærmere nabogrense enn lovens utgangspunkt når naboen samtykker skriftlig til dette. I følge forarbeidene skal samtykket foreligge på vedtakstidspunktet.
+
+Spørsmålet blir, slik Fylkesmannen påpeker, om "vedtakstidspunktet" her skal anses å være kommunens vedtak i første instans, slik at en eventuell senere tilbaketrekking av samtykket ikke påvirker gyldigheten av vedtaket. Alternativet blir i denne sammenhengen om Fylkesmannen kan vektlegge at samtykke er trukket, og ut fra dette vurdere om kriteriene for kommunens samtykke er oppfylt. Sistnevnte forståelse vil innebære at "vedtakstidspunktet" i bestemmelsen må forstås slik at det siktes til endelig vedtak
+---
+FILE 7: 18/947-2
+TITLE: § 29-4 Departementet besvarer spørsmål om hvilke regler som gjelder for tiltak som utføres på bygning som er godkjent nærmere nabogrense enn 4 meter, jf. pbl. § 29-4 tredje ledd bokstav a
+BODY: Vi viser til e-post av 16. februar. Dere ber departementet om råd om hvordan kommunen skal forholde seg, der det søkes om tiltak på en bygning som kommunen tidligere har godkjent plassert nærmere nabogrense enn 4 meter, jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav a. Dere presiserer at spørsmålet gjelder tiltak som isolert sett ikke kommer i strid med avstandskravet.
+
+Departementets svar
+
+Det følger av pbl. § 31-2 at tiltak på, eller i, eksisterende bebyggelse skal prosjekteres og utføres i "samsvar med bestemmelser gitt i eller i medhold av loven".
+
+Forarbeidene til plan- og bygningsloven presiserer hvordan pbl. § 31-2 skal forstås[1]:
+
+"Det vil bare være relevante krav i loven og forskriftene som kommer til anvendelse på samme måte som ved nybygg. Det må være en sammenheng mellom tiltaket og kravet, slik at det for eksempel ved søknadspliktig fasadeendring med utskifting av vinduer ikke vil være relevant å vurdere om eiendommen har tilstrekkelig uteareal".
+
+Departemen
+---
+FILE 8: 20/3307-4
+TITLE: § 29-4 andre og tredje ledd - Om kommunen kan fravike avstandskrav i plan hvis det foreligger nabosamtykke
+BODY: Vi viser til din e-post datert 12. mai 2020, som ble oversendt til departementet fra Direktoratet for byggkvalitet (DiBK) den 8. juni 2020. Vi viser også til e-post datert 8. juni 2020, der du presiserer problemstillingen.
+
+Slik vi forstår henvendelsene dine, spør du om det er riktig, slik ansvarlige søkere i deres kommune hevder, at man kan fravike avstandsgrenser satt i reguleringsplan med et nabosamtykke, jf. plan- og bygningsloven (pbl.) § 29-4. Du skriver at det fremstår ulogisk at et samtykke/avstandserklæring skal kunne oppheve bestemmelser og intensjoner i en reguleringsplan eller kommuneplan.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Byggegrenser som er fastsatt i plan etter plan- og bygningsloven kapittel 11 eller 12 kan ikke fravikes ved skriftlig nabosamtykke etter pbl. § 29-4. Adgangen til å godkjenne nærmere plassering på bakgrunn av nabosamtykke er begrenset av bestemmelser som event
+---
+FILE 9: 21/3344-4
+TITLE: § 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen
+BODY: Vi viser til brev av 1. juni 2021, der du spør om kommunen kan gi byggetillatelse for garasjer en meter fra nabogrensen, jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b, uten først å vurdere om tiltakshaver har alternative plasseringsmuligheter på egen eiendom. Du spør videre om det er irrelevant for vurderingen etter tredje ledd om tiltakshaver har anledning til å sette opp garasje i tråd med hovedregelen i pbl. § 29-4 andre ledd, dvs. 4 meter fra nabogrensen.
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Departementets svar
+
+- Hovedregelen er at byggverk skal oppføres minst 4 meter fra nabogrensen
+
+Byggverk skal som hovedregel oppføres minst 4 meter fra
+---
+FILE 10: 22/2740-3
+TITLE: § 29-4 tredje ledd bokstav a - Departementet svarer på spørsmål om samtykke og tinglysing
+BODY: Vi viser til e-post av 1. mars 2022. Rådgiver Haakon Hennum ber departementet besvare to spørsmål om nabosamtykke og betydningen av tinglysing, jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav a).
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke tar stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+1. Vil en tinglyst erklæring kunne tjene som samtykke i lovens forstand, og sånn sett være vernet mot tilbaketrekning av også nye eiere?
+
+Hovedregelen er at byggverk skal ha avstand fra nabogrense som minst svarer til byggverkets halve høyde og ikke under 4 meter. Pbl. § 29-4 tredje ledd åpner for at kommunen kan gjøre unntak fra hovedregelen i to tilfeller: når eier (fester) av naboeiendommen har gitt skriftlig samtykke (bokstav a), eller ved oppføring av frittliggende garasje, uthus og lignende mindre tiltak (bokstav b). Det er opp til kommunens skjønn om godkjenning skal gis, jf. ordlyden «kan» i bestemmelsen.
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

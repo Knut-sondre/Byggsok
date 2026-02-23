@@ -1,0 +1,69 @@
+{
+  "batch_number": 7,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "18/1639-3",
+    "20/4414-3",
+    "22/4570-2",
+    "22/7365-2",
+    "23/2680-2",
+    "23/4274-3",
+    "23/4597-2",
+    "",
+    "21/790-3",
+    ""
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2018-18-1639-3.md",
+      "case_reference": "18/1639-3",
+      "title": "§ 20-2, jf § 20-1 og Byggsaksforskriften § 2-1 - Henvendelse om korttidsutleie av bolig"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2020-20-4414-3.md",
+      "case_reference": "20/4414-3",
+      "title": "Departementet svarer på spørsmål om grensen mellom hybel og boenhet i nytt boligbygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2022-22-4570-2.md",
+      "case_reference": "22/4570-2",
+      "title": "§ 20-1 - Om bruksendring i boenhet  og om SAK10 § 2-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2022-22-7365-2.md",
+      "case_reference": "22/7365-2",
+      "title": "§ 20-1 bokstav d - Departementet svarer på spørsmål om våtrom i naust"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-2680-2.md",
+      "case_reference": "23/2680-2",
+      "title": "§ 20-1 bokstav g - Om sammenføyning av to bruksenheter innebærer opprettelse av en ny bruksenhet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-4274-3.md",
+      "case_reference": "23/4274-3",
+      "title": "§ 31-2 - Om underbygging og bruksendring, og om TEK17 § 1-2 (8) og § 12-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-4597-2.md",
+      "case_reference": "23/4597-2",
+      "title": "§ 31-2 - Om behov for nye dispensasjoner ved bruksendring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/dispensasjon/2010-.md",
+      "case_reference": "",
+      "title": "§ 86 - Dispensasjon etter plan- og bygningsloven § 86 B"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/dispensasjon/2021-21-790-3.md",
+      "case_reference": "21/790-3",
+      "title": "§ 19-2 - Dispensasjonsbehandling av vindkraftsaker"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2010-.md",
+      "case_reference": "",
+      "title": "§ 31-2 - Om relevansvurderingen av krav til automatisk slokkeanlegg ved etablering av nye boenheter på loft"
+    }
+  ]
+}

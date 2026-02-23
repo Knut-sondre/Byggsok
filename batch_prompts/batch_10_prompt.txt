@@ -1,0 +1,134 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 10/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 25/584-3
+TITLE: § 21-10 - Om ferdigstillelse etter konkurs
+BODY: Vår referanse:
+
+25/584-3
+
+Vi viser til e-post av 10. februar 2025, med spørsmål om hvordan kommunen skal håndtere en situasjon der et leilighetsbygg har fått midlertidig brukstillatelse, tiltakshaver/utbygger har gått konkurs, ansvarlig søker ikke lenger ønsker å være inolvert og eierne av leilighetene ikke ønsker å bruke penger på å ferdigstille prosjektet og søke om ferdigattest. Kommunen ber departementet veilede om hva som må gjøres for å oppnå ferdigattest, hvilket ansvar kommunen har og hvilke oppfølgingsmuligheter som finnes.[1]
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke kan ta stilling til konkrete byggesaker som ikke er til klage- eller omgjøringsbehandling. Vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Hovedregelen er at søknadspliktige tiltak «skal» avsluttes med ferdigattest, jf. plan- og bygningsloven (pbl.) § 21-10. Ferdigattesten markerer den formelle avslutningen av byggesaken og skal vise at arbeidet er utført i tråd med tillatel
+---
+FILE 2: 
+TITLE: § 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1
+BODY: Vår referanse:
+
+24/1787
+
+Kommunal- og distriktsdepartementet viser til e-post av 23.04.2024 fra Thomas Kirksæther i Harstad kommune. I e-posten stilles det spørsmål om opprettelse av grunneiendom i et område avsatt til arealformålet landbruk-, natur- og friluftsformål samt reindrift («LNF-R»), som er bebygd med en fritidsbolig, trenger ny avkjøringstillatelse, eller om det er tilstrekkelig med tinglyst atkomst og etablert bruk fra hovedvegen.
+
+Departementet tar ikke stilling til enkeltsaker, men uttaler oss på generelt grunnlag om hvordan plan- og bygningsloven er å forstå.
+
+Departementets svar
+
+1. Innledende om fradeling
+
+Opprettelse av ny grunneiendom (fradeling) er et søknadspliktig tiltak, se plan- og bygningsloven (pbl.)§ 20-2, jf. § 20-1 første ledd bokstav m).
+
+Pbl. § 26-1 angir de materielle kravene som gjelder ved fradeling. Av bestemmelsen følger det at fradeling ikke må «gjøres på en slik måte at det oppstår forhold som strider mot denne lov, forskrift eller plan.» Dette bet
+---
+FILE 3: 13/1170-2
+TITLE: § 20-1 første ledd bokstav m - Innløsning av festetomter - byggesaksbehandling - Kommunal- og regionaldepartementets brev
+BODY: Det vises til e-post av 24. april 2013 med spørsmål om når innløsning av festetomter skal byggesaksbehandles.
+
+I e-posten vises det til Miljøverndepartementets brev av 19. mars 2013 der det fremgår at omgjøring av festegrunn til grunneiendom alltid krever søknad og tillatelse etter plan- og bygningsloven (pbl.)§ 20-1 første ledd bokstav m, også ved innløsing omfattet av tomtefesteloven § 32 tredje ledd, og det bes om bekreftelse på innholdet.
+I Miljøverndepartementets brev vises det til at svaret er avklart med Kommunal- og regionaldepartementet, noe vi bekrefter. Vi bekrefter også at omgjøring av festegrunn til grunneiendom alltid krever søknad og tillatelse etter pbl. § 20-1 første ledd bokstav m, da omgjøring av festetomt til grunneiendom innebærer at det opprettes en ny grunneiendom. Når det gjelder hvilke materielle krav som gjelder og vilkår som kommunen kan stille, vises det til gjennomgangen av dette i Miljøverndepartementets brev av 19. mars 2013.
+
+I e-posten vises det til Mil
+---
+FILE 4: 15/3470-2
+TITLE: § 20-4 - Om "bebygd eiendom"
+BODY: 15/3470-2
+
+Departementets tolkning av begrepet "bebygd eiendom" i pbl. 20-4
+
+Departementet viser til e-post av 10. juli 2015 der det spørres om hvordan begrepet "bebygd eiendom" skal forstås når en eiendom er oppdelt i to teiger. Spørsmålet er om en ubebygd teig er å anse som en "bebygd" når en annen teig på samme gårds- og bruksnummer er bebygd.
+
+Departementets svar
+
+Begrepet "bebygd eiendom" finnes både i plan- og bygningsloven (pbl.) §§ 20-4 og 20-5. I pbl. § 20-4 unntas "mindre tiltak på bebygd eiendom" fra kravet til ansvarsrett. I pbl. § 20-5 unntas tiltak fra søknadsplikten. Med uttrykket "bebygd" menes at eiendommen rent faktisk er bebygd med småhus eller næringsbygg. Spørsmålet her er hva som anses å være én eiendom. Helt konkret er spørsmålet om to teiger som tilhører samme gårds- og bruksnummer er å anse som én "eiendom" i pbl. §§ 20-4 og 20-5.
+
+Begrepet "eiendom" er ikke definert i bestemmelsene eller i plan- og bygningsloven forøvrig. Begrepet er heller ikke definert i For
+---
+FILE 5: 18/3560-2
+TITLE: § 26-1 - Om krav til vurdering av restareal ved fradeling
+BODY: Vi viser til e-post av 15. august 2018 der det stilles spørsmål om det er krav til vurdering av restareal ved oppretting av ny grunneiendom.
+
+Departementets vurdering
+
+Etter plan- og bygningsloven (pbl.) § 26-1 andre punktum må opprettelse eller endring av grunneiendom ikke gjøres slik at det dannes tomter som er uegnet til bebyggelse. Etter departementets mening regulerer pbl. § 26-1 andre punktum ikke bare den tomt som søkes fradelt, men også resteiendommen. Etter vårt syn følger dette av pbl. § 26-1 første punktum der det fremgår at eiendom ikke må opprettes eller endres dersom det oppstår forhold som strider mot denne lov, forskrift eller plan. Departementet mener formålet med kommunens  vurdering ved oppretting av ny grunneiendom også må være å se hvordan fradelingen vil påvirke hele eiendommen som deles. Skal plan- og bygningslovens intensjoner kunne oppfylles, må dette kravet rette seg både mot den eiendom som søkes fradelt, og den gjenværende del.
+
+Pbl. § 26-1 andre punktum får
+---
+FILE 6: 20/6272-4
+TITLE: § 26-1 - Departementet svarer på spørsmål om plan- og bygningsloven § 26-1 og forholdet til skjønnsmessige bestemmelser
+BODY: Vi viser til brev av 24. november 2020, der Fylkesmannen (nå Statsforvalteren) ber departementet uttale seg om plan- og bygningsloven (pbl.) § 26-1 første punktum kan benyttes som avslagshjemmel der fradeling skal skje til bebyggelse som kommunen vurderer å være i strid med for eksempel pbl. § 29-2 eller skjønnsmessige bestemmelser i plan.
+
+Bakgrunnen for spørsmålet er en henvendelse fra Tønsberg kommune, der det stilles en rekke konkrete spørsmål om hvordan pbl. § 26-1 skal forstås. Fylkesmannen ber departementet om å besvare kommunens spørsmål.
+
+Departementet gjør innledningsvis oppmerksom på at begrepet "fradeling" er erstattet med "opprettelse og endring av eiendom", se for eksempel pbl. §§ 1-6, 20-1, 26-1 og 28-1. Årsaken til dette er endringer i lov om eiendomsregistrering (matrikkellova). Endringen innebærer imidlertid ikke noen realitetsendring. Vi vil derfor benytte begrepet "fradeling" i svaret vårt.
+
+For orden skyld gjør vi oppmerksom på at departementet ikke tar stilling ti
+---
+FILE 7: 22/5204-4
+TITLE: § 26-1 - Om vilkår for fradeling av anleggseiendom
+BODY: Kommunal- og distriktsdepartementet viser til henvendelsen din som vi mottok 27. juni 2022 der du har flere spørsmål knyttet til opprettelse (heretter omtalt som fradeling) av anleggseiendom. Vi viser også til våre foreløpige svarbrev av 4. juli 2022 og 10. oktober 2022. Vi beklager sen tilbakemelding.
+
+Departementet tar ikke stilling til konkrete enkeltsaker og vi uttaler oss derfor på generelt grunnlag.
+
+Departementets vurdering
+
+- Krav som gjelder ved opprettelse av anleggseiendom
+
+Du har med henvisning til Ot.prp.nr.45 (2007-2008) s. 337 vist til at plan- og bygningsloven (pbl.) § 26-1 siste punktum, kravet til tomtenes egnethet, først og fremst knytter seg til krav til uteareal på bebygd eiendom etter pbl. § 28-7. Du viser videre til at en underjordisk anleggseiendom er avgrenset etter sitt volum slik at denne etter sin natur ikke vil ha uteareal og dermed ikke kan oppfylle vilkår i pbl. § 28-7. Med bakgrunn i dette legger du til grunn at «egnethetsvilkåret» i pbl. § 26-1 må forst
+---
+FILE 8: 22/734-2
+TITLE: § 26-1 og § 29-4 andre og tredje ledd bokstav a - Departementet svarer på spørsmål om fradeling
+BODY: Tillatelse til fradeling gjennom eksisterende bebyggelse kan gis av bygningsmyndighetene der nabo har samtykket. Om slik tillatelse skal gis er opp til bygningsmyndighetenes skjønn. Ved slik tillatelse kan bygningsmyndighetene stille vilkår.
+
+Vi viser til din e-post av 2. desember 2021 der du stiller spørsmål om det er mulig med fradeling i tilfeller der ny tomtegrense går gjennom eksisterende bebyggelse. Videre stiller du spørsmål om mulighet til å stille vilkår i delingstillatelse om at eksisterende bebyggelse på eiendom rives.
+
+For ordens skyld gjør departementet oppmerksom på at begrepet "fradeling" er erstattet med "opprettelse og endring av eiendom", se for eksempel pbl. §§ 1-6, 20-1, 26-1 og 28-1. Årsaken til dette er endringer i lov om eiendomsregistrering (matrikkellova). Endringen innebærer imidlertid ikke noen realitetsendring. Vi vil derfor benytte begrepet "fradeling" i svaret vårt.
+
+Departementet gjør også oppmerksom på at vi ikke tar stilling til enkeltsaker, og at vår u
+---
+FILE 9: 11/2417-2
+TITLE: § 29-4 tredje ledd - Spørsmål om flytebrygger er et "lignende mindre tiltak" og betydningen av nabosamtykke
+BODY: Vi viser til din e-post, datert 01.11.2011. I e-posten spørres det om det er nødvendig med nabosamtykke for å legge en flytebrygge nærmere enn 4 m fra nabogrensen.
+
+Departementet gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag. Myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er delegert til kommunene og fylkesmennene. Departementet kan således ikke gripe inn i enkeltsaker eller i den foreliggende sak.
+
+Det følger av plan- og bygningsloven av 27. juni 2008 nr. 71 (pbl.), ikraftsatt 1. juli 2010 § 29-4 tredje ledd at kommunen kan godkjenne at byggverk plasseres nærmere nabogrense enn nevnt i annet ledd (dvs. nærmere enn 4 meter) eller i nabogrense. Etter bokstav a) kan plassering skje nærmere når eier (fester) av naboeiendommen har gitt skriftlig samtykke. Eller etter bokstav b) ved oppføring av garasje, uthus eller
+---
+FILE 10: 12/2853-2
+TITLE: § 29-4 - Om intern veg kan være et mindre tiltak etter pbl. § 29-4 tredje ledd bokstav b
+BODY: Det vises til e-post av 22. november 2012 med spørsmål om intern veg kan betegnes som et ”liknende mindre tiltak” som bygningsmyndighetene kan godkjenne med mindre avstand fra nabogrense enn 4 meter etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b).
+
+Etablering av vei er i utgangspunktet et søknadspliktig tiltak etter pbl. § 20-1. Men som påpekt i e-posten er intern vei på en tomt unntatt fra søknadsplikt etter byggesaksforskriften § 4-1 bokstav c) nr. 9, forutsatt at opparbeidelsen ikke krever vesentlig terrenginngrep. Selv om opparbeidelse av intern vei på tomt er unntatt fra byggesaksbehandling, vil likevel de materielle bestemmelsene i loven gjelde så langt de passer, jf. pbl. § 30-4. Normalt skal intern vei på tomt derfor følge kravet i pbl. § 29-4 tredje ledd om minimum 4 meter avstand fra nabogrense. Kommunen kan imidlertid godkjenne plassering nærmere enn 4 meter fra nabogrense etter pbl. § 29-4 tredje ledd bokstav b), eventuelt må det søkes om dispensasjon fra
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

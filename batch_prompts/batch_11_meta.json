@@ -1,0 +1,69 @@
+{
+  "batch_number": 11,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "13/1705-2",
+    "17/5042-2",
+    "18/2257-2",
+    "18/4271-7",
+    "18/4565-2",
+    "19/4613-3",
+    "19/6163-2",
+    "20/2310-2",
+    "21/3636-3",
+    "22/6368-4"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2013-13-1705-2.md",
+      "case_reference": "13/1705-2",
+      "title": "§ 29-4 - Om forståelsen av pbl. § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2017-17-5042-2.md",
+      "case_reference": "17/5042-2",
+      "title": "§ 29-4 - Departementets tolkingsuttalelse av \"lignende mindre tiltak\", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-2257-2.md",
+      "case_reference": "18/2257-2",
+      "title": "§ 29-4 - Om hva som menes med bygningsmessig forbundet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-4271-7.md",
+      "case_reference": "18/4271-7",
+      "title": "§ 29-4 – Om en garasje er frittliggende (omgjøringsbegjæring)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-4565-2.md",
+      "case_reference": "18/4565-2",
+      "title": "§ 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2019-19-4613-3.md",
+      "case_reference": "19/4613-3",
+      "title": "§ 29-4 tredje ledd bokstav b - Spørsmål om arealbegrensningen for mindre tiltak i TEK17 § 6-4 gjelder for frittliggende garasjer og uthus"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2019-19-6163-2.md",
+      "case_reference": "19/6163-2",
+      "title": "§ 29-4 andre ledd - Spørsmål om avstandskravet gjelder for et tilbygg oppført inntil frittliggende garasje som tidligere er godkjent plassert nærmere nabogrensen enn fire meter"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2020-20-2310-2.md",
+      "case_reference": "20/2310-2",
+      "title": "§ 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som \"lignende mindre tiltak\" og \"frittliggende\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2021-21-3636-3.md",
+      "case_reference": "21/3636-3",
+      "title": "§ 29-4 Departementet svarer på spørsmål om kommunen har kompetanse til å godkjenne plassering av levegg som ikke er frittliggende - plan- og bygningsloven § 29-4 tredje ledd bokstav b og SAK 10 § 4-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2022-22-6368-4.md",
+      "case_reference": "22/6368-4",
+      "title": "§ 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "batch_number": 28,
+  "total_batches": 28,
+  "file_count": 5,
+  "case_references": [
+    "17/1398-2",
+    "19/5689-3",
+    "21/4245-2",
+    "22/1044-2",
+    ""
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2017-17-1398-2.md",
+      "case_reference": "17/1398-2",
+      "title": "§ 20-5 - Om adgangen til å unnta arbeider på skorstein/ pipe fra søknadsplikt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2019-19-5689-3.md",
+      "case_reference": "19/5689-3",
+      "title": "§ 20-5 og SAK § 4-1 – Om når en bygning er \"frittliggende\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2021-21-4245-2.md",
+      "case_reference": "21/4245-2",
+      "title": "§ 20-5 Departementet svarer på spørsmål om oppføring av forstøttingsmur og terrendendring er søknadspliktig når tiltaka blir oppførde samtidig med pågåande byggjesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2022-22-1044-2.md",
+      "case_reference": "22/1044-2",
+      "title": "§ 20-5 - Om søknadsplikt for rehabilitering eller endring på skorstein/pipe"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/øvrig/2010-.md",
+      "case_reference": "",
+      "title": "Tolkningsuttalelser — Plan- og bygningsloven"
+    }
+  ]
+}

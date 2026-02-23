@@ -1,0 +1,69 @@
+{
+  "batch_number": 23,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "15/3516-2",
+    "15/4686-2",
+    "18/2978-2",
+    "18/3013-2",
+    "18/3055-2",
+    "18/3480-3",
+    "19/2549-2",
+    "20/4715-3",
+    "20/6033-2",
+    "21/2929-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2015-15-3516-2.md",
+      "case_reference": "15/3516-2",
+      "title": "§ 20-1 og § 20-2 - Om søknadsplikt for oppankring av rigg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2015-15-4686-2.md",
+      "case_reference": "15/4686-2",
+      "title": "Bygging av via ferrata/klatresti"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-2978-2.md",
+      "case_reference": "18/2978-2",
+      "title": "§§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer, pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3013-2.md",
+      "case_reference": "18/3013-2",
+      "title": "§§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3055-2.md",
+      "case_reference": "18/3055-2",
+      "title": "§ 20-1 - Om etablering av søppelsuganlegg er tiltak som omfattes av byggesaksdelen av plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3480-3.md",
+      "case_reference": "18/3480-3",
+      "title": "§ 29-4 - Om søknadsplikt for fasadeendring på omsøkt og godkjent garasje"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2019-19-2549-2.md",
+      "case_reference": "19/2549-2",
+      "title": "§ 20-1 bokstav f - Om rehabilitering av skorstein/piper"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2020-20-4715-3.md",
+      "case_reference": "20/4715-3",
+      "title": "§ 20-1 - Om definisjon av påbygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2020-20-6033-2.md",
+      "case_reference": "20/6033-2",
+      "title": "§ 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2021-21-2929-3.md",
+      "case_reference": "21/2929-3",
+      "title": "§ 20-1 - Om sherpatrapper"
+    }
+  ]
+}

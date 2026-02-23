@@ -1,0 +1,161 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 15/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 23/2429-2
+TITLE: §§ 27-1 og 27-2 - Om krav til vann og avløp ved fradeling
+BODY: Vi viser til e-post av 3. mai 2023 fra Senja kommune. I e-posten stilles det spørsmål om hva som skal til for å oppfylle kravene til vann og avløp i plan- og bygningsloven (pbl.) § 27-1 og § 27-2 ved fradeling når det ikke er etablert verken offentlig eller privat anlegg i området der eiendommen skal fradeles.
+
+Departementet informerer innledningsvis om at vi ikke går inn i enkeltsaker, men uttaler oss på generelt grunnlag om hvordan plan- og bygningslovgivningen er å forstå.
+
+Departementet svarer
+
+Etter pbl. § 27-1 første ledd er det krav om «forsvarlig adgang til hygienisk betryggende og tilstrekkelig drikkevann, samt slokkevann», før bygning kan føres opp eller bli tatt til bruk for mennesker og dyr. Det samme kravet gjelder ved oppretting og endring av eiendom (fradeling) ment til bebyggelse for mennesker og dyr.
+
+Pbl. § 27-2 første ledd krever at «bortledning av avløpsvann skal være sikret og i samsvar med forurensningsloven» før eiendom ment til bebyggelse kan opprettes eller end
+---
+FILE 2: 23/2595-4
+TITLE: §§ 18-3 og 18-1 - Svar på spørsmål om adgangen til å fremme private refusjonskrav for opparbeidelse når reguleringsplanen er endret mellom rammetillatelse og søknad om ferdigattest - pbl §§ 18-3 og 18-1
+BODY: Vi viser til e-post av 11. mai 2023, der du på vegne av Bergen kommune ber departementet avklare om private refusjonskrav kan fremmes av en eiendom for opparbeidelse av offentlig infrastruktur dersom reguleringsplanen for tiltaket er endret mellom rammetillatelse og søknad om ferdigattest, jf. plan- og bygningsloven (pbl.) § 18-3, jf. § 18-1 tredje ledd.
+
+Departementet beklager lang saksbehandlingstid. Vi gjør innledningsvis oppmerksom på at vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Departementet legger til grunn at skjæringstidspunktet for omfanget av opparbeidingsplikten, og dermed omfanget av refusjonskravet, er vedtaket om rammetillatelse for det omsøkte tiltaket. Dette innebærer at det er plangrunnlaget som gjelder på dette tidspunktet som skal legges til grunn.
+
+Departementets vurdering og begrunnelse
+
+Krav til opparbeidelse av offentlig veg følger av pbl. § 18-1 første ledd bokstav a):
+
+«I regulert strøk kan grunn bare bebygges eller eksisterende bebyggelse u
+---
+FILE 3: 23/4413-2
+TITLE: § 27-2 - Om søknad om ferdigattest kan avslås fordi tiltaket mangler utslippstillatelse etter etter forurensningsloven
+BODY: Vi viser til e-post fra Statsforvalteren i Rogaland av 12. september 2023 med spørsmål om adgang til å avslå søknad om ferdigattest fordi bortledning av avløpsvann ikke skjer «i samsvar med forurensningsloven», jf. plan- og bygningsloven (pbl.) § 27-2 første ledd.
+
+Departementet tar ikke stilling til enkeltsaker, men uttaler seg på generelt grunnlag om hvordan plan- og bygningslovgivningen er å forstå.
+
+Departementets svar
+
+- Innledende om kravet til avløp etter pbl. § 27-2
+
+Pbl. § 27-2 første ledd krever at «bortledning av avløpsvann skal være sikret og i samsvar med forurensningsloven» før eiendom ment til bebyggelse kan opprettes eller endres eller før oppføring av bygning blir godkjent. Kravet er absolutt der tiltaket utløser kravet, jf. ordlyden «skal». Det betyr at kravet må være oppfylt på en slik måte at det verken er behov for tillatelse fra private, jf. ordlyden «sikret», eller fra forurensningsmyndighetene, jf. ordlyden «i samsvar med forurensningsloven», før bygningsmyndigh
+---
+FILE 4: 24/2400-2
+TITLE: § 29-8 - Om avfallshåndtering, og særlig om overskuddsmasser/gravemasser
+BODY: Vår referanse:
+
+24/2400-2
+
+Vi viser til brev av 6. juni 2024 der det stilles flere spørsmål om tolkning av plan- og bygningslovgivningens regler om avfallshåndtering.
+
+Vi opplyser om at vårt svar gis på generelt grunnlag, og at vi kun svarer på plan- og bygningslovgivningens regler om avfallshåndtering.
+
+Krav til håndtering av avfall ved bygge- og anleggsarbeider fremkommer også av annet regelverk, blant annet forurensningslovgivningen og arbeidsmiljølovgivningen. Vi viser i den forbindelse til at Miljødirektoratet blant annet har utgitt en veileder om forurenset grunn og en veileder om disponering av jord og stein som ikke er forurenset.
+
+Departementets svar
+
+Plan- og bygningsloven (pbl.) § 29-8 har ikke en definisjon av begrepet «avfallshåndtering».
+
+Av forarbeidene til bestemmelsen fremgår det at «(b)ygg- og anleggsavfall defineres som produksjonsavfall fra bygge- og anleggsvirksomhet, samt materialer og gjenstander fra riving eller rehabilitering av bygninger»[1]. Selv om denne def
+---
+FILE 5: 24/4205-5
+TITLE: § 27-1 og § 27-2 - Om tilknytningsplikten til kommunal vann- og avløpsledning
+BODY: Vår referanse:
+
+24/4205-5
+
+Vi viser til e-post fra Norsk Vann v/Elin Riise av 5. november 2024. Vi viser videre til telefonsamtale av 7. januar 2025 med ytterligere spørsmål om tilknytningsplikten til kommunal vann- og avløpsledning.
+
+Vi oppfatter at Norsk Vann stiller følgende tre spørsmål:
+
+- Er avstanden mellom bygning og kommunal ledning avgjørende for å fastsette plikten til tilknytning?
+- Skal det basert på departementets tolkningsuttalelse i sak 11/312 legges til grunn at at tilknytningsplikten i plan- og bygningsloven (pbl.) §§ 27-1 andre ledd første punktum og 27-2 andre ledd første punktum ikke gjelder når det foreligger «uforholdsmessig stor kostnad»?
+- Er vilkåret «uforholdsmessig stor kostnad» å anse som rettsanvendelse eller forvaltningsskjønn?
+
+Vi gjør innledningsvis oppmerksom på at vår uttalelse gis på generelt grunnlag.
+
+Departementets vurdering
+
+1. Avstanden fra offentlig ledning til bygning danner utgangspunktet for plikten
+
+Hovedregelen og unntakene ved tilknytning
+---
+FILE 6: 
+TITLE: § 20-9 - Om varigheten av midlertidige unntak
+BODY: Vår referanse:
+
+24/744
+
+Vi viser til din e-post av 15. februar. Du viser i henvendelsen til at tidligere vedtak om tidsbegrenset bruksendring på to år til etablering av mottak for flyktningstrømmen fra bla Ukraina, er i ferd med å løpe ut og at du har fått opplyst av kommunene at det ikke er adgang til forlengelse. I den forbindelse spør du om dette betyr at samtlige mottak som har fått godkjent midlertidig bruksendring må søke om og oppfylle kravene som følger av TEK17.
+
+Vi gjør innledningsvis oppmerksom på at vårt svar er gitt på generelt grunnlag.
+
+Departementet bemerker
+
+De midlertidige beredskapsreglene i plan- og bygningsloven §§ 20-9 og 20-10, utløper 1. juli 2024. Forslag om å videreføre reglene har vært på høring.
+
+Beredskapsreglene gjelder i første rekke for midlertidige tiltak, det vil si tidsbestemt bruksendring eller plassering av midlertidige bygninger med varighet inntil to år. I forbindelse med høringen av beredskapsreglene i 2022, foreslo departementet at kommunene sku
+---
+FILE 7: 11/1161-2
+TITLE: § 30-5 - Reguleringsplanens virkning på midlertidige tiltak
+BODY: Bygninger, konstruksjoner eller anlegg er midlertidige når de skal plasseres for en kortere periode enn to år. Det er også en forutsetning at de ikke medfører arealinngrep som gir varige synlige spor etter tiltaket. Hovedbestemmelsen som regulerer slike tiltak finnes i plan- og bygningsloven (pbl.) § 30-5. Hvis tiltaket plasseres i strid med kriteriene i bestemmelsen, vil tiltaket være ulovlig slik at sanksjonsreglene i pbl. kapittel 32 kommer til anvendelse. For øvrig gjelder de materielle bestemmelsene i loven så langt de passer for midlertidige tiltak.
+
+Departementet kan se at lovteksten sammenholdt med lovens forarbeider kan skape uklarhet i rettstilstand med hensyn til om reguleringsplanen er bindende også for midlertidige tiltak. Men som det fremgår av lovens forarbeider (Ot.prp. nr. 45 (2007-2008 side 250) har departementet lagt til grunn at reguleringsplanen ikke har bindende virkning for midlertidige tiltak som skal plasseres inntil 2 år, med mindre planen selv uttrykkelig for
+---
+FILE 8: 14/1269-3
+TITLE: § 20-1 - Om midlertidig bygning, konstruksjon eller anlegg
+BODY: 14/1269-3
+
+Vi viser til henvendelse fra Plan- og bygningsetaten i Oslo (PBE). Departementet beklager sen tilbakemelding.
+
+PBE har anmodet om Kommunal- og moderningseringsdepartementets vurdering av ulike problemstillinger knyttet til plassering av midlertidige tiltak. PBE har i henvendelsen gitt en redegjørelse for sin tolking av plan- og bygningslovens (pbl.) regler om midlertidige tiltak. Kort oppsummert gir PBE uttrykk for at boligbrakker som skal stå mer enn 2 år ikke kan anses å være midlertidige, verken etter pbl. 20-1 første ledd bokstav j eller etter pbl. § 20-2 bokstav c. Dersom tiltaket skal stå lenger enn 2 år må det omsøkes som permanent tiltak etter pbl. § 20-1 øvrige alternativ, eventuelt etter pbl. § 20-2 øvrige alternativ. På tross av det forannevnte utgangspunkt, gir etaten uttrykk for at de innimellom behandler saker hvor det likevel er tvilsomt for etaten om det omsøkte tiltaket (fortsatt) kan anses som midlertidig eller ikke.
+
+PBE har i henvendelsen vist til fire ty
+---
+FILE 9: 14/1518-6
+TITLE: § 20-1, § 20-2 og § 20-3 - Om søknadsplikt for campingvogner, villavogner og spikertelt
+BODY: 14/1518-6
+
+Kommunal- og moderniseringsdepartementet har i forbindelse med møte med Larvik kommune og Fylkesmannen i Vestfold fått spørsmål knyttet til utfordringer ved plassering av campingvogner.
+
+Innledningsvis gjør vi oppmerksom på at kommunens spørsmål om tomtefesteloven hører inn under ansvarsområdet til Justisdepartementet. Spørsmål knyttet til denne loven må derfor rettes til dem.
+
+1.      Definisjon av campingplass
+
+Kommunen har bedt om tilbakemelding på hva som er definisjonen av en campingplass. Plan- og bygningsloven inneholder ingen definisjon eller nærmere angivelse av campingplass utover at kommunen kan regulere områder til campingplass/fritidsformål. Kommunene er i plansammenheng gitt betydelig frihet selv til å lage planbestemmelser som regulerer nærmere hva og hvilke typer tiltak som er tillatt i områder regulert til campingplass. Vi viser for øvrig til departementets brev av 27. februar 2014 til Larvik kommune vedrørende plassering av campingvogn.
+
+Det er imidlertid i
+---
+FILE 10: 18/1556-2
+TITLE: § 20-1 - Om hvilke regler som gjelder for midlertidige mobile knuseverk
+BODY: Vi viser til brev av 12. mars 2018 der det stilles spørsmål om hvilke saksbehandlingsregler som gjelder for midlertidige mobile knuseverk.
+
+I brevet vises det til at det er varierende praksis i kommunene omkring håndteringen av transportable knuseverk i tilknytning til anleggsprosjekter, noe som medfører at det er behov for at departementet klargjør hvordan slike saker bør behandles. Det påpekes videre at det er viktig at mobile knuseverk håndteres enkelt og raskt av hensyn til fremdriften i anleggsprosjekter.
+
+Departementets merknader
+
+Innledningsvis vil vi påpeke at svaret på spørsmålet om hvilke saksbehandlingsregler som gjelder ved plassering av et midlertidig mobilt knuseverk, vil være avhengig av de konkrete fakta i den enkelte sak.
+
+Reguleringsformålet, størrelsen på anlegget, hvor lenge anlegget skal være i drift,  plasseringsstedet og forholdet til omgivelsene vil være momenter som må vurderes særskilt av bygningsmyndighetene i hvert enkelt tilfelle. Vi viser blant annet til a
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

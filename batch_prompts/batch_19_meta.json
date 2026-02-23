@@ -1,0 +1,69 @@
+{
+  "batch_number": 19,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "11/1082-2",
+    "14/4385-2",
+    "14/5639-2",
+    "16/2279-2",
+    "16/2408-2",
+    "16/2557-2",
+    "16/2572-2",
+    "16/3302-2",
+    "16/3588-2",
+    "16/5378-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2011-11-1082-2.md",
+      "case_reference": "11/1082-2",
+      "title": "§ 21-5 - Om samordningsplikt og SAK10 § 6-2"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2014-14-4385-2.md",
+      "case_reference": "14/4385-2",
+      "title": "§§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2014-14-5639-2.md",
+      "case_reference": "14/5639-2",
+      "title": "Tilbakemelding på henvendelse om kommunenes ansvar for feil ansvarlig søker har gjort under byggesaksbehandlingen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2279-2.md",
+      "case_reference": "16/2279-2",
+      "title": "§ 21-4 og SAK10 § 12-5 - Om uavhengig kontroll"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2408-2.md",
+      "case_reference": "16/2408-2",
+      "title": "§ 21-6 - Om bygningsmyndighetenes plikt til å avvise søknader som følge av privatrettslige forhold"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2557-2.md",
+      "case_reference": "16/2557-2",
+      "title": "§ 21-7 - Om tidsfrist for behandling av søknad om rammetillatelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2572-2.md",
+      "case_reference": "16/2572-2",
+      "title": "§ 21-7 og SAK § 7-1 - Tidsfrist for behandling av søknad om endring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-3302-2.md",
+      "case_reference": "16/3302-2",
+      "title": "§ 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel på personell"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-3588-2.md",
+      "case_reference": "16/3588-2",
+      "title": "§ 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-5378-3.md",
+      "case_reference": "16/5378-3",
+      "title": "§ 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4"
+    }
+  ]
+}

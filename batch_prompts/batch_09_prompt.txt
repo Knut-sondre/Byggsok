@@ -1,0 +1,151 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 9/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 17/402-8
+TITLE: § 29-2 Anmodning om omgjøring av endelig vedtak i klagesak - gnr 30 bnr 57 - Hvalstadåsen 38 i Asker kommune
+BODY: Vi viser til brev av 15. januar 2017 der ansvarlig søker, Mostadbo Arkitektkontor AS, anmoder departementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016. Videre viser vi til Fylkesmannens uttalelse av 20. februar 2017, samt merknader fra ansvarlig søker mottatt 20. mars 2017. I vårt brev av 5. april 2017 varslet departementet mulig omgjøring av Fylkesmannens vedtak. Vi viser videre til merknader fra tiltakshaver datert 25. april 2017 og felles merknader fra naboene datert 2. mai 2017. Departementet beklager den lange saksbehandlingstiden.
+
+AVGJØRELSE
+
+Kommunal- og moderniseringsdepartementet omgjør Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016, jf. forvaltningsloven § 35 andre ledd jf. første ledd bokstav a. Saken sendes tilbake til Fylkesmannen i Oslo og Akershus for ny behandling.
+
+Sakens bakgrunn
+
+Saken gjelder gyldigheten av Fylkesmannens vedtak av 28. desember 2016 om å avslå søknad om rammetillatelse og dispensasjon for oppførin
+---
+FILE 2: 19/3943-4
+TITLE: § 29-2 - Om kommunen kan benytte presedens som begrunnelse for avslag
+BODY: Vi viser til din e-post datert 8. august 2019 der du stiller spørsmål om presedens kan være begrunnelse for avslag etter plan- og bygningsloven (pbl.) § 29-2 om visuelle kvaliteter.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Kommunen kan ikke avslå søknader etter pbl. § 29-2 med presedens som eneste begrunnelse. Imidlertid kan kommunen vurdere tiltaket i sammenheng med sine bygde omgivelser. Dette betyr at kommunen i vurderingen for eksempel kan legge vekt på om tiltaket medfører at området mister sitt helhetlige preg.
+
+Departementets vurdering og begrunnelse
+
+- § 29-2 oppstiller krav til vurderingen av visuelle kvaliteter
+
+Plan- og bygningsloven (pbl.) § 29-2 gir to hovedelementer for vurderingen av hva som er god visuell kvalitet. Tiltaket skal både ha gode visuelle kvaliteter i seg selv, og i forhold til omgivelsene. Tiltaket må oppfylle begge kriterier. Det betyr at ett og samme hus kan være aks
+---
+FILE 3: 22/1719-2
+TITLE: § 29-2 - Om forholdet mellom § 29-2 og § 29-4
+BODY: Vi viser til e-post av 26. januar 2022, der du spør om det er hjemmel til å avslå utbyggers søknad i en byggesak når søknaden er i tråd med reguleringsplanens byggegrenser og høydebegrensninger, selv der byggegrensen er satt nærmere naboen enn 4 meter. Du viser til rundskriv H-8/15, som omtaler forholdet mellom plan- og bygningsloven (pbl.) §§ 29-4 og 29-2.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Plan- og bygningsloven § 29-2 er en selvstendig avslagshjemmel. Kommunen skal foreta en konkret skjønnsmessig vurdering i den enkelte byggesaken. Det betyr at kommunen kan nekte å gi tillatelse til et tiltak av rent estetiske grunner, selv om tiltaket oppfyller alle andre krav i regelverket og i reguleringsplaner. Dersom kommunen mener at et omsøkt tiltak mangler visuelle kvaliteter, bør kommunen ta opp saken med søkeren og gi veiledning om hvordan kravet kan oppfylles. Vurderingen av hva som er god og d
+---
+FILE 4: 
+TITLE: § 21-10 - Mulighet for å utstede ferdigattest der sluttrapport som viser faktisk disponering av avfall mangler
+BODY: Vår referanse:
+
+24/4458
+
+Svar på spørsmål om mulighet for å utstede ferdigattest der sluttrapport som viser faktisk disponering av avfall mangler – plan- og bygningsloven § 21-10
+
+Vi viser til brev av 8. november 2024 med spørsmål knyttet til tilfeller der sluttrapport som viser faktisk disponering av avfall mangler ved søknad om ferdigattest.
+
+Departementets svar
+
+1. Utgangspunktet er at det skal utarbeides en sluttrapport som viser hvordan avfallet er håndtert for tiltak som omfattes av byggteknisk forskrift § 9-6 første ledd
+
+For tiltak som omfattes av byggteknisk forskrift § 9-6 første ledd, skal det utarbeides en sluttrapport som viser hvordan avfallet faktisk er disponert[1]. Ansvarlig søker skal påse at det blir laget en sluttrapport og innhente dokumentasjon på hvordan avfallet er disponert. Ansvarlig utførende skal samle og fremlegge dokumentasjon for faktisk avfallsdisponering, og lage sluttrapporten for avfallshåndtering. En sluttrapport som dokumenterer faktisk disponering
+---
+FILE 5: 16/3856-2
+TITLE: § 21-10 - Om dokumentasjon for ferdigattest i byggesak
+BODY: Vi viser til e-post datert 15. september 2016. I e-posten stiller du spørsmål om dokumentasjon for ferdigattest i forbindelse med oppføring av en garasje.
+
+Departementet er den sentrale bygningsmyndigheten etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør derfor oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag. Myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er delegert av departementet til kommunene og fylkesmennene.
+
+Utgangspunktet er at søknadspliktige tiltak skal avsluttes med ferdigattest, jf. pbl. § 21-10
+
+første ledd. Dette innebærer at et søknadspliktig tiltak ikke kan benyttes før ferdigattest foreligger, med mindre midlertidig brukstillatelse er gitt.  Kommunen utsteder ferdigattest når det foreligger nødvend
+---
+FILE 6: 17/1486-2
+TITLE: § 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging
+BODY: Vi viser til e-post av 13. mars.
+
+Henvendelsen gjelder bygg omsøkt og gitt tillatelse til før 1998, og som det da ikke kan utstedes ferdigattest for, jf. plan- og bygningsloven (pbl.) § 21-10 femte ledd. Det aktuelle bygget er imidlertid tatt ulovlig i bruk uten midlertidig brukstillatelse. I forbindelse med ulovlighetsoppfølgingen av saken har kommunen stilt en rekke spørsmål knyttet til videre oppfølging, herunder muligheter for midlertidig brukstillatelse/ferdigattest.
+
+Departementets vurdering
+
+Vi gjør innledningsvis oppmerksom på at vår uttalelse er gitt på generelt grunnlag.
+
+- Innledning
+
+Det er opplyst at den aktuelle bygningen som mangler midlertidig brukstillatelse/ferdigattest, er omsøkt og godkjent før 1998. Ettersom det ikke er gitt nærmere opplysninger om når det aktuelle bygget ble omsøkt og godkjent, er det uklart for oss om den aktuelle byggesaken ble behandlet etter plan- og bygningsloven av 1985 (pbl.85) før endringene som følge av lovrevisjonen av 1997, eller om den
+---
+FILE 7: 21/808-3
+TITLE: § 21-10 Spørsmål om midlertidig brukstillatelse og ferdigattest når det foreligger avvik fra regelverket
+BODY: Vi viser til din e-post av 4. februar sendt til Direktoratet for byggkvalitet (DiBK).
+
+Henvendelsen har bakgrunn i et tilsyn fra DiBK hvor det ble avdekket mangler ved dokumentasjonen til en byggevare. På vegne av Storbynettverket for tilsyn ber du om svar på hvilken betydning dette har for kommunenes vurdering og behandling av søknader om midlertidig brukstillatelse og ferdigattest.[1] DiBK har oversendt henvendelsen til departementet da den gjelder fortolkning av plan- og bygningsloven.
+
+Departementet gjør innledningsvis oppmerksom på at vi ikke kan ta stilling til konkrete enkeltsaker som er under behandling i kommunene. Uttalelsen vår er derfor gitt på generelt grunnlag.
+
+Departementets svar
+
+- Midlertidig brukstillatelse kan bare gis dersom kommunen vurderer det som ubetenkelig
+
+Etter plan- og bygningsloven skal byggesaker avsluttes med ferdigattest. Midlertidig brukstillatelse er ment å være unntaket.[2] Midlertidig brukstillatelse kan bare gis når det gjenstår "mindre vesentlig
+---
+FILE 8: 22/3414-2
+TITLE: § 21-10 - Om ferdigattest på bolig med feil på det elektriske anlegget
+BODY: Vi viser til oversendelse fra Direktoratet for byggkvalitet datert 25. mars 2022. Direktoratet viser til tidligere korrespondanse med Ørland kommune om forståelsen av plan- og bygningsloven (pbl.) § 21-10. I e-post av 7. desember 2021 spør dere om pbl. § 21-10 gir hjemmel til å gi avslag på ferdigattest for bolig, der det elektriske anlegget ikke er ferdig eller har mangler, slik at boligen mangler strøm. Departementet beklager den lange saksbehandlingstiden.
+
+Vi gjør oppmerksom på at vårt svar gis på generelt grunnlag.
+
+Etter pbl. § 21-10 første ledd skal søknadspliktige tiltak avsluttes med ferdigattest. Kommunen skal gi ferdigattest når vilkårene er oppfylt. Vilkårene er at det må foreligge «nødvendig sluttdokumentasjon og erklæring om ferdigstillelse fra tiltakshaver eller ansvarlig søker», og «sluttdokumentasjonen skal vise at tiltaket er utført i samsvar med tillatelsen og bestemmelser i eller i medhold av denne lov». Ferdigattesten angir ikke noe kommunalt ansvar for tiltakets k
+---
+FILE 9: 22/3756-2
+TITLE: § 21-10 - Om status på bolig som kan tas i bruk fordi kommunen ikke har overholdt fristen for ferdigattest
+BODY: Vi viser til din e-post av 8. april. I e-posten viser du til at det følger av plan- og bygningsloven § 21-10 at en bolig kan tas i bruk hvis kommunen ikke overholder saksbehandlingsfristen på tre uker. Du ber om tilbakemelding på hvilken status boligen får dersom kommunen ikke holder saksbehandlingsfristen, herunder om dette betyr at ferdigattest anses som gitt.
+
+Vi gjør oppmerksom på at departementet ikke tar stilling til konkrete enkeltsaker. Vår uttalelse er gitt på generelt grunnlag.
+
+Departementet bemerker
+
+- Bustadoppføringslovas regler om overtagelse er ikke harmonisert med plan- og bygningslovens regler om ferdigstillelse
+
+Etter bustadoppføringslova er skjæringspunktet for overtagelse når arbeidet er «fullført», jf. § 15. Reglene om overtagelse etter bustadoppføringslova er ikke harmonisert med reglene for midlertidig brukstillatelse etter plan- og bygningsloven. Midlertidig brukstillatelse eller ferdigattest etter plan- og bygningsloven har dermed ikke betydning for om boligen
+---
+FILE 10: 25/359-4
+TITLE: § 21-10 - Om midlertidig brukstillatelse for eldre bygg
+BODY: Vår referanse:
+
+25/359-4
+
+Vi viser til e-post av 23. januar 2025, med spørsmål om hvordan kommunen skal håndtere et typetilfelle der det er søkt om midlertidig brukstillatelse for en eldre fritidsbolig som fikk innvilget byggetillatelse på 1960-tallet. Kommunen viser til departementets tidligere uttalelse i sak 17/1486-2 og ber departementet avklare om eldre bygg uten ferdigattest kan innvilges midlertidig brukstillatelse.
+
+Vi gjør innledningsvis oppmerksom på at vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Etter bygningsloven av 1965 og 1924 og plan- og bygningsloven av 1985 og 2008 er det i utgangspunktet ikke tillatt å ta i bruk et bygg før ferdigattest foreligger. Dette utgangspunktet er imidlertid modifisert ved at det under visse forutsetninger er åpnet for å kunne gi midlertidig brukstillatelse.[1]
+
+Som påpekt i henvendelsen har departementet i sak 17/1486-2 også åpnet for at det etter en tilstandsvurdering kan gis midlertidig brukstillatelse for eldre bygg som
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

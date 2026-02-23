@@ -1,0 +1,147 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 12/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 22/916-4
+TITLE: § 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om tiltak unntatt fra søknadsplikt og forholdet til plan- og bygningsloven § 29-4 tredje ledd bokstav b
+BODY: Vi viser til e-post av 28. januar 2022, samt tidligere korrespondanse. Du spør om vårt svar av 28. januar 2022 innebærer at saker om godkjenning etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav a eller b behandles på samme måte som dispensasjon, dvs. at du kan sende en isolert søknad om «godkjenning», og dersom kommunen godkjenner så vil resten av tiltaket følge reglene om unntak fra søknadsplikt.
+
+Departementets svar
+
+Alle tiltak, både søknadspliktige tiltak og tiltak unntatt fra søknadsplikt, må oppfylle avstandskravene i regelverket. Hvis du skal oppføre et tiltak nærmere nabogrensen enn det avstandsreglene tillater, er det to måter du kan be kommunen om å få lov til det: Du kan enten sende inn en isolert søknad om dispensasjon fra avstandskravet, jf. pbl. § 19-2, eller du kan sende inn en søknad om godkjenning til plassering av tiltaket nærmere nabogrensen, jf. pbl. § 29-4 tredje ledd bokstav b.
+
+Hvis du sender inn en søknad om dispensasjon fra avstandskravet etter pb
+---
+FILE 2: 
+TITLE: Klageadgang på gebyr i saker etter plan- og bygningsloven
+BODY: Vår referanse:
+
+24/4130
+
+Svar på spørsmål om klageadgang på gebyr i saker etter plan- og bygningsloven
+
+Vi viser til brev av 31. oktober 2024 fra Statsforvalteren i Troms og Finnmark. I henvendelsen viser Statsforvalteren til at det ved behandlingen av flere klagesaker har oppstått ulike spørsmål eller problemstillinger knyttet til ileggelse av gebyr etter plan- og bygningsloven. Av hensyn til senere saker av tilsvarende art og kommunenes praktisering av klagesaksbehandlingen i gebyrsaker, ber Statsforvalteren om departementets forståelse av regelverket.
+
+Vi vil besvare spørsmålene fortløpende, og understreker at vår uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+1. Er det adgang til å klage på gebyr ved brudd på saksbehandlingsfristene?
+
+Vi oppfatter at spørsmålet til Statsforvalteren gjelder i tilfeller der klager utelukkende anfører at kommunen ikke har overholdt tidsfristene i plan- og bygningsloven (pbl.) § 21-7 første og fjerde ledd og forskrift om byggesak (SAK10) § 7
+---
+FILE 3: 15/1054-7
+TITLE: § 33-1 Departementet besvarer henvendelse om pbl. § 33-1
+BODY: Vi viser til henvendelse av 22. mars 2017 der Fylkesmannen i Rogaland spør om kommunene har hjemmel i plan- og bygningsloven (pbl.) til å ilegge høyere gebyr for behandlingen av søknader om etterhåndsgodkjenning enn for behandlingen av tilsvarende søknader om tiltak som ikke er oppført. Vi presiserer at vi har oppfattet Fylkesmannens spørsmål å gjelde adgangen til å gi søkeren et konkret tilleggsgebyr. For ordens skyld bemerker vi likevel at slikt "merarbeid" kan medtas i kommunens beregningsgrunnlag for gebyrer.
+
+Vi beklager lang saksbehandlingstid.
+
+Generelle utgangspunkter
+
+Et utgangspunkt er at det er adgang til å ilegge overtredelsesgebyr ovenfor de tiltakshavere som ulovlig har påbegynt/utført et tiltak før tillatelse foreligger, se pbl. § 32-8 og SAK kap. 16.
+
+Et annet utgangspunkt er at kommunen i konkrete saker om ulovlighetsoppfølging ikke kan gi gebyr for ulovlighetsoppfølgingen. Det er likevel adgang til å innta slikt arbeid i kommunens beregningsgrunnlag ved gebyr (medtas
+---
+FILE 4: 20/130-2
+TITLE: § 33-1 Departementet svarer på spørsmål om kommunen kan gebyrlegge veiledning - plan- og bygningsloven § 33-1
+BODY: Vi viser til e-post av 31. desember 2019 fra fung. byggesakssjef Tom Grøsfjell, der det stilles spørsmål om kommunen med  hjemmel i plan- og bygningsloven kan gebyrlegge veiledning av publikum, både generelt og konkret.
+
+Departementets svar
+
+Bygningsmyndighetene plikter å yte vederlagsfri veiledning knyttet til regelverk og praksis, men denne plikten er generell. Kommunene står relativt fritt til å avgjøre hvordan veiledningen i praksis skal gjennomføres.
+
+Den generelle veiledningsplikten omfatter ikke en plikt til å gå inn i den enkelte sak og gi forhåndsuttalelser eller lignende. Ved slik utvidet veiledning og bistand kan bygningsmyndighetene kreve betaling.
+
+Nærmere begrunnelse
+
+Det følger av forvaltningslovforskriften § 7 at det ikke kan kreves vederlag for den veiledning bygningsmyndighetene er pålagt å gi i henhold til forvaltningsloven § 11. Dette medfører at en kommune vederlagsfritt må gi generell veiledning for eksempel rundt spørsmål om fritak fra søknadsplikt. Etter departe
+---
+FILE 5: 22/4566-6
+TITLE: § 33-1 - Departementets svar på anmodning om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak i klagesak om byggesaksgebyr - gnr. 240 bnr. 326 - Kantorbekken terrasse - Nordre Follo kommune
+BODY: Vi viser til kommunens anmodning om omgjøring i brev av 24. mai 2022. Anmodningen gjelder Statsforvalteren i Oslo og Viken sitt vedtak av 23. desember 2021. Departementet beklager lang saksbehandlingstid.
+
+Departementets avgjørelse
+
+Anmodningen om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak av 23. desember 2021 tas ikke til følge.
+
+Sakens bakgrunn
+
+Vi forutsetter at saken er kjent og gir derfor kun en redegjørelse for hovedpunktene i sakshistorikken.
+
+Saken gjelder gebyr for byggesaksbehandling i Nordre Follo kommune. Tiltakshaver ble ilagt et byggesaksgebyr på 1 059 232 kroner i forbindelse med søknad om rammetillatelse til oppføring av fem terrasseblokker (104 boenheter) med garasjekjeller, samt dispensasjon fra reguleringsplan for endret plassering av gangvei. På vegne av tiltakshaver anmodet Advokatfirmaet DLA Piper DA i brev av 27. februar 2020 kommunen om å dokumentere gebyret nærmere, og at gebyret måtte reduseres hvis det ikke var i tråd med selvkost.
+
+Kommunen be
+---
+FILE 6: 
+TITLE: § 28-7, § 30-6 - Parkeringskrav og beregning av utnytting for fritidsbebyggelse
+BODY: Vår referanse:
+
+23/1848
+
+Departementet viser til brev 27. mars 2023 fra Statsforvalteren i Vestland.
+
+Statsforvalteren har vist til departementets tolkningsuttalelse 14. april 2016 (15/5686) som gjelder spørsmålet om areal for parkering må regnes med i grad av utnytting for fritidsboliger. Departementet kom her til at parkeringsareal ikke skal inngå i beregningsgrunnlaget for bebygd areal og bruksareal for fritidsbebyggelse. Statsforvalteren spør om tolknings­uttalelsen må forstås slik at denne konklusjonen kun gjelder for fritidsboliger med én bo­enhet, slik at de materielle kravene i byggteknisk forskrift og plan- og bygningsloven § 28-7 gjelder fullt ut for fritidsboliger med flere bo­enheter.
+
+Departementets tolkningsuttalelse fra 2016 bygget på byggteknisk forskrift fra 2010 (TEK10). Denne forskriften er nå opphevet og erstatt av byggteknisk forskrift av 2017 (TEK17). På bakgrunn av TEK10 kom departementet til at de materielle kravene til parkering ikke kom til anvendelse på friti
+---
+FILE 7: 15/5686-3
+TITLE: § 30-6 - Parkeringsareal og beregning av utnytting for fritidsboliger
+BODY: Vi viser til oversendelse 6. januar 2016 der det spørres om parkeringsplasser skal tas med når grad av utnytting beregnes for fritidsboliger.
+
+Bakgrunnen for henvendelsen er at byggteknisk forskrift sier at parkeringsareal skal inngå i beregningsgrunnlaget. Det vises til at det ikke kan gjøres unntak fra denne beregningsmetoden fordi det ikke er adgang til å fravike beregnings- og målereglene i byggteknisk forskrift.
+
+Departementets erfaring er at mange kommuner ikke tar med parkeringsareal i beregningen av utnytting for fritidsboliger. I enkelte planer står det også direkte at parkeringsareal ikke skal tas med i beregningen. Spørsmålet blir om det er et krav til at areal for parkering må regnes med i grad av utnytting for fritidsboliger. For å avklare dette må det gjøres en nærmere tolkning av plan- og bygningslovgivningen.
+
+Utgangspunktet er at det ikke er adgang til å fravike reglene om metode for måling av bygningshøyde eller grad av utnytting der en reguleringsplan bruker beregnin
+---
+FILE 8: 19/1316-2
+TITLE: Departementets besvarer henvendelse om grad av utnytting - Altan i skrå flate og fastsetting av gesimshøyde
+BODY: Vi viser til e-post av 05.03.2019. Henvendelsen er oversendt fra vår underliggende etat, Direktoratet for byggkvalitet (DiBK) til departementet som rette instans. I henvendelsen vises det til tilfellet hvor altan skjæres ned i skrå flate og hvor fasadelivet og deler av takfot/raft danner rekkverket til altanen. Spørsmålet som stilles er om gesimsfastsettelsen vil endres der deler av fasadelivet erstattes med et annet fasademateriale, som f.eks. et transparent rekkverk som vist i mottatt skisse.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks eller klagebehandling. Departementet uttaler seg kun på generelt grunnlag.
+
+Departementets svar
+
+Gesimshøyde er høyde til skjæringen mellom ytterveggens ytre flate og takflaten, eller tenkt imaginær takflat
+---
+FILE 9: 22/7831-2
+TITLE: Svar på henvendelse om når gesimshøyde ble endret i bygningsloven av 1965
+BODY: Vi viser til e-post fra Bente Huser Hostad i Bærum kommune datert 12. desember 2022, med spørsmål om når gesimshøyde på 7 meter ble endret til 8 meter slik det følger av plan- og bygningsloven i dag. Videre spørres det om når denne lovendringen trådte i kraft.
+
+Departementets svar
+
+Som det er vist til i e-posten ble maksimalhøyde på gesims til bygning endret fra 7 meter til 8 meter i bygningsloven av 1965. Denne endringen kom inn i § 72 i bygningsloven av 1965 ved Lov av 26. mai 1978 nr. 34 om endringer i bygningsloven av 18. juni 1965 nr. 7.
+
+Det er datoen for når loven sanksjoneres av kongen i statsråd som blir lovens dato. Hvis lovvedtaket sier at «Loven trer i kraft straks», trer loven i kraft den dagen loven blir sanksjonert. I avsnitt II i nevnte lovvedtak fremgår det at «denne lov trer i kraft straks, med unntak av § 74 nr. 2 som trer i kraft fra 1. januar 1979.». Endringen trådte dermed i kraft 26. mai 1978.
+
+Håper dette ga svar på spørsmålene.
+---
+FILE 10: 
+TITLE: § 27-4 - Svar på spørsmål om atkomst
+BODY: Vi viser til anmodning om tolkningsuttalelse av 20. april 2023, der du på vegne av Ekromskogen huseierlag ber departementet svare på to spørsmål knyttet til plan- og bygningsloven (pbl.) § 27-4. Du spør om kravet til atkomst er oppfylt 1) når boligeier bare har atkomst med bil til motsatt side av hovedinngangen, og 2) når boligeier ikke har annen atkomst enn gang- og sykkelvei som er stengt med bom.
+
+Vi understreker innledningsvis at vi ikke kan uttale oss om eller ta stilling til den konkrete saken som er bakgrunnen for henvendelsen din. Departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og statsforvalterne. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Departementets svar
+
+Det følger av pbl. § 27-4 at «byggetomta» må være sikret «lovlig atkomst til veg som er åpen for alminnelig ferdsel eller ved tinglyst
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

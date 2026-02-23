@@ -1,0 +1,131 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 3/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 18/5118-2
+TITLE: § 29-4 første ledd - Spørsmål om høydebegrensningene gjelder for telekommunikasjonsmaster og andre konstruksjoner
+BODY: Vi viser til brev av 23. november 2018. Dere ber om en prinsipiell tolkning av plan- og bygningsloven (pbl.) § 29-4 når det gjelder hvilke typer byggverk høydebegrensningene i første ledd tredje punktum gjelder for. Dere ber også om en konkret vurdering av om høydebegrensningene gjelder for telekommunikasjonsmaster som er plassert med minimum avstand tilsvarende sin halve høyde fra nabogrensen og minst 4 meter, og om det vil være opp til kommunen i hvert enkelt tilfelle å vurdere om høydebegrensningen gjelder for ulike typer byggverk etter pbl. § 30-4 første ledd.
+
+Vi gjør innledningsvis oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Alminnelige telekommunikasjonsmaster er ikke om
+---
+FILE 2: 19/2280-2
+TITLE: § 29-4 Departementet svarer på spørsmål om utøvelse av skjønn etter plan- og bygningsloven § 29-4
+BODY: Vi viser til e-post av 26. april 2019 med spørsmål om utøvelse av skjønn etter plan- bygningsloven (pbl.) § 29-4 første ledd om et byggverks plassering, høyde og avstand fra nabogrense. Et vurderingstema for kommunen er om det omsøkte tiltaket innebærer en betydelig ulempe for omgivelsene, jf. rundskriv H-8/15. Deres spørsmål er om vurderingen av "betydelig ulempe" er underlagt rettsanvendelsesskjønn eller kommunens frie skjønn.
+
+Departementets vurdering
+
+Etter vår oppfatning er vurderingen kommunen gjør når den godkjenner et byggverks plassering og høyde etter pbl. § 29-4 første ledd underlagt kommunens frie skjønn.
+
+Nærmere begrunnelse
+
+Pbl. § 29-4 første ledd bestemmer at et byggverks plassering, herunder høydeplassering, og byggverkets høyde skal godkjennes av kommunen. Kommunen skal ta stilling til søkers forslag til plassering som fremgår av søknaden, og vurdere byggverkets konkrete høyde, høydeplassering i terrenget og innplassering på tomten. Kommunen kan gi tillatelse til tilt
+---
+FILE 3: 20/6671-4
+TITLE: § 29-4 første og andre ledd – Spørsmål om definisjonen av høyde i første og andre ledd
+BODY: Vi viser til e-post av 9. desember 2020. Du spør om "høyde" i plan- og bygningsloven (pbl.) § 29-4 kan forstås som gjennomsnittlig gesimshøyde mot vedkommende nabogrense, målt i forhold til planert terrengs gjennomsnittsnivå langs fasaden – både for første og andre ledd i bestemmelsen, jf. rundskriv H/8-15 og veilederen Grad av utnytting.
+
+Vi gjør oppmerksom på at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Departementets svar
+
+Reglene for beregning av "høyde" i pbl. § 29-4 første og andre ledd er ikke like. De regulerer ulike forhold.
+
+Pbl. § 29-4 første ledd regulerer byggverket høyde og plassering. Her må høyde forstås som gjennomsnittlig gesimshøyde, målt i forhold til planert terrengs gjen
+---
+FILE 4: 23/4583-2
+TITLE: § 29-4 – Om måleregler etter byggteknisk forskrift gjelder for byggegrenser
+BODY: Vår referanse:
+
+23/4583-2
+
+Vi viser til e-post fra Lillestrøm kommune, datert 20. september 2023.
+
+Kommunen viser til at departementets uttalelse i brev av 5. november 2021 til Bærum kommune og Statsforvalteren i Oslo og Viken, ikke samsvarer med veiledningsteksten til byggteknisk forskrift (TEK17) § 6-3.
+
+Dere viser til at det i departementets brev stod at måleregelens unntak for utspring inntil en meter, ikke gjelder for noen regulerte byggegrenser, i motsetning til veiledningen til TEK17 § 6-3, hvor det er skrevet at unntaket ikke gjelder for byggegrense mot vei. Dere peker på at dersom det er slik som departementet har skrevet i sitt brev, så bør veiledningsteksten endres.
+
+Kommunal- og distriktsdepartementet kan bekrefte at målereglene i TEK17 § 6-3 ikke gjelder for byggegrenser. Målereglene gjelder verken byggegrenser i arealplaner eller sektorregelverk, som jernbaneloven og veglova. Departementet er enig i at det vil være en fordel å endre veiledningen til TEK17 og veilederen Gr
+---
+FILE 5: 23/5591-2
+TITLE: § 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak
+BODY: Vår referanse:
+
+23/5591-2
+
+Kommunal- og distriktsdepartementet viser til henvendelse fra Austevoll kommune i e-post datert 14.11.2023. Henvendelsen gjelder spørsmål om tolkning av maksimal høyde etter plan- og bygningsloven (pbl.) § 29-4 første ledd tredje setning ved oppføring av solcelleanlegg på flatt tak. Solcelleanlegget har flater på ca.1 x 2 meter, og vil ha en dybde på 0,56 meter når det ligger flatt. Anlegget er bevegelig, og i oppreist stilling vil anlegget ha en høyde på ca. 2,8 meter. Kommunen spør om oppføring av et solcelleanlegg er søknadspliktig, og om et slikt anlegg skal medregnes i beregningen av et eksisterende byggs høyde. Videre spør kommunen om et slikt tiltak må forholde seg til andre begrensninger, som for eksempel byggeforbudet i strandsonen.
+
+Departementet tar ikke stilling til konkrete enkeltsaker i våre tolkningsuttalelser. Vi svarer på henvendelsen på generelt grunnlag.
+
+Departementets svar
+
+1. Et solcelleanlegg kan være en søknadspliktig installasjon elle
+---
+FILE 6: 10/2102-3
+TITLE: § 31-2 - Om tiltak på eksisterende bebyggelse
+BODY: Vi viser til e-post fra Statens bygningstekniske etat datert 23. august 2010, der det stilles spørsmål om hvilke krav i bygningslovgivningen som gjelder ved tiltak på eksisterende bebyggelse, samt møte 14. desember 2010.
+
+1. Bakgrunn og problemstilling
+
+Problemstillingen er hvilke materielle/tekniske krav i loven og TEK10 (bygningslovgivningen) som stilles ved bruksendring og når det gjøres arbeid på eksisterende byggverk. Krav i plan kan komme i en annen stilling, og diskuteres ikke her. Spørsmålet er aktualisert i forbindelse med ny lov og forskrift, i hovedsak på bakgrunn av at krav vedrørende energibruk i bygg og UU er skjerpet. Videre er det gjeninnført søknadsplikt for våtrom. Fram til 1. juli 2007 (ufravikelig 1. august 2009) var utviklingen i kravsnivået til byggverk ikke så sterk. Kravene ved tiltak på et eksisterende byggverket var ikke markert forskjellige fra kravene som gjaldt ved oppføringen av det eksisterende. Når det er innført klart mer ambisiøse krav i TEK10, kan dis
+---
+FILE 7: 12/994-2
+TITLE: § 29-4 - Om ledninger (private) i grunnen, vilkårsfastsettelse og krav til dokumentasjon
+BODY: Det vises til brev av 23. mars 2012. Departementet beklager meget sen tilbakemelding.
+
+Bærum kommune ber departementet redegjøre for hvordan plan- og bygningsloven (pbl.) § 29-4 skal anvendes i tilfeller der et tiltak kan føre til konflikt med ledninger i grunnen. I brevet vises til en avgjørelse fra Fylkesmannen i Oslo og Akershus av
+
+29. februar 2012, som konkluderer med at hensynet til private ledninger i grunnen skal hensyntas i vurderingen etter pbl.85 § 70, som nå er videreført i pbl. § 29-4. I Fylkesmannens avgjørelse vises det til Sivilombudsmannens uttalelse datert 6. april 2010 (sak 2009/533) der det ble uttrykt at hensynet til ledninger i grunnen skal hensyntas i vurderingen etter pbl.85 § 70 nr. 1, både som relevant nabointeresse og som offentlig interesse. Etter Bærum kommunes syn skjer det nå en rettsutvikling som fjerner seg fra tidligere føringer i forarbeider og rundskriv, slik at det er behov for en klargjøring av hjemmelsgrunnlaget, kommunens plikter mv.
+
+Bærum kommu
+---
+FILE 8: 13/1178-2
+TITLE: § 29-4 - Om plassering av septiktank - tolking av "lignende mindre tiltak" i pbl. § 29-4 tredje ledd bokstav b
+BODY: Plassering av vann- og avløpsanlegg, herunder stikkledningsanlegg, er søknadspliktig etter pbl. § 20-1 første ledd bokstav a og b. Unntak er gjort for lokal drenering som ikke er tilknyttet overvanns- og avløpsnett, samt reparasjoner på vann- og avløpsanlegg ved rør- og ledningsbrudd (forskrift om byggesak § 4-1 nr. 8). Tekniske krav til utvendige vannforsynings- og avløpsanlegg følger av teknisk forskrift §§ 15-8 til 15-10. I tillegg stiller forurensningsloven med forskrifter krav til utslipp av avløpsvann og kvalitet og håndtering av dette.
+
+Både søknadspliktige tiltak og tiltak unntatt fra søknadsbehandling i pbl. § 20-3 første ledd bokstav a til f må være i samsvar med de materielle regler i plan- og bygningsloven. Dette innebærer blant annet at reglene om avstand til nabogrense må overholdes, noe som i utgangspunktet også gjelder for nedgravde konstruksjoner og anlegg.
+
+Imidlertid gjelder de materielle regler så langt de passer for konstruksjoner, anlegg, terrenginngrep mv,  jf. p
+---
+FILE 9: 15/2054-3
+TITLE: § 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene vil være i strid med pbl. § 1-8
+BODY: 15/2054-3
+
+Vi viser til e-post av 24. april 2015 med spørsmål om avstandskravet i plan- og bygningsloven (pbl.) § 29-4 gjelder for rørledninger under bakkenivå og hvor langt ned i bakken avstandskravet gjelder. Du stiller også spørsmål om etablering av nedgravde rørledninger vil kunne være i strid med pbl. § 1-8.
+
+1.      Om avstandskravet gjelder for rørledninger under bakkenivå
+
+Legging og vesentlig endring eller vesentlig reparasjon av vann- og avløpsanlegg, herunder stikkledningsanlegg, er søknadspliktige tiltak etter pbl. § 20-1 første ledd bokstav a og b. Imidlertid kan et ledningsanlegg være unntatt fra søknadsplikt enten fordi arbeidet er så uvesentlig at det ikke er omfattet av byggesaksdelens virkeområde overhode, eller fordi det er fastsatt særskilte unntak for slike anlegg i bestemmelser. Avgjørende for om det foreligger søknadsplikt vil være anleggets størrelse og eventuelle konsekvenser for omgivelsene. I byggesaksforskriften § 4-1 er lokal drenering som ikke er tilknytte
+---
+FILE 10: 16/2147-2
+TITLE: § 29-4 - Om adgangen til å oppføre deler av bygg på annen manns eiendom
+BODY: Vi viser til e-post av 4. mai fra Arendal kommune. Departementet beklager sen tilbakemelding.
+
+Arendal kommune ønsker skriftlig tilbakemelding på om det er anledning til etter plan- og bygningsloven å godkjenne at del av tilbygg til bolig plasseres på naboens tomt dersom naboen har avgitt skriftlig tilbakemelding på at dette aksepteres.
+
+Departementet bemerker:
+
+Hovedregelen etter plan- og bygningsloven § 29-4 andre ledd er at byggverk skal plasseres 4 meter fra nabogrensen (1). Plan- og bygningsloven § 29-4 tredje ledd gir anvisning på unntak fra denne hovedregelen i to tilfeller:- ved skriftlig nabosamtykke (bokstav a) og - ved at kommunen kan godkjenne plassering av mindre byggverk, dvs. byggverk inntil 50 m2, nærmere enn 4 meter fra nabogrensen (bokstav b).
+
+I utgangspunktet foreligger det ikke noen nedre grense på hvor nærme nabogrensen et tiltak kan plasseres når det gis skriftlig samtykke, jf. ordlyden "i nabogrense". Bygningsmyndighetene kan imidlertid ikke gi tillatelse som me
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

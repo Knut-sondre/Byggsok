@@ -1,0 +1,157 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 26/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 13/1672-2
+TITLE: § 32-8 - Klargjøring av forholdet mellom pbl. § 32-8 og byggesaksforskriften § 16-1
+BODY: Vi viser til brev fra Fylkesmannen i Troms datert 14.06.2013. I henvendelsen ber Fylkesmannen om en redegjørelse for forholdet mellom handlingsnormene i plan- og bygningsloven (pbl) § 32-8 og reglene om forhold som kan medføre overtredelsesgebyr i byggesaksforskriften (SAK10).
+
+Forholdet mellom pbl § 32-8 og SAK10 § 16-1
+
+Slik Kommunal- og regionaldepartementet forstår henvendelsen, peker Fylkesmannen på at man i og for seg kan forstå forskriftene på to måter, enten som en utdyping av pbl § 32-8 eller som selvstendige regler for overtredelsesgebyr gitt med hjemmel i § 32-8 andre ledd. Den riktige forståelsen er, slik Fylkesmannen selv konkluderer, at reglene om overtredelsesgebyr er en nærmere angivelse av hjemlene i pbl § 32-8.
+
+Etter pbl § 32-8 sjette ledd skal departementet gi forskrifter med nærmere regler om gjennomføring av bestemmelsen. Merknadene til regelen sier bl.a.:
+
+”Overtredelsesgebyrets størrelse må baseres på de momenter for utmålingen og ligge innenfor de maksimumssats
+---
+FILE 2: 13/2629-2
+TITLE: § 32-8 og § 34-4 - Varsling av overtredelsesgebyr og organisering av kommunen for tilsyn og ilegging av overtredelsesgebyr etter pbl.
+BODY: Vi viser til e-post fra Sandnes kommune av 13. november 2013, der kommunen ber om departementets synspunkter på to problemstillinger vedrørende kommunens ileggelse av overtredelsesgebyr.
+
+Varsling av overtredelsesgebyr
+
+Kommunen viser til at en sak om overtredelsesgebyr ikke bør begynne før en sak om tilsyn i byggesaken er ferdig, og spør om dette innebærer at overtredelsesgebyr ikke bør nevnes som en mulighet før dette tidspunktet. Departementet viser til omtalen av dette i veiledningen til byggesaksforskriften kapittel 16:
+
+Overtredelsesgebyr er en reaksjon som omfattes av den europeiske menneskerettskonvensjonen (EMK) som gjelder i Norge, jf. menneskerettighetsloven §§ 2 og 3. Etter konvensjonen artikkel 6 kan ikke noen pålegges under trussel om sanksjoner å gi opplysninger som kan medføre en straff. I forbindelse med tilsyn kan det forekomme at tiltakshaver pålegges å utlevere opplysninger. Hvis det samtidig er startet en sak om overtredelsesgebyr, slik at opplysningene kreves utle
+---
+FILE 3: 14/2837-2
+TITLE: § 32-1 - Om adgangen til å unnlate å forfølge overtredelser av mindre betydning og om klageinstansens kompetanse (NB! Historisk)
+BODY: Vi viser til henvendelse av 24. februar 2014 der det stilles spørsmål om klageinstansens prøvningskompetanse ved behandling av klage på avvisningvedtak der kommunen har besluttet å unnlate å forfølge ulovligheter, jf. pbl. § 32-1 2. ledd siste punktum. Det underliggende spørsmålet er om kommunens vurdering av hva som omfattes av begrepet ”mindre betydning” inngår i prøvingen av saken dersom avvisningsvedtaket påklages.
+
+Utgangspunkt
+
+Etter pbl. § 32-1 første ledd har kommunen en generell plikt til å forfølge overtredelser av  bestemmelser gitt i eller i medhold av plan- og bygningsloven. Kommunen kan imidlertid under visse forutsetninger unnlate å forfølge enkelte overtredelser, se pbl. § 32-1 andre ledd.
+
+For å kunne anvende unntaket i pbl. § 32-1 andre ledd må det først kunne konstateres at det foreligger et ulovlig forhold etter plan- og bygningsloven. Videre er det en forutsetning at det ulovlige forholdet er av ”mindre betydning”. Dersom kommunen allerede har gitt et pålegg om ret
+---
+FILE 4: 14/6631-7
+TITLE: § 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741
+BODY: Saken gjaldt spørsmål om omgjøring etter forvaltningsloven § 35 første ledd, bokstav c. Fylkesmannen hadde opphevet kommunens vedtak om ileggelse av overtredelsesgebyr med henvisning til at det forelå en rettsanvendelsesfeil. Et sentralt spørsmål i saken var om bestemmelsen i Byggesaksforskriften (SAK) § 16-1 (forhold som kan medføre overtredelsesgebyr) er gyldig. I denne forbindelse ble det vurdert om departementet har hjemmel til å fastsette egne handlingsnormer i forskrift. Departementet konkluderte med at forskriften er gyldig vedtatt og vurderte deretter på dette grunnlag om kommunens henvisning til hjemmelen for overtredelsesgebyr var mangelfull.
+
+Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741
+
+Vi viser til brev datert 11.12.2014 fra Oslo kommune, hvor kommunen anmoder Kommunal- og moderniseringsdepartementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt ved
+---
+FILE 5: 17/3005-2
+TITLE: §§ 32-2, 32-3 og 32-4 - Departementet besvarer spørsmål om pbl. §§ 32-2, 32-3 og 32-4
+BODY: Tolkingsuttalelse knyttet til forhåndsvarsling av pålegg og tvangsmulkt i plan- og bygningsloven.
+
+Vi viser til e-post av 14. juni 2017. I e-posten spør kommunen om det er tilstrekkelig for å rette et ulovlig forhold etter plan- og bygningsloven at det er innsendt en søknad om etterhåndsgodkjenning innen fristen som er fastsatt i et utsendt forhåndsvarsel. Videre spør kommunen om, og eventuelt når, forhåndsvarsel etter plan- og bygningsloven kan unnlates.
+
+1. En innkommet søknad medfører ikke at det ulovlige forholdet er rettet, men gir ofte den konsekvens at pålegg om retting bør avvente
+
+Et ulovlig forhold er rettet når det enten er fjernet eller det er gitt etterfølgende tillatelse.
+
+I et forhåndsvarsel om pålegg om retting, bør kommunen derfor opplyse om at det normalt er anledning til å søke om etterhåndsgodkjenning innen en fastsatt frist. Et ulovlig forhold blir likevel ikke lovlig ved at det ulovlige forhold omsøkes innen den fastsatte frist for frivillig retting som følger av
+---
+FILE 6: 18/3286-2
+TITLE: § 32-1 - Om adgangen til å omgjøre en avgjørelse om å ikke forfølge ulovlighet
+BODY: Vi viser til deres henvendelse datert 06.07.2018.
+
+Departementet gjør innledningsvis oppmerksom på at svaret gis på generelt grunnlag.
+
+Spørsmålet er om det er adgang for kommunen og/eller Fylkesmannen til å omgjøre en avgjørelse om å avstå fra å forfølge en ulovlighet av mindre betydning, jf. plan- og bygningsloven (pbl.) § 32-1 andre ledd.
+
+Departementets vurdering
+
+1. Avgjørelser om å avstå fra å forfølge en ulovlighet kan ikke omgjøres etter forvaltningsloven § 35
+
+Det følger av pbl. § 32-1 andre ledd at dersom "overtredelsen [er] av mindre betydning, kan kommunen avstå fra å forfølge ulovligheten. Beslutning om dette er ikke enkeltvedtak."
+
+En avgjørelse om å avstå fra å forfølge et ulovlig forhold vil normalt falle inn under definisjonen av enkeltvedtak i forvaltningslovens (fvl.) § 2. Formålet med presiseringen i pbl. § 32-1 andre ledd, andre punktum er imidlertid å unnta disse avgjørelsene fra forvaltningslovens bestemmelser om klage.[1]
+
+Forvaltningslovens § 35 regulerer adgan
+---
+FILE 7: 19/1856-8
+TITLE: §§ 32-8 og 32-9 - Departementet svarer på spørsmål om ansvar etter plan- og bygningsloven § 32-8 og § 32-9
+BODY: Vi viser til din førespurnad datert 3. april 2019, og til dei førebelse svara våre av 12. april, 28. juni og 18. september 2019. Vi ber om orsak for lang saksbehandlingstid.
+
+I e-posten viser du til eit døme der eit firma som driv masseuttak, og som tek ut meir enn reguleringsplanen tillèt, går konkurs. Du spør om det er heimel i plan- og bygningsloven (pbl.) for å gi grunneigaren eit lovbrotsgebyr etter pbl. § 32-8 i eit slikt tilfelle. Vidare spør du om grunneigaren òg kan straffast etter pbl. § 32-9. Avsluttingsvis spør du om styremedlemer i det konkursramma selskapet kan gis lovbrotsgebyr eller straffast etter dei same heimlane.
+
+Vi gjer merksam på at fråsegna blir gjeve på generelt grunnlag, og at vi med dette ikkje tek standpunkt til løysinga av noko konkret sak. Det er kommunen som har ansvaret for å følgje opp plan- og bygningsloven. Dette omfattar òg oppfølging av eventuelle ulovlege forhold.
+
+Svaret til departementet
+
+- Kan grunneigar gis lovbrotsgebyr etter pbl. § 32-8?
+
+Ett
+---
+FILE 8: 19/4093-4
+TITLE: § 32-3 m.fl. - Departementet besvarer spørsmål om adressat for forhåndsvarsel og vedtak etter plan- og bygningsloven kapittel 32
+BODY: Vi viser til deres henvendelse av 21. august 2019, og til våre foreløpige svar av 23. august 2019 og 20. november 2019. Vi beklager lang saksbehandlingstid.
+
+Henvendelsen fra dere har bakgrunn i departementets tolkningsuttalelse i sak 19/2224-2. Med henvisning til denne skriver dere innledningsvis i forespørselen:
+
+"Vi viser til deres brev til Klepp kommune den 20.05.2019, der dere sier at et pålegg om opphør av bruk ikke kan rettes mot eier dersom den privatrettslige avtalen mellom leietaker og eier tillater bruken som vi ønsker at skal opphøre".
+
+Under forutsetning av at pålegget ikke kan rettes mot eier, men må rettes mot leietaker, stiller dere følgende tre spørsmål: hvordan skal den ansvarlige adresseres, hva skal kommunen gjøre når eier nekter å utlevere opplysninger om leier, og hvordan kan saken løses uten å fatte vedtak om opphør av bruk.
+
+Vi gjør oppmerksom på at uttalelsen gis ut fra en generell vurdering av tolkningsspørsmålet som er reist, og at vi med dette ikke tar stand
+---
+FILE 9: 20/157-2
+TITLE: § 32-5 og SAK § 1-5 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.10.2017 - Pålegg og tvangsmulkt for plassering av husbåt - Oslo kommune
+BODY: Vi viser til dine henvendelser av henholdsvis 3. januar og 25. januar 2020.
+
+AVGJØRELSE
+
+Kommunal- og moderniseringsdepartementet tar ikke til følge anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.  oktober 2017.
+
+Sakens bakgrunn
+
+Vi legger til grunn at saksforholdet er kjent for partene, og gjengir derfor kun hovedtrekkene i den tidligere behandlingen.
+
+Varsel om og besiktigelse av mulig ulovlig forhold
+
+Plan- og bygningsetaten i Oslo (heretter PBE) mottok flere varsler om at en husbåt lå ulovlig fortøyd til en brygge på gnr. ... bnr. .... I flere av varslene klages det også på forurensning fra husbåten i form av støy fra strømaggregat og at gråvann slippes rett i sjøen. PBE gjennomførte besiktigelse av eiendommen 2. november 2016.
+
+Varsel om pålegg om retting og tvangsmulkt
+
+PBE ga i brev av 15. november 2016 varsel om pålegg om retting og tvangsmulkt. Det følger av varselet at kommunen vurderte tiltaket som søknadspliktig, og at dette ikke var omsøkt. Tiltak
+---
+FILE 10: 20/4795-3
+TITLE: § 32-10 Svar på spørsmål om plan- og bygningsloven § 32-10 første ledd gjelder ved pålegg og tvangsmulkt
+BODY: Vi viser til deres henvendelse av 15. september 2020.
+
+Spørsmålet er om plan- og bygningsloven (pbl.) § 32-10 gjelder ved bruk av andre reaksjoner etter plan- og bygningsloven enn straff eller straffelignende reaksjoner. Slik vi forstår det lurer dere på om bestemmelsen også gjelder for pålegg og tvangsmulkt, jf. pbl. kapittel 32.
+
+Departementets svar
+
+Det følger av pbl. § 32-10 første ledd at:
+
+"Sanksjoner skal stå i rimelig forhold til ulovligheten. Dersom det utferdiges flere ulike typer sanksjoner for samme overtredelse, må disse samordnes slik at overtrederen ikke rammes på en urimelig måte."
+
+I Ot.prp. nr. 45 (2007-2008) s. 358 står det følgende:
+
+"Første ledd viderefører det generelle prinsippet at reaksjonen på overtredelser må stå i forhold til overtredelsen. Bestemmelsen skal verken utvide eller innskrenke den alminnelige plikten som gjelder ved pålegg, forelegg, overtredelsesgebyr og liknende eller domstolenes rett til å prøve dette."
+
+Bestemmelsen viderefører altså prinsipp
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

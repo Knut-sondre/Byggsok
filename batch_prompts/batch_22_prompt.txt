@@ -1,0 +1,141 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 22/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 23/5655-3
+TITLE: § 21-4 - Om kontroll av utregning av ytre rammer er byggesaksbehandling eller tilsyn
+BODY: Vår referanse:
+
+23/5655-3
+
+Vi viser til e-post av 15. november 2023. Du spør om kontroll av beregningene av f.eks. gesimshøyde, bebygd areal (BYA) og avstand til nabogrense som er oppgitt i byggesøknad er å regne som en del av byggesaksbehandlingen eller tilsyn med tiltaket.
+
+Departementet tar ikke stilling til konkrete enkeltsaker i våre tolkningsuttalelser. Vi svarer på generelt grunnlag.
+
+Departementets svar
+
+Departementet har nylig avgitt en uttalelse om hvilke opplysninger kommunen skal kontrollere som en del av byggesaksbehandlingen, se sak 23/432-3. Uttalelsen gjelder kravene til avstand fra nabogrense. Vi uttalte blant annet:
+
+«Kommunen skal ved behandlingen av en byggesøknad vurdere om tiltaket oppfyller plan- og bygningslovgivningens krav, jf. plan- og bygningsloven (pbl.) § 21-4. Det er tiltakshaver og/eller ansvarlige foretak som skal sørge for at bygningsmyndighetene har de nødvendige opplysningene til å vurdere og ta stilling til tiltaket, jf. byggesaksforskriften (SAK10)
+---
+FILE 2: 25/920-2
+TITLE: Om hvilket plangrunnlag som gjelder ved endringssøknad
+BODY: Vår referanse:
+
+25/920-2
+
+Vi viser til kommunens e-post av 26. februar 2025 der det stilles spørsmål om hvilket plangrunnlag som gjelder ved endringssøknad. Departementet beklager sent svar.
+
+Departementets svar
+
+Vi legger til grunn at spørsmålet knytter seg til søknad om endring av en gitt tillatelse der byggesaken ikke er avsluttet med ferdigattest. Når ferdigattest er gitt regnes tiltaket som avsluttet. I slike tilfeller må det sendes inn en helt ny søknad dersom søker ønsker å gjøre endringer.
+
+Vi peker for ordens skyld også på at kommunen må vurdere konkret om endringene kan behandles som endringssøknad, eller om de er av et slikt omfang eller karakter at det må opprettes ny sak.[1]
+
+Arealplaner har i utgangspunktet direkte rettsvirkning, jf. plan- og bygningsloven §§ 11-6 og 12-4, dvs. at planen får virkning med en gang den er vedtatt. Dette kan påvirke tiltakshavers muligheter både for å få byggetillatelse og eventuelt innholdet i tillatelsen. Det følger av dette at det er plang
+---
+FILE 3: 
+TITLE: § 20-1 - Om mur under 0,5 meter er tiltak etter plan- og bygningsloven
+BODY: Vi viser til brev av 8. februar 2023 med spørsmål om murer under 0,5 meter høyde, som ikke er i strid med plan e.l., regnes som tiltak etter plan- og bygningsloven.
+
+Departementet tar ikke stilling til konkrete saker, og uttaler oss på generelt grunnlag.
+
+Vurderingen av hva som er et tiltak etter plan- og bygningsloven (pbl.) må basere seg på pbl. §§ 1-6 og 20-1. Vi legger i det følgende til grunn at regelverket skal tolkes likt uavhengig av om tiltaket kalles «mur» eller «forstøtningsmur».
+
+Departementets svar
+
+- Oppføring av mur er i utgangspunktet et tiltak etter lovens byggesaksdel
+
+Oppføring av forstøtningsmur er i utgangspunktet en søknadspliktig konstruksjon etter plan- og bygningsloven (pbl.) § 20-2, jf. § 20-1 første ledd bokstav a. Oppføring av enkelte mindre forstøtningsmurer er unntatt søknadsplikt, jf. pbl. § 20-5 første ledd bokstav e og byggesaksforskriften (SAK10) § 4-1 bokstav f nr. 6. Dette omfatter mindre forstøtningsmurer på inntil 1,0 meter høyde som ligger minst 1
+---
+FILE 4: 11/814-2
+TITLE: § 20-3 - Søknadsplikt ved omlegging av eksisterende privat stikkledning for vann og avløp
+BODY: I pbl. § 20-3 reguleres hovedgrupper som unntas fra søknadsplikt. Nærmere spesifisering av hvilke tiltak som unntas fra søknadsbehandling etter pbl. § 20-3 første ledd, bokstav a)-d), reguleres i forskrift. I forskrift om byggesak § 4-1 nr. 8 er ” Lokal drenering, samt reparasjoner ved rør- og ledningsbrudd” unntatt fra søknadsplikten. I situasjoner der en privat blir pålagt å sanere og omlegge eksisterende privat stikkledning, vil dette ikke være en ”reparasjon ved rør- og ledningsbrudd”. En slik omlegging er derfor ikke direkte unntatt fra søknadsplikten i plan- og bygningsloven.
+
+Men oppregningen i pbl. § 20-3 første ledd er ikke uttømmende. Det vil være en del tiltak som det normalt vil virke urimelig eller unaturlig å kreve byggesaksbehandling for. Det gjelder mindre tiltak som ikke direkte går inn under de særskilte unntakene i pbl. § 20-3, men som burde vært med, fordi tiltaket er av liknende karakter (størrelse, form, art mv.). Derfor kan kommunen med hjemmel i pbl. § 20-3 førs
+---
+FILE 5: 11/988-2
+TITLE: § 20-1 første ledd bokstav m - Om opprettelse og endring av eiendom, og særlig om grensejustering
+BODY: Det vises til e-post av 31. mars 2011 der det stilles spørsmål ved reglene om opprettelse og endring av eiendom i plan- og bygningsloven (pbl), herunder reglene for grensejustering.
+
+Plan- og bygningsloven har flere regler som regulerer opprettelse og endring av eiendom. Blant annet reguleres søknadsplikten ved opprettelse og endring av eiendom i pbl § 20-1 bokstav m), mens de materielle reglene for opprettelse og endring av eiendom fremgår av pbl § 26-1.
+
+Som vist til i e-posten fremgår det av pbl § 20-1 første ledd bokstav m) at blant annet arealoverføring er et søknadspliktig tiltak etter plan- og bygningsloven. Derimot er det ikke nødvendig med søknad etter plan- og bygningsloven ved grensejustering, jf. merknadene til matrikkelloven § 16 i ot.prp. nr. 70 (2004-2005) der det fremgår at grensejustering ikke er et søknadspliktig tiltak som krever tillatelse etter plan- og bygningsloven § 93. Dette er lagt til grunn også i ny plan- og bygningslov, jf. ot. prp. nr. 45 (2007-2008) side
+---
+FILE 6: 12/1934-2
+TITLE: § 20-1 - Om søknadsplikt for flytebrygge, og forskjellen mellom bygninger og byggverk
+BODY: Vi viser til Deres henvendelse av 30. juli.  I henvendelsen har De stilt spørsmål om søknadsplikt for flytebrygge samt forskjellen mellom bygninger og byggverk.
+
+Til spørsmål 1
+
+De har opplyst at det i 1984 ble lagt ut en flytebrygge etter tillatelse fra Kystverket. De har i brevet videre opplyst at Bergen kommune ikke ble informert om tiltaket.
+
+I 1984 var det bygningsloven av 1965 som gjaldt. Etter bygningsloven § 84 var konstruksjoner og anlegg, herunder kaier, flytebrygger, moloer med mer, underlagt meldeplikt til kommunen.
+
+Ved siden av bygningsloven av 1965 gjaldt også lov om planlegging i strandområder og fjellområder  (strandplanloven) av  1971 som nedla byggeforbud i 100-metersbeltet langs sjøen for bygninger, konstruksjoner, anlegg og innhegninger, se lovens § 3. En kommunal avgjørelse etter bygningslovens § 84 ville dermed ikke vært tilstrekkelig for et eventuelt unntak etter strandplanloven, jf. strandplanlovens § 6.
+
+Når det gjelder betydningen av tillatelsen fra Kystverke
+---
+FILE 7: 14/1327-2
+TITLE: § 20-1 - Om "anlegg"
+BODY: Departementet viser til henvendelse fra Plan- og bygningsetaten i Oslo (PBE) hvor det anmodes om en lovtolking på hva som omfattes av begrepet anlegg, jf. pbl. § 20-1, 1.ledd bokstav a).  Vi beklager sen tilbakemelding.
+
+Vi gjør innledningsvis oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Vi tar således ikke stilling til de vurderinger som Fylkesmannen har foretatt i foreliggende sak. Vår uttalelse er gitt på generelt grunnlag.
+
+Anlegg
+
+PBE har bedt om avklaring av om tiltak på bakken i en skolegård skal anses som anlegg, eller om det kun er fysiske innretninger av ulike slag som omfattes av anleggsbegrepet etter plan- og bygningsloven.
+
+Begrepet ”anlegg” er en samlebetegnelse på en rekke ulike større og mindre tiltak som ikke kan rubriseres under begrepet bygning. Som eksempel på tiltak som omfattes av begrepet kan nevnes kaianlegg, moloer, dokker, bruer, transformatorer, tank- og beholderanlegg, u
+---
+FILE 8: 14/5428-2
+TITLE: § 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20
+BODY: 14/5428-2
+
+Merknad: Vi gjør oppmerksom på at temaet er belyst nærmere i en senere uttalelse, datert 28.09.2015 og rettet til Askøy kommune. Den nye saken er lenket som 'relatert' i høyre side av skjermbildet.
+
+Vi viser til telefonsamtale den 10. juli 2014, samt senere e-poster vedrørende spørsmål om søknadsplikt etter plan- og bygningsloven for fortøyning/oppankring av lekter på sjøen. Slik departementet forstår det, skal lekterenfortøyes/oppankres i forbindelse med en oljerigg/boreoppdrag i Karahavet. Riggselskapet GSP ønsker å legge lekteren i opplag i Kirkenes Havn.Perioden for opplag er etter det opplyste beregnet til 16 uker. Lekteren skal ligge i Korsfjorden og ikke ha noen tilknytning til land. Det skal heller ikke være noen form for adkomst til land. Det er ikke opplyst noe om omgivelsene for øvrig.
+
+Plan- og bygningsloven (pbl.) kommer til anvendelse i sjøområder, se  pbl. § 1-2, andre ledd, hvor det fremgår at ” I sjøområder gjelder loven ut til én nautisk mil utenfor grunnli
+---
+FILE 9: 14/6352-3
+TITLE: § 1-6, § 20-1, § 20-3 og § 29-4 - Hvilke regler i pbl. som gjelder ved bygging av terrasser og plattinger
+BODY: Mottaker: Sivilombudsmannen - Stortingets ombudsmann for forvaltningssaker
+
+Vi viser til brev av 6. oktober 2014 med spørsmål om hvilke regler i plan- og bygningslovgivningen som gjelder ved bygging av terrasser og plattinger.
+
+Vi vil i det følgende besvare Deres spørsmål kronologisk.
+
+Spørsmål 1: Forholdet mellom plan- og bygningsloven §§ 1-6, 20-1 og 20-3. Er det plan- og bygningsloven §§ 1-6 eller 20-1 som definerer «tiltak» etter loven? Er det korrekt å tale om et eget «tiltaksbegrep» etter lovens § 20-1?
+
+Etter departementets mening definerer både plan- og bygningsloven (pbl.) §§ 1-6 og 20-1 "tiltak" etter loven.
+
+Tiltak etter pbl. § 1-6 første ledd første punktum tilsvarer i hovedsak de tiltakene som er søknadspliktige etter pbl. § 20-1 første ledd, men pbl. § 1-6 første ledd første punktum kan i visse tilfeller dekke et noe videre tiltaksbegrep. Blant annet stiller ikke ordlyden i pbl. § 1-6 første ledd første punktum et vesentlighetsvilkår for terrenginngrep. For eksempel kan n
+---
+FILE 10: 14/7246-2
+TITLE: § 20-4 - Om bruk av overtredelsesgebyr etter pbl. dersom tiltaket behandles etter forskrift om veier for landbruksformål
+BODY: Bygging av vei omfattes av plan- og bygningsloven (pbl.) § 20-1 første ledd bokstav l), og krever i utgangspunktet både søknad og tillatelse. Pbl. § 20-4 gir imidlertid hjemmel for at departementet i forskrift kan unnta tiltak fra søknadsplikten i pbl. § 20-1 og i hvilken utstrekning øvrige bestemmelser i plan- og bygningsloven gjelder for dem.
+
+I byggesaksforskriften av 26. mars 2010 § 4-3 første ledd bokstav d) er landbruksveier som er godkjent etter bestemmelser gitt i eller med hjemmel i lov 27. mai 2005 nr. 31 om skogbruk (skogbrukslova) eller lov 12. mai 1995 nr. 23 om jord (jordlova) unntatt fra bygningslovgivningens krav om byggesaksbehandling, herunder krav om tillatelse, ansvarsrett, kvalitetssikring og kontroll, tilsyn, og også fra en del andre (materielle) byggesaksregler. Hensikten med unntakene i byggesaksforskriften § 4-3 er å hindre dobbeltbehandling av saker etter byggesaksreglene og andre lovverk.
+
+Utbyggingen av landbruksveier styres av forskrift om veier for landbru
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

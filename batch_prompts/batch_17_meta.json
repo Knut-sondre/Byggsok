@@ -1,0 +1,69 @@
+{
+  "batch_number": 17,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "22/3277-3",
+    "23/1999-2",
+    "23/2210-2",
+    "23/3505-4",
+    "",
+    "16/3679-2",
+    "22/675-2",
+    "22/7494-2",
+    "",
+    "15/3058-7"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2022-22-3277-3.md",
+      "case_reference": "22/3277-3",
+      "title": "§ 29-4 tredje ledd - Departementet svarer på spørsmål om rekkevidden av bestemmelsen og forholdet til avstandskrav i plan"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-1999-2.md",
+      "case_reference": "23/1999-2",
+      "title": "§ 29-4 tredje ledd bokstav b - Svar på spørsmål om tidsfrist for søknad der det bes om at kommunen godkjenner plassering nærmere nabogrense med hjemmel i plan- og bygningsloven § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-2210-2.md",
+      "case_reference": "23/2210-2",
+      "title": "§ 21-7 og 29-4 tredje ledd - Svar på spørsmål om tidsfrist for søknad der nabo har samtykket til plasseringen etter plan- og bygningsloven § 29-4 tredje ledd bokstav a"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-3505-4.md",
+      "case_reference": "23/3505-4",
+      "title": "§ 29-4 - Om nabosamtykke ved uklare eiendomsgrenser etter tredje ledd bokstav a"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-3 - Om nabovarsel i sameier"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2016-16-3679-2.md",
+      "case_reference": "16/3679-2",
+      "title": "§ 21-4 m.fl - Departementets tolkingsuttalelse - nabovarsel til panthaver og fastsettelse av tiltaksklasse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2022-22-675-2.md",
+      "case_reference": "22/675-2",
+      "title": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2022-22-7494-2.md",
+      "case_reference": "22/7494-2",
+      "title": "§ 21-3 - Om kommunen kan kreve at borettslaget varsler andelseierne i borettslaget når borettslaget selv er tiltakshaver"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2010-.md",
+      "case_reference": "",
+      "title": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2015-15-3058-7.md",
+      "case_reference": "15/3058-7",
+      "title": "§ 28-1 - Fråsegn om plan- og bygningslova § 28-1 fyrste ledd - Søknad om frådeling til bustad i fareområde"
+    }
+  ]
+}

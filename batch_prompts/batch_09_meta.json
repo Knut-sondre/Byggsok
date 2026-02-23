@@ -1,0 +1,69 @@
+{
+  "batch_number": 9,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "17/402-8",
+    "19/3943-4",
+    "22/1719-2",
+    "",
+    "16/3856-2",
+    "17/1486-2",
+    "21/808-3",
+    "22/3414-2",
+    "22/3756-2",
+    "25/359-4"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2017-17-402-8.md",
+      "case_reference": "17/402-8",
+      "title": "§ 29-2 Anmodning om omgjøring av endelig vedtak i klagesak - gnr 30 bnr 57 - Hvalstadåsen 38 i Asker kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2019-19-3943-4.md",
+      "case_reference": "19/3943-4",
+      "title": "§ 29-2 - Om kommunen kan benytte presedens som begrunnelse for avslag"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2022-22-1719-2.md",
+      "case_reference": "22/1719-2",
+      "title": "§ 29-2 - Om forholdet mellom § 29-2 og § 29-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-10 - Mulighet for å utstede ferdigattest der sluttrapport som viser faktisk disponering av avfall mangler"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2016-16-3856-2.md",
+      "case_reference": "16/3856-2",
+      "title": "§ 21-10 - Om dokumentasjon for ferdigattest i byggesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2017-17-1486-2.md",
+      "case_reference": "17/1486-2",
+      "title": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2021-21-808-3.md",
+      "case_reference": "21/808-3",
+      "title": "§ 21-10 Spørsmål om midlertidig brukstillatelse og ferdigattest når det foreligger avvik fra regelverket"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2022-22-3414-2.md",
+      "case_reference": "22/3414-2",
+      "title": "§ 21-10 - Om ferdigattest på bolig med feil på det elektriske anlegget"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2022-22-3756-2.md",
+      "case_reference": "22/3756-2",
+      "title": "§ 21-10 - Om status på bolig som kan tas i bruk fordi kommunen ikke har overholdt fristen for ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2025-25-359-4.md",
+      "case_reference": "25/359-4",
+      "title": "§ 21-10 - Om midlertidig brukstillatelse for eldre bygg"
+    }
+  ]
+}

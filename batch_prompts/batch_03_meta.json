@@ -1,0 +1,69 @@
+{
+  "batch_number": 3,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "18/5118-2",
+    "19/2280-2",
+    "20/6671-4",
+    "23/4583-2",
+    "23/5591-2",
+    "10/2102-3",
+    "12/994-2",
+    "13/1178-2",
+    "15/2054-3",
+    "16/2147-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2018-18-5118-2.md",
+      "case_reference": "18/5118-2",
+      "title": "§ 29-4 første ledd - Spørsmål om høydebegrensningene gjelder for telekommunikasjonsmaster og andre konstruksjoner"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2019-19-2280-2.md",
+      "case_reference": "19/2280-2",
+      "title": "§ 29-4 Departementet svarer på spørsmål om utøvelse av skjønn etter plan- og bygningsloven § 29-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2020-20-6671-4.md",
+      "case_reference": "20/6671-4",
+      "title": "§ 29-4 første og andre ledd – Spørsmål om definisjonen av høyde i første og andre ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2023-23-4583-2.md",
+      "case_reference": "23/4583-2",
+      "title": "§ 29-4 – Om måleregler etter byggteknisk forskrift gjelder for byggegrenser"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2023-23-5591-2.md",
+      "case_reference": "23/5591-2",
+      "title": "§ 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2010-10-2102-3.md",
+      "case_reference": "10/2102-3",
+      "title": "§ 31-2 - Om tiltak på eksisterende bebyggelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2012-12-994-2.md",
+      "case_reference": "12/994-2",
+      "title": "§ 29-4 - Om ledninger (private) i grunnen, vilkårsfastsettelse og krav til dokumentasjon"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2013-13-1178-2.md",
+      "case_reference": "13/1178-2",
+      "title": "§ 29-4 - Om plassering av septiktank - tolking av \"lignende mindre tiltak\" i pbl. § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2015-15-2054-3.md",
+      "case_reference": "15/2054-3",
+      "title": "§ 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene vil være i strid med pbl. § 1-8"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2016-16-2147-2.md",
+      "case_reference": "16/2147-2",
+      "title": "§ 29-4 - Om adgangen til å oppføre deler av bygg på annen manns eiendom"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "batch_number": 25,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "",
+    "19/5102-2",
+    "22/3218-4",
+    "23/4688-3",
+    "23/5576-3",
+    "08/2303-11",
+    "",
+    "12/1894-5",
+    "12/893-4",
+    "13/1162-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/strandsone/2010-.md",
+      "case_reference": "",
+      "title": "§ 19-2 - Spørsmål om krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2019-19-5102-2.md",
+      "case_reference": "19/5102-2",
+      "title": "§ 32-1 - Tilbakemelding på henvendelse om avgjørelse om å føre tilsyn er et enkeltvedtak eller beslutning som ikke kan påklages"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2022-22-3218-4.md",
+      "case_reference": "22/3218-4",
+      "title": "§ 25-2 - Om innhenting av sakkyndig bistand på tiltakshavers regning er et enkeltvedtak eller en beslutning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2023-23-4688-3.md",
+      "case_reference": "23/4688-3",
+      "title": "§ 25-1 - Om kommunens adgang til å føre tilsyn med flomveier i byggesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2023-23-5576-3.md",
+      "case_reference": "23/5576-3",
+      "title": "§ 25-4 - Om gjennomføring av tilsyn i private hjem"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2008-08-2303-11.md",
+      "case_reference": "08/2303-11",
+      "title": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2010-.md",
+      "case_reference": "",
+      "title": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2012-12-1894-5.md",
+      "case_reference": "12/1894-5",
+      "title": "§§ 32-2 og 32-3 Tilbakemelding på anmodning om omgjøring av vedtak av 24.04.2012 fattet av Fylkesmannen i Oslo og Akershus. Drammensveien 154"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2012-12-893-4.md",
+      "case_reference": "12/893-4",
+      "title": "§ 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-1162-2.md",
+      "case_reference": "13/1162-2",
+      "title": "§ 32-8 og § 34-4 -  Overtredelsesgebyr og forhold til tillatelser gitt etter pbl85"
+    }
+  ]
+}

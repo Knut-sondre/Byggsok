@@ -1,0 +1,145 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 11/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 13/1705-2
+TITLE: § 29-4 - Om forståelsen av pbl. § 29-4 tredje ledd bokstav b
+BODY: Vi viser til henvendelse av 21. juni 2013 hvor det anmodes om en avklaring av innholdet og forståelsen av plan- og bygningsloven (pbl.) § 29-4 tredje ledd litra b. Plan- og bygningsetaten ønsker en avklaring på om det i unntaket i litra b) er innfortolket et absolutt krav om at tiltaket er frittliggende.
+
+Plan- og bygningsloven § 29-4 tredje ledd litra b) lyder som følger:
+
+”Kommunen kan godkjenne at byggverk plasseres nærmere nabogrense enn nevnt i andre ledd eller i nabogrense:
+
+b) ved oppføring av garasje, uthus og lignende mindre tiltak.”
+
+Bestemmelsen er en videreføring av pbl.85 § 70 nr. 2 annnet ledd litra b).
+
+Mindre tiltak er i byggteknisk forskrift (TEK10) § 6-4 definert på følgende måte:
+
+”Mindre tiltak som beskrevet i plan- og bygningsloven § 29-4 tredje ledd bokstav b gjelder bygning hvor verken samlet bruksareal eller bebygd areal er over 50 m 2. Tilsvarende gjelder for andre mindre tiltak som ikke kan måles etter Norsk Standard NS 3940 Areal- og volumberegninger av bygni
+---
+FILE 2: 17/5042-2
+TITLE: § 29-4 - Departementets tolkingsuttalelse av "lignende mindre tiltak", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd
+BODY: Vi viser til e-post av 13. november 2017. I henvendelsen bes det om definisjon av "lignende mindre tiltak", jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd. Spørsmålet stilles i forbindelse med etablering av et frittliggende svømmebasseng på 35 m2, som er nedsenket i terrasse, og som ønskes plassert 1 m fra nabogrense. Det spørres også om støttemur kan inngå i definisjonen.
+
+Departementet er øverste bygningsmyndighet og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå.
+
+Departementet bemerker
+
+1. Lovens utgangspunkt - plan- og bygningsloven (pbl.) § 29-4 andre og tredje leddUtgangspunktet i pbl. § 29-4 andre ledd er at byggverk skal oppføres minst 4 meter fra nabogrensen. For byggverk høyere enn 8 meter er kravet at avstanden skal være minst byggverkets halve høyde. Andre avstandsgrenser kan følge av plan eller forskrift. Kravet til avstand fra nabogrensen gjelder både byggverk og andre varige konstruksjoner og anlegg.
+---
+FILE 3: 18/2257-2
+TITLE: § 29-4 - Om hva som menes med bygningsmessig forbundet
+BODY: Vi viser til din henvendelse av 02.05.2018. I henvendelsen bes det om en avklaring av hva som menes med begrepet "bygningsmessig forbundet" i motstning til frittliggende bygning.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi tar ikke stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag.
+
+Begrepet "bygningsmessig forbundet" er ikke nærmere definert i plan- og bygningsloven eller byggesaksforskriften (SAK10). Dette i motsetning til begrepet "frittliggende bygning", som du nevner og som departementet i tidligere uttalelser har beskrevet nærmere. Hva som menes med bygningsmessig forbundet følger heller ikke entydig etter en alminnelig språklig forståelse. Departementet mener derfor at hva som anses som bygningsmessig forbundet er en vur
+---
+FILE 4: 18/4271-7
+TITLE: § 29-4 – Om en garasje er frittliggende (omgjøringsbegjæring)
+BODY: Vi viser til brev av 5. oktober 2018 med anmodning om omgjøring av Fylkesmannen i Hedmark sitt vedtak av 10. april 2018. I vedtaket stadfestet Fylkesmannen kommunens vedtak om avslag på søknad om oppføring av garasje på gnr. 41 bnr. 250 i Våler kommune.
+
+Departementets avgjørelse
+
+Anmodning om omgjøring av Fylkesmannen i Hedmark sitt vedtak av 10. april 2018 tas ikke til følge.
+
+Kort om sakens bakgrunn
+
+I vedtak av 18. januar 2018 avslo Våler kommune søknad om plassering av garasje som omsøkt på eiendommen gnr. 41 bnr. 250. Den omsøkte garasjen lå 1 meter fra nabogrensen og 15 cm fra bolig på egen eiendom. Etter kommunens oppfatning kunne ikke garasjen godkjennes etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b da denne ikke kunne anses å være frittliggende.
+
+På vegne av tiltakshaver May og Steinar Vestby påklagde advokat Yngve Romsvik kommunens vedtak i brev av 29. januar 2018. I sin klagebehandling la Fylkesmannen til grunn at omsøkte garasje ikke kan anses som frittl
+---
+FILE 5: 18/4565-2
+TITLE: § 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1
+BODY: Departementet legger til grunn at en bygning som er forbundet med en levegg til et bolighus ikke er å anse som frittliggende.
+
+Vi viser til e-post av 24. oktober 2018 der Dag Gunnar Høye stiller spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og dermed unntatt søknadsplikt. Vi legger til grunn at spørsmålet stilles i forbindelse med vurderingen av om boden er søknadspliktig eller ikke.
+
+Departementets svar
+
+Det generelle utgangspunktet er at tiltak etter plan- og bygningsloven er avhengig av søknad og tillatelse, så fremt de ikke er særskilt unntatt søknadsplikt.[1] Det følger blant annet av plan- og bygningsloven (pbl). § 20-5 at en del mindre tiltak er unntatt fra krav om søknad og tillatelse. Det er stramme rammer for å kunne unnta tiltak fra søknadsplikt. Dette er gjort bl.a. for å ta hensyn til omkringliggende omgivelser, herunder naboer.
+
+Hvilke tiltak som er unntatt fra søknadsbehandling etter pbl. § 20-5 er  spesifisert i byggesaksforskriften (SAK)
+---
+FILE 6: 19/4613-3
+TITLE: § 29-4 tredje ledd bokstav b - Spørsmål om arealbegrensningen for mindre tiltak i TEK17 § 6-4 gjelder for frittliggende garasjer og uthus
+BODY: Vi viser til deres e-post datert 20. september 2019.
+
+Spørsmålet er om arealbegrensningen for mindre tiltak i byggteknisk forskrift (TEK17) § 6-4 gjelder for frittliggende garasjer og uthus, jf. plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b.
+
+Departementets uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Det følger av pbl. § 29-4 tredje ledd bokstav b at kommunen kan godkjenne at byggverk plasseres nærmere nabogrense enn nevnt i andre ledd eller i nabogrense ved oppføring av "frittliggende garasje, uthus og lignende mindre tiltak".
+
+Den fremgår av TEK17 § 6-4 at "[m]indre tiltak etter pbl. § 29-4 tredje ledd bokstav b er bygninger som verken har samlet bruksareal eller bebygd areal over 50 m²...". Dette innebærer at en garasje eller et uthus må være innenfor arealbegrensningen på 50 m² for at tiltaket skal kunne godkjennes etter pbl. § 29-4 tredje ledd bokstav b.
+
+Når det gjelder forståelsen av uttrykket "garasje, uthus o l" legger departementet for øvrig til gru
+---
+FILE 7: 19/6163-2
+TITLE: § 29-4 andre ledd - Spørsmål om avstandskravet gjelder for et tilbygg oppført inntil frittliggende garasje som tidligere er godkjent plassert nærmere nabogrensen enn fire meter
+BODY: Vi viser til deres brev av 9. desember 2019, hvor dere spør om et garasjetilbygg på 30 m², omsøkt oppført inntil tidligere godkjent frittliggende garasje, krever samtykke fra nabo eller dispensasjon, dersom den frittliggende garasjen allerede er godkjent plassert nærmere nabogrensen enn hovedregelen i plan- og bygningsloven (pbl.) § 29-4 andre ledd.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Byggverk skal som hovedregel plasseres minst 4 meter fra nabogrensen. For et tiltak som det typetilfellet henvendelsen gjelder, kan kommunen etter departementets vurdering verken godkjenne tiltaket med hjemmel i pbl. § 29-4 tredje ledd, eller unnta tiltaket fra søknadsplikt med hjemmel i byggesaksforskriften (SAK10) § 4-1. Det avgjørende er at slike typer av tiltak ikke kan regnes som "frittliggende".  Slike typer av tiltak forutsetter dermed dispensasjon fra plan, jf. pbl. § 19-2. Etter en konkret vurdering kan
+---
+FILE 8: 20/2310-2
+TITLE: § 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som "lignende mindre tiltak" og "frittliggende"
+BODY: Vi viser til brev av 22. april 2020 og tidligere henvendelser.
+
+Fylkesmannen ber departementet uttale seg om tolkningen av plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b. Spørsmålet er om et typetilfelle med oppgradering av et deponigassanlegg og landskapstiltak for overvannshåndtering faller inn under anvendelsesområdet for bestemmelsen, herunder om et slikt tiltak kan regnes som "frittliggende", og eventuelt et "mindre tiltak".
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Et typetilfelle som det som er beskrevet i henvendelsen forutsetter en nærmere konkret vurdering ut fra de stedlige forholdene. Det er kommunen som er nærmest til å foreta den konkrete vurderingen. Avgjørelsen er underlagt kommunens frie skjønn. Etter departementets syn kan typetilfellet etter en konkret vurdering være et "lignende mindre tiltak" og "frittliggende" etter pbl. § 29-4. Det avgjørende for vurderingen er he
+---
+FILE 9: 21/3636-3
+TITLE: § 29-4 Departementet svarer på spørsmål om kommunen har kompetanse til å godkjenne plassering av levegg som ikke er frittliggende - plan- og bygningsloven § 29-4 tredje ledd bokstav b og SAK 10 § 4-1
+BODY: Vi viser til e-post av 11. juni 2021, der du ber departementet svare på om det er et absolutt krav at en levegg må være frittliggende for at kommunen skal kunne godkjenne tiltakets plassering etter plan- og bygningsloven (pbl.) § 29-4 tredje ledd bokstav b, eller om det i likhet med unntakene fra søknadsplikt i pbl. § 20-5, jf. byggesaksforskriften (SAK10) § 4-1 kan oppstilles et unntak fra kravet om at tiltaket må være frittliggende i saker som gjelder levegger.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+En levegg forbundet med en bygning kan godkjennes plassert nærmere nabogrensen etter pbl. § 29-4 tredje ledd bokstav b, dersom leveggen kan anses som et "lignende mindre tiltak". Det er ikke lenger et absolutt krav at leveggen er "frittliggende". Begrepet "frittliggende" er i byggteknisk forskrift (TEK17) § 6-5 avgrenset til å gjelde "bygning".
+
+Dersom leveggen ikke anses som et "lignende mindre ti
+---
+FILE 10: 22/6368-4
+TITLE: § 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4
+BODY: Departementet legger til grunn at en garasje etter en konkret vurdering kan regnes som «frittliggende» selv om det er opparbeidet betongsåle på mark, markterrasse eller en trapp som følger terrenget mellom garasjen og en annen bygning.
+
+Vi viser til din e-post av 21. september 2022, der du spør om en garasje er «frittliggende» dersom det er 1 meter eller mer mellom bolig og garasje, men det er opparbeidet en trapp i terrenget, betongsåle på mark eller bakketerrasse mellom de to bygningene, jf. byggesaksforskriften (SAK10) § 4-1 første ledd bokstav a.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag.
+
+Departementets svar
+
+Det følger av SAK10 § 4-1 første ledd bokstav a, jf. plan- og bygningsloven (pbl.) § 20-5 første ledd bokstav a, at frittliggende bygning kan plasseres «inntil 1,0 m fra nabogrense og annen bygning på eiendommen». Dette betyr at det du bygger må ligge minst 1,0 m fra annen bygning på eiendommen dersom du vil by
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

@@ -1,0 +1,69 @@
+{
+  "batch_number": 5,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "17/4707-2",
+    "17/4867-2",
+    "18/1851-2",
+    "18/3451-2",
+    "19/1117-2",
+    "19/1277-2",
+    "19/1277-6",
+    "19/2614-8",
+    "19/3602-3",
+    "19/5385-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2017-17-4707-2.md",
+      "case_reference": "17/4707-2",
+      "title": "§ 21-9 - Om bortfall av tillatelse som følge av at tiltaket er innstilt i mer enn to år"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2017-17-4867-2.md",
+      "case_reference": "17/4867-2",
+      "title": "§ 21-9 - Om varighet av rammetillatelse for feltutbygging, jf. pbl 1985 § 96"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2018-18-1851-2.md",
+      "case_reference": "18/1851-2",
+      "title": "§ 21-9 - Om når 3-årsfristen for bortfall begynner å løpe"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2018-18-3451-2.md",
+      "case_reference": "18/3451-2",
+      "title": "§ 21-9 - Omgjøring av vedtak - Fylkesmannen i Vestfold - xx kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1117-2.md",
+      "case_reference": "19/1117-2",
+      "title": "§ 21-9 - Om beregning av treårsfristen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1277-2.md",
+      "case_reference": "19/1277-2",
+      "title": "§ 21-9 - Om bortfall av tillatelse gjelder for et vedtak om dispensasjon for oppføring av et vindkraftverk med anleggskonsesjon - Frøya vindkraftverk"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1277-6.md",
+      "case_reference": "19/1277-6",
+      "title": "§ 21-9 - Om når et tiltak er \"satt i gang\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-2614-8.md",
+      "case_reference": "19/2614-8",
+      "title": "§ 21-9 - Anmodning om omgjøring av Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 - Frøya Vindkraftpark"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-3602-3.md",
+      "case_reference": "19/3602-3",
+      "title": "§ 21-9 - Om bortfall av tillatelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-5385-3.md",
+      "case_reference": "19/5385-3",
+      "title": "§ 21-9 - Når 3-årsfristen for bortfall begynner å løpe"
+    }
+  ]
+}

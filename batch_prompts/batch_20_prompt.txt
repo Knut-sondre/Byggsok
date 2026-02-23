@@ -1,0 +1,132 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 20/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 17/2108-2
+TITLE: § 29-6 - Om "fagkyndig personell"
+BODY: Vi viser til henvendelse av 24.04.2017. I henvendelsen ønskes det en avklaring på hva som menes med begrepet fagkyndig personell som benyttes i plan- og bygningsloven § 29-6 andre ledd.
+
+Departementet er øverste bygningsmyndighet med ansvar for plan- og bygningsloven med tilhørende forskrifter, og gir generell veiledning og fortolking om hvordan plan- og bygningsloven er å forstå.
+
+Plan- og bygningsloven § 29-6 andre ledd om tekniske installasjoner er en videreføring av pbl.85 § 106 første ledd andre punktum, og omfatter mange ulike typer installasjoner, deriblant vann, avløp, ventilasjon, varme- og kjøleanlegg. Heis er også en bygningsteknisk installasjon, men er særskilt regulert i plan- og bygningsloven § 29-9.
+
+Det følger av forarbeidene (Ot.prp.nr.39) at både Miljøverndepartementet (MD) og kjølebransjen var opptatt av at personell som skal arbeide med bygningstekniske installasjoner er kvalifisert for arbeidet – derav kravet til "fagkyndig personell". Fra Ot.prp.nr. 39 (1993-1994)
+---
+FILE 2: 18/2456-2
+TITLE: § 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger
+BODY: Vi viser til henvendelse av 16.05.2018. I henvendelsen bes det om en avklaring om kommunen kan holde tilbake ferdigattest grunnet dissens om arealutregning til matrikkelen. Det vises til at det ikke foreligger noen uenighet om arealer for beregning av utnyttelsesgrad i byggesaken, men hvor uenigheten står om dissens om arealer mellom kommunen og tiltakshaver om arealutregning til matrikkelen. Det har vært korrespondanse i saken tidligere mellom kommune, tiltakshavers advokat og Direktoratet for byggkvalitet (DiBK).
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag.
+
+Departementet bemerker
+
+Det følger av plan- og bygningsloven (pbl.) § 21-2 første ledd
+---
+FILE 3: 18/3496-2
+TITLE: § 21-5 og SAK10 § 6-2 - Om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalelse på henvendelser fra tiltakshaver eller ansvarlig søker
+BODY: Vi viser til e-post av 08.08.2018. I henvendelsen vises det til at kommunen i kommuneplanens arealdel har vedtatt byggegrense til veg. Dette betyr at tiltakshaver må søke kommunen om dispensasjon for alle typer tiltak som kommer i konflikt med byggegrensen. Kommunen opplever at vegmyndigheten ikke svarer på forespørsler der søker selv har forelagt saken for dem som berørt myndighet. Vegmyndigheten krever at kommunen sender saken på høring til dem før de uttaler seg. Det vises til at praksisen er uheldig, både for kommunen og tiltakshaver, da dette medfører mer saksbehandling og byråkrati og ikke minst lengre saksbehandlingstid. Spørsmålet som stilles er om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalele seg på direkte henvendelse fra tiltakshaver eller ansvarlig søker, når søker selv kan forelegge saken for berørte myndigheter, jf. SAK10 § 6-2 annet ledd.
+
+Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolknin
+---
+FILE 4: 18/4121-2
+TITLE: § 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne prosjektering
+BODY: Vi viser til e-post av 25. september 2018 med spørsmål om kommunen kan gi reguleringsbestemmelser som gir kommunen adgang til å kontrollere og godkjenne tekniske planer for overvannshåndtering, vei- og parkarealer og lignende.
+
+Vi legger til grunn at dere spør om kommunen kan gi bestemmelser i plan som gir adgang til å kontrollere og godkjenning prosjektering av ulike tiltak som er del av en byggesøknad.
+
+Kommunens rolle som bygningsmyndighet
+
+Plan- og bygningsloven (pbl.) § 21-4 første ledd andre setning slår fast at kommunen "skal legge til grunn tiltakshavers eller det ansvarlige foretakets opplysninger om at tiltaket oppfyller tekniske krav".
+
+Dette er et uttrykk for at kommunen ikke skal gå inn i prosjekteringen eller tiltakets tekniske sider i byggesaksbehandlingen. Dette er forbeholdt eventuell tilsynsvirksomhet fra kommunens side. Vi legger ved to uttalelser fra departementet som kan belyse kommunens rolle som bygningsmyndighet nærmere.
+
+Rammene for hva det kan gis bestemmelser
+---
+FILE 5: 20/1933-2
+TITLE: § 21-6 - Om vilkåret "åpenbart" og forvaltningsloven § 34
+BODY: Vi viser til deres henvendelse datert 31. mars 2020, som gjelder tolkning av vilkåret "åpenbart" i plan- og bygningsloven (pbl.) § 21-6 om privatrettslige forhold. Departementet beklager lang saksbehandlingstid.
+
+Spørsmålet departementet bes om å ta stilling til er om vilkåret "åpenbart" i pbl. § 21-6 skal forstås slik at en dom må være rettskraftig for at en søknad skal kunne avvises. Departementet bes også om å vurdere om det er grunnlag for å oppheve delingstillatelsen i den underliggende saken.
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke kan ta stilling til konkrete enkeltsaker ved besvarelse av tolkningshenvendelser. Uttalelsen vår gis derfor på generelt grunnlag.
+
+Departementets svar
+
+- Generelt om pbl. § 21-6
+
+Hovedregelen i pbl. § 21-6 er at bygningsmyndighetene ikke skal ta stilling til privatrettslige forhold ved behandling av byggesøknader, med mindre loven selv oppstiller vilkår om at bestemte privatrettslige forhold må foreligge før det kan gis tillatelse.[
+---
+FILE 6: 20/3746-4
+TITLE: § 21-7 - Departementet svarer på undersøkelse fra Sivilombudsmannen om tolkingen av plan- og bygningsloven § 21-7
+BODY: Departementet redegjør nærmere for når en søknad regnes som «fullstendig», mangelfull håndtering av søknader og skillet mellom «større» og «mindre» mangler ved søknadene
+
+Vi viser til brev av 26. juni 2020. Sivilombudsmannen har på bakgrunn av to konkrete klagesaker om plan- og bygningsloven (pbl.) § 21-7, funnet grunn til å stille spørsmål til Kommunal- og moderniseringsdepartementet om forståelsen av bestemmelsen.
+
+- En nærmere redegjørelse for vurderingstemaet om når en søknad er «fullstendig». Herunder hvordan en søknad som mangler relevante og nødvendige opplysninger etter SAK 5-4 blir vurdert i denne sammenheng.
+
+Etter pbl. § 21-7 første ledd må kommunen avgjøre en søknad innen 12 uker etter at fullstendig søknad foreligger. Fristen begynner å løpe når søknaden er fullstendig, se pbl. § 21-4. Det er tiltakshaver eller ansvarlig søker som har ansvaret for at søknaden inneholder alle nødvendige opplysninger for at kommunen i den konkrete saken skal kunne vurdere om tillatelse kan g
+---
+FILE 7: 21/1713-3
+TITLE: § 21-5 - Om samordningsplikten
+BODY: Vi viser til deres e-post av 12. mars 2021 der dere stiller følgende spørsmål:
+
+- Når kommunen sender en sak på høring til berørte myndigheter som kun skal gi uttalelse, skal kommunen sende kopi av vedtaket til alle høringsparter når vedtaket fattes? Er det et lovfestet krav?
+- Når kommunen sender sak til berørte myndigheter for tillatelse/samtykke, skal alle ha kopi av vedtaket når vedtaket fattes selv om de berørte har gitt samtykke/tillatelse? Er det et lovfestet krav?
+
+Departementets svar
+
+Der sektormyndigheter er gitt en rett til å uttale seg i byggesaken, følger det direkte av plan- og bygningsloven (pbl.) § 21-4 fjerde ledd at de skal ha underretning om vedtaket når de har hatt merknader til saken.
+
+For dispensasjonsvedtak kan underretningskravet ikke hjemles direkte i pbl. § 21-4 fjerde ledd, men underretningskravet følger analogisk av forvaltningsloven (fvl.) § 27 første ledd.
+
+Der annen myndighet har gitt samtykke eller vedtak innenfor sitt sektorområde, er det ikke noe lovfa
+---
+FILE 8: 21/1883-4
+TITLE: § 21-5 - Om samordningsplikten og planbestemmelser om dokumentasjon
+BODY: Vi viser til deres e-post av 18. mars 2021 og brev av 23 november 2021. Slik vi forstår henvendelsene stiller dere spørsmål om samordningsplikten etter plan- og bygningsloven (pbl.) § 21-5 ved vurdering av tilknytningsplikten i pbl. kapittel 27. Dere stiller også spørsmål om adgangen til å gi bestemmelser i planer med krav om mer dokumentasjon i byggesaken enn det byggesaksforskriften krever.
+
+Departementets svar
+
+- Generelt om samordningsplikten etter pbl. § 21-5
+
+Samordningsplikten for bygningsmyndighetene i byggesaker følger av plan- og bygningsloven § 21-5 første ledd:
+
+"Når tiltaket er betinget av tillatelse eller samtykke fra annen myndighet, eller når planer for tiltaket skal legges fram for slik myndighet, kan kommunen vente med å avgjøre saken inntil det foreligger avgjørelse eller samtykke som nevnt. Kommunen kan også gi rammetillatelse innenfor sitt myndighetsområde, med forbehold om at igangsettingstillatelse ikke vil bli gitt før forholdet til andre myndigheter er brakt i
+---
+FILE 9: 22/1002-2
+TITLE: § 21-7 og SAK10 § 7-6 - Departementet svarer på spørsmål om gebyrbortfall for fradelingssøknader
+BODY: Reglene om gebyrbortfall gjelder ikke for tiltak som er omfattet av pbl. § 20-4, jf. § 21-7 tredje ledd og SAK10 § 7-6. 2. Det har vært lovgivers intensjon at fradelingssøknader skal være unntatt fra reglene om gebyrbortfall.
+
+Vi viser til e-post av 3. januar 2022, med vedlagt svar fra Direktoratet for Byggkvalitet (DiBK) av 30. desember 2021. Saksbehandler Mari Vejlgaard Sundet spør om det er riktig at det ikke er hjemmel for å gi gebyrbortfall i fradelingsaker, eventuelt om det likevel gis gebyrbortfall dersom fradelingssøknaden krever dispensasjon. Videre spør dere om reglene om gebyrbortfall er tilpasset fradeling.
+
+Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag. Vi gjør oppmerksom på at begrepet "fradeling" er erstattet med "opprettelse og endring av eiendom", se for eksempel plan- og bygningsloven (pbl.) §§ 1-6, 20-1, 26-1 og 28-1. Årsaken til dette er endringer i lov om eiendomsregistrering (matrikkellova). Endringen in
+---
+FILE 10: 22/1354-2
+TITLE: § 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid
+BODY: Kommunen ber departementet klargjøre vurderingstemaene i plan- og bygningsloven (pbl.) § 21-7 jf. byggesaksforskriften §§ 7-1 og 7-2.
+
+Vi viser til brev av 2. desember 2021 fra Færder kommune (deres ref. 21/59938) og brev av 21. desember 2021 fra Statsforvalteren i Vestfold og Telemark (deres ref. 2021/12756). Kommunen ber departementet klargjøre vurderingstemaene i plan- og bygningsloven (pbl.) § 21-7 jf. byggesaksforskriften §§ 7-1 og 7-2. Statsforvalteren stiller seg bak kommunens ønske om klargjøring og har samtidig gitt kommentarer knyttet til ett av eksempelvedtakene som kommunen har vist til i henvendelsen.
+
+Kommunen ber for det første om ytterligere veiledning på hva som utgjør henholdsvis «mindre» og «større» feil eller mangler, og  for det andre hvilke konsekvenser det vil ha at kommunen bruker lang tid, også mer enn 12 uker, på å påpeke en større feil eller mangel. Departementet vil besvare spørsmålene fortløpende.
+
+Vi gjør innledningsvis oppmerksom på at departementet ikke
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

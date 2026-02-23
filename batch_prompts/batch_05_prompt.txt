@@ -1,0 +1,159 @@
+Du skal generere oppsummeringer for 10 tolkningsuttalelser fra KDD (batch 5/28).
+For hver fil, fyll inn tre felt basert på brødteksten: summary, question_summary, conclusion_summary.
+
+INSTRUKSJONER:
+1. summary: 1–3 setninger (maks 500 tegn). Start med «KDD klargjør/presiserer/vurderer/uttaler seg om...»
+2. question_summary: Én setning (maks 200 tegn). Formuler som spørsmål eller «Departementet tar stilling til...»
+3. conclusion_summary: Én setning (maks 200 tegn). Departementets svar/konklusjon. Vær presis og juridisk korrekt.
+
+KRAV:
+- Norsk — alt innhold skal være på norsk
+- Juridisk presisjon — ikke endre, forenkle eller overfortolke substansen
+- Hvis brødteksten er kort: gjør ditt beste med det som finnes
+
+OUTPUT FORMAT - Returnér BARE en JSON-array:
+[
+  {"case_reference": "10/2102-3", "summary": "...", "question_summary": "...", "conclusion_summary": "..."},
+  ...
+]
+
+Her er filene:
+FILE 1: 17/4707-2
+TITLE: § 21-9 - Om bortfall av tillatelse som følge av at tiltaket er innstilt i mer enn to år
+BODY: Vi viser til e-post av 18. oktober 2017 med spørsmål om forståelsen av plan- og bygningsloven (pbl.) § 21-9 første avsnitt andre alternativ, om bortfall av tillatelse som følge av at et tiltak er innstilt i mer enn to år. Vi beklager den lange svartiden.
+
+Slik vi forstår henvenselsen, spør du om følgende:
+
+- Kan et tiltak "innstilles" dersom det kun gjenstår mindre arbeider?
+- Kan et tiltak "innstilles" dersom det er gitt midlertidig brukstillatelse?
+- Kan et tiltak "innstilles" dersom det gjenstår arbeider som ikke er søknadspliktige?
+- Faller tillatelsen bort i sin helhet, eller faller den kun bort for den del av tiltaket som ikke er fullført?
+- Vil en byggetillatelse til bygg med flere etasjer falle bort etter to år dersom utbygger ferdigstiller og får midlertidig brukstillatelse for samtlige etasjer, med unntak av én, som det ikke er aktuelt å innrede og ta i bruk før senere?
+
+Vi velger å starte med å besvare spørsmålet om et tiltak kan innstilles dersom det har fått midlertidig br
+---
+FILE 2: 17/4867-2
+TITLE: § 21-9 - Om varighet av rammetillatelse for feltutbygging, jf. pbl 1985 § 96
+BODY: Vi viser til e-post av 2. november med spørsmål om varighet av en rammetillatelse for feltutbygging. Vi beklager lang svartid.
+
+Av beskrivelsen går det fram at kommunen ga rammetillatelse til utbygging av 17 fritidsboliger med to enheter hver, 25. juni 2008 og at det ble gitt flere igangsettingstillatelser. Den siste igangsettingstillatelsen ble gitt 1. juli 2011. Spørsmålet er om rammetillatelsen i realiteten da var bortfalt, og om den siste igangsettingstillatelsen kunne gis, ettersom denne ble gitt 3 år og 5 dager etter rammetillatelsen ble gitt, jf. plan- og bygningsloven (pbl.) § 21-9 første ledd første setning.
+
+Departementet kan ikke ta stilling til konkrete tilfeller, men vil besvare henvendelsen på generelt grunnlag.
+
+Departementets svar
+
+- Byggesaken følger plan- og bygningsloven av 1985
+
+Dersom rammetillatelse ble gitt 25. juni 2008 skal hele saken skal behandles etter plan- og bygningsloven av 1985 (pbl. 1985), jf. § 32-4 i dagens plan- og bygningslov. Det innebærer at det
+---
+FILE 3: 18/1851-2
+TITLE: § 21-9 - Om når 3-årsfristen for bortfall begynner å løpe
+BODY: Vi viser til e-post av 10. april 2018 der dere ber om avklaring på når 3-årsfristen i plan- og bygningsloven (pbl.) § 21-9 første ledd første setning begynner å løpe. Dere påpeker at det kan være en relativt stor forskjell mellom dato for vedtaket og dato for underretning.
+
+Departementets svar
+
+Pbl. § 21-9 første ledd første setning lyder slik:
+
+"Er tiltaket ikke satt i gang senest 3 år etter at tillatelse er gitt, faller tillatelsen bort".
+
+Ordlyden kan, som dere påpeker, forstås på flere måter. Tidligere plan- og bygningslov § 96 hadde en likelydende bestemmelse. Denne ble tolket slik at fristen startet å løpe fra det tidspunkt tillatelsen ble meddelt tiltakshaver[1]. Ettersom bestemmelsen er videreført i dagens regelverk, legger departementet til grunn at pbl. § 21-9 første ledd første setning må forstås på samme måte.
+
+En slik forståelse vil, etter vår oppfatning, korrespondere med forvaltningslovens system, der en part normalt ikke vil være bundet av et vedtak før vedkommende har
+---
+FILE 4: 18/3451-2
+TITLE: § 21-9 - Omgjøring av vedtak - Fylkesmannen i Vestfold - xx kommune
+BODY: Vi viser til brev av 6. august 2018 med anmodning om å omgjøre Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018. I dette vedtaket opphevet Fylkesmannen i Vestfold pålegg om retting (fjerning) fattet av xx kommune. Vi viser videre til departementets brev av 28. august 2018 der det ble varslet om mulig omgjøring av Fylkesmannen i Vestfold sitt vedtak.
+
+Departementets vedtak
+
+Anmodning om omgjøring av Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018 tas til følge.
+
+Kort om sakens bakgrunn
+
+Saksforholdet forutsettes kjent og departementet viser derfor bare til hovedtrekkene i den tidligere behandlingen.
+
+I vedtak av 28. juni 2001 ga xx kommune tillatelse til oppføring av enebolig med garasje og uthus på  gnr/bnr xx, i xx. I vedtak av 3. oktober 2002 ble det gitt tillatelse til forstøtningsmur. Tiltakshaver og eier av eiendommen er xx.
+
+Kommunen gjennomførte befaring på eiendommen i 2014, og i brev av 24. november 2014 ble tiltakshaver varslet om at kommunen vurderte å gi pålegg om si
+---
+FILE 5: 19/1117-2
+TITLE: § 21-9 - Om beregning av treårsfristen
+BODY: Vi viser til e-post fra Bergen kommune, datert 26. februar 2019.
+
+Spørsmålet er hvordan treårsfristen i plan- og bygningsloven (pbl.) § 21-9 beregnes når det er gitt tillatelse til endring av rammetillatelsen.
+
+Vi nevner innledningsvis at departementets uttalelse gis på generelt grunnlag.
+
+Departementets svar
+
+Det følger av pbl. § 21-9 første ledd at "[er] tiltaket ikke satt i gang senest 3 år etter at tillatelse er gitt, faller tillatelsen bort."
+
+Som nevnt i deres e-post følger det av NOU 2005:12 s. 505 at for eventuelle endringstillatelser regnes fristen fra siste tillatelse, slik at ny tillatelse avbryter 3-års fristen. Dette utgangspunktet er det samme som departementet la til grunn i en tolkningsuttalelse fra 8. mars 1998 (sak 93/835), som gjaldt pbl. 85 § 96. I sin kommentarutgave til plan- og bygningsloven viser også Frode A. Innjord[1] til ovennevnte rettskilder, og legger tilsvarende standpunkt til grunn.
+
+Problemstillingen er ikke særskilt omtalt i Ot.prp.nr. 45 (2007-2008).
+---
+FILE 6: 19/1277-2
+TITLE: § 21-9 - Om bortfall av tillatelse gjelder for et vedtak om dispensasjon for oppføring av et vindkraftverk med anleggskonsesjon - Frøya vindkraftverk
+BODY: Vi viser til henvendelse datert 6. mars 2019.
+
+Spørsmålet er om plan- og bygningsloven (pbl.) § 21-9, om bortfall av tillatelse, gjelder for et vedtak om dispensasjon fra kommuneplan for oppføring av et vindkraftverk med anleggskonsesjon. Etter det opplyste er anlegget omfattet av unntaksbestemmelsene i pbl. § 20-6, jf. byggesaksforskriften (SAK10) § 4-3 og dermed unntatt fra flere av plan- og bygningslovens krav, herunder reglene om søknadsplikt. Det stilles også spørsmål ved hva som skal til for å avbryte fristen dersom pbl. § 21-9 gjelder.
+
+Vi orienterer innledningsvis om at departementets svar gis på generelt grunnlag.
+
+Departementets vurdering
+
+Konklusjon
+
+Departementet legger til grunn at pbl. § 21-9 om bortfall av tillatelse gjelder for dispensasjoner som gis i forbindelse med oppføring av tiltak som faller inn under SAK10 § 4-3. Treårsfristen for dispensasjoner som gis for oppføring av tiltak som ikke er søknadspliktige etter plan- og bygningsloven, avbrytes når tiltaket blir "
+---
+FILE 7: 19/1277-6
+TITLE: § 21-9 - Om når et tiltak er "satt i gang"
+BODY: Vi viser til e-post datert 9. april 2019. I henvendelsen stilles det spørsmål om hvordan treårsfristen i plan- og bygningsloven (pbl.) § 21-9 skal forstås der protestaksjoner eller demonstrasjoner forhindrer igangsetting av et tiltak.
+
+Spørsmålet er om en tillatelse eller dispensasjon faller bort dersom protestaksjoner eller demonstrasjoner forhindrer tiltakshaver i å sette i gang et tiltak innen utløpet av treårsfristen. Det stilles også spørsmål om tillatelsen eller dispensasjonen kan bestå dersom tiltakshaver kan sannsynliggjøre at tiltaket ville vært satt i gang innen utløpet av fristen, dersom tiltakshaver ikke hadde blitt forhindret.
+
+Vi understreker innledningsvis at departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og fylkesmennene. Vi uttaler oss ikke om konkrete byggesaker. Vår uttalelse gis derfor på
+---
+FILE 8: 19/2614-8
+TITLE: § 21-9 - Anmodning om omgjøring av Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 - Frøya Vindkraftpark
+BODY: Vi viser til brev av hhv. 14. og 15. mai fra Frøya kommune og folkeaksjonen Nei til vindkraft på Frøya. I brevene anmodes Kommunal- og moderniseringsdepartementet om å omgjøre Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 etter forvaltningsloven (fvl.) § 35 andre ledd jf, første ledd bokstav c).
+
+AVGJØRELSE
+
+Anmodning om omgjøring av Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 tas ikke til følge. Fylkesmannens vedtak er gyldig.
+
+Departementets beslutning av 27. mai 2019 om utsatt iverksetting, faller med dette bort.
+
+Bakgrunnen for saken
+
+Saksforholdet forutsettes kjent, og departementet viser derfor bare til hovedtrekkene i den tidligere behandlingen.
+
+Innvilgelse av konsesjon etter energiloven
+
+NVE innvilget 28. juni 2012 konsesjon til Sarepta Energi AS til å bygge og drive Frøya vindkraftpark med en samlet installert effekt på inntil 60 MW, transformatorstasjon og nødvendig høyspenningsanlegg. Konsesjonen ble påklaget. Olje- og energidepartementet stadfestet 26. augu
+---
+FILE 9: 19/3602-3
+TITLE: § 21-9 - Om bortfall av tillatelse
+BODY: Vi viser til din henvendelse av 3. juli, og vårt foreløpige svar av 8. juli 2019.
+
+Vi gjør innledningsvis oppmerksom på at vi ikke uttaler oss til konkrete saker. Vår uttalelse er derfor gitt på generelt grunnlag.
+
+Departementets vurdering
+
+1. Igangsettingstillatelse gitt tre år etter rammetillatelse, kan i særskilte tilfeller være gyldig
+
+Du spør om en igangsettingstillatelse som er gitt tre år etter dato for endelig rammetillatelse, er gyldig dersom kommunen oversitter plan- og bygningslovens (pbl.) krav til saksbehandlingstid.[1] Du har i forbindelse med ditt spørsmål vist til en uttalelse fra Sivilombudsmannen, sak 2011/730, hvor kommunen av ulike årsaker hadde unnlatt å behandle en søknad om igangsettingstillatelse med den følge at rammetillatelsen falt bort.
+
+1.1. Grunnleggende forutsetninger som må være oppfylt for å behandle søknad om igangsettingstillatelse
+
+Vi forutsetter at kommunen selv foretar en vurdering av om rammetillatelsen fortsatt er gyldig, før de tar søknad om iga
+---
+FILE 10: 19/5385-3
+TITLE: § 21-9 - Når 3-årsfristen for bortfall begynner å løpe
+BODY: Vi viser til deres brev av 31. oktober 2019 og vårt foreløpige svar av 15. november 2019. Vi beklager sen tilbakemelding.
+
+Bakgrunnen for henvendelsen er en konkret sak hvor det gikk nesten ni år mellom et vedtak som innebar at det ble innvilget dispensasjon, til tiltakshaver og naboer ble underrettet om vedtaket. Tillatelser, herunder dispensasjoner varer i tre år. Til tross for at det var gått nesten ni år, innvilget kommunen rammetillatelse med bakgrunn i dispensasjonen. Ut fra det vi forstår bygger dette på en tidligere uttalelse fra departementet, sak 18/1851, om når treårsfristen etter plan- og bygningsloven (pbl.) § 21-9 begynner å løpe. I uttalelsen er det lagt til grunn at fristen løper «fra det tidspunktet tillatelsen blir meddelt tiltakshaver». I henvendelsen peker dere på at det kan gå svært lang tid mellom vedtaksdato og dato for underretning, og både lov- og plangrunnlaget kan i mellomtiden ha blitt endret. Dere gir uttrykk for at dispensasjoner som partene ikke har fått
+---
+
+
+Returnér BARE valid JSON-array, ingen annen tekst.

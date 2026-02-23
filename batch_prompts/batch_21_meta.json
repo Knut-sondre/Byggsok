@@ -1,0 +1,69 @@
+{
+  "batch_number": 21,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "22/1459-4",
+    "22/2504-4",
+    "22/4963-4",
+    "22/5570-2",
+    "22/6460-3",
+    "22/729-4",
+    "23/2123-2",
+    "23/2723-2",
+    "23/2860-2",
+    "23/432-3"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1459-4.md",
+      "case_reference": "22/1459-4",
+      "title": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om \"liggetid\" og beregning av saksbehandlingstid"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-2504-4.md",
+      "case_reference": "22/2504-4",
+      "title": "§ 21-2 og § 21-4 - Om søknad om riving, ferdigattest og oppføring av nybygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-4963-4.md",
+      "case_reference": "22/4963-4",
+      "title": "§ 21-7 - Om og eventuelt hvordan behov for vedtak etter markaloven påvirker saksbehandlingsfristen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-5570-2.md",
+      "case_reference": "22/5570-2",
+      "title": "§ 21-6 første ledd tredje punktum - Om anvendelsesområdet og kravet til vann, avløp og atkomst i § 27-1, § 27-2 og § 27-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-6460-3.md",
+      "case_reference": "22/6460-3",
+      "title": "§§ 21-4, 11-6 og 12-4 - Behandling av søknad om tiltak i perioden mellom kommunens og departementets vedtak ved innsigelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-729-4.md",
+      "case_reference": "22/729-4",
+      "title": "§ 21-6 -Om behandling av søknad etter at foretak har gått konkurs"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2123-2.md",
+      "case_reference": "23/2123-2",
+      "title": "§ 21-7 - Om fristberegning der plangrunnlaget endres mellom søknads- og vedtakstidspunkt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2723-2.md",
+      "case_reference": "23/2723-2",
+      "title": "§ 21-7 - Svar på spørsmål om saksbehandlingsfrist for søknad om å være selvbygger - byggesaksforskriften § 6-8"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2860-2.md",
+      "case_reference": "23/2860-2",
+      "title": "§ 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-432-3.md",
+      "case_reference": "23/432-3",
+      "title": "§ 21-4 - Om tiltakshavers og ansvarlige foretaks opplysninger i byggesaker"
+    }
+  ]
+}

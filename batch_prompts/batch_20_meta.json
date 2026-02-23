@@ -1,0 +1,69 @@
+{
+  "batch_number": 20,
+  "total_batches": 28,
+  "file_count": 10,
+  "case_references": [
+    "17/2108-2",
+    "18/2456-2",
+    "18/3496-2",
+    "18/4121-2",
+    "20/1933-2",
+    "20/3746-4",
+    "21/1713-3",
+    "21/1883-4",
+    "22/1002-2",
+    "22/1354-2"
+  ],
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2017-17-2108-2.md",
+      "case_reference": "17/2108-2",
+      "title": "§ 29-6 - Om \"fagkyndig personell\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-2456-2.md",
+      "case_reference": "18/2456-2",
+      "title": "§ 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-3496-2.md",
+      "case_reference": "18/3496-2",
+      "title": "§ 21-5 og SAK10 § 6-2 - Om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalelse på henvendelser fra tiltakshaver eller ansvarlig søker"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-4121-2.md",
+      "case_reference": "18/4121-2",
+      "title": "§ 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne prosjektering"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2020-20-1933-2.md",
+      "case_reference": "20/1933-2",
+      "title": "§ 21-6 - Om vilkåret \"åpenbart\" og forvaltningsloven § 34"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2020-20-3746-4.md",
+      "case_reference": "20/3746-4",
+      "title": "§ 21-7 - Departementet svarer på undersøkelse fra Sivilombudsmannen om tolkingen av plan- og bygningsloven § 21-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2021-21-1713-3.md",
+      "case_reference": "21/1713-3",
+      "title": "§ 21-5 - Om samordningsplikten"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2021-21-1883-4.md",
+      "case_reference": "21/1883-4",
+      "title": "§ 21-5 - Om samordningsplikten og planbestemmelser om dokumentasjon"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1002-2.md",
+      "case_reference": "22/1002-2",
+      "title": "§ 21-7 og SAK10 § 7-6 - Departementet svarer på spørsmål om gebyrbortfall for fradelingssøknader"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1354-2.md",
+      "case_reference": "22/1354-2",
+      "title": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid"
+    }
+  ]
+}

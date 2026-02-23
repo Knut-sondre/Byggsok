@@ -1,0 +1,506 @@
+{
+  "total_batches": 28,
+  "total_files": 275,
+  "batch_size": 10,
+  "batches": [
+    {
+      "batch": 1,
+      "files": 10,
+      "case_refs": [
+        "",
+        "11/752-2",
+        "15/4533-2",
+        "16/1798-2",
+        "16/5523-2",
+        "17/4308-2",
+        "18/1449-2",
+        "18/2402-6",
+        "23/3661-3",
+        ""
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_01_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_01_meta.json"
+    },
+    {
+      "batch": 2,
+      "files": 10,
+      "case_refs": [
+        "10/2664-2",
+        "14/1799-1",
+        "15/3246-2",
+        "15/3336-2",
+        "16/2522-2",
+        "16/4200-2",
+        "17/1539-2",
+        "18/1979-2",
+        "18/2317-2",
+        "18/4685-5"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_02_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_02_meta.json"
+    },
+    {
+      "batch": 3,
+      "files": 10,
+      "case_refs": [
+        "18/5118-2",
+        "19/2280-2",
+        "20/6671-4",
+        "23/4583-2",
+        "23/5591-2",
+        "10/2102-3",
+        "12/994-2",
+        "13/1178-2",
+        "15/2054-3",
+        "16/2147-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_03_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_03_meta.json"
+    },
+    {
+      "batch": 4,
+      "files": 10,
+      "case_refs": [
+        "17/1253-25",
+        "17/1530-2",
+        "20/281-2",
+        "20/4288-3",
+        "21/4861-2",
+        "22/1353-2",
+        "22/6331-4",
+        "23/412-3",
+        "11/1426-3",
+        "15/3974-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_04_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_04_meta.json"
+    },
+    {
+      "batch": 5,
+      "files": 10,
+      "case_refs": [
+        "17/4707-2",
+        "17/4867-2",
+        "18/1851-2",
+        "18/3451-2",
+        "19/1117-2",
+        "19/1277-2",
+        "19/1277-6",
+        "19/2614-8",
+        "19/3602-3",
+        "19/5385-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_05_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_05_meta.json"
+    },
+    {
+      "batch": 6,
+      "files": 10,
+      "case_refs": [
+        "22/5049-8",
+        "10/818-2",
+        "11/751-2",
+        "12/1270-3",
+        "14/7093-2",
+        "15/1439-2",
+        "15/5579-2",
+        "16/524-2",
+        "16/603-2",
+        "17/3912-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_06_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_06_meta.json"
+    },
+    {
+      "batch": 7,
+      "files": 10,
+      "case_refs": [
+        "18/1639-3",
+        "20/4414-3",
+        "22/4570-2",
+        "22/7365-2",
+        "23/2680-2",
+        "23/4274-3",
+        "23/4597-2",
+        "",
+        "21/790-3",
+        ""
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_07_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_07_meta.json"
+    },
+    {
+      "batch": 8,
+      "files": 10,
+      "case_refs": [
+        "13/1048-2",
+        "14/6652-2",
+        "15/1054-2",
+        "18/5344-13",
+        "22/1943-2",
+        "22/4185-2",
+        "22/6880-2",
+        "22/7841-2",
+        "23/5906-2",
+        ""
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_08_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_08_meta.json"
+    },
+    {
+      "batch": 9,
+      "files": 10,
+      "case_refs": [
+        "17/402-8",
+        "19/3943-4",
+        "22/1719-2",
+        "",
+        "16/3856-2",
+        "17/1486-2",
+        "21/808-3",
+        "22/3414-2",
+        "22/3756-2",
+        "25/359-4"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_09_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_09_meta.json"
+    },
+    {
+      "batch": 10,
+      "files": 10,
+      "case_refs": [
+        "25/584-3",
+        "",
+        "13/1170-2",
+        "15/3470-2",
+        "18/3560-2",
+        "20/6272-4",
+        "22/5204-4",
+        "22/734-2",
+        "11/2417-2",
+        "12/2853-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_10_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_10_meta.json"
+    },
+    {
+      "batch": 11,
+      "files": 10,
+      "case_refs": [
+        "13/1705-2",
+        "17/5042-2",
+        "18/2257-2",
+        "18/4271-7",
+        "18/4565-2",
+        "19/4613-3",
+        "19/6163-2",
+        "20/2310-2",
+        "21/3636-3",
+        "22/6368-4"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_11_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_11_meta.json"
+    },
+    {
+      "batch": 12,
+      "files": 10,
+      "case_refs": [
+        "22/916-4",
+        "",
+        "15/1054-7",
+        "20/130-2",
+        "22/4566-6",
+        "",
+        "15/5686-3",
+        "19/1316-2",
+        "22/7831-2",
+        ""
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_12_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_12_meta.json"
+    },
+    {
+      "batch": 13,
+      "files": 10,
+      "case_refs": [
+        "11/312-2",
+        "16/1447-2",
+        "17/1722-2",
+        "18/2389-2",
+        "18/3424-2",
+        "20/2620-2",
+        "20/2888-4",
+        "20/3814-4",
+        "20/6897-2",
+        "21/2119-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_13_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_13_meta.json"
+    },
+    {
+      "batch": 14,
+      "files": 10,
+      "case_refs": [
+        "22/1011-3",
+        "22/1407-2",
+        "22/4016-2",
+        "22/5196-6",
+        "22/5998-3",
+        "22/6544-2",
+        "22/6571-3",
+        "22/732-2",
+        "22/735-2",
+        "23/2199-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_14_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_14_meta.json"
+    },
+    {
+      "batch": 15,
+      "files": 10,
+      "case_refs": [
+        "23/2429-2",
+        "23/2595-4",
+        "23/4413-2",
+        "24/2400-2",
+        "24/4205-5",
+        "",
+        "11/1161-2",
+        "14/1269-3",
+        "14/1518-6",
+        "18/1556-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_15_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_15_meta.json"
+    },
+    {
+      "batch": 16,
+      "files": 10,
+      "case_refs": [
+        "21/5812-2",
+        "22/5989-2",
+        "22/6745-2",
+        "15/4556-2",
+        "15/5258-2",
+        "18/4018-2",
+        "18/947-2",
+        "20/3307-4",
+        "21/3344-4",
+        "22/2740-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_16_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_16_meta.json"
+    },
+    {
+      "batch": 17,
+      "files": 10,
+      "case_refs": [
+        "22/3277-3",
+        "23/1999-2",
+        "23/2210-2",
+        "23/3505-4",
+        "",
+        "16/3679-2",
+        "22/675-2",
+        "22/7494-2",
+        "",
+        "15/3058-7"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_17_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_17_meta.json"
+    },
+    {
+      "batch": 18,
+      "files": 10,
+      "case_refs": [
+        "15/4970-2",
+        "16/5325-2",
+        "19/5053-3",
+        "",
+        "17/549-2",
+        "21/2860-2",
+        "",
+        "14/4467-4",
+        "",
+        "10/3101-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_18_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_18_meta.json"
+    },
+    {
+      "batch": 19,
+      "files": 10,
+      "case_refs": [
+        "11/1082-2",
+        "14/4385-2",
+        "14/5639-2",
+        "16/2279-2",
+        "16/2408-2",
+        "16/2557-2",
+        "16/2572-2",
+        "16/3302-2",
+        "16/3588-2",
+        "16/5378-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_19_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_19_meta.json"
+    },
+    {
+      "batch": 20,
+      "files": 10,
+      "case_refs": [
+        "17/2108-2",
+        "18/2456-2",
+        "18/3496-2",
+        "18/4121-2",
+        "20/1933-2",
+        "20/3746-4",
+        "21/1713-3",
+        "21/1883-4",
+        "22/1002-2",
+        "22/1354-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_20_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_20_meta.json"
+    },
+    {
+      "batch": 21,
+      "files": 10,
+      "case_refs": [
+        "22/1459-4",
+        "22/2504-4",
+        "22/4963-4",
+        "22/5570-2",
+        "22/6460-3",
+        "22/729-4",
+        "23/2123-2",
+        "23/2723-2",
+        "23/2860-2",
+        "23/432-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_21_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_21_meta.json"
+    },
+    {
+      "batch": 22,
+      "files": 10,
+      "case_refs": [
+        "23/5655-3",
+        "25/920-2",
+        "",
+        "11/814-2",
+        "11/988-2",
+        "12/1934-2",
+        "14/1327-2",
+        "14/5428-2",
+        "14/6352-3",
+        "14/7246-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_22_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_22_meta.json"
+    },
+    {
+      "batch": 23,
+      "files": 10,
+      "case_refs": [
+        "15/3516-2",
+        "15/4686-2",
+        "18/2978-2",
+        "18/3013-2",
+        "18/3055-2",
+        "18/3480-3",
+        "19/2549-2",
+        "20/4715-3",
+        "20/6033-2",
+        "21/2929-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_23_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_23_meta.json"
+    },
+    {
+      "batch": 24,
+      "files": 10,
+      "case_refs": [
+        "21/4304-2",
+        "21/4613-2",
+        "21/593-3",
+        "22/1025-2",
+        "22/1813-9",
+        "22/2520-2",
+        "22/3796-3",
+        "22/5620-3",
+        "23/3414-2",
+        "23/931-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_24_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_24_meta.json"
+    },
+    {
+      "batch": 25,
+      "files": 10,
+      "case_refs": [
+        "",
+        "19/5102-2",
+        "22/3218-4",
+        "23/4688-3",
+        "23/5576-3",
+        "08/2303-11",
+        "",
+        "12/1894-5",
+        "12/893-4",
+        "13/1162-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_25_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_25_meta.json"
+    },
+    {
+      "batch": 26,
+      "files": 10,
+      "case_refs": [
+        "13/1672-2",
+        "13/2629-2",
+        "14/2837-2",
+        "14/6631-7",
+        "17/3005-2",
+        "18/3286-2",
+        "19/1856-8",
+        "19/4093-4",
+        "20/157-2",
+        "20/4795-3"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_26_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_26_meta.json"
+    },
+    {
+      "batch": 27,
+      "files": 10,
+      "case_refs": [
+        "20/568-2",
+        "20/6894-2",
+        "21/2992-6",
+        "21/5393-2",
+        "22/2641-4",
+        "24/183-4",
+        "11/2390-2",
+        "11/975-2",
+        "14/1518-7",
+        "17/1339-2"
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_27_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_27_meta.json"
+    },
+    {
+      "batch": 28,
+      "files": 5,
+      "case_refs": [
+        "17/1398-2",
+        "19/5689-3",
+        "21/4245-2",
+        "22/1044-2",
+        ""
+      ],
+      "prompt_file": "/home/user/Byggsok/batch_prompts/batch_28_prompt.txt",
+      "meta_file": "/home/user/Byggsok/batch_prompts/batch_28_meta.json"
+    }
+  ]
+}

@@ -1,0 +1,1381 @@
+{
+  "batch_size": 10,
+  "total_files": 275,
+  "files": [
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2010-.md",
+      "case_reference": "",
+      "title": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2011-11-752-2.md",
+      "case_reference": "11/752-2",
+      "title": "§ 23-3 - Om fristen på fem år for å gi pålegg om retting eller utbedring etter at ferdigattest er gitt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2015-15-4533-2.md",
+      "case_reference": "15/4533-2",
+      "title": "§ 23-1 Tilbakemelding på henvendelse om muligheten for å unnta fra krav om ansvarsrett ved etablering av asylmottak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2016-16-1798-2.md",
+      "case_reference": "16/1798-2",
+      "title": "§ 23-8 - Departementets tolkingsuttalelse om personlig ansvarsrett som selvbygger, jf. pbl. § 23-8 andre ledd og SAK §§ 6-8 og 12-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2016-16-5523-2.md",
+      "case_reference": "16/5523-2",
+      "title": "Departementet besvarer henvendelse om sentral godkjenning ifm. avslag på fornyelse av godkjenningsområder for bl.a. utførelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2017-17-4308-2.md",
+      "case_reference": "17/4308-2",
+      "title": "Departementet besvarer henvendelse om ansvarsrett for prosjektering og utførelse ifm. leveranse av utstyr"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2018-18-1449-2.md",
+      "case_reference": "18/1449-2",
+      "title": "§ 24-1 - Om forhåndsvarsel av uavhengig kontroll etter SAK10 § 14-3"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2018-18-2402-6.md",
+      "case_reference": "18/2402-6",
+      "title": "§§ 23-3 og 32-10 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 02.05.2019. Fratagelse av ansvarsrett - Majorstuveien - Oslo kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ansvarsrett/2023-23-3661-3.md",
+      "case_reference": "23/3661-3",
+      "title": "§ 23-8 og SAK10 § 6-8 - Departementet svarer på spørsmål om selvbyggerinstituttet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2010-.md",
+      "case_reference": "",
+      "title": "§ 29-4 - Måling av avstand til nabogrense og TEK17 § 6-2"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2010-10-2664-2.md",
+      "case_reference": "10/2664-2",
+      "title": "§ 29-4 - Avstandsbestemmelsene i pbl og i veglova"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2014-14-1799-1.md",
+      "case_reference": "14/1799-1",
+      "title": "§ 29-4 - Om høyde- og avstandsbestemmelser passer for telemaster"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2015-15-3246-2.md",
+      "case_reference": "15/3246-2",
+      "title": "§ 29-4 - Om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegunnen er opprettet som punktfeste"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2015-15-3336-2.md",
+      "case_reference": "15/3336-2",
+      "title": "§ 29-4 - Om tiltak unntatt fra søknadsplikt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2016-16-2522-2.md",
+      "case_reference": "16/2522-2",
+      "title": "§ 29-4 første ledd - Tilbakemelding på om jordvern er et relevant hensyn etter pbl § 29-4 første ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2016-16-4200-2.md",
+      "case_reference": "16/4200-2",
+      "title": "§ 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2017-17-1539-2.md",
+      "case_reference": "17/1539-2",
+      "title": "§ 29-4 -Departementet besvarer henvendelse i forbindelse med rundskriv H-8/15 til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2018-18-1979-2.md",
+      "case_reference": "18/1979-2",
+      "title": "§ 29-4 Departementet besvarer spørsmål om dispensasjon fra plan- og bygningsloven (pbl) § 29-4 og krav om brannsikring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2018-18-2317-2.md",
+      "case_reference": "18/2317-2",
+      "title": "§ 29-4 og SAK 10 § 6-2 Departementets tolking om grad av utnytting - beregnings- og måleregler - Altan i skrå flate og bygninger med to takflater"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2018-18-4685-5.md",
+      "case_reference": "18/4685-5",
+      "title": "§ 29-4 -Departementet besvarer spørsmål om avstandskravet i pbl. § 29-4, oppfølgingsspørsmål"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2018-18-5118-2.md",
+      "case_reference": "18/5118-2",
+      "title": "§ 29-4 første ledd - Spørsmål om høydebegrensningene gjelder for telekommunikasjonsmaster og andre konstruksjoner"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2019-19-2280-2.md",
+      "case_reference": "19/2280-2",
+      "title": "§ 29-4 Departementet svarer på spørsmål om utøvelse av skjønn etter plan- og bygningsloven § 29-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2020-20-6671-4.md",
+      "case_reference": "20/6671-4",
+      "title": "§ 29-4 første og andre ledd – Spørsmål om definisjonen av høyde i første og andre ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2023-23-4583-2.md",
+      "case_reference": "23/4583-2",
+      "title": "§ 29-4 – Om måleregler etter byggteknisk forskrift gjelder for byggegrenser"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-hovedregel/2023-23-5591-2.md",
+      "case_reference": "23/5591-2",
+      "title": "§ 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2010-10-2102-3.md",
+      "case_reference": "10/2102-3",
+      "title": "§ 31-2 - Om tiltak på eksisterende bebyggelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2012-12-994-2.md",
+      "case_reference": "12/994-2",
+      "title": "§ 29-4 - Om ledninger (private) i grunnen, vilkårsfastsettelse og krav til dokumentasjon"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2013-13-1178-2.md",
+      "case_reference": "13/1178-2",
+      "title": "§ 29-4 - Om plassering av septiktank - tolking av \"lignende mindre tiltak\" i pbl. § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2015-15-2054-3.md",
+      "case_reference": "15/2054-3",
+      "title": "§ 29-4 - Om avstandskravet i gjelder for rørledninger under bakkenivå og horisontalt borehull, og om disse tiltakene vil være i strid med pbl. § 1-8"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2016-16-2147-2.md",
+      "case_reference": "16/2147-2",
+      "title": "§ 29-4 - Om adgangen til å oppføre deler av bygg på annen manns eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2017-17-1253-25.md",
+      "case_reference": "17/1253-25",
+      "title": "§ 29-11 - Kommunal- og moderniseringsdepartementets avgjørelse - Henvendelse om omgjøring av Fylkesmannen i Vestfold sitt vedtak i sak 2016/5809, Baglergaten 4b, Tønsberg kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2017-17-1530-2.md",
+      "case_reference": "17/1530-2",
+      "title": "§ 31-2 - Om når er et påbygg er i samsvar med planen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2020-20-281-2.md",
+      "case_reference": "20/281-2",
+      "title": "§ 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er \"lignende mindre tiltak\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2020-20-4288-3.md",
+      "case_reference": "20/4288-3",
+      "title": "§ 29-4 - Om gjenboer må samtykke til plassering av forstøtningsmur nærmere enn 4 meter fra tomtegrense"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2021-21-4861-2.md",
+      "case_reference": "21/4861-2",
+      "title": "§ 29-4 andre ledd - Spørsmål om avstandskravet gjelder for påbygg over eksisterende byggverk som tidligere er godkjent oppført nærmere nabogrensen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2022-22-1353-2.md",
+      "case_reference": "22/1353-2",
+      "title": "§ 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om plassering av støttemur i nabogrense"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2022-22-6331-4.md",
+      "case_reference": "22/6331-4",
+      "title": "§ 29-4 og SAK § 4-1 - Departementet svarer på spørsmål om måling av avstand mellom frittliggende bygninger på en eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2023-23-412-3.md",
+      "case_reference": "23/412-3",
+      "title": "§ 29-11 - Om plan- og bygningsloven har avslagshjemmel for søknad om om tiltak der tiltaket vil hindre byggtekniske krav på naboeiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2011-11-1426-3.md",
+      "case_reference": "11/1426-3",
+      "title": "§ 21-9 - Om bortfall av tillatelse og spørsmål om ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2015-15-3974-2.md",
+      "case_reference": "15/3974-2",
+      "title": "§ 21-9 - Om bortfall av tillatelse og begjæring om omgjøring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2017-17-4707-2.md",
+      "case_reference": "17/4707-2",
+      "title": "§ 21-9 - Om bortfall av tillatelse som følge av at tiltaket er innstilt i mer enn to år"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2017-17-4867-2.md",
+      "case_reference": "17/4867-2",
+      "title": "§ 21-9 - Om varighet av rammetillatelse for feltutbygging, jf. pbl 1985 § 96"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2018-18-1851-2.md",
+      "case_reference": "18/1851-2",
+      "title": "§ 21-9 - Om når 3-årsfristen for bortfall begynner å løpe"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2018-18-3451-2.md",
+      "case_reference": "18/3451-2",
+      "title": "§ 21-9 - Omgjøring av vedtak - Fylkesmannen i Vestfold - xx kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1117-2.md",
+      "case_reference": "19/1117-2",
+      "title": "§ 21-9 - Om beregning av treårsfristen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1277-2.md",
+      "case_reference": "19/1277-2",
+      "title": "§ 21-9 - Om bortfall av tillatelse gjelder for et vedtak om dispensasjon for oppføring av et vindkraftverk med anleggskonsesjon - Frøya vindkraftverk"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-1277-6.md",
+      "case_reference": "19/1277-6",
+      "title": "§ 21-9 - Om når et tiltak er \"satt i gang\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-2614-8.md",
+      "case_reference": "19/2614-8",
+      "title": "§ 21-9 - Anmodning om omgjøring av Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 - Frøya Vindkraftpark"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-3602-3.md",
+      "case_reference": "19/3602-3",
+      "title": "§ 21-9 - Om bortfall av tillatelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2019-19-5385-3.md",
+      "case_reference": "19/5385-3",
+      "title": "§ 21-9 - Når 3-årsfristen for bortfall begynner å løpe"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bortfall-av-tillatelse/2022-22-5049-8.md",
+      "case_reference": "22/5049-8",
+      "title": "§ 21-9 - Departementet besvarer spørsmål om suspensjon av frist for bortfall av tillatelse etter plan- og bygningsloven § 21-9 første ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2010-10-818-2.md",
+      "case_reference": "10/818-2",
+      "title": "§ 31-2 - Om videreføring av pbl.85 § 87"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2011-11-751-2.md",
+      "case_reference": "11/751-2",
+      "title": "§ 34-4 fjerde ledd tredje punktum - Overgangsbestemmelsen i plan- og bygningsloven - søknad om endring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2012-12-1270-3.md",
+      "case_reference": "12/1270-3",
+      "title": "§ 20-1 - Om praksis ved ombygging/ bruksendring av bu/ uthus som ligger i LNF-område og i strandsonen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2014-14-7093-2.md",
+      "case_reference": "14/7093-2",
+      "title": "§ 20-1 - Om bruksendring og midlertidig brukstillatelse/ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2015-15-1439-2.md",
+      "case_reference": "15/1439-2",
+      "title": "§ 20-1 - Om hyblifisering og bruksendring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2015-15-5579-2.md",
+      "case_reference": "15/5579-2",
+      "title": "Pbl.85 § 70 og § 87 - Om bruksendring fra tak til terrasse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2016-16-524-2.md",
+      "case_reference": "16/524-2",
+      "title": "§ 29-5 - Om krav til forsvarlig planløsning ved bruksendring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2016-16-603-2.md",
+      "case_reference": "16/603-2",
+      "title": "§ 20-1 - Om bruksendring av bygninger til asylmottak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2017-17-3912-2.md",
+      "case_reference": "17/3912-2",
+      "title": "Svar på henvendelse om lovlig etablert bruk ved seksjonering av boenhet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2018-18-1639-3.md",
+      "case_reference": "18/1639-3",
+      "title": "§ 20-2, jf § 20-1 og Byggsaksforskriften § 2-1 - Henvendelse om korttidsutleie av bolig"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2020-20-4414-3.md",
+      "case_reference": "20/4414-3",
+      "title": "Departementet svarer på spørsmål om grensen mellom hybel og boenhet i nytt boligbygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2022-22-4570-2.md",
+      "case_reference": "22/4570-2",
+      "title": "§ 20-1 - Om bruksendring i boenhet  og om SAK10 § 2-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2022-22-7365-2.md",
+      "case_reference": "22/7365-2",
+      "title": "§ 20-1 bokstav d - Departementet svarer på spørsmål om våtrom i naust"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-2680-2.md",
+      "case_reference": "23/2680-2",
+      "title": "§ 20-1 bokstav g - Om sammenføyning av to bruksenheter innebærer opprettelse av en ny bruksenhet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-4274-3.md",
+      "case_reference": "23/4274-3",
+      "title": "§ 31-2 - Om underbygging og bruksendring, og om TEK17 § 1-2 (8) og § 12-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/bruksendring/2023-23-4597-2.md",
+      "case_reference": "23/4597-2",
+      "title": "§ 31-2 - Om behov for nye dispensasjoner ved bruksendring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/dispensasjon/2010-.md",
+      "case_reference": "",
+      "title": "§ 86 - Dispensasjon etter plan- og bygningsloven § 86 B"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/dispensasjon/2021-21-790-3.md",
+      "case_reference": "21/790-3",
+      "title": "§ 19-2 - Dispensasjonsbehandling av vindkraftsaker"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2010-.md",
+      "case_reference": "",
+      "title": "§ 31-2 - Om relevansvurderingen av krav til automatisk slokkeanlegg ved etablering av nye boenheter på loft"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2013-13-1048-2.md",
+      "case_reference": "13/1048-2",
+      "title": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2014-14-6652-2.md",
+      "case_reference": "14/6652-2",
+      "title": "§ 31-2  - Om uforholdmessige kostnader og forståelsen av fjerde ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2015-15-1054-2.md",
+      "case_reference": "15/1054-2",
+      "title": "§§ 31-3 og 33-1 - Departementet besvarer spørsmål om forståelsen av plan- og bygningsloven §§ 31-3 (sikring og istandsetting) og 31-3 (gebyr)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2018-18-5344-13.md",
+      "case_reference": "18/5344-13",
+      "title": "§ 31-3 Departementet besvarer spørsmål om pbl § 31-3 gjelder for offentlig veganlegg (vegbane, vegfylling mv)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2022-22-1943-2.md",
+      "case_reference": "22/1943-2",
+      "title": "§ 20-1 - Om bruksendring av eldre bygning og mulighet for unntak fra tekniske krav etter § 31-2"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2022-22-4185-2.md",
+      "case_reference": "22/4185-2",
+      "title": "§ 31-2 - Om § 29-1, § 29-2 og § 29-4 er relevante krav ved oppføring av tilbygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2022-22-6880-2.md",
+      "case_reference": "22/6880-2",
+      "title": "§ 31-2 - Om hvilke tiltak som omfattes fjerde ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2022-22-7841-2.md",
+      "case_reference": "22/7841-2",
+      "title": "Departementet svarer på henvendelse om ikrafttreden av nye bestemmelser i plan- og bygningsloven kapittel 31"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/eksisterende-byggverk/2023-23-5906-2.md",
+      "case_reference": "23/5906-2",
+      "title": "§ 31-14 - Om kommunens mulighet for å koordinere og pålegge tiltak for å ivareta overvann i bebygde områder"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2010-.md",
+      "case_reference": "",
+      "title": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2017-17-402-8.md",
+      "case_reference": "17/402-8",
+      "title": "§ 29-2 Anmodning om omgjøring av endelig vedtak i klagesak - gnr 30 bnr 57 - Hvalstadåsen 38 i Asker kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2019-19-3943-4.md",
+      "case_reference": "19/3943-4",
+      "title": "§ 29-2 - Om kommunen kan benytte presedens som begrunnelse for avslag"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/estetikk/2022-22-1719-2.md",
+      "case_reference": "22/1719-2",
+      "title": "§ 29-2 - Om forholdet mellom § 29-2 og § 29-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-10 - Mulighet for å utstede ferdigattest der sluttrapport som viser faktisk disponering av avfall mangler"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2016-16-3856-2.md",
+      "case_reference": "16/3856-2",
+      "title": "§ 21-10 - Om dokumentasjon for ferdigattest i byggesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2017-17-1486-2.md",
+      "case_reference": "17/1486-2",
+      "title": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2021-21-808-3.md",
+      "case_reference": "21/808-3",
+      "title": "§ 21-10 Spørsmål om midlertidig brukstillatelse og ferdigattest når det foreligger avvik fra regelverket"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2022-22-3414-2.md",
+      "case_reference": "22/3414-2",
+      "title": "§ 21-10 - Om ferdigattest på bolig med feil på det elektriske anlegget"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2022-22-3756-2.md",
+      "case_reference": "22/3756-2",
+      "title": "§ 21-10 - Om status på bolig som kan tas i bruk fordi kommunen ikke har overholdt fristen for ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2025-25-359-4.md",
+      "case_reference": "25/359-4",
+      "title": "§ 21-10 - Om midlertidig brukstillatelse for eldre bygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ferdigattest/2025-25-584-3.md",
+      "case_reference": "25/584-3",
+      "title": "§ 21-10 - Om ferdigstillelse etter konkurs"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2010-.md",
+      "case_reference": "",
+      "title": "§ 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2013-13-1170-2.md",
+      "case_reference": "13/1170-2",
+      "title": "§ 20-1 første ledd bokstav m - Innløsning av festetomter - byggesaksbehandling - Kommunal- og regionaldepartementets brev"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2015-15-3470-2.md",
+      "case_reference": "15/3470-2",
+      "title": "§ 20-4 - Om \"bebygd eiendom\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2018-18-3560-2.md",
+      "case_reference": "18/3560-2",
+      "title": "§ 26-1 - Om krav til vurdering av restareal ved fradeling"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2020-20-6272-4.md",
+      "case_reference": "20/6272-4",
+      "title": "§ 26-1 - Departementet svarer på spørsmål om plan- og bygningsloven § 26-1 og forholdet til skjønnsmessige bestemmelser"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2022-22-5204-4.md",
+      "case_reference": "22/5204-4",
+      "title": "§ 26-1 - Om vilkår for fradeling av anleggseiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/fradeling/2022-22-734-2.md",
+      "case_reference": "22/734-2",
+      "title": "§ 26-1 og § 29-4 andre og tredje ledd bokstav a - Departementet svarer på spørsmål om fradeling"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2011-11-2417-2.md",
+      "case_reference": "11/2417-2",
+      "title": "§ 29-4 tredje ledd - Spørsmål om flytebrygger er et \"lignende mindre tiltak\" og betydningen av nabosamtykke"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2012-12-2853-2.md",
+      "case_reference": "12/2853-2",
+      "title": "§ 29-4 - Om intern veg kan være et mindre tiltak etter pbl. § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2013-13-1705-2.md",
+      "case_reference": "13/1705-2",
+      "title": "§ 29-4 - Om forståelsen av pbl. § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2017-17-5042-2.md",
+      "case_reference": "17/5042-2",
+      "title": "§ 29-4 - Departementets tolkingsuttalelse av \"lignende mindre tiltak\", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-2257-2.md",
+      "case_reference": "18/2257-2",
+      "title": "§ 29-4 - Om hva som menes med bygningsmessig forbundet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-4271-7.md",
+      "case_reference": "18/4271-7",
+      "title": "§ 29-4 – Om en garasje er frittliggende (omgjøringsbegjæring)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2018-18-4565-2.md",
+      "case_reference": "18/4565-2",
+      "title": "§ 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2019-19-4613-3.md",
+      "case_reference": "19/4613-3",
+      "title": "§ 29-4 tredje ledd bokstav b - Spørsmål om arealbegrensningen for mindre tiltak i TEK17 § 6-4 gjelder for frittliggende garasjer og uthus"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2019-19-6163-2.md",
+      "case_reference": "19/6163-2",
+      "title": "§ 29-4 andre ledd - Spørsmål om avstandskravet gjelder for et tilbygg oppført inntil frittliggende garasje som tidligere er godkjent plassert nærmere nabogrensen enn fire meter"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2020-20-2310-2.md",
+      "case_reference": "20/2310-2",
+      "title": "§ 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som \"lignende mindre tiltak\" og \"frittliggende\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2021-21-3636-3.md",
+      "case_reference": "21/3636-3",
+      "title": "§ 29-4 Departementet svarer på spørsmål om kommunen har kompetanse til å godkjenne plassering av levegg som ikke er frittliggende - plan- og bygningsloven § 29-4 tredje ledd bokstav b og SAK 10 § 4-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2022-22-6368-4.md",
+      "case_reference": "22/6368-4",
+      "title": "§ 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/frittliggende-smaabygg/2022-22-916-4.md",
+      "case_reference": "22/916-4",
+      "title": "§ 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om tiltak unntatt fra søknadsplikt og forholdet til plan- og bygningsloven § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2010-.md",
+      "case_reference": "",
+      "title": "Klageadgang på gebyr i saker etter plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2015-15-1054-7.md",
+      "case_reference": "15/1054-7",
+      "title": "§ 33-1 Departementet besvarer henvendelse om pbl. § 33-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2020-20-130-2.md",
+      "case_reference": "20/130-2",
+      "title": "§ 33-1 Departementet svarer på spørsmål om kommunen kan gebyrlegge veiledning - plan- og bygningsloven § 33-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/gebyr/2022-22-4566-6.md",
+      "case_reference": "22/4566-6",
+      "title": "§ 33-1 - Departementets svar på anmodning om omgjøring av Statsforvalteren i Oslo og Viken sitt vedtak i klagesak om byggesaksgebyr - gnr. 240 bnr. 326 - Kantorbekken terrasse - Nordre Follo kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2010-.md",
+      "case_reference": "",
+      "title": "§ 28-7, § 30-6 - Parkeringskrav og beregning av utnytting for fritidsbebyggelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2015-15-5686-3.md",
+      "case_reference": "15/5686-3",
+      "title": "§ 30-6 - Parkeringsareal og beregning av utnytting for fritidsboliger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2019-19-1316-2.md",
+      "case_reference": "19/1316-2",
+      "title": "Departementets besvarer henvendelse om grad av utnytting - Altan i skrå flate og fastsetting av gesimshøyde"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/grad-av-utnytting/2022-22-7831-2.md",
+      "case_reference": "22/7831-2",
+      "title": "Svar på henvendelse om når gesimshøyde ble endret i bygningsloven av 1965"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2010-.md",
+      "case_reference": "",
+      "title": "§ 27-4 - Svar på spørsmål om atkomst"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2011-11-312-2.md",
+      "case_reference": "11/312-2",
+      "title": "§ 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2016-16-1447-2.md",
+      "case_reference": "16/1447-2",
+      "title": "§ 27-1 - Departementets tolkningsuttalelse - spørsmål til pbl. § 27-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2017-17-1722-2.md",
+      "case_reference": "17/1722-2",
+      "title": "§ 27-2 - Om krav til avløp ifm. oppføring av fritidseiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2018-18-2389-2.md",
+      "case_reference": "18/2389-2",
+      "title": "§ 27-1 - Om vannforsyning og slokkevann skal være sikret før godkjennelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2018-18-3424-2.md",
+      "case_reference": "18/3424-2",
+      "title": "§ 27-2 - Om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-2620-2.md",
+      "case_reference": "20/2620-2",
+      "title": "§ 27-1 - Departementet svarer på spørsmål om drikke- og slokkevann - plan- og bygningsloven § 27-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-2888-4.md",
+      "case_reference": "20/2888-4",
+      "title": "§ 27-4 - Om sikret adkomst til byggetomt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-3814-4.md",
+      "case_reference": "20/3814-4",
+      "title": "§ 27-4 - Om krav til atkomst"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2020-20-6897-2.md",
+      "case_reference": "20/6897-2",
+      "title": "§ 27-2 - Om pbl. § 27-2 kan anvendes overfor eksisterende abonnenter mv."
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2021-21-2119-3.md",
+      "case_reference": "21/2119-3",
+      "title": "§ 27-2 Departementet svarer på spørsmål om forståelsen av \"i samsvar med forurensningsloven\" etter pbl. § 27-2"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-1011-3.md",
+      "case_reference": "22/1011-3",
+      "title": "§ 21-4, § 27-1 og § 27-2 - Om bygningsmyndighetenes adgang til å stille vilkår om tilkopling til VA"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-1407-2.md",
+      "case_reference": "22/1407-2",
+      "title": "§ 18-1 og § 27-4 - Oppfølgingsspørsmål til sak 16/5378 - forholdet mellom § 18-1 og § 27-4 - opparbeidelsesplikt for veg og kravet til atkomst for den enkelte eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-4016-2.md",
+      "case_reference": "22/4016-2",
+      "title": "§ 27-1 og 27-2 - Om rettighet til å koble seg på private vann- og avløpsledninger ved fradeling"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-5196-6.md",
+      "case_reference": "22/5196-6",
+      "title": "§ 21-7 - Svar på spørsmål om løyve til å oppføre ein bustad etter plan- og bygningsloven når tilkomstvegen har mellombels bruksløyve"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-5998-3.md",
+      "case_reference": "22/5998-3",
+      "title": "§ 27-2 - Departementet svarer på spørsmål om tilknytningsplikten i pbl. § 27-2 andre ledd må ses i sammenheng med første ledd i samme bestemmelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-6544-2.md",
+      "case_reference": "22/6544-2",
+      "title": "§ 27-2 Departementet svarer på i kva grad føresegna gjeld ved bruksendringar"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-6571-3.md",
+      "case_reference": "22/6571-3",
+      "title": "§ 27-2 - Departementet svarer på spørsmål om krav til avløp etter pbl. § 27-2 ved endring og oppretting av eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-732-2.md",
+      "case_reference": "22/732-2",
+      "title": "§ 18-1 - Om opparbeiding av hovedledninger for vann og avløp i strøk regulert til fritidsbebyggelse (§ 30-6)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2022-22-735-2.md",
+      "case_reference": "22/735-2",
+      "title": "§ 27-4 – Departementet svarer på om utbyggingsavtalar kan nyttast for å dokumentere kravet til tilkomst for den einskilde eigedomen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-2199-2.md",
+      "case_reference": "23/2199-2",
+      "title": "§ 27-1 - Departementet svarer på spørsmål om hvordan kravet til vannforsyning er sikret ved delingstillatelse der det skal grunnbores etter vann"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-2429-2.md",
+      "case_reference": "23/2429-2",
+      "title": "§§ 27-1 og 27-2 - Om krav til vann og avløp ved fradeling"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-2595-4.md",
+      "case_reference": "23/2595-4",
+      "title": "§§ 18-3 og 18-1 - Svar på spørsmål om adgangen til å fremme private refusjonskrav for opparbeidelse når reguleringsplanen er endret mellom rammetillatelse og søknad om ferdigattest - pbl §§ 18-3 og 18-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2023-23-4413-2.md",
+      "case_reference": "23/4413-2",
+      "title": "§ 27-2 - Om søknad om ferdigattest kan avslås fordi tiltaket mangler utslippstillatelse etter etter forurensningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2024-24-2400-2.md",
+      "case_reference": "24/2400-2",
+      "title": "§ 29-8 - Om avfallshåndtering, og særlig om overskuddsmasser/gravemasser"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/infrastruktur-tilknytning/2024-24-4205-5.md",
+      "case_reference": "24/4205-5",
+      "title": "§ 27-1 og § 27-2 - Om tilknytningsplikten til kommunal vann- og avløpsledning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2010-.md",
+      "case_reference": "",
+      "title": "§ 20-9 - Om varigheten av midlertidige unntak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2011-11-1161-2.md",
+      "case_reference": "11/1161-2",
+      "title": "§ 30-5 - Reguleringsplanens virkning på midlertidige tiltak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2014-14-1269-3.md",
+      "case_reference": "14/1269-3",
+      "title": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2014-14-1518-6.md",
+      "case_reference": "14/1518-6",
+      "title": "§ 20-1, § 20-2 og § 20-3 - Om søknadsplikt for campingvogner, villavogner og spikertelt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2018-18-1556-2.md",
+      "case_reference": "18/1556-2",
+      "title": "§ 20-1 - Om hvilke regler som gjelder for midlertidige mobile knuseverk"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2021-21-5812-2.md",
+      "case_reference": "21/5812-2",
+      "title": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2022-22-5989-2.md",
+      "case_reference": "22/5989-2",
+      "title": "§ 20-2 m.fl. - Departementet besvarer henvendelse om søknadsplikt for kontorvogn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/midlertidige-tiltak/2022-22-6745-2.md",
+      "case_reference": "22/6745-2",
+      "title": "§ 20-1 - Om søknadsplikt for gjentagende eller sesongbaserte midlertidige tiltak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2015-15-4556-2.md",
+      "case_reference": "15/4556-2",
+      "title": "§ 29-4 Departementets tolkingsuttalelse - Forholdet mellom plan- og bygningsloven § 29-4, byggteknisk forskrift (TEK 10) § 6-3 og avstand til regulert byggegrense"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2015-15-5258-2.md",
+      "case_reference": "15/5258-2",
+      "title": "§ 29-4 tredje ledd bokstav a - Spørsmål om hvor nær nabogrensen et tiltak kan plasseres når nabo gir samtykke"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2018-18-4018-2.md",
+      "case_reference": "18/4018-2",
+      "title": "§ 29-4 Departementets svar på spørsmål om betydningen av at et samtykke er trukket i klageomgangen ved behandlingen av en sak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2018-18-947-2.md",
+      "case_reference": "18/947-2",
+      "title": "§ 29-4 Departementet besvarer spørsmål om hvilke regler som gjelder for tiltak som utføres på bygning som er godkjent nærmere nabogrense enn 4 meter, jf. pbl. § 29-4 tredje ledd bokstav a"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2020-20-3307-4.md",
+      "case_reference": "20/3307-4",
+      "title": "§ 29-4 andre og tredje ledd - Om kommunen kan fravike avstandskrav i plan hvis det foreligger nabosamtykke"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2021-21-3344-4.md",
+      "case_reference": "21/3344-4",
+      "title": "§ 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2022-22-2740-3.md",
+      "case_reference": "22/2740-3",
+      "title": "§ 29-4 tredje ledd bokstav a - Departementet svarer på spørsmål om samtykke og tinglysing"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2022-22-3277-3.md",
+      "case_reference": "22/3277-3",
+      "title": "§ 29-4 tredje ledd - Departementet svarer på spørsmål om rekkevidden av bestemmelsen og forholdet til avstandskrav i plan"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-1999-2.md",
+      "case_reference": "23/1999-2",
+      "title": "§ 29-4 tredje ledd bokstav b - Svar på spørsmål om tidsfrist for søknad der det bes om at kommunen godkjenner plassering nærmere nabogrense med hjemmel i plan- og bygningsloven § 29-4 tredje ledd bokstav b"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-2210-2.md",
+      "case_reference": "23/2210-2",
+      "title": "§ 21-7 og 29-4 tredje ledd - Svar på spørsmål om tidsfrist for søknad der nabo har samtykket til plasseringen etter plan- og bygningsloven § 29-4 tredje ledd bokstav a"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabosamtykke-plassering/2023-23-3505-4.md",
+      "case_reference": "23/3505-4",
+      "title": "§ 29-4 - Om nabosamtykke ved uklare eiendomsgrenser etter tredje ledd bokstav a"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-3 - Om nabovarsel i sameier"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2016-16-3679-2.md",
+      "case_reference": "16/3679-2",
+      "title": "§ 21-4 m.fl - Departementets tolkingsuttalelse - nabovarsel til panthaver og fastsettelse av tiltaksklasse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2022-22-675-2.md",
+      "case_reference": "22/675-2",
+      "title": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/nabovarsling/2022-22-7494-2.md",
+      "case_reference": "22/7494-2",
+      "title": "§ 21-3 - Om kommunen kan kreve at borettslaget varsler andelseierne i borettslaget når borettslaget selv er tiltakshaver"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2010-.md",
+      "case_reference": "",
+      "title": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2015-15-3058-7.md",
+      "case_reference": "15/3058-7",
+      "title": "§ 28-1 - Fråsegn om plan- og bygningslova § 28-1 fyrste ledd - Søknad om frådeling til bustad i fareområde"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2015-15-4970-2.md",
+      "case_reference": "15/4970-2",
+      "title": "§ 28-1 Svar på henvendelse om søknadsplikt for gravetiltak i kvikkleireområder - forholdet mellom pbl kapittel 20 og vegloven § 30"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2016-16-5325-2.md",
+      "case_reference": "16/5325-2",
+      "title": "§ 28-1 Tilbakemelding på henvendelse om krav til grunnundersøkelser ved fradeling av tomter for boliger og fritidsboliger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/naturfare/2019-19-5053-3.md",
+      "case_reference": "19/5053-3",
+      "title": "§ 28-5 - Departementet svarer på spørsmål om tolking av plan- og bygningsloven § 28-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2010-.md",
+      "case_reference": "",
+      "title": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2017-17-549-2.md",
+      "case_reference": "17/549-2",
+      "title": "Forholdet mellom naturmangfoldloven § 44 og plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/plankrav/2021-21-2860-2.md",
+      "case_reference": "21/2860-2",
+      "title": "§§ 1-5 og 11-6 - Overgangsbestemmelse i kommuneplan"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/rekkefolgekrav/2010-.md",
+      "case_reference": "",
+      "title": "Svar på spørsmål om oppfyllelse av vilkår/rekkefølgekrav gjennom avtaler om økonomiske bidrag"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/rekkefolgekrav/2014-14-4467-4.md",
+      "case_reference": "14/4467-4",
+      "title": "§ 18-2  - Om vilkår for tillatelse til opprettelse av ny grunneiendom, og sammenhengen med  § 16-5 og § 27-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2010-.md",
+      "case_reference": "",
+      "title": "§ 21-6 - Om endring av reguleringsplan og oppheving av vedak i strid med privatrettslige rettigheter"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2010-10-3101-3.md",
+      "case_reference": "10/3101-3",
+      "title": "§ 21-6 - Privatrettslige forhold"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2011-11-1082-2.md",
+      "case_reference": "11/1082-2",
+      "title": "§ 21-5 - Om samordningsplikt og SAK10 § 6-2"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2014-14-4385-2.md",
+      "case_reference": "14/4385-2",
+      "title": "§§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2014-14-5639-2.md",
+      "case_reference": "14/5639-2",
+      "title": "Tilbakemelding på henvendelse om kommunenes ansvar for feil ansvarlig søker har gjort under byggesaksbehandlingen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2279-2.md",
+      "case_reference": "16/2279-2",
+      "title": "§ 21-4 og SAK10 § 12-5 - Om uavhengig kontroll"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2408-2.md",
+      "case_reference": "16/2408-2",
+      "title": "§ 21-6 - Om bygningsmyndighetenes plikt til å avvise søknader som følge av privatrettslige forhold"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2557-2.md",
+      "case_reference": "16/2557-2",
+      "title": "§ 21-7 - Om tidsfrist for behandling av søknad om rammetillatelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-2572-2.md",
+      "case_reference": "16/2572-2",
+      "title": "§ 21-7 og SAK § 7-1 - Tidsfrist for behandling av søknad om endring"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-3302-2.md",
+      "case_reference": "16/3302-2",
+      "title": "§ 21-7, SAK § 7-2 og § 7-3 - Om forholdet mellom fristberegningsreglene i forvaltningslovforskriften og tidsfristreglene i plan- og bygningslovgivningen. Adgangen til fristforlengelse pga mangel på personell"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-3588-2.md",
+      "case_reference": "16/3588-2",
+      "title": "§ 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2016-16-5378-3.md",
+      "case_reference": "16/5378-3",
+      "title": "§ 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2017-17-2108-2.md",
+      "case_reference": "17/2108-2",
+      "title": "§ 29-6 - Om \"fagkyndig personell\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-2456-2.md",
+      "case_reference": "18/2456-2",
+      "title": "§ 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-3496-2.md",
+      "case_reference": "18/3496-2",
+      "title": "§ 21-5 og SAK10 § 6-2 - Om vegmyndighet kan unnlate å gi samtykke, tillatelse eller uttalelse på henvendelser fra tiltakshaver eller ansvarlig søker"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2018-18-4121-2.md",
+      "case_reference": "18/4121-2",
+      "title": "§ 21-4 og § 12-7 - Departementet besvarer spørsmål om bestemmelser i reguleringsplan gir adgang til å godkjenne prosjektering"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2020-20-1933-2.md",
+      "case_reference": "20/1933-2",
+      "title": "§ 21-6 - Om vilkåret \"åpenbart\" og forvaltningsloven § 34"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2020-20-3746-4.md",
+      "case_reference": "20/3746-4",
+      "title": "§ 21-7 - Departementet svarer på undersøkelse fra Sivilombudsmannen om tolkingen av plan- og bygningsloven § 21-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2021-21-1713-3.md",
+      "case_reference": "21/1713-3",
+      "title": "§ 21-5 - Om samordningsplikten"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2021-21-1883-4.md",
+      "case_reference": "21/1883-4",
+      "title": "§ 21-5 - Om samordningsplikten og planbestemmelser om dokumentasjon"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1002-2.md",
+      "case_reference": "22/1002-2",
+      "title": "§ 21-7 og SAK10 § 7-6 - Departementet svarer på spørsmål om gebyrbortfall for fradelingssøknader"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1354-2.md",
+      "case_reference": "22/1354-2",
+      "title": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-1459-4.md",
+      "case_reference": "22/1459-4",
+      "title": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om \"liggetid\" og beregning av saksbehandlingstid"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-2504-4.md",
+      "case_reference": "22/2504-4",
+      "title": "§ 21-2 og § 21-4 - Om søknad om riving, ferdigattest og oppføring av nybygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-4963-4.md",
+      "case_reference": "22/4963-4",
+      "title": "§ 21-7 - Om og eventuelt hvordan behov for vedtak etter markaloven påvirker saksbehandlingsfristen"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-5570-2.md",
+      "case_reference": "22/5570-2",
+      "title": "§ 21-6 første ledd tredje punktum - Om anvendelsesområdet og kravet til vann, avløp og atkomst i § 27-1, § 27-2 og § 27-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-6460-3.md",
+      "case_reference": "22/6460-3",
+      "title": "§§ 21-4, 11-6 og 12-4 - Behandling av søknad om tiltak i perioden mellom kommunens og departementets vedtak ved innsigelse"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2022-22-729-4.md",
+      "case_reference": "22/729-4",
+      "title": "§ 21-6 -Om behandling av søknad etter at foretak har gått konkurs"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2123-2.md",
+      "case_reference": "23/2123-2",
+      "title": "§ 21-7 - Om fristberegning der plangrunnlaget endres mellom søknads- og vedtakstidspunkt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2723-2.md",
+      "case_reference": "23/2723-2",
+      "title": "§ 21-7 - Svar på spørsmål om saksbehandlingsfrist for søknad om å være selvbygger - byggesaksforskriften § 6-8"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-2860-2.md",
+      "case_reference": "23/2860-2",
+      "title": "§ 21-7 - Svar på spørsmål om fristberegning når det sendes inn reviderte tegninger - plan- og bygningsloven § 21-7"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-432-3.md",
+      "case_reference": "23/432-3",
+      "title": "§ 21-4 - Om tiltakshavers og ansvarlige foretaks opplysninger i byggesaker"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2023-23-5655-3.md",
+      "case_reference": "23/5655-3",
+      "title": "§ 21-4 - Om kontroll av utregning av ytre rammer er byggesaksbehandling eller tilsyn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/saksbehandling/2025-25-920-2.md",
+      "case_reference": "25/920-2",
+      "title": "Om hvilket plangrunnlag som gjelder ved endringssøknad"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2010-.md",
+      "case_reference": "",
+      "title": "§ 20-1 - Om mur under 0,5 meter er tiltak etter plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2011-11-814-2.md",
+      "case_reference": "11/814-2",
+      "title": "§ 20-3 - Søknadsplikt ved omlegging av eksisterende privat stikkledning for vann og avløp"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2011-11-988-2.md",
+      "case_reference": "11/988-2",
+      "title": "§ 20-1 første ledd bokstav m - Om opprettelse og endring av eiendom, og særlig om grensejustering"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2012-12-1934-2.md",
+      "case_reference": "12/1934-2",
+      "title": "§ 20-1 - Om søknadsplikt for flytebrygge, og forskjellen mellom bygninger og byggverk"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-1327-2.md",
+      "case_reference": "14/1327-2",
+      "title": "§ 20-1 - Om \"anlegg\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-5428-2.md",
+      "case_reference": "14/5428-2",
+      "title": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-6352-3.md",
+      "case_reference": "14/6352-3",
+      "title": "§ 1-6, § 20-1, § 20-3 og § 29-4 - Hvilke regler i pbl. som gjelder ved bygging av terrasser og plattinger"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2014-14-7246-2.md",
+      "case_reference": "14/7246-2",
+      "title": "§ 20-4 - Om bruk av overtredelsesgebyr etter pbl. dersom tiltaket behandles etter forskrift om veier for landbruksformål"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2015-15-3516-2.md",
+      "case_reference": "15/3516-2",
+      "title": "§ 20-1 og § 20-2 - Om søknadsplikt for oppankring av rigg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2015-15-4686-2.md",
+      "case_reference": "15/4686-2",
+      "title": "Bygging av via ferrata/klatresti"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-2978-2.md",
+      "case_reference": "18/2978-2",
+      "title": "§§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer, pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3013-2.md",
+      "case_reference": "18/3013-2",
+      "title": "§§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3055-2.md",
+      "case_reference": "18/3055-2",
+      "title": "§ 20-1 - Om etablering av søppelsuganlegg er tiltak som omfattes av byggesaksdelen av plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2018-18-3480-3.md",
+      "case_reference": "18/3480-3",
+      "title": "§ 29-4 - Om søknadsplikt for fasadeendring på omsøkt og godkjent garasje"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2019-19-2549-2.md",
+      "case_reference": "19/2549-2",
+      "title": "§ 20-1 bokstav f - Om rehabilitering av skorstein/piper"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2020-20-4715-3.md",
+      "case_reference": "20/4715-3",
+      "title": "§ 20-1 - Om definisjon av påbygg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2020-20-6033-2.md",
+      "case_reference": "20/6033-2",
+      "title": "§ 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2021-21-2929-3.md",
+      "case_reference": "21/2929-3",
+      "title": "§ 20-1 - Om sherpatrapper"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2021-21-4304-2.md",
+      "case_reference": "21/4304-2",
+      "title": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2021-21-4613-2.md",
+      "case_reference": "21/4613-2",
+      "title": "§ 20-1 - Om søknadsplikt for birøkt/biehold i boligområder"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2021-21-593-3.md",
+      "case_reference": "21/593-3",
+      "title": "§ 20-1 - Om søknadsplikt for mesanin"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2022-22-1025-2.md",
+      "case_reference": "22/1025-2",
+      "title": "§ 20-1 - Om søknadsplikt for oppføring av gjerde"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2022-22-1813-9.md",
+      "case_reference": "22/1813-9",
+      "title": "§ 20-6 - Om søknadsplikt for eiendomsendringer i konsesjonsgitte vindkraftområder og om SAK10 § 4-3"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2022-22-2520-2.md",
+      "case_reference": "22/2520-2",
+      "title": "Departementet svarer på spørsmål om definisjon av anneks og uthus"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2022-22-3796-3.md",
+      "case_reference": "22/3796-3",
+      "title": "§ 20-1 og § 20-2 - Om det er søknadsplikt for moring og bøye med forankringspunkt til land og om kommunen kan regulere antall private moringer innenfor et avgrenset område"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2022-22-5620-3.md",
+      "case_reference": "22/5620-3",
+      "title": "§ 20-1 - Om søknadsplikt for avvikling av heis"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2023-23-3414-2.md",
+      "case_reference": "23/3414-2",
+      "title": "§ 12-7 og SAK 10 § 4-1 Departementet svarer på spørsmål om søknadsplikt for innhegning mot vei"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/soknadsplikt/2023-23-931-2.md",
+      "case_reference": "23/931-2",
+      "title": "§ 20-1 - Om tiltaksbegrepet og hva som er et tiltak etter plan- og bygningsloven"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/strandsone/2010-.md",
+      "case_reference": "",
+      "title": "§ 19-2 - Spørsmål om krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2019-19-5102-2.md",
+      "case_reference": "19/5102-2",
+      "title": "§ 32-1 - Tilbakemelding på henvendelse om avgjørelse om å føre tilsyn er et enkeltvedtak eller beslutning som ikke kan påklages"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2022-22-3218-4.md",
+      "case_reference": "22/3218-4",
+      "title": "§ 25-2 - Om innhenting av sakkyndig bistand på tiltakshavers regning er et enkeltvedtak eller en beslutning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2023-23-4688-3.md",
+      "case_reference": "23/4688-3",
+      "title": "§ 25-1 - Om kommunens adgang til å føre tilsyn med flomveier i byggesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/tilsyn/2023-23-5576-3.md",
+      "case_reference": "23/5576-3",
+      "title": "§ 25-4 - Om gjennomføring av tilsyn i private hjem"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2008-08-2303-11.md",
+      "case_reference": "08/2303-11",
+      "title": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2010-.md",
+      "case_reference": "",
+      "title": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2012-12-1894-5.md",
+      "case_reference": "12/1894-5",
+      "title": "§§ 32-2 og 32-3 Tilbakemelding på anmodning om omgjøring av vedtak av 24.04.2012 fattet av Fylkesmannen i Oslo og Akershus. Drammensveien 154"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2012-12-893-4.md",
+      "case_reference": "12/893-4",
+      "title": "§ 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-1162-2.md",
+      "case_reference": "13/1162-2",
+      "title": "§ 32-8 og § 34-4 -  Overtredelsesgebyr og forhold til tillatelser gitt etter pbl85"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-1672-2.md",
+      "case_reference": "13/1672-2",
+      "title": "§ 32-8 - Klargjøring av forholdet mellom pbl. § 32-8 og byggesaksforskriften § 16-1"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2013-13-2629-2.md",
+      "case_reference": "13/2629-2",
+      "title": "§ 32-8 og § 34-4 - Varsling av overtredelsesgebyr og organisering av kommunen for tilsyn og ilegging av overtredelsesgebyr etter pbl."
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2014-14-2837-2.md",
+      "case_reference": "14/2837-2",
+      "title": "§ 32-1 - Om adgangen til å unnlate å forfølge overtredelser av mindre betydning og om klageinstansens kompetanse (NB! Historisk)"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2014-14-6631-7.md",
+      "case_reference": "14/6631-7",
+      "title": "§ 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2017-17-3005-2.md",
+      "case_reference": "17/3005-2",
+      "title": "§§ 32-2, 32-3 og 32-4 - Departementet besvarer spørsmål om pbl. §§ 32-2, 32-3 og 32-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2018-18-3286-2.md",
+      "case_reference": "18/3286-2",
+      "title": "§ 32-1 - Om adgangen til å omgjøre en avgjørelse om å ikke forfølge ulovlighet"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2019-19-1856-8.md",
+      "case_reference": "19/1856-8",
+      "title": "§§ 32-8 og 32-9 - Departementet svarer på spørsmål om ansvar etter plan- og bygningsloven § 32-8 og § 32-9"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2019-19-4093-4.md",
+      "case_reference": "19/4093-4",
+      "title": "§ 32-3 m.fl. - Departementet besvarer spørsmål om adressat for forhåndsvarsel og vedtak etter plan- og bygningsloven kapittel 32"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-157-2.md",
+      "case_reference": "20/157-2",
+      "title": "§ 32-5 og SAK § 1-5 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 30.10.2017 - Pålegg og tvangsmulkt for plassering av husbåt - Oslo kommune"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-4795-3.md",
+      "case_reference": "20/4795-3",
+      "title": "§ 32-10 Svar på spørsmål om plan- og bygningsloven § 32-10 første ledd gjelder ved pålegg og tvangsmulkt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-568-2.md",
+      "case_reference": "20/568-2",
+      "title": "§ 32-5 - Departementet svarer på spørsmål om fakturering av løpende mulkt ved oversittet pålegg om retting med tvangsmulkt etter plan- og bygningsloven § 32-5"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2020-20-6894-2.md",
+      "case_reference": "20/6894-2",
+      "title": "§§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven §§ 32-3 og 32-4"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2021-21-2992-6.md",
+      "case_reference": "21/2992-6",
+      "title": "§ 32-8 - Bruk av administrativ foretakssanksjon (overtredelsesgebyr) - Orientering om dom fra Høyesterett"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2021-21-5393-2.md",
+      "case_reference": "21/5393-2",
+      "title": "§ 32-8 første ledd bokstav f, jf. byggesaksforskriften (SAK10) § 16-1 første ledd bokstav h - Svar på henvendelse om overtredelsesgebyr"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2022-22-2641-4.md",
+      "case_reference": "22/2641-4",
+      "title": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/ulovlighetsoppfoelging/2024-24-183-4.md",
+      "case_reference": "24/183-4",
+      "title": "§ 32-3 og § 21-10 - Om adgangen til å gi pålegg om innsending av søknad om ferdigattest"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2011-11-2390-2.md",
+      "case_reference": "11/2390-2",
+      "title": "§ 20-2 - Om hva som er bebygd eiendom"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2011-11-975-2.md",
+      "case_reference": "11/975-2",
+      "title": "§ 20-1 - Unntak fra søknadsplikt for etablering av drikkevanns- og energibrønner"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2014-14-1518-7.md",
+      "case_reference": "14/1518-7",
+      "title": "§ 20-5 - Om muligheten for å unnta mindre tiltak fra søknadsplikt, og om festegrunn"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2017-17-1339-2.md",
+      "case_reference": "17/1339-2",
+      "title": "Generelt om forenklinger og regelverket om unntak fra søknadsplikt, og særlig om garasje, tilbygg, veranda, terrasse og balkong."
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2017-17-1398-2.md",
+      "case_reference": "17/1398-2",
+      "title": "§ 20-5 - Om adgangen til å unnta arbeider på skorstein/ pipe fra søknadsplikt"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2019-19-5689-3.md",
+      "case_reference": "19/5689-3",
+      "title": "§ 20-5 og SAK § 4-1 – Om når en bygning er \"frittliggende\""
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2021-21-4245-2.md",
+      "case_reference": "21/4245-2",
+      "title": "§ 20-5 Departementet svarer på spørsmål om oppføring av forstøttingsmur og terrendendring er søknadspliktig når tiltaka blir oppførde samtidig med pågåande byggjesak"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/unntak-soknadsplikt/2022-22-1044-2.md",
+      "case_reference": "22/1044-2",
+      "title": "§ 20-5 - Om søknadsplikt for rehabilitering eller endring på skorstein/pipe"
+    },
+    {
+      "filepath": "/home/user/Byggsok/data/tolkningsuttalelser/kdd/øvrig/2010-.md",
+      "case_reference": "",
+      "title": "Tolkningsuttalelser — Plan- og bygningsloven"
+    }
+  ]
+}
