@@ -11,6 +11,11 @@ sivilombudet-uttalelser til paragrafer i plan- og bygningsloven (PBL),
 Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 **Repository**: `Minervapra/Byggsok`
+**Hovedbranch**: `claude/claude-md-mlggpmni6yvbnv90-NmAkK` (ikke `master` eller `main`)
+
+> **VIKTIG:** Dette repositoriet har ingen `master`/`main`-branch.
+> All merge og PR-er skal bruke `claude/claude-md-mlggpmni6yvbnv90-NmAkK` som base.
+> Sjekk alltid `git branch -r` og `git remote show origin` før merge-operasjoner.
 
 ### Nøkkeltall
 
