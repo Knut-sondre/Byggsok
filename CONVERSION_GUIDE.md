@@ -18,7 +18,11 @@ Scriptet `convert_pbl_to_kdd.py` konverterer alle PBL tolkningsuttalelser (~300 
 
 ## Forutsetninger
 
-### Installasjon av dependencies
+### Krav
+
+- Python 3.7+
+- anthropic >= 0.7.0
+- pyyaml >= 6.0
 
 ```bash
 pip install anthropic pyyaml
@@ -51,6 +55,7 @@ python3 convert_pbl_to_kdd.py
 ### Forventet kjøretime
 
 - **10 filer**: ~2-3 minutter
+- **50 filer**: ~10-15 minutter
 - **100 filer**: ~20-30 minutter
 - **300 filer**: ~60-90 minutter (med rate limiting)
 
@@ -212,6 +217,13 @@ Sett API-nøkkelen:
 export ANTHROPIC_API_KEY='sk-ant-...'
 ```
 
+### Script finner ikke filer
+
+Sjekk at du er i riktig mappe:
+```bash
+cd /home/user/Byggsok
+```
+
 ### "Could not find THEME_MAP in generate_index.py"
 
 Sjekk at `generate_index.py` eksisterer og har `THEME_MAP` definert.
@@ -232,9 +244,19 @@ mkdir -p /home/user/Byggsok/data/tolkningsuttalelser/kdd
 Etter konvertering kan du:
 
 1. **Validere output**: Sjekk at alle filer ble opprettet i riktig struktur
+   ```bash
+   ls -la data/tolkningsuttalelser/kdd/*/
+   ```
 2. **Stemmekontroll**: Spot-check noen filer for kvalitet
-3. **Indexering**: Kjør `generate_index.py` på nytt hvis du vil oppdatere indeksen
-4. **Commit til git**: `git add data/tolkningsuttalelser/kdd/ && git commit -m "Convert PBL to KDD format"`
+   ```bash
+   head -40 data/tolkningsuttalelser/kdd/avstand-spesialtiltak/2010-10_2102-3.md
+   ```
+3. **Tell konverterte filer**:
+   ```bash
+   find data/tolkningsuttalelser/kdd -name "*.md" | wc -l
+   ```
+4. **Indexering**: Kjør `generate_index.py` på nytt hvis du vil oppdatere indeksen
+5. **Commit til git**: `git add data/tolkningsuttalelser/kdd/ && git commit -m "Convert PBL to KDD format"`
 
 ## Script-arkitektur
 
