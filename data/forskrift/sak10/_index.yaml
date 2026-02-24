@@ -12,7 +12,8 @@ description: >
 chapters:
   - number: "1"
     title: Generelle bestemmelser
-    status: planlagt
+    status: ferdig
+    file: kap01-generelle-bestemmelser.md
 
   - number: "2"
     title: Tiltak som ikke krever søknad og tillatelse
@@ -31,7 +32,8 @@ chapters:
 
   - number: "5"
     title: Søknad og dokumentasjon
-    status: planlagt
+    status: ferdig
+    file: kap05-soknad-og-dokumentasjon.md
 
   - number: "6"
     title: Kommunens saksbehandling
@@ -65,36 +67,45 @@ chapters:
 
   - number: "12"
     title: Ansvar
-    status: planlagt
+    status: ferdig
+    file: kap12-ansvar.md
 
   - number: "13"
     title: Sentral godkjenning for ansvarsrett
-    status: planlagt
+    status: ferdig
+    file: kap13-sentral-godkjenning.md
 
   - number: "14"
     title: Kontroll av tiltak
-    status: planlagt
+    status: ferdig
+    file: kap14-kontroll.md
 
   - number: "15"
     title: Kommunens tilsyn
-    status: planlagt
+    status: ferdig
+    file: kap15-tilsyn.md
 
   - number: "16"
     title: Overtredelsesgebyr
-    status: planlagt
+    status: ferdig
+    file: kap16-overtredelsesgebyr.md
 
   - number: "17"
     title: Refusjon
-    status: planlagt
+    status: ferdig
+    file: kap17-refusjon.md
 
   - number: "18"
     title: Utbyggingsavtaler
-    status: planlagt
+    status: ferdig
+    file: kap18-utbyggingsavtaler.md
 
   - number: "19"
     title: Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger
-    status: planlagt
+    status: ferdig
+    file: kap19-bevaringsverdige-bygninger.md
 
   - number: "20"
     title: Ikrafttreden og overgangsbestemmelser
-    status: planlagt
+    status: ferdig
+    file: kap20-ikrafttreden.md
