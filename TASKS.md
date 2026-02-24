@@ -159,7 +159,7 @@ for direkte bruk fra Claude Code og andre MCP-klienter.
 
 ### P9: SAK10 — Manglende paragrafer og veiledningstekster
 
-**Status:** Analyse ferdig, implementering ikke startet
+**Status:** Fase 1-4 ferdig, fase 5-6 gjenstår
 **Kompleksitet:** Høy (mange deloppgaver)
 **Branch:** `claude/sak10-missing-paragraphs-vcvdK`
 **Dato:** 2026-02-24
@@ -233,33 +233,33 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 
 #### Oppgaveliste
 
-**Fase 1: Datakvalitet og opprydding**
-- [ ] Fjern `lov:sak10§13-10` fra hypergrafen
-- [ ] Utvid `data/forskrift/sak10/_index.yaml` med alle 20 kapitler
-- [ ] Verifiser at opphevede paragrafer (§6-5, §18-1) er korrekt merket
+**Fase 1: Datakvalitet og opprydding** ✅
+- [x] Fjern `lov:sak10§13-10` fra hypergrafen (populert law_sections i KDD-dok)
+- [x] Utvid `data/forskrift/sak10/_index.yaml` med alle 20 kapitler
+- [x] Verifiser at opphevede paragrafer (§6-5, §18-1) er korrekt merket
 
-**Fase 2: Veiledningstekster — høy prioritet**
-- [ ] Skriv `kap01-generelle-bestemmelser.md` (definisjoner, virkeområde)
-- [ ] Skriv `kap05-soknad-og-dokumentasjon.md` (søknadskrav, nabovarsling)
-- [ ] Skriv `kap06-kommunens-saksbehandling.md` (forhåndskonferanse, rammetillatelse)
-- [ ] Skriv `kap07-tidsfrister.md` (saksbehandlingsfrister)
+**Fase 2: Veiledningstekster — høy prioritet** ✅
+- [x] Skriv `kap01-generelle-bestemmelser.md` (definisjoner, virkeområde)
+- [x] Skriv `kap05-soknad-og-dokumentasjon.md` (søknadskrav, nabovarsling)
+- [x] Skriv `kap06-kommunens-saksbehandling.md` (forhåndskonferanse, rammetillatelse)
+- [x] Skriv `kap07-tidsfrister.md` (saksbehandlingsfrister)
 
-**Fase 3: Veiledningstekster — middels prioritet**
-- [ ] Skriv `kap08-ferdigstillelse.md`
-- [ ] Skriv `kap09-foretak-og-tiltaksklasser.md`
-- [ ] Skriv `kap10-kvalitetssikring.md`
-- [ ] Skriv `kap11-utdanning-og-praksis.md`
-- [ ] Skriv `kap12-ansvar.md`
-- [ ] Skriv `kap13-sentral-godkjenning.md`
-- [ ] Skriv `kap14-kontroll.md`
+**Fase 3: Veiledningstekster — middels prioritet** ✅
+- [x] Skriv `kap08-ferdigstillelse.md`
+- [x] Skriv `kap09-foretak-og-tiltaksklasser.md`
+- [x] Skriv `kap10-kvalitetssikring.md`
+- [x] Skriv `kap11-utdanning-og-praksis.md`
+- [x] Skriv `kap12-ansvar.md`
+- [x] Skriv `kap13-sentral-godkjenning.md`
+- [x] Skriv `kap14-kontroll.md`
 
-**Fase 4: Veiledningstekster — lav prioritet**
-- [ ] Skriv `kap15-tilsyn.md`
-- [ ] Skriv `kap16-overtredelsesgebyr.md`
-- [ ] Skriv `kap17-refusjon.md`
-- [ ] Skriv `kap18-utbyggingsavtaler.md`
-- [ ] Skriv `kap19-bevaringsverdige-bygninger.md`
-- [ ] Skriv `kap20-ikrafttreden.md`
+**Fase 4: Veiledningstekster — lav prioritet** ✅
+- [x] Skriv `kap15-tilsyn.md`
+- [x] Skriv `kap16-overtredelsesgebyr.md`
+- [x] Skriv `kap17-refusjon.md`
+- [x] Skriv `kap18-utbyggingsavtaler.md`
+- [x] Skriv `kap19-bevaringsverdige-bygninger.md`
+- [x] Skriv `kap20-ikrafttreden.md`
 
 **Fase 5: Koble tolkningsuttalelser til flere paragrafer**
 - [ ] Gjennomgå eksisterende 27 SAK10-tolkningsuttalelser for sekundærkoblinger
@@ -326,4 +326,4 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 | Rundskriv | 21 |
 | Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
 | SAK10 §§ med dokumenter | 35 av 100 (65 isolerte) |
-| SAK10 veiledningstekster | 1 av 20 kapitler |
+| SAK10 veiledningstekster | 20 av 20 kapitler |

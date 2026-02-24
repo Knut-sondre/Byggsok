@@ -12,32 +12,100 @@ description: >
 chapters:
   - number: "1"
     title: Generelle bestemmelser
-    status: planlagt
+    status: ferdig
+    file: kap01-generelle-bestemmelser.md
 
   - number: "2"
     title: Tiltak som ikke krever søknad og tillatelse
-    status: planlagt
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "3"
     title: Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver
-    status: planlagt
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "4"
-    title: Tiltak som krever søknad og tillatelse og som skal forestås av ansvarlige foretak
-    status: planlagt
+    title: Tiltak som er unntatt fra byggesaksbehandling
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "5"
     title: Søknad og dokumentasjon
-    status: planlagt
+    status: ferdig
+    file: kap05-soknad-og-dokumentasjon.md
+
+  - number: "6"
+    title: Kommunens saksbehandling
+    status: ferdig
+    file: kap06-kommunens-saksbehandling.md
+
+  - number: "7"
+    title: Tidsfrister for saksbehandling
+    status: ferdig
+    file: kap07-tidsfrister.md
+
+  - number: "8"
+    title: Ferdigstillelse
+    status: ferdig
+    file: kap08-ferdigstillelse.md
+
+  - number: "9"
+    title: Foretak og tiltaksklasser
+    status: ferdig
+    file: kap09-foretak-og-tiltaksklasser.md
+
+  - number: "10"
+    title: Krav til kvalitetssikring
+    status: ferdig
+    file: kap10-kvalitetssikring.md
 
   - number: "11"
     title: Krav til utdanning og praksis
-    status: planlagt
+    status: ferdig
+    file: kap11-utdanning-og-praksis.md
 
   - number: "12"
-    title: Ansvarsrett
-    status: planlagt
+    title: Ansvar
+    status: ferdig
+    file: kap12-ansvar.md
 
   - number: "13"
-    title: Sentral godkjenning
-    status: planlagt
+    title: Sentral godkjenning for ansvarsrett
+    status: ferdig
+    file: kap13-sentral-godkjenning.md
+
+  - number: "14"
+    title: Kontroll av tiltak
+    status: ferdig
+    file: kap14-kontroll.md
+
+  - number: "15"
+    title: Kommunens tilsyn
+    status: ferdig
+    file: kap15-tilsyn.md
+
+  - number: "16"
+    title: Overtredelsesgebyr
+    status: ferdig
+    file: kap16-overtredelsesgebyr.md
+
+  - number: "17"
+    title: Refusjon
+    status: ferdig
+    file: kap17-refusjon.md
+
+  - number: "18"
+    title: Utbyggingsavtaler
+    status: ferdig
+    file: kap18-utbyggingsavtaler.md
+
+  - number: "19"
+    title: Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger
+    status: ferdig
+    file: kap19-bevaringsverdige-bygninger.md
+
+  - number: "20"
+    title: Ikrafttreden og overgangsbestemmelser
+    status: ferdig
+    file: kap20-ikrafttreden.md
