@@ -33,7 +33,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1844,
+    "total_nodes": 1841,
     "documents": 1019,
     "documents_by_source": {
       "pbl": 300,
@@ -51,13 +51,13 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 552,
+    "law_sections": 549,
     "law_sections_by_law": {
       "pbl": 316,
-      "sak10": 101,
-      "tek17": 135
+      "sak10": 100,
+      "tek17": 133
     },
-    "law_sections_with_documents": 315,
+    "law_sections_with_documents": 312,
     "law_sections_without_documents": 237,
     "themes": 26,
     "concepts": 82,
@@ -68,7 +68,7 @@
     "hyperedges": 1379,
     "cross_refs_resolved": 115,
     "cross_refs_unresolved": 101,
-    "paragraph_index_sections": 349
+    "paragraph_index_sections": 346
   },
   "nodes": [
     {
@@ -19221,13 +19221,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:sak10§13-10",
-      "type": "law_section",
-      "law": "sak10",
-      "section": "13-10",
-      "label": "SAK10 § 13-10"
-    },
-    {
       "id": "lov:sak10§13-1a",
       "type": "law_section",
       "law": "sak10",
@@ -21148,20 +21141,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:tek17§7-27",
-      "type": "law_section",
-      "law": "tek17",
-      "section": "7-27",
-      "label": "TEK17 § 7-27"
-    },
-    {
-      "id": "lov:tek17§7-28",
-      "type": "law_section",
-      "law": "tek17",
-      "section": "7-28",
-      "label": "TEK17 § 7-28"
-    },
-    {
       "id": "lov:tek17§7-3",
       "type": "law_section",
       "law": "tek17",
@@ -22554,14 +22533,6 @@
         },
         {
           "id": "lov:tek17§11-17",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§7-27",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§7-28",
           "relation": "utfyller"
         }
       ],
@@ -25029,10 +25000,6 @@
         },
         {
           "id": "lov:sak10§12-6",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§13-10",
           "relation": "utfyller"
         }
       ],
@@ -32511,10 +32478,6 @@
         },
         {
           "id": "lov:sak10§12-6",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§13-10",
           "relation": "utfyller"
         },
         {
@@ -44750,10 +44713,6 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§13-10",
-          "relation": "utfyller"
-        },
-        {
           "id": "lov:sak10§13-5",
           "relation": "utfyller"
         }
@@ -51752,6 +51711,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -60087,10 +60050,6 @@
       "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2016-16-5523-2"
     ],
-    "lov:sak10§13-10": [
-      "dok:16_5523-2",
-      "dok:data:kdd-2016-16-5523-2"
-    ],
     "lov:sak10§13-5": [
       "dok:data:kdd-2016-16-5523-2",
       "dok:data:sak10-id2668777",
@@ -60385,6 +60344,7 @@
       "dok:data:kdd-2019-19-1117-2",
       "dok:data:kdd-2023-23-1069",
       "dok:data:kdd-2023-23_1069",
+      "dok:data:somb-2011-730",
       "dok:data:somb-2013-964, 2013-1686 og 2013-1687",
       "dok:data:somb-2018-3029",
       "dok:data:somb-2018-683",
@@ -60547,12 +60507,6 @@
       "dok:21_3636-3",
       "dok:22_6331-4",
       "dok:22_6368-4"
-    ],
-    "lov:tek17§7-27": [
-      "dok:12_1894-5"
-    ],
-    "lov:tek17§7-28": [
-      "dok:12_1894-5"
     ],
     "lov:tek17§7-3": [
       "dok:15_3058-7"
