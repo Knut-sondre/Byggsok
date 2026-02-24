@@ -293,12 +293,12 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 | Rundskriv (21 stk) | Integrert i `data/rundskriv/` |
 | Statsforvalteren | Research ferdig — ingen sentral database |
 | DiBK-veiledninger | Research ferdig — krever web-scraping |
-| Forarbeider | 2 av ~8 integrert |
+| Forarbeider (7 proposisjoner) | Integrert i `data/forarbeider/` |
 
 ### Fase 3: data/-treet i hypergrafen — FERDIG
 
 Alle kildetyper i `data/` integrert: lovtekster (8), forskrifter (3),
-forarbeider (2), rundskriv (21), rettspraksis (36), KDD-uttalelser (9 kuraterte).
+forarbeider (7), rundskriv (21), rettspraksis (36), KDD-uttalelser (9 kuraterte).
 
 ### Fase 4: Spørsmålsruting (Oppgave H) — KJERNE FERDIG
 
