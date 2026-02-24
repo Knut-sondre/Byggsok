@@ -9,11 +9,8 @@ summary: >
   Departementet presiserer at det primært er areal- og ressursdisponeringshensyn
   som er relevante, og at personlige forhold som hovedregel faller utenfor.
 topics:
+  - ulovlighetsoppfoelging
   - dispensasjon
-  - relevante fordeler
-  - allerede utført tiltak
-  - areal- og ressursdisponeringshensyn
-  - personlige forhold
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-tolkningsuttalelse-om-relevante-fordeler-ved-dispensasjon-sarlig-for-allerede-utfort-tiltak/id3030103/
 source_name: KDD
 date: "2024-01-01"

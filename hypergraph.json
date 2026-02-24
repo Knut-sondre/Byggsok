@@ -33242,7 +33242,11 @@
       "id": "he:kdd:kdd-2010-10-3101-3",
       "document": "dok:data:kdd-2010-10-3101-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:forvaltningsrett",
@@ -33270,7 +33274,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:samordningsplikt",
         "begrep:soknadsplikt"
@@ -33280,7 +33286,11 @@
       "id": "he:kdd:kdd-2011-11-1426-3",
       "document": "dok:data:kdd-2011-11-1426-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:ferdigattest",
@@ -33302,7 +33312,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:dispensasjon",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring"
       ]
@@ -33328,7 +33342,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -33341,7 +33357,11 @@
       "id": "he:kdd:kdd-2011-11-814-2",
       "document": "dok:data:kdd-2011-11-814-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt",
@@ -33366,7 +33386,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:soknadsplikt",
@@ -33378,7 +33401,11 @@
       "id": "he:kdd:kdd-2011-11-988-2",
       "document": "dok:data:kdd-2011-11-988-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:grensejustering",
         "begrep:soknadsplikt",
@@ -33389,7 +33416,11 @@
       "id": "he:kdd:kdd-2012-12-1270-3",
       "document": "dok:data:kdd-2012-12-1270-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:soknadsplikt",
@@ -33418,7 +33449,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:strandsone",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:flytebrygge",
         "begrep:soknadsplikt",
@@ -33430,7 +33465,11 @@
       "id": "he:kdd:kdd-2012-12-893-4",
       "document": "dok:data:kdd-2012-12-893-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:forvaltningsrett",
@@ -33445,7 +33484,11 @@
       "id": "he:kdd:kdd-2012-12_5919",
       "document": "dok:data:kdd-2012-12_5919",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:grensejustering",
@@ -33458,7 +33501,9 @@
       "id": "he:kdd:kdd-2013-13-1170-2",
       "document": "dok:data:kdd-2013-13-1170-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:tillatelse"
       ]
@@ -33488,7 +33533,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt",
@@ -33510,7 +33559,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -33538,7 +33591,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:nabovarsling",
@@ -33553,7 +33609,11 @@
       "id": "he:kdd:kdd-2014-14-1518-6",
       "document": "dok:data:kdd-2014-14-1518-6",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:brannsikkerhet",
@@ -33590,7 +33650,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
@@ -33617,7 +33681,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:saksbehandling",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
@@ -33653,7 +33721,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:gebyr",
+        "tema:saksbehandling",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:gebyr",
@@ -33682,7 +33754,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:refusjon",
@@ -33711,7 +33786,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:reguleringsplan",
@@ -33742,7 +33820,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -33780,7 +33862,11 @@
       "id": "he:kdd:kdd-2014-14-7246-2",
       "document": "dok:data:kdd-2014-14-7246-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:overtredelsesgebyr",
@@ -33835,7 +33921,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:reguleringsplan",
@@ -33860,7 +33948,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt"
       ]
@@ -33882,7 +33972,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:enkeltvedtak",
@@ -33911,7 +34004,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:ferdigattest",
@@ -33926,7 +34022,11 @@
       "id": "he:kdd:kdd-2016-16-2408-2",
       "document": "dok:data:kdd-2016-16-2408-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:gebyr",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:gebyr",
@@ -33952,7 +34052,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:rammetillatelse",
@@ -33976,7 +34078,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:igangsettingstillatelse",
@@ -34009,7 +34113,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:forvaltningsrett"
@@ -34040,7 +34146,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:ferdigattest",
@@ -34070,7 +34179,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:nabovarsling",
@@ -34103,7 +34215,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:ferdigattest",
@@ -34117,7 +34231,11 @@
       "id": "he:kdd:kdd-2016-16-5378-3",
       "document": "dok:data:kdd-2016-16-5378-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -34175,7 +34293,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:eksisterende-byggverk",
@@ -34187,7 +34308,11 @@
       "id": "he:kdd:kdd-2017-17-1486-2",
       "document": "dok:data:kdd-2017-17-1486-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
@@ -34222,7 +34347,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt"
@@ -34257,7 +34385,9 @@
       "id": "he:kdd:kdd-2017-17-4867-2",
       "document": "dok:data:kdd-2017-17-4867-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
@@ -34280,7 +34410,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:avlop",
@@ -34312,7 +34446,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:igangsettingstillatelse",
@@ -34337,7 +34473,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -34365,7 +34505,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:boenhet",
@@ -34379,7 +34523,10 @@
       "id": "he:kdd:kdd-2018-18-1851-2",
       "document": "dok:data:kdd-2018-18-1851-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:soknadsplikt",
@@ -34403,7 +34550,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:ferdigattest",
@@ -34433,7 +34583,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -34467,7 +34621,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bra",
@@ -34497,7 +34655,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt",
@@ -34518,7 +34679,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:igangsettingstillatelse",
@@ -34533,7 +34697,10 @@
       "id": "he:kdd:kdd-2018-18-3451-2",
       "document": "dok:data:kdd-2018-18-3451-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
@@ -34574,7 +34741,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -34586,7 +34757,9 @@
       "id": "he:kdd:kdd-2018-18-3496-2",
       "document": "dok:data:kdd-2018-18-3496-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -34604,7 +34777,10 @@
       "id": "he:kdd:kdd-2018-18-4121-2",
       "document": "dok:data:kdd-2018-18-4121-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:tekniske-krav"
@@ -34627,7 +34803,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bod",
         "begrep:levegg",
@@ -34652,7 +34832,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:rammetillatelse",
         "begrep:soknadsplikt",
@@ -34663,7 +34846,10 @@
       "id": "he:kdd:kdd-2019-19-1277-2",
       "document": "dok:data:kdd-2019-19-1277-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
@@ -34678,7 +34864,9 @@
       "id": "he:kdd:kdd-2019-19-1277-6",
       "document": "dok:data:kdd-2019-19-1277-6",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
@@ -34708,7 +34896,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:eksisterende-byggverk",
@@ -34721,7 +34912,9 @@
       "id": "he:kdd:kdd-2019-19-2614-8",
       "document": "dok:data:kdd-2019-19-2614-8",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
@@ -34743,7 +34936,10 @@
       "id": "he:kdd:kdd-2019-19-3602-3",
       "document": "dok:data:kdd-2019-19-3602-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:igangsettingstillatelse",
@@ -34756,7 +34952,9 @@
       "id": "he:kdd:kdd-2019-19-5385-3",
       "document": "dok:data:kdd-2019-19-5385-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
@@ -34788,7 +34986,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:stottemur"
@@ -34798,7 +34998,9 @@
       "id": "he:kdd:kdd-2020-20-1933-2",
       "document": "dok:data:kdd-2020-20-1933-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:privatrettslig",
@@ -34822,7 +35024,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -34857,7 +35063,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:avlop",
@@ -34881,7 +35090,11 @@
       "id": "he:kdd:kdd-2020-20-4715-3",
       "document": "dok:data:kdd-2020-20-4715-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:bya",
         "begrep:eksisterende-byggverk",
@@ -34907,7 +35120,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:nabosamtykke",
@@ -34936,7 +35153,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:dispensasjon",
@@ -34950,7 +35171,11 @@
       "id": "he:kdd:kdd-2020-201011320eotkh_guh",
       "document": "dok:data:kdd-2020-201011320eotkh_guh",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:dispensasjon",
@@ -34964,7 +35189,11 @@
       "id": "he:kdd:kdd-2020-20_5393",
       "document": "dok:data:kdd-2020-20_5393",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:nabovarsling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:nabovarsling",
@@ -34989,7 +35218,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
@@ -35016,7 +35247,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:igangsettingstillatelse",
@@ -35050,7 +35283,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:kommuneplan",
         "begrep:overgangsbestemmelser"
@@ -35069,7 +35305,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:parkering",
         "begrep:soknadsplikt",
@@ -35102,7 +35340,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:igangsettingstillatelse",
@@ -35114,7 +35355,11 @@
       "id": "he:kdd:kdd-2021-21-4304-2",
       "document": "dok:data:kdd-2021-21-4304-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:dispensasjon",
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:campingvogn",
@@ -35132,7 +35377,10 @@
       "id": "he:kdd:kdd-2021-21-4613-2",
       "document": "dok:data:kdd-2021-21-4613-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -35155,7 +35403,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tekniske-krav"
@@ -35170,7 +35420,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
@@ -35205,7 +35458,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
@@ -35236,7 +35493,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:ferdigattest",
@@ -35266,7 +35526,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -35293,7 +35556,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt"
       ]
@@ -35319,7 +35585,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:tillatelse"
       ]
@@ -35341,7 +35609,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": []
     },
     {
@@ -35365,7 +35635,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:fradeling",
         "begrep:soknadsplikt",
@@ -35376,7 +35650,11 @@
       "id": "he:kdd:kdd-2022-22-1943-2",
       "document": "dok:data:kdd-2022-22-1943-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:plankrav",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
@@ -35394,7 +35672,9 @@
       "id": "he:kdd:kdd-2022-22-2504-4",
       "document": "dok:data:kdd-2022-22-2504-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
@@ -35421,7 +35701,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt"
       ]
@@ -35447,7 +35731,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest",
+        "tema:ansvarsrett",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:ferdigattest",
@@ -35470,7 +35758,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -35498,7 +35789,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -35546,7 +35841,10 @@
       "id": "he:kdd:kdd-2022-22-4963-4",
       "document": "dok:data:kdd-2022-22-4963-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:tillatelse"
@@ -35556,7 +35854,9 @@
       "id": "he:kdd:kdd-2022-22-5049-8",
       "document": "dok:data:kdd-2022-22-5049-8",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:forvaltningsrett",
@@ -35582,7 +35882,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst"
       ]
@@ -35591,7 +35893,10 @@
       "id": "he:kdd:kdd-2022-22-5570-2",
       "document": "dok:data:kdd-2022-22-5570-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -35610,7 +35915,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
@@ -35625,7 +35934,10 @@
       "id": "he:kdd:kdd-2022-22-5989-2",
       "document": "dok:data:kdd-2022-22-5989-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -35648,7 +35960,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:tillatelse"
@@ -35679,7 +35994,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
@@ -35710,7 +36029,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -35729,7 +36052,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett"
       ]
@@ -35751,7 +36076,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -35782,7 +36111,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bortfall-tillatelse",
@@ -35797,7 +36130,9 @@
       "id": "he:kdd:kdd-2022-22-675-2",
       "document": "dok:data:kdd-2022-22-675-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:nabovarsling"
       ]
@@ -35815,7 +36150,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:gebyr",
@@ -35844,7 +36181,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -35860,7 +36200,10 @@
       "id": "he:kdd:kdd-2022-22-7494-2",
       "document": "dok:data:kdd-2022-22-7494-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:nabovarsling",
         "begrep:privatrettslig"
@@ -35879,7 +36222,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:rammetillatelse",
         "begrep:tillatelse"
@@ -35902,7 +36247,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -35967,7 +36314,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -35991,7 +36342,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:tillatelse"
@@ -36014,7 +36367,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:fradeling",
@@ -36040,7 +36396,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -36068,7 +36428,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:fradeling",
@@ -36082,7 +36444,11 @@
       "id": "he:kdd:kdd-2023-23-2680-2",
       "document": "dok:data:kdd-2023-23-2680-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:bruksendring",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:eksisterende-byggverk",
@@ -36109,7 +36475,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:selvbygger",
@@ -36134,7 +36504,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:rammetillatelse",
         "begrep:tillatelse"
@@ -36153,7 +36525,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:tekniske-krav",
         "begrep:tillatelse"
@@ -36172,7 +36547,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:nabovarsling"
@@ -36233,7 +36611,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:ferdigattest",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
@@ -36267,7 +36649,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:byggegrense",
@@ -36319,7 +36705,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
@@ -36330,7 +36718,10 @@
       "id": "he:kdd:kdd-2023-23_4541",
       "document": "dok:data:kdd-2023-23_4541",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:nabovarsling"
@@ -36357,7 +36748,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -36384,7 +36778,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:parkering",
         "begrep:soknadsplikt",
@@ -36408,7 +36805,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
@@ -36420,7 +36819,10 @@
       "id": "he:kdd:kdd-2024-24_2555",
       "document": "dok:data:kdd-2024-24_2555",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:parkering",
         "begrep:soknadsplikt",
@@ -36431,7 +36833,11 @@
       "id": "he:kdd:kdd-2024-24_4458",
       "document": "dok:data:kdd-2024-24_4458",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
@@ -36443,7 +36849,10 @@
       "id": "he:kdd:kdd-2024-24_562",
       "document": "dok:data:kdd-2024-24_562",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -36453,7 +36862,10 @@
       "id": "he:kdd:kdd-2024-24_744",
       "document": "dok:data:kdd-2024-24_744",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:tekniske-krav"
@@ -36463,7 +36875,9 @@
       "id": "he:kdd:kdd-2024-24_969",
       "document": "dok:data:kdd-2024-24_969",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:privatrettslig",
@@ -36480,7 +36894,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -36496,7 +36912,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -36530,7 +36948,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tiltaksbegrep"
@@ -37191,7 +37612,11 @@
       "id": "he:kdd:kdd-2024-24_3279",
       "document": "dok:data:kdd-2024-24_3279",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:infrastruktur-tilknytning",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:byggegrense",
@@ -37412,7 +37837,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt",
@@ -37570,7 +37999,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:eksisterende-byggverk",
@@ -37808,7 +38239,11 @@
       "id": "he:kdd:kdd-2023-23-4597-2",
       "document": "dok:data:kdd-2023-23-4597-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:plankrav",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:bruksendring",
@@ -37835,7 +38270,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -37869,7 +38307,11 @@
       "id": "he:kdd:kdd-2023-23_2527",
       "document": "dok:data:kdd-2023-23_2527",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:bruksendring",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -37894,7 +38336,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:midlertidige-tiltak",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:tekniske-krav"
@@ -38909,7 +39355,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -38922,7 +39371,11 @@
       "id": "he:kdd:kdd-2011-11-1161-2",
       "document": "dok:data:kdd-2011-11-1161-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:campingvogn",
         "begrep:dispensasjon",
@@ -38956,7 +39409,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:campingvogn",
         "begrep:kommuneplan",
@@ -38986,7 +39441,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
@@ -39001,7 +39459,11 @@
       "id": "he:kdd:kdd-2014-14_1518",
       "document": "dok:data:kdd-2014-14_1518",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:campingvogn",
         "begrep:kommuneplan",
@@ -39035,7 +39497,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -39071,7 +39537,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -39097,7 +39566,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forhandskonferanse",
         "begrep:fradeling",
@@ -39118,7 +39590,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
@@ -39145,7 +39620,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:forvaltningsrett"
       ]
@@ -39167,7 +39644,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:eksisterende-byggverk",
@@ -39191,7 +39670,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -39225,7 +39707,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:fradeling",
@@ -39253,7 +39737,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:midlertidige-tiltak",
+        "tema:unntak-soknadsplikt",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:campingvogn",
@@ -39280,7 +39768,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -39299,7 +39789,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:campingvogn",
         "begrep:dispensasjon",
@@ -39322,7 +39814,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:gebyr"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -39366,7 +39861,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:midlertidige-tiltak",
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -39393,7 +39892,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -39426,7 +39927,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:grad-av-utnytting",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -39452,7 +39957,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:strandsone"
@@ -39471,7 +39978,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -39997,7 +40506,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:grensejustering",
         "begrep:soknadsplikt",
@@ -40029,7 +40541,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:brannsikkerhet",
@@ -40070,7 +40586,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:naturfare",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:fradeling",
         "begrep:soknadsplikt",
@@ -40086,7 +40606,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:fradeling",
@@ -40110,7 +40632,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:tekniske-krav"
@@ -40141,7 +40666,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:estetikk",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
@@ -40166,7 +40695,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:ferdigattest",
@@ -40193,7 +40724,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:fradeling",
         "begrep:parkering",
@@ -40221,7 +40756,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
@@ -40253,7 +40792,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:dispensasjon",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:kommuneplan",
@@ -40283,7 +40826,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:eksisterende-byggverk",
@@ -40317,7 +40863,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
@@ -40348,7 +40897,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:fradeling",
+        "tema:ansvarsrett",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -41411,7 +41964,11 @@
       "id": "he:kdd:kdd-2015-15_1665",
       "document": "dok:data:kdd-2015-15_1665",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -41669,7 +42226,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:dispensasjon",
@@ -41692,7 +42251,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -41721,7 +42283,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:soknadsplikt",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:grensejustering",
@@ -41751,7 +42317,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:forvaltningsrett",
@@ -41808,7 +42377,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:overgangsbestemmelser",
@@ -41830,7 +42402,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:tillatelse"
       ]
@@ -41848,7 +42423,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:gebyr",
         "begrep:overtredelsesgebyr",
@@ -41893,7 +42470,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
@@ -41921,7 +42502,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -41954,7 +42537,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:overtredelsesgebyr",
@@ -41976,7 +42562,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:gebyr"
+      ],
       "concepts": [
         "begrep:gebyr",
         "begrep:overtredelsesgebyr",
@@ -42009,7 +42598,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:saksbehandling",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
@@ -42032,7 +42625,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:ferdigattest",
@@ -42051,7 +42646,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:tillatelse",
@@ -42075,7 +42673,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
@@ -42106,7 +42708,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett"
@@ -42125,7 +42731,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
@@ -42158,7 +42768,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:gebyr",
         "begrep:overtredelsesgebyr",
@@ -42178,7 +42790,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:overtredelsesgebyr"
       ]
@@ -42215,7 +42829,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:campingvogn",
         "begrep:enkeltvedtak",
@@ -42248,7 +42865,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:overtredelsesgebyr",
         "begrep:tvangsmulkt"
@@ -42263,7 +42882,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:tvangsmulkt"
       ]
@@ -42277,7 +42898,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:tillatelse"
       ]
@@ -42291,7 +42914,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:overtredelsesgebyr"
@@ -42310,7 +42935,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:ferdigattest",
@@ -42332,7 +42959,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:overtredelsesgebyr",
@@ -42356,7 +42985,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -42382,7 +43014,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:ferdigattest",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:ferdigattest",
@@ -42796,7 +43432,11 @@
       "id": "he:kdd:kdd-2010-",
       "document": "dok:data:kdd-2010-",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:soknadsplikt",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -42809,7 +43449,11 @@
       "id": "he:kdd:kdd-2010-10-2664-2",
       "document": "dok:data:kdd-2010-10-2664-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -42827,7 +43471,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:overgangsbestemmelser",
@@ -42844,7 +43490,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:ferdigattest",
@@ -42857,7 +43505,11 @@
       "id": "he:kdd:kdd-2011-11-2417-2",
       "document": "dok:data:kdd-2011-11-2417-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting",
+        "tema:frittliggende-smaabygg",
+        "tema:nabosamtykke-plassering"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -42875,7 +43527,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:eksisterende-byggverk",
@@ -42898,7 +43552,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:midlertidig-brukstillatelse",
@@ -42920,7 +43576,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:forvaltningsrett"
@@ -42930,7 +43588,11 @@
       "id": "he:kdd:kdd-2012-12-2853-2",
       "document": "dok:data:kdd-2012-12-2853-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:dispensasjon",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -42951,7 +43613,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -42965,7 +43629,10 @@
       "id": "he:kdd:kdd-2013-13-1178-2",
       "document": "dok:data:kdd-2013-13-1178-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt",
@@ -42995,7 +43662,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -43006,7 +43676,11 @@
       "id": "he:kdd:kdd-2014-14-1799-1",
       "document": "dok:data:kdd-2014-14-1799-1",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:dispensasjon",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
@@ -43034,7 +43708,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:estetikk",
         "begrep:gesimshojde"
@@ -43044,7 +43720,10 @@
       "id": "he:kdd:kdd-2014-14-4467-4",
       "document": "dok:data:kdd-2014-14-4467-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:refusjon",
@@ -43056,7 +43735,11 @@
       "id": "he:kdd:kdd-2014-14-5639-2",
       "document": "dok:data:kdd-2014-14-5639-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:tillatelse",
@@ -43067,7 +43750,11 @@
       "id": "he:kdd:kdd-2014-14-6352-3",
       "document": "dok:data:kdd-2014-14-6352-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:grad-av-utnytting",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -43082,7 +43769,11 @@
       "id": "he:kdd:kdd-2014-14_1637",
       "document": "dok:data:kdd-2014-14_1637",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bruksendring",
+        "tema:naturfare"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
@@ -43103,7 +43794,9 @@
       "id": "he:kdd:kdd-2014-14_1967",
       "document": "dok:data:kdd-2014-14_1967",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:estetikk",
         "begrep:gesimshojde"
@@ -43113,14 +43806,21 @@
       "id": "he:kdd:kdd-2015-15-1054-7",
       "document": "dok:data:kdd-2015-15-1054-7",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:gebyr",
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": []
     },
     {
       "id": "he:kdd:kdd-2015-15-2054-3",
       "document": "dok:data:kdd-2015-15-2054-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:brannsikkerhet",
@@ -43146,7 +43846,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:bruksendring",
@@ -43173,7 +43877,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:fradeling",
@@ -43207,7 +43915,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:estetikk",
         "begrep:soknadsplikt"
@@ -43217,7 +43928,11 @@
       "id": "he:kdd:kdd-2015-15-4533-2",
       "document": "dok:data:kdd-2015-15-4533-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -43260,7 +43975,11 @@
       "id": "he:kdd:kdd-2015-15-4686-2",
       "document": "dok:data:kdd-2015-15-4686-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -43274,7 +43993,11 @@
       "id": "he:kdd:kdd-2015-15-4970-2",
       "document": "dok:data:kdd-2015-15-4970-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -43298,7 +44021,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:nabosamtykke"
       ]
@@ -43329,7 +44054,11 @@
       "id": "he:kdd:kdd-2015-15_3058-22",
       "document": "dok:data:kdd-2015-15_3058-22",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:naturfare",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
@@ -43347,7 +44076,10 @@
       "id": "he:kdd:kdd-2016-16-1447-2",
       "document": "dok:data:kdd-2016-16-1447-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:forhandskonferanse",
         "begrep:fradeling",
@@ -43397,7 +44129,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:eksisterende-byggverk",
@@ -43420,7 +44155,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:nabosamtykke",
         "begrep:privatrettslig",
@@ -43436,7 +44173,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:gebyr",
@@ -43458,7 +44197,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:va-anlegg"
@@ -43468,7 +44209,11 @@
       "id": "he:kdd:kdd-2016-16-4200-2",
       "document": "dok:data:kdd-2016-16-4200-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting",
+        "tema:dispensasjon",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bruksendring",
@@ -43512,7 +44257,11 @@
       "id": "he:kdd:kdd-2016-16-5325-2",
       "document": "dok:data:kdd-2016-16-5325-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:fradeling",
         "begrep:soknadsplikt",
@@ -43540,7 +44289,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -43558,7 +44310,9 @@
       "id": "he:kdd:kdd-2016-16-5523-2",
       "document": "dok:data:kdd-2016-16-5523-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett"
       ]
@@ -43567,7 +44321,11 @@
       "id": "he:kdd:kdd-2016-16_2137",
       "document": "dok:data:kdd-2016-16_2137",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:avstand-hovedregel",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:eksisterende-byggverk",
@@ -43590,7 +44348,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -43617,7 +44379,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:garasje",
@@ -43640,7 +44406,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
@@ -43661,7 +44430,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:tillatelse"
@@ -43671,7 +44442,10 @@
       "id": "he:kdd:kdd-2017-17-2108-2",
       "document": "dok:data:kdd-2017-17-2108-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:soknadsplikt"
@@ -43686,7 +44460,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bruksendring",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -43702,7 +44480,10 @@
       "id": "he:kdd:kdd-2017-17-402-8",
       "document": "dok:data:kdd-2017-17-402-8",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
@@ -43720,7 +44501,9 @@
       "id": "he:kdd:kdd-2017-17-4308-2",
       "document": "dok:data:kdd-2017-17-4308-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:va-anlegg"
@@ -43735,7 +44518,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bortfall-tillatelse",
@@ -43758,7 +44543,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -43772,7 +44561,9 @@
       "id": "he:kdd:kdd-2017-17-549-2",
       "document": "dok:data:kdd-2017-17-549-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:igangsettingstillatelse",
@@ -43784,7 +44575,11 @@
       "id": "he:kdd:kdd-2017-17_1557-2",
       "document": "dok:data:kdd-2017-17_1557-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -43801,7 +44596,11 @@
       "id": "he:kdd:kdd-2017-17_5351-2",
       "document": "dok:data:kdd-2017-17_5351-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:avlop",
@@ -43837,7 +44636,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ansvarsrett",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forhandskonferanse",
@@ -43862,7 +44665,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:soknadsplikt",
@@ -43873,7 +44679,11 @@
       "id": "he:kdd:kdd-2018-18-1979-2",
       "document": "dok:data:kdd-2018-18-1979-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -43893,7 +44703,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": []
     },
     {
@@ -43909,7 +44721,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:gesimshojde"
       ]
@@ -43935,7 +44749,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:rammetillatelse",
@@ -43974,7 +44790,9 @@
       "id": "he:kdd:kdd-2018-18-3424-2",
       "document": "dok:data:kdd-2018-18-3424-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:igangsettingstillatelse",
@@ -43989,7 +44807,11 @@
       "id": "he:kdd:kdd-2018-18-3480-3",
       "document": "dok:data:kdd-2018-18-3480-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:nabosamtykke-plassering",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -44001,7 +44823,9 @@
       "id": "he:kdd:kdd-2018-18-4018-2",
       "document": "dok:data:kdd-2018-18-4018-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett"
       ]
@@ -44019,7 +44843,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:garasje",
@@ -44030,7 +44857,10 @@
       "id": "he:kdd:kdd-2018-18-4565-2",
       "document": "dok:data:kdd-2018-18-4565-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bod",
         "begrep:levegg",
@@ -44051,7 +44881,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:parkering"
@@ -44061,7 +44893,10 @@
       "id": "he:kdd:kdd-2018-18-5118-2",
       "document": "dok:data:kdd-2018-18-5118-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:eksisterende-byggverk",
@@ -44072,7 +44907,11 @@
       "id": "he:kdd:kdd-2018-18-947-2",
       "document": "dok:data:kdd-2018-18-947-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -44094,7 +44933,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
@@ -44116,7 +44958,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:estetikk",
         "begrep:gesimshojde"
@@ -44135,7 +44980,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:tillatelse"
@@ -44154,7 +45002,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:bortfall-tillatelse",
@@ -44181,7 +45032,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:igangsettingstillatelse",
@@ -44199,7 +45053,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:estetikk",
@@ -44221,7 +45078,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -44233,7 +45094,11 @@
       "id": "he:kdd:kdd-2019-19-5053-3",
       "document": "dok:data:kdd-2019-19-5053-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:tilsyn",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:bya",
         "begrep:eksisterende-byggverk",
@@ -44250,7 +45115,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
@@ -44265,7 +45133,11 @@
       "id": "he:kdd:kdd-2019-19-6163-2",
       "document": "dok:data:kdd-2019-19-6163-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:frittliggende-smaabygg",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -44292,7 +45164,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:gebyr",
+        "tema:dispensasjon",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forhandskonferanse",
         "begrep:forvaltningsrett",
@@ -44312,7 +45188,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:privatrettslig",
@@ -44323,7 +45201,11 @@
       "id": "he:kdd:kdd-2020-20-2310-2",
       "document": "dok:data:kdd-2020-20-2310-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:grad-av-utnytting",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -44345,7 +45227,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
@@ -44356,7 +45240,11 @@
       "id": "he:kdd:kdd-2020-20-281-2",
       "document": "dok:data:kdd-2020-20-281-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:soknadsplikt",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -44370,7 +45258,10 @@
       "id": "he:kdd:kdd-2020-20-2888-4",
       "document": "dok:data:kdd-2020-20-2888-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:fradeling",
@@ -44381,7 +45272,11 @@
       "id": "he:kdd:kdd-2020-20-3307-4",
       "document": "dok:data:kdd-2020-20-3307-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:avstand-hovedregel",
+        "tema:nabosamtykke-plassering"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -44407,7 +45302,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:dispensasjon",
@@ -44431,7 +45329,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling",
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:nabovarsling",
@@ -44448,7 +45349,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -44476,7 +45381,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:nabovarsling",
@@ -44488,7 +45395,11 @@
       "id": "he:kdd:kdd-2020-20-6033-2",
       "document": "dok:data:kdd-2020-20-6033-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:nabosamtykke",
@@ -44509,7 +45420,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:gesimshojde"
       ]
@@ -44518,7 +45431,11 @@
       "id": "he:kdd:kdd-2020-20-6897-2",
       "document": "dok:data:kdd-2020-20-6897-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:eksisterende-byggverk",
@@ -44530,7 +45447,10 @@
       "id": "he:kdd:kdd-2021-21-2119-3",
       "document": "dok:data:kdd-2021-21-2119-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -44544,7 +45464,11 @@
       "id": "he:kdd:kdd-2021-21-2860-2",
       "document": "dok:data:kdd-2021-21-2860-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:plankrav",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:kommuneplan",
         "begrep:overgangsbestemmelser"
@@ -44554,7 +45478,11 @@
       "id": "he:kdd:kdd-2021-21-3344-4",
       "document": "dok:data:kdd-2021-21-3344-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting",
+        "tema:dispensasjon",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -44567,7 +45495,11 @@
       "id": "he:kdd:kdd-2021-21-3636-3",
       "document": "dok:data:kdd-2021-21-3636-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:frittliggende-smaabygg",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -44580,7 +45512,10 @@
       "id": "he:kdd:kdd-2021-21-3943",
       "document": "dok:data:kdd-2021-21-3943",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -44593,7 +45528,11 @@
       "id": "he:kdd:kdd-2021-21-4861-2",
       "document": "dok:data:kdd-2021-21-4861-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting",
+        "tema:dispensasjon",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:bya",
         "begrep:dispensasjon",
@@ -44605,7 +45544,10 @@
       "id": "he:kdd:kdd-2021-21_3943",
       "document": "dok:data:kdd-2021-21_3943",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -44618,7 +45560,11 @@
       "id": "he:kdd:kdd-2022-22-1353-2",
       "document": "dok:data:kdd-2022-22-1353-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:grad-av-utnytting",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -44654,7 +45600,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -44681,7 +45629,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:estetikk",
@@ -44699,7 +45651,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
@@ -44715,7 +45670,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:garasje",
         "begrep:nabosamtykke"
@@ -44734,7 +45691,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:tilsyn",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -44747,7 +45707,11 @@
       "id": "he:kdd:kdd-2022-22-3277-3",
       "document": "dok:data:kdd-2022-22-3277-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:dispensasjon",
+        "tema:nabosamtykke-plassering"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:nabosamtykke",
@@ -44768,7 +45732,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:fradeling",
@@ -44781,7 +45747,10 @@
       "id": "he:kdd:kdd-2022-22-4566-6",
       "document": "dok:data:kdd-2022-22-4566-6",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -44813,7 +45782,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:bortfall-av-tillatelse",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:forvaltningsrett",
@@ -44843,7 +45815,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -44857,7 +45831,11 @@
       "id": "he:kdd:kdd-2022-22-5620-3",
       "document": "dok:data:kdd-2022-22-5620-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:soknadsplikt",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bruksendring",
@@ -44872,7 +45850,10 @@
       "id": "he:kdd:kdd-2022-22-5998-3",
       "document": "dok:data:kdd-2022-22-5998-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:tillatelse"
@@ -44882,7 +45863,11 @@
       "id": "he:kdd:kdd-2022-22-6331-4",
       "document": "dok:data:kdd-2022-22-6331-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:plankrav",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:dispensasjon",
@@ -44896,7 +45881,11 @@
       "id": "he:kdd:kdd-2022-22-6368-4",
       "document": "dok:data:kdd-2022-22-6368-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -44910,7 +45899,11 @@
       "id": "he:kdd:kdd-2022-22-6544-2",
       "document": "dok:data:kdd-2022-22-6544-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:bruksendring",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:bruksendring",
@@ -44923,7 +45916,9 @@
       "id": "he:kdd:kdd-2022-22-6571-3",
       "document": "dok:data:kdd-2022-22-6571-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:dispensasjon",
@@ -44942,7 +45937,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:nabovarsling"
       ]
@@ -44951,7 +45948,11 @@
       "id": "he:kdd:kdd-2022-22-732-2",
       "document": "dok:data:kdd-2022-22-732-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:bruksendring",
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -44972,7 +45973,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:utbyggingsavtale"
@@ -44987,7 +45990,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:nabovarsling"
+      ],
       "concepts": [
         "begrep:nabovarsling",
         "begrep:privatrettslig"
@@ -45006,7 +46011,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling",
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:gesimshojde"
       ]
@@ -45015,7 +46024,9 @@
       "id": "he:kdd:kdd-2022-22-7841-2",
       "document": "dok:data:kdd-2022-22-7841-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:igangsettingstillatelse",
         "begrep:overgangsbestemmelser",
@@ -45027,7 +46038,10 @@
       "id": "he:kdd:kdd-2022-22-916-4",
       "document": "dok:data:kdd-2022-22-916-4",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:soknadsplikt"
@@ -45037,7 +46051,9 @@
       "id": "he:kdd:kdd-2022-22_3006",
       "document": "dok:data:kdd-2022-22_3006",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:soknadsplikt"
       ]
@@ -45046,7 +46062,11 @@
       "id": "he:kdd:kdd-2023-23-1999-2",
       "document": "dok:data:kdd-2023-23-1999-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:frittliggende-smaabygg"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:garasje",
@@ -45057,7 +46077,10 @@
       "id": "he:kdd:kdd-2023-23-2199-2",
       "document": "dok:data:kdd-2023-23-2199-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:fradeling",
@@ -45070,7 +46093,10 @@
       "id": "he:kdd:kdd-2023-23-2429-2",
       "document": "dok:data:kdd-2023-23-2429-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:fradeling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:fradeling",
@@ -45093,7 +46119,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:eksisterende-byggverk",
@@ -45110,7 +46139,11 @@
       "id": "he:kdd:kdd-2023-23-3414-2",
       "document": "dok:data:kdd-2023-23-3414-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:kommuneplan",
@@ -45128,7 +46161,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:nabosamtykke",
         "begrep:privatrettslig",
@@ -45153,7 +46189,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bruksendring",
@@ -45174,7 +46212,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:avstand-spesialtiltak",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -45206,7 +46248,11 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:ferdigattest",
@@ -45241,7 +46287,11 @@
       "id": "he:kdd:kdd-2023-23-4688-3",
       "document": "dok:data:kdd-2023-23-4688-3",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:kommuneplan",
@@ -45277,7 +46327,11 @@
       "id": "he:kdd:kdd-2023-23-5591-2",
       "document": "dok:data:kdd-2023-23-5591-2",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:byggegrense",
@@ -45294,7 +46348,9 @@
       "id": "he:kdd:kdd-2023-23_1069",
       "document": "dok:data:kdd-2023-23_1069",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:rammetillatelse",
         "begrep:tillatelse"
@@ -45304,7 +46360,11 @@
       "id": "he:kdd:kdd-2023-23_1487",
       "document": "dok:data:kdd-2023-23_1487",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:bya",
@@ -45319,7 +46379,11 @@
       "id": "he:kdd:kdd-2023-23_1820",
       "document": "dok:data:kdd-2023-23_1820",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:ferdigattest",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bruksendring",
@@ -45338,7 +46402,11 @@
       "id": "he:kdd:kdd-2023-23_1848",
       "document": "dok:data:kdd-2023-23_1848",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:grad-av-utnytting",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:boenhet",
@@ -45355,7 +46423,11 @@
       "id": "he:kdd:kdd-2023-23_5028",
       "document": "dok:data:kdd-2023-23_5028",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:forvaltningsrett",
@@ -45370,7 +46442,11 @@
       "id": "he:kdd:kdd-2023-23_5177",
       "document": "dok:data:kdd-2023-23_5177",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -45386,7 +46462,11 @@
       "id": "he:kdd:kdd-2023-23_5218",
       "document": "dok:data:kdd-2023-23_5218",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling",
+        "tema:gebyr"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -45399,7 +46479,11 @@
       "id": "he:kdd:kdd-2023-23_5451",
       "document": "dok:data:kdd-2023-23_5451",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:dispensasjon",
@@ -45429,7 +46513,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:gesimshojde"
@@ -45452,7 +46538,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:ferdigattest",
@@ -45474,7 +46563,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:eksisterende-byggverk",
@@ -45500,7 +46591,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:privatrettslig",
@@ -45512,7 +46605,11 @@
       "id": "he:kdd:kdd-2024-24_1648",
       "document": "dok:data:kdd-2024-24_1648",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:saksbehandling",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:kommuneplan",
@@ -45526,7 +46623,11 @@
       "id": "he:kdd:kdd-2024-24_1787",
       "document": "dok:data:kdd-2024-24_1787",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:fradeling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:eksisterende-byggverk",
@@ -45539,7 +46640,9 @@
       "id": "he:kdd:kdd-2024-24_2387",
       "document": "dok:data:kdd-2024-24_2387",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:gesimshojde"
@@ -45549,7 +46652,9 @@
       "id": "he:kdd:kdd-2024-24_2470",
       "document": "dok:data:kdd-2024-24_2470",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:strandsone"
@@ -45559,7 +46664,9 @@
       "id": "he:kdd:kdd-2024-24_4130",
       "document": "dok:data:kdd-2024-24_4130",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -45571,7 +46678,11 @@
       "id": "he:kdd:kdd-2024-24_797",
       "document": "dok:data:kdd-2024-24_797",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -45599,7 +46710,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:refusjon",
@@ -45616,7 +46729,9 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:ferdigattest",
         "begrep:rammetillatelse",
@@ -45627,7 +46742,10 @@
       "id": "he:kdd:kdd-2025-25_386",
       "document": "dok:data:kdd-2025-25_386",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:refusjon",
@@ -45648,7 +46766,10 @@
           "relation": "tolker"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:tillatelse"
@@ -45658,7 +46779,11 @@
       "id": "he:kdd:kdd-2098-98_6718",
       "document": "dok:data:kdd-2098-98_6718",
       "sections": [],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:forvaltningsrett",
@@ -53276,7 +54401,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk",
@@ -53301,7 +54428,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:dispensasjon",
@@ -53333,7 +54462,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:dispensasjon",
@@ -53361,7 +54492,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bruksendring",
@@ -53387,7 +54520,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:bortfall-tillatelse",
         "begrep:dispensasjon",
@@ -53430,7 +54565,10 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:dispensasjon",
@@ -53458,7 +54596,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:bruksendring",
         "begrep:eksisterende-byggverk",
@@ -53479,7 +54619,9 @@
           "relation": "hjemmel"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:forvaltningsrett",
         "begrep:gebyr",
@@ -53507,7 +54649,10 @@
           "relation": "utfyller"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bra",
@@ -53537,7 +54682,9 @@
           "relation": "utfyller"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:grad-av-utnytting"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:bra",
@@ -53563,7 +54710,9 @@
           "relation": "utfyller"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -53579,7 +54728,9 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav",
@@ -53596,7 +54747,9 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav"
@@ -53623,7 +54776,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -53661,7 +54816,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:enkeltvedtak",
@@ -53689,7 +54846,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:rekkefolgekrav"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:rekkefolgekrav",
@@ -53705,7 +54864,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -53826,7 +54987,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bortfall-tillatelse",
@@ -53847,7 +55011,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon"
       ]
@@ -53861,7 +55027,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:gebyr"
@@ -53876,7 +55044,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:reguleringsplan"
       ]
@@ -53894,7 +55064,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -53911,7 +55083,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
@@ -53932,7 +55106,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:nabovarsling",
         "begrep:soknadsplikt"
@@ -53951,7 +55127,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:parkering",
@@ -53988,7 +55166,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:kommuneplan",
@@ -54008,7 +55188,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:kommuneplan",
         "begrep:overtredelsesgebyr",
@@ -54031,7 +55214,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:overtredelsesgebyr",
@@ -54055,7 +55240,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -54073,7 +55260,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel"
+      ],
       "concepts": [
         "begrep:bod",
         "begrep:bra",
@@ -54105,7 +55294,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:strandsone"
@@ -54184,7 +55375,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -54208,7 +55401,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:strandsone"
@@ -54223,7 +55418,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:strandsone"

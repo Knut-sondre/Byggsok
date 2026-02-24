@@ -11,6 +11,9 @@ summary: >
 - Filene er navngitt med regjeringen.no sin dokument-ID (f.eks. `id2609373.md`)
 - Filer med prefiks `Fulltekst` inneholder utvidet versjon av utvalgte uttalelser
 topics:
+  - ansvarsrett
+  - fradeling
+  - infrastruktur-tilknytning
 status: gjeldende
 last_verified: "2026-02-23"
 ---

@@ -9,9 +9,7 @@ summary: >
   kommunen, som behandler søknaden etter de alminnelige vilkårene i § 19-2.
 topics:
   - dispensasjon
-  - statlig reguleringsplan
-  - reguleringsplan
-  - dispensasjonsmyndighet
+  - plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-dispensasjon-fra-statlig-reguleringsplan/id2413301/
 source_name: KDD
 date: "2025-01-01"

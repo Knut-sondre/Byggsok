@@ -9,12 +9,9 @@ summary: >
   er det tilstrekkelig å behandle saken ut fra byggegrensen i planen — det kreves
   ikke dispensasjon både fra planen og fra § 1-8.
 topics:
-  - strandsone
-  - 100-metersbeltet
-  - byggegrense
+  - plankrav
   - dispensasjon
-  - reguleringsplan
-  - byggeforbud
+  - strandsone
 source_url: https://www.regjeringen.no/no/dokumenter/-1-8-tredje-ledd---sporsmal-om-byggegrense-i-strandsonen---plan--og-bygningsloven/id2683527/
 source_name: KDD
 date: "2019-01-01"

@@ -9,12 +9,8 @@ summary: >
   og/eller arealplaner, og hvilke vilkår som gjelder.
 topics:
   - dispensasjon
-  - 100-metersbeltet
   - strandsone
-  - VA-anlegg
-  - infrastruktur
-  - LNFR
-  - teknisk infrastruktur
+  - infrastruktur-tilknytning
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-sporsmal-om-krav-til-dispensasjon-fra-100-metersbeltet-eller-lnfr-for-etablering-av-va-anlegg/id3126941/
 source_name: KDD
 date: "2025-01-01"

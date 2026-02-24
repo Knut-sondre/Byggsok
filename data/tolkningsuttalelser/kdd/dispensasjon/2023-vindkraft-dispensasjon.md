@@ -9,10 +9,7 @@ summary: >
   dispensasjon og planbehandling for vindkraftanlegg.
 topics:
   - dispensasjon
-  - vindkraft
-  - energianlegg
-  - planbehandling
-  - reguleringsplan
+  - plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/sporsmal-vedrorende-dispensasjonsbehandling-av-vindkraftsaker-plan-og-bygningsloven-19-2/id2938831/
 source_name: KDD
 date: "2023-01-01"

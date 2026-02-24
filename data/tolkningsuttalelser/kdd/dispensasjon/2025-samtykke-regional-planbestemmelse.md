@@ -10,11 +10,7 @@ summary: >
   samtykkekravet gjennom ordinær dispensasjon etter § 19-2.
 topics:
   - dispensasjon
-  - regional planbestemmelse
-  - samtykke
-  - fylkeskommunen
-  - samordning
-  - arealforvaltning
+  - plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/samtykke-fra-regional-planbestemmelse-og-forholdet-til-dispensasjon/id3052191/
 source_name: KDD
 date: "2025-01-01"
