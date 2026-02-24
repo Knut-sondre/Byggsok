@@ -16,18 +16,41 @@ chapters:
 
   - number: "2"
     title: Tiltak som ikke krever søknad og tillatelse
-    status: planlagt
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "3"
     title: Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver
-    status: planlagt
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "4"
-    title: Tiltak som krever søknad og tillatelse og som skal forestås av ansvarlige foretak
-    status: planlagt
+    title: Tiltak som er unntatt fra byggesaksbehandling
+    status: ferdig
+    file: kap02-04-soeknadssystemet.md
 
   - number: "5"
     title: Søknad og dokumentasjon
+    status: planlagt
+
+  - number: "6"
+    title: Kommunens saksbehandling
+    status: planlagt
+
+  - number: "7"
+    title: Tidsfrister for saksbehandling
+    status: planlagt
+
+  - number: "8"
+    title: Ferdigstillelse
+    status: planlagt
+
+  - number: "9"
+    title: Foretak og tiltaksklasser
+    status: planlagt
+
+  - number: "10"
+    title: Krav til kvalitetssikring
     status: planlagt
 
   - number: "11"
@@ -35,9 +58,37 @@ chapters:
     status: planlagt
 
   - number: "12"
-    title: Ansvarsrett
+    title: Ansvar
     status: planlagt
 
   - number: "13"
-    title: Sentral godkjenning
+    title: Sentral godkjenning for ansvarsrett
+    status: planlagt
+
+  - number: "14"
+    title: Kontroll av tiltak
+    status: planlagt
+
+  - number: "15"
+    title: Kommunens tilsyn
+    status: planlagt
+
+  - number: "16"
+    title: Overtredelsesgebyr
+    status: planlagt
+
+  - number: "17"
+    title: Refusjon
+    status: planlagt
+
+  - number: "18"
+    title: Utbyggingsavtaler
+    status: planlagt
+
+  - number: "19"
+    title: Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger
+    status: planlagt
+
+  - number: "20"
+    title: Ikrafttreden og overgangsbestemmelser
     status: planlagt
