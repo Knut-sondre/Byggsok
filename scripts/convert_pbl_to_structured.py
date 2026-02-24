@@ -16,7 +16,7 @@ import shutil
 
 PBL_DIR = "/home/user/Byggsok/tolkningsuttalelser/pbl"
 KDD_OUTPUT_BASE = "/home/user/Byggsok/data/tolkningsuttalelser/kdd"
-GENERATE_INDEX_PATH = "/home/user/Byggsok/generate_index.py"
+GENERATE_INDEX_PATH = "/home/user/Byggsok/scripts/generate_index.py"
 
 
 def extract_theme_map():
