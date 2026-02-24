@@ -138,9 +138,14 @@ RE_PARAGRAPH = re.compile(
 )
 
 # Match SAK10 references — allow "(SAK10)" or similar between keyword and §
+# "SAK" alone (without "10") is matched when followed by § X-Y (SAK10 format);
+# old SAK used single-number §§ (e.g. § 5) so X-Y format is unambiguous.
+# "forskrift om byggesak" with optional date/nr between name and § is also matched.
 RE_SAK10 = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften)"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§\s*(\d{1,2}-\d{1,2})",
     re.IGNORECASE,
 )
@@ -155,12 +160,14 @@ RE_TEK = re.compile(
 
 # Patterns that indicate a § is NOT a pbl reference (SAK/TEK/other law context)
 RE_NON_PBL_CONTEXT = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
     r"forvaltningsloven|fvl\.|eierseksjonsloven|veglova|naturmangfoldloven|"
     r"jordskiftelova|friluftsloven|forurensningsloven|kulturminneloven|"
     r"havne-\s*og\s*farvannsloven|matrikkellova|grannelova|"
-    r"forskrift\s+om\s+byggesak)"
+    r"forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§",
     re.IGNORECASE,
 )
