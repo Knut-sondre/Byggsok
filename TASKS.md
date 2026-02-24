@@ -157,6 +157,121 @@ for direkte bruk fra Claude Code og andre MCP-klienter.
 
 ---
 
+### P9: SAK10 — Manglende paragrafer og veiledningstekster
+
+**Status:** Analyse ferdig, implementering ikke startet
+**Kompleksitet:** Høy (mange deloppgaver)
+**Branch:** `claude/sak10-missing-paragraphs-vcvdK`
+**Dato:** 2026-02-24
+
+#### Sammendrag
+
+SAK10 har 100 paragrafer i `sak10_struktur.yaml`, men bare **35 av disse** har
+tilknyttede dokumenter (tolkningsuttalelser, KDD, rettspraksis, etc.) i
+hypergrafen. **65 paragrafer er isolerte noder** uten noen koblinger.
+
+Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
+(kap. 2-4). De resterende 19 kapitlene mangler helt.
+
+#### A. Paragrafer uten tilknyttede dokumenter (65 av 100)
+
+| Kap. | Paragrafer UTEN dokumenter | Antall |
+|------|----------------------------|--------|
+| 1 | §§ 1-1, 1-2, 1-3, 1-4, 1-5 | 5 |
+| 4 | § 4-4 | 1 |
+| 5 | §§ 5-1, 5-3, 5-5 | 3 |
+| 6 | §§ 6-1, 6-5 (opphevet), 6-6 | 3 |
+| 7 | §§ 7-5, 7-6 | 2 |
+| 8 | § 8-2 | 1 |
+| 9 | §§ 9-2, 9-3 | 2 |
+| 10 | §§ 10-1, 10-2 | 2 |
+| 11 | § 11-4 | 1 |
+| 12 | §§ 12-3, 12-4, 12-5 | 3 |
+| 13 | §§ 13-1, 13-1a, 13-1b, 13-2, 13-3, 13-4, 13-6, 13-6a, 13-7, 13-8, 13-9 | 11 |
+| 14 | §§ 14-1, 14-4, 14-5, 14-6, 14-7, 14-8 | 6 |
+| 15 | §§ 15-2, 15-3 | 2 |
+| 16 | § 16-3 | 1 |
+| 17 | §§ 17-1 – 17-10 (alle) | 10 |
+| 18 | §§ 18-1 (opphevet), 18-2 | 2 |
+| 19 | §§ 19-1 – 19-6 (alle) | 6 |
+| 20 | §§ 20-1 – 20-4 (alle) | 4 |
+| **Totalt** | | **65** |
+
+**Paragrafer MED dokumenter (35):** §§ 2-1, 2-2, 3-1, 3-2, 4-1, 4-2, 4-3,
+5-2, 5-4, 6-2, 6-3, 6-4, 6-7, 6-8, 6-9, 7-1, 7-2, 7-3, 7-4, 8-1, 9-1, 9-4,
+11-1, 11-2, 11-3, 11-5, 12-1, 12-2, 12-6, 13-5, 14-2, 14-3, 15-1, 16-1, 16-2.
+
+#### B. Manglende veiledningstekster (19 av 20 kapitler)
+
+`data/forskrift/sak10/` har kun **1 innholdsfil**: `kap02-04-soeknadssystemet.md`
+(dekker kap. 2-4). `_index.yaml` lister 8 kapitler som «planlagt» men ingen er skrevet.
+
+| Prioritet | Kapittel | Tema | Begrunnelse |
+|-----------|----------|------|-------------|
+| Høy | Kap. 1 | Generelle bestemmelser | Grunnleggende definisjoner, virkeområde |
+| Høy | Kap. 5 | Søknad og dokumentasjon | Praktisk viktig for søkere |
+| Høy | Kap. 6 | Kommunens saksbehandling | Mye tolkningspraksis allerede |
+| Høy | Kap. 7 | Tidsfrister | Mange tilknyttede dokumenter (§7-1 har 14) |
+| Middels | Kap. 8 | Ferdigstillelse | Ferdigattest, FDV-dokumentasjon |
+| Middels | Kap. 9 | Foretak og tiltaksklasser | Viktig for ansvarlige foretak |
+| Middels | Kap. 10 | Kvalitetssikring | Utfyller kap. 9 |
+| Middels | Kap. 11 | Utdanning og praksis | Kompetansekrav |
+| Middels | Kap. 12 | Ansvar | Ansvarsfordeling |
+| Middels | Kap. 13 | Sentral godkjenning | Nesten helt uten koblinger (11 av 12 §§) |
+| Middels | Kap. 14 | Kontroll | Uavhengig kontroll |
+| Lav | Kap. 15 | Tilsyn | Kommunalt tilsyn |
+| Lav | Kap. 16 | Overtredelsesgebyr | Har noen tolkningsuttalelser |
+| Lav | Kap. 17 | Refusjon | Alle 10 §§ isolerte, teknisk område |
+| Lav | Kap. 18 | Utbyggingsavtaler | § 18-1 opphevet, § 18-2 enkel unntak |
+| Lav | Kap. 19 | Pålegg bevaringsverdige bygg | Alle 6 §§ isolerte, nisjefelt |
+| Lav | Kap. 20 | Ikrafttreden/overgang | Overgangsbestemmelser, lavt behov |
+
+#### C. Datakvalitet — fiks
+
+- [ ] **Fjern anomal node `lov:sak10§13-10`** — Finnes ikke i forskriften, men er opprettet i hypergrafen. Sannsynlig feilparsing av `§ 13-1` med trailing `0`.
+- [ ] **`_index.yaml` mangler kapitler** — Bare kap. 1-5, 11-13 er listet. Kap. 6-10, 14-20 mangler helt.
+
+#### Oppgaveliste
+
+**Fase 1: Datakvalitet og opprydding**
+- [ ] Fjern `lov:sak10§13-10` fra hypergrafen
+- [ ] Utvid `data/forskrift/sak10/_index.yaml` med alle 20 kapitler
+- [ ] Verifiser at opphevede paragrafer (§6-5, §18-1) er korrekt merket
+
+**Fase 2: Veiledningstekster — høy prioritet**
+- [ ] Skriv `kap01-generelle-bestemmelser.md` (definisjoner, virkeområde)
+- [ ] Skriv `kap05-soknad-og-dokumentasjon.md` (søknadskrav, nabovarsling)
+- [ ] Skriv `kap06-kommunens-saksbehandling.md` (forhåndskonferanse, rammetillatelse)
+- [ ] Skriv `kap07-tidsfrister.md` (saksbehandlingsfrister)
+
+**Fase 3: Veiledningstekster — middels prioritet**
+- [ ] Skriv `kap08-ferdigstillelse.md`
+- [ ] Skriv `kap09-foretak-og-tiltaksklasser.md`
+- [ ] Skriv `kap10-kvalitetssikring.md`
+- [ ] Skriv `kap11-utdanning-og-praksis.md`
+- [ ] Skriv `kap12-ansvar.md`
+- [ ] Skriv `kap13-sentral-godkjenning.md`
+- [ ] Skriv `kap14-kontroll.md`
+
+**Fase 4: Veiledningstekster — lav prioritet**
+- [ ] Skriv `kap15-tilsyn.md`
+- [ ] Skriv `kap16-overtredelsesgebyr.md`
+- [ ] Skriv `kap17-refusjon.md`
+- [ ] Skriv `kap18-utbyggingsavtaler.md`
+- [ ] Skriv `kap19-bevaringsverdige-bygninger.md`
+- [ ] Skriv `kap20-ikrafttreden.md`
+
+**Fase 5: Koble tolkningsuttalelser til flere paragrafer**
+- [ ] Gjennomgå eksisterende 27 SAK10-tolkningsuttalelser for sekundærkoblinger
+- [ ] Koble KDD-uttalelser som omhandler SAK10-temaer (ansvar, kontroll, etc.)
+- [ ] Koble relevante sivilombudet-uttalelser til SAK10-paragrafer
+
+**Fase 6: Verifiser og oppdater**
+- [ ] Kjør `build_hypergraph.py` og verifiser nye koblinger
+- [ ] Oppdater nøkkeltall i `CLAUDE.md` og `TASKS.md`
+
+---
+
 ## Gjennomført arbeid — Sammendrag
 
 ### Fase 1: Grunnleggende hypergraf (A-E) — FERDIG
@@ -210,3 +325,5 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 | Rettspraksis | 36 (20 HR + 16 LG) |
 | Rundskriv | 21 |
 | Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
+| SAK10 §§ med dokumenter | 35 av 100 (65 isolerte) |
+| SAK10 veiledningstekster | 1 av 20 kapitler |
