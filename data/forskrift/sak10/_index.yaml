@@ -35,27 +35,33 @@ chapters:
 
   - number: "6"
     title: Kommunens saksbehandling
-    status: planlagt
+    status: ferdig
+    file: kap06-kommunens-saksbehandling.md
 
   - number: "7"
     title: Tidsfrister for saksbehandling
-    status: planlagt
+    status: ferdig
+    file: kap07-tidsfrister.md
 
   - number: "8"
     title: Ferdigstillelse
-    status: planlagt
+    status: ferdig
+    file: kap08-ferdigstillelse.md
 
   - number: "9"
     title: Foretak og tiltaksklasser
-    status: planlagt
+    status: ferdig
+    file: kap09-foretak-og-tiltaksklasser.md
 
   - number: "10"
     title: Krav til kvalitetssikring
-    status: planlagt
+    status: ferdig
+    file: kap10-kvalitetssikring.md
 
   - number: "11"
     title: Krav til utdanning og praksis
-    status: planlagt
+    status: ferdig
+    file: kap11-utdanning-og-praksis.md
 
   - number: "12"
     title: Ansvar
