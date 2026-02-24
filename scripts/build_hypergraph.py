@@ -46,8 +46,11 @@ DATA_SCAN_DIRS = [
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
+# NOTE: PBL tolkningsuttalelser are now read from data/tolkningsuttalelser/kdd/
+# (704 structured files with frontmatter) via process_kdd_source(), not from
+# the raw files in tolkningsuttalelser/pbl/.  The raw files are kept as
+# reference material for future expansion.
 LAW_SOURCES = [
-    {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
     {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
     {"id": "sivilombudet", "dir": TOLKNINGSUTTALELSER_DIR / "sivilombudet", "label": "Sivilombudet"},
 ]
@@ -528,20 +531,54 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
 
     Walks kdd_dir recursively for .md files, reads frontmatter, and creates
     document nodes + hyperedges following the same conventions as process_source.
+
+    Files may appear in multiple topic directories (duplicates). The frontmatter
+    "id" field is used as the unique key — only one node per unique ID.
+    Topics from all occurrences are merged so no theme information is lost.
     """
     if not kdd_dir.exists():
         print(f"  WARN: {kdd_dir} not found, skipping KDD source", file=sys.stderr)
         return
 
     md_files = sorted(kdd_dir.rglob("*.md"))
-    doc_count = 0
+
+    # Build set of valid theme IDs from KDD subdirectory names
+    valid_theme_ids = {d.name for d in kdd_dir.iterdir() if d.is_dir()}
+
+    # --- Pass 1: collect unique entries, merging topics across duplicates ---
+    entries: dict[str, dict] = {}  # file_id → collected data
+    skipped_dupes = 0
 
     for md_path in md_files:
         fm = _parse_frontmatter(md_path)
-        if fm is None or fm.get("type") != "tolkningsuttalelse":
+        if fm is None:
             continue
 
-        file_id = fm["id"]
+        file_id = fm.get("id")
+        if not file_id:
+            continue
+
+        topics = fm.get("topics", []) or []
+
+        if file_id in entries:
+            # Merge topics from this duplicate
+            entries[file_id]["all_topics"].update(topics)
+            skipped_dupes += 1
+            continue
+
+        entries[file_id] = {
+            "md_path": md_path,
+            "fm": fm,
+            "all_topics": set(topics),
+        }
+
+    # --- Pass 2: create nodes and hyperedges ---
+    doc_count = 0
+
+    for file_id, entry in entries.items():
+        fm = entry["fm"]
+        md_path = entry["md_path"]
+
         doc_id = f"dok:data:{file_id}"
         title = fm.get("title", "")
         source_url = fm.get("source_url", "")
@@ -561,7 +598,8 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
 
         # Map law_sections from frontmatter to node IDs
         section_ids = []
-        for sec_ref in fm.get("law_sections", []):
+        fm_sections = fm.get("law_sections") or []
+        for sec_ref in fm_sections:
             node_id = _kdd_law_section_to_node_id(sec_ref)
             if node_id is None:
                 continue
@@ -577,12 +615,54 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
                     "label": _section_label(law, section),
                 }
 
-        # Map topics to existing themes
+        # Fallback: extract § references from body text when frontmatter
+        # law_sections is empty (same extraction as process_source for pbl)
+        if not fm_sections:
+            for p in extract_paragraphs(body):
+                if p["id"] not in [s for s in section_ids]:
+                    section_ids.append(p["id"])
+                if p["id"] not in nodes:
+                    nodes[p["id"]] = {
+                        "id": p["id"],
+                        "type": "law_section",
+                        "law": "pbl",
+                        "section": p["section"],
+                        "label": f"pbl. § {p['section']}",
+                    }
+            for sak_id in extract_sak10(body):
+                if sak_id not in section_ids:
+                    section_ids.append(sak_id)
+                if sak_id not in nodes:
+                    section_num = sak_id.split("§")[1]
+                    nodes[sak_id] = {
+                        "id": sak_id,
+                        "type": "law_section",
+                        "law": "sak10",
+                        "section": section_num,
+                        "label": f"SAK10 § {section_num}",
+                    }
+            for tek_id in extract_tek(body):
+                if tek_id not in section_ids:
+                    section_ids.append(tek_id)
+                if tek_id not in nodes:
+                    section_num = tek_id.split("§")[1]
+                    nodes[tek_id] = {
+                        "id": tek_id,
+                        "type": "law_section",
+                        "law": "tek17",
+                        "section": section_num,
+                        "label": f"TEK17 § {section_num}",
+                    }
+
+        # Map merged topics to themes.
+        # Use explicit mapping first, then fall through to using the topic
+        # directly as theme ID if it matches a known theme (KDD subdirectory).
         theme_ids = []
         seen_themes = set()
-        topics = fm.get("topics", []) or []
-        for topic in topics:
+        for topic in sorted(entry["all_topics"]):
             theme = KDD_TOPIC_TO_THEME.get(topic)
+            if theme is None and topic in valid_theme_ids:
+                theme = topic
             if theme and theme not in seen_themes:
                 seen_themes.add(theme)
                 theme_ids.append(theme)
@@ -608,6 +688,18 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
             "text_snippet": text_snippet,
         }
 
+        # Ensure theme nodes exist
+        for tid in theme_ids:
+            tnid = f"tema:{tid}"
+            if tnid not in nodes:
+                nodes[tnid] = {
+                    "id": tnid,
+                    "type": "theme",
+                    "label": tid.replace("-", " ").title(),
+                    "description": "",
+                    "paragraphs": [],
+                }
+
         # Build hyperedge
         sections_typed = []
         for sec_id in sorted(set(section_ids)):
@@ -626,7 +718,8 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    print(f"  kdd: {doc_count} documents processed")
+    print(f"  kdd: {doc_count} documents processed"
+          f" ({skipped_dupes} duplicates merged)")
 
 
 def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
