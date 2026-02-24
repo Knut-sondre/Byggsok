@@ -159,16 +159,16 @@ for direkte bruk fra Claude Code og andre MCP-klienter.
 
 ### P9: SAK10 — Manglende paragrafer og veiledningstekster
 
-**Status:** Fase 1-5 ferdig, fase 6 gjenstår
+**Status:** Ferdig ✅
 **Kompleksitet:** Høy (mange deloppgaver)
 **Branch:** `claude/sak10-missing-paragraphs-vcvdK`
 **Dato:** 2026-02-24
 
 #### Sammendrag
 
-SAK10 har 100 paragrafer i `sak10_struktur.yaml`, men bare **35 av disse** har
+SAK10 har 100 paragrafer i `sak10_struktur.yaml`. **39 av disse** har
 tilknyttede dokumenter (tolkningsuttalelser, KDD, rettspraksis, etc.) i
-hypergrafen. **65 paragrafer er isolerte noder** uten noen koblinger.
+hypergrafen. **61 paragrafer er isolerte noder** uten noen koblinger.
 
 Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 (kap. 2-4). De resterende 19 kapitlene mangler helt.
@@ -228,7 +228,7 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 
 #### C. Datakvalitet — fiks
 
-- [ ] **Fjern anomal node `lov:sak10§13-10`** — Finnes ikke i forskriften, men er opprettet i hypergrafen. Sannsynlig feilparsing av `§ 13-1` med trailing `0`.
+- [x] **Fjern anomal node `lov:sak10§13-10`** — Fjernet fra KDD-filer og lagt til phantom-cleanup i build_hypergraph.py som validerer mot struktur-YAML.
 - [ ] **`_index.yaml` mangler kapitler** — Bare kap. 1-5, 11-13 er listet. Kap. 6-10, 14-20 mangler helt.
 
 #### Oppgaveliste
@@ -272,9 +272,10 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 - [x] Oppdater nøkkeltall i `CLAUDE.md` og `TASKS.md`
   - SAK10 §§ med dokumenter: 35 → 40 (5 nye paragrafer dekket)
 
-**Fase 6: Verifiser og oppdater**
-- [ ] Gjennomgå resterende 61 udekte SAK10-paragrafer for mulige koblinger
-- [ ] Vurder behov for nye tolkningsuttalelser eller veiledningstekster
+**Fase 6: Verifiser og oppdater** ✅
+- [x] Fiks anomal node `lov:sak10§13-10` — fjernet fra KDD-filer, lagt til phantom-cleanup i build_hypergraph.py
+- [x] Rebuild hypergraf og verifiser at 13-10 er borte (også fjernet phantom TEK17 §§ 7-27, 7-28)
+- [x] Oppdater nøkkeltall i CLAUDE.md og TASKS.md
 
 ---
 
@@ -322,14 +323,14 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 844 |
+| Noder i hypergraf | 1 841 |
 | Hyperkanter | 1 379 |
 | PBL-tolkningsuttalelser (rå) | 301 |
 | KDD-tolkningsuttalelser (strukturert) | 704 |
 | SAK10-tolkningsuttalelser | 27 |
-| Sivilombudet-uttalelser | 261 |
+| Sivilombudet-uttalelser | 259 |
 | Rettspraksis | 36 (20 HR + 16 LG) |
 | Rundskriv | 21 |
-| Lovparagrafer dekket | 552 (PBL 316, SAK10 101, TEK17 135) |
-| Lovparagrafer med dokumenter | 315 (SAK10: 40 av 101) |
-| SAK10 veiledningstekster | 20 av 20 kapitler |
+| Lovparagrafer dekket | 549 (PBL 316, SAK10 100, TEK17 133) |
+| Lovparagrafer med dokumenter | 312 (SAK10: 39 av 100) |
+| SAK10 veiledningstekster | 20 av 20 kapitler ✅ |

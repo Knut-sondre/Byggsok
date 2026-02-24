@@ -1298,6 +1298,27 @@ def build_hypergraph():
         if structure:
             inject_law_structure(structure, nodes, paragraph_index)
 
+    # --- Remove phantom law_section nodes not in any law structure ---
+    # Nodes created by regex extraction from body text may reference
+    # paragraphs that no longer exist (e.g. repealed SAK10 § 13-10).
+    # After inject_law_structure, valid nodes have a "chapter" field.
+    phantom_ids = set()
+    for nid, node in list(nodes.items()):
+        if (node["type"] == "law_section"
+                and node.get("law") in ("sak10", "tek17")
+                and "chapter" not in node):
+            phantom_ids.add(nid)
+            del nodes[nid]
+    if phantom_ids:
+        print(f"  Removed {len(phantom_ids)} phantom law_section node(s): "
+              f"{', '.join(sorted(phantom_ids))}")
+        # Clean up hyperedges and paragraph_index
+        for edge in hyperedges:
+            edge["sections"] = [s for s in edge["sections"]
+                                if s["id"] not in phantom_ids]
+        for pid in phantom_ids:
+            paragraph_index.pop(pid, None)
+
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
 
