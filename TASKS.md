@@ -261,7 +261,7 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 - [x] Skriv `kap19-bevaringsverdige-bygninger.md`
 - [x] Skriv `kap20-ikrafttreden.md`
 
-**Fase 5: Koble tolkningsuttalelser til flere paragrafer** — FERDIG
+**Fase 5: Koble tolkningsuttalelser til flere paragrafer** ✅
 - [x] Gjennomgå eksisterende 27 SAK10-tolkningsuttalelser for sekundærkoblinger
   - 5 nye SAK10-paragrafer i _index.yaml (§§ 9-1, 11-1, 11-3, 11-5, 6-7)
 - [x] Koble KDD-uttalelser som omhandler SAK10-temaer (ansvar, kontroll, etc.)
