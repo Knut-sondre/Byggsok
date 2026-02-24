@@ -48,8 +48,7 @@ DATA_SCAN_DIRS = [
 # Law source directories to process. Each must contain an _index.yaml.
 LAW_SOURCES = [
     {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
-    {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
-    {"id": "sivilombudet", "dir": TOLKNINGSUTTALELSER_DIR / "sivilombudet", "label": "Sivilombudet"},
+    # SAK10 and Sivilombudet are now processed via process_kdd_source() from data/tolkningsuttalelser/
 ]
 
 # Known legal concepts to extract from document text.
@@ -486,6 +485,31 @@ KDD_TOPIC_TO_THEME = {
     "planbehandling": "plankrav",
     "arealforvaltning": "plankrav",
     "byggegrense": "strandsone",
+    # Direct theme mappings (used by SAK10 and Sivilombudet sources)
+    "ansvarsrett": "ansvarsrett",
+    "avstand-hovedregel": "avstand-hovedregel",
+    "avstand-spesialtiltak": "avstand-spesialtiltak",
+    "bortfall-av-tillatelse": "bortfall-av-tillatelse",
+    "bruksendring": "bruksendring",
+    "eksisterende-byggverk": "eksisterende-byggverk",
+    "estetikk": "estetikk",
+    "ferdigattest": "ferdigattest",
+    "fradeling": "fradeling",
+    "frittliggende-smaabygg": "frittliggende-smaabygg",
+    "gebyr": "gebyr",
+    "grad-av-utnytting": "grad-av-utnytting",
+    "infrastruktur-tilknytning": "infrastruktur-tilknytning",
+    "midlertidige-tiltak": "midlertidige-tiltak",
+    "nabosamtykke-plassering": "nabosamtykke-plassering",
+    "nabovarsling": "nabovarsling",
+    "naturfare": "naturfare",
+    "plankrav": "plankrav",
+    "rekkefolgekrav": "rekkefolgekrav",
+    "saksbehandling": "saksbehandling",
+    "soknadsplikt": "soknadsplikt",
+    "tilsyn": "tilsyn",
+    "ulovlighetsoppfoelging": "ulovlighetsoppfoelging",
+    "unntak-soknadsplikt": "unntak-soknadsplikt",
 }
 
 
@@ -587,18 +611,26 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
                 seen_themes.add(theme)
                 theme_ids.append(theme)
 
-        # Extract concepts from body text
+        # Extract concepts from body text (regex-based)
         concepts = extract_concepts(body)
+        # Merge with frontmatter concepts (from LLM enrichment)
+        for c in (fm.get("concepts", []) or []):
+            concept_id = f"begrep:{c}"
+            if concept_id not in concepts:
+                concepts.append(concept_id)
         for c in concepts:
             if c not in nodes:
                 label = c.replace("begrep:", "").replace("-", " ").title()
                 nodes[c] = {"id": c, "type": "concept", "label": label}
 
+        # Determine law source from frontmatter (kdd, sivilombudet, etc.)
+        law_source = (fm.get("source_name") or "kdd").lower()
+
         # Create document node
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
-            "law_source": "kdd",
+            "law_source": law_source,
             "label": title,
             "reference": fm.get("case_reference", ""),
             "source": source_url,
@@ -617,7 +649,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         theme_node_ids = [f"tema:{tid}" for tid in theme_ids]
 
         hyperedge = {
-            "id": f"he:kdd:{file_id}",
+            "id": f"he:{law_source}:{file_id}",
             "document": doc_id,
             "sections": sections_typed,
             "themes": theme_node_ids,
@@ -1218,6 +1250,10 @@ def build_hypergraph():
     # --- KDD tolkningsuttalelser (frontmatter-based) ---
     process_kdd_source(KDD_DIR, nodes, hyperedges)
 
+    # --- SAK10 and Sivilombudet tolkningsuttalelser (structured) ---
+    process_kdd_source(DATA_DIR / "tolkningsuttalelser" / "sak10", nodes, hyperedges)
+    process_kdd_source(DATA_DIR / "tolkningsuttalelser" / "sivilombudet", nodes, hyperedges)
+
     # --- Structured data tree (lovtekster, forskrifter, forarbeider, rundskriv) ---
     process_data_tree(DATA_SCAN_DIRS, nodes, hyperedges)
 
@@ -1313,10 +1349,12 @@ def build_hypergraph():
 
     all_source_labels = [s["label"] for s in LAW_SOURCES] + [
         "KDD (Kommunal- og distriktsdepartementet)",
+        "Byggesaksforskriften (SAK10)",
+        "Sivilombudet",
         "Rettspraksis (Høyesterett og lagmannsrett)",
     ]
     sources_desc = " + ".join(all_source_labels)
-    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "hr", "lg"]
+    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "sak10", "sivilombudet", "hr", "lg"]
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",
