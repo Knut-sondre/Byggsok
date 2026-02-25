@@ -808,10 +808,23 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                     label = c.replace("begrep:", "").replace("-", " ").title()
                     nodes[c] = {"id": c, "type": "concept", "label": label}
 
-            # Build theme node IDs from topics (used by rettspraksis)
+            # Build theme node IDs from topics
             theme_node_ids = []
-            if fm_type == "rettspraksis":
-                for tid in fm.get("topics", []):
+            if fm_type in ("rettspraksis", "rundskriv", "forarbeid"):
+                seen_themes = set()
+                for topic in (fm.get("topics", []) or []):
+                    # For rundskriv/forarbeid, map through KDD_TOPIC_TO_THEME
+                    # to ensure only known themes are used.
+                    # Rettspraksis uses standardized theme IDs directly.
+                    if fm_type in ("rundskriv", "forarbeid"):
+                        tid = KDD_TOPIC_TO_THEME.get(topic)
+                        if tid is None:
+                            continue
+                    else:
+                        tid = topic
+                    if tid in seen_themes:
+                        continue
+                    seen_themes.add(tid)
                     tnid = f"tema:{tid}"
                     theme_node_ids.append(tnid)
                     if tnid not in nodes:

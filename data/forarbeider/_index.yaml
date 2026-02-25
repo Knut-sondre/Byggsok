@@ -26,6 +26,8 @@ documents:
     status: ferdig
     covers:
       - pbl-kap19
+    topics:
+      - dispensasjon
 
   - id: prop-169-l-2020-2021
     title: "Prop. 169 L (2020-2021) — Endring av § 19-2"
@@ -33,6 +35,8 @@ documents:
     status: ferdig
     covers:
       - pbl-kap19
+    topics:
+      - dispensasjon
 
   - id: ot-prp-45-2007-2008
     title: "Ot.prp. nr. 45 (2007-2008) — Byggesaksdelen (kap. 20-32)"
@@ -46,6 +50,11 @@ documents:
       - pbl-kap29
       - pbl-kap31
       - pbl-kap32
+    topics:
+      - soknadsplikt
+      - saksbehandling
+      - ansvarsrett
+      - ulovlighetsoppfoelging
 
   - id: prop-99-l-2013-2014
     title: "Prop. 99 L (2013-2014) — Forenklinger i byggesaksdelen"
@@ -55,6 +64,9 @@ documents:
       - pbl-kap20
       - pbl-kap22
       - sak10-kap4
+    topics:
+      - soknadsplikt
+      - unntak-soknadsplikt
 
   - id: prop-110-l-2016-2017
     title: "Prop. 110 L (2016-2017) — Effektive planprosesser og forenklinger"
@@ -63,6 +75,9 @@ documents:
     covers:
       - pbl-kap19
       - pbl-kap12
+    topics:
+      - plankrav
+      - dispensasjon
 
   - id: prop-64-l-2020-2021
     title: "Prop. 64 L (2020-2021) — Eksisterende byggverk"
@@ -70,6 +85,8 @@ documents:
     status: ferdig
     covers:
       - pbl-kap31
+    topics:
+      - eksisterende-byggverk
 
   - id: prop-122-l-2009-2010
     title: "Prop. 122 L (2009-2010) — Justeringer i byggesaksdelen"
@@ -79,6 +96,8 @@ documents:
       - pbl-kap22
       - pbl-kap23
       - pbl-kap24
+    topics:
+      - ansvarsrett
 
 planned:
   - id: nou-2003-24

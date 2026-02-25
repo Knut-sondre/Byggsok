@@ -58069,7 +58069,11 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:plankrav",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav",
@@ -58110,7 +58114,14 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
+        "tema:infrastruktur-tilknytning",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:atkomst",
@@ -58148,7 +58159,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:reguleringsplan",
@@ -58173,7 +58187,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -58195,7 +58212,9 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav"
@@ -58210,7 +58229,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -58242,7 +58264,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -58277,7 +58302,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -58315,7 +58342,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:enkeltvedtak",
@@ -58343,7 +58373,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:rekkefolgekrav",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:rekkefolgekrav",
@@ -58359,7 +58392,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -58480,7 +58515,14 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt",
+        "tema:ansvarsrett",
+        "tema:ferdigattest",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bortfall-tillatelse",
@@ -58501,7 +58543,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon"
       ]
@@ -58515,7 +58559,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:gebyr"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:gebyr"
@@ -58530,7 +58577,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:reguleringsplan"
       ]
@@ -58548,7 +58597,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -58565,7 +58616,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
@@ -58586,7 +58640,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:nabovarsling",
         "begrep:soknadsplikt"
@@ -58605,7 +58662,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:parkering",
@@ -58642,7 +58702,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:kommuneplan",
@@ -58662,7 +58725,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:kommuneplan",
         "begrep:overtredelsesgebyr",
@@ -58685,7 +58751,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:overtredelsesgebyr",
@@ -58709,7 +58778,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -58727,7 +58799,12 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg",
+        "tema:nabosamtykke-plassering",
+        "tema:avstand-spesialtiltak"
+      ],
       "concepts": [
         "begrep:bod",
         "begrep:bra",
@@ -58759,7 +58836,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:strandsone"
@@ -58838,7 +58918,11 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:strandsone",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -58862,7 +58946,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:strandsone"
@@ -58877,7 +58964,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:strandsone"
