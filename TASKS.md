@@ -281,9 +281,9 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 
 ### P10: Rundskriv — Synliggjør tema-koblinger i hypergrafen ⚡ RASK GEVINST
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Lav (kodeendring i `build_hypergraph.py`)
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
 #### Problemet
 
@@ -309,15 +309,15 @@ relasjonstype til `veileder` uten tema-prosessering.
 | 3 | Inkluder tema-koblinger i hyperkantene for rundskriv |
 | 4 | Rebuild og verifiser at rundskriv dukker opp i tema-spørringer |
 
-**Estimert effekt:** ~45 nye tema-kanter
+**Resultat:** 43 nye tema-kanter for 21 rundskriv.
 
 ---
 
 ### P11: Forarbeider — Legg til tema-koblinger ⚡ RASK GEVINST
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Lav (kodeendring + YAML-oppdatering)
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
 #### Problemet
 
@@ -345,59 +345,65 @@ men har ingen tema-koblinger. Kun 2 hyperkanter refererer forarbeider.
 | Prop. 122 L (2009-2010) | pbl kap. 22,23,24 | ansvarsrett |
 | Prop. 169 L (2020-2021) | pbl kap. 19 | dispensasjon |
 
-**Estimert effekt:** ~20 nye tema-kanter
+**Resultat:** 18 nye tema-kanter for 7 forarbeider. Totalt P10+P11: 61 nye tema-kanter.
 
 ---
 
-### P12: Audit 91 dokumenter med `source: null`
+### P12: Audit 92 dokumenter med `source: null`
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Middels
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
 #### Problemet
 
-91 dokumenter (8.9% av totalen) har `source: null` og er fullstendig isolerte —
-ingen tilkobling til paragrafer, temaer eller begreper. Dette er enten
-feiloppføringer, ufullstendige importeringer, eller duplikater.
+92 dokumenter (8.9% av totalen) hadde `source: null` og var fullstendig isolerte.
 
-#### Implementeringsplan
+#### Analyse
 
-| # | Steg |
-|---|------|
-| 1 | List alle 91 dokumenter med `source: null` |
-| 2 | Klassifiser: (a) berikbar, (b) duplikat, (c) slettes |
-| 3 | For kategori (a): finn korrekt kilde og legg til koblinger |
-| 4 | For kategori (b)/(c): fjern fra hypergrafen |
-| 5 | Rebuild og verifiser |
+- **91 phantom-noder** (`dok:missing:*`): Opprettet av kryssreferanse-resolusjon for
+  eksterne saker som ikke finnes i repositoriet. Disse var kun referert fra
+  `cross_references` i hyperkanter — aldri som dokumenter i egne hyperkanter.
+- **1 KDD README-fil** (`dok:data:kdd-2026-readme`): Feilaktig prosessert som
+  tolkningsuttalelse.
 
-**Estimert effekt:** Enten +91 tilkoblede dokumenter eller renere data
+#### Løsning
+
+- Filtrerer ut README-filer i `process_kdd_source()`
+- Phantom-noder fjernet ved å endre `resolve_cross_references()` til å droppe
+  uløselige referanser (se P13)
+
+**Resultat:** source:null redusert fra 92 → 0.
 
 ---
 
 ### P13: Resolv 101 brutte kryssreferanser
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Middels
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
 #### Problemet
 
-101 kryssreferanser i hyperkantene peker til dokumenter som ikke finnes i grafen
-(f.eks. `dok:missing:89-2592`). Disse er brutte lenker som svekker
+101 kryssreferanser i hyperkantene pekte til dokumenter som ikke finnes i grafen
+(f.eks. `dok:missing:89-2592`). Disse var brutte lenker som svekket
 navigasjonsevnen.
 
-#### Implementeringsplan
+#### Analyse
 
-| # | Steg |
-|---|------|
-| 1 | List alle uløste kryssreferanser med kilde-dokument |
-| 2 | Søk i tolkningsuttalelser etter matching dokument-ID |
-| 3 | For funn: oppdater referanse-ID |
-| 4 | For ikke-funn: fjern død referanse eller merk som ekstern |
-| 5 | Rebuild og verifiser at `cross_references` er 100% resolverte |
+- Alle 91 unike referanser ble sjekket mot `tolkningsuttalelser/pbl/` og
+  `data/tolkningsuttalelser/kdd/` — **ingen matchet**
+- Referansene peker til eksterne departementssaker som ikke er inkludert i
+  repositoriet (referanseperiode: 1987–2024)
 
-**Estimert effekt:** ~101 reparerte koblinger mellom dokumenter
+#### Løsning
+
+- `resolve_cross_references()` dropper nå uløselige referanser i stedet for
+  å opprette phantom-noder (`dok:missing:*`)
+- Tomme `cross_references`-lister fjernes fra hyperkanter
+- Droppede referanser logges til `unresolved_references.json` for fremtidig berikelse
+
+**Resultat:** Brutte kryssreferanser: 101 → 0. Phantom-noder: 91 → 0.
 
 ---
 
@@ -472,26 +478,27 @@ begreper, men mangler i det tematiske nettverket. Spesielt:
 
 ### P16: Re-tematiser sivilombudet-uttalelser
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Middels
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
 #### Problemet
 
-174 av 259 sivilombudet-uttalelser (67%) er plassert under det generelle
-temaet «saksbehandling». Mange handler om spesifikke undertemaer som
-dispensasjon, avstand, strandsone etc. og bør granuleres.
+43 av 259 sivilombudet-uttalelser hadde kun temaet «saksbehandling» uten
+mer spesifikke undertemaer. (Ytterligere 171 hadde saksbehandling pluss
+andre temaer, og 45 hadde andre temaer uten saksbehandling.)
 
-#### Implementeringsplan
+#### Løsning
 
-| # | Steg |
-|---|------|
-| 1 | Analyser `law_sections` i frontmatter for de 174 saksbehandling-uttalelsene |
-| 2 | Identifiser sekundærtemaer basert på paragraftilknytning |
-| 3 | Oppdater tema-tagging i `_index.yaml` eller frontmatter |
-| 4 | Rebuild og verifiser at sivilombudet-uttalelser fordeles bedre |
+- Bygget paragraf→tema-mapping basert på eksisterende tema-fordeling i
+  hypergrafen (hvilke temaer som oftest brukes med hvilke paragrafer)
+- Inkluderte mapping for gamle PBL-1985 seksjoner (§§ 7, 66, 70, 93, 95, 96)
+- Oppdaterte frontmatter i 32 sivilombudet-filer med 45 nye tema-tilordninger
+- 11 filer gjenstår med kun saksbehandling (gamle PBL-referanser uten klar mapping)
 
-**Estimert effekt:** ~100+ forbedrede tema-koblinger
+**Resultat:**
+- Kun saksbehandling: 43 → 11 (74% reduksjon)
+- Sivilombudet med spesifikke temaer: 216 → 248
 
 ---
 
@@ -640,26 +647,21 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 841 |
-| Hyperkanter | ~1 379 |
-| Dokumenter tilkoblet / totalt | 928 / 1 019 (91.1%) |
-| Dokumenter med `source: null` (isolerte) | 91 (8.9%) |
-| PBL-tolkningsuttalelser (rå) | 301 |
-| KDD-tolkningsuttalelser (strukturert) | 704 |
+| Noder i hypergraf | 1 739 |
+| Hyperkanter | 1 440 |
+| Dokumenter tilkoblet / totalt | 927 / 927 (100%) |
+| Dokumenter med `source: null` (isolerte) | 0 (0%) |
+| PBL-tolkningsuttalelser (rå) | 300 |
+| KDD-tolkningsuttalelser (strukturert) | 700 |
 | SAK10-tolkningsuttalelser | 27 |
 | Sivilombudet-uttalelser | 259 |
-| Rettspraksis | 36 (20 HR + 16 LG) |
+| Rettspraksis | 54 (HR + LG) |
 | Rundskriv | 21 |
 | Forarbeider | 7 proposisjoner |
-| Lovparagrafer totalt | 552 (PBL 316, SAK10 101, TEK17 135) |
-| Paragrafer MED dokumenter | 319 / 552 (57.8%) |
-| — PBL §§ med dokumenter | 248 / 316 (78.5%) |
-| — SAK10 §§ med dokumenter | 39 / 101 (38.6%) |
-| — TEK17 §§ med dokumenter | 30 / 135 (22.2%) |
-| Temaer (alle brukt) | 26 |
+| Lovparagrafer totalt | 469 (PBL 236, SAK10 100, TEK17 133) |
+| Paragrafer MED dokumenter | 232 / 469 (49.5%) |
+| Temaer (alle brukt) | 34 |
 | Begreper (alle brukt) | 82 |
-| Dokumenter uten tema | 0 (0%) |
-| Krysslov-dokumenter | 158 (11.6%) |
-| Uløste kryssreferanser | 101 |
+| Uløste kryssreferanser | 0 (101 droppet som eksterne) |
 | SAK10 veiledningstekster | 20 av 20 kapitler |
 | TEK17 veiledningstekster | 2 av 18 kapitler |
