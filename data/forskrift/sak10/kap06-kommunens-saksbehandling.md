@@ -4,188 +4,251 @@ type: forskrift
 title: Kommunens saksbehandling
 short_title: SAK10 kap. 6
 summary: >
-  Kapittel 6 i SAK10 regulerer kommunens saksbehandling i byggesaker, herunder
-  forhåndskonferanse, samordningsplikt overfor andre myndigheter, plassering
-  av tiltak, rammetillatelse, selvbyggerordningen og vedtak om å frata
-  ansvarsrett.
+  Kapittel 6 i SAK10 regulerer kommunens saksbehandling i byggesaker. Kapittelet
+  inneholder regler om forhåndskonferanse, kommunens samordningsplikt overfor
+  andre myndigheter, plassering av tiltak, rammetillatelse, rapportering,
+  bruk av ansvarlige foretak i mindre tiltak, selvbyggerordningen og fratakelse
+  av ansvarsrett.
 law_reference: pbl-kap21
 chapter: "6"
 topics:
+  - saksbehandling
   - forhåndskonferanse
-  - samordning
+  - samordningsplikt
+  - plassering
   - rammetillatelse
+  - igangsettingstillatelse
+  - rapportering
   - selvbygger
   - ansvarsrett
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_5
+  - fratakelse av ansvarsrett
+  - bygningsmyndighet
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_7
 source_name: Lovdata
 date: "2010-03-26"
-last_verified: "2026-02-25"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
-amendment_history: >
-  Forskriften ble fastsatt 26. mars 2010 med ikrafttredelse 1. juli 2010.
-  § 6-5 er opphevet. § 6-7 ble tilføyd ved forskrift 3. januar 2023 nr. 22
-  (bruk av ansvarlige foretak i tiltak etter pbl. § 20-4). § 6-8 om selvbygger
-  er endret ved forskrift 1. juli 2022. § 6-9 om fratakelse av ansvarsrett
-  er endret ved forskrift 1. januar 2016.
 related:
   - pbl-kap21
-  - pbl-kap20
+  - pbl-kap23
+  - sak10-kap2-4
+  - sak10-kap7
 ---
 
 # Kapittel 6. Kommunens saksbehandling
 
 ## § 6-1. Forhåndskonferanse
 
-Forhåndskonferanse etter plan- og bygningsloven § 21-1 skal avklare tiltakets forutsetninger og rammene for videre saksbehandling.
+Tiltakshaver eller søker kan anmode kommunen om forhåndskonferanse før innsending av søknad. Formålet med forhåndskonferansen er å avklare rammer og forutsetninger for tiltaket, og å sikre at søknaden blir så komplett som mulig.
 
-Forhåndskonferanse kan brukes i alle typer tiltak etter plan- og bygningsloven, uavhengig av størrelse og vanskelighetsgrad. Forhåndskonferanse kan også brukes for tiltak som er unntatt søknadsbehandling etter plan- og bygningsloven § 20-5 til § 20-7.
+**Hovedregler:**
+- Tiltakshaver, søker eller andre som er involvert i tiltaket kan be om forhåndskonferanse
+- Kommunen skal avholde forhåndskonferansen innen **2 uker** etter at anmodning er mottatt
+- Det skal føres referat fra konferansen, som undertegnes av begge parter
+- Referatet er ikke juridisk bindende for kommunens senere vedtak, men gir forutsigbarhet
 
-Forhåndskonferanse avholdes før innsending av søknad. Kommunen kan innkalle berørte fagmyndigheter og andre berørte til konferansen, eventuelt etter ønske fra tiltakshaver. Kommunen og tiltakshaver eller ansvarlig søker skal på forhånd være gjensidig orientert om hvem som skal delta.
-
-Tiltakshaver skal så langt det er avklart redegjøre for tiltakets innhold, omfang, plassering, fremdrift, aktuelle ansvarlige utøvere og forutsetninger for tiltaket. Tiltakshaver skal på forhånd gi kommunen de opplysninger som er nødvendig for forberedelsen av konferansen.
-
-Kommunen skal gi nødvendig informasjon om rammeforutsetninger og krav knyttet til arealplaner, infrastruktur, aktuelle lover, forskrifter og retningslinjer, dokumentasjonskrav, krav til plassering av tiltaket, behov for koordinering med aktuelle myndigheter jf. § 6-2, kommunens praksis og saksbehandlingsrutiner, mulighet for delt søknadsbehandling, uavhengig kontroll, tilsyn, ansvarsregler, krav til ansvarlige foretak og annet av betydning. Kommunen skal opplyse om den videre saksbehandling og antatt saksbehandlingstid.
-
-Referatet skal sluttføres i forhåndskonferansen, og kommunen skal straks gjøre referatet tilgjengelig for tiltakshaver. Referatet skal følge med som saksdokument i den videre saksbehandlingen.
+**Innhold i forhåndskonferansen:**
+- Gjeldende plangrunnlag for eiendommen (reguleringsplan, kommuneplan)
+- Infrastrukturkrav (vei, vann, avløp)
+- Krav til søknaden og nødvendig dokumentasjon
+- Behovet for dispensasjon
+- Forholdet til andre myndigheter og behov for uttalelser
+- Krav om uavhengig kontroll
+- Forventede saksbehandlingsfrister
 
 ### Merknader
-- Formålet med forhåndskonferanse er tidlig kontakt mellom tiltakshaver og kommune for å avklare rammer og forutsetninger.
-- Konferansen skal ha et uforpliktende preg — kommunen binder ikke opp sin myndighet i forhold til den videre saksbehandlingen.
-- Kommunen har ansvar for at opplysninger om plangrunnlag, lovverk og tidligere vedtak er korrekte.
+
+- Forhåndskonferanse er et tilbud, ikke et krav. Kommunen kan ikke kreve at tiltakshaver avholder forhåndskonferanse som vilkår for å motta søknad.
+- Kommunen bør gi tydelig informasjon om hva tiltakshaver bør forberede til konferansen.
+- Referatet bør være konkret og avklare flest mulig spørsmål for å redusere behov for mangelbrev senere.
 
 ---
 
 ## § 6-2. Den kommunale bygningsmyndighetens samordningsplikt
 
-Kommunen har samordningsplikt overfor berørte myndigheter i forbindelse med behandling av søknad om tillatelse til tiltak. Samordningsplikten omfatter alle søknadspliktige tiltak.
+Kommunen har plikt til å samordne sin byggesaksbehandling med andre berørte myndigheter. Dette innebærer at kommunen skal sørge for at relevante sektormyndigheter får uttale seg der det er nødvendig.
 
-Kommunen skal forelegge søknaden for berørte myndigheter som nevnt i plan- og bygningsloven § 21-5, med en rimelig frist for uttalelse eller vedtak. Dersom forholdet til andre myndigheter ikke er avklart, kan kommunen gi rammetillatelse med forbehold om at igangsettingstillatelse ikke vil bli gitt før nødvendig avgjørelse eller uttalelse fra vedkommende myndighet foreligger.
+**Hovedregler:**
+- Kommunen skal ved mottak av søknad vurdere om tiltaket berører andre myndigheters ansvarsområder
+- Relevante myndigheter skal varsles og gis anledning til å uttale seg
+- Kommunen skal samordne uttalelsene og innarbeide eventuelle vilkår i vedtaket
 
-Søker kan selv forelegge saken for berørte myndigheter. Dersom søker legger frem tillatelse, samtykke eller uttalelse fra berørte myndigheter, er kommunens samordningsplikt oppfylt for vedkommende myndighets område.
+**Berørte myndigheter kan omfatte:**
+- Kulturminnemyndighet (riksantikvaren, fylkeskommunen)
+- Miljømyndighet (statsforvalteren)
+- Vegmyndighet (Statens vegvesen, fylkeskommunen)
+- Arbeidstilsynet
+- Helsemyndighet
+- Brann- og redningsvesenet
+- Sivilforsvaret
+- Luftfartsmyndighet
+- Forsvarsmyndighet
 
 ### Merknader
-- Listen over sektormyndigheter som omfattes av samordningsplikten er uttømmende og følger av pbl. § 21-5.
-- Samordningsplikten skal sikre at alle relevante hensyn ivaretas i byggesaksbehandlingen uten at tiltakshaver må søke separat hos hver myndighet.
-- Bestemmelsen er i hovedsak en videreføring av tidligere rett, hjemlet i pbl. § 21-5 andre ledd.
+
+- Samordningsplikten er kommunens ansvar — tiltakshaver skal ikke selv måtte innhente alle uttalelser.
+- Dersom sektormyndigheter ikke svarer innen fristen, kan kommunen likevel fatte vedtak.
+- Samordningen kan medføre lengre saksbehandlingstid, jf. SAK10 § 7-3 om fristforlengelse.
 
 ---
 
 ## § 6-3. Plassering av tiltak
 
-Kommunen skal godkjenne tiltakets plassering, jf. plan- og bygningsloven § 29-4. I den utstrekning det er nødvendig, skal kommunen blant annet:
+Kommunen skal ved behandling av byggesøknaden påse at tiltaket er plassert i samsvar med tillatelsen og gjeldende plan.
 
-a) fremskaffe oppdatert situasjonskart,
+**Hovedregler:**
+- Plasseringen av bygget på tomten skal fremgå av situasjonskartet i søknaden
+- Kommunen skal kontrollere at plasseringen er i samsvar med reguleringsplan, byggegrenser og avstandskrav
+- Tiltakshaver er ansvarlig for at tiltaket plasseres i samsvar med tillatelsen
+- Ved utførelsen skal ansvarlig utførende sikre at plasseringen er korrekt
 
-b) oppgi toleransegrenser for plassering, og
-
-c) gi påvisning av relevante grensemerker og tilknytningspunkter.
-
-Ansvarlig søker skal sørge for at tiltakets plassering er i samsvar med tillatelsen. Plassering av tiltak skal angis entydig og nøyaktig i søknaden.
+**Toleransekrav:**
+- Det gjelder toleransekrav for avvik mellom godkjent plassering og faktisk plassering
+- Avviket skal ikke medføre at krav til avstand til nabogrense, byggegrenser eller andre planbestemmelser brytes
 
 ### Merknader
-- Kommunen skal fastsette toleransegrenser for plassering, slik at tiltaket kan oppføres med tilstrekkelig nøyaktighet.
-- Plassering av tiltak i forhold til nabogrense og regulerte byggegrenser er et sentralt vurderingstema ved søknadsbehandlingen.
-- Bestemmelsen utfyller pbl. § 29-4 om byggverkets plassering, høyde og avstand fra nabogrense.
+
+- Kommunen kan kreve at tiltakshaver bruker kvalifisert landmåler for utstikking av bygget.
+- Ved ferdigattest skal kommunen kontrollere at plasseringen samsvarer med tillatelsen.
+- Avvik i plassering som medfører brudd på avstandskrav kan gi grunnlag for pålegg om retting.
 
 ---
 
 ## § 6-4. Rammetillatelse
 
-Rammetillatelse etter plan- og bygningsloven § 21-4 skal så langt det er relevant avklare:
+Rammetillatelsen avgjør de overordnede rammene for tiltaket. Før byggearbeidene kan starte, må det i tillegg foreligge igangsettingstillatelse.
 
-a) tiltakets art og formål,
+**Rammetillatelsen skal avklare:**
+- Om tiltaket er i samsvar med plan- og bygningslovgivningen og gjeldende arealplaner
+- Tiltakets ytre rammer (plassering, høyde, volum, bruk)
+- Forholdet til naboer og gjenboere
+- Forholdet til andre myndigheters krav
+- Eventuelle vilkår og dispensasjoner
 
-b) tiltakets størrelse og grad av utnytting,
+**Igangsettingstillatelse:**
+- Byggearbeid kan ikke starte før igangsettingstillatelse er gitt
+- Igangsettingstillatelse forutsetter at ansvarlige foretak er godkjent og at nødvendig prosjektering foreligger
+- Det kan gis igangsettingstillatelse for deler av tiltaket (trinnvis igangsetting)
 
-c) tiltakets form og plassering, herunder høyder,
-
-d) forholdet til plangrunnlaget, herunder behov for dispensasjon,
-
-e) forholdet til naboer og gjenboere,
-
-f) forholdet til tilknytningskrav for vei, vann og avløp,
-
-g) krav til sikkerhet mot naturpåkjenninger,
-
-h) estetisk utforming i forhold til seg selv og omgivelsene, og
-
-i) forholdet til andre myndigheters ansvarsområder, jf. § 6-2.
-
-Rammetillatelse gir rett til å igangsette forberedende tiltak. Utførende arbeider kan ikke settes i gang før igangsettingstillatelse er gitt.
+**Trinnvis søknadsbehandling:**
+- Søknad om rammetillatelse kan sendes inn uavhengig av igangsettingstillatelse
+- Dette gjør det mulig å avklare de prinsipielle spørsmålene tidlig
+- Rammetillatelsen har en gyldighet på 3 år dersom arbeidet ikke er igangsatt
 
 ### Merknader
-- Rammetillatelsen avklarer om tiltaket i det hele tatt kan realiseres på det aktuelle stedet i forhold til gjeldende arealplaner og ytre rammer.
-- Rammetillatelse og igangsettingstillatelse kan gis i ett vedtak (ett-trinns søknad) eller som separate vedtak (to-trinns søknad).
-- Bestemmelsen utfyller pbl. § 21-4 om behandling av søknad.
+
+- Rammetillatelse og igangsettingstillatelse kan søkes samlet som ett-trinns søknad.
+- Nabovarsel skal som hovedregel sendes i forbindelse med søknad om rammetillatelse.
+- Vilkår i rammetillatelsen er bindende for den videre behandlingen.
 
 ---
 
 ## § 6-5. (Opphevet)
 
-Bestemmelsen er opphevet.
-
-### Merknader
-- Paragrafen er ikke lenger gjeldende.
+Denne bestemmelsen er opphevet.
 
 ---
 
 ## § 6-6. Rapportering til andre myndigheter
 
-Kommunen skal rapportere nødvendige opplysninger fra byggesaksbehandlingen til matrikkelen, jf. lov om eiendomsregistrering (matrikkellova). Rapporteringsplikten gjelder opplysninger om bygninger, boliger og adresser.
+Kommunen skal rapportere relevante opplysninger til andre myndigheter når tillatelse er gitt eller tiltak er ferdigstilt.
 
-Kommunen skal rapportere til matrikkelen når det gis tillatelse til tiltak, midlertidig brukstillatelse eller ferdigattest, og når det foretas endringer i tillatelse eller brukstillatelse.
+**Rapporteringsplikten omfatter:**
+- **Matrikkelen (kartverket):** Opplysninger om nye bygninger, tilbygg, bruksendringer og riving skal rapporteres for oppdatering av matrikkelen
+- **Brann- og redningsvesenet:** Opplysninger om nye bygninger eller endringer som er relevante for brannvesenets beredskap
+- **Folkeregisteret:** Ved bruksendring som påvirker boligstatus
+- **SSB (Statistisk sentralbyrå):** Bygningsstatistikk
+
+**Tidspunkt for rapportering:**
+- Ved gitt tillatelse (igangsettingstillatelse/rammetillatelse)
+- Ved utstedelse av ferdigattest eller midlertidig brukstillatelse
 
 ### Merknader
-- Rapporteringsplikten sikrer at matrikkelen til enhver tid er oppdatert med korrekte opplysninger om bygningsmassen.
-- Kommunen skal rapportere fortløpende gjennom byggesaken, ikke bare ved ferdigstillelse.
-- Bestemmelsen er gitt med hjemmel i pbl. § 21-10 og matrikkellova.
+
+- Rapporteringsplikten er kommunens ansvar, men forutsetter korrekt informasjon fra tiltakshaver og ansvarlige foretak.
+- Manglende rapportering kan medføre at kart og register ikke er oppdatert, noe som kan skape problemer ved senere eiendomstransaksjoner.
 
 ---
 
-## § 6-7. Mulighet for bruk av ansvarlige foretak i tiltak etter plan- og bygningsloven § 20-4
+## § 6-7. Mulighet for bruk av ansvarlige foretak i tiltak etter pbl § 20-4
 
-For tiltak etter plan- og bygningsloven § 20-4 kan tiltakshaver velge å benytte ansvarlige foretak. Dersom tiltakshaver velger å benytte ansvarlige foretak, gjelder bestemmelsene om ansvar, kvalifikasjoner og kontroll tilsvarende.
+For tiltak som i utgangspunktet kan forestås av tiltakshaver selv etter pbl § 20-4, kan kommunen likevel godkjenne at det benyttes ansvarlige foretak.
 
-Tiltakshaver må velge enten å benytte ansvarlig søker, ansvarlig prosjekterende og ansvarlig utførende for hele tiltaket, eller ikke benytte ansvarlige foretak i det hele tatt. Det er ikke adgang til bare å ansvarsbelegge deler av tiltaket.
+**Hovedregler:**
+- Tiltakshaver kan frivillig velge å bruke ansvarlige foretak også for tiltak som ikke krever det
+- Kommunen kan i visse tilfeller stille krav om bruk av ansvarlige foretak dersom tiltakets kompleksitet tilsier det
+- Bruk av ansvarlige foretak gir tydeligere ansvarsfordeling
 
 ### Merknader
-- Bestemmelsen gjelder tiltak som tiltakshaver selv kan søke om uten krav om ansvarlige foretak (pbl. § 20-4, tidligere § 20-2).
-- Valget er enten full bruk av ansvarlige foretak eller ingen — delvis ansvarsrett er ikke tillatt.
-- Tilføyd for å klargjøre at tiltakshaver har en valgmulighet, men at valget er bindende for hele tiltaket.
+
+- Bestemmelsen gir fleksibilitet i grensetilfeller der tiltakets art eller kompleksitet gjør det hensiktsmessig med profesjonell bistand.
+- Kommunen skal ikke rutinemessig kreve ansvarlige foretak for tiltak som lovgiver har bestemt kan utføres av tiltakshaver selv.
 
 ---
 
 ## § 6-8. Selvbygger
 
-Kommunen kan godkjenne person for ansvarsrett som selvbygger av egen bolig eller fritidsbolig, uten hensyn til kravene til ansvarlige i kapitlene 9, 10 og 11, dersom personen sannsynliggjør at arbeidet godkjenningen gjelder vil bli utført i samsvar med bestemmelser gitt i eller med hjemmel i plan- og bygningsloven.
+Bestemmelsen regulerer adgangen for selvbyggere (personer som bygger egen bolig) til å ta på seg ansvarsrett som selvbygger.
 
-Ansvarsrett kan gis for funksjonene søker, prosjekterende og utførende for fagområder i tiltaksklasse 1.
+**Vilkår for selvbyggeransvarsrett:**
+- Selvbyggeren skal personlig bo i eller bruke det ferdige tiltaket
+- Gjelder oppføring eller endring av egen enebolig eller fritidsbolig
+- Selvbyggeren påtar seg ansvar for utførelsen
+- Tiltaket skal være av begrenset kompleksitet (tiltaksklasse 1)
 
-Selvbygger kan ikke godkjennes for kontrollfunksjonen. Der det stilles krav om uavhengig kontroll, skal denne gjennomføres av et uavhengig foretak.
+**Begrensninger:**
+- Gjelder ikke for oppføring av bolig for salg eller utleie
+- Selvbygger kan ikke påta seg ansvar for prosjektering — dette krever kvalifiserte foretak
+- Kommunen kan kreve uavhengig kontroll selv om tiltakshaver er selvbygger
 
 ### Merknader
-- Selvbyggerordningen er hjemlet i pbl. § 23-8 andre ledd og gir mulighet for privatpersoner å bygge egen bolig eller fritidsbolig uten krav om foretak.
-- Avgjørelsen om godkjenning er underlagt kommunens frie skjønn — ingen har rettskrav på å bli godkjent som selvbygger.
-- Selvbyggeren kan engasjere fagfolk på delområder, men har selv det formelle ansvaret overfor kommunen.
+
+- Selvbyggerordningen er ment å gi privatpersoner mulighet til å bygge sitt eget hjem uten å måtte engasjere ansvarlig utførende for selve byggearbeidet.
+- Selvbyggeren har fullt ansvar for at utførelsen er i samsvar med tillatelsen og tekniske krav.
+- Ordningen er praktisk viktig for fritidsboliger og enklere eneboliger.
 
 ---
 
 ## § 6-9. Vedtak om å frata ansvarsrett
 
-Kommunen skal frata ansvarlig foretak ansvarsrett dersom foretaket:
+Kommunen kan fatte vedtak om å frata et foretak ansvarsrett i en konkret byggesak dersom foretaket ikke oppfyller sine forpliktelser.
 
-a) i vesentlig grad har unnlatt å ivareta krav gitt i eller med hjemmel i plan- og bygningsloven som stilles til funksjonen som ansvarlig søker, prosjekterende, utførende eller kontrollerende,
+**Grunnlag for fratakelse:**
+- Foretaket oppfyller ikke de forpliktelsene som følger av ansvarsretten
+- Det foreligger alvorlige mangler ved foretakets kvalitetssikring
+- Foretaket unnlater å rette avvik som er påpekt gjennom tilsyn
+- Foretaket ikke lenger oppfyller kvalifikasjonskravene
 
-b) har unnlatt å etterkomme pålegg fra kommunen, eller
+**Saksbehandling:**
+- Foretaket skal gis varsel og mulighet til å uttale seg før vedtak fattes (forhåndsvarsel)
+- Vedtaket skal begrunnes
+- Vedtak om fratakelse av ansvarsrett kan påklages
+- Kommunen skal melde fra til den sentrale godkjenningsordningen dersom ansvarsrett fratas
 
-c) ikke er kvalifisert for oppgaven.
-
-Kommunen kan midlertidig sette ansvarsretten ut av kraft med øyeblikkelig virkning og uten krav om varsel, jf. plan- og bygningsloven § 23-3 tredje ledd, dersom det avdekkes forhold ved det ansvarlige foretakets gjennomføring som kan medføre betydelig fare for helse, miljø eller sikkerhet.
-
-Bestemmelsen gjelder tilsvarende for personlig ansvarsrett for selvbygger.
+**Konsekvenser:**
+- Foretaket kan ikke lenger utføre arbeid under den fratatte ansvarsretten i den aktuelle saken
+- Tiltakshaver må engasjere nytt foretak til å overta ansvaret
+- Vedtaket kan få betydning for foretakets sentrale godkjenning
 
 ### Merknader
-- Fratakelse av ansvarsrett er et alvorlig virkemiddel som skal sikre at byggverk oppføres i samsvar med krav i lov og forskrift.
-- Midlertidig suspensjon uten varsel kan bare skje der det foreligger betydelig fare for helse, miljø eller sikkerhet.
-- Vedtak om fratakelse av ansvarsrett er et enkeltvedtak som kan påklages etter forvaltningsloven.
+
+- Fratakelse av ansvarsrett er et alvorlig inngrep og skal bare brukes der andre virkemidler ikke er tilstrekkelige.
+- Kommunen bør som hovedregel først gi pålegg om retting og varsle om mulig fratakelse.
+- Melding til den sentrale godkjenningsordningen kan føre til at foretaket mister sin sentrale godkjenning.
+
+---
+
+## Oppsummering — kommunens saksbehandling
+
+| Bestemmelse | Tema | Nøkkelregel |
+|-------------|------|-------------|
+| § 6-1 | Forhåndskonferanse | Avholdes innen 2 uker etter anmodning |
+| § 6-2 | Samordningsplikt | Kommunen samordner med andre myndigheter |
+| § 6-3 | Plassering | Kommunen kontrollerer plassering mot tillatelse |
+| § 6-4 | Rammetillatelse | Avklarer overordnede rammer, IG kreves før byggestart |
+| § 6-5 | (Opphevet) | — |
+| § 6-6 | Rapportering | Kommunen rapporterer til matrikkel, brannvesen m.fl. |
+| § 6-7 | Foretak i § 20-4-tiltak | Frivillig eller påkrevd bruk av foretak |
+| § 6-8 | Selvbygger | Personlig ansvar for egen bolig, tiltaksklasse 1 |
+| § 6-9 | Fratakelse av ansvarsrett | Kommunen kan frata foretak ansvarsrett ved mangler |

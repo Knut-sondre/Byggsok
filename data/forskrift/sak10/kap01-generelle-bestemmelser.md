@@ -1,114 +1,192 @@
 ---
 id: sak10-kap1
 type: forskrift
-title: Generelle bestemmelser
+title: Generelle bestemmelser — formål, definisjoner og virkeområde
 short_title: SAK10 kap. 1
 summary: >
-  Kapittel 1 i SAK10 fastsetter forskriftens formål, sentrale definisjoner,
-  opplysningsplikt for foretak og tiltakshavere, samt virkeområdet for
-  bestemmelser om utvalgte naturtyper og fartøy.
+  Kapittel 1 i SAK10 fastsetter forskriftens formål, definerer sentrale begreper
+  (funksjon, tiltaksklasse, godkjenningsområde, ansvarsområde, faglig ledelse),
+  regulerer opplysningsplikten for foretak og tiltakshavere, og avgrenser
+  virkeområdet for bestemmelser om utvalgte naturtyper og fartøy.
 law_reference: pbl-kap1
 chapter: "1"
 topics:
   - formål
   - definisjoner
+  - tiltakshaver
+  - ansvarlig foretak
+  - funksjon
+  - tiltaksklasse
+  - godkjenningsområde
+  - ansvarsområde
+  - faglig ledelse
   - opplysningsplikt
-  - virkeområde
+  - utvalgte naturtyper
+  - fartøy
+  - husbåt
+  - sentral godkjenning
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_1
 source_name: Lovdata
-date: "2010-03-26"
-last_verified: "2026-02-25"
+date: "2017-07-01"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
-  Forskriften ble fastsatt 26. mars 2010 med ikrafttredelse 1. juli 2010.
-  § 1-2 er endret flere ganger, senest ved forskrift 1. juli 2022 i forbindelse
-  med avviklingen av sentral godkjenningsordning. § 1-4 ble tilføyd ved
-  forskrift 8. mai 2013 nr. 476 (naturmangfoldloven). § 1-5 ble tilføyd
-  ved forskrift 20. april 2020 nr. 803 (fartøy).
+  § 1-5 om virkeområde for fartøy ble tilføyd ved forskrift 8. desember 2016
+  nr. 1635 (i kraft 1. juli 2017). Bestemmelsen kodifiserer langvarig og
+  etablert rett om at husbåter og fartøy brukt til beboelse/næring omfattes
+  av byggesaksbestemmelsene.
 related:
   - pbl-kap1
+  - pbl-kap20
+  - sak10-kap2-4
 ---
 
 # Kapittel 1. Generelle bestemmelser
 
 ## § 1-1. Formål
 
-Forskriften skal sikre gjennomføring av plan- og bygningslovens formål gjennom krav til søknader, saksbehandling, ansvar i byggesaker, gjennomføring av tilsyn, kontroll, samt bestemmelser om overtredelsesgebyr.
+Byggesaksforskriften skal sikre gjennomføring av plan- og bygningslovens formål. Bestemmelsen angir overordnede mål for hele forskriften, inndelt i bokstavene a-f.
+
+**Forskriftens formål er særlig å sikre:**
+
+a) Krav til gode og fullstendige søknader som gir kommunen et riktig bilde av tiltaket
+
+b) Oppgave- og ansvarsfordeling mellom kommune og utbygger, med klare roller for tiltakshaver, ansvarlig søker, prosjekterende, utførende og kontrollerende
+
+c) Effektiv og forsvarlig saksbehandling, tilpasset den enkelte byggesak — saksbehandlingen skal ikke innebære en mer omfattende prosess enn saken krever
+
+d) Forsvarlig gjennomføring av byggesaker, herunder krav til erklæring om ansvarsrett og gjennomføringsplan
+
+e) Gjennomføring av tilsyn og kontroll for å sikre at tiltak oppfyller kravene i plan- og bygningsloven
+
+f) At foretak som opptrer som ansvarlig søker, prosjekterende, utførende eller kontrollerende har tilstrekkelige kvalifikasjoner til å ivareta kravene gitt i eller med hjemmel i plan- og bygningsloven
 
 ### Merknader
-- Formålsbestemmelsen speiler pbl. § 1-1 og understreker at forskriften utfyller lovens regler om byggesaksbehandling, kvalitetssikring og kontroll.
-- Forskriften skal bidra til at byggetiltak blir i samsvar med lov, forskrift og planvedtak, til beste for den enkelte og samfunnet.
-- Bestemmelsen er en overordnet ramme som gir retning for tolkning av øvrige bestemmelser i forskriften.
+
+- Bygningsmyndighetene skal som utgangspunkt bare vurdere forholdet til bestemmelsene gitt i eller i medhold av plan- og bygningsloven. Forholdet til andre lover og kontraktsrettslige forpliktelser skal kommunen som hovedregel ikke ta stilling til.
+- Formålsbestemmelsen gir uttrykk for proporsjonalitetsprinsippet: saksbehandlingen skal tilpasses det konkrete tiltaket.
 
 ---
 
 ## § 1-2. Definisjoner
 
-I forskriften menes med:
+Bestemmelsen definerer sentrale begreper som brukes gjennomgående i forskriften. Definisjonene er gitt med hjemmel i pbl. §§ 21-4, 22-3 og 23-8.
 
-a) *Funksjon*: Rollen som ansvarlig søker, ansvarlig prosjekterende, ansvarlig utførende eller ansvarlig kontrollerende.
+### a) Funksjon
 
-b) *Tiltaksklasse*: Inndeling av oppgaver i tiltaket basert på vanskelighetsgrad, kompleksitet og konsekvenser av mangler og feil.
+En beskrivelse av den rollen et ansvarlig foretak har i en byggesak der det er krav om ansvarsrett. Plan- og bygningsloven deler gjennomføring av tiltak inn i fire funksjoner:
 
-c) *Godkjenningsområde*: Beskrivelse av innhold i en sentral godkjenning som bestemmes av fagområde, funksjon og tiltaksklasse.
+- **Ansvarlig søker** — koordinerer søknaden og er tiltakshavers representant overfor kommunen
+- **Ansvarlig prosjekterende** — prosjekterer tiltaket i samsvar med krav
+- **Ansvarlig utførende** — utfører tiltaket i samsvar med prosjekteringen
+- **Ansvarlig kontrollerende** — kontrollerer prosjektering og utførelse (regnes som én funksjon)
 
-d) *Ansvarsområde*: De oppgaver foretaket ved erklæring påtar seg ansvarsrett for i det aktuelle tiltaket.
+Ett foretak kan ha ansvar for flere funksjoner. Funksjonen som ansvarlig søker kan ikke innehas av flere foretak samtidig, men kan deles mellom prosjekteringsfasen og utførelsesfasen.
 
-e) *Faglig ledelse*: En eller flere personer i foretaket som oppfyller kravene til kvalifikasjoner i kapittel 11, og som har myndighet til å ta beslutninger av betydning for oppfyllelse av krav i plan- og bygningsloven.
+### b) Tiltaksklasse
 
-f) *Organisasjonsplan*: Plan som viser foretakets organisasjonsstruktur, herunder ansvars- og myndighetsfordeling.
+Inndeling av oppgaver i tiltaket basert på vanskelighetsgrad, kompleksitet og konsekvenser av mangler og feil. Det fastsettes tiltaksklasse for alle oppgaver, og det kan inndeles i tre tiltaksklasser. Oppgaver knyttet til det konkrete tiltaket kan plasseres i ulik tiltaksklasse for det enkelte fagområde og funksjon.
+
+### c) Godkjenningsområde
+
+Brukes kun i den sentrale godkjenningsordningen for å beskrive hva godkjenningen omfatter. Et godkjenningsområde bestemmes av kombinasjonen av fagområde, funksjon og tiltaksklasse.
+
+### d) Ansvarsområde
+
+De oppgaver foretaket ved erklæring påtar seg ansvarsrett for i det aktuelle tiltaket. Ansvarsområdet knyttes til den konkrete byggesaken, i motsetning til godkjenningsområdet som er generelt.
+
+### e) Faglig ledelse
+
+En eller flere personer i foretaket som oppfyller kravene til kvalifikasjoner i kapittel 11, og som har myndighet til å ta beslutninger av betydning for oppfyllelse av krav i plan- og bygningsloven ved gjennomføring av søknadspliktige tiltak.
+
+### f) Organisasjonsplan
+
+En plan som viser foretakets organisasjonsstruktur, herunder overordnede relasjoner.
 
 ### Merknader
-- Definisjonene er sentrale for forståelsen av ansvarsrettssystemet i kapittel 9-13.
-- Tiltaksklasse fastsettes for alle oppgaver i et byggetiltak, og danner grunnlaget for krav til foretakets kvalifikasjoner.
-- Bestemmelsen er gitt med hjemmel i pbl. §§ 21-4, 22-3 og 23-8.
+
+- Definisjonene i § 1-2 gjelder for hele forskriften. Andre begreper som brukes i plan- og bygningsloven (som «tiltakshaver», «tiltak», «bygning») er definert i selve loven.
+- Skillet mellom tiltaksklasser har betydning for kravene til foretakenes kvalifikasjoner, jf. SAK10 kap. 11.
 
 ---
 
 ## § 1-3. Opplysningsplikt
 
-Kommunen kan kreve de opplysninger som er nødvendige for tilsyn.
+Bestemmelsen regulerer plikten til å gi opplysninger til kommunen og til Direktoratet for byggkvalitet.
 
-Tiltakshaver og foretak med ansvarsrett plikter, inntil byggesaken er avsluttet, å melde fra til kommunen via søker om endringer som har betydning for tillatelsen og ansvarsretten.
+### Opplysningsplikt i byggesaken
+
+Kommunen kan kreve de opplysninger som er nødvendige for tilsyn. Tiltakshaver og foretak med ansvarsrett plikter, inntil byggesaken er avsluttet, å melde fra til kommunen via ansvarlig søker om endringer som har betydning for tillatelsen og ansvarsretten.
+
+### Opplysningsplikt ved sentral godkjenning
 
 Foretak med sentral godkjenning for ansvarsrett plikter å melde fra til Direktoratet for byggkvalitet om endringer som har betydning for godkjenningen. Endringer skal meldes uten ugrunnet opphold og omfatter blant annet:
 
-a) permanente endringer i foretakets samlede kompetanse,
+a) Permanente endringer i foretakets samlede kompetanse
 
-b) vesentlig omorganisering av foretaket, og
+b) Vesentlig omorganisering av foretaket
 
-c) tvangsavvikling eller konkursbehandling.
+c) Tvangsavvikling eller konkursbehandling
 
 ### Merknader
-- Opplysningsplikten gjelder både overfor kommunen i den enkelte byggesak og overfor Direktoratet for byggkvalitet ved sentral godkjenning.
-- Manglende melding om endringer av betydning for sentral godkjenning kan medføre tilbaketrekking av godkjenningen, jf. SAK10 § 13-6.
-- Bestemmelsen sikrer at kommunen til enhver tid har korrekt informasjon om ansvarlige foretak i pågående byggesaker.
+
+- Manglende melding om endringer av betydning for sentral godkjenning kan føre til at godkjenningen tilbaketrekkes, jf. SAK10 § 13-6.
+- Opplysningsplikten gjelder gjennom hele byggesaken, fra søknad til ferdigattest.
+- Kommunikasjonen med kommunen skal gå via ansvarlig søker, som har samordningsansvaret.
 
 ---
 
 ## § 1-4. Virkeområdet for bestemmelser som omhandler utvalgte naturtyper
 
-Bestemmelsene i denne forskriften som omhandler utvalgte naturtyper gjelder bare dersom det er fastsatt forskrift med hjemmel i lov 19. juni 2009 nr. 100 om forvaltning av naturens mangfold (naturmangfoldloven) § 52 eller § 53 femte ledd, og forekomster av slike naturtyper finnes i kommunen.
+Bestemmelsen avgrenser når særreglene om utvalgte naturtyper i byggesaksforskriften og byggteknisk forskrift kommer til anvendelse.
+
+### Vilkår for anvendelse
+
+Særreglene gjelder bare der det foreligger forekomster av utvalgte naturtyper fastsatt etter:
+
+- **Naturmangfoldloven § 52** — naturtyper vedtatt som utvalgte ved kongelig resolusjon
+- **Naturmangfoldloven § 53 femte ledd** — naturtyper som kommunen har pekt ut i forskrift
+
+### Forholdet til plan
+
+Kommunen skal primært avklare forholdet til utvalgte naturtyper i rettslig bindende plan. Reglene i byggesaken spiller en sekundær rolle. Bestemmelsen kommer til anvendelse der forholdet til utvalgte naturtyper ikke er tilstrekkelig avklart i plan — enten fordi planen er eldre enn forskriften om den utvalgte naturtypen, eller fordi planen er for grovmasket.
+
+### Konsekvenser for byggesaker
+
+Når et tiltak berører utvalgte naturtyper, skal konsekvensene utredes etter krav i byggteknisk forskrift (TEK17) § 9-4 bokstav b. At det «skal tas særskilt hensyn» innebærer at hensynet til den utvalgte naturtypen skal veie tungt i kommunens skjønnsutøvelse, men ikke nødvendigvis ha avgjørende betydning i alle tilfeller.
 
 ### Merknader
-- Utvalgte naturtyper kan være f.eks. slåttemark, kalklindeskog og hule eiker, fastsatt etter naturmangfoldloven.
-- Bestemmelsen begrenser virkeområdet slik at særkravene bare slår inn der det faktisk finnes forekomster av utvalgte naturtyper i den aktuelle kommunen.
-- Tilføyd ved forskrift 8. mai 2013 nr. 476 som følge av endringer i naturmangfoldloven.
+
+- Kommunen som bygningsmyndighet skal sørge for at beslutningen ikke fører til forringelse av naturtypens utbredelse og forekomstenes økologiske tilstand.
+- Ved vurderingen skal det legges vekt på forekomstens betydning for den samlede utbredelse eller kvalitet av naturtypen, og om en tilsvarende forekomst kan etableres eller utvikles på et annet sted.
+- Selv for tiltak unntatt fra søknadsplikt gjelder naturmangfoldlovens krav.
 
 ---
 
 ## § 1-5. Byggesaksbestemmelsenes virkeområde for fartøy
 
-Bestemmelser om byggesaksbehandling, ansvar, kontroll og tilsyn gjelder for:
+Bestemmelsen presiserer i hvilken utstrekning byggesaksbestemmelsene gjelder for fartøy. Tilføyd ved forskrift 8. desember 2016 nr. 1635, i kraft 1. juli 2017, med hjemmel i pbl. § 20-1 andre ledd.
 
-a) husbåter, og
+### Hva omfattes
 
-b) fartøy som ikke brukes til sitt opprinnelige formål, men som benyttes til beboelse, næring eller lignende.
+Byggesaksbestemmelsene gjelder for:
 
-Øvrige fartøy som er i sin alminnelige drift omfattes ikke av byggesaksbestemmelsene i plan- og bygningsloven.
+- **Husbåter** — flytende innretninger brukt til beboelse eller næringsvirksomhet
+- **Fartøy tatt ut av alminnelig drift** og brukt til beboelse, næring eller lignende formål (f.eks. skip brukt som restaurant, hotell, asylmottak eller flotell)
+
+### Hva omfattes IKKE
+
+- Fritidsfartøy, selv om de brukes til sporadisk overnatting
+- Skip i alminnelig skipsfart — kommunen kan ikke bruke pbl. § 29-4 for å nekte eller styre midlertidig oppankring av cruiseskip
+- Øvrige fartøy i ordinær drift
+
+### Begrepet «husbåt»
+
+Det finnes ingen formell definisjon av begrepet husbåt. Det brukes som et samlebegrep for ulike typer flytende innretninger som brukes til beboelse eller næringsvirksomhet. Bestemmelsen kodifiserer langvarig og etablert rett.
 
 ### Merknader
-- Bestemmelsen klargjør at husbåter og fartøy brukt til beboelse eller næring er å anse som byggetiltak etter plan- og bygningsloven.
-- Fartøy i alminnelig maritim drift (f.eks. skip, ferger, fiskebåter) faller utenfor byggesakslovgivningen.
-- Tilføyd ved forskrift 20. april 2020 nr. 803, i kraft 1. mai 2020.
+
+- Dersom kommunen ikke vil tillate skip i alminnelig fart å ankre opp, må det innføres forbud i kommunens planverk.
+- Småbåtloven og fritidsfartøyforskriften gjelder tekniske krav til fartøy og har et annet formål enn plan- og bygningsloven. Det er ingen motstrid mellom regelverkene.
+- Bestemmelsen avklarer en grensedragning som har vært gjenstand for tolkningstvil, jf. departementets tolkningsuttalelse om pålegg og tvangsmulkt for husbåt i Oslo kommune.

@@ -34,21 +34,53 @@ documents:
     covers:
       - pbl-kap19
 
-planned:
   - id: ot-prp-45-2007-2008
-    title: "Ot.prp. nr. 45 (2007-2008) — Om planlegging og byggesaksbehandling (plandelen)"
-    priority: hoey
-    covers:
-      - pbl-del-2
-      - pbl-del-3
-
-  - id: prop-99-l-2013-2014
-    title: "Prop. 99 L (2013-2014) — Endringer i pbl (forenklinger)"
-    priority: middels
+    title: "Ot.prp. nr. 45 (2007-2008) — Byggesaksdelen (kap. 20-32)"
+    file: ot-prp-45-2007-2008.md
+    status: ferdig
     covers:
       - pbl-kap20
       - pbl-kap21
+      - pbl-kap22
+      - pbl-kap27
+      - pbl-kap29
+      - pbl-kap31
+      - pbl-kap32
 
+  - id: prop-99-l-2013-2014
+    title: "Prop. 99 L (2013-2014) — Forenklinger i byggesaksdelen"
+    file: prop-99-l-2013-2014.md
+    status: ferdig
+    covers:
+      - pbl-kap20
+      - pbl-kap22
+      - sak10-kap4
+
+  - id: prop-110-l-2016-2017
+    title: "Prop. 110 L (2016-2017) — Effektive planprosesser og forenklinger"
+    file: prop-110-l-2016-2017.md
+    status: ferdig
+    covers:
+      - pbl-kap19
+      - pbl-kap12
+
+  - id: prop-64-l-2020-2021
+    title: "Prop. 64 L (2020-2021) — Eksisterende byggverk"
+    file: prop-64-l-2020-2021.md
+    status: ferdig
+    covers:
+      - pbl-kap31
+
+  - id: prop-122-l-2009-2010
+    title: "Prop. 122 L (2009-2010) — Justeringer i byggesaksdelen"
+    file: prop-122-l-2009-2010.md
+    status: ferdig
+    covers:
+      - pbl-kap22
+      - pbl-kap23
+      - pbl-kap24
+
+planned:
   - id: nou-2003-24
     title: "NOU 2003:24 — Mer effektiv bygningslovgivning"
     priority: middels

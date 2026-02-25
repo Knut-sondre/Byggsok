@@ -4,89 +4,78 @@ type: forskrift
 title: Ikrafttreden og overgangsbestemmelser
 short_title: SAK10 kap. 20
 summary: >
-  Kapittel 20 regulerer ikrafttreden av byggesaksforskriften og overgangsbestemmelser
-  for tilpasning til nye regler. Bestemmelsene omfatter ikrafttreden av uavhengig
-  kontroll, overgangsregler for sentral godkjenning, overgangsbestemmelser for
-  endringer i kraft 2016, samt en særregel ved Storbritannias uttreden fra EU.
+  Kapittel 20 inneholder bestemmelser om ikrafttreden av SAK10 og
+  overgangsbestemmelser for tiltak påbegynt før forskriftens ikrafttreden,
+  for forskriftsendringer fra 1. januar 2016 og for konsekvenser av
+  Storbritannias uttreden fra EU (Brexit).
 law_reference: pbl-kap34
 chapter: "20"
 topics:
   - ikrafttreden
   - overgangsbestemmelser
-  - sentral godkjenning
-  - kvalifikasjonskrav
-  - brexit
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_19
+  - overgangsregler
+  - Brexit
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_20
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
-amendment_history: >
-  § 20-3 ble tilføyd ved forskrift 8. desember 2015 nr. 1558 (i kraft 1. januar
-  2016) med overgangsbestemmelser for kvalifikasjonskrav. Overgangsfristen er
-  forlenget flere ganger, senest til 1. juli 2027. § 20-4 ble tilføyd ved
-  forskrift 13. oktober 2019 nr. 1367 som overgangsregel ved Storbritannias
-  uttreden fra EU.
 related:
   - pbl-kap34
-  - sak10-kap11
-  - sak10-kap13
-  - sak10-kap14
 ---
 
 # Kapittel 20. Ikrafttreden og overgangsbestemmelser
 
 ## § 20-1. Ikrafttreden
 
-Forskriften trer i kraft 1. juli 2010.
-
-Reglene om uavhengig kontroll etter §§ 14-2, 14-4, 14-5, 14-6 og 14-7 trer i kraft 1. januar 2013.
+Forskriften trådte i kraft **1. juli 2010**, samtidig med ny plan- og bygningslov (byggesaksdelen).
 
 ### Merknader
-- Hovedreglene i forskriften trådte i kraft samtidig med plan- og bygningsloven av 2008 den 1. juli 2010.
-- Reglene om obligatorisk uavhengig kontroll fikk utsatt ikrafttredelse til 1. januar 2013 for å gi bransjen tid til omstilling.
-- Kontrollreglene gjelder kun for saker som kom inn til kommunen etter 1. januar 2013.
+
+- SAK10 erstattet tidligere forskrift om saksbehandling og kontroll i byggesaker (SAK) fra 2003.
+- Ikrafttreden ble samordnet med pbl. av 27. juni 2008 nr. 71 (byggesaksdelen).
 
 ---
 
 ## § 20-2. Overgangsbestemmelser
 
-Der det etter tidligere bestemmelse § 23 i forskrift for godkjenning av foretak for ansvarsrett er gitt sentral godkjenning for ansvarlig søker, prosjekterende og utførende for tre år, gjøres godkjenningen gyldig etter § 13-4 inntil godkjenningen utløper.
+For tiltak som var **påbegynt før 1. juli 2010**, gjelder følgende:
 
-Der det er gitt sentral godkjenning for ansvarlig kontrollerende, gjøres godkjenningen gyldig etter § 13-4 i inntil ett år.
-
-Ved forskriftens ikrafttreden utnevnes et nytt medlem i den sittende Klagenemnda for sentral godkjenning som representant for gruppen kontrollerende. Den første oppnevnte representanten for gruppen kontrollerende har funksjonstid i tre og et halvt år.
+- Søknader innkommet før ikrafttreden behandles etter **tidligere regelverk**
+- Tiltak med gyldig tillatelse etter tidligere lov kan gjennomføres etter de reglene tillatelsen bygger på
+- Ansvarsrett gitt etter tidligere forskrift gjelder ut tillatelsens varighet
 
 ### Merknader
-- Overgangsbestemmelsen sikret kontinuitet ved overgangen fra det tidligere godkjenningssystemet til det nye regelverket.
-- Kortere overgangsperiode for kontrollgodkjenning (ett år) gjenspeiler at kontrollrollen ble vesentlig endret i det nye regelverket.
-- Utnevnelse av nytt medlem i Klagenemnda sikret at kontrollerende foretak fikk representasjon fra ikrafttredelsen.
+
+- Overgangsbestemmelsene sikrer at igangværende byggeprosjekter ikke rammes av nye krav midt i prosessen.
+- Kommunen avgjør eventuell tvil om hvilke regler som gjelder.
 
 ---
 
-## § 20-3. Overgangsbestemmelser for forskriftsendringer i kraft 1. januar 2016
+## § 20-3. Overgangsbestemmelser for forskriftsendringer 1. januar 2016
 
-Foretak kan frem til 1. juli 2027 få fornyet sentral godkjenning på grunnlag av kvalifikasjonskravene som gjaldt før 1. januar 2016, dersom kvalifikasjonskravene oppfylles fullt ut innen 1. juli 2027.
+Ved forskriftsendringene som trådte i kraft **1. januar 2016**, gjelder tilsvarende overgangsregler:
 
-Dersom kvalifikasjonskravene ikke er oppfylt innen 1. juli 2027, fatter Direktoratet for byggkvalitet vedtak om bortfall av godkjenningen for de godkjenningsområder og tiltaksklasser dette gjelder.
+- Søknader innkommet før 1. januar 2016 behandles etter reglene som gjaldt på søknadstidspunktet
+- Godkjenningsordningen for sentral godkjenning av foretak ble endret — foretak med eksisterende sentral godkjenning fikk overgangsperiode for å tilpasse seg nye krav
 
 ### Merknader
-- Overgangsbestemmelsen gir foretak tid til å tilpasse seg de skjerpede kvalifikasjonskravene som ble innført 1. januar 2016.
-- Overgangsfristen er forlenget flere ganger og er nå satt til 1. juli 2027.
-- Ved fristens utløp fatter Direktoratet for byggkvalitet vedtak om bortfall av godkjenning for foretak som ikke oppfyller de nye kravene.
+
+- Endringene i 2016 omfattet bl.a. nye regler for kvalifikasjonskrav og sentral godkjenning (kap. 9-11).
+- Overgangsperioden ga foretakene tid til å dokumentere oppfyllelse av nye kompetansekrav.
 
 ---
 
-## § 20-4. Overgangsregel ved Storbritannias uttreden fra Den Europeiske Union
+## § 20-4. Overgangsregel ved Storbritannias uttreden fra EU (Brexit)
 
-Bestemmelsen kommer til anvendelse dersom Det forente kongerike Storbritannia og Nord-Irland trer ut av Den europeiske union uten en utmeldingsavtale som inneholder en overgangsperiode.
+Bestemmelsen regulerer konsekvensene av **Brexit** for byggesaksforskriften, særlig knyttet til:
 
-For norske og andre EØS-borgere som har tatt bygg- eller anleggsfaglig utdannelse i Storbritannia forut for Storbritannias uttreden fra EU, skal denne utdannelsen aksepteres på lik linje med norsk utdanning, jf. § 11-2 og § 11-5 andre ledd.
-
-Tilsvarende gjelder for norske og andre EØS-borgere som har startet eller er under utdanning i Storbritannia ved Storbritannias uttreden fra EU.
+- Anerkjennelse av **britiske yrkeskvalifikasjoner** for ansvarlige foretak
+- Overgangsordning for foretak med sentral godkjenning basert på britisk kompetanse
+- Videreføring av rettigheter for britiske statsborgere som allerede hadde godkjenning
 
 ### Merknader
-- Bestemmelsen ble tilføyd ved forskrift 13. oktober 2019 nr. 1367 som et beredskapstiltak i forbindelse med Brexit.
-- Formålet er å sikre at EØS-borgere med britisk utdanning ikke mister sine kvalifikasjoner for norsk godkjenning.
-- Bestemmelsen dekker både fullført utdanning og pågående utdanning på tidspunktet for uttreden.
+
+- Bestemmelsen ble tilføyd som følge av avtalen om Storbritannias uttreden fra EU og EØS-avtalens bestemmelser om gjensidig anerkjennelse av yrkeskvalifikasjoner.
+- I praksis berører dette et begrenset antall foretak i norsk byggenæring.

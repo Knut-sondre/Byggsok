@@ -10,12 +10,7 @@ summary: >
   karakter. Illustrert med eksempelet villavogner i strandsonen.
 topics:
   - dispensasjon
-  - vilkår
   - strandsone
-  - villavogner
-  - forholdsmessighet
-  - saklig sammenheng
-  - midlertidig dispensasjon
 source_url: https://www.regjeringen.no/no/dokumenter/vilkar-for-dispensasjon/id2506789/
 source_name: KDD
 date: "2016-01-01"

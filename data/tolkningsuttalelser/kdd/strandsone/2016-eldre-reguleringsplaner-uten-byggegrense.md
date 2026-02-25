@@ -10,12 +10,7 @@ summary: >
   planendring eller ny plan med byggegrense.
 topics:
   - strandsone
-  - 100-metersbeltet
-  - byggeforbud
-  - eldre reguleringsplaner
-  - byggegrense
   - dispensasjon
-  - tolkningsendring
 source_url: https://www.regjeringen.no/no/dokumenter/-1-8-byggeforbudet-i-100-metersbeltet-langs-sjoen---virkning-for-eldre-reguleringsplaner-uten-byggegrense/id2460440/
 source_name: KDD
 date: "2016-06-10"

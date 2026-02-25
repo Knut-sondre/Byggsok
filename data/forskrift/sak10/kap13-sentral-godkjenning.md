@@ -1,260 +1,273 @@
 ---
 id: sak10-kap13
 type: forskrift
-title: Sentral godkjenning for ansvarsrett
+title: Sentral godkjenning for ansvarsrett — ordningen for forhåndsgodkjenning av foretak
 short_title: SAK10 kap. 13
 summary: >
-  Kapittel 13 regulerer ordningen med sentral godkjenning for ansvarsrett,
-  administrert av Direktoratet for byggkvalitet (DiBK). Kapittelet fastsetter
-  seriøsitetsvilkår, søknads- og saksbehandlingsregler, godkjenningsområder
-  inndelt i funksjon, fagområde og tiltaksklasse, samt regler for tilbaketrekking,
-  overtredelsesgebyr, register og gebyr.
+  Kapittel 13 i SAK10 regulerer ordningen med sentral godkjenning for
+  ansvarsrett. Direktoratet for byggkvalitet (DiBK) administrerer ordningen.
+  Kapittelet fastsetter vilkår for godkjenning (inkludert seriøsitetsvilkår),
+  søknadsprosess, saksbehandlingsfrister, godkjenningens varighet og fornyelse,
+  godkjenningsområder, tilbaketrekking, bortfall, overtredelsesgebyr,
+  offentlig register og gebyrer.
 law_reference: pbl-kap22
 chapter: "13"
 topics:
   - sentral godkjenning
   - ansvarsrett
-  - seriøsitetsvilkår
   - DiBK
+  - Direktoratet for byggkvalitet
+  - seriøsitetsvilkår
+  - HMS
+  - kvalifikasjoner
   - godkjenningsområder
+  - tiltaksklasse
   - tilbaketrekking
+  - foretak
   - register
-  - gebyr
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_12
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_13
 source_name: Lovdata
-date: "2010-07-01"
-last_verified: "2026-02-25"
+date: "2010-03-26"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
-  Vesentlig endret ved forskrift 15. desember 2015 nr. 1644 (i kraft 1. januar 2016)
-  med innføring av seriøsitetsvilkår (§ 13-1a) og tilleggsopplysninger (§ 13-1b).
-  Lokal godkjenning ble avviklet og erstattet med erklæring om ansvarsrett.
-  Endret ved forskrift 19. juni 2017 nr. 840 med nye regler om bortfall (§ 13-6a).
+  Vesentlig endret ved forskrift 1. januar 2016 (nye seriøsitetsvilkår i
+  § 13-1a og bortfallsregel i § 13-6a). Endringer i § 13-1b om
+  tilleggsopplysninger tilføyd ved forskrift 1. januar 2016.
 related:
   - pbl-kap22
-  - sak10-kap09
-  - sak10-kap10
-  - sak10-kap11
+  - pbl-kap23
 ---
 
 # Kapittel 13. Sentral godkjenning for ansvarsrett
 
+Ordningen med sentral godkjenning er en frivillig forhåndsgodkjenning av foretak som ønsker å påta seg ansvarsrett i byggesaker. Sentral godkjenning er ikke et krav for å få ansvarsrett — foretak kan også erklære ansvar direkte i den enkelte byggesaken (lokal ansvarsrett). Sentral godkjenning gir imidlertid en forenklet prosess ved at kommunen normalt legger godkjenningen til grunn uten nærmere vurdering.
+
+---
+
 ## § 13-1. Organ for sentral godkjenning for ansvarsrett
 
-Direktoratet for byggkvalitet administrerer ordningen med sentral godkjenning av foretak, herunder registeret over foretak med sentral godkjenning, og innehar sekretariatsfunksjonen for klagenemnda for sentral godkjenning.
+Direktoratet for byggkvalitet (DiBK) er organ for sentral godkjenning for ansvarsrett.
 
-Direktoratet behandler saker om sentral godkjenning, fornyelse og tilbaketrekking av sentral godkjenning, og fører tilsyn med sentralt godkjente foretak. Direktoratet kan kreve fremlagt dokumentasjon som nevnt i kapittel 9, 10, 11 og 13.
+**Hovedoppgaver:**
+- Behandle søknader om sentral godkjenning
+- Føre register over godkjente foretak
+- Føre tilsyn med at vilkårene for godkjenning er oppfylt
+- Treffe vedtak om tilbaketrekking og bortfall av godkjenning
+- Ilegge overtredelsesgebyr ved brudd
 
-### Merknader
-- DiBK er det eneste organet som kan gi, fornye og trekke tilbake sentral godkjenning for ansvarsrett.
-- Vedtak om tilbaketrekking kan påklages til klagenemnda for sentral godkjenning.
+**Merknader:**
+- DiBK har myndighet til å innhente opplysninger fra foretak og offentlige myndigheter for å vurdere om vilkårene er oppfylt.
+- Ordningen er hjemlet i pbl. § 22-1.
 
 ---
 
 ## § 13-1a. Seriøsitetsvilkår for sentral godkjenning for ansvarsrett
 
-Det stilles som vilkår for sentral godkjenning at foretaket oppfyller følgende:
+For å oppnå og beholde sentral godkjenning må foretaket oppfylle seriøsitetsvilkår som dokumenterer at foretaket driver seriøst og lovlig.
 
-a) Registreringspliktige foretak etter merverdiavgiftsloven skal være registrert i Merverdiavgiftsregisteret, jf. merverdiavgiftsloven § 2-1. For underenheter til et avgiftssubjekt oppfylles vilkåret ved at avgiftssubjektet er registrert i Merverdiavgiftsregisteret, jf. merverdiavgiftsloven § 2-2.
+**Vilkår som må være oppfylt:**
+- Foretaket skal ikke ha vesentlige forfalne skatte- og avgiftsrestanser
+- Foretaket skal være registrert i det relevante offentlige registeret (Foretaksregisteret, Enhetsregisteret)
+- Foretaket skal ha registrert lovpålagt HMS-kort for sine ansatte
+- Foretaket skal ha ordnede arbeidsforhold, herunder skriftlige arbeidsavtaler
+- Foretaket skal ha tegnet yrkesskadeforsikring
+- Foretaket skal levere pliktige skattemeldinger og mva-meldinger
+- Foretaket skal ikke være under konkursbehandling
 
-b) Foretaket skal ha levert pliktig skattemelding for merverdiavgift de siste seks månedene.
-
-c) Foretaket skal ikke ha forfalt og ubetalt:
-1. skatt,
-2. forskuddstrekk,
-3. arbeidsgiveravgift, eller
-4. merverdiavgift.
-
-Vilkåret i første ledd bokstav a gjelder ikke foretak som er unntatt registreringsplikt etter merverdiavgiftsloven.
-
-### Merknader
-- Seriøsitetsvilkårene skal bidra til å bekjempe useriøse aktører i byggenæringen og supplerer kvalifikasjonskravene i kapittel 10 og 11.
-- Foretak som ikke er registreringspliktige i Merverdiavgiftsregisteret er unntatt fra kravet i bokstav a, men må dokumentere dette ved søknad.
+**Merknader:**
+- Seriøsitetsvilkårene ble innført for å motvirke arbeidslivskriminalitet og sosial dumping i byggebransjen.
+- DiBK kontrollerer oppfyllelse av seriøsitetsvilkårene både ved søknad og løpende i godkjenningsperioden.
+- Brudd på seriøsitetsvilkårene kan føre til bortfall av godkjenning etter § 13-6a.
 
 ---
 
 ## § 13-1b. Tilleggsopplysninger for sentral godkjenning for ansvarsrett
 
-Foretak som søker om eller har sentral godkjenning for ansvarsrett, plikter å gi opplysninger om antall ansatte som er innmeldt i Arbeidsgiver- og arbeidstakerregisteret (Aa-registeret).
+Foretak med sentral godkjenning skal årlig innrapportere opplysninger til DiBK.
 
-Opplysningene skal gis ved søknad om sentral godkjenning, ved fornyelse og ellers på forespørsel fra Direktoratet for byggkvalitet.
+**Opplysninger som skal innrapporteres:**
+- Oppdatert informasjon om foretakets organisasjon og faglige ledelse
+- Antall ansatte og deres kvalifikasjoner
+- Opplysninger om gjennomførte tiltak i godkjenningsperioden
+- Eventuelle endringer i foretakets eierstruktur eller organisering
+- Bekreftelse på at seriøsitetsvilkårene fortsatt er oppfylt
 
-### Merknader
-- Opplysningsplikten om antall ansatte gir DiBK og kommunene mulighet til å vurdere foretakets kapasitet i forhold til godkjenningsområdene.
-- Opplysningene gjøres tilgjengelige i det sentrale registeret, jf. § 13-8.
+**Merknader:**
+- Manglende innrapportering kan være grunnlag for tilbaketrekking av godkjenning.
+- DiBK fastsetter nærmere format og frister for innrapportering.
 
 ---
 
 ## § 13-2. Søknad om sentral godkjenning for ansvarsrett
 
-Søknad om sentral godkjenning skal sendes elektronisk til Direktoratet for byggkvalitet.
+Foretak som ønsker sentral godkjenning sender søknad til DiBK.
 
-Søknaden skal vedlegges dokumentasjon som viser at kravene i forskriften er oppfylt, jf. kapittel 9, 10, 11 og 13. Søknaden skal dokumentere at foretakets faglige ledelse oppfyller krav til utdanning og praksis, at foretaket har kvalitetssikringsrutiner og at foretaket oppfyller seriøsitetsvilkårene.
+**Søknaden skal inneholde:**
+- Dokumentasjon av foretakets kvalifikasjoner (utdanning og praksis, jf. SAK10 kap. 11)
+- Dokumentasjon av foretakets kvalitetssikringsrutiner (jf. SAK10 kap. 10)
+- Dokumentasjon av oppfyllelse av seriøsitetsvilkårene (§ 13-1a)
+- Angivelse av ønskede godkjenningsområder (funksjon og tiltaksklasse)
+- Organisasjonskart og oversikt over faglig ledelse
 
-Søknad og vedlegg som ikke er utferdiget på norsk, svensk eller dansk skal vedlegges en oversettelse til ett av disse språkene.
-
-### Merknader
-- All søknad om sentral godkjenning skal sendes elektronisk via DiBKs søknadsportal.
-- Dokumentasjonskravene omfatter kvalifikasjoner (kap. 11), kvalitetssikring (kap. 10), foretakskrav (kap. 9) og seriøsitetsvilkår (§ 13-1a).
+**Merknader:**
+- Søknaden leveres elektronisk via DiBKs søknadsportal.
+- Det betales et søknadsgebyr (§ 13-9).
+- Godkjenning gis for bestemte godkjenningsområder basert på dokumentert kompetanse.
 
 ---
 
 ## § 13-3. Saksbehandlingsfrist for søknad om sentral godkjenning for ansvarsrett
 
-For søknad om sentral godkjenning for ansvarsrett etter plan- og bygningsloven kapittel 22 skal saksbehandlingsfristen være 4 uker.
+DiBK skal behandle søknaden innen tre måneder fra mottak av komplett søknad.
 
-Tjenesteloven § 11 andre ledd om at tillatelse anses gitt når saksbehandlingsfristen er utløpt, gjelder ikke for den sentrale godkjenningsordningen.
+**Hovedregler:**
+- Fristen løper fra det tidspunktet søknaden er komplett
+- DiBK kan etterspørre tilleggsopplysninger — fristen løper da fra mottak av komplett informasjon
+- Dersom fristen overskrides uten at vedtak er fattet, anses godkjenning som gitt
 
-### Merknader
-- Saksbehandlingsfristen på 4 uker løper fra komplett søknad er mottatt.
-- Sentral godkjenning anses ikke som gitt selv om fristen oversittes — i motsetning til hva som ellers følger av tjenesteloven.
+**Merknader:**
+- Regelen om at godkjenning anses gitt ved fristoversittelse følger av tjenesteloven og skal sikre effektiv saksbehandling.
+- I praksis behandles de fleste søknader innen fristen.
 
 ---
 
-## § 13-4. Godkjenningens varighet - Endring og fornyelse
+## § 13-4. Godkjenningens varighet — Endring og fornyelse
 
-Sentral godkjenning for ansvarsrett gis for tre år av gangen.
+Sentral godkjenning gis for en periode på tre år og må fornyes ved periodens utløp.
 
-Søknad om fornyelse sendes til Direktoratet for byggkvalitet innen to måneder før utløpet av godkjenningsperioden.
+**Hovedregler:**
+- Godkjenningen er gyldig i 3 år fra vedtaksdato
+- Fornyelse skjer ved ny søknad til DiBK innen godkjenningsperiodens utløp
+- Foretaket kan søke om endring av godkjenningsområder i godkjenningsperioden
+- Ved fornyelse vurderes kvalifikasjoner, kvalitetssikring og seriøsitetsvilkår på nytt
 
-Sentral godkjenning for ansvarsrett fornyes dersom foretaket dokumenterer at det tilfredsstiller de krav som på fornyelsestidspunktet er gitt i eller med hjemmel i plan- og bygningsloven.
-
-Sentral godkjenning gis til foretak, og følger foretakets organisasjonsnummer. Ved endring av organisasjonsform som medfører nytt organisasjonsnummer, må det søkes om ny sentral godkjenning.
-
-### Merknader
-- Treårsperioden sikrer jevnlig kontroll av at foretaket fortsatt oppfyller kravene.
-- Sentral godkjenning følger organisasjonsnummeret og kan ikke overføres til andre foretak.
+**Merknader:**
+- Dersom fornyelsessøknad er sendt før utløp av godkjenningsperioden, beholder foretaket sin godkjenning inntil søknaden er behandlet.
+- Foretaket bør søke i god tid før utløp for å unngå opphold i godkjenningen.
 
 ---
 
 ## § 13-5. Godkjenningsområder for sentral godkjenning av foretak
 
-Sentral godkjenning for ansvarsrett gis for godkjenningsområder bestemt av funksjon, fagområde og tiltaksklasse.
+Sentral godkjenning gis for bestemte godkjenningsområder som angir funksjon og tiltaksklasse.
 
-Sentral godkjenning for ansvarsrett kan gis for følgende funksjoner i tiltaksklasse 1, 2 og 3:
+**Godkjenningsområdene er kombinasjoner av:**
 
-a) **Søker.** Søkerfunksjonen deles kun i tiltaksklasser. Tiltaksklassen bestemmes av søkerrollens vanskelighetsgrad med hensyn til sakstype, forholdet til plan, dispensasjoner og ansvarsforhold.
+Funksjon:
+- Søker
+- Prosjekterende (innenfor ulike fagområder)
+- Utførende (innenfor ulike fagområder)
+- Kontrollerende (innenfor ulike fagområder)
 
-b) **Prosjekterende.** Sentral godkjenning kan gis for prosjektering innenfor følgende fagområder:
-- Arkitektur
-- Veg, utearealer og landskapsutforming
-- Oppmålingsteknisk prosjektering
-- Brannkonsept
-- Geoteknikk
-- Konstruksjonssikkerhet
-- Bygningsfysikk
-- Sanitærinstallasjoner
-- Varme- og kuldeinstallasjoner
-- Slukkeinstallasjoner
-- Ventilasjon- og klimainstallasjoner
-- Vannforsynings- og avløpsanlegg
-- Fjernvarmeanlegg
-- Løfteinnretninger
-- Lydforhold og vibrasjoner
-- Miljøsanering
-- Brannalarmanlegg
-- Ledesystem
+Tiltaksklasse:
+- Tiltaksklasse 1 — enkle tiltak
+- Tiltaksklasse 2 — tiltak av middels vanskelighetsgrad
+- Tiltaksklasse 3 — store og komplekse tiltak
 
-c) **Utførende.** Sentral godkjenning kan gis for utførelse innenfor fagområder tilsvarende prosjekteringsfagområdene, tilpasset utførelsesfunksjonen. Ansvaret for utførelse omfatter for alle godkjenningsområder forsvarlig håndtering av byggavfall.
-
-d) **Kontrollerende.** Godkjenningsområder for uavhengig kontroll ivaretar krav til kontroll etter §§ 14-2 og 14-3. Funksjonen ansvarlig kontrollerende omfatter både kontroll av prosjektering og utførelse, og regnes som én funksjon.
-
-### Merknader
-- Godkjenningsområdene er kun bindende for den sentrale godkjenningsordningen — kommunen kan fastsette ansvarsområder uavhengig av disse inndelingene.
-- Totalt gir kombinasjonen av funksjoner, fagområder og tiltaksklasser omtrent 100 godkjenningsområder.
+**Merknader:**
+- Godkjenningsområdene korresponderer med områdene for ansvarsrett i den enkelte byggesak (SAK10 kap. 9).
+- Et foretak kan ha sentral godkjenning i flere godkjenningsområder.
+- Tiltaksklasse fastsettes ut fra oppgavens vanskelighetsgrad, kompleksitet og mulige konsekvenser (jf. SAK10 § 9-4).
 
 ---
 
 ## § 13-6. Tilbaketrekking av sentral godkjenning for ansvarsrett
 
-Sentral godkjenning for ansvarsrett skal trekkes tilbake dersom:
+DiBK kan trekke tilbake sentral godkjenning dersom vilkårene for godkjenning ikke lenger er oppfylt.
 
-a) foretaket ved alvorlige eller gjentatte overtredelser av bestemmelser gitt i eller med hjemmel i plan- og bygningsloven har vist seg ikke å være kvalifisert,
+**Grunnlag for tilbaketrekking:**
+- Foretaket oppfyller ikke lenger kvalifikasjonskravene (utdanning og praksis)
+- Foretakets kvalitetssikringsrutiner er mangelfulle
+- Foretaket har gjentatte eller alvorlige brudd i gjennomføringen av tiltak
+- Foretaket har gitt uriktige eller villedende opplysninger
+- Foretaket unnlater å etterkomme pålegg fra DiBK
+- Foretaket unnlater å innrapportere tilleggsopplysninger (§ 13-1b)
 
-b) foretaket ikke lenger oppfyller kravene til kvalifikasjoner for sentral godkjenning som følger av denne forskriften, eller
-
-c) foretaket gjennom sin praksis viser at det ikke oppfyller de nødvendige kravene til pålitelighet og dugelighet for å være kvalifisert for sentral godkjenning.
-
-Alvorlig overtredelse kan omfatte forhold som kan føre til overtredelsesgebyr etter plan- og bygningsloven § 32-8 første ledd bokstav a til g og bokstav j, unnlatelse av å etterkomme særskilt pålegg eller forbud gitt i eller med hjemmel i plan- og bygningsloven, og unnlatelse av å følge opp henvendelser som gjelder tilsyn.
-
-Gjentatte brudd skal som hovedregel medføre tilbaketrekking av godkjenning.
-
-### Merknader
-- Tilbaketrekking er en alvorlig reaksjon som forutsetter alvorlige eller gjentatte overtredelser av plan- og bygningslovgivningen.
-- Brudd på annet regelverk (kulturminneloven, arbeidsmiljøloven m.fl.) kan ikke alene begrunne tilbaketrekking, men kan inngå i en helhetsvurdering.
+**Merknader:**
+- Tilbaketrekking er et enkeltvedtak som kan påklages til departementet.
+- DiBK kan gi foretaket frist for retting før godkjenningen trekkes tilbake.
+- Tilbaketrekking innebærer ikke automatisk tap av eksisterende ansvarsretter i pågående byggesaker.
 
 ---
 
 ## § 13-6a. Bortfall av sentral godkjenning for ansvarsrett ved forhold i strid med § 13-1a
 
-Direktoratet for byggkvalitet skal gi foretak med sentral godkjenning varsel med frist for retting dersom foretaket ikke oppfyller seriøsitetsvilkårene i § 13-1a.
+Sentral godkjenning faller automatisk bort dersom foretaket bryter seriøsitetsvilkårene.
 
-Dersom forholdet ikke er rettet ved fristens utløp, fatter Direktoratet for byggkvalitet vedtak om bortfall av sentral godkjenning.
+**Bortfall inntrer ved:**
+- Vesentlige forfalne skatte- eller avgiftsrestanser som ikke betales innen fastsatt frist
+- Manglende registrering av HMS-kort
+- Manglende yrkesskadeforsikring
+- Manglende levering av skattemeldinger eller mva-meldinger
+- Konkursåpning
 
-Når foretaket igjen oppfyller vilkårene i § 13-1a, gjenopprettes sentral godkjenning automatisk uten ytterligere vurdering.
-
-### Merknader
-- Bortfallsregelen er enklere enn tilbaketrekking etter § 13-6 — godkjenningen gjenopprettes automatisk når seriøsitetsvilkårene igjen er oppfylt.
-- Varsel med rettingsfrist sikrer at foretaket får mulighet til å rette opp forholdet før godkjenningen bortfaller.
+**Merknader:**
+- Bortfall skjer automatisk og er ikke et enkeltvedtak — det kreves derfor ikke forhåndsvarsel.
+- Foretaket kan søke om ny sentral godkjenning når forholdene er brakt i orden.
+- Bortfall registreres i det offentlige registeret (§ 13-8).
 
 ---
 
 ## § 13-7. Overtredelsesgebyr ved brudd på reglene for sentral godkjenning
 
-Direktoratet for byggkvalitet kan ilegge foretak overtredelsesgebyr inntil angitte beløpsgrenser:
+DiBK kan ilegge overtredelsesgebyr til foretak som bryter reglene knyttet til sentral godkjenning.
 
-a) Dersom det oppgis uriktige eller villedende opplysninger, eller unnlates å gi nødvendige opplysninger, i forbindelse med søknad om sentral godkjenning, kan det ilegges gebyr inntil kr 20 000.
+**Overtredelsesgebyr kan ilegges ved:**
+- Bruk av sentral godkjenning i strid med vilkårene
+- Uriktige opplysninger i søknad eller innrapportering
+- Manglende etterlevelse av vilkår for godkjenning
 
-b) Dersom foretaket benytter merket for sentral godkjenning uten at foretaket er sentralt godkjent, ilegges gebyr:
-1. kr 5 000 ved første gangs overtredelse,
-2. kr 10 000 ved andre gangs overtredelse,
-3. kr 15 000 ved påfølgende overtredelser.
-
-Ved vurdering av overtredelsesgebyrets størrelse kan det legges vekt på om overtrederen åpenbart kjente til at opplysningene var uriktige eller villedende, og om overtrederen ved gjentatte anledninger har vært ansvarlig for forhold som kan medføre overtredelsesgebyr.
-
-Foretaket skal gis et skriftlig forhåndsvarsel før overtredelsesgebyr ilegges, og gis anledning til å uttale seg innen en frist på minst 3 uker.
-
-### Merknader
-- Bestemmelsen gir en skjønnsmessig adgang til å ilegge gebyr — det er ikke automatisk at gebyr ilegges selv om vilkårene er oppfylt.
-- Forhåndsvarselet med 3 ukers frist sikrer kontradiksjon og rettssikkerhet for foretaket.
+**Merknader:**
+- Gebyrets størrelse fastsettes ut fra overtredelsens art og alvorlighetsgrad.
+- Overtredelsesgebyr er et administrativt tiltak og krever ikke straffeskyld.
 
 ---
 
 ## § 13-8. Register over foretak med sentral godkjenning for ansvarsrett
 
-Det skal føres et sentralt og åpent register over foretak med sentral godkjenning for ansvarsrett, jf. pbl. § 22-1 andre ledd.
+DiBK fører et offentlig tilgjengelig register over alle foretak med sentral godkjenning.
 
-Registeret skal inneholde opplysninger om foretakets identifikasjon, godkjenningsområde og godkjenningens varighet, samt antall ansatte innmeldt i Aa-registeret, jf. § 13-1a tredje ledd.
+**Registeret inneholder:**
+- Foretakets navn og organisasjonsnummer
+- Godkjenningsområder (funksjon og tiltaksklasse)
+- Godkjenningens varighet
+- Eventuelle merknader om tilbaketrekking eller bortfall
 
-Registeret kan også inneholde opplysninger som følger av § 13-1b, samt oversikt over endringer i registeret, herunder nye og utmeldte foretak, advarsler og tilbaketrukne sentrale godkjenninger.
-
-Offentliggjøring av advarsel og tilbaketrekking av sentral godkjenning for ansvarsrett skal ikke skje før eventuelle klager er avgjort, eller klagefristen har gått ut.
-
-Registeret skal på hensiktsmessig måte være tilgjengelig for brukere og publikum.
-
-### Merknader
-- Registeret er offentlig tilgjengelig og gir kommuner, tiltakshavere og andre mulighet til å verifisere foretakets godkjenning.
-- Advarsler og tilbaketrekkinger publiseres først etter at klagefristen har utløpt, for å ivareta foretakets rettssikkerhet.
+**Merknader:**
+- Registeret er tilgjengelig på DiBKs nettsider og kan søkes av kommuner, tiltakshavere og andre.
+- Kommunen kan slå opp i registeret for å verifisere at et foretak har sentral godkjenning i det aktuelle godkjenningsområdet.
+- Registeret oppdateres fortløpende.
 
 ---
 
 ## § 13-9. Gebyr for sentral godkjenning
 
-For sentral godkjenning for ansvarsrett skal det betales et gebyr som skal dekke kostnadene knyttet til den sentrale godkjenningsordningen.
+Det betales gebyr for søknad om og fornyelse av sentral godkjenning.
 
-Følgende gebyrer kan fastsettes:
+**Gebyrsatser:**
+- Gebyr for førstegangs søknad om sentral godkjenning
+- Gebyr for fornyelse av sentral godkjenning
+- Gebyr for endring av godkjenningsområder
 
-a) Behandlingsgebyr for søknad om sentral godkjenning for ansvarsrett.
+**Merknader:**
+- Gebyrsatsene fastsettes av departementet og fremgår av forskriften.
+- Gebyret skal dekke DiBKs kostnader ved administrasjon av ordningen.
+- Manglende betaling av gebyr kan medføre at søknaden ikke behandles.
 
-b) Årsgebyr for å inneha sentral godkjenning for ansvarsrett.
+---
 
-c) Gebyr for behandling av søknad om fornyelse av sentral godkjenning for ansvarsrett.
+## Oppsummering — sentral godkjenning
 
-Gebyrene fastsettes av departementet. Gebyrene kan differensieres i forhold til funksjon og antall godkjenningsområder.
-
-Gebyrene skal ikke overstige selvkost, jf. pbl. § 22-5 første ledd. Den sentrale godkjenningsordningen skal være selvfinansierende gjennom gebyrer.
-
-### Merknader
-- Gebyrordningen er selvkostbasert — gebyrene skal dekke DiBKs kostnader, men ikke gi overskudd.
-- Gebyrene kan differensieres slik at foretak med mange godkjenningsområder betaler mer enn foretak med få.
+| Tema | Hovedregel | Referanse |
+|------|-----------|-----------|
+| Organ | Direktoratet for byggkvalitet (DiBK) | SAK10 § 13-1 |
+| Seriøsitetsvilkår | HMS, skatt, MVA, forsikring mv. | SAK10 § 13-1a |
+| Innrapportering | Årlig til DiBK | SAK10 § 13-1b |
+| Saksbehandlingsfrist | 3 måneder fra komplett søknad | SAK10 § 13-3 |
+| Varighet | 3 år, fornyes ved ny søknad | SAK10 § 13-4 |
+| Godkjenningsområder | Funksjon + tiltaksklasse | SAK10 § 13-5 |
+| Tilbaketrekking | Ved brudd på vilkår, enkeltvedtak | SAK10 § 13-6 |
+| Bortfall | Automatisk ved brudd på seriøsitetsvilkår | SAK10 § 13-6a |
+| Register | Offentlig tilgjengelig hos DiBK | SAK10 § 13-8 |

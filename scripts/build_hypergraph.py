@@ -46,13 +46,9 @@ DATA_SCAN_DIRS = [
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
-# NOTE: PBL tolkningsuttalelser are now read from data/tolkningsuttalelser/kdd/
-# (704 structured files with frontmatter) via process_kdd_source(), not from
-# the raw files in tolkningsuttalelser/pbl/.  The raw files are kept as
-# reference material for future expansion.
 LAW_SOURCES = [
-    {"id": "sak10", "dir": TOLKNINGSUTTALELSER_DIR / "SAK10", "label": "Byggesaksforskriften (SAK10)"},
-    {"id": "sivilombudet", "dir": TOLKNINGSUTTALELSER_DIR / "sivilombudet", "label": "Sivilombudet"},
+    {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
+    # SAK10 and Sivilombudet are now processed via process_kdd_source() from data/tolkningsuttalelser/
 ]
 
 # Known legal concepts to extract from document text.
@@ -142,9 +138,14 @@ RE_PARAGRAPH = re.compile(
 )
 
 # Match SAK10 references — allow "(SAK10)" or similar between keyword and §
+# "SAK" alone (without "10") is matched when followed by § X-Y (SAK10 format);
+# old SAK used single-number §§ (e.g. § 5) so X-Y format is unambiguous.
+# "forskrift om byggesak" with optional date/nr between name and § is also matched.
 RE_SAK10 = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften)"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§\s*(\d{1,2}-\d{1,2})",
     re.IGNORECASE,
 )
@@ -159,12 +160,14 @@ RE_TEK = re.compile(
 
 # Patterns that indicate a § is NOT a pbl reference (SAK/TEK/other law context)
 RE_NON_PBL_CONTEXT = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
     r"forvaltningsloven|fvl\.|eierseksjonsloven|veglova|naturmangfoldloven|"
     r"jordskiftelova|friluftsloven|forurensningsloven|kulturminneloven|"
     r"havne-\s*og\s*farvannsloven|matrikkellova|grannelova|"
-    r"forskrift\s+om\s+byggesak)"
+    r"forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§",
     re.IGNORECASE,
 )
@@ -492,6 +495,31 @@ KDD_TOPIC_TO_THEME = {
     "planbehandling": "plankrav",
     "arealforvaltning": "plankrav",
     "byggegrense": "strandsone",
+    # Direct theme mappings (used by SAK10 and Sivilombudet sources)
+    "ansvarsrett": "ansvarsrett",
+    "avstand-hovedregel": "avstand-hovedregel",
+    "avstand-spesialtiltak": "avstand-spesialtiltak",
+    "bortfall-av-tillatelse": "bortfall-av-tillatelse",
+    "bruksendring": "bruksendring",
+    "eksisterende-byggverk": "eksisterende-byggverk",
+    "estetikk": "estetikk",
+    "ferdigattest": "ferdigattest",
+    "fradeling": "fradeling",
+    "frittliggende-smaabygg": "frittliggende-smaabygg",
+    "gebyr": "gebyr",
+    "grad-av-utnytting": "grad-av-utnytting",
+    "infrastruktur-tilknytning": "infrastruktur-tilknytning",
+    "midlertidige-tiltak": "midlertidige-tiltak",
+    "nabosamtykke-plassering": "nabosamtykke-plassering",
+    "nabovarsling": "nabovarsling",
+    "naturfare": "naturfare",
+    "plankrav": "plankrav",
+    "rekkefolgekrav": "rekkefolgekrav",
+    "saksbehandling": "saksbehandling",
+    "soknadsplikt": "soknadsplikt",
+    "tilsyn": "tilsyn",
+    "ulovlighetsoppfoelging": "ulovlighetsoppfoelging",
+    "unntak-soknadsplikt": "unntak-soknadsplikt",
 }
 
 
@@ -538,54 +566,20 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
 
     Walks kdd_dir recursively for .md files, reads frontmatter, and creates
     document nodes + hyperedges following the same conventions as process_source.
-
-    Files may appear in multiple topic directories (duplicates). The frontmatter
-    "id" field is used as the unique key — only one node per unique ID.
-    Topics from all occurrences are merged so no theme information is lost.
     """
     if not kdd_dir.exists():
         print(f"  WARN: {kdd_dir} not found, skipping KDD source", file=sys.stderr)
         return
 
     md_files = sorted(kdd_dir.rglob("*.md"))
-
-    # Build set of valid theme IDs from KDD subdirectory names
-    valid_theme_ids = {d.name for d in kdd_dir.iterdir() if d.is_dir()}
-
-    # --- Pass 1: collect unique entries, merging topics across duplicates ---
-    entries: dict[str, dict] = {}  # file_id → collected data
-    skipped_dupes = 0
+    doc_count = 0
 
     for md_path in md_files:
         fm = _parse_frontmatter(md_path)
-        if fm is None:
+        if fm is None or fm.get("type") != "tolkningsuttalelse":
             continue
 
-        file_id = fm.get("id")
-        if not file_id:
-            continue
-
-        topics = fm.get("topics", []) or []
-
-        if file_id in entries:
-            # Merge topics from this duplicate
-            entries[file_id]["all_topics"].update(topics)
-            skipped_dupes += 1
-            continue
-
-        entries[file_id] = {
-            "md_path": md_path,
-            "fm": fm,
-            "all_topics": set(topics),
-        }
-
-    # --- Pass 2: create nodes and hyperedges ---
-    doc_count = 0
-
-    for file_id, entry in entries.items():
-        fm = entry["fm"]
-        md_path = entry["md_path"]
-
+        file_id = fm["id"]
         doc_id = f"dok:data:{file_id}"
         title = fm.get("title", "")
         source_url = fm.get("source_url", "")
@@ -605,8 +599,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
 
         # Map law_sections from frontmatter to node IDs
         section_ids = []
-        fm_sections = fm.get("law_sections") or []
-        for sec_ref in fm_sections:
+        for sec_ref in fm.get("law_sections", []):
             node_id = _kdd_law_section_to_node_id(sec_ref)
             if node_id is None:
                 continue
@@ -622,70 +615,36 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
                     "label": _section_label(law, section),
                 }
 
-        # Fallback: extract § references from body text when frontmatter
-        # law_sections is empty (same extraction as process_source for pbl)
-        if not fm_sections:
-            for p in extract_paragraphs(body):
-                if p["id"] not in [s for s in section_ids]:
-                    section_ids.append(p["id"])
-                if p["id"] not in nodes:
-                    nodes[p["id"]] = {
-                        "id": p["id"],
-                        "type": "law_section",
-                        "law": "pbl",
-                        "section": p["section"],
-                        "label": f"pbl. § {p['section']}",
-                    }
-            for sak_id in extract_sak10(body):
-                if sak_id not in section_ids:
-                    section_ids.append(sak_id)
-                if sak_id not in nodes:
-                    section_num = sak_id.split("§")[1]
-                    nodes[sak_id] = {
-                        "id": sak_id,
-                        "type": "law_section",
-                        "law": "sak10",
-                        "section": section_num,
-                        "label": f"SAK10 § {section_num}",
-                    }
-            for tek_id in extract_tek(body):
-                if tek_id not in section_ids:
-                    section_ids.append(tek_id)
-                if tek_id not in nodes:
-                    section_num = tek_id.split("§")[1]
-                    nodes[tek_id] = {
-                        "id": tek_id,
-                        "type": "law_section",
-                        "law": "tek17",
-                        "section": section_num,
-                        "label": f"TEK17 § {section_num}",
-                    }
-
-        # Map merged topics to themes.
-        # Use explicit mapping first, then fall through to using the topic
-        # directly as theme ID if it matches a known theme (KDD subdirectory).
+        # Map topics to existing themes
         theme_ids = []
         seen_themes = set()
-        for topic in sorted(entry["all_topics"]):
+        topics = fm.get("topics", []) or []
+        for topic in topics:
             theme = KDD_TOPIC_TO_THEME.get(topic)
-            if theme is None and topic in valid_theme_ids:
-                theme = topic
             if theme and theme not in seen_themes:
                 seen_themes.add(theme)
                 theme_ids.append(theme)
 
-        # Extract concepts from body text
+        # Extract concepts from body text (regex-based)
         concepts = extract_concepts(body)
+        # Merge with frontmatter concepts (from LLM enrichment)
+        for c in (fm.get("concepts", []) or []):
+            concept_id = f"begrep:{c}"
+            if concept_id not in concepts:
+                concepts.append(concept_id)
         for c in concepts:
             if c not in nodes:
                 label = c.replace("begrep:", "").replace("-", " ").title()
                 nodes[c] = {"id": c, "type": "concept", "label": label}
 
+        # Determine law source from frontmatter (kdd, sivilombudet, etc.)
+        law_source = (fm.get("source_name") or "kdd").lower()
+
         # Create document node
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
-            "law_source": "kdd",
+            "law_source": law_source,
             "label": title,
             "reference": fm.get("case_reference", ""),
             "source": source_url,
@@ -694,18 +653,6 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
             "date": date_str,
             "text_snippet": text_snippet,
         }
-
-        # Ensure theme nodes exist
-        for tid in theme_ids:
-            tnid = f"tema:{tid}"
-            if tnid not in nodes:
-                nodes[tnid] = {
-                    "id": tnid,
-                    "type": "theme",
-                    "label": tid.replace("-", " ").title(),
-                    "description": "",
-                    "paragraphs": [],
-                }
 
         # Build hyperedge
         sections_typed = []
@@ -716,7 +663,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         theme_node_ids = [f"tema:{tid}" for tid in theme_ids]
 
         hyperedge = {
-            "id": f"he:kdd:{file_id}",
+            "id": f"he:{law_source}:{file_id}",
             "document": doc_id,
             "sections": sections_typed,
             "themes": theme_node_ids,
@@ -725,8 +672,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    print(f"  kdd: {doc_count} documents processed"
-          f" ({skipped_dupes} duplicates merged)")
+    print(f"  kdd: {doc_count} documents processed")
 
 
 def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
@@ -1357,6 +1303,10 @@ def build_hypergraph():
     # --- KDD tolkningsuttalelser (frontmatter-based) ---
     process_kdd_source(KDD_DIR, nodes, hyperedges)
 
+    # --- SAK10 and Sivilombudet tolkningsuttalelser (structured) ---
+    process_kdd_source(DATA_DIR / "tolkningsuttalelser" / "sak10", nodes, hyperedges)
+    process_kdd_source(DATA_DIR / "tolkningsuttalelser" / "sivilombudet", nodes, hyperedges)
+
     # --- Structured data tree (lovtekster, forskrifter, forarbeider, rundskriv) ---
     process_data_tree(DATA_SCAN_DIRS, nodes, hyperedges)
 
@@ -1398,6 +1348,27 @@ def build_hypergraph():
         structure = load_law_structure(law_id)
         if structure:
             inject_law_structure(structure, nodes, paragraph_index)
+
+    # --- Remove phantom law_section nodes not in any law structure ---
+    # Nodes created by regex extraction from body text may reference
+    # paragraphs that no longer exist (e.g. repealed SAK10 § 13-10).
+    # After inject_law_structure, valid nodes have a "chapter" field.
+    phantom_ids = set()
+    for nid, node in list(nodes.items()):
+        if (node["type"] == "law_section"
+                and node.get("law") in ("sak10", "tek17")
+                and "chapter" not in node):
+            phantom_ids.add(nid)
+            del nodes[nid]
+    if phantom_ids:
+        print(f"  Removed {len(phantom_ids)} phantom law_section node(s): "
+              f"{', '.join(sorted(phantom_ids))}")
+        # Clean up hyperedges and paragraph_index
+        for edge in hyperedges:
+            edge["sections"] = [s for s in edge["sections"]
+                                if s["id"] not in phantom_ids]
+        for pid in phantom_ids:
+            paragraph_index.pop(pid, None)
 
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))
@@ -1457,10 +1428,12 @@ def build_hypergraph():
 
     all_source_labels = [s["label"] for s in LAW_SOURCES] + [
         "KDD (Kommunal- og distriktsdepartementet)",
+        "Byggesaksforskriften (SAK10)",
+        "Sivilombudet",
         "Rettspraksis (Høyesterett og lagmannsrett)",
     ]
     sources_desc = " + ".join(all_source_labels)
-    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "hr", "lg"]
+    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "sak10", "sivilombudet", "hr", "lg"]
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",

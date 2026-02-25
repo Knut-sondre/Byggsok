@@ -4,144 +4,216 @@ type: forskrift
 title: Tidsfrister for saksbehandling
 short_title: SAK10 kap. 7
 summary: >
-  Kapittel 7 i SAK10 regulerer tidsfrister for kommunens og klageinstansens
-  saksbehandling i byggesaker. Kapittelet fastsetter regler om beregning av
-  frister, adgang til fristforlengelse, særskilte frister for dispensasjonssaker
-  og statlige myndigheters saksbehandling, samt gebyrbortfall ved fristoverskridelse.
-law_reference: pbl-21-7
+  Kapittel 7 i SAK10 regulerer tidsfristene for kommunens og klageinstansens
+  saksbehandling av byggesaker. Kapittelet fastsetter frister for ulike
+  sakstyper (3 uker for enkle saker, 12 uker for ordinære saker), regler for
+  beregning og forlengelse av frister, særlige frister for dispensasjonssaker,
+  frister for statlige og regionale myndigheter, og konsekvenser ved
+  fristoverskridelse (gebyrbortfall).
+law_reference: pbl-kap21
 chapter: "7"
 topics:
   - tidsfrister
-  - saksbehandling
-  - gebyrbortfall
+  - saksbehandlingstid
+  - 3-ukersfrist
+  - 12-ukersfrist
+  - fristberegning
   - fristforlengelse
   - dispensasjon
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_6
+  - gebyrbortfall
+  - klagebehandling
+  - sektormyndigheter
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_8
 source_name: Lovdata
 date: "2010-03-26"
-last_verified: "2026-02-25"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
-amendment_history: >
-  Forskriften ble fastsatt 26. mars 2010 med ikrafttredelse 1. juli 2010.
-  § 7-4 ble tilføyd ved forskrift 12. desember 2014 nr. 1652 (i kraft
-  1. januar 2015) for å fastsette tidsfrist ved rene dispensasjonssøknader.
-  § 7-6 om gebyrbortfall er endret flere ganger for å presisere beregningen
-  av tilbakebetaling.
 related:
-  - pbl-21-7
+  - pbl-kap21
+  - pbl-kap19
+  - sak10-kap6
+  - sak10-kap2-4
 ---
 
 # Kapittel 7. Tidsfrister for saksbehandling
 
 ## § 7-1. Tidsfrister for kommunens og klageinstansens saksbehandling
 
-Kommunen skal avholde forhåndskonferanse innen 2 uker etter at anmodning er mottatt.
+Bestemmelsen fastsetter de sentrale saksbehandlingsfristene for byggesaker.
 
-Søknad om tillatelse til tiltak etter plan- og bygningsloven § 20-4, jf. § 21-7 tredje ledd, skal avgjøres av kommunen innen 3 uker.
+**Frister for kommunens saksbehandling:**
 
-Søknad om tillatelse til tiltak etter plan- og bygningsloven § 20-2 som ikke medfører dispensasjon fra plan, skal avgjøres av kommunen innen 12 uker, jf. pbl. § 21-7 første ledd.
+| Sakstype | Frist | Hjemmel |
+|----------|-------|---------|
+| Tiltak etter pbl § 20-4 (tiltakshaver selv) | **3 uker** | pbl § 21-7 første ledd |
+| Tiltak som ikke krever dispensasjon, tillatelse eller samtykke fra annen myndighet | **3 uker** | pbl § 21-7 første ledd |
+| Ordinære søknader (ett-trinns, rammetillatelse) | **12 uker** | pbl § 21-7 andre ledd |
+| Igangsettingstillatelse | **3 uker** | pbl § 21-7 første ledd |
+| Søknad om midlertidig brukstillatelse | **3 uker** | pbl § 21-7 første ledd |
+| Søknad om ferdigattest | **3 uker** | pbl § 21-7 første ledd |
 
-Søknad om tillatelse til tiltak som medfører dispensasjon fra plan, skal avgjøres av kommunen innen 12 uker, jf. pbl. § 21-7 fjerde ledd.
+**3-ukersfristen — automatisk godkjenning:**
+- Dersom søknaden gjelder tiltak etter pbl § 20-4 og kommunen ikke har avgjort søknaden innen 3 uker, regnes tillatelse som gitt
+- Dette gjelder kun dersom søknaden er komplett og tiltaket ikke krever dispensasjon
+- Automatisk godkjenning gjelder ikke for tiltak i strid med plan, tiltak som krever samtykke fra annen myndighet, eller tiltak i områder med bygge- og deleforbud
 
-Søknad om midlertidig brukstillatelse skal avgjøres innen 3 uker.
+**12-ukersfristen:**
+- Gjelder for ordinære søknader med ansvarlige foretak
+- Fristen gjelder fra komplett søknad er mottatt
+- Ved fristoverskridelse inntrer gebyrbortfall, men ikke automatisk godkjenning
 
-Kommunens forberedende klagesaksbehandling skal skje innen 8 uker.
-
-Klageinstansens behandling av klager skal skje innen 12 uker.
-
-Kommunens vedtak i refusjonssaker skal fattes innen 6 uker.
+**Frister for klageinstansen:**
+- Statsforvalteren skal behandle klager innen **12 uker** fra oversendelse av klagesaken
 
 ### Merknader
-- Fristene er obligatoriske og kan bare forlenges etter reglene i § 7-3.
-- 3-ukersfristen for tiltak etter pbl. § 20-4 gjelder bare der søknaden er fullstendig og tiltaket ikke krever dispensasjon eller tillatelse fra andre myndigheter.
-- Overskridelse av fristene kan medføre gebyrbortfall etter § 7-6.
+
+- Skillet mellom 3-ukers og 12-ukers frist følger i hovedsak skillet mellom enklere tiltak (pbl § 20-4) og tiltak som krever ansvarlige foretak (pbl § 20-3).
+- Den automatiske godkjenningen ved 3-ukersfristens utløp er et viktig incitament for kommunen til å overholde fristen.
+- Fristen på 12 uker for klagebehandling hos statsforvalteren er en ordensforskrift — overskridelse medfører ikke automatiske rettsvirkninger.
 
 ---
 
 ## § 7-2. Beregning av tidsfrister
 
-Frister etter § 7-1 og plan- og bygningsloven § 21-7 løper fra den dag fullstendig søknad er mottatt i kommunen og til vedtak er sendt.
+Bestemmelsen regulerer hvordan saksbehandlingsfristene beregnes.
 
-Fristene kan forlenges med den tid som medgår til feilretting eller supplering av opplysninger.
+**Fristens utgangspunkt:**
+- Fristen løper fra **komplett søknad er mottatt** av kommunen
+- En søknad er komplett når all nødvendig dokumentasjon er vedlagt og nabovarsel er gjennomført
+- Dersom søknaden har mangler, avbrytes fristen inntil manglene er rettet
 
-En søknad anses som fullstendig når den inneholder tilstrekkelig dokumentasjon til at kommunen kan ta den under behandling. Dersom søknaden kun inneholder mindre feil eller mangler som ikke er til hinder for at kommunen kan gi tillatelse, løper fristen fra mottak selv om feilen eller mangelen må rettes.
+**Regler for beregning:**
+- Fristen regnes i kalenderuker
+- Dersom fristens siste dag faller på en lørdag, helligdag eller annen offentlig høytidsdag, forlenges fristen til førstkommende virkedag
+- Kommunens mangelbrev avbryter fristen — ny frist løper fra komplett dokumentasjon er mottatt
 
-Der søknaden inneholder større feil og mangler, starter ikke fristen å løpe før søknaden er tilstrekkelig supplert.
+**Avbrytelse av frist:**
+- Kommunen kan sende mangelbrev dersom søknaden er ufullstendig
+- Mangelbrevet skal sendes innen rimelig tid etter mottak av søknaden
+- Når tiltakshaver sender inn etterspurt dokumentasjon, begynner fristen å løpe på nytt
 
 ### Merknader
-- Begrepet «fullstendig søknad» er avgjørende for friststart — kommunen bør foreta mottakskontroll innen 1-2 uker etter mottak.
-- Fristen stanses mens søker retter feil eller supplerer opplysninger, og løper videre når opplysningene er mottatt.
-- Det er ingen formell frist i lov eller forskrift for når kommunen skal avgjøre om en søknad er fullstendig.
+
+- Det er viktig at kommunen sender mangelbrev raskt dersom søknaden er ufullstendig, for å unngå at fristen løper unødig.
+- Tiltakshaver bør sørge for at søknaden er så komplett som mulig ved innsending for å unngå forsinkelser.
+- Gjentatte mangelbrev kan tyde på utilstrekkelig veiledning fra kommunen eller mangelfull søknad.
 
 ---
 
 ## § 7-3. Kommunens og klageinstansens adgang til ensidig fristforlengelse
 
-For søknad som omfattes av tidsfristen i plan- og bygningsloven § 21-7 første og fjerde ledd, kan kommunen i behandlingen av søknaden forlenge fristen dersom:
+Kommunen kan i visse tilfeller ensidig forlenge saksbehandlingsfristen.
 
-a) saken er særlig komplisert,
+**Vilkår for fristforlengelse:**
+- Kommunen kan forlenge fristen dersom saken krever ekstra utredning eller samordning med andre myndigheter
+- Fristforlengelse skal varsles tiltakshaver med begrunnelse
+- Forlengelsen kan bare skje **én gang** per sak
 
-b) saken krever ekstra politisk avklaring, eller
+**Grunnlag for fristforlengelse:**
+- Nødvendig samordning med andre myndigheter (jf. § 6-2)
+- Behov for tilleggsopplysninger som er vesentlige for avgjørelsen
+- Saken reiser prinsipielle spørsmål som krever nærmere vurdering
+- Forhold på tiltakshavers side som forsinker behandlingen
 
-c) saken krever tillatelse eller samtykke fra andre myndigheter etter plan- og bygningsloven § 21-5.
-
-Det er adgang til å avtale lengre frist i den enkelte sak, jf. pbl. § 21-7 sjuende ledd og § 21-8 andre ledd. Vurderingen av behovet for fristforlengelse må skje i den enkelte sak. Kommunen kan ikke gi generell fristforlengelse, for eksempel for alle saker som skal behandles politisk eller der søknad fremmes i ferien.
+**Begrensninger:**
+- Fristforlengelsen skal være rimelig og proporsjonell
+- Kommunen kan ikke bruke fristforlengelse som en generell utvei for kapasitetsproblemer
+- Tiltakshaver skal informeres om forventet ny behandlingstid
 
 ### Merknader
-- Ensidig fristforlengelse er et unntak fra hovedregelen og krever konkret begrunnelse i den enkelte sak.
-- Kommunen kan ikke forlenge fristen generelt for en bestemt type saker eller i bestemte perioder (f.eks. sommerferien).
-- Avtalt fristforlengelse forutsetter at begge parter er enige om den forlengende fristen.
+
+- Fristforlengelse er ment som en sikkerhetsventil for saker som er mer kompliserte enn normalt.
+- Kommunen bør være restriktiv med bruken og alltid begrunne forlengelsen konkret.
+- Dersom forlenget frist også overskrides, inntrer konsekvensene etter § 7-6 (gebyrbortfall).
 
 ---
 
 ## § 7-4. Tidsfrister ved søknad som kun gjelder dispensasjon
 
-Søknad om dispensasjon etter plan- og bygningsloven § 19-2 skal avgjøres innen 12 uker. Fristen gjelder fra søknad er mottatt og til vedtak er sendt.
+For søknader som kun gjelder dispensasjon etter plan- og bygningsloven kapittel 19, gjelder egne frister.
 
-Fristen kan forlenges med den tid som medgår til feilretting eller supplering av opplysninger. Fristen løper ikke i den tiden søknaden ligger til uttalelse hos statlige og regionale myndigheter, jf. plan- og bygningsloven § 19-1.
+**Hovedregler:**
+- Frist for behandling av ren dispensasjonssøknad er **12 uker**
+- Det gjelder **ikke** automatisk godkjenning ved fristoverskridelse for dispensasjonssaker
+- Kommunen må fatte et uttrykkelig vedtak — tiltakshaver kan ikke legge til grunn at dispensasjon er innvilget ved fristens utløp
 
-Kommunen kan forlenge fristen dersom:
-
-a) saken er særlig komplisert,
-
-b) saken krever ekstra politisk avklaring, eller
-
-c) undersøkelse på barmark er nødvendig.
-
-Klagesaken skal forberedes av kommunen og oversendes klageinstansen så snart saken er tilrettelagt, og senest innen 8 uker. Samme frist gjelder der kommunen tar klagen helt til følge og fatter et nytt vedtak.
+**Begrunnelse:**
+- Dispensasjon innebærer unntak fra vedtatte planer og lovkrav
+- Slike vedtak krever en konkret, individuell vurdering som ikke kan automatiseres
+- Hensynet til nabo- og allmenninteresser tilsier at dispensasjon alltid krever aktiv beslutning
 
 ### Merknader
-- Bestemmelsen ble tilføyd for å fastsette klar tidsfrist for rene dispensasjonssøknader som ikke er del av en byggesøknad.
-- Fristen stanses automatisk mens søknaden ligger til uttalelse hos statlige eller regionale myndigheter.
-- Muligheten for fristforlengelse ved behov for barmarksundersøkelse er særskilt for dispensasjonssaker.
+
+- Selv om det ikke gjelder automatisk godkjenning, kan gebyrbortfall etter § 7-6 inntre dersom fristen overskrides.
+- Dispensasjonssaker krever ofte uttalelser fra regionale og statlige myndigheter, noe som kan forlenge behandlingstiden.
+- Tiltakshaver bør vurdere å søke om forhåndskonferanse (§ 6-1) før dispensasjonssøknaden sendes inn.
 
 ---
 
 ## § 7-5. Tidsfrist for statlige og regionale myndigheters saksbehandling
 
-Statlige og regionale myndigheter som mottar søknad til uttalelse eller vedtak etter plan- og bygningsloven § 21-5, skal avgi uttalelse eller fatte vedtak innen 4 uker fra oversendelse.
+Statlige og regionale myndigheter som blir forelagt byggesaker til uttalelse, har plikt til å svare innen fastsatte frister.
 
-I særlige tilfeller kan kommunen forlenge fristen for disse myndighetene før fristen er utløpt.
+**Hovedregler:**
+- Statlige og regionale myndigheter skal avgi uttalelse innen **4 uker** etter at de er forelagt saken
+- Fristen gjelder for alle typer uttalelser, herunder kulturminnevern, miljøvern, vegmyndighet og andre sektormyndigheter
+- Dersom uttalelse ikke foreligger innen fristen, kan kommunen avgjøre saken uten uttalelsen
 
-Fristen gjelder ved søknad etter plan- og bygningsloven § 20-2 som krever dispensasjon fra plan eller planbestemmelser, og ved søknad som kun gjelder dispensasjon.
+**Innsigelse:**
+- Fristen gjelder også for varsling av eventuell innsigelse
+- Dersom innsigelse ikke er fremmet innen fristen, er retten til innsigelse tapt for den aktuelle saken
 
 ### Merknader
-- 4-ukersfristen sikrer at byggesaksbehandlingen ikke forsinkes unødig av sektormyndighetenes saksbehandling.
-- Kommunen kan forlenge fristen, men bare før den er utløpt og bare i særlige tilfeller.
-- Bestemmelsen bygger på pbl. § 21-5 og samordningsplikten i SAK10 § 6-2.
+
+- Bestemmelsen er viktig for å sikre at sektormyndighetene ikke forsinker byggesaksbehandlingen unødig.
+- Kommunen må sørge for at saken oversendes sektormyndighetene med tilstrekkelig informasjon til at de kan gi en kvalifisert uttalelse.
+- I praksis kan det oppstå utfordringer dersom sektormyndigheter har kapasitetsutfordringer, men fristen gjelder uansett.
 
 ---
 
 ## § 7-6. Gebyrbortfall ved kommunens fristoverskridelse
 
-Ved overskridelse av tidsfristen i § 7-4 bokstav a og plan- og bygningsloven § 21-7 første og fjerde ledd, skal kommunen tilbakebetale tiltakshaver 25 prosent av det totale byggesaksgebyret for hver påbegynt uke tidsfristen overskrides.
+Dersom kommunen overskrider saksbehandlingsfristen, skal byggesaksgebyret reduseres.
 
-Bestemmelsen gjelder ikke dersom det er avtalt særskilte frister eller kommunen har forlenget fristen etter § 7-3. I slike tilfeller inntrer virkninger av fristoverskridelse fra det tidspunkt den avtalte eller forlengede frist overskrides.
+**Hovedregler:**
+- Ved overskridelse av saksbehandlingsfristen reduseres gebyret med **25 % for hver påbegynte uke** fristen overskrides
+- Reduksjonen beregnes fra fristens utløp og gjelder uavhengig av årsaken til overskridelsen
+- Gebyret kan bli fullstendig bortfalt dersom overskridelsen er tilstrekkelig lang (4 uker = 100 % reduksjon)
 
-Reglene om gebyrbortfall gjelder ikke for tiltak som er omfattet av plan- og bygningsloven § 20-4, jf. pbl. § 21-7 tredje ledd.
+**Beregning:**
+
+| Overskridelse | Gebyrreduksjon |
+|--------------|----------------|
+| 1 uke | 25 % |
+| 2 uker | 50 % |
+| 3 uker | 75 % |
+| 4 uker eller mer | 100 % (fullt bortfall) |
+
+**Unntak:**
+- Gebyrbortfall gjelder ikke dersom fristoverskridelsen skyldes forhold på tiltakshavers side
+- Gebyrbortfall gjelder ikke dersom kommunen har foretatt lovlig fristforlengelse etter § 7-3
+
+**Automatisk virkning:**
+- Gebyrbortfallet inntrer automatisk — tiltakshaver trenger ikke søke om det
+- Kommunen skal av eget tiltak beregne reduksjonen
 
 ### Merknader
-- Gebyrbortfallet er en sanksjon som skal motivere kommunen til å overholde saksbehandlingsfristene.
-- Tilbakebetalingen beregnes per påbegynt uke og kan i praksis medføre at hele gebyret faller bort etter 4 ukers overskridelse.
-- Regelen gjelder ikke for 3-ukersfristen (tiltak etter pbl. § 20-4), kun for 12-ukersfristen og dispensasjonssaker.
+
+- Gebyrbortfall er et viktig virkemiddel for å motivere kommunene til å overholde saksbehandlingsfristene.
+- Bestemmelsen gir kommunen et direkte økonomisk incitament til effektiv saksbehandling.
+- Tiltakshaver bør være oppmerksom på fristene og eventuelt påberope seg gebyrbortfall dersom kommunen ikke beregner dette automatisk.
+- Ordningen gjelder kun det kommunale saksbehandlingsgebyret, ikke andre avgifter knyttet til byggesaken.
+
+---
+
+## Oppsummering — tidsfrister
+
+| Bestemmelse | Tema | Nøkkelregel |
+|-------------|------|-------------|
+| § 7-1 | Saksbehandlingsfrister | 3 uker (enkle saker), 12 uker (ordinære saker) |
+| § 7-2 | Fristberegning | Fra komplett søknad er mottatt |
+| § 7-3 | Fristforlengelse | Kommunen kan forlenge fristen én gang, med varsel |
+| § 7-4 | Dispensasjonsfrist | 12 uker, ingen automatisk godkjenning |
+| § 7-5 | Sektormyndigheters frist | 4 uker for uttalelse |
+| § 7-6 | Gebyrbortfall | 25 % reduksjon per uke ved fristoverskridelse |

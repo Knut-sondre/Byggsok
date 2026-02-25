@@ -278,3 +278,151 @@ documents:
   topics:
   - bortfall-av-tillatelse
   - saksbehandling
+# --- Plandelen (kap. 3-14) ---
+- id: rt-1993-278
+  title: Rt-1993-278 — Kommuneplanens rettsvirkning — grensen mellom styringssignal og bindende vedtak
+  file: rt-1993-278.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - kommuneplan
+  - plankrav
+- id: rt-1998-416
+  title: Rt-1998-416 — Jordsameiedommen — reguleringsplan og erstatning for rådighetsinnskrenkninger
+  file: rt-1998-416.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - innlosning
+- id: rt-2000-1066
+  title: Rt-2000-1066 — Skotta-dommen — krav om reguleringsplan for større tiltak
+  file: rt-2000-1066.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - plankrav
+  - reguleringsplan
+- id: rt-2002-683
+  title: Rt-2002-683 — Vassøy Canning — midlertidig forbud mot tiltak
+  file: rt-2002-683.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - midlertidig-forbud
+  - plankrav
+- id: rt-2003-764
+  title: Rt-2003-764 — Reguleringsgaranti — erstatning ved manglende gjennomføring
+  file: rt-2003-764.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - innlosning
+- id: rt-2004-1092
+  title: Rt-2004-1092 — Eierseksjonering og kommuneplan — arealdelen som rettslig hinder
+  file: rt-2004-1092.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - kommuneplan
+  - plankrav
+- id: rt-2005-18
+  title: Rt-2005-18 — Bygdøy Sjøbad — rettsvirkning av eldre reguleringsplaner
+  file: rt-2005-18.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - plankrav
+- id: rt-2006-179
+  title: Rt-2006-179 — Reguleringsplan — innsigelse og domstolsprøving
+  file: rt-2006-179.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - medvirkning
+- id: rt-2007-281
+  title: Rt-2007-281 — Konsekvensutredning — manglende utredning som ugyldighetsgrunn
+  file: rt-2007-281.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - konsekvensutredning
+  - reguleringsplan
+- id: rt-2009-661
+  title: Rt-2009-661 — Strandlov-dommen — kommuneplanens arealdel og strandsonen
+  file: rt-2009-661.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - kommuneplan
+  - dispensasjon
+  - strandsone
+- id: rt-2010-1056
+  title: Rt-2010-1056 — Drangedal — innløsning av eiendom regulert til offentlig formål
+  file: rt-2010-1056.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - innlosning
+- id: hr-2015-1092-a
+  title: HR-2015-1092-A — Maria Schultz' gate — krav om detaljregulering for større tiltak
+  file: hr-2015-1092-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - plankrav
+  - reguleringsplan
+- id: hr-2020-1869-a
+  title: HR-2020-1869-A — Strandsone og kommuneplan — LNF-formål i sjønære områder
+  file: hr-2020-1869-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - kommuneplan
+  - strandsone
+  - dispensasjon
+- id: hr-2021-1975-a
+  title: HR-2021-1975-A — IKEA Vestby — statlig planbestemmelse og innsigelse
+  file: hr-2021-1975-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - statlig-planlegging
+  - innsigelse
+  - reguleringsplan
+- id: hr-2022-718-a
+  title: HR-2022-718-A — Tolkning av reguleringsplan — utnyttelsesgrad
+  file: hr-2022-718-a.md
+  status: ferdig
+  court: Høyesterett
+  topics:
+  - reguleringsplan
+  - plankrav
+- id: lb-2017-95137
+  title: LB-2017-95137 — Privat planinitiativ og kommunens rett til å stanse
+  file: lb-2017-95137.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - reguleringsplan
+  - plankrav
+- id: lb-2019-43891
+  title: LB-2019-43891 — Hensynssone i kommuneplan — rekkevidden av § 11-8
+  file: lb-2019-43891.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - kommuneplan
+  - plankrav
+- id: lg-2019-140082
+  title: LG-2019-140082 — Medvirkning — mangelfull varsling ved reguleringsendring
+  file: lg-2019-140082.md
+  status: ferdig
+  court: Lagmannsrett
+  topics:
+  - medvirkning
+  - reguleringsplan

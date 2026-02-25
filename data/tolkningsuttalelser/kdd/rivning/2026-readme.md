@@ -8,9 +8,9 @@ summary: >
   regjeringen.no sin dokument-ID (f.eks. `id2609373.md`) - Filer med
   prefiks `Fulltekst` inneholder utvidet versjon av utvalgte uttalelser
 topics:
-  - søknadsplikt
-  - søknad
-  - rivning
+  - fradeling
+  - ansvarsrett
+  - infrastruktur-tilknytning
 source_url: 
 source_name: KDD
 date: "2026-01-01"

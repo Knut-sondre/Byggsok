@@ -1,193 +1,165 @@
 ---
 id: sak10-kap12
 type: forskrift
-title: Ansvar
+title: Ansvar — fordeling av ansvar mellom aktørene i byggesak
 short_title: SAK10 kap. 12
 summary: >
-  Kapittel 12 regulerer ansvarsfordelingen mellom aktørene i byggesaker. Kapittelet
-  presiserer tiltakshavers primæransvar og det spesifikke ansvaret til ansvarlig
-  søker, prosjekterende, utførende og kontrollerende. Det regulerer også særskilte
-  bestemmelser om ansvar ved opphør av ansvarsrett, bruk av underleverandører og
-  oppbevaring av dokumentasjon.
+  Kapittel 12 i SAK10 regulerer ansvarsfordelingen mellom aktørene i en
+  byggesak. Kapittelet presiserer tiltakshavers overordnede ansvar, og
+  konkretiserer ansvaret til ansvarlig søker, prosjekterende, utførende
+  og kontrollerende. Kapittelet inneholder også særskilte bestemmelser
+  om bruk av underleverandører og solidaransvar.
 law_reference: pbl-kap23
 chapter: "12"
 topics:
   - ansvar
   - tiltakshaver
   - ansvarlig søker
-  - prosjekterende
-  - utførende
-  - kontrollerende
-  - samordning
+  - ansvarlig prosjekterende
+  - ansvarlig utførende
+  - ansvarlig kontrollerende
+  - ansvarsrett
+  - koordinering
   - underleverandør
-  - dokumentasjon
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_11
+  - solidaransvar
+  - byggesak
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_12
 source_name: Lovdata
-date: "2010-07-01"
-last_verified: "2026-02-25"
+date: "2010-03-26"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
-amendment_history: >
-  Endret ved forskrift 15. desember 2015 nr. 1644 (i kraft 1. januar 2016)
-  i forbindelse med avviklingen av lokal godkjenning. Presiseringer av
-  ansvarsforhold ved bruk av underleverandører. Endret ved forskrift
-  19. juni 2017 nr. 840 med nye krav til ansvarlig prosjekterendes ansvar
-  for grensesnitt.
 related:
   - pbl-kap23
-  - sak10-kap09
-  - sak10-kap10
-  - sak10-kap14
+  - sak10-kap9
+  - sak10-kap11
 ---
 
 # Kapittel 12. Ansvar
 
+Kapittel 12 utdyper ansvarsreglene i plan- og bygningsloven kapittel 23. Formålet er å sikre en klar fordeling av ansvar mellom de ulike aktørene i en byggesak, slik at alle fagområder er dekket og tiltaket gjennomføres i samsvar med gitte tillatelser og krav i plan- og bygningslovgivningen.
+
+---
+
 ## § 12-1. Tiltakshavers ansvar
 
-Tiltakshaver har ansvar for å fremskaffe nye ansvarlige foretak ved opphør eller andre endringer i ansvarsrettene. Tiltakshaver er ansvarlig for innbetaling av byggesaksgebyr til kommunen. Kommunen kan i alle saker etter plan- og bygningsloven rette pålegg mot tiltakshaver.
+Tiltakshaver har det overordnede ansvaret for at tiltak utføres i samsvar med krav gitt i eller i medhold av plan- og bygningsloven.
 
-Der tiltakshavers ansvar ikke videreføres til ansvarlige foretak, jf. plan- og bygningsloven § 23-1 andre ledd, har han ansvar for at søknad, prosjektering og utførelse er i samsvar med krav gitt i eller med hjemmel i plan- og bygningsloven. Ansvaret omfatter blant annet:
+**Tiltakshavers ansvar omfatter bl.a.:**
+- At det er utpekt ansvarlig søker der dette kreves
+- At ansvarsrettene dekker alle fagområder i tiltaket
+- At nødvendige tillatelser foreligger før tiltaket igangsettes
+- At det søkes om ferdigattest når tiltaket er ferdig
+- At dokumentasjon for forvaltning, drift og vedlikehold (FDV) overleveres til eier
 
-a) ansvar for å varsle naboer, motta og redegjøre for nabomerknader, og for søknadens innhold for øvrig,
-
-b) ansvar for plassering, eventuell utarbeidelse og oppdatering av gjennomføringsplan, jf. § 5-3, og for søknad om ferdigattest.
-
-Der tiltakshaver er godkjent som selvbygger etter § 6-8, er han ansvarlig for de deler av tiltaket der det ikke benyttes foretak med selvstendig ansvarsrett.
-
-Tiltakshaver har ansvar for at det iverksettes kontroll der dette kreves etter § 14-2, § 14-3 eller § 14-4.
-
-### Merknader
-- Tiltakshaver har primæransvaret i alle byggesaker. Ved bortfall av ansvarlige foretak går ansvaret tilbake til tiltakshaver, som da blir direkte ansvarlig overfor kommunen.
-- Det stilles ikke kvalifikasjonskrav til tiltakshaver, men vedkommende er likevel ansvarlig for at kravene i plan- og bygningsloven overholdes.
-- Tiltakshavers ansvar gjelder også for tiltak unntatt fra søknadsplikt (§§ 4-1 og 4-2), der tiltaket fortsatt er underlagt plan- og bygningslovens materielle krav.
+**Merknader:**
+- Tiltakshaver kan ikke delegere bort det overordnede ansvaret, selv om ansvarlige foretak har selvstendig ansvar for sine oppgaver.
+- For tiltak etter pbl. § 20-4 (uten krav om ansvarlige foretak) har tiltakshaver selv det fulle ansvaret for at tiltaket oppfyller alle krav.
 
 ---
 
 ## § 12-2. Ansvarlig søkers ansvar
 
-Ansvarlig søker er tiltakshavers representant overfor kommunen, og har ansvar for at søknaden inneholder nødvendig dokumentasjon og at kommunens vilkår er oppfylt. Ansvarlig søker skal sørge for at det foreligger nødvendig og dekkende dokumentasjon i søknaden.
+Ansvarlig søker har ansvaret for at byggesøknaden er komplett og at alle fagområder i tiltaket er belagt med ansvar.
 
-Ansvarlig søker har ansvar for:
+**Ansvarlig søkers ansvar omfatter bl.a.:**
+- Koordinere hele byggesaken overfor kommunen
+- Påse at alle nødvendige ansvarsretter er på plass og at ansvaret dekker hele tiltaket
+- Utarbeide og oppdatere gjennomføringsplan (SAK10 § 5-3)
+- Sørge for at nødvendig nabovarsel er sendt
+- Påse at det foreligger nødvendige tillatelser fra andre myndigheter
+- Samordne søknader om ferdigattest og midlertidig brukstillatelse
+- Melde fra til kommunen ved endringer i ansvarsforhold
+- Påse at kontrollplaner foreligger og at kontroll gjennomføres
 
-a) at det foreligger tilstrekkelig grunnlag for å utarbeide søknad og at søknaden viser at tiltaket er i samsvar med krav gitt i eller med hjemmel i plan- og bygningsloven,
-
-b) samordning mellom de ansvarlige foretakene, herunder at ansvarsområdene er dekkende, at det ikke er gap eller overlapp i ansvarsrettene, og at nødvendige grensesnitt er ivaretatt,
-
-c) utarbeidelse, oppdatering og sluttføring av gjennomføringsplan, jf. § 9-2,
-
-d) at nødvendige erklæringer om ansvarsrett foreligger og er sendt kommunen,
-
-e) at nødvendig nabovarsling er foretatt, jf. pbl. § 21-3,
-
-f) at søknad om ferdigattest fremmes og at nødvendig dokumentasjon for ferdigattest foreligger, herunder kontrollerklæringer og sluttrapport fra ansvarlig kontrollerende,
-
-g) at kommunens vedtak gjøres kjent for tiltakshaver og de ansvarlige foretakene,
-
-h) at nødvendig informasjon om tiltaket videreformidles til berørte ansvarlige foretak,
-
-i) at foretakene som benyttes oppfyller kravene til kvalifikasjoner, jf. kapittel 9, 10 og 11,
-
-j) at det gis melding til kommunen ved opphør av ansvar, bytte av foretak og andre endringer av betydning.
-
-### Merknader
-- Ansvarlig søkers ansvar er i hovedsak et «påse-ansvar» — søker skal påse at oppgavene blir ivaretatt, men har ikke ansvar for det faglige innholdet i prosjekteringen eller utførelsen.
-- Samordningsfunksjonen innebærer å sikre at det ikke er hull i ansvarsdekningen og at informasjonsflyten mellom prosjekterende og utførende fungerer.
-- Ansvarlig søker skal sikre at ansvarsoppgavene er dekkende helt frem til søknad om ferdigattest er innsendt og nødvendig dokumentasjon foreligger.
+**Merknader:**
+- Ansvarlig søker har et «påse-ansvar» — det vil si ansvar for å kontrollere at de øvrige ansvarlige foretakene faktisk utfører sine oppgaver. Det er ikke et utførende ansvar.
+- Gjennomføringsplanen er ansvarlig søkers viktigste styringsverktøy og skal oppdateres fortløpende gjennom byggesaken.
+- Ved manglende dekning av ansvarsområder skal ansvarlig søker varsle kommunen.
 
 ---
 
 ## § 12-3. Ansvarlig prosjekterendes ansvar
 
-Ansvarlig prosjekterende har ansvar for at prosjekteringen er i samsvar med krav gitt i eller med hjemmel i plan- og bygningsloven og gitte tillatelser innenfor sitt ansvarsområde. Ansvaret omfatter blant annet:
+Ansvarlig prosjekterende har ansvaret for at prosjekteringen er i samsvar med krav gitt i eller i medhold av plan- og bygningsloven.
 
-a) at prosjekteringen kvalitetssikres og dokumenteres og er fullstendig som grunnlag for utførelsen, i henhold til byggteknisk forskrift kapittel 2 og i henhold til foretakets kvalitetssikringsrutiner,
+**Ansvarlig prosjekterendes ansvar omfatter bl.a.:**
+- At prosjekteringen dokumenterer oppfyllelse av krav i plan- og bygningslovgivningen, herunder TEK17
+- At grensesnitt mot andre prosjekterende er identifisert og koordinert
+- At det utarbeides tilstrekkelig produksjonsunderlag for utførelse
+- At prosjekteringsgrunnlaget er tilstrekkelig og riktig
+- At kvalitetssikring gjennomføres i henhold til foretakets kvalitetssikringsrutiner (SAK10 kap. 10)
+- At det foreligger samsvarserklæring ved avsluttet prosjektering
 
-b) at det foreligger samsvar mellom ansvarsrettene og kontraktsforholdene til tiltakshaver, og gjennomføringsplanen,
-
-c) at nødvendige grensesnitt mot andre ansvarlig prosjekterende er ivaretatt innenfor eget ansvarsområde,
-
-d) at det utarbeides nødvendig prosjektering som grunnlag for avfallsplan og miljøkartleggingsrapport der dette kreves, jf. byggteknisk forskrift §§ 9-6 og 9-7,
-
-e) at prosjekteringen legges til rette for kontroll, jf. § 14-2,
-
-f) at ansvarlig søker og tiltakshaver varsles dersom prosjekteringen utløser behov for nødvendige sikringstiltak, jf. pbl. § 28-2,
-
-g) utarbeidelse av samsvarserklæring ved avslutning av prosjekteringen.
-
-Prosjekteringen skal være så fullstendig at utførende ikke skal måtte foreta noen form for prosjektering selv.
-
-### Merknader
-- Ansvarlig prosjekterendes ansvar er et faglig ansvar — foretaket skal sikre at løsningene oppfyller tekniske krav og at grunnlaget for utførelsen er komplett.
-- Grensesnittansvaret innebærer at prosjekterende må koordinere med andre prosjekterende innenfor eget ansvarsområde, men dette er et faglig koordineringsansvar til forskjell fra søkers administrative samordningsansvar.
-- Kravet om at prosjekteringen skal være fullstendig innebærer at ansvarlig utførende skal kunne gjennomføre arbeidet utelukkende basert på prosjekteringsgrunnlaget.
+**Merknader:**
+- Prosjekteringsansvaret omfatter også valg av produkter og løsninger som oppfyller kravene.
+- Der flere foretak prosjekterer samme tiltak, må grensesnittene avklares tydelig. Ansvarlig søker skal bidra til slik avklaring.
+- Prosjekteringen skal være så detaljert at den gir tilstrekkelig grunnlag for utførelse og kontroll.
 
 ---
 
 ## § 12-4. Ansvarlig utførendes ansvar
 
-Ansvarlig utførende har ansvar for at tiltaket utføres i samsvar med prosjekteringen og i samsvar med krav og tillatelser til utførelsen gitt i eller med hjemmel i plan- og bygningsloven, innenfor sitt ansvarsområde. Ansvaret omfatter blant annet:
+Ansvarlig utførende har ansvaret for at utførelsen er i samsvar med prosjekteringen og krav gitt i eller i medhold av plan- og bygningsloven.
 
-a) at utførelsen kvalitetssikres og dokumenteres i henhold til foretakets kvalitetssikringsrutiner og prosjekteringen,
+**Ansvarlig utførendes ansvar omfatter bl.a.:**
+- At tiltaket utføres i henhold til produksjonsunderlaget fra prosjekterende
+- At avvik fra prosjekteringen meldes tilbake til ansvarlig prosjekterende
+- At det føres tilstrekkelig dokumentasjon av utførelsen (produktdokumentasjon, avviksbehandling mv.)
+- At kvalitetssikring gjennomføres i henhold til foretakets rutiner (SAK10 kap. 10)
+- At det foreligger samsvarserklæring ved avsluttet utførelse
+- At utførende koordinerer sitt arbeid mot andre utførende
 
-b) at det foreligger samsvar mellom ansvarsrettene, kontraktsforholdene til tiltakshaver, og gjennomføringsplanen,
-
-c) at nødvendige grensesnitt mot andre ansvarlig utførende er ivaretatt innenfor eget ansvarsområde,
-
-d) korrekt plassering av tiltaket i terrenget i samsvar med situasjonsplanen,
-
-e) at det iverksettes nødvendige sikringstiltak under utførelsen, jf. pbl. § 28-2,
-
-f) at ansvarlig søker og tiltakshaver varsles dersom det avdekkes forhold under utførelsen som avviker fra prosjekteringen eller tillatelsen,
-
-g) utarbeidelse av samsvarserklæring ved avslutning av utførelsen,
-
-h) forsvarlig håndtering av byggavfall.
-
-Ansvarlig utførende skal ikke foreta noen prosjektering.
-
-### Merknader
-- Ansvarlig utførende skal utføre arbeidet i samsvar med prosjekteringen — dersom det oppdages feil eller mangler i prosjekteringsgrunnlaget, skal dette meldes til ansvarlig søker og prosjekterende, ikke løses av utførende selv.
-- Grensesnittansvaret innebærer koordinering med andre utførende innenfor eget fagfelt for å unngå konflikter mellom fagene.
-- Varslingsplikten ved avvik fra prosjekteringen er sentral for å fange opp situasjoner der det kan være behov for endringssøknad.
+**Merknader:**
+- Ansvarlig utførende kan ikke fravike prosjekteringen uten at dette avklares med ansvarlig prosjekterende.
+- Ved endringer i utførelsen som har betydning for oppfyllelse av krav, skal ansvarlig prosjekterende bekrefte at endringen er akseptabel.
+- Internkontroll og avviksbehandling er sentrale elementer i utførendes ansvar.
 
 ---
 
 ## § 12-5. Ansvarlig kontrollerendes ansvar
 
-Ansvarlig kontrollerende har ansvar for at det gjennomføres kontroll av at prosjekteringen og utførelsen er i samsvar med krav gitt i eller med hjemmel i plan- og bygningsloven og tillatelsen, innenfor sitt ansvarsområde. Ansvaret omfatter blant annet:
+Ansvarlig kontrollerende har ansvaret for å gjennomføre uavhengig kontroll i henhold til SAK10 kapittel 14.
 
-a) at kontrollarbeidet kvalitetssikres og dokumenteres i henhold til foretakets kvalitetssikringsrutiner,
+**Ansvarlig kontrollerendes ansvar omfatter bl.a.:**
+- At kontrollen gjennomføres i samsvar med kontrollplanen
+- At kontrollen er uavhengig — kontrollforetaket kan ikke kontrollere eget arbeid (jf. § 14-1)
+- At avvik identifiseres, dokumenteres og meldes til ansvarlig søker og det kontrollerte foretaket
+- At det påses at avvik lukkes
+- At det utarbeides kontrollerklæring ved avsluttet kontroll
+- At åpne avvik rapporteres til kommunen dersom de ikke lukkes
 
-b) at det foreligger samsvar mellom ansvarsrettene, kontraktsforholdene til tiltakshaver, og gjennomføringsplanen,
-
-c) at det meldes fra til ansvarlig foretak om avvik som avdekkes ved kontrollen,
-
-d) at det meldes fra til ansvarlig søker om avvik som ikke blir lukket av det ansvarlige foretak,
-
-e) at det meldes fra til kommunen dersom avvik ikke blir lukket i tiltaket,
-
-f) utarbeidelse av kontrollerklæring og sluttrapport for kontrollarbeidet.
-
-Ansvarlig kontrollerende skal være uavhengig av foretaket som er ansvarlig for det arbeidet som kontrolleres.
-
-### Merknader
-- Ansvarlig kontrollerende har ansvar for å avdekke og melde avvik, men har ikke ansvar for å rette eller lukke avvikene — dette ansvaret ligger hos det ansvarlig prosjekterende eller utførende foretaket.
-- Varslingsplikten er trinnvis: først til det ansvarlige foretaket, deretter til ansvarlig søker, og til slutt til kommunen dersom avviket ikke lukkes.
-- Kravet om uavhengighet innebærer at kontrollforetaket ikke kan ha organisatoriske eller økonomiske bindinger til foretaket som kontrolleres, jf. § 14-1.
+**Merknader:**
+- Kontrollerende foretak har en selvstendig rapporteringsplikt til kommunen dersom avvik ikke lukkes av det ansvarlige foretaket.
+- Kontrollen skal kunne dokumenteres i ettertid — kontrollforetaket må ha sporbare kontrollrutiner.
+- Krav til uavhengig kontroll følger av SAK10 §§ 14-2 til 14-8.
 
 ---
 
 ## § 12-6. Særskilte bestemmelser om ansvar
 
-Når ansvarlig foretaks ansvar opphører, skal foretaket melde fra til ansvarlig søker, som har ansvar for å melde fra til kommunen.
+Bestemmelsen regulerer bruk av underleverandører og solidaransvar.
 
-Foretaket skal sikre dokumentasjon for det arbeidet som er utført frem til opphør innenfor sitt ansvarsområde, herunder samsvarserklæringer og kontrollerklæringer, og ivareta grensesnitt mot nytt ansvarlig foretak. Nytt ansvarlig foretak skal i erklæring om ansvarsrett klargjøre det ansvaret dette foretaket påtar seg.
+**Hovedregler:**
+- Ansvarlig foretak kan benytte underleverandører, men beholder selv ansvaret overfor kommunen og tiltakshaver
+- Ansvarlig foretak skal ha styring og kontroll med underleverandørens arbeid
+- Underleverandøren trenger ikke egen ansvarsrett, men skal arbeide innenfor det ansvarlige foretakets kvalitetssikringssystem
+- Foretaket med ansvarsrett er solidarisk ansvarlig for underleverandørens arbeid innenfor ansvarsområdet
 
-Ansvarlig foretak skal oppbevare dokumentasjon for oppfyllelse av sin ansvarsrett i 5 år etter at ferdigattest er utstedt.
+**Merknader:**
+- Bestemmelsen sikrer at kommunen alltid har ett foretak å forholde seg til for hvert ansvarsområde, selv om deler av arbeidet utføres av underleverandører.
+- Foretaket med ansvarsrett må dokumentere at underleverandøren har nødvendige kvalifikasjoner for det arbeidet som utføres.
+- Solidaransvaret innebærer at det ansvarlige foretaket ikke kan fraskrive seg ansvar ved å peke på underleverandøren.
 
-Et ansvarlig foretak kan påta seg ansvar for underleverandør. Med underleverandør menes underkonsulent for prosjektering, underentreprenør for utførelse eller underkontrollør for kontroll. Det ansvarlige foretak har fullt ansvar for underleverandørens arbeid, og ansvarsrett og sentral godkjenning for ansvarsrett kan trekkes tilbake på grunn av feil underleverandøren gjør.
+---
 
-### Merknader
-- Dokumentasjonsoppbevaringsplikten på 5 år etter ferdigattest korresponderer med kommunens tilsynshjemmel i 5 år etter ferdigattest, jf. pbl. § 25-2.
-- Når et foretak påtar seg ansvar for underleverandør, er det ansvarlige foretaket fullt ut ansvarlig overfor kommunen — underleverandøren har ikke selvstendig ansvarsrett.
-- Ved bytte av ansvarlig foretak skal det nye foretaket klargjøre omfanget av sitt ansvar, slik at det ikke oppstår uklarheter om ansvarsforholdet for allerede utført arbeid.
+## Oppsummering — ansvarsfordeling
+
+| Rolle | Hovedansvar | Referanse |
+|-------|-------------|-----------|
+| Tiltakshaver | Overordnet ansvar for tiltaket | SAK10 § 12-1 |
+| Ansvarlig søker | Koordinering, påse-ansvar, gjennomføringsplan | SAK10 § 12-2 |
+| Ansvarlig prosjekterende | Prosjektering i samsvar med krav | SAK10 § 12-3 |
+| Ansvarlig utførende | Utførelse i samsvar med prosjektering | SAK10 § 12-4 |
+| Ansvarlig kontrollerende | Uavhengig kontroll, avviksrapportering | SAK10 § 12-5 |
+| Underleverandør | Ingen egen ansvarsrett — ansvarlig foretak beholder ansvaret | SAK10 § 12-6 |

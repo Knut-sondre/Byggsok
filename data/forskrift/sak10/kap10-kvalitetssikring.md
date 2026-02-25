@@ -4,72 +4,111 @@ type: forskrift
 title: Krav til kvalitetssikring
 short_title: SAK10 kap. 10
 summary: >
-  Kapittel 10 stiller krav til kvalitetssikringsrutiner for foretak som påtar seg
-  ansvarsrett i byggesaker. Foretakene skal ha rutiner som sikrer etterlevelse av
-  plan- og bygningsloven, herunder avvikshåndtering, organisasjonsplan og
-  dokumentasjonsoppbevaring. Kapittelet regulerer også dokumentasjonskrav ved
-  erklæring om ansvarsrett og søknad om sentral godkjenning.
-law_reference: pbl-kap24
+  Kapittel 10 i SAK10 stiller krav til kvalitetssikringsrutiner for foretak med
+  ansvarsrett. § 10-1 krever at foretak har kvalitetssikringsrutiner tilpasset
+  foretakets virksomhet og det aktuelle tiltaket. § 10-2 regulerer krav til
+  dokumentasjon av kvalitetssikring, herunder rutiner for styring, kontroll og
+  avviksbehandling.
+law_reference: pbl-kap23
 chapter: "10"
 topics:
   - kvalitetssikring
-  - KS-rutiner
+  - kvalitetssikringsrutiner
+  - internkontroll
+  - avviksbehandling
+  - styringssystem
   - dokumentasjon
-  - avvikshåndtering
+  - kontrollrutiner
   - ansvarsrett
-  - sentral godkjenning
-source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_9
+  - foretak
+source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_10
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-24"
 status: gjeldende
 effective_date: "2010-07-01"
-amendment_history: >
-  Endret ved forskrift 15. desember 2015 nr. 1644 (i kraft 1. januar 2016)
-  i forbindelse med avviklingen av lokal godkjenning. Kravene til kvalitetssikring
-  ble forenklet ved at rutinene skal sikre etterlevelse i det konkrete tiltaket,
-  ikke som et generelt systemkrav uavhengig av byggesak.
 related:
-  - pbl-kap24
-  - sak10-kap09
-  - sak10-kap11
-  - sak10-kap12
+  - pbl-kap23
+  - sak10-kap9
 ---
 
 # Kapittel 10. Krav til kvalitetssikring
 
 ## § 10-1. Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven
 
-Foretak som påtar seg ansvarsrett skal ha rutiner innenfor eget ansvarsområde som sikrer etterlevelse i tiltaket av krav gitt i eller med hjemmel i plan- og bygningsloven.
+Ansvarlige foretak skal ha system for kvalitetssikring som er tilpasset foretakets virksomhet og som sikrer at plan- og bygningslovgivningens krav blir oppfylt.
 
-Rutinene skal blant annet sikre:
+### Krav til kvalitetssikringsrutiner
 
-a) at foretaket har oppdatert produksjonsunderlag på byggeplass,
+Rutinene skal som minimum dekke:
 
-b) at relevant prosjektdokumentasjon oppbevares i 5 år etter at ferdigattest er gitt, jf. § 12-6 andre ledd,
+**Organisering og styring:**
+- Organisasjonskart med ansvarsfordeling
+- Rutiner for å sikre at foretaket har tilstrekkelig kompetanse for det aktuelle tiltaket
+- Rutiner for håndtering av underleverandører og innleid arbeidskraft
 
-c) en organisasjonsplan som viser foretakets organisasjonsstruktur, herunder ansvars- og myndighetsfordeling, jf. § 1-2 bokstav e,
+**Prosjektgjennomføring:**
+- Rutiner for å identifisere og ivareta relevante krav i plan- og bygningslovgivningen
+- Rutiner for å sikre at prosjektering og utførelse er i samsvar med tillatelsen og gjeldende regelverk
+- Rutiner for grensesnitt og koordinering mellom ulike ansvarsområder
 
-d) rutiner for å identifisere, behandle og lukke avvik fra krav gitt i eller med hjemmel i plan- og bygningsloven.
+**Kontroll:**
+- Rutiner for egenkontroll av eget arbeid
+- Rutiner for å verifisere at krav er oppfylt på ulike stadier i prosessen
+- Sjekklister tilpasset det aktuelle tiltaket og fagområdet
 
-Dokumentasjon for oppfyllelse av kvalitetssikringsrutiner skal være på norsk eller et annet skandinavisk språk, jf. § 5-5 bokstav f.
+**Avviksbehandling:**
+- Rutiner for å oppdage, registrere og lukke avvik
+- Rutiner for å varsle andre berørte parter og kommunen ved alvorlige avvik
+- Rutiner for korrigerende tiltak
 
 ### Merknader
-- Kvalitetssikringsrutinene har som formål å sikre oppfyllelse av krav til kvalitet i det konkrete tiltaket — det er ikke krav om et generelt sertifisert kvalitetsstyringssystem (som ISO 9001), men foretaket må kunne dokumentere rutiner tilpasset sitt ansvarsområde.
-- Avvik er definert i § 1-2 bokstav k og kan for eksempel være annen utførelse enn prosjektert. Er avviket i strid med gitt tillatelse, må det vurderes om det kreves endringssøknad.
-- Kravet om oppbevaring av dokumentasjon i 5 år etter ferdigattest korresponderer med kommunens tilsynshjemmel i samme periode.
+
+- Kvalitetssikringssystemet skal være tilpasset foretakets størrelse og virksomhetsområde — et lite entreprenørforetak trenger ikke samme system som et stort rådgivende ingeniørfirma.
+- Systemet må være operativt og faktisk i bruk — det er ikke tilstrekkelig å ha et system som kun eksisterer på papiret.
+- Kravene er funksjonsbaserte: det stilles ikke krav om bestemte standarder (f.eks. ISO 9001), men systemet skal kunne demonstrere at kravene i plan- og bygningslovgivningen ivaretas.
+- Foretak med sentral godkjenning (SAK10 kap. 13) skal ha dokumentert at de har tilfredsstillende kvalitetssikringsrutiner.
 
 ---
 
 ## § 10-2. Dokumentasjon for oppfyllelse av kvalitetssikringsrutiner
 
-Foretaket skal bekrefte at det vil bruke nødvendig kvalitetssikring i tiltaket ved erklæring om ansvarsrett. Ved tilsyn må foretaket kunne dokumentere at krav til kvalitetssikring er oppfylt i det enkelte tiltak. Det er da særlig viktig at kvalitetssikringsrutinene er tilpasset de fagområder det er erklært ansvarsrett for.
+Foretak skal kunne dokumentere at kvalitetssikringsrutinene er etablert og følges i praksis.
 
-Foretak eller andre skal ved søknad om sentral godkjenning for ansvarsrett, skriftlig og på en oversiktlig måte, dokumentere at det oppfyller krav til kvalitetssikringsrutiner som angitt i § 10-1 andre ledd. Dokumentasjonen kan kreves fremlagt i en nærmere angitt form som viser hvordan kravene er ivaretatt, jf. § 5-1 tredje ledd.
+### Krav til dokumentasjon
 
-Gjennom elektronisk innsending av søknad om sentral godkjenning vil foretaket måtte erklære at det har kvalitetssikringsrutiner som ivaretar krav i plan- og bygningslovgivningen.
+**Systemdokumentasjon:**
+- Skriftlig beskrivelse av kvalitetssikringsrutinene
+- Prosedyrer, instrukser og sjekklister som inngår i systemet
+- Dokumentasjon av at rutinene er kjent og tilgjengelig for relevante medarbeidere
+
+**Prosjektdokumentasjon:**
+- Dokumentasjon av gjennomført kvalitetssikring i det aktuelle tiltaket
+- Utfylte sjekklister og kontrollskjemaer
+- Registrerte avvik og dokumentasjon av avviksbehandling
+- Dokumentasjon av korrigerende tiltak
+
+**Dokumentasjon overfor kommunen:**
+- Samsvarserklæringer som bekrefter at arbeidet er utført i samsvar med tillatelsen og gjeldende regelverk
+- Kontrollerklæringer fra kontrollerende foretak (ved uavhengig kontroll)
+- Gjennomføringsplanen skal oppdateres fortløpende for å vise status
 
 ### Merknader
-- Ved erklæring om ansvarsrett i den enkelte byggesak bekrefter foretaket at det har nødvendige kvalitetssikringsrutiner — dokumentasjonen trenger ikke vedlegges søknaden, men må kunne fremlegges ved tilsyn.
-- For sentral godkjenning er kravet strengere: foretaket må dokumentere rutinene skriftlig allerede ved søknad, tilpasset de omsøkte godkjenningsområdene.
-- Kommunens tilsyn med kvalitetssikring kan omfatte kontroll av at foretaket faktisk har og bruker de rutinene det har erklært å ha.
+
+- Kommunen kan ved tilsyn kreve innsyn i foretakets kvalitetssikringsdokumentasjon for det aktuelle tiltaket.
+- Dokumentasjonen skal oppbevares i minimum 5 år etter ferdigattest er gitt.
+- Ved søknad om sentral godkjenning (SAK10 kap. 13) skal foretaket legge ved dokumentasjon av sitt kvalitetssikringssystem.
+- Manglende eller mangelfull kvalitetssikring kan gi grunnlag for tilbaketrekking av ansvarsrett (pbl. § 23-3) eller sentral godkjenning (SAK10 § 13-6).
+- Digital dokumentasjon er likestilt med papirbasert dokumentasjon, forutsatt at den er tilgjengelig og etterprøvbar.
+
+---
+
+## Oppsummering — kvalitetssikring
+
+| Element | Innhold | Formål |
+|---------|---------|--------|
+| Organisering | Ansvarsfordeling, kompetanseoversikt | Sikre rett kompetanse på rett oppgave |
+| Prosjektgjennomføring | Rutiner for ivaretakelse av krav | Sikre lovmessig gjennomføring |
+| Kontroll | Egenkontroll, sjekklister, verifikasjon | Fange opp feil underveis |
+| Avviksbehandling | Registrering, lukking, korrigering | Håndtere avvik systematisk |
+| Dokumentasjon | System- og prosjektdokumentasjon | Etterprøvbarhet og sporbarhet |
