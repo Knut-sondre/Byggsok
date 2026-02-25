@@ -33,13 +33,12 @@
     ]
   },
   "stats": {
-    "total_nodes": 1831,
-    "documents": 1019,
+    "total_nodes": 1739,
+    "documents": 927,
     "documents_by_source": {
       "pbl": 300,
-      "kdd": 369,
-      "sivilombudet": 259,
-      "unknown": 91
+      "kdd": 368,
+      "sivilombudet": 259
     },
     "court_rulings": 54,
     "court_rulings_by_court": {
@@ -65,9 +64,9 @@
     "regulation_texts": 36,
     "preparatory_works": 7,
     "circulars": 21,
-    "hyperedges": 1441,
+    "hyperedges": 1440,
     "cross_refs_resolved": 115,
-    "cross_refs_unresolved": 101,
+    "cross_refs_dropped": 101,
     "paragraph_index_sections": 290
   },
   "nodes": [
@@ -12191,22 +12190,6 @@
       "text_snippet": "§ 27-4 - Svar på spørsmål om atkomst Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-27-4-svar-pa-sporsmal-om-atkomst/id2991611/. Spørsmål Vi viser til anmodning om tolkningsuttalelse av 20. april 2023, der du på vegne av Ekromskogen huseierlag ber departementet svare på to spørsmål knyttet til plan- og bygningsloven pbl. § 27-4. Du spør om kravet til atkomst er oppfylt 1 når boligeier bare har atkomst med bil til motsatt side av hovedinngangen, og 2 når boligeier ikke har annen atkomst enn gang- og sykkelvei som er stengt med bom. Vurdering Vi understreker innledningsvis at vi ikke kan uttale oss om eller ta stilling til den konkrete saken som er bakgrunnen for henvendelsen din. Departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og statsforvalterne. Vår uttalelse er derfor gitt på generelt grunnlag. Departementets svar Det følger av pbl. § 27-4 at «byggetomta» må være sikret «lovlig atkomst til veg som er åpen for alminnelig ferdsel eller ved tinglyst dokument eller på annen måte være sikret vegforbindelse som kommunen godtar som tilfredsstillende». Bestemmelsen svarer i hovedsak til plan- og bygningsloven av 1985 § 66 nr.1. Regelen er blant annet begrunnet i samfunns- og beredskapsmessige hensyn. Etter ordlyden er det ikke et krav at atkomsten skal være til en bestemt side av tomten for eksempel hovedinngangen i et bolighus. Kravet gjelder kun fram til «byggetomta». Det vil si at atkomstkravet er oppfylt for en eiendom når boligeier har atkomst med bil til motsatt side av hovedinngangen. Det vil bero på en konkret vurdering om atkomstkravet også er oppfylt når boligeier ikke har annen atkomst enn gang- og sykkelvei som er stengt med bom. Departementet kan som nevnt ikke ta stilling til den underliggende saken i henvendelsen din. Det er kommunen som gjennom byggetillatelsen gjør denne vurderingen og kan godkjenne atkomsten til tomten. Det avgjørende er derfor hva slags atkomst som ble godkjent gjennom tillatelsen. Dersom kommunen i tillatelsen ikke har godkjent en konkret atkomst, vil utgangspunktet ovenfor gjelde. Da er det ikke noe krav om at atkomsten skal være på en bestemt side av tomten. Kopi Direktoratet for byggkvalitet"
     },
     {
-      "id": "dok:data:kdd-2026-readme",
-      "type": "document",
-      "law_source": "kdd",
-      "label": "Tolkningsuttalelser — Plan- og bygningsloven",
-      "reference": "README",
-      "source": null,
-      "themes": [
-        "fradeling",
-        "ansvarsrett",
-        "infrastruktur-tilknytning"
-      ],
-      "year": "2026",
-      "date": "2026-01-01",
-      "text_snippet": "---|------------| | Søknadsplikt og tiltak | §§ 20-1, 20-2, 20-5 | | Saksbehandling | §§ 21-2, 21-5, 21-6, 21-7, 21-9, 21-10 | | Ansvar | §§ 23-3 | | Fradeling og opparbeidelse | §§ 26-1 | | Krav til infrastruktur | §§... lawsections: - pbl-20-1 - pbl-21-2 - pbl-23-3 - pbl-26-1 - pbl-27-1 related: --- Tolkningsuttalelser — Plan- og bygningsloven Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.no. Vurdering Innhold - 364 tolkningsuttalelser i Markdown-format - Filene er navngitt med regjeringen.no sin dokument-ID f.eks. id2609373.md - Filer med prefiks Fulltekst inneholder utvidet versjon av utvalgte uttalelser Kilde Tolkningsuttalelsene er hentet fra regjeringen.nohttps://www.regjeringen.no og dekker departementets veiledning om fortolkning av plan- og bygningsloven. Temaer som dekkes Uttalelsene spenner over en rekke paragrafer og temaer, blant annet: | Tema | Paragrafer | |------|------------| | Søknadsplikt og tiltak | §§ 20-1, 20-2, 20-5 | | Saksbehandling | §§ 21-2, 21-5, 21-6, 21-7, 21-9, 21-10 | | Ansvar | §§ 23-3 | | Fradeling og opparbeidelse | §§ 26-1 | | Krav til infrastruktur | §§ 27-1, 27-2, 27-3, 27-4 | | Naturfare og byggegrunn | §§ 28-1, 28-5 | | Estetikk og plassering | §§ 29-2, 29-4 | | Eksisterende byggverk | §§ 31-3 | | Ulovlighetsoppfølging | §§ 32-1 – 32-10 | | Byggesaksforskriften SAK10 | §§ 2-1, 4-1, 5-4, 6-2, 7-2, 7-3 | | Byggteknisk forskrift TEK17 | § 5-2 |"
-    },
-    {
       "id": "dok:data:kdd-2098-98-6718",
       "type": "document",
       "law_source": "kdd",
@@ -13127,7 +13110,8 @@
       "reference": "2008/2767",
       "source": "https://www.sivilombudet.no/uttalelser/riving-og-gjenoppforing-av-tilbygg-i-grimstad-kommune-private-rettsforholds-betydning-for-bygningsmyndighetens-saksbehandling/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest"
       ],
       "year": "2009",
       "date": "2009-12-23",
@@ -13201,7 +13185,9 @@
       "reference": "2009/1191",
       "source": "https://www.sivilombudet.no/uttalelser/behandling-av-soknad-om-byggetillatelse-smahusplanen-i-oslo-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "soknadsplikt"
       ],
       "year": "2009",
       "date": "2009-10-02",
@@ -13215,7 +13201,8 @@
       "reference": "2009/1233",
       "source": "https://www.sivilombudet.no/uttalelser/krav-til-reell-toinstansbehandling-sak-om-avkjorsel-fra-riksvei/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2010",
       "date": "2010-01-29",
@@ -13275,7 +13262,8 @@
       "reference": "2009/1588",
       "source": "https://www.sivilombudet.no/uttalelser/dekning-av-saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2010",
       "date": "2010-07-23",
@@ -13351,7 +13339,10 @@
       "reference": "2009/196",
       "source": "https://www.sivilombudet.no/uttalelser/plan-og-bygningsetatens-behandling-av-byggesak-pa-eiendom-som-senere-ble-omfattet-av-vedtak-om-midlertidig-dele-og-byggeforbud/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel",
+        "soknadsplikt",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2010",
       "date": "2010-03-04",
@@ -13565,7 +13556,8 @@
       "reference": "2010/14",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-av-soknad-rettskraftsvirkninger-av-forvaltningsvedtak/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "soknadsplikt"
       ],
       "year": "2010",
       "date": "2010-10-18",
@@ -13608,7 +13600,10 @@
       "reference": "2010/2823",
       "source": "https://www.sivilombudet.no/uttalelser/prejudisiell-vurdering-av-reguleringsplan-ved-klagebehandling-av-rammetillatelse-for-oppforing-av-sjoboder/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "naturfare",
+        "soknadsplikt"
       ],
       "year": "2012",
       "date": "2012-03-13",
@@ -13622,7 +13617,9 @@
       "reference": "2010/3197",
       "source": "https://www.sivilombudet.no/uttalelser/forstaelsen-av-vedtak-om-plassering-av-uthus-og-anneks/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel",
+        "soknadsplikt"
       ],
       "year": "2011",
       "date": "2011-09-01",
@@ -13712,7 +13709,9 @@
       "reference": "2011/1482",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-av-etterhandssoknad-om-tiltak-pa-fremmed-grunn-privatrettslige-forhold/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "soknadsplikt"
       ],
       "year": "2012",
       "date": "2012-03-13",
@@ -13909,7 +13908,8 @@
       "reference": "2011/522",
       "source": "https://www.sivilombudet.no/uttalelser/olje-og-energidepartementets-saksbehandling-i-en-sak-om-konsesjon-til-vindkraftverk/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "frittliggende-smaabygg"
       ],
       "year": "2011",
       "date": "2011-04-27",
@@ -14058,7 +14058,8 @@
       "reference": "2011/817",
       "source": "https://www.sivilombudet.no/uttalelser/saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd-fyldestgjorende-grunn-til-a-kreve-endring-av-vedtaket/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "midlertidige-tiltak"
       ],
       "year": "2011",
       "date": "2011-11-28",
@@ -14225,7 +14226,8 @@
       "reference": "2012/1956",
       "source": "https://www.sivilombudet.no/uttalelser/sporsmal-om-angivelse-av-takvinkel-la-innenfor-hva-myndighetene-kunne-bestemme-etter-hoyde-og-plasseringsbestemmelsen-i-pbl-29-4-forste-ledd/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel"
       ],
       "year": "2012",
       "date": "2012-01-01",
@@ -14254,7 +14256,8 @@
       "reference": "2012/230",
       "source": "https://www.sivilombudet.no/uttalelser/fylkesmannens-informasjonsplikt-ved-behandling-av-klage-etter-plan-og-bygningsloven/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel"
       ],
       "year": "2012",
       "date": "2012-08-27",
@@ -14268,7 +14271,8 @@
       "reference": "2012/2498",
       "source": "https://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-innkommet-byggesoknad/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2013",
       "date": "2013-03-13",
@@ -14282,7 +14286,8 @@
       "reference": "2012/2545",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-egen-grunn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2013",
       "date": "2013-10-17",
@@ -14311,7 +14316,8 @@
       "reference": "2012/3159",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2013",
       "date": "2013-10-17",
@@ -14355,7 +14361,8 @@
       "reference": "2012/606",
       "source": "https://www.sivilombudet.no/uttalelser/vurdering-av-om-et-reguleringsplanvedtak-og-et-vedtak-om-midlertidig-forbud-mot-tiltak-var-ugyldig-grunnet-inhabilitet/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "midlertidige-tiltak"
       ],
       "year": "2013",
       "date": "2013-03-12",
@@ -14384,7 +14391,8 @@
       "reference": "2012/783",
       "source": "https://www.sivilombudet.no/uttalelser/eigedomsskattetaksering-av-ei-ubygd-tomt-i-eit-lnfr-omrade-med-byggjeforbod/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2014",
       "date": "2014-03-26",
@@ -14503,7 +14511,9 @@
       "reference": "2013/964, 2013/1686 og 2013/1687",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-byggesaksklager-i-kommunene-bergen-oslo-og-tromso/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "dispensasjon"
       ],
       "year": "2013",
       "date": "2013-11-22",
@@ -14791,7 +14801,8 @@
       "reference": "2015/2986",
       "source": "https://www.sivilombudet.no/uttalelser/fylkesmannens-utredningsplikt-og-plikt-til-a-prove-alle-sider-av-saken-sikker-skolevei/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2016",
       "date": "2016-08-12",
@@ -15062,7 +15073,8 @@
       "reference": "2017/1252",
       "source": "https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36-opplysninger-fra-annet-forvaltningsorgan/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2018",
       "date": "2018-05-07",
@@ -15135,7 +15147,8 @@
       "reference": "2017/2757",
       "source": "https://www.sivilombudet.no/uttalelser/om-naeringseiendom-er-omfattet-av-landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "unntak-soknadsplikt"
       ],
       "year": "2018",
       "date": "2018-12-13",
@@ -15165,7 +15178,8 @@
       "reference": "2017/300",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn-2/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2018",
       "date": "2018-03-26",
@@ -15450,7 +15464,9 @@
       "reference": "2018/683",
       "source": "https://www.sivilombudet.no/uttalelser/sen-klagesaksbehandling-i-byggesak-i-bergen-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2018",
       "date": "2018-08-16",
@@ -15464,7 +15480,9 @@
       "reference": "2018/756",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-for-byggesaksklager-i-oslo-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-02-14",
@@ -15478,7 +15496,8 @@
       "reference": "2018/78",
       "source": "https://www.sivilombudet.no/uttalelser/tillatelse-til-a-oppfore-gjeterhytte-i-risbotnen-i-fordefjella/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2018",
       "date": "2018-11-27",
@@ -15536,7 +15555,10 @@
       "reference": "2019/1262",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-forelopig-beregning-av-refusjon-adgang-til-a-stille-saken-i-bero/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "gebyr",
+        "infrastruktur-tilknytning"
       ],
       "year": "2019",
       "date": "2019-09-19",
@@ -15626,7 +15648,8 @@
       "reference": "2019/4197",
       "source": "https://www.sivilombudet.no/uttalelser/innsyn-i-korrespondanse-i-anskaffelsessak/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-01-29",
@@ -15672,7 +15695,8 @@
       "reference": "2019/5140",
       "source": "https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-12-18",
@@ -15700,7 +15724,8 @@
       "reference": "2019/994",
       "source": "https://www.sivilombudet.no/uttalelser/landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2019",
       "date": "2019-12-13",
@@ -15982,7 +16007,8 @@
       "reference": "2021/4019",
       "source": "https://www.sivilombudet.no/uttalelser/utsatt-iverksettelse-av-rammetillatelse-til-oppforing-av-boliger-etter-klage-til-sivilombudet/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2021",
       "date": "2021-10-22",
@@ -16057,7 +16083,9 @@
       "reference": "2022/1303",
       "source": "https://www.sivilombudet.no/uttalelser/krav-til-medvirkning-ved-endringer-i-forslag-til-reguleringsplan-etter-gjennomfort-horing-og-offentlig-ettersyn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "grad-av-utnytting",
+        "plankrav"
       ],
       "year": "2022",
       "date": "2022-10-17",
@@ -16545,643 +16573,6 @@
       "year": null,
       "date": "2023-04-20",
       "text_snippet": "§ 27-4 - Svar på spørsmål om atkomst Kilde: https://www.regjeringen.no/no/dokumenter/-27-4-svar-pa-sporsmal-om-atkomst/id2991611/ --- Aktiver Javascript i din nettleser for en bedre opplevelse på regjeringen.no Mottaker: Advokatfirmaet Thallaug ANS Vi viser til anmodning om tolkningsuttalelse av 20. april 2023, der du på vegne av Ekromskogen huseierlag ber departementet svare på to spørsmål knyttet til plan- og bygningsloven pbl. § 27-4. Du spør om kravet til atkomst er oppfylt 1 når boligeier bare har atkomst med bil til motsatt side av hovedinngangen, og 2 når boligeier ikke har annen atkomst enn gang- og sykkelvei som er stengt med bom. Vi understreker innledningsvis at vi ikke kan uttale oss om eller ta stilling til den konkrete saken som er bakgrunnen for henvendelsen din. Departementet kan bistå med generell veiledning og fortolkning om hvordan plan- og bygningsloven med forskrifter er å forstå. Selve myndigheten til å behandle og avgjøre saker etter plan- og bygningsloven er lagt til kommunene og statsforvalterne. Vår uttalelse er derfor gitt på generelt grunnlag. Departementets svar Det følger av pbl. § 27-4 at «byggetomta» må være sikret «lovlig atkomst til veg som er åpen for alminnelig ferdsel eller ved tinglyst dokument eller på annen måte være sikret vegforbindelse som kommunen godtar som tilfredsstillende». Bestemmelsen svarer i hovedsak til plan- og bygningsloven av 1985 § 66 nr.1. Regelen er blant annet begrunnet i samfunns- og beredskapsmessige hensyn. Etter ordlyden er det ikke et krav at atkomsten skal være til en bestemt side av tomten for eksempel hovedinngangen i et bolighus. Kravet gjelder kun fram til «byggetomta». Det vil si at atkomstkravet er oppfylt for en eiendom når boligeier har atkomst med bil til motsatt side av hovedinngangen. Det vil bero på en konkret vurdering om atkomstkravet også er oppfylt når boligeier ikke har annen atkomst enn gang- og sykkelvei som er stengt med bom. Departementet kan som nevnt ikke ta stilling til den underliggende saken i henvendelsen din. Det er kommunen som gjennom byggetillatelsen gjør denne vurderingen og kan godkjenne atkomsten til tomten. Det avgjørende er derfor hva slags atkomst som ble godkjent gjennom tillatelsen. Dersom kommunen i tillatelsen ikke har godkjent en konkret atkomst, vil utgangspunktet ovenfor gjelde. Da er det ikke noe krav om at atkomsten skal være på en bestemt side av tomten. Kopi Direktoratet for byggkvalitet"
-    },
-    {
-      "id": "dok:missing:00-4857",
-      "type": "document",
-      "status": "missing",
-      "reference": "00/4857",
-      "label": "[Mangler] Sak 00/4857"
-    },
-    {
-      "id": "dok:missing:02-4737",
-      "type": "document",
-      "status": "missing",
-      "reference": "02/4737",
-      "label": "[Mangler] Sak 02/4737"
-    },
-    {
-      "id": "dok:missing:03-3299-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "03/3299-2",
-      "label": "[Mangler] Sak 03/3299-2"
-    },
-    {
-      "id": "dok:missing:03-3724",
-      "type": "document",
-      "status": "missing",
-      "reference": "03/3724",
-      "label": "[Mangler] Sak 03/3724"
-    },
-    {
-      "id": "dok:missing:03-3787",
-      "type": "document",
-      "status": "missing",
-      "reference": "03/3787",
-      "label": "[Mangler] Sak 03/3787"
-    },
-    {
-      "id": "dok:missing:03-4636",
-      "type": "document",
-      "status": "missing",
-      "reference": "03/4636",
-      "label": "[Mangler] Sak 03/4636"
-    },
-    {
-      "id": "dok:missing:04-3942",
-      "type": "document",
-      "status": "missing",
-      "reference": "04/3942",
-      "label": "[Mangler] Sak 04/3942"
-    },
-    {
-      "id": "dok:missing:05-1372",
-      "type": "document",
-      "status": "missing",
-      "reference": "05/1372",
-      "label": "[Mangler] Sak 05/1372"
-    },
-    {
-      "id": "dok:missing:05-2730",
-      "type": "document",
-      "status": "missing",
-      "reference": "05/2730",
-      "label": "[Mangler] Sak 05/2730"
-    },
-    {
-      "id": "dok:missing:05-3996-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "05/3996-2",
-      "label": "[Mangler] Sak 05/3996-2"
-    },
-    {
-      "id": "dok:missing:06-2036-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "06/2036-2",
-      "label": "[Mangler] Sak 06/2036-2"
-    },
-    {
-      "id": "dok:missing:06-769",
-      "type": "document",
-      "status": "missing",
-      "reference": "06/769",
-      "label": "[Mangler] Sak 06/769"
-    },
-    {
-      "id": "dok:missing:06-979",
-      "type": "document",
-      "status": "missing",
-      "reference": "06/979",
-      "label": "[Mangler] Sak 06/979"
-    },
-    {
-      "id": "dok:missing:07-551-6",
-      "type": "document",
-      "status": "missing",
-      "reference": "07/551-6",
-      "label": "[Mangler] Sak 07/551-6"
-    },
-    {
-      "id": "dok:missing:07-778",
-      "type": "document",
-      "status": "missing",
-      "reference": "07/778",
-      "label": "[Mangler] Sak 07/778"
-    },
-    {
-      "id": "dok:missing:08-1411",
-      "type": "document",
-      "status": "missing",
-      "reference": "08/1411",
-      "label": "[Mangler] Sak 08/1411"
-    },
-    {
-      "id": "dok:missing:08-1962",
-      "type": "document",
-      "status": "missing",
-      "reference": "08/1962",
-      "label": "[Mangler] Sak 08/1962"
-    },
-    {
-      "id": "dok:missing:09-1213",
-      "type": "document",
-      "status": "missing",
-      "reference": "09/1213",
-      "label": "[Mangler] Sak 09/1213"
-    },
-    {
-      "id": "dok:missing:10-2567",
-      "type": "document",
-      "status": "missing",
-      "reference": "10/2567",
-      "label": "[Mangler] Sak 10/2567"
-    },
-    {
-      "id": "dok:missing:10-399",
-      "type": "document",
-      "status": "missing",
-      "reference": "10/399",
-      "label": "[Mangler] Sak 10/399"
-    },
-    {
-      "id": "dok:missing:10-931",
-      "type": "document",
-      "status": "missing",
-      "reference": "10/931",
-      "label": "[Mangler] Sak 10/931"
-    },
-    {
-      "id": "dok:missing:10-932",
-      "type": "document",
-      "status": "missing",
-      "reference": "10/932",
-      "label": "[Mangler] Sak 10/932"
-    },
-    {
-      "id": "dok:missing:11-1076-3",
-      "type": "document",
-      "status": "missing",
-      "reference": "11/1076-3",
-      "label": "[Mangler] Sak 11/1076-3"
-    },
-    {
-      "id": "dok:missing:11-211-9",
-      "type": "document",
-      "status": "missing",
-      "reference": "11/211-9",
-      "label": "[Mangler] Sak 11/211-9"
-    },
-    {
-      "id": "dok:missing:11-2454",
-      "type": "document",
-      "status": "missing",
-      "reference": "11/2454",
-      "label": "[Mangler] Sak 11/2454"
-    },
-    {
-      "id": "dok:missing:12-1058-3",
-      "type": "document",
-      "status": "missing",
-      "reference": "12/1058-3",
-      "label": "[Mangler] Sak 12/1058-3"
-    },
-    {
-      "id": "dok:missing:12-1465",
-      "type": "document",
-      "status": "missing",
-      "reference": "12/1465",
-      "label": "[Mangler] Sak 12/1465"
-    },
-    {
-      "id": "dok:missing:12-2860",
-      "type": "document",
-      "status": "missing",
-      "reference": "12/2860",
-      "label": "[Mangler] Sak 12/2860"
-    },
-    {
-      "id": "dok:missing:12-471",
-      "type": "document",
-      "status": "missing",
-      "reference": "12/471",
-      "label": "[Mangler] Sak 12/471"
-    },
-    {
-      "id": "dok:missing:12-590",
-      "type": "document",
-      "status": "missing",
-      "reference": "12/590",
-      "label": "[Mangler] Sak 12/590"
-    },
-    {
-      "id": "dok:missing:13-1667",
-      "type": "document",
-      "status": "missing",
-      "reference": "13/1667",
-      "label": "[Mangler] Sak 13/1667"
-    },
-    {
-      "id": "dok:missing:13-919",
-      "type": "document",
-      "status": "missing",
-      "reference": "13/919",
-      "label": "[Mangler] Sak 13/919"
-    },
-    {
-      "id": "dok:missing:13-919-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "13/919-2",
-      "label": "[Mangler] Sak 13/919-2"
-    },
-    {
-      "id": "dok:missing:14-480",
-      "type": "document",
-      "status": "missing",
-      "reference": "14/480",
-      "label": "[Mangler] Sak 14/480"
-    },
-    {
-      "id": "dok:missing:14-5773",
-      "type": "document",
-      "status": "missing",
-      "reference": "14/5773",
-      "label": "[Mangler] Sak 14/5773"
-    },
-    {
-      "id": "dok:missing:14-6047",
-      "type": "document",
-      "status": "missing",
-      "reference": "14/6047",
-      "label": "[Mangler] Sak 14/6047"
-    },
-    {
-      "id": "dok:missing:14-6138",
-      "type": "document",
-      "status": "missing",
-      "reference": "14/6138",
-      "label": "[Mangler] Sak 14/6138"
-    },
-    {
-      "id": "dok:missing:15-2411-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "15/2411-2",
-      "label": "[Mangler] Sak 15/2411-2"
-    },
-    {
-      "id": "dok:missing:15-4384",
-      "type": "document",
-      "status": "missing",
-      "reference": "15/4384",
-      "label": "[Mangler] Sak 15/4384"
-    },
-    {
-      "id": "dok:missing:15-483",
-      "type": "document",
-      "status": "missing",
-      "reference": "15/483",
-      "label": "[Mangler] Sak 15/483"
-    },
-    {
-      "id": "dok:missing:15-949",
-      "type": "document",
-      "status": "missing",
-      "reference": "15/949",
-      "label": "[Mangler] Sak 15/949"
-    },
-    {
-      "id": "dok:missing:16-2402",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/2402",
-      "label": "[Mangler] Sak 16/2402"
-    },
-    {
-      "id": "dok:missing:16-2402-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/2402-2",
-      "label": "[Mangler] Sak 16/2402-2"
-    },
-    {
-      "id": "dok:missing:16-257",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/257",
-      "label": "[Mangler] Sak 16/257"
-    },
-    {
-      "id": "dok:missing:16-2873",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/2873",
-      "label": "[Mangler] Sak 16/2873"
-    },
-    {
-      "id": "dok:missing:16-3447",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/3447",
-      "label": "[Mangler] Sak 16/3447"
-    },
-    {
-      "id": "dok:missing:16-5210",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/5210",
-      "label": "[Mangler] Sak 16/5210"
-    },
-    {
-      "id": "dok:missing:16-712",
-      "type": "document",
-      "status": "missing",
-      "reference": "16/712",
-      "label": "[Mangler] Sak 16/712"
-    },
-    {
-      "id": "dok:missing:17-1020",
-      "type": "document",
-      "status": "missing",
-      "reference": "17/1020",
-      "label": "[Mangler] Sak 17/1020"
-    },
-    {
-      "id": "dok:missing:17-3118",
-      "type": "document",
-      "status": "missing",
-      "reference": "17/3118",
-      "label": "[Mangler] Sak 17/3118"
-    },
-    {
-      "id": "dok:missing:17-4154",
-      "type": "document",
-      "status": "missing",
-      "reference": "17/4154",
-      "label": "[Mangler] Sak 17/4154"
-    },
-    {
-      "id": "dok:missing:18-1468",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/1468",
-      "label": "[Mangler] Sak 18/1468"
-    },
-    {
-      "id": "dok:missing:18-2052-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2052-2",
-      "label": "[Mangler] Sak 18/2052-2"
-    },
-    {
-      "id": "dok:missing:18-2600",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2600",
-      "label": "[Mangler] Sak 18/2600"
-    },
-    {
-      "id": "dok:missing:18-2655",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2655",
-      "label": "[Mangler] Sak 18/2655"
-    },
-    {
-      "id": "dok:missing:18-2655-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2655-2",
-      "label": "[Mangler] Sak 18/2655-2"
-    },
-    {
-      "id": "dok:missing:18-2679-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2679-2",
-      "label": "[Mangler] Sak 18/2679-2"
-    },
-    {
-      "id": "dok:missing:18-2769-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/2769-2",
-      "label": "[Mangler] Sak 18/2769-2"
-    },
-    {
-      "id": "dok:missing:18-3872-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/3872-2",
-      "label": "[Mangler] Sak 18/3872-2"
-    },
-    {
-      "id": "dok:missing:18-4189",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/4189",
-      "label": "[Mangler] Sak 18/4189"
-    },
-    {
-      "id": "dok:missing:18-5046",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/5046",
-      "label": "[Mangler] Sak 18/5046"
-    },
-    {
-      "id": "dok:missing:18-5386",
-      "type": "document",
-      "status": "missing",
-      "reference": "18/5386",
-      "label": "[Mangler] Sak 18/5386"
-    },
-    {
-      "id": "dok:missing:19-2116",
-      "type": "document",
-      "status": "missing",
-      "reference": "19/2116",
-      "label": "[Mangler] Sak 19/2116"
-    },
-    {
-      "id": "dok:missing:19-2224-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "19/2224-2",
-      "label": "[Mangler] Sak 19/2224-2"
-    },
-    {
-      "id": "dok:missing:19-2607-6",
-      "type": "document",
-      "status": "missing",
-      "reference": "19/2607-6",
-      "label": "[Mangler] Sak 19/2607-6"
-    },
-    {
-      "id": "dok:missing:19-4726",
-      "type": "document",
-      "status": "missing",
-      "reference": "19/4726",
-      "label": "[Mangler] Sak 19/4726"
-    },
-    {
-      "id": "dok:missing:19-4795",
-      "type": "document",
-      "status": "missing",
-      "reference": "19/4795",
-      "label": "[Mangler] Sak 19/4795"
-    },
-    {
-      "id": "dok:missing:20-1190-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "20/1190-2",
-      "label": "[Mangler] Sak 20/1190-2"
-    },
-    {
-      "id": "dok:missing:20-2798",
-      "type": "document",
-      "status": "missing",
-      "reference": "20/2798",
-      "label": "[Mangler] Sak 20/2798"
-    },
-    {
-      "id": "dok:missing:20-4111",
-      "type": "document",
-      "status": "missing",
-      "reference": "20/4111",
-      "label": "[Mangler] Sak 20/4111"
-    },
-    {
-      "id": "dok:missing:20-6071-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "20/6071-2",
-      "label": "[Mangler] Sak 20/6071-2"
-    },
-    {
-      "id": "dok:missing:21-2341",
-      "type": "document",
-      "status": "missing",
-      "reference": "21/2341",
-      "label": "[Mangler] Sak 21/2341"
-    },
-    {
-      "id": "dok:missing:21-59938",
-      "type": "document",
-      "status": "missing",
-      "reference": "21/59938",
-      "label": "[Mangler] Sak 21/59938"
-    },
-    {
-      "id": "dok:missing:21-971",
-      "type": "document",
-      "status": "missing",
-      "reference": "21/971",
-      "label": "[Mangler] Sak 21/971"
-    },
-    {
-      "id": "dok:missing:22-6902",
-      "type": "document",
-      "status": "missing",
-      "reference": "22/6902",
-      "label": "[Mangler] Sak 22/6902"
-    },
-    {
-      "id": "dok:missing:23-6388",
-      "type": "document",
-      "status": "missing",
-      "reference": "23/6388",
-      "label": "[Mangler] Sak 23/6388"
-    },
-    {
-      "id": "dok:missing:24-1200-2",
-      "type": "document",
-      "status": "missing",
-      "reference": "24/1200-2",
-      "label": "[Mangler] Sak 24/1200-2"
-    },
-    {
-      "id": "dok:missing:87-4835",
-      "type": "document",
-      "status": "missing",
-      "reference": "87/4835",
-      "label": "[Mangler] Sak 87/4835"
-    },
-    {
-      "id": "dok:missing:88-4379",
-      "type": "document",
-      "status": "missing",
-      "reference": "88/4379",
-      "label": "[Mangler] Sak 88/4379"
-    },
-    {
-      "id": "dok:missing:89-2592",
-      "type": "document",
-      "status": "missing",
-      "reference": "89/2592",
-      "label": "[Mangler] Sak 89/2592"
-    },
-    {
-      "id": "dok:missing:89-2904",
-      "type": "document",
-      "status": "missing",
-      "reference": "89/2904",
-      "label": "[Mangler] Sak 89/2904"
-    },
-    {
-      "id": "dok:missing:89-4624",
-      "type": "document",
-      "status": "missing",
-      "reference": "89/4624",
-      "label": "[Mangler] Sak 89/4624"
-    },
-    {
-      "id": "dok:missing:89-7600",
-      "type": "document",
-      "status": "missing",
-      "reference": "89/7600",
-      "label": "[Mangler] Sak 89/7600"
-    },
-    {
-      "id": "dok:missing:91-3236",
-      "type": "document",
-      "status": "missing",
-      "reference": "91/3236",
-      "label": "[Mangler] Sak 91/3236"
-    },
-    {
-      "id": "dok:missing:91-4891",
-      "type": "document",
-      "status": "missing",
-      "reference": "91/4891",
-      "label": "[Mangler] Sak 91/4891"
-    },
-    {
-      "id": "dok:missing:92-1243",
-      "type": "document",
-      "status": "missing",
-      "reference": "92/1243",
-      "label": "[Mangler] Sak 92/1243"
-    },
-    {
-      "id": "dok:missing:93-835",
-      "type": "document",
-      "status": "missing",
-      "reference": "93/835",
-      "label": "[Mangler] Sak 93/835"
-    },
-    {
-      "id": "dok:missing:94-4176",
-      "type": "document",
-      "status": "missing",
-      "reference": "94/4176",
-      "label": "[Mangler] Sak 94/4176"
-    },
-    {
-      "id": "dok:missing:94-6951",
-      "type": "document",
-      "status": "missing",
-      "reference": "94/6951",
-      "label": "[Mangler] Sak 94/6951"
-    },
-    {
-      "id": "dok:missing:96-1615",
-      "type": "document",
-      "status": "missing",
-      "reference": "96/1615",
-      "label": "[Mangler] Sak 96/1615"
-    },
-    {
-      "id": "dok:missing:98-4843",
-      "type": "document",
-      "status": "missing",
-      "reference": "98/4843",
-      "label": "[Mangler] Sak 98/4843"
     },
     {
       "id": "lov:pbl§1-1",
@@ -23300,9 +22691,6 @@
         "begrep:eksisterende-byggverk",
         "begrep:reguleringsplan",
         "begrep:utnyttingsgrad"
-      ],
-      "cross_references": [
-        "dok:missing:89-2592"
       ]
     },
     {
@@ -23669,9 +23057,6 @@
         "begrep:midlertidig-brukstillatelse",
         "begrep:tilsyn",
         "begrep:tvangsmulkt"
-      ],
-      "cross_references": [
-        "dok:missing:09-1213"
       ]
     },
     {
@@ -23822,11 +23207,6 @@
         "begrep:parkering",
         "begrep:tillatelse",
         "begrep:va-anlegg"
-      ],
-      "cross_references": [
-        "dok:missing:08-1411",
-        "dok:missing:10-2567",
-        "dok:missing:12-471"
       ]
     },
     {
@@ -23991,10 +23371,6 @@
         "begrep:bra",
         "begrep:bya",
         "begrep:garasje"
-      ],
-      "cross_references": [
-        "dok:missing:87-4835",
-        "dok:missing:89-7600"
       ]
     },
     {
@@ -24120,9 +23496,7 @@
         "begrep:utnyttingsgrad"
       ],
       "cross_references": [
-        "dok:missing:05-1372",
-        "dok:11_1161-2",
-        "dok:missing:14-6138"
+        "dok:11_1161-2"
       ]
     },
     {
@@ -24153,9 +23527,6 @@
         "begrep:soknadsplikt",
         "begrep:terrenginngrep",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:91-3236"
       ]
     },
     {
@@ -24348,9 +23719,6 @@
         "begrep:ras",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:05-2730"
       ]
     },
     {
@@ -24444,9 +23812,6 @@
         "begrep:dispensasjon",
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett"
-      ],
-      "cross_references": [
-        "dok:missing:12-1465"
       ]
     },
     {
@@ -24486,10 +23851,6 @@
         "begrep:gebyr",
         "begrep:midlertidig-brukstillatelse",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:12-2860",
-        "dok:missing:14-480"
       ]
     },
     {
@@ -24525,10 +23886,6 @@
         "begrep:refusjon",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:06-769",
-        "dok:missing:15-483"
       ]
     },
     {
@@ -24635,8 +23992,7 @@
         "begrep:tiltaksbegrep"
       ],
       "cross_references": [
-        "dok:13_1705-2",
-        "dok:missing:13-919"
+        "dok:13_1705-2"
       ]
     },
     {
@@ -24908,10 +24264,6 @@
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
         "begrep:va-anlegg"
-      ],
-      "cross_references": [
-        "dok:missing:03-3724",
-        "dok:missing:89-4624"
       ]
     },
     {
@@ -25017,8 +24369,7 @@
       ],
       "cross_references": [
         "dok:12_2853-2",
-        "dok:13_1178-2",
-        "dok:missing:15-949"
+        "dok:13_1178-2"
       ]
     },
     {
@@ -25080,9 +24431,6 @@
         "begrep:soknadsplikt",
         "begrep:strandsone",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:16-712"
       ]
     },
     {
@@ -25149,9 +24497,6 @@
         "begrep:soknadsplikt",
         "begrep:tekniske-krav",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:05-2730"
       ]
     },
     {
@@ -25270,9 +24615,6 @@
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:12-2860"
       ]
     },
     {
@@ -25430,9 +24772,6 @@
         "begrep:bruksendring",
         "begrep:dispensasjon",
         "begrep:eksisterende-byggverk"
-      ],
-      "cross_references": [
-        "dok:missing:94-6951"
       ]
     },
     {
@@ -25604,9 +24943,6 @@
         "begrep:nabosamtykke",
         "begrep:privatrettslig",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:10-932"
       ]
     },
     {
@@ -25743,9 +25079,6 @@
         "begrep:igangsettingstillatelse",
         "begrep:rammetillatelse",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:14-5773"
       ]
     },
     {
@@ -25903,9 +25236,6 @@
         "begrep:midlertidig-brukstillatelse",
         "begrep:privatrettslig",
         "begrep:soknadsplikt"
-      ],
-      "cross_references": [
-        "dok:missing:16-2402"
       ]
     },
     {
@@ -26022,9 +25352,6 @@
         "begrep:fradeling",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:05-2730"
       ]
     },
     {
@@ -26303,11 +25630,6 @@
         "begrep:kommuneplan",
         "begrep:reguleringsplan",
         "begrep:tekniske-krav"
-      ],
-      "cross_references": [
-        "dok:missing:11-1076-3",
-        "dok:missing:11-211-9",
-        "dok:missing:15-2411-2"
       ]
     },
     {
@@ -26513,10 +25835,6 @@
         "begrep:seksjonering",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:17-3118",
-        "dok:missing:94-4176"
       ]
     },
     {
@@ -26636,9 +25954,6 @@
         "begrep:rammetillatelse",
         "begrep:reguleringsplan",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:04-3942"
       ]
     },
     {
@@ -26722,10 +26037,6 @@
         "begrep:tilgjengelighet",
         "begrep:tillatelse",
         "begrep:va-anlegg"
-      ],
-      "cross_references": [
-        "dok:missing:96-1615",
-        "dok:missing:98-4843"
       ]
     },
     {
@@ -27038,9 +26349,6 @@
         "begrep:rammetillatelse",
         "begrep:tillatelse",
         "begrep:tilsyn"
-      ],
-      "cross_references": [
-        "dok:missing:08-1962"
       ]
     },
     {
@@ -27069,9 +26377,6 @@
         "begrep:midlertidig-brukstillatelse",
         "begrep:tillatelse",
         "begrep:tilsyn"
-      ],
-      "cross_references": [
-        "dok:missing:17-4154"
       ]
     },
     {
@@ -27100,9 +26405,6 @@
         "begrep:midlertidig-brukstillatelse",
         "begrep:tillatelse",
         "begrep:tilsyn"
-      ],
-      "cross_references": [
-        "dok:missing:17-4154"
       ]
     },
     {
@@ -27511,9 +26813,6 @@
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:tekniske-krav"
-      ],
-      "cross_references": [
-        "dok:missing:07-778"
       ]
     },
     {
@@ -27722,9 +27021,7 @@
       ],
       "cross_references": [
         "dok:11_1426-3",
-        "dok:missing:14-5773",
-        "dok:16_2572-2",
-        "dok:missing:93-835"
+        "dok:16_2572-2"
       ]
     },
     {
@@ -27761,7 +27058,6 @@
         "begrep:tillatelse"
       ],
       "cross_references": [
-        "dok:missing:11-2454",
         "dok:18_1851-2"
       ]
     },
@@ -27783,9 +27079,6 @@
         "begrep:igangsettingstillatelse",
         "begrep:rammetillatelse",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:04-3942"
       ]
     },
     {
@@ -27910,9 +27203,6 @@
         "begrep:gebyr",
         "begrep:nabovarsling",
         "begrep:soknadsplikt"
-      ],
-      "cross_references": [
-        "dok:missing:18-2600"
       ]
     },
     {
@@ -28038,9 +27328,6 @@
       ],
       "concepts": [
         "begrep:overtredelsesgebyr"
-      ],
-      "cross_references": [
-        "dok:missing:19-2224-2"
       ]
     },
     {
@@ -28134,9 +27421,6 @@
         "begrep:forvaltningsrett",
         "begrep:tilsyn",
         "begrep:tvangsmulkt"
-      ],
-      "cross_references": [
-        "dok:missing:12-590"
       ]
     },
     {
@@ -28177,8 +27461,7 @@
         "begrep:tillatelse"
       ],
       "cross_references": [
-        "dok:18_1851-2",
-        "dok:missing:93-835"
+        "dok:18_1851-2"
       ]
     },
     {
@@ -28261,9 +27544,6 @@
         "begrep:levegg",
         "begrep:reguleringsplan",
         "begrep:soknadsplikt"
-      ],
-      "cross_references": [
-        "dok:missing:19-2116"
       ]
     },
     {
@@ -28362,10 +27642,6 @@
         "begrep:tekniske-krav",
         "begrep:tillatelse",
         "begrep:tvangsmulkt"
-      ],
-      "cross_references": [
-        "dok:missing:02-4737",
-        "dok:missing:03-4636"
       ]
     },
     {
@@ -28483,8 +27759,7 @@
       ],
       "cross_references": [
         "dok:16_1447-2",
-        "dok:18_2389-2",
-        "dok:missing:19-4795"
+        "dok:18_2389-2"
       ]
     },
     {
@@ -28678,10 +27953,7 @@
         "begrep:tillatelse"
       ],
       "cross_references": [
-        "dok:missing:13-1667",
-        "dok:16_5378-3",
-        "dok:missing:18-5046",
-        "dok:missing:88-4379"
+        "dok:16_5378-3"
       ]
     },
     {
@@ -28994,8 +28266,7 @@
         "begrep:vannforsyning"
       ],
       "cross_references": [
-        "dok:11_312-2",
-        "dok:missing:16-257"
+        "dok:11_312-2"
       ]
     },
     {
@@ -29095,7 +28366,6 @@
         "begrep:va-anlegg"
       ],
       "cross_references": [
-        "dok:missing:16-2873",
         "dok:16_3588-2",
         "dok:21_2119-3"
       ]
@@ -29139,9 +28409,6 @@
         "begrep:samordningsplikt",
         "begrep:tillatelse",
         "begrep:va-anlegg"
-      ],
-      "cross_references": [
-        "dok:missing:92-1243"
       ]
     },
     {
@@ -29602,10 +28869,6 @@
         "begrep:forvaltningsrett",
         "begrep:midlertidig-brukstillatelse",
         "begrep:tilsyn"
-      ],
-      "cross_references": [
-        "dok:missing:05-3996-2",
-        "dok:missing:20-6071-2"
       ]
     },
     {
@@ -29651,9 +28914,6 @@
         "begrep:gebyr",
         "begrep:soknadsplikt",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:20-4111"
       ]
     },
     {
@@ -29712,8 +28972,6 @@
         "begrep:vannforsyning"
       ],
       "cross_references": [
-        "dok:missing:16-2873",
-        "dok:missing:18-5386",
         "dok:21_1883-4"
       ]
     },
@@ -29849,9 +29107,6 @@
       ],
       "concepts": [
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:21-59938"
       ]
     },
     {
@@ -29880,9 +29135,6 @@
       ],
       "concepts": [
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:21-59938"
       ]
     },
     {
@@ -30071,8 +29323,6 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "dok:missing:03-3787",
-        "dok:missing:07-551-6",
         "dok:17_4867-2"
       ]
     },
@@ -30096,9 +29346,6 @@
         "begrep:boenhet",
         "begrep:bruksendring",
         "begrep:soknadsplikt"
-      ],
-      "cross_references": [
-        "dok:missing:20-2798"
       ]
     },
     {
@@ -30320,9 +29567,6 @@
         "begrep:reguleringsplan",
         "begrep:soknadsplikt",
         "begrep:strandsone"
-      ],
-      "cross_references": [
-        "dok:missing:10-399"
       ]
     },
     {
@@ -30438,9 +29682,6 @@
         "begrep:rekkefolgekrav",
         "begrep:tilsyn",
         "begrep:va-anlegg"
-      ],
-      "cross_references": [
-        "dok:missing:19-4726"
       ]
     },
     {
@@ -30621,8 +29862,7 @@
       ],
       "cross_references": [
         "dok:18_3560-2a",
-        "dok:20_6272-4",
-        "dok:missing:21-2341"
+        "dok:20_6272-4"
       ]
     },
     {
@@ -31054,9 +30294,7 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "dok:14_1269-3",
-        "dok:missing:17-1020",
-        "dok:missing:18-1468"
+        "dok:14_1269-3"
       ]
     },
     {
@@ -31232,8 +30470,6 @@
         "begrep:tomtegrense"
       ],
       "cross_references": [
-        "dok:missing:10-931",
-        "dok:missing:15-4384",
         "dok:16_2147-2",
         "dok:17_1557-2"
       ]
@@ -31499,16 +30735,8 @@
         "begrep:tilsyn"
       ],
       "cross_references": [
-        "dok:missing:06-2036-2",
         "dok:11_975-2",
-        "dok:15_4533-2",
-        "dok:missing:16-2402-2",
-        "dok:missing:18-2655",
-        "dok:missing:18-2655-2",
-        "dok:missing:18-2679-2",
-        "dok:missing:18-2769-2",
-        "dok:missing:18-3872-2",
-        "dok:missing:20-1190-2"
+        "dok:15_4533-2"
       ]
     },
     {
@@ -31697,10 +30925,6 @@
         "begrep:dispensasjon",
         "begrep:garasje",
         "begrep:tillatelse"
-      ],
-      "cross_references": [
-        "dok:missing:03-3299-2",
-        "dok:missing:18-2052-2"
       ]
     },
     {
@@ -31815,10 +31039,6 @@
         "begrep:reguleringsplan",
         "begrep:tillatelse",
         "begrep:utbyggingsavtale"
-      ],
-      "cross_references": [
-        "dok:missing:18-4189",
-        "dok:missing:19-2607-6"
       ]
     },
     {
@@ -32184,8 +31404,6 @@
       ],
       "cross_references": [
         "dok:14_4467-4",
-        "dok:missing:16-3447",
-        "dok:missing:16-5210",
         "dok:22_6571-3"
       ]
     },
@@ -32404,8 +31622,7 @@
       "cross_references": [
         "dok:19_3943-4",
         "dok:22_1719-2",
-        "dok:22_1719-2",
-        "dok:missing:24-1200-2"
+        "dok:22_1719-2"
       ]
     },
     {
@@ -32572,8 +31789,7 @@
         "begrep:tillatelse"
       ],
       "cross_references": [
-        "dok:18_5118-2",
-        "dok:missing:22-6902"
+        "dok:18_5118-2"
       ]
     },
     {
@@ -32841,7 +32057,6 @@
         "begrep:gesimshojde"
       ],
       "cross_references": [
-        "dok:missing:12-1058-3",
         "dok:18_4685-5"
       ]
     },
@@ -33038,13 +32253,7 @@
         "begrep:vannforsyning"
       ],
       "cross_references": [
-        "dok:missing:00-4857",
-        "dok:missing:06-979",
-        "dok:11_312-2",
-        "dok:missing:14-6047",
-        "dok:missing:21-971",
-        "dok:missing:23-6388",
-        "dok:missing:89-2904"
+        "dok:11_312-2"
       ]
     },
     {
@@ -33256,7 +32465,6 @@
       "cross_references": [
         "dok:17_1486-2",
         "dok:17_1486-2",
-        "dok:missing:18-2655-2",
         "dok:23_1820"
       ]
     },
@@ -33385,10 +32593,6 @@
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tiltaksbegrep"
-      ],
-      "cross_references": [
-        "dok:missing:13-919-2",
-        "dok:missing:91-4891"
       ]
     },
     {
@@ -42758,44 +41962,6 @@
       "concepts": [
         "begrep:soknadsplikt",
         "begrep:tillatelse"
-      ]
-    },
-    {
-      "id": "he:kdd:kdd-2026-readme",
-      "document": "dok:data:kdd-2026-readme",
-      "sections": [
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§21-2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§23-3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§26-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§27-1",
-          "relation": "tolker"
-        }
-      ],
-      "themes": [
-        "tema:fradeling",
-        "tema:ansvarsrett",
-        "tema:infrastruktur-tilknytning"
-      ],
-      "concepts": [
-        "begrep:eksisterende-byggverk",
-        "begrep:estetikk",
-        "begrep:fradeling",
-        "begrep:naturfare",
-        "begrep:soknadsplikt"
       ]
     },
     {
@@ -52416,7 +51582,8 @@
       "document": "dok:data:somb-2008-2767",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -52481,7 +51648,9 @@
       "document": "dok:data:somb-2009-1191",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -52496,7 +51665,8 @@
       "document": "dok:data:somb-2009-1233",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -52549,7 +51719,8 @@
       "document": "dok:data:somb-2009-1588",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52618,7 +51789,10 @@
       "document": "dok:data:somb-2009-196",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -52847,7 +52021,8 @@
       "document": "dok:data:somb-2010-14",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52892,7 +52067,10 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:naturfare",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52908,7 +52086,9 @@
       "document": "dok:data:somb-2010-3197",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -53017,7 +52197,9 @@
       "document": "dok:data:somb-2011-1482",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -53262,7 +52444,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:frittliggende-smaabygg"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -53508,7 +52691,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -53694,7 +52878,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel"
       ],
       "concepts": [
         "begrep:garasje",
@@ -53713,7 +52898,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -53731,7 +52917,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -53751,7 +52938,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -53802,7 +52990,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -53845,7 +53034,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
       ],
       "concepts": [
         "begrep:bra",
@@ -53868,7 +53058,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -53986,7 +53177,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -54146,7 +53339,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -54345,7 +53539,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -54397,7 +53592,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:unntak-soknadsplikt"
       ],
       "concepts": [
         "begrep:bra",
@@ -54444,7 +53640,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:ferdigattest",
@@ -54684,7 +53881,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:bra",
@@ -54707,7 +53906,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -54725,7 +53926,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -54784,7 +53986,10 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:gebyr",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -54971,7 +54176,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -55015,7 +54221,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -55033,7 +54240,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:bra",
@@ -55203,7 +54411,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -55305,7 +54514,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:grad-av-utnytting",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -58069,7 +57280,11 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:plankrav",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav",
@@ -58110,7 +57325,14 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:avstand-hovedregel",
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
+        "tema:infrastruktur-tilknytning",
+        "tema:eksisterende-byggverk"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:atkomst",
@@ -58148,7 +57370,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:reguleringsplan",
@@ -58173,7 +57398,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ansvarsrett",
+        "tema:ferdigattest"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:brannsikkerhet",
@@ -58195,7 +57423,9 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:plankrav"
@@ -58210,7 +57440,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:bruksendring"
+      ],
       "concepts": [
         "begrep:boenhet",
         "begrep:brannsikkerhet",
@@ -58242,7 +57475,10 @@
           "relation": "forarbeid-til"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
@@ -58277,7 +57513,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avlop",
@@ -58315,7 +57553,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:ulovlighetsoppfoelging",
+        "tema:ansvarsrett"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:enkeltvedtak",
@@ -58343,7 +57584,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:rekkefolgekrav",
+        "tema:infrastruktur-tilknytning"
+      ],
       "concepts": [
         "begrep:avlop",
         "begrep:rekkefolgekrav",
@@ -58359,7 +57603,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk"
+      ],
       "concepts": [
         "begrep:eksisterende-byggverk",
         "begrep:estetikk",
@@ -58480,7 +57726,14 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt",
+        "tema:ansvarsrett",
+        "tema:ferdigattest",
+        "tema:tilsyn"
+      ],
       "concepts": [
         "begrep:ansvarsrett",
         "begrep:bortfall-tillatelse",
@@ -58501,7 +57754,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon"
       ]
@@ -58515,7 +57770,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:gebyr"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:gebyr"
@@ -58530,7 +57788,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:reguleringsplan"
       ]
@@ -58548,7 +57808,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:enkeltvedtak",
         "begrep:forvaltningsrett",
@@ -58565,7 +57827,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:flom",
@@ -58586,7 +57851,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:nabovarsling",
         "begrep:soknadsplikt"
@@ -58605,7 +57873,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:parkering",
@@ -58642,7 +57913,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:naturfare",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:kommuneplan",
@@ -58662,7 +57936,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:estetikk",
+        "tema:soknadsplikt"
+      ],
       "concepts": [
         "begrep:kommuneplan",
         "begrep:overtredelsesgebyr",
@@ -58685,7 +57962,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:dispensasjon",
+        "tema:saksbehandling"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:overtredelsesgebyr",
@@ -58709,7 +57989,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -58727,7 +58010,12 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:avstand-hovedregel",
+        "tema:frittliggende-smaabygg",
+        "tema:nabosamtykke-plassering",
+        "tema:avstand-spesialtiltak"
+      ],
       "concepts": [
         "begrep:bod",
         "begrep:bra",
@@ -58759,7 +58047,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:dispensasjon",
         "begrep:strandsone"
@@ -58838,7 +58129,11 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:plankrav",
+        "tema:strandsone",
+        "tema:dispensasjon"
+      ],
       "concepts": [
         "begrep:byggegrense",
         "begrep:dispensasjon",
@@ -58862,7 +58157,10 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone",
+        "tema:plankrav"
+      ],
       "concepts": [
         "begrep:flom",
         "begrep:strandsone"
@@ -58877,7 +58175,9 @@
           "relation": "veileder"
         }
       ],
-      "themes": [],
+      "themes": [
+        "tema:strandsone"
+      ],
       "concepts": [
         "begrep:reguleringsplan",
         "begrep:strandsone"
@@ -61255,7 +60555,6 @@
       "dok:data:kdd-2024-24-3279",
       "dok:data:kdd-2024-24-562",
       "dok:data:kdd-2026-id2979859",
-      "dok:data:kdd-2026-readme",
       "dok:data:sak10-id2609374",
       "dok:data:sak10-id2959512",
       "dok:data:sak10-id2960496",
@@ -61641,7 +60940,6 @@
       "dok:data:kdd-2023-23-2429-2",
       "dok:data:kdd-2023-23-2860-2",
       "dok:data:kdd-2023-23-4688-3",
-      "dok:data:kdd-2026-readme",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2018-4012"
     ],
@@ -61949,7 +61247,6 @@
       "dok:data:kdd-2011-11-752-2",
       "dok:data:kdd-2018-18-2402-6",
       "dok:data:kdd-2023-23-5451",
-      "dok:data:kdd-2026-readme",
       "dok:data:sak10-id2548448"
     ],
     "lov:pbl§23-4": [
@@ -62033,7 +61330,6 @@
       "dok:data:kdd-2022-22-734-2",
       "dok:data:kdd-2024-24-1787",
       "dok:data:kdd-2024-24-562",
-      "dok:data:kdd-2026-readme",
       "dok:data:somb-2006-1631",
       "dok:data:somb-2012-3370",
       "dok:data:somb-2016-713"
@@ -62074,7 +61370,6 @@
       "dok:data:kdd-2023-23-2199-2",
       "dok:data:kdd-2023-23-2429-2",
       "dok:data:kdd-2024-24-4205-5",
-      "dok:data:kdd-2026-readme",
       "dok:data:somb-2007-1890",
       "dok:data:somb-2009-1306",
       "dok:data:somb-2009-2016",
