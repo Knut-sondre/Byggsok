@@ -279,6 +279,323 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 
 ---
 
+### P10: Rundskriv — Synliggjør tema-koblinger i hypergrafen ⚡ RASK GEVINST
+
+**Status:** Ikke startet
+**Kompleksitet:** Lav (kodeendring i `build_hypergraph.py`)
+**Dato:** 2026-02-24
+
+#### Problemet
+
+21 rundskriv finnes som noder i hypergrafen, men `topics:`-feltet i
+`data/rundskriv/_index.yaml` blir **ikke konvertert til tema-koblinger** av
+`build_hypergraph.py`. Rundskriv har 45+ tema-referanser i YAML som er helt
+usynlige i grafen.
+
+**Eksempel:** H-8/15 (Avstandskrav) har `topics: [avstand-hovedregel,
+frittliggende-smaabygg, nabosamtykke-plassering]` i YAML, men disse kobles
+aldri til tema-noder i hyperkantene.
+
+**Årsak:** `process_data_tree()` (linje ~700-827) leser `topics:` fra
+frontmatter kun for rettspraksis (linje ~800). For rundskriv settes
+relasjonstype til `veileder` uten tema-prosessering.
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Utvid `process_data_tree()` til å lese `topics:` fra `_index.yaml` for rundskriv |
+| 2 | Konverter topics→temaer via eksisterende tema-mapping (som KDD bruker) |
+| 3 | Inkluder tema-koblinger i hyperkantene for rundskriv |
+| 4 | Rebuild og verifiser at rundskriv dukker opp i tema-spørringer |
+
+**Estimert effekt:** ~45 nye tema-kanter
+
+---
+
+### P11: Forarbeider — Legg til tema-koblinger ⚡ RASK GEVINST
+
+**Status:** Ikke startet
+**Kompleksitet:** Lav (kodeendring + YAML-oppdatering)
+**Dato:** 2026-02-24
+
+#### Problemet
+
+7 forarbeider-dokumenter finnes og dekker 20+ kapitler via `covers:`-feltet,
+men har ingen tema-koblinger. Kun 2 hyperkanter refererer forarbeider.
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Legg til `topics:`-felt i `data/forarbeider/_index.yaml` for hvert dokument |
+| 2 | Utvid `process_data_tree()` til å konvertere topics→temaer for forarbeider |
+| 3 | Vurder å legge til NOU 2003:24 og NOU 2005:12 (planlagt men ikke skrevet) |
+| 4 | Rebuild og verifiser |
+
+**Forarbeider og foreslåtte temaer:**
+
+| Dokument | Dekker | Foreslåtte temaer |
+|----------|--------|-------------------|
+| Ot.prp. 32 (2007-2008) | pbl kap. 19 | dispensasjon |
+| Ot.prp. 45 (2007-2008) | pbl kap. 20,21,22,27,29,31,32 | soknadsplikt, saksbehandling, ansvarsrett, ulovlighetsoppfoelging |
+| Prop. 99 L (2013-2014) | pbl kap. 20,22 + sak10 kap. 4 | soknadsplikt, unntak-soknadsplikt |
+| Prop. 110 L (2016-2017) | pbl kap. 12,19 | plankrav, dispensasjon |
+| Prop. 64 L (2020-2021) | pbl kap. 31 | eksisterende-byggverk |
+| Prop. 122 L (2009-2010) | pbl kap. 22,23,24 | ansvarsrett |
+| Prop. 169 L (2020-2021) | pbl kap. 19 | dispensasjon |
+
+**Estimert effekt:** ~20 nye tema-kanter
+
+---
+
+### P12: Audit 91 dokumenter med `source: null`
+
+**Status:** Ikke startet
+**Kompleksitet:** Middels
+**Dato:** 2026-02-24
+
+#### Problemet
+
+91 dokumenter (8.9% av totalen) har `source: null` og er fullstendig isolerte —
+ingen tilkobling til paragrafer, temaer eller begreper. Dette er enten
+feiloppføringer, ufullstendige importeringer, eller duplikater.
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | List alle 91 dokumenter med `source: null` |
+| 2 | Klassifiser: (a) berikbar, (b) duplikat, (c) slettes |
+| 3 | For kategori (a): finn korrekt kilde og legg til koblinger |
+| 4 | For kategori (b)/(c): fjern fra hypergrafen |
+| 5 | Rebuild og verifiser |
+
+**Estimert effekt:** Enten +91 tilkoblede dokumenter eller renere data
+
+---
+
+### P13: Resolv 101 brutte kryssreferanser
+
+**Status:** Ikke startet
+**Kompleksitet:** Middels
+**Dato:** 2026-02-24
+
+#### Problemet
+
+101 kryssreferanser i hyperkantene peker til dokumenter som ikke finnes i grafen
+(f.eks. `dok:missing:89-2592`). Disse er brutte lenker som svekker
+navigasjonsevnen.
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | List alle uløste kryssreferanser med kilde-dokument |
+| 2 | Søk i tolkningsuttalelser etter matching dokument-ID |
+| 3 | For funn: oppdater referanse-ID |
+| 4 | For ikke-funn: fjern død referanse eller merk som ekstern |
+| 5 | Rebuild og verifiser at `cross_references` er 100% resolverte |
+
+**Estimert effekt:** ~101 reparerte koblinger mellom dokumenter
+
+---
+
+### P14: PBL plandelen — Rettspraksis og tolkningsdekning
+
+**Status:** Ikke startet
+**Kompleksitet:** Høy (research + dataproduksjon)
+**Dato:** 2026-02-24
+
+#### Problemet
+
+Hele PBL plandelen (§§ 3-14, ~25% av loven) har nesten **ingen rettspraksis**
+og svak tolkningsdekning i hypergrafen. Viktige kapitler uten dekning:
+
+| Kapittel | Tema | Paragrafer | Rettspraksis |
+|----------|------|-----------|--------------|
+| Kap. 3 | Oppgaver og myndighet | 7 §§ | 0 |
+| Kap. 4 | Utredningskrav | 3 §§ | 0 |
+| Kap. 5 | Medvirkning | 7 §§ | 0 |
+| Kap. 6-10 | Statlig/regional/kommunal planstrategi | ~15 §§ | 0 |
+| Kap. 11 | Kommuneplan (**17 §§**) | Mest brukt plantype | 0 |
+| Kap. 13 | Midlertidig forbud | 2 §§ | 0 |
+| Kap. 14 | Konsekvensutredninger | 3 §§ | 0 |
+
+Andre PBL-hull med manglende rettspraksis:
+- §§ 22 (Sentral godkjenning), 24 (Kvalitetssikring), 25 (Tilsyn) — ingen
+- §§ 27-28 (Infrastruktur, byggetomta) — sparsomt
+- §§ 30 (Særskilte tiltak) — ingen
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Research rettspraksis for planvedtak i Lovdata/domstolene |
+| 2 | Prioriter: kap. 11 (kommuneplan), kap. 12 (reguleringsplan) |
+| 3 | Skriv strukturerte rettspraksis-filer med frontmatter |
+| 4 | Koble eksisterende tolkningsuttalelser som omhandler plansaker |
+| 5 | Opprett nye temaer for plandelen (se P17) |
+
+**Estimert effekt:** 10-20 nye rettspraksis-noder + koblinger
+
+---
+
+### P15: Tematiser 397 utaggede dokumenter
+
+**Status:** Ikke startet
+**Kompleksitet:** Middels
+**Dato:** 2026-02-24
+
+#### Problemet
+
+29.3% av dokumentene (397 stk) har 0 temaer. De er koblet til paragrafer og
+begreper, men mangler i det tematiske nettverket. Spesielt:
+
+- **164 KDD-dokumenter i kategorien «øvrig»** som trenger omfordeling til
+  eksisterende eller nye temaer
+- Mange dokumenter som handler om klart identifiserbare temaer (dispensasjon,
+  avstand, etc.) men aldri ble tagget
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Analyser de 164 «øvrig»-dokumentene — identifiser passende temaer |
+| 2 | For resten: bruk `law_sections` til å inferere temaer automatisk |
+| 3 | Oppdater frontmatter i kildefilene |
+| 4 | Rebuild og verifiser at tema-fordeling er mer balansert |
+
+**Estimert effekt:** ~400 nye tema-kanter, bedre tematisk navigasjon
+
+---
+
+### P16: Re-tematiser sivilombudet-uttalelser
+
+**Status:** Ikke startet
+**Kompleksitet:** Middels
+**Dato:** 2026-02-24
+
+#### Problemet
+
+174 av 259 sivilombudet-uttalelser (67%) er plassert under det generelle
+temaet «saksbehandling». Mange handler om spesifikke undertemaer som
+dispensasjon, avstand, strandsone etc. og bør granuleres.
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Analyser `law_sections` i frontmatter for de 174 saksbehandling-uttalelsene |
+| 2 | Identifiser sekundærtemaer basert på paragraftilknytning |
+| 3 | Oppdater tema-tagging i `_index.yaml` eller frontmatter |
+| 4 | Rebuild og verifiser at sivilombudet-uttalelser fordeles bedre |
+
+**Estimert effekt:** ~100+ forbedrede tema-koblinger
+
+---
+
+### P17: Opprett nye temaer for manglende juridiske områder
+
+**Status:** Ikke startet
+**Kompleksitet:** Lav
+**Dato:** 2026-02-24
+
+#### Problemet
+
+26 temaer finnes, men viktige juridiske områder mangler:
+
+| Foreslått tema | Relevante paragrafer | Begrunnelse |
+|----------------|---------------------|-------------|
+| kommuneplan | pbl kap. 11 (17 §§) | Mest brukt plantype, null dekning |
+| reguleringsplan | pbl kap. 12 (15 §§) | Grunnlag for byggesak |
+| medvirkning | pbl kap. 5 (7 §§) | Rettssikkerhetsgaranti |
+| konsekvensutredning | pbl kap. 14 | Viktig for større tiltak |
+| klage | pbl + fvl | Hyppig prosessuelt tema |
+| brannkrav | tek17 kap. 11 (17 §§) | Kritisk sikkerhetskrav |
+| universell-utforming | tek17 kap. 12 | Tilgjengelighetskrav |
+| energikrav | tek17 kap. 14 | Økende klimarelevans |
+| kvalitetssikring | pbl kap. 24 + sak10 kap. 10 | Krysslov-tema |
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | Definer temaer med `id`, `title`, `description`, `paragraphs` |
+| 2 | Legg til i `_index.yaml` for tolkningsuttalelser |
+| 3 | Koble eksisterende dokumenter til nye temaer |
+| 4 | Rebuild og verifiser |
+
+**Estimert effekt:** ~9 nye tema-noder + koblinger til eksisterende dokumenter
+
+---
+
+### P18: Styrk krysslov-koblinger
+
+**Status:** Ikke startet
+**Kompleksitet:** Middels
+**Dato:** 2026-02-24
+
+#### Problemet
+
+Kun 11.6% av dokumentene (158 stk) kobler på tvers av PBL, SAK10 og TEK17.
+Relasjonstypene er skjevt fordelt: 91.4% er `tolker`, kun 9% `utfyller`.
+
+**Spesifikke hull:**
+- 8 temaer mangler TEK17-kobling (dispensasjon, strandsone, plankrav,
+  bortfall-av-tillatelse, gebyr, estetikk, saksbehandling, nabovarsling)
+- SAK10-prosedyrekrav → TEK17-tekniske krav er knapt koblet
+  (f.eks. SAK10 kap. 14 kontroll → TEK17 kap. 11 brann)
+
+#### Implementeringsplan
+
+| # | Steg |
+|---|------|
+| 1 | For hvert tema: identifiser relevante paragrafer i alle tre lovverk |
+| 2 | Gjennomgå tolkningsuttalelser for sekundære lovhenvisninger |
+| 3 | Utvid relasjonstypene — bruk mer `utfyller` og `veileder` |
+| 4 | Rebuild og verifiser krysslov-statistikk |
+
+**Estimert effekt:** Bedre integrert graf på tvers av lovverk
+
+---
+
+### P19: TEK17 — Vurder omfang og strategi 🔵 BESLUTNING
+
+**Status:** Åpen beslutning
+**Dato:** 2026-02-24
+
+#### Spørsmålet
+
+TEK17 har 135 paragrafer men kun 30 (22.2%) har tilknyttede dokumenter.
+7 av 18 kapitler er helt tomme. Kun 2 av 18 kapitler har veiledningstekster.
+DiBK publiserer offisielle veiledningstekster for alle TEK17-paragrafer.
+
+**Alternativene:**
+
+| Alternativ | Fordeler | Ulemper |
+|-----------|---------|--------|
+| **A: Integrer i denne hypergrafen** | Alt samlet, krysslov-koblinger naturlig | Kan bli for kompleks, TEK17 er mer teknisk enn juridisk, grafen vokser kraftig (~135 nye noder + veiledninger) |
+| **B: Egen TEK17-hypergraf** | Rendyrket teknisk fokus, lettere vedlikehold, kan ha egen struktur tilpasset preaksepterte ytelser | Mister krysslov-koblinger, to grafer å vedlikeholde |
+| **C: Minimal TEK17 her + egen graf** | Beholder paragraf-noder for kryssreferanser, detaljert innhold i egen graf | Middelvei, men mer arkitektur-kompleksitet |
+
+**Uavhengig av valg:** De 40 tolkningsuttalelsene som allerede nevner TEK17
+bør kobles bedre i denne hypergrafen (dette er PBL/SAK10-uttalelser som
+refererer TEK17, ikke TEK17-spesifikke veiledninger).
+
+**TEK17-kapitler uten dekning (tomme):**
+- Kap. 2: Dokumentasjon for oppfyllelse av krav (4 §§)
+- Kap. 3: Dokumentasjon av byggevarer (1 §)
+- Kap. 10: Konstruksjonssikkerhet (3 §§)
+- Kap. 14: Energi (5 §§) — økende klimarelevans
+- Kap. 16: Sikkerhetskontroll av heis (8 §§)
+- Kap. 17: Klima og livsløp (1 § — ny fra 2024)
+- Kap. 18: Ikrafttredelse (2 §§)
+
+**Neste steg:** Beslutning før videre arbeid med TEK17-innhold.
+
+---
+
 ## Gjennomført arbeid — Sammendrag
 
 ### Fase 1: Grunnleggende hypergraf (A-E) — FERDIG
@@ -323,14 +640,26 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 841 |
-| Hyperkanter | 1 379 |
+| Noder i hypergraf | ~1 841 |
+| Hyperkanter | ~1 379 |
+| Dokumenter tilkoblet / totalt | 928 / 1 019 (91.1%) |
+| Dokumenter med `source: null` (isolerte) | 91 (8.9%) |
 | PBL-tolkningsuttalelser (rå) | 301 |
 | KDD-tolkningsuttalelser (strukturert) | 704 |
 | SAK10-tolkningsuttalelser | 27 |
 | Sivilombudet-uttalelser | 259 |
 | Rettspraksis | 36 (20 HR + 16 LG) |
 | Rundskriv | 21 |
-| Lovparagrafer dekket | 549 (PBL 316, SAK10 100, TEK17 133) |
-| Lovparagrafer med dokumenter | 312 (SAK10: 39 av 100) |
-| SAK10 veiledningstekster | 20 av 20 kapitler ✅ |
+| Forarbeider | 7 proposisjoner |
+| Lovparagrafer totalt | 552 (PBL 316, SAK10 101, TEK17 135) |
+| Paragrafer MED dokumenter | 319 / 552 (57.8%) |
+| — PBL §§ med dokumenter | 248 / 316 (78.5%) |
+| — SAK10 §§ med dokumenter | 39 / 101 (38.6%) |
+| — TEK17 §§ med dokumenter | 30 / 135 (22.2%) |
+| Temaer (alle brukt) | 26 |
+| Begreper (alle brukt) | 82 |
+| Dokumenter uten tema | 0 (0%) |
+| Krysslov-dokumenter | 158 (11.6%) |
+| Uløste kryssreferanser | 101 |
+| SAK10 veiledningstekster | 20 av 20 kapitler |
+| TEK17 veiledningstekster | 2 av 18 kapitler |

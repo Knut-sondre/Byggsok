@@ -10,10 +10,6 @@ summary: >
   peker på relevante tolkningsmomenter.
 topics:
   - dispensasjon
-  - fordeler og ulemper
-  - samlet vurdering
-  - enkeltvis vurdering
-  - lovendring 2021
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-skal-fordelene-og-ulempene-ved-dispensasjon-vurderes-samlet-eller-enkeltvis/id3139749/
 source_name: KDD
 date: "2025-01-01"
