@@ -580,6 +580,11 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
             continue
 
         file_id = fm["id"]
+
+        # Skip README/index files that are not actual tolkningsuttalelser
+        if "readme" in file_id.lower():
+            continue
+
         doc_id = f"dok:data:{file_id}"
         title = fm.get("title", "")
         source_url = fm.get("source_url", "")
@@ -1108,11 +1113,12 @@ def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                              nodes: dict):
     """Second pass: resolve ref:XX/YYYY entries to dok: nodes where possible.
 
-    Creates phantom nodes (status=missing) for references that cannot be
-    resolved to an existing document.
+    Unresolvable references (cases not in the repository) are dropped from
+    cross_references and logged for future enrichment.
     """
     resolved_count = 0
-    unresolved_count = 0
+    dropped_count = 0
+    dropped_refs: list[dict] = []
     for edge in hyperedges:
         if "cross_references" not in edge:
             continue
@@ -1127,20 +1133,17 @@ def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
                 new_refs.append(f"dok:{file_id}")
                 resolved_count += 1
             else:
-                # Create phantom node for unresolved reference
-                phantom_id = f"dok:missing:{raw_ref.replace('/', '-')}"
-                if phantom_id not in nodes:
-                    nodes[phantom_id] = {
-                        "id": phantom_id,
-                        "type": "document",
-                        "status": "missing",
-                        "reference": raw_ref,
-                        "label": f"[Mangler] Sak {raw_ref}",
-                    }
-                new_refs.append(phantom_id)
-                unresolved_count += 1
+                # Reference to external case not in repository — drop it
+                dropped_count += 1
+                dropped_refs.append({
+                    "from_document": edge["document"],
+                    "raw_reference": raw_ref,
+                })
         edge["cross_references"] = new_refs
-    return resolved_count, unresolved_count
+        # Remove empty cross_references lists
+        if not edge["cross_references"]:
+            del edge["cross_references"]
+    return resolved_count, dropped_count, dropped_refs
 
 
 def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
@@ -1327,25 +1330,17 @@ def build_hypergraph():
 
     # --- Cross-reference resolution (second pass) ---
     ref_lookup = build_ref_lookup(all_files_def)
-    resolved, unresolved = resolve_cross_references(hyperedges, ref_lookup, nodes)
-    print(f"\n  Cross-references: {resolved} resolved, {unresolved} unresolved")
+    resolved, dropped, dropped_refs = resolve_cross_references(
+        hyperedges, ref_lookup, nodes
+    )
+    print(f"\n  Cross-references: {resolved} resolved, {dropped} dropped (external)")
 
-    # --- Log unresolved references ---
-    unresolved_refs = []
-    for edge in hyperedges:
-        for ref in edge.get("cross_references", []):
-            if ref.startswith("dok:missing:"):
-                raw_ref = nodes[ref]["reference"]
-                unresolved_refs.append({
-                    "from_document": edge["document"],
-                    "raw_reference": raw_ref,
-                    "phantom_node": ref,
-                })
-    if unresolved_refs:
+    # --- Log dropped references for future enrichment ---
+    if dropped_refs:
         report_path = BASE_DIR / "unresolved_references.json"
         with open(report_path, "w", encoding="utf-8") as f:
-            json.dump(unresolved_refs, f, ensure_ascii=False, indent=2)
-        print(f"  Wrote {len(unresolved_refs)} unresolved references to {report_path.name}")
+            json.dump(dropped_refs, f, ensure_ascii=False, indent=2)
+        print(f"  Wrote {len(dropped_refs)} dropped references to {report_path.name}")
 
     # --- Inverted paragraph index ---
     paragraph_index = build_paragraph_index(hyperedges)
@@ -1433,7 +1428,7 @@ def build_hypergraph():
         "circulars": sum(1 for n in node_list if n["type"] == "circular"),
         "hyperedges": len(hyperedges),
         "cross_refs_resolved": resolved,
-        "cross_refs_unresolved": unresolved,
+        "cross_refs_dropped": dropped,
         "paragraph_index_sections": len(paragraph_index),
     }
 
