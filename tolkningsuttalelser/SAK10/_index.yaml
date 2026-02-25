@@ -14,6 +14,7 @@ themes:
       - SAK10 § 4-1
       - SAK10 § 4-2
       - SAK10 § 4-3
+      - SAK10 § 6-7
   bruksendring:
     title: Bruksendring og boenhetsdefinisjoner
     description: Søknadspliktig bruksendring, hybel vs. boenhet, korttidsutleie
@@ -22,10 +23,14 @@ themes:
       - SAK10 § 2-2
   ansvarsrett:
     title: Ansvarsrett og kvalifikasjonskrav
-    description: Ansvarsrett, selvbyggeransvar, samordningsansvar, kvalifikasjonskrav, fratakelse
+    description: Ansvarsrett, selvbyggeransvar, samordningsansvar, kvalifikasjonskrav, fratakelse, sentral godkjenning
     paragraphs:
       - SAK10 § 6-8
+      - SAK10 § 9-1
+      - SAK10 § 11-1
       - SAK10 § 11-2
+      - SAK10 § 11-3
+      - SAK10 § 11-5
       - SAK10 § 12-2
       - SAK10 § 13-5
   midlertidige-tiltak:

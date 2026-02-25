@@ -138,9 +138,14 @@ RE_PARAGRAPH = re.compile(
 )
 
 # Match SAK10 references — allow "(SAK10)" or similar between keyword and §
+# "SAK" alone (without "10") is matched when followed by § X-Y (SAK10 format);
+# old SAK used single-number §§ (e.g. § 5) so X-Y format is unambiguous.
+# "forskrift om byggesak" with optional date/nr between name and § is also matched.
 RE_SAK10 = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften)"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§\s*(\d{1,2}-\d{1,2})",
     re.IGNORECASE,
 )
@@ -155,12 +160,14 @@ RE_TEK = re.compile(
 
 # Patterns that indicate a § is NOT a pbl reference (SAK/TEK/other law context)
 RE_NON_PBL_CONTEXT = re.compile(
-    r"(?:SAK\s*10?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
+    r"(?:SAK(?:\s*10)?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
     r"forvaltningsloven|fvl\.|eierseksjonsloven|veglova|naturmangfoldloven|"
     r"jordskiftelova|friluftsloven|forurensningsloven|kulturminneloven|"
     r"havne-\s*og\s*farvannsloven|matrikkellova|grannelova|"
-    r"forskrift\s+om\s+byggesak)"
+    r"forskrift\s+om\s+byggesak(?:er)?)"
     r"(?:\s*\(SAK\s*10?\))?"
+    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
+    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
     r"\s*§",
     re.IGNORECASE,
 )
@@ -1290,6 +1297,27 @@ def build_hypergraph():
         structure = load_law_structure(law_id)
         if structure:
             inject_law_structure(structure, nodes, paragraph_index)
+
+    # --- Remove phantom law_section nodes not in any law structure ---
+    # Nodes created by regex extraction from body text may reference
+    # paragraphs that no longer exist (e.g. repealed SAK10 § 13-10).
+    # After inject_law_structure, valid nodes have a "chapter" field.
+    phantom_ids = set()
+    for nid, node in list(nodes.items()):
+        if (node["type"] == "law_section"
+                and node.get("law") in ("sak10", "tek17")
+                and "chapter" not in node):
+            phantom_ids.add(nid)
+            del nodes[nid]
+    if phantom_ids:
+        print(f"  Removed {len(phantom_ids)} phantom law_section node(s): "
+              f"{', '.join(sorted(phantom_ids))}")
+        # Clean up hyperedges and paragraph_index
+        for edge in hyperedges:
+            edge["sections"] = [s for s in edge["sections"]
+                                if s["id"] not in phantom_ids]
+        for pid in phantom_ids:
+            paragraph_index.pop(pid, None)
 
     # Sort nodes by type then id
     node_list = sorted(nodes.values(), key=lambda n: (n["type"], n["id"]))

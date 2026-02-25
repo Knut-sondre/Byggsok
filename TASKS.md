@@ -159,16 +159,16 @@ for direkte bruk fra Claude Code og andre MCP-klienter.
 
 ### P9: SAK10 — Manglende paragrafer og veiledningstekster
 
-**Status:** Fase 1-4 ferdig, fase 5-6 gjenstår
+**Status:** Ferdig ✅
 **Kompleksitet:** Høy (mange deloppgaver)
 **Branch:** `claude/sak10-missing-paragraphs-vcvdK`
 **Dato:** 2026-02-24
 
 #### Sammendrag
 
-SAK10 har 100 paragrafer i `sak10_struktur.yaml`, men bare **35 av disse** har
+SAK10 har 100 paragrafer i `sak10_struktur.yaml`. **39 av disse** har
 tilknyttede dokumenter (tolkningsuttalelser, KDD, rettspraksis, etc.) i
-hypergrafen. **65 paragrafer er isolerte noder** uten noen koblinger.
+hypergrafen. **61 paragrafer er isolerte noder** uten noen koblinger.
 
 Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 (kap. 2-4). De resterende 19 kapitlene mangler helt.
@@ -228,7 +228,7 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 
 #### C. Datakvalitet — fiks
 
-- [ ] **Fjern anomal node `lov:sak10§13-10`** — Finnes ikke i forskriften, men er opprettet i hypergrafen. Sannsynlig feilparsing av `§ 13-1` med trailing `0`.
+- [x] **Fjern anomal node `lov:sak10§13-10`** — Fjernet fra KDD-filer og lagt til phantom-cleanup i build_hypergraph.py som validerer mot struktur-YAML.
 - [ ] **`_index.yaml` mangler kapitler** — Bare kap. 1-5, 11-13 er listet. Kap. 6-10, 14-20 mangler helt.
 
 #### Oppgaveliste
@@ -261,14 +261,21 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 - [x] Skriv `kap19-bevaringsverdige-bygninger.md`
 - [x] Skriv `kap20-ikrafttreden.md`
 
-**Fase 5: Koble tolkningsuttalelser til flere paragrafer**
-- [ ] Gjennomgå eksisterende 27 SAK10-tolkningsuttalelser for sekundærkoblinger
-- [ ] Koble KDD-uttalelser som omhandler SAK10-temaer (ansvar, kontroll, etc.)
-- [ ] Koble relevante sivilombudet-uttalelser til SAK10-paragrafer
+**Fase 5: Koble tolkningsuttalelser til flere paragrafer** — FERDIG
+- [x] Gjennomgå eksisterende 27 SAK10-tolkningsuttalelser for sekundærkoblinger
+  - 5 nye SAK10-paragrafer i _index.yaml (§§ 9-1, 11-1, 11-3, 11-5, 6-7)
+- [x] Koble KDD-uttalelser som omhandler SAK10-temaer (ansvar, kontroll, etc.)
+  - 201 filer oppdatert med 231 nye SAK10 law_sections
+- [x] Koble relevante sivilombudet-uttalelser til SAK10-paragrafer
+  - 13 filer oppdatert, regex forbedret for flere varianter
+- [x] Kjør `build_hypergraph.py` og verifiser nye koblinger
+- [x] Oppdater nøkkeltall i `CLAUDE.md` og `TASKS.md`
+  - SAK10 §§ med dokumenter: 35 → 40 (5 nye paragrafer dekket)
 
-**Fase 6: Verifiser og oppdater**
-- [ ] Kjør `build_hypergraph.py` og verifiser nye koblinger
-- [ ] Oppdater nøkkeltall i `CLAUDE.md` og `TASKS.md`
+**Fase 6: Verifiser og oppdater** ✅
+- [x] Fiks anomal node `lov:sak10§13-10` — fjernet fra KDD-filer, lagt til phantom-cleanup i build_hypergraph.py
+- [x] Rebuild hypergraf og verifiser at 13-10 er borte (også fjernet phantom TEK17 §§ 7-27, 7-28)
+- [x] Oppdater nøkkeltall i CLAUDE.md og TASKS.md
 
 ---
 
@@ -633,8 +640,8 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | ~1 822 |
-| Hyperkanter | ~1 357 |
+| Noder i hypergraf | ~1 841 |
+| Hyperkanter | ~1 379 |
 | Dokumenter tilkoblet / totalt | 928 / 1 019 (91.1%) |
 | Dokumenter med `source: null` (isolerte) | 91 (8.9%) |
 | PBL-tolkningsuttalelser (rå) | 301 |
@@ -651,7 +658,7 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 | — TEK17 §§ med dokumenter | 30 / 135 (22.2%) |
 | Temaer (alle brukt) | 26 |
 | Begreper (alle brukt) | 82 |
-| Dokumenter uten tema | 397 (29.3%) |
+| Dokumenter uten tema | 0 (0%) |
 | Krysslov-dokumenter | 158 (11.6%) |
 | Uløste kryssreferanser | 101 |
 | SAK10 veiledningstekster | 20 av 20 kapitler |
