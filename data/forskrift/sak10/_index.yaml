@@ -12,32 +12,89 @@ description: >
 chapters:
   - number: "1"
     title: Generelle bestemmelser
-    status: planlagt
+    file: kap01-generelle-bestemmelser.md
+    status: ferdig
 
-  - number: "2"
-    title: Tiltak som ikke krever søknad og tillatelse
-    status: planlagt
-
-  - number: "3"
-    title: Tiltak som krever søknad og tillatelse og som kan forestås av tiltakshaver
-    status: planlagt
-
-  - number: "4"
-    title: Tiltak som krever søknad og tillatelse og som skal forestås av ansvarlige foretak
-    status: planlagt
+  - number: "2-4"
+    title: Søknadssystemet
+    file: kap02-04-soeknadssystemet.md
+    status: ferdig
 
   - number: "5"
     title: Søknad og dokumentasjon
-    status: planlagt
+    file: kap05-soeknad-dokumentasjon.md
+    status: ferdig
+
+  - number: "6"
+    title: Kommunens saksbehandling
+    file: kap06-kommunens-saksbehandling.md
+    status: ferdig
+
+  - number: "7"
+    title: Tidsfrister for saksbehandling
+    file: kap07-tidsfrister.md
+    status: ferdig
+
+  - number: "8"
+    title: Ferdigstillelse
+    file: kap08-ferdigstillelse.md
+    status: ferdig
+
+  - number: "9"
+    title: Foretak og tiltaksklasser
+    file: kap09-foretak-tiltaksklasser.md
+    status: ferdig
+
+  - number: "10"
+    title: Krav til kvalitetssikring
+    file: kap10-kvalitetssikring.md
+    status: ferdig
 
   - number: "11"
     title: Krav til utdanning og praksis
-    status: planlagt
+    file: kap11-utdanning-praksis.md
+    status: ferdig
 
   - number: "12"
-    title: Ansvarsrett
-    status: planlagt
+    title: Ansvar
+    file: kap12-ansvar.md
+    status: ferdig
 
   - number: "13"
-    title: Sentral godkjenning
+    title: Sentral godkjenning for ansvarsrett
     status: planlagt
+
+  - number: "14"
+    title: Kontroll av tiltak
+    file: kap14-kontroll.md
+    status: ferdig
+
+  - number: "15"
+    title: Kommunens tilsyn
+    file: kap15-tilsyn.md
+    status: ferdig
+
+  - number: "16"
+    title: Overtredelsesgebyr
+    file: kap16-overtredelsesgebyr.md
+    status: ferdig
+
+  - number: "17"
+    title: Refusjon
+    file: kap17-refusjon.md
+    status: ferdig
+
+  - number: "18"
+    title: Utbyggingsavtaler
+    file: kap18-utbyggingsavtaler.md
+    status: ferdig
+
+  - number: "19"
+    title: Kommunenes adgang til å gi pålegg om utbedring av bevaringsverdige bygninger
+    file: kap19-bevaringsverdige-bygninger.md
+    status: ferdig
+
+  - number: "20"
+    title: Ikrafttreden og overgangsbestemmelser
+    file: kap20-ikrafttreden.md
+    status: ferdig
