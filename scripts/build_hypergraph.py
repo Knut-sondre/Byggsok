@@ -46,9 +46,11 @@ DATA_SCAN_DIRS = [
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
+# PBL has been migrated to KDD format in data/tolkningsuttalelser/kdd/ and is
+# now processed via process_kdd_source(). SAK10 and Sivilombudet likewise.
+# process_source() is retained for potential future use (P4).
 LAW_SOURCES = [
-    {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
-    # SAK10 and Sivilombudet are now processed via process_kdd_source() from data/tolkningsuttalelser/
+    # {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
 ]
 
 # Known legal concepts to extract from document text.
@@ -561,18 +563,29 @@ def _kdd_law_section_to_node_id(section_ref: str) -> str | None:
     return None
 
 
-def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
+def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
+                       all_files_def: dict | None = None):
     """Process KDD tolkningsuttalelser that use YAML frontmatter (no _index.yaml).
 
     Walks kdd_dir recursively for .md files, reads frontmatter, and creates
     document nodes + hyperedges following the same conventions as process_source.
+
+    Handles deduplication: the same document may appear in multiple theme
+    directories. Each unique document (by id) gets ONE node and ONE hyperedge,
+    with topics merged from all occurrences.
+
+    If all_files_def is provided, registers documents for cross-reference
+    resolution (mapping case_reference → doc ID).
     """
     if not kdd_dir.exists():
         print(f"  WARN: {kdd_dir} not found, skipping KDD source", file=sys.stderr)
         return
 
     md_files = sorted(kdd_dir.rglob("*.md"))
-    doc_count = 0
+
+    # First pass: collect frontmatter and body, deduplicate by id.
+    # Merge topics from files appearing in multiple theme directories.
+    docs_data: dict[str, dict] = {}  # id → {fm, body, extra_topics}
 
     for md_path in md_files:
         fm = _parse_frontmatter(md_path)
@@ -585,17 +598,34 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         if "readme" in file_id.lower():
             continue
 
+        if file_id not in docs_data:
+            text = md_path.read_text(encoding="utf-8")
+            end = text.find("---", 3)
+            body = text[end + 3:] if end != -1 else text
+            docs_data[file_id] = {
+                "fm": fm,
+                "body": body,
+                "all_topics": set(fm.get("topics", []) or []),
+            }
+        else:
+            # Merge topics from this duplicate occurrence
+            for t in (fm.get("topics", []) or []):
+                docs_data[file_id]["all_topics"].add(t)
+
+    # Second pass: create nodes and hyperedges from deduplicated data
+    doc_count = 0
+    source_label = kdd_dir.name  # "kdd", "sak10", or "sivilombudet"
+
+    for file_id, data in docs_data.items():
+        fm = data["fm"]
+        body = data["body"]
+
         doc_id = f"dok:data:{file_id}"
         title = fm.get("title", "")
         source_url = fm.get("source_url", "")
         date_str = str(fm.get("date", ""))
         year = date_str[:4] if date_str else None
-
-        # Full text for extraction
-        text = md_path.read_text(encoding="utf-8")
-        # Strip frontmatter for text processing
-        end = text.find("---", 3)
-        body = text[end + 3:] if end != -1 else text
+        case_reference = fm.get("case_reference", "")
 
         # Build text snippet
         clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
@@ -609,6 +639,22 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
             if node_id is None:
                 continue
             section_ids.append(node_id)
+
+        # Supplement with regex-based extraction from body text.
+        # Frontmatter law_sections typically only lists primary sections;
+        # regex catches secondary references (SAK10, TEK17 mentions in text).
+        for p in extract_paragraphs(body):
+            if p["id"] not in section_ids:
+                section_ids.append(p["id"])
+        for sak_id in extract_sak10(body):
+            if sak_id not in section_ids:
+                section_ids.append(sak_id)
+        for tek_id in extract_tek(body):
+            if tek_id not in section_ids:
+                section_ids.append(tek_id)
+
+        # Ensure all section nodes exist
+        for node_id in section_ids:
             if node_id not in nodes:
                 law, section = node_id.split("§")
                 law = law.replace("lov:", "")
@@ -620,15 +666,24 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
                     "label": _section_label(law, section),
                 }
 
-        # Map topics to existing themes
+        # Map topics to existing themes (using merged topics from all occurrences)
         theme_ids = []
         seen_themes = set()
-        topics = fm.get("topics", []) or []
-        for topic in topics:
+        for topic in sorted(data["all_topics"]):
             theme = KDD_TOPIC_TO_THEME.get(topic)
             if theme and theme not in seen_themes:
                 seen_themes.add(theme)
                 theme_ids.append(theme)
+                # Ensure theme node exists
+                tnid = f"tema:{theme}"
+                if tnid not in nodes:
+                    nodes[tnid] = {
+                        "id": tnid,
+                        "type": "theme",
+                        "label": theme.replace("-", " ").title(),
+                        "description": "",
+                        "paragraphs": [],
+                    }
 
         # Extract concepts from body text (regex-based)
         concepts = extract_concepts(body)
@@ -645,13 +700,25 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
         # Determine law source from frontmatter (kdd, sivilombudet, etc.)
         law_source = (fm.get("source_name") or "kdd").lower()
 
+        # Extract cross-references from body text
+        cross_refs = extract_cross_refs(body, str(case_reference))
+
+        # Register in all_files_def for cross-reference resolution.
+        # The key uses "data:" prefix so resolve_cross_references() produces
+        # the correct "dok:data:..." node ID.
+        if all_files_def is not None and case_reference:
+            all_files_def[f"data:{file_id}"] = {
+                "reference": case_reference,
+                "title": title,
+            }
+
         # Create document node
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
             "law_source": law_source,
             "label": title,
-            "reference": fm.get("case_reference", ""),
+            "reference": case_reference,
             "source": source_url,
             "themes": theme_ids,
             "year": year,
@@ -674,10 +741,14 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list):
             "themes": theme_node_ids,
             "concepts": sorted(set(concepts)),
         }
+
+        if cross_refs:
+            hyperedge["cross_references"] = [f"ref:{cr}" for cr in cross_refs]
+
         hyperedges.append(hyperedge)
         doc_count += 1
 
-    print(f"  kdd: {doc_count} documents processed")
+    print(f"  {source_label}: {doc_count} unique documents processed")
 
 
 def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
@@ -1316,8 +1387,8 @@ def build_hypergraph():
     for source in LAW_SOURCES:
         process_source(source, nodes, hyperedges, all_files_def)
 
-    # --- KDD tolkningsuttalelser (frontmatter-based) ---
-    process_kdd_source(KDD_DIR, nodes, hyperedges)
+    # --- KDD tolkningsuttalelser (frontmatter-based, includes PBL) ---
+    process_kdd_source(KDD_DIR, nodes, hyperedges, all_files_def)
 
     # --- SAK10 and Sivilombudet tolkningsuttalelser (structured) ---
     process_kdd_source(DATA_DIR / "tolkningsuttalelser" / "sak10", nodes, hyperedges)
@@ -1435,7 +1506,7 @@ def build_hypergraph():
     from datetime import date
 
     all_source_labels = [s["label"] for s in LAW_SOURCES] + [
-        "KDD (Kommunal- og distriktsdepartementet)",
+        "KDD (Kommunal- og distriktsdepartementet, PBL)",
         "Byggesaksforskriften (SAK10)",
         "Sivilombudet",
         "Rettspraksis (Høyesterett og lagmannsrett)",

@@ -21,12 +21,12 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 739 |
-| Hyperkanter | 1 440 |
+| Noder i hypergraf | 1 439 |
+| Hyperkanter | 781 |
 | Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
-| Lovparagrafer med dokumenter | 232 |
+| Lovparagrafer med dokumenter | 252 |
 | Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
-| Tolkningsuttalelser | ~586 (PBL 300, Sivilombudet 259, SAK10 27) |
+| Tolkningsuttalelser | 627 (KDD 368, Sivilombudet 259) |
 | Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
 | Forarbeider | 7 proposisjoner |
 | Rundskriv | 21 (10 gjeldende, 10 delvis oppdatert, 1 SPR) |
@@ -138,7 +138,7 @@ python -m byggsok.cli stats
 ## Konvensjoner
 
 - **Språk i kode**: Engelsk (variabelnavn, docstrings). Norsk i brukervendt output.
-- **Node-IDer**: `lov:pbl§29-4`, `dok:24_797`, `tema:dispensasjon`, `begrep:garasje`
+- **Node-IDer**: `lov:pbl§29-4`, `dok:data:kdd-2024-24-797`, `tema:dispensasjon`, `begrep:garasje`
 - **Relasjonstyper**: hjemmel, utfyller, veileder, tolker, forarbeid-til, endret-ved, relatert
 - **Filformat**: Markdown med YAML-frontmatter for innholdsfiler
 - **Commit-meldinger**: Norsk, beskrivende, forklarer *hvorfor*
