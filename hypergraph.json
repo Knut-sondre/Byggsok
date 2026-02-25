@@ -54,8 +54,8 @@
       "sak10": 100,
       "tek17": 133
     },
-    "law_sections_with_documents": 252,
-    "law_sections_without_documents": 217,
+    "law_sections_with_documents": 256,
+    "law_sections_without_documents": 213,
     "themes": 34,
     "concepts": 82,
     "law_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 781,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 309
+    "paragraph_index_sections": 313
   },
   "nodes": [
     {
@@ -3530,7 +3530,7 @@
       ],
       "year": "2014",
       "date": "2014-01-01",
-      "text_snippet": "saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14/4385-2\" questionsummary: Opprinnelig utgitt av: Kommunal- og moderniseringsdepartementet conclusionsummary: Dette dokumentet er elektronisk godkjent og sendes uten signatur. lawsections: - pbl-21-7 - pbl-7-4 - pbl-1-4 - pbl-33-1 - sak10-7-2 - sak10-7-4 related: --- §§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-7-og-33-1---saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/. Vurdering Opprinnelig utgitt av: Kommunal- og moderniseringsdepartementet 14/4385-2 Vi viser til brev av 19. mai 2014 fra Oslo kommune og beklager at det har tatt lang tid å besvare henvendelsen. Oslo kommune ber Kommunal- og moderniseringsdepartementet uttale seg om beregning av saksbehandlingstid etter plan- og bygningsloven pbl. § 21-7 i tilknytning til reduksjon av gebyr etter byggesaksforskriften SAK10 § 7-4, og reduksjon av gebyr etter Oslo kommunes gebyrregulativ for Plan- og bygningsetaten § 1-4 åpenbart urimelig gebyr. Bakgrunnen for henvendelsen er at Fylkesmannen i Oslo og Akershus i en konkret klagesak omgjorde Oslo kommunes vedtak om ikke å redusere et byggesaksgebyr. Oslo kommune har tatt Fylkesmannens beslutning i den konkrete saken til etterretning, men mener at Fylkesmannens vedtak reiser noen spørsmål som krever nærmere avklaring. Vi understreker at vår uttalelse gis på generelt grunnlag. I det følgende besvares spørsmålene kronologisk. 1. Innebærer det at et gebyr ikke skulle vært utstedt på grunn av kommunens fristoversittelse, jf. SAK 10 § 7-4 at gebyret skal anses for å være ”åpenbart urimelig” etter Oslo kommunes gebyrregulativ § 1-4? Oslo kommunes gebyrregulativ er gitt med hjemmel i pbl. § 33-1. Etter pbl. § 33-1 første ledd skal ikke gebyret ”overstige kommunens nødvendige kostnader på sektoren”, det vil si at saksbehandlingsgebyr skal fastsettes etter selvkostprinsippet. Begrepet selvkost setter begrensning for hva som kan kreves i gebyr i den enkelte sak. Gebyrene skal dekke kommunens utgifter i forbindelse med saksbehandlingen, men ikke være av en slik størrelse at kommunen får en nettogevinst på fagområdet. Kommunen kan kreve gebyr for behandling av søknader, også der det gis avslag. Gebyret er en kompensasjon for medgåtte ressurser i kommunen, og ikke en betaling for en rettighet. Kommunens rett til å kreve gebyr avhenger således ikke av utfallet i saken. Selv om alle gebyrregulativer legger opp til en rimelig beregning av gebyr, har mange kommuner, inkludert Oslo, oppstilt en sikkerhetsventil for tilfeller der gebyret likevel blir åpenba"
+      "text_snippet": "saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14/4385-2\" questionsummary: Opprinnelig utgitt av: Kommunal- og moderniseringsdepartementet conclusionsummary: Dette dokumentet er elektronisk godkjent og sendes uten signatur. lawsections: - pbl-21-7 - pbl-1-4 - pbl-33-1 - sak10-7-2 - sak10-7-4 related: --- §§ 21-7 og 33-1 - Saksbehandlingstid og bortfall eller reduksjon av gebyr, tolkning - plan- og bygningsloven Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-7-og-33-1---saksbehandlingstid-og-bortfall-etter-reduksjon-av-gebyr---tolking-plan--og-bygningsloven/id2401976/. Vurdering Opprinnelig utgitt av: Kommunal- og moderniseringsdepartementet 14/4385-2 Vi viser til brev av 19. mai 2014 fra Oslo kommune og beklager at det har tatt lang tid å besvare henvendelsen. Oslo kommune ber Kommunal- og moderniseringsdepartementet uttale seg om beregning av saksbehandlingstid etter plan- og bygningsloven pbl. § 21-7 i tilknytning til reduksjon av gebyr etter byggesaksforskriften SAK10 § 7-4, og reduksjon av gebyr etter Oslo kommunes gebyrregulativ for Plan- og bygningsetaten § 1-4 åpenbart urimelig gebyr. Bakgrunnen for henvendelsen er at Fylkesmannen i Oslo og Akershus i en konkret klagesak omgjorde Oslo kommunes vedtak om ikke å redusere et byggesaksgebyr. Oslo kommune har tatt Fylkesmannens beslutning i den konkrete saken til etterretning, men mener at Fylkesmannens vedtak reiser noen spørsmål som krever nærmere avklaring. Vi understreker at vår uttalelse gis på generelt grunnlag. I det følgende besvares spørsmålene kronologisk. 1. Innebærer det at et gebyr ikke skulle vært utstedt på grunn av kommunens fristoversittelse, jf. SAK 10 § 7-4 at gebyret skal anses for å være ”åpenbart urimelig” etter Oslo kommunes gebyrregulativ § 1-4? Oslo kommunes gebyrregulativ er gitt med hjemmel i pbl. § 33-1. Etter pbl. § 33-1 første ledd skal ikke gebyret ”overstige kommunens nødvendige kostnader på sektoren”, det vil si at saksbehandlingsgebyr skal fastsettes etter selvkostprinsippet. Begrepet selvkost setter begrensning for hva som kan kreves i gebyr i den enkelte sak. Gebyrene skal dekke kommunens utgifter i forbindelse med saksbehandlingen, men ikke være av en slik størrelse at kommunen får en nettogevinst på fagområdet. Kommunen kan kreve gebyr for behandling av søknader, også der det gis avslag. Gebyret er en kompensasjon for medgåtte ressurser i kommunen, og ikke en betaling for en rettighet. Kommunens rett til å kreve gebyr avhenger således ikke av utfallet i saken. Selv om alle gebyrregulativer legger opp til en rimelig beregning av gebyr, har mange kommuner, inkludert Oslo, oppstilt en sikkerhetsventil for tilfeller der gebyret likevel blir åpenbart urimeli"
     },
     {
       "id": "dok:data:kdd-2014-14-4467-4",
@@ -3607,7 +3607,7 @@
       ],
       "year": "2014",
       "date": "2014-01-01",
-      "text_snippet": "departementets-svar-pa-anmodning-om-omgjoring-av-fylkesmannens-opphevelse-av-vedtak-om-ileggelse-av-overtredelsesgebyr---oslo-kommune---damveien-15-b---gnr-86-bnr-741/id2485416/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14/6631-7\" questionsummary: ileggelse av et overtredelsesgebyr conclusionsummary: 3 Se Avgjørelse fra Sør- Trøndelag tingrett TSTRO-2011-91945. lawsections: - pbl-32-8 - pbl-35 - pbl-16-1 - pbl-9-8 - sak10-16-1 related: --- § 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-32-8---departementets-svar-pa-anmodning-om-omgjoring-av-fylkesmannens-opphevelse-av-vedtak-om-ileggelse-av-overtredelsesgebyr---oslo-kommune---damveien-15-b---gnr-86-bnr-741/id2485416/. Vurdering 14/6631-7 Saken gjaldt spørsmål om omgjøring etter forvaltningsloven § 35 første ledd, bokstav c. Fylkesmannen hadde opphevet kommunens vedtak om ileggelse av overtredelsesgebyr med henvisning til at det forelå en rettsanvendelsesfeil. Et sentralt spørsmål i saken var om bestemmelsen i Byggesaksforskriften SAK § 16-1 forhold som kan medføre overtredelsesgebyr er gyldig. I denne forbindelse ble det vurdert om departementet har hjemmel til å fastsette egne handlingsnormer i forskrift. Departementet konkluderte med at forskriften er gyldig vedtatt og vurderte deretter på dette grunnlag om kommunens henvisning til hjemmelen for overtredelsesgebyr var mangelfull. Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741 Vi viser til brev datert 11.12.2014 fra Oslo kommune, hvor kommunen anmoder Kommunal- og moderniseringsdepartementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt vedtak datert 19.09.2014 etter forvaltningsloven fvl. § 35 første ledd bokstav c. Departementet beklager sen tilbakemelding. Departementets avgjørelse Begjæringen om omgjøring av Fylkesmannens vedtak av 19.09.2015 tas ikke til følge. Sakens bakgrunn Saksforholdet forutsettes kjent og departementet viser derfor kort til den tidligere saksbehandlingen. Oslo kommune ila Spakmo AS ansvarlig utførende et overtredelsesgebyr på kr 20.000 i vedtak datert 07.05.2014. Gebyret ble begrunnet med at selskapets avfallshåndtering ble ansett å være i strid med byggteknisk forskrift, jf. TEK10 §§ 9-8 og 9-9. Overtredelsesgebyret ble ilagt med henvisning til pbl. § 32-8 første ledd, jf. byggesaksforskriften SAK § 16-1 første ledd bokstav c. Kommunen mente foretaket som et minimum hadde handlet uaktsomt. Foretaket påklaget overtredelsesgebyret ved e-post datert 25.05.2014. Klagen gjaldt i hovedsak størrelsen på gebyret. I vedtak "
+      "text_snippet": "departementets-svar-pa-anmodning-om-omgjoring-av-fylkesmannens-opphevelse-av-vedtak-om-ileggelse-av-overtredelsesgebyr---oslo-kommune---damveien-15-b---gnr-86-bnr-741/id2485416/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14/6631-7\" questionsummary: ileggelse av et overtredelsesgebyr conclusionsummary: 3 Se Avgjørelse fra Sør- Trøndelag tingrett TSTRO-2011-91945. lawsections: - pbl-32-8 - pbl-35 - pbl-16-1 - sak10-16-1 related: --- § 32-8 - Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-32-8---departementets-svar-pa-anmodning-om-omgjoring-av-fylkesmannens-opphevelse-av-vedtak-om-ileggelse-av-overtredelsesgebyr---oslo-kommune---damveien-15-b---gnr-86-bnr-741/id2485416/. Vurdering 14/6631-7 Saken gjaldt spørsmål om omgjøring etter forvaltningsloven § 35 første ledd, bokstav c. Fylkesmannen hadde opphevet kommunens vedtak om ileggelse av overtredelsesgebyr med henvisning til at det forelå en rettsanvendelsesfeil. Et sentralt spørsmål i saken var om bestemmelsen i Byggesaksforskriften SAK § 16-1 forhold som kan medføre overtredelsesgebyr er gyldig. I denne forbindelse ble det vurdert om departementet har hjemmel til å fastsette egne handlingsnormer i forskrift. Departementet konkluderte med at forskriften er gyldig vedtatt og vurderte deretter på dette grunnlag om kommunens henvisning til hjemmelen for overtredelsesgebyr var mangelfull. Departementets svar på anmodning om omgjøring av Fylkesmannens opphevelse av vedtak om ileggelse av overtredelsesgebyr - Oslo kommune - Damveien 15 b - gnr 86 bnr 741 Vi viser til brev datert 11.12.2014 fra Oslo kommune, hvor kommunen anmoder Kommunal- og moderniseringsdepartementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt vedtak datert 19.09.2014 etter forvaltningsloven fvl. § 35 første ledd bokstav c. Departementet beklager sen tilbakemelding. Departementets avgjørelse Begjæringen om omgjøring av Fylkesmannens vedtak av 19.09.2015 tas ikke til følge. Sakens bakgrunn Saksforholdet forutsettes kjent og departementet viser derfor kort til den tidligere saksbehandlingen. Oslo kommune ila Spakmo AS ansvarlig utførende et overtredelsesgebyr på kr 20.000 i vedtak datert 07.05.2014. Gebyret ble begrunnet med at selskapets avfallshåndtering ble ansett å være i strid med byggteknisk forskrift, jf. TEK10 §§ 9-8 og 9-9. Overtredelsesgebyret ble ilagt med henvisning til pbl. § 32-8 første ledd, jf. byggesaksforskriften SAK § 16-1 første ledd bokstav c. Kommunen mente foretaket som et minimum hadde handlet uaktsomt. Foretaket påklaget overtredelsesgebyret ved e-post datert 25.05.2014. Klagen gjaldt i hovedsak størrelsen på gebyret. I vedtak datert 19."
     },
     {
       "id": "dok:data:kdd-2014-14-6652-2",
@@ -4178,7 +4178,7 @@
       ],
       "year": "2016",
       "date": "2016-01-01",
-      "text_snippet": "departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/ sourcename: KDD date: \"2016-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"16/3588-2\" questionsummary: hvordan bygningsmyndighetene skal behandle en innkommet byggesøknad, når det er på det rene at Jernbaneverket som særlovsmyndighet avslår ikke gir nødvendig samtykke til at tiltaket lovlig kan gjennomføres etter jernbaneloven conclusionsummary: 2 \"Igangsettingstillatelse kan ikke gis før vilkår i rammetillatelsen er oppfylt, ansvarsrett er tildelt og kontrollomfang er avgjort samt eventuelle tillatelser fra andre myndigheter foreligger, jf. § 21-5 første ledd.\" vår understreking lawsections: - pbl-21-5 - pbl-10 - pbl-6-6 - pbl-21-4 - pbl-27-1 - sak10-6-6 related: --- § 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-5---departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/. Vurdering 16/3588-2 Vi viser til e-post av 25. august 2016 med spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket. Det er i e-posten opplyst at kommunen har en pågående sak hvor Jernbaneverket ikke vil inngå avtale med tiltakshaver om at tiltakshaver kan føre opp en bygning nærmere enn 30 meter fra nærmeste spors linje, jf. jernbaneloven § 10. Departementets vurdering 1. Innledning Jernbaneverket er en av myndighetene kommunen skal samordne seg med, jf. plan- og bygningsloven pbl. § 21-5 første ledd og byggesaksforskriften § 6-6 første ledd bokstav o. Spørsmålet er hvordan bygningsmyndighetene skal behandle en innkommet byggesøknad, når det er på det rene at Jernbaneverket som særlovsmyndighet avslår ikke gir nødvendig samtykke til at tiltaket lovlig kan gjennomføres etter jernbaneloven. 2. Skal søknaden innvilges eller avslås dersom den realitetsbehandles? Utgangspunktet og hovedregelen etter plan- og bygningsloven er at søknader skal avgjøres snarest mulig, og at det skal gis tillatelse til tiltaket som omsøkes dersom tiltaket ikke strider mot bestemmelser gitt i eller i medhold av plan- og bygningsloven, jf. pbl. § 21-4 første ledd. Dette betyr at bygningsmyndighetene, for å kunne avslå en søknad, må kunne vise til avslagshjemmel enten i plan- og bygningslovgivningen eller arealplan. Et avslag på en byggesøknad kan ikke begrunnes alene i at særlovsmyndigheten har stilt seg negativ til tiltaket, såfremt deres samtykke ikke er et vilkår etter plan- og bygningsloven selv, slik tilfellet eksempelvis er i pbl. §§ "
+      "text_snippet": "departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/ sourcename: KDD date: \"2016-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"16/3588-2\" questionsummary: hvordan bygningsmyndighetene skal behandle en innkommet byggesøknad, når det er på det rene at Jernbaneverket som særlovsmyndighet avslår ikke gir nødvendig samtykke til at tiltaket lovlig kan gjennomføres etter jernbaneloven conclusionsummary: 2 \"Igangsettingstillatelse kan ikke gis før vilkår i rammetillatelsen er oppfylt, ansvarsrett er tildelt og kontrollomfang er avgjort samt eventuelle tillatelser fra andre myndigheter foreligger, jf. § 21-5 første ledd.\" vår understreking lawsections: - pbl-21-5 - pbl-10 - pbl-21-4 - pbl-27-1 - sak10-6-6 related: --- § 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-5---departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/. Vurdering 16/3588-2 Vi viser til e-post av 25. august 2016 med spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket. Det er i e-posten opplyst at kommunen har en pågående sak hvor Jernbaneverket ikke vil inngå avtale med tiltakshaver om at tiltakshaver kan føre opp en bygning nærmere enn 30 meter fra nærmeste spors linje, jf. jernbaneloven § 10. Departementets vurdering 1. Innledning Jernbaneverket er en av myndighetene kommunen skal samordne seg med, jf. plan- og bygningsloven pbl. § 21-5 første ledd og byggesaksforskriften § 6-6 første ledd bokstav o. Spørsmålet er hvordan bygningsmyndighetene skal behandle en innkommet byggesøknad, når det er på det rene at Jernbaneverket som særlovsmyndighet avslår ikke gir nødvendig samtykke til at tiltaket lovlig kan gjennomføres etter jernbaneloven. 2. Skal søknaden innvilges eller avslås dersom den realitetsbehandles? Utgangspunktet og hovedregelen etter plan- og bygningsloven er at søknader skal avgjøres snarest mulig, og at det skal gis tillatelse til tiltaket som omsøkes dersom tiltaket ikke strider mot bestemmelser gitt i eller i medhold av plan- og bygningsloven, jf. pbl. § 21-4 første ledd. Dette betyr at bygningsmyndighetene, for å kunne avslå en søknad, må kunne vise til avslagshjemmel enten i plan- og bygningslovgivningen eller arealplan. Et avslag på en byggesøknad kan ikke begrunnes alene i at særlovsmyndigheten har stilt seg negativ til tiltaket, såfremt deres samtykke ikke er et vilkår etter plan- og bygningsloven selv, slik tilfellet eksempelvis er i pbl. §§ 27-1 og 27"
     },
     {
       "id": "dok:data:kdd-2016-16-3679-2",
@@ -4803,7 +4803,7 @@
       ],
       "year": "2018",
       "date": "2018-01-01",
-      "text_snippet": "departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2627093/ sourcename: KDD date: \"2018-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"18/2456-2\" questionsummary: Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete... conclusionsummary: Det gjøres oppmerksom på at kommunens manglende behandling av søknad om ferdigattest kan anses som en avvisning, og dermed et enkeltvedtak som kan påklages. lawsections: - pbl-21-2 - pbl-5-4 - pbl-6-6 - sak10-5-4 - sak10-6-6 related: --- § 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-2-og-sak--5-4---departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2627093/. Vurdering 18/2456-2 Vi viser til henvendelse av 16.05.2018. I henvendelsen bes det om en avklaring om kommunen kan holde tilbake ferdigattest grunnet dissens om arealutregning til matrikkelen. Det vises til at det ikke foreligger noen uenighet om arealer for beregning av utnyttelsesgrad i byggesaken, men hvor uenigheten står om dissens om arealer mellom kommunen og tiltakshaver om arealutregning til matrikkelen. Det har vært korrespondanse i saken tidligere mellom kommune, tiltakshavers advokat og Direktoratet for byggkvalitet DiBK. Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag. Departementet bemerker Det følger av plan- og bygningsloven pbl. § 21-2 første ledd om søknad om tillatelse: \"… Søknaden skal gi de opplysninger som er nødvendige for at kommunen skal kunne gi tillatelse til tiltaket …. I byggesaksforskriften SAK10 § 5-4 er det nærmere angitt hvilke opplysninger kommunen kan kreve i søknadsbehandlingen, jf. bokstav a til q. Det vises også til Prop. 99 L, side 25 hvor det er uttalt at SAK10 § 5-4 er uttømmende og at dersom kommunen skal ha øvrige opplysninger så må dette skje i form av tilsyn. Det bemerkes for øvrig at opplysninger som kan kreves ved tilsyn er begrenset til det som er nødvendig for å vise at plan- og bygningsloven med tilhørende forskrifte"
+      "text_snippet": "departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2627093/ sourcename: KDD date: \"2018-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"18/2456-2\" questionsummary: Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete... conclusionsummary: Det gjøres oppmerksom på at kommunens manglende behandling av søknad om ferdigattest kan anses som en avvisning, og dermed et enkeltvedtak som kan påklages. lawsections: - pbl-21-2 - pbl-5-4 - sak10-5-4 - sak10-6-6 related: --- § 21-2 og SAK § 5-4 - Om kommunens adgang til å kreve matrikkelopplysninger og tilbakeholdelse av ferdigattest ved dissens om matrikkelopplysninger Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/-21-2-og-sak--5-4---departementets-tolking-om-kommunens-adgang-til-a-kreve-matrikkelopplysninger-og-tilbakeholdelse-av-ferdigattest-i-byggesaksbehandlingen-ved-dissens-om-matrikkelopplysninger/id2627093/. Vurdering 18/2456-2 Vi viser til henvendelse av 16.05.2018. I henvendelsen bes det om en avklaring om kommunen kan holde tilbake ferdigattest grunnet dissens om arealutregning til matrikkelen. Det vises til at det ikke foreligger noen uenighet om arealer for beregning av utnyttelsesgrad i byggesaken, men hvor uenigheten står om dissens om arealer mellom kommunen og tiltakshaver om arealutregning til matrikkelen. Det har vært korrespondanse i saken tidligere mellom kommune, tiltakshavers advokat og Direktoratet for byggkvalitet DiBK. Departementet er øverste bygningsmyndighet etter plan- og bygningsloven, og gir generell veiledning og fortolkning om hvordan plan- og bygningsloven med tilhørende forskrifter er å forstå. Vi gjør oppmerksom på at vi ikke tar stilling til konkrete saker som ikke foreligger i departementet til ordinær saks- eller klagebehandling. Departementet uttaler seg således kun på generelt grunnlag. Departementet bemerker Det følger av plan- og bygningsloven pbl. § 21-2 første ledd om søknad om tillatelse: \"… Søknaden skal gi de opplysninger som er nødvendige for at kommunen skal kunne gi tillatelse til tiltaket …. I byggesaksforskriften SAK10 § 5-4 er det nærmere angitt hvilke opplysninger kommunen kan kreve i søknadsbehandlingen, jf. bokstav a til q. Det vises også til Prop. 99 L, side 25 hvor det er uttalt at SAK10 § 5-4 er uttømmende og at dersom kommunen skal ha øvrige opplysninger så må dette skje i form av tilsyn. Det bemerkes for øvrig at opplysninger som kan kreves ved tilsyn er begrenset til det som er nødvendig for å vise at plan- og bygningsloven med tilhørende forskrifter er oppfy"
     },
     {
       "id": "dok:data:kdd-2018-18-2978-2",
@@ -12876,7 +12876,7 @@
       "label": "pbl. § 14-3",
       "title": "Forskrift om konsekvensutredninger",
       "chapter": "kap:pbl-14",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§14-4",
@@ -14716,7 +14716,7 @@
       "label": "pbl. § 9-4",
       "title": "Planbehandling og klage",
       "chapter": "kap:pbl-9",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:pbl§9-5",
@@ -15486,7 +15486,7 @@
       "label": "SAK10 § 4-4",
       "title": "Unntak for nødvendige sikringstiltak etter akutte hendelser",
       "chapter": "kap:sak10-4",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:sak10§5-1",
@@ -15586,7 +15586,7 @@
       "label": "SAK10 § 6-5",
       "title": "(Opphevet)",
       "chapter": "kap:sak10-6",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-6",
@@ -18336,6 +18336,22 @@
         {
           "id": "lov:pbl§32-6",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -18377,7 +18393,12 @@
     {
       "id": "he:kdd:kdd-2011-11-752-2",
       "document": "dok:data:kdd-2011-11-752-2",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§23-3",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:ansvarsrett"
       ],
@@ -18553,6 +18574,10 @@
       "document": "dok:data:kdd-2018-18-1449-2",
       "sections": [
         {
+          "id": "lov:pbl§14-3",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§24-1",
           "relation": "tolker"
         },
@@ -18615,6 +18640,10 @@
         },
         {
           "id": "lov:pbl§23-8",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§9-4",
           "relation": "tolker"
         },
         {
@@ -18703,6 +18732,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§4-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
         }
@@ -18726,6 +18759,10 @@
       "sections": [
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§4-1",
           "relation": "tolker"
         },
         {
@@ -18894,6 +18931,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§6-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§6-2",
           "relation": "utfyller"
         }
@@ -19015,6 +19056,10 @@
       "document": "dok:data:kdd-2023-23-4583-2",
       "sections": [
         {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§6-3",
           "relation": "tolker"
         },
@@ -19061,6 +19106,10 @@
         },
         {
           "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§4-1",
           "relation": "tolker"
         },
         {
@@ -19184,6 +19233,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§4-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
         }
@@ -19227,6 +19280,10 @@
         },
         {
           "id": "lov:pbl§30-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§4-1",
           "relation": "tolker"
         },
         {
@@ -19383,6 +19440,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§4-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
         }
@@ -19514,11 +19575,19 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§4-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§6-3",
           "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-5",
           "relation": "utfyller"
         },
         {
@@ -19553,6 +19622,10 @@
       "sections": [
         {
           "id": "lov:pbl§1-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§13-3",
           "relation": "tolker"
         },
         {
@@ -19828,6 +19901,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§4-3",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-3",
           "relation": "utfyller"
         }
@@ -19931,6 +20008,10 @@
       "sections": [
         {
           "id": "lov:pbl§21-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-9",
           "relation": "tolker"
         }
       ],
@@ -20070,6 +20151,10 @@
       "id": "he:kdd:kdd-2012-12-1270-3",
       "document": "dok:data:kdd-2012-12-1270-3",
       "sections": [
+        {
+          "id": "lov:pbl§2-1",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§20-1",
           "relation": "tolker"
@@ -20283,6 +20368,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -20350,6 +20439,10 @@
       "document": "dok:data:kdd-2022-22-4570-2",
       "sections": [
         {
+          "id": "lov:pbl§2-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "tolker"
         },
@@ -20398,6 +20491,10 @@
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§6-1",
           "relation": "tolker"
         },
         {
@@ -20461,6 +20558,10 @@
       "sections": [
         {
           "id": "lov:pbl§1-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§12-7",
           "relation": "tolker"
         },
         {
@@ -20652,6 +20753,10 @@
       "sections": [
         {
           "id": "lov:pbl§20-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§4-1",
           "relation": "tolker"
         },
         {
@@ -21323,6 +21428,10 @@
       "id": "he:kdd:kdd-2014-14-7246-2",
       "document": "dok:data:kdd-2014-14-7246-2",
       "sections": [
+        {
+          "id": "lov:pbl§16-1",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§20-1",
           "relation": "tolker"
@@ -22293,6 +22402,10 @@
         },
         {
           "id": "lov:pbl§21-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§6-2",
           "relation": "tolker"
         },
         {
@@ -23757,6 +23870,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-5",
           "relation": "utfyller"
         },
         {
@@ -25256,6 +25373,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-5",
           "relation": "utfyller"
         }
@@ -26477,6 +26598,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         }
@@ -26533,7 +26658,12 @@
     {
       "id": "he:kdd:kdd-2018-18-2257-2",
       "document": "dok:data:kdd-2018-18-2257-2",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:frittliggende-smaabygg"
@@ -26758,6 +26888,10 @@
       "id": "he:kdd:kdd-2015-15-5686-3",
       "document": "dok:data:kdd-2015-15-5686-3",
       "sections": [
+        {
+          "id": "lov:pbl§1-2",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§30-6",
           "relation": "tolker"
@@ -28332,6 +28466,10 @@
       "id": "he:kdd:kdd-2019-19-5102-2",
       "document": "dok:data:kdd-2019-19-5102-2",
       "sections": [
+        {
+          "id": "lov:pbl§32-1",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§32-2",
           "relation": "tolker"
@@ -43066,6 +43204,7 @@
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-5686-3",
       "dok:data:kdd-2020-20-157-2",
       "dok:data:kdd-2020-201011320eotkh-guh",
       "dok:data:kdd-2020-201011320eotkh_guh",
@@ -43574,6 +43713,7 @@
       "dok:data:kdd-2022-22-5204-4",
       "dok:data:kdd-2023-23-1848",
       "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-4274-3",
       "dok:data:kdd-2023-23_1848",
       "dok:data:somb-2013-2341",
       "dok:data:somb-2014-1190",
@@ -43612,6 +43752,7 @@
     ],
     "lov:pbl§13-3": [
       "data:rt-2002-683",
+      "dok:data:kdd-2023-23-412-3",
       "dok:data:somb-2012-606"
     ],
     "lov:pbl§13-4": [
@@ -43623,6 +43764,9 @@
     "lov:pbl§14-2": [
       "data:rt-2007-281",
       "dok:data:kdd-2016-16-1798-2"
+    ],
+    "lov:pbl§14-3": [
+      "dok:data:kdd-2018-18-1449-2"
     ],
     "lov:pbl§14-6": [
       "dok:data:kdd-2016-16-1798-2"
@@ -43651,6 +43795,7 @@
     "lov:pbl§16-1": [
       "dok:data:kdd-2013-13-1672-2",
       "dok:data:kdd-2014-14-6631-7",
+      "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2019-19-1856-8",
       "dok:data:kdd-2021-21-5393-2",
       "dok:data:kdd-2022-22-5620-3",
@@ -43939,12 +44084,14 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§2-1": [
+      "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2014-14-7093-2",
       "dok:data:kdd-2018-18-1639-3",
       "dok:data:kdd-2021-21-3943",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2021-21_3943",
       "dok:data:kdd-2022-22-2520-2",
+      "dok:data:kdd-2022-22-4570-2",
       "dok:data:kdd-2022-22-7365-2",
       "dok:data:sak10-id2990009",
       "dok:data:sak10-id3017031",
@@ -44020,6 +44167,7 @@
       "dok:data:kdd-2017-17_1557-2",
       "dok:data:kdd-2017-17_5351-2",
       "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-1639-3",
       "dok:data:kdd-2018-18-2978-2",
       "dok:data:kdd-2018-18-3013-2",
       "dok:data:kdd-2018-18-3055-2",
@@ -44586,6 +44734,7 @@
       "dok:data:kdd-2019-19-1277-2",
       "dok:data:kdd-2019-19-1277-6",
       "dok:data:kdd-2019-19-2614-8",
+      "dok:data:kdd-2019-19-3602-3",
       "dok:data:kdd-2019-19-5385-3",
       "dok:data:kdd-2022-22-5049-8",
       "dok:data:kdd-2024-24-183-4",
@@ -44638,6 +44787,7 @@
     "lov:pbl§23-3": [
       "data:h-1-10-byggesaksdelen",
       "dok:data:kdd-2010-",
+      "dok:data:kdd-2011-11-752-2",
       "dok:data:kdd-2018-18-2402-6",
       "dok:data:kdd-2023-23-5451",
       "dok:data:kdd-2023-23_5451",
@@ -44947,6 +45097,7 @@
       "dok:data:kdd-2017-17-5042-2",
       "dok:data:kdd-2017-17-549-2",
       "dok:data:kdd-2018-18-1979-2",
+      "dok:data:kdd-2018-18-2257-2",
       "dok:data:kdd-2018-18-2317-2",
       "dok:data:kdd-2018-18-3480-3",
       "dok:data:kdd-2018-18-4018-2",
@@ -44986,6 +45137,7 @@
       "dok:data:kdd-2023-23-3505-4",
       "dok:data:kdd-2023-23-412-3",
       "dok:data:kdd-2023-23-432-3",
+      "dok:data:kdd-2023-23-4583-2",
       "dok:data:kdd-2023-23-5028",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:kdd-2023-23_5028",
@@ -45222,6 +45374,7 @@
       "dok:data:kdd-2017-17-1486-2",
       "dok:data:kdd-2018-18-3286-2",
       "dok:data:kdd-2019-19-1856-8",
+      "dok:data:kdd-2019-19-5102-2",
       "dok:data:kdd-2020-20-4795-3",
       "dok:data:kdd-2022-22-2641-4",
       "dok:data:kdd-2023-23-1820",
@@ -45399,9 +45552,14 @@
       "dok:data:kdd-2018-18-3451-2"
     ],
     "lov:pbl§4-1": [
+      "dok:data:kdd-2011-11-814-2",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
       "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3246-2",
+      "dok:data:kdd-2015-15-3336-2",
       "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2017-17-1398-2",
       "dok:data:kdd-2018-18-2978-2",
@@ -45410,12 +45568,15 @@
       "dok:data:kdd-2019-19-2549-2",
       "dok:data:kdd-2019-19-5689-3",
       "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-281-2",
       "dok:data:kdd-2020-20-6033-2",
       "dok:data:kdd-2021-21-3636-3",
       "dok:data:kdd-2021-21-4245-2",
       "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-6331-4",
       "dok:data:kdd-2022-22-6368-4",
       "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5591-2",
       "dok:data:kdd-2024-24-3279",
       "dok:data:kdd-2026-id2979859",
       "dok:data:sak10-id2609601",
@@ -45458,6 +45619,7 @@
       "data:h-5-18-samfunnssikkerhet",
       "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2018-18-5344-13",
+      "dok:data:kdd-2019-19-1277-2",
       "dok:data:kdd-2019-19-5102-2",
       "dok:data:kdd-2022-22-1813-9",
       "dok:data:kdd-2024-24-1648",
@@ -45520,13 +45682,16 @@
     "lov:pbl§6-1": [
       "data:hr-2021-1975-a",
       "dok:data:kdd-2008-08-2303-11",
-      "dok:data:kdd-2021-21-593-3"
+      "dok:data:kdd-2021-21-593-3",
+      "dok:data:kdd-2022-22-7365-2"
     ],
     "lov:pbl§6-2": [
       "data:hr-2021-1975-a",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2014-14_1967",
+      "dok:data:kdd-2018-18-2317-2",
+      "dok:data:kdd-2018-18-3496-2",
       "dok:data:kdd-2020-20-6671-4",
       "dok:data:kdd-2021-21-1883-4",
       "dok:data:kdd-2024-24-2387",
@@ -45585,6 +45750,9 @@
     ],
     "lov:pbl§9-3": [
       "dok:data:kdd-2016-16-3679-2"
+    ],
+    "lov:pbl§9-4": [
+      "dok:data:kdd-2023-23-3661-3"
     ],
     "lov:pbl§9-5": [
       "dok:data:kdd-2024-24-2400-2"
@@ -45695,6 +45863,7 @@
       "dok:data:somb-2017-2757"
     ],
     "lov:sak10§4-1": [
+      "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
       "dok:data:kdd-2012-12-2853-2",
@@ -45763,6 +45932,7 @@
       "dok:data:sak10-id650376"
     ],
     "lov:sak10§4-3": [
+      "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2017-17-1398-2",
@@ -45779,10 +45949,14 @@
       "dok:data:sak10-id2922478",
       "dok:data:sak10-id2971041"
     ],
+    "lov:sak10§4-4": [
+      "dok:data:kdd-2013-13-1705-2"
+    ],
     "lov:sak10§5-2": [
       "dok:data:somb-2018-4012"
     ],
     "lov:sak10§5-4": [
+      "dok:data:kdd-2010-",
       "dok:data:kdd-2012-12-994-2",
       "dok:data:kdd-2014-14-1637",
       "dok:data:kdd-2014-14_1637",
@@ -45821,6 +45995,11 @@
     "lov:sak10§6-4": [
       "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2014-14_1967"
+    ],
+    "lov:sak10§6-5": [
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4"
     ],
     "lov:sak10§6-6": [
       "dok:data:kdd-2016-16-3588-2",
@@ -45869,6 +46048,7 @@
       "dok:data:kdd-2022-22-4963-4"
     ],
     "lov:sak10§7-4": [
+      "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-4385-2",
       "dok:data:kdd-2022-22-4963-4",
       "dok:data:kdd-2024-24-4130",
