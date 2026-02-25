@@ -537,31 +537,58 @@ andre temaer, og 45 hadde andre temaer uten saksbehandling.)
 
 ### P18: Styrk krysslov-koblinger
 
-**Status:** Ikke startet
+**Status:** Ferdig
 **Kompleksitet:** Middels
-**Dato:** 2026-02-24
+**Dato:** 2026-02-25
 
-#### Problemet
+#### Problemet (opprinnelig analyse)
 
-Kun 11.6% av dokumentene (158 stk) kobler på tvers av PBL, SAK10 og TEK17.
-Relasjonstypene er skjevt fordelt: 91.4% er `tolker`, kun 9% `utfyller`.
+Opprinnelig rapport påsto 11.6% krysslov-koblinger og 91.4% `tolker`. Faktisk
+baseline (før P18) var allerede bedre: 30.2% krysslov-koblinger, 74.9% `tolker`,
+14.3% `utfyller`. Likevel manglet:
+- SAK10 kap 14 (kontroll) → TEK17 kap 11 (brann): 0 koblinger
+- Triple-lov-kanter (pbl+sak10+tek17): kun 31 stk
+- 3 temaer uten TEK17-kobling: bortfall-av-tillatelse, gebyr, nabovarsling
+- 18 dokumenter med tomme `law_sections` i frontmatter
 
-**Spesifikke hull:**
-- 8 temaer mangler TEK17-kobling (dispensasjon, strandsone, plankrav,
-  bortfall-av-tillatelse, gebyr, estetikk, saksbehandling, nabovarsling)
-- SAK10-prosedyrekrav → TEK17-tekniske krav er knapt koblet
-  (f.eks. SAK10 kap. 14 kontroll → TEK17 kap. 11 brann)
+#### Implementering
 
-#### Implementeringsplan
+| # | Steg | Status |
+|---|------|--------|
+| 1 | Analysert alle 8 temaer for TEK17-relevans | ✅ |
+| 2 | Lagt til `CROSS_LAW_SAK10_TEK17`-tabell i `build_hypergraph.py` | ✅ |
+| 3 | Implementert `enrich_cross_law_refs()` for automatisk berikelse | ✅ |
+| 4 | Oppdatert frontmatter i 18 dokumenter med manglende `law_sections` | ✅ |
+| 5 | Rebuild og verifisert krysslov-statistikk | ✅ |
 
-| # | Steg |
-|---|------|
-| 1 | For hvert tema: identifiser relevante paragrafer i alle tre lovverk |
-| 2 | Gjennomgå tolkningsuttalelser for sekundære lovhenvisninger |
-| 3 | Utvid relasjonstypene — bruk mer `utfyller` og `veileder` |
-| 4 | Rebuild og verifiser krysslov-statistikk |
+#### Resultater
 
-**Estimert effekt:** Bedre integrert graf på tvers av lovverk
+| Metrikk | Før P18 | Etter P18 | Endring |
+|---------|---------|-----------|---------|
+| `utfyller`-relasjoner | 390 (14.3%) | 448 (16.1%) | +58 |
+| Triple-lov (pbl+sak10+tek17) | 31 | 52 | +21 (+68%) |
+| SAK10 kap14 ↔ TEK17 kap11 | 0 | 8 | **ny!** |
+| Eksplisitte frontmatter-refs | — | 18 docs oppdatert | |
+
+#### Detaljer
+
+**Krysslov-referansetabell** (`CROSS_LAW_SAK10_TEK17`):
+- SAK10 § 14-2/3/6/7 (kontroll) → TEK17 § 11-1/11-4/11-6 (brann)
+- SAK10 § 9-3/9-4 (tiltaksklasser) → TEK17 § 11-2/11-3 (risikoklasser)
+- SAK10 § 2-1/2-2 (bruksendring) → TEK17 § 12-1/12-2 (planløsning)
+- SAK10 § 5-5 (dokumentasjon) → TEK17 § 2-1
+- SAK10 § 8-1/8-2 (ferdigattest) → TEK17 § 4-1/4-2 (FDV)
+
+**Temaanalyse (8 temaer):**
+- dispensasjon: TEK17 § 6-4/6-5 (arealberegning) — 4 filer oppdatert
+- estetikk: PBL § 29-2 lagt til i 4 filer (rent PBL-tema, ingen TEK17-relevans)
+- bortfall-av-tillatelse: PBL § 21-9 lagt til i 7 filer (prosedyrelt, ingen TEK17)
+- gebyr: PBL § 33-1 lagt til i 3 filer (administrativt, ingen TEK17)
+- nabovarsling, strandsone, plankrav, saksbehandling: ingen genuine TEK17-koblinger
+
+**Viktig konklusjon:** 5 av 8 opprinnelig identifiserte temaer (gebyr, nabovarsling,
+strandsone, plankrav, saksbehandling) er rent prosedyrelle/plankrav uten faglig
+grunnlag for TEK17-koblinger. Å tvinge slike koblinger ville vært misvisende.
 
 ---
 
