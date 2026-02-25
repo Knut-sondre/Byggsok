@@ -13110,7 +13110,8 @@
       "reference": "2008/2767",
       "source": "https://www.sivilombudet.no/uttalelser/riving-og-gjenoppforing-av-tilbygg-i-grimstad-kommune-private-rettsforholds-betydning-for-bygningsmyndighetens-saksbehandling/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest"
       ],
       "year": "2009",
       "date": "2009-12-23",
@@ -13184,7 +13185,9 @@
       "reference": "2009/1191",
       "source": "https://www.sivilombudet.no/uttalelser/behandling-av-soknad-om-byggetillatelse-smahusplanen-i-oslo-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "soknadsplikt"
       ],
       "year": "2009",
       "date": "2009-10-02",
@@ -13198,7 +13201,8 @@
       "reference": "2009/1233",
       "source": "https://www.sivilombudet.no/uttalelser/krav-til-reell-toinstansbehandling-sak-om-avkjorsel-fra-riksvei/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2010",
       "date": "2010-01-29",
@@ -13258,7 +13262,8 @@
       "reference": "2009/1588",
       "source": "https://www.sivilombudet.no/uttalelser/dekning-av-saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2010",
       "date": "2010-07-23",
@@ -13334,7 +13339,10 @@
       "reference": "2009/196",
       "source": "https://www.sivilombudet.no/uttalelser/plan-og-bygningsetatens-behandling-av-byggesak-pa-eiendom-som-senere-ble-omfattet-av-vedtak-om-midlertidig-dele-og-byggeforbud/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel",
+        "soknadsplikt",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2010",
       "date": "2010-03-04",
@@ -13548,7 +13556,8 @@
       "reference": "2010/14",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-av-soknad-rettskraftsvirkninger-av-forvaltningsvedtak/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "soknadsplikt"
       ],
       "year": "2010",
       "date": "2010-10-18",
@@ -13591,7 +13600,10 @@
       "reference": "2010/2823",
       "source": "https://www.sivilombudet.no/uttalelser/prejudisiell-vurdering-av-reguleringsplan-ved-klagebehandling-av-rammetillatelse-for-oppforing-av-sjoboder/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "naturfare",
+        "soknadsplikt"
       ],
       "year": "2012",
       "date": "2012-03-13",
@@ -13605,7 +13617,9 @@
       "reference": "2010/3197",
       "source": "https://www.sivilombudet.no/uttalelser/forstaelsen-av-vedtak-om-plassering-av-uthus-og-anneks/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel",
+        "soknadsplikt"
       ],
       "year": "2011",
       "date": "2011-09-01",
@@ -13695,7 +13709,9 @@
       "reference": "2011/1482",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-av-etterhandssoknad-om-tiltak-pa-fremmed-grunn-privatrettslige-forhold/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ferdigattest",
+        "soknadsplikt"
       ],
       "year": "2012",
       "date": "2012-03-13",
@@ -13892,7 +13908,8 @@
       "reference": "2011/522",
       "source": "https://www.sivilombudet.no/uttalelser/olje-og-energidepartementets-saksbehandling-i-en-sak-om-konsesjon-til-vindkraftverk/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "frittliggende-smaabygg"
       ],
       "year": "2011",
       "date": "2011-04-27",
@@ -14041,7 +14058,8 @@
       "reference": "2011/817",
       "source": "https://www.sivilombudet.no/uttalelser/saksomkostninger-etter-forvaltningsloven-%c2%a7-36-annet-ledd-fyldestgjorende-grunn-til-a-kreve-endring-av-vedtaket/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "midlertidige-tiltak"
       ],
       "year": "2011",
       "date": "2011-11-28",
@@ -14208,7 +14226,8 @@
       "reference": "2012/1956",
       "source": "https://www.sivilombudet.no/uttalelser/sporsmal-om-angivelse-av-takvinkel-la-innenfor-hva-myndighetene-kunne-bestemme-etter-hoyde-og-plasseringsbestemmelsen-i-pbl-29-4-forste-ledd/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel"
       ],
       "year": "2012",
       "date": "2012-01-01",
@@ -14237,7 +14256,8 @@
       "reference": "2012/230",
       "source": "https://www.sivilombudet.no/uttalelser/fylkesmannens-informasjonsplikt-ved-behandling-av-klage-etter-plan-og-bygningsloven/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "avstand-hovedregel"
       ],
       "year": "2012",
       "date": "2012-08-27",
@@ -14251,7 +14271,8 @@
       "reference": "2012/2498",
       "source": "https://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-innkommet-byggesoknad/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2013",
       "date": "2013-03-13",
@@ -14265,7 +14286,8 @@
       "reference": "2012/2545",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-egen-grunn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2013",
       "date": "2013-10-17",
@@ -14294,7 +14316,8 @@
       "reference": "2012/3159",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2013",
       "date": "2013-10-17",
@@ -14338,7 +14361,8 @@
       "reference": "2012/606",
       "source": "https://www.sivilombudet.no/uttalelser/vurdering-av-om-et-reguleringsplanvedtak-og-et-vedtak-om-midlertidig-forbud-mot-tiltak-var-ugyldig-grunnet-inhabilitet/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "midlertidige-tiltak"
       ],
       "year": "2013",
       "date": "2013-03-12",
@@ -14367,7 +14391,8 @@
       "reference": "2012/783",
       "source": "https://www.sivilombudet.no/uttalelser/eigedomsskattetaksering-av-ei-ubygd-tomt-i-eit-lnfr-omrade-med-byggjeforbod/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2014",
       "date": "2014-03-26",
@@ -14486,7 +14511,9 @@
       "reference": "2013/964, 2013/1686 og 2013/1687",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-byggesaksklager-i-kommunene-bergen-oslo-og-tromso/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "dispensasjon"
       ],
       "year": "2013",
       "date": "2013-11-22",
@@ -14774,7 +14801,8 @@
       "reference": "2015/2986",
       "source": "https://www.sivilombudet.no/uttalelser/fylkesmannens-utredningsplikt-og-plikt-til-a-prove-alle-sider-av-saken-sikker-skolevei/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2016",
       "date": "2016-08-12",
@@ -15045,7 +15073,8 @@
       "reference": "2017/1252",
       "source": "https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36-opplysninger-fra-annet-forvaltningsorgan/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2018",
       "date": "2018-05-07",
@@ -15118,7 +15147,8 @@
       "reference": "2017/2757",
       "source": "https://www.sivilombudet.no/uttalelser/om-naeringseiendom-er-omfattet-av-landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "unntak-soknadsplikt"
       ],
       "year": "2018",
       "date": "2018-12-13",
@@ -15148,7 +15178,8 @@
       "reference": "2017/300",
       "source": "https://www.sivilombudet.no/uttalelser/avvisning-grunnet-privatrettslige-forhold-tiltak-pa-fremmed-grunn-2/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "infrastruktur-tilknytning"
       ],
       "year": "2018",
       "date": "2018-03-26",
@@ -15433,7 +15464,9 @@
       "reference": "2018/683",
       "source": "https://www.sivilombudet.no/uttalelser/sen-klagesaksbehandling-i-byggesak-i-bergen-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2018",
       "date": "2018-08-16",
@@ -15447,7 +15480,9 @@
       "reference": "2018/756",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstiden-for-byggesaksklager-i-oslo-kommune/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-02-14",
@@ -15461,7 +15496,8 @@
       "reference": "2018/78",
       "source": "https://www.sivilombudet.no/uttalelser/tillatelse-til-a-oppfore-gjeterhytte-i-risbotnen-i-fordefjella/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2018",
       "date": "2018-11-27",
@@ -15519,7 +15555,10 @@
       "reference": "2019/1262",
       "source": "https://www.sivilombudet.no/uttalelser/saksbehandlingstid-for-forelopig-beregning-av-refusjon-adgang-til-a-stille-saken-i-bero/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "bortfall-av-tillatelse",
+        "gebyr",
+        "infrastruktur-tilknytning"
       ],
       "year": "2019",
       "date": "2019-09-19",
@@ -15609,7 +15648,8 @@
       "reference": "2019/4197",
       "source": "https://www.sivilombudet.no/uttalelser/innsyn-i-korrespondanse-i-anskaffelsessak/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-01-29",
@@ -15655,7 +15695,8 @@
       "reference": "2019/5140",
       "source": "https://www.sivilombudet.no/uttalelser/sakskostnader-etter-forvaltningsloven-%c2%a7-36/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "ulovlighetsoppfoelging"
       ],
       "year": "2020",
       "date": "2020-12-18",
@@ -15683,7 +15724,8 @@
       "reference": "2019/994",
       "source": "https://www.sivilombudet.no/uttalelser/landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "plankrav"
       ],
       "year": "2019",
       "date": "2019-12-13",
@@ -15965,7 +16007,8 @@
       "reference": "2021/4019",
       "source": "https://www.sivilombudet.no/uttalelser/utsatt-iverksettelse-av-rammetillatelse-til-oppforing-av-boliger-etter-klage-til-sivilombudet/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2021",
       "date": "2021-10-22",
@@ -16040,7 +16083,9 @@
       "reference": "2022/1303",
       "source": "https://www.sivilombudet.no/uttalelser/krav-til-medvirkning-ved-endringer-i-forslag-til-reguleringsplan-etter-gjennomfort-horing-og-offentlig-ettersyn/",
       "themes": [
-        "saksbehandling"
+        "saksbehandling",
+        "grad-av-utnytting",
+        "plankrav"
       ],
       "year": "2022",
       "date": "2022-10-17",
@@ -51537,7 +51582,8 @@
       "document": "dok:data:somb-2008-2767",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -51602,7 +51648,9 @@
       "document": "dok:data:somb-2009-1191",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -51617,7 +51665,8 @@
       "document": "dok:data:somb-2009-1233",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -51670,7 +51719,8 @@
       "document": "dok:data:somb-2009-1588",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -51739,7 +51789,10 @@
       "document": "dok:data:somb-2009-196",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -51968,7 +52021,8 @@
       "document": "dok:data:somb-2010-14",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52013,7 +52067,10 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:naturfare",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52029,7 +52086,9 @@
       "document": "dok:data:somb-2010-3197",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -52138,7 +52197,9 @@
       "document": "dok:data:somb-2011-1482",
       "sections": [],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ferdigattest",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -52383,7 +52444,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:frittliggende-smaabygg"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -52629,7 +52691,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -52815,7 +52878,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel"
       ],
       "concepts": [
         "begrep:garasje",
@@ -52834,7 +52898,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -52852,7 +52917,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -52872,7 +52938,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -52923,7 +52990,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -52966,7 +53034,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:midlertidige-tiltak"
       ],
       "concepts": [
         "begrep:bra",
@@ -52989,7 +53058,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -53107,7 +53177,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:ansvarsrett",
@@ -53267,7 +53339,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -53466,7 +53539,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -53518,7 +53592,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:unntak-soknadsplikt"
       ],
       "concepts": [
         "begrep:bra",
@@ -53565,7 +53640,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:ferdigattest",
@@ -53805,7 +53881,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:bra",
@@ -53828,7 +53906,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -53846,7 +53926,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:dispensasjon",
@@ -53905,7 +53986,10 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:bortfall-av-tillatelse",
+        "tema:gebyr",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -54092,7 +54176,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -54136,7 +54221,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -54154,7 +54240,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:bra",
@@ -54324,7 +54411,8 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -54426,7 +54514,9 @@
         }
       ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:grad-av-utnytting",
+        "tema:plankrav"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
