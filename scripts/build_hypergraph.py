@@ -524,6 +524,41 @@ KDD_TOPIC_TO_THEME = {
     "unntak-soknadsplikt": "unntak-soknadsplikt",
 }
 
+# === Cross-law reference mappings ===
+# Structural connections between SAK10 and TEK17 that should be reflected
+# in hyperedges when a document references one side of the connection.
+# Format: SAK10 section → list of related TEK17 sections (and vice versa).
+#
+# These represent regulatory relationships where SAK10 procedural requirements
+# directly relate to TEK17 technical requirements.  For example, SAK10 § 14-2
+# mandates independent control for fire safety, which is governed by TEK17 kap 11.
+
+CROSS_LAW_SAK10_TEK17 = {
+    # SAK10 kap 14 (kontroll) → TEK17 kap 11 (brann)
+    # SAK10 § 14-2 first para lists mandatory control areas including fire safety
+    "sak10§14-2": ["tek17§11-1", "tek17§11-4", "tek17§11-6"],
+    "sak10§14-3": ["tek17§11-1"],
+    "sak10§14-6": ["tek17§11-1"],
+    "sak10§14-7": ["tek17§11-1"],
+    # SAK10 kap 9 (tiltaksklasser) → TEK17 kap 11 (brann risikoklasser)
+    "sak10§9-3": ["tek17§11-2"],
+    "sak10§9-4": ["tek17§11-2", "tek17§11-3"],
+    # SAK10 § 2-1/2-2 (bruksendring/oppdeling) → TEK17 kap 12 (planløsning)
+    "sak10§2-1": ["tek17§12-1", "tek17§12-2"],
+    "sak10§2-2": ["tek17§12-1", "tek17§12-2"],
+    # SAK10 § 5-5 (dokumentasjon) → TEK17 kap 2 (dokumentasjonskrav)
+    "sak10§5-5": ["tek17§2-1"],
+    # SAK10 § 8-1 (ferdigattest) → TEK17 § 4-1 (FDV-dokumentasjon)
+    "sak10§8-1": ["tek17§4-1"],
+    "sak10§8-2": ["tek17§4-1", "tek17§4-2"],
+}
+
+# Reverse mapping: TEK17 → SAK10 (built automatically)
+CROSS_LAW_TEK17_SAK10 = {}
+for sak_sec, tek_secs in CROSS_LAW_SAK10_TEK17.items():
+    for tek_sec in tek_secs:
+        CROSS_LAW_TEK17_SAK10.setdefault(tek_sec, []).append(sak_sec)
+
 
 RE_FRONTMATTER_END = re.compile(r"^---\s*$", re.MULTILINE)
 
@@ -1220,6 +1255,70 @@ def resolve_cross_references(hyperedges: list, ref_lookup: dict[str, str],
     return resolved_count, dropped_count, dropped_refs
 
 
+def enrich_cross_law_refs(hyperedges: list, nodes: dict) -> int:
+    """Enrich hyperedges with structural cross-law references.
+
+    For each hyperedge, if it references a SAK10 section that has known
+    TEK17 counterparts (or vice versa), add the counterpart sections
+    with relation type 'utfyller'.
+
+    Returns the number of new cross-law connections added.
+    """
+    added = 0
+    for edge in hyperedges:
+        existing_ids = {s["id"] for s in edge.get("sections", [])}
+        new_sections = []
+
+        for sec in list(edge.get("sections", [])):
+            sec_id = sec["id"]
+            # Strip "lov:" prefix for lookup
+            bare_id = sec_id.replace("lov:", "")
+
+            # SAK10 → TEK17
+            for tek_sec in CROSS_LAW_SAK10_TEK17.get(bare_id, []):
+                tek_node_id = f"lov:{tek_sec}"
+                if tek_node_id not in existing_ids:
+                    # Only add if the TEK17 section is valid
+                    law, section = tek_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": tek_node_id, "relation": "utfyller"})
+                        existing_ids.add(tek_node_id)
+                        # Ensure the node exists
+                        if tek_node_id not in nodes:
+                            nodes[tek_node_id] = {
+                                "id": tek_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+            # TEK17 → SAK10
+            for sak_sec in CROSS_LAW_TEK17_SAK10.get(bare_id, []):
+                sak_node_id = f"lov:{sak_sec}"
+                if sak_node_id not in existing_ids:
+                    law, section = sak_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": sak_node_id, "relation": "utfyller"})
+                        existing_ids.add(sak_node_id)
+                        if sak_node_id not in nodes:
+                            nodes[sak_node_id] = {
+                                "id": sak_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+        if new_sections:
+            edge["sections"].extend(new_sections)
+            # Re-sort sections for deterministic output
+            edge["sections"] = sorted(edge["sections"], key=lambda s: s["id"])
+            added += len(new_sections)
+
+    return added
+
+
 def build_paragraph_index(hyperedges: list) -> dict[str, list[str]]:
     """Build an inverted index: law section → list of document IDs.
 
@@ -1415,6 +1514,10 @@ def build_hypergraph():
         with open(report_path, "w", encoding="utf-8") as f:
             json.dump(dropped_refs, f, ensure_ascii=False, indent=2)
         print(f"  Wrote {len(dropped_refs)} dropped references to {report_path.name}")
+
+    # --- Cross-law enrichment (SAK10 ↔ TEK17) ---
+    cross_law_added = enrich_cross_law_refs(hyperedges, nodes)
+    print(f"  Cross-law enrichment: {cross_law_added} new SAK10↔TEK17 connections added")
 
     # --- Inverted paragraph index ---
     paragraph_index = build_paragraph_index(hyperedges)

@@ -54,8 +54,8 @@
       "sak10": 100,
       "tek17": 133
     },
-    "law_sections_with_documents": 256,
-    "law_sections_without_documents": 213,
+    "law_sections_with_documents": 261,
+    "law_sections_without_documents": 208,
     "themes": 34,
     "concepts": 82,
     "law_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 781,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 313
+    "paragraph_index_sections": 318
   },
   "nodes": [
     {
@@ -3017,7 +3017,7 @@
       ],
       "year": "2011",
       "date": "2011",
-      "text_snippet": "tolking-av-pbl--21-9-bortfall-av/id677872/ sourcename: KDD date: '2011' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 11/1426-3 questionsummary: Henvendelsen gjelder spørsmål om ferdigattest og bruk av bolig, bl.a conclusionsummary: Forhold som kan medføre overtredelsesgebyr og gebyrenes størrelse fremgår for øvrig av byggesaksforskriften SAK10 § 16-1 lawsections: related: --- Vi viser til e-post av 26.05.2011 med purring av 19.10.2011. Henvendelsen gjelder spørsmål om ferdigattest og bruk av bolig, bl.a. hvilken hjemmel man har i ny lov til å nekte noen å ta i bruk et tiltak uten at det foreligger midlertidig brukstillatelse eller ferdigattest. I tillegg spørres det om hva som blir fristen for igangsetting etter plan- og bygningsloven pbl. § 21-9 i tilfeller hvor tiltakshaver søker om endring av en allerede gitt tillatelse. Dersom fristen løper fra det opprinnelige vedtaket, stilles det også spørsmål om hvor dette fremkommer i loven. Departementet beklager den sene tilbakemeldingen. Det gjøres oppmerksom på at Departementet uttaler seg kun på generelt grunnlag. Pbl. § 21-9 bortfall av tillatelseHensynet bak bestemmelsen i § 21-9 er at man skal sikre at godkjente byggearbeider kommer i gang innen rimelig tid etter at byggetillatelsen er gitt. Virkningen av overskridelsen av fristen er først og fremst at det må søkes på nytt. Selv om søknad om endring ikke er en egen søknadskategori i loven, er det en praktisk og ofte brukt måte å justere tiltak som allerede har fått tillatelse. Det vises til at mange kommuner har egne gebyrsatser for søknad om endring av tillatelse og at det er en egen blankett om endring av tillatelse, som er ment å forenkle søknadsprosessen ved endring i tiltaket. Det legges i den sammenhengen til grunn at det fremdeles er samme tiltak og ikke et nytt tiltak. Det går selvsagt en grense for hvorvidt de omsøkte endringene kan behandles som endring, eller om tiltaket er av en slik karakter at det må opprettes ny sak med full søknadsbehandling. Dette er en vurdering kommunen må foreta når en endringssøknad mottas. Dersom tiltaket kan behandles som en endring av den opprinnelige tillatelsen, mener departementet at en slik endringstillatelse ikke medfører en forlengelse av tre års fristen i pbl. § 21-9 for å sette i gang et tiltak. Fristen vil i disse tilfellene løpe fra den opprinnelige tillatelsen uavhengig av om det foreligger en endringstillatelse i tiltaket. Medfører derimot en endringssøknad at tiltaket er av en slik karakter at det må opprettes en ny sak med full søknadsbehandling, vil en ny tillatelse være gyldig i 3 nye år. Departementet vil presisere at kun der tiltaket i den nye søknaden endringssøknaden fremstår som noe helt annet formål, størrelse mv. enn i den første søknaden, vil det være naturlig å si at ny søknad gjelder et selvstendig prosjekt. Spørsmål ifm. ferdigattestDet er pbl. § 21-10 som er hjemmel for sluttkontroll og ferdigattest. Det ligger i lovens system og kravet i loven at tilt"
+      "text_snippet": "tolking-av-pbl--21-9-bortfall-av/id677872/ sourcename: KDD date: '2011' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 11/1426-3 questionsummary: Henvendelsen gjelder spørsmål om ferdigattest og bruk av bolig, bl.a conclusionsummary: Forhold som kan medføre overtredelsesgebyr og gebyrenes størrelse fremgår for øvrig av byggesaksforskriften SAK10 § 16-1 lawsections: - pbl-21-9 related: --- Vi viser til e-post av 26.05.2011 med purring av 19.10.2011. Henvendelsen gjelder spørsmål om ferdigattest og bruk av bolig, bl.a. hvilken hjemmel man har i ny lov til å nekte noen å ta i bruk et tiltak uten at det foreligger midlertidig brukstillatelse eller ferdigattest. I tillegg spørres det om hva som blir fristen for igangsetting etter plan- og bygningsloven pbl. § 21-9 i tilfeller hvor tiltakshaver søker om endring av en allerede gitt tillatelse. Dersom fristen løper fra det opprinnelige vedtaket, stilles det også spørsmål om hvor dette fremkommer i loven. Departementet beklager den sene tilbakemeldingen. Det gjøres oppmerksom på at Departementet uttaler seg kun på generelt grunnlag. Pbl. § 21-9 bortfall av tillatelseHensynet bak bestemmelsen i § 21-9 er at man skal sikre at godkjente byggearbeider kommer i gang innen rimelig tid etter at byggetillatelsen er gitt. Virkningen av overskridelsen av fristen er først og fremst at det må søkes på nytt. Selv om søknad om endring ikke er en egen søknadskategori i loven, er det en praktisk og ofte brukt måte å justere tiltak som allerede har fått tillatelse. Det vises til at mange kommuner har egne gebyrsatser for søknad om endring av tillatelse og at det er en egen blankett om endring av tillatelse, som er ment å forenkle søknadsprosessen ved endring i tiltaket. Det legges i den sammenhengen til grunn at det fremdeles er samme tiltak og ikke et nytt tiltak. Det går selvsagt en grense for hvorvidt de omsøkte endringene kan behandles som endring, eller om tiltaket er av en slik karakter at det må opprettes ny sak med full søknadsbehandling. Dette er en vurdering kommunen må foreta når en endringssøknad mottas. Dersom tiltaket kan behandles som en endring av den opprinnelige tillatelsen, mener departementet at en slik endringstillatelse ikke medfører en forlengelse av tre års fristen i pbl. § 21-9 for å sette i gang et tiltak. Fristen vil i disse tilfellene løpe fra den opprinnelige tillatelsen uavhengig av om det foreligger en endringstillatelse i tiltaket. Medfører derimot en endringssøknad at tiltaket er av en slik karakter at det må opprettes en ny sak med full søknadsbehandling, vil en ny tillatelse være gyldig i 3 nye år. Departementet vil presisere at kun der tiltaket i den nye søknaden endringssøknaden fremstår som noe helt annet formål, størrelse mv. enn i den første søknaden, vil det være naturlig å si at ny søknad gjelder et selvstendig prosjekt. Spørsmål ifm. ferdigattestDet er pbl. § 21-10 som er hjemmel for sluttkontroll og ferdigattest. Det ligger i lovens system og kravet i lo"
     },
     {
       "id": "dok:data:kdd-2011-11-2390-2",
@@ -3877,7 +3877,7 @@
       ],
       "year": "2015",
       "date": "2015",
-      "text_snippet": "bortfall-av-tillatelse/id2609371/ sourcename: KDD date: '2015' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 15/3974-2 questionsummary: Vi viser til brev av 7 conclusionsummary: Ombudsmannen har fremholdt at det er lite rimelig at borgere skal bli skadelidende i tilfeller der sakens utfall kan spores tilbake til blant annet sendrektig og lite forutsigbar s lawsections: related: --- Vi viser til brev av 7. september 2015 fra Fylkesmannen i Oslo og Akershus. Henvendelsen gjelder forståelsen av plan- og bygningsloven pbl. § 21-9 om bortfall av tillatelse. Departementet beklager sen tilbakemelding. Det følger av pbl. § 21-9 at en tillatelse faller bort der tiltaket ikke er satt i gang senest 3 år etter at tillatelsen er \"gitt\". Spørsmålet Fylkesmannen ønsker tilbakemelding på er om det løper en ny treårsfrist der Fylkesmannen har fattet beslutning om å ikke etterkomme begjæring om omgjøring etter forvaltningsloven fvl. § 35. Fylkesmannen har vist til et konkret tilfelle der de vurderte en sak på nytt, men traff beslutning om ikke å omgjøre vedtaket. Asker kommune la da til grunn at sterke rimelighetshensyn tilsa at treårsfristen beregnes fra Fylkesmannens beslutning om ikke å omgjøre tillatelsen. Departementets vurdering: Oppheving av vedtak – ny tidsfrist gjelder Situasjonen som Fylkesmannen tar opp reguleres ikke særskilt av plan- og bygningsloven. Departementet har tidligere uttalt følgende om tidsfrister for kommunens saksbehandling i sak 12/2860: ”Plan- og bygningsloven har oppstilt enkelte tidsfrister for kommuners behandling av søknader og klage, se pbl. §§ 21-7 og 21-8 og SAK 10 kapittel 7. I foreliggende tilfelle har Fylkesmannen opphevet kommunens vedtak og sendt saken tilbake til fornyet behandling. Plan- og bygningslovgivningens bestemmelser om tidsfrister omtaler ikke slike tilfeller særskilt. Etter departementets vurdering må det likevel kunne utledes av regelverket at når en sak oppheves og sendes tilbake til ny behandling, innebærer også dette at tidsfristene for kommunens behandling av søknaden om tillatelse igjen vil gjelde.” vår understreking Konsekvensen av dette er at dersom en sak sendes tilbake til kommunen for ny behandling, må kommunen sørge for å behandle saken innenfor lovens tidsfrister. Omgjøringsvedtak som innebærer at tillatelse er gitt – treårsfristen løper Ovennevnte utgangspunkt er overførbart til tilfeller hvor vedtak omgjøres etter fvl. § 35. Dersom bygningsmyndighetene fatter et omgjøringsvedtak som innebærer at det gis en tillatelse etter plan- og bygningsloven, løper treårsfristen fra dette vedtaket, jf. pbl. § 21-9. Et omgjøringsvedtak er et enkeltvedtak som kan påklages. Dersom tillatelsen påklages, løper fristen fra klageinstansens endelige vedtak. Beslutning om ikke å etterkomme omgjøringsbegjæring – ingen ny treårsfrist En beslutning om ikke å etterkomme en omgjøringsbegjæring er ikke et enkeltvedtak, men en prosessledende avgjørelse som ikke er gjenstand for klage. Som det følger "
+      "text_snippet": "bortfall-av-tillatelse/id2609371/ sourcename: KDD date: '2015' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 15/3974-2 questionsummary: Vi viser til brev av 7 conclusionsummary: Ombudsmannen har fremholdt at det er lite rimelig at borgere skal bli skadelidende i tilfeller der sakens utfall kan spores tilbake til blant annet sendrektig og lite forutsigbar s lawsections: - pbl-21-9 related: --- Vi viser til brev av 7. september 2015 fra Fylkesmannen i Oslo og Akershus. Henvendelsen gjelder forståelsen av plan- og bygningsloven pbl. § 21-9 om bortfall av tillatelse. Departementet beklager sen tilbakemelding. Det følger av pbl. § 21-9 at en tillatelse faller bort der tiltaket ikke er satt i gang senest 3 år etter at tillatelsen er \"gitt\". Spørsmålet Fylkesmannen ønsker tilbakemelding på er om det løper en ny treårsfrist der Fylkesmannen har fattet beslutning om å ikke etterkomme begjæring om omgjøring etter forvaltningsloven fvl. § 35. Fylkesmannen har vist til et konkret tilfelle der de vurderte en sak på nytt, men traff beslutning om ikke å omgjøre vedtaket. Asker kommune la da til grunn at sterke rimelighetshensyn tilsa at treårsfristen beregnes fra Fylkesmannens beslutning om ikke å omgjøre tillatelsen. Departementets vurdering: Oppheving av vedtak – ny tidsfrist gjelder Situasjonen som Fylkesmannen tar opp reguleres ikke særskilt av plan- og bygningsloven. Departementet har tidligere uttalt følgende om tidsfrister for kommunens saksbehandling i sak 12/2860: ”Plan- og bygningsloven har oppstilt enkelte tidsfrister for kommuners behandling av søknader og klage, se pbl. §§ 21-7 og 21-8 og SAK 10 kapittel 7. I foreliggende tilfelle har Fylkesmannen opphevet kommunens vedtak og sendt saken tilbake til fornyet behandling. Plan- og bygningslovgivningens bestemmelser om tidsfrister omtaler ikke slike tilfeller særskilt. Etter departementets vurdering må det likevel kunne utledes av regelverket at når en sak oppheves og sendes tilbake til ny behandling, innebærer også dette at tidsfristene for kommunens behandling av søknaden om tillatelse igjen vil gjelde.” vår understreking Konsekvensen av dette er at dersom en sak sendes tilbake til kommunen for ny behandling, må kommunen sørge for å behandle saken innenfor lovens tidsfrister. Omgjøringsvedtak som innebærer at tillatelse er gitt – treårsfristen løper Ovennevnte utgangspunkt er overførbart til tilfeller hvor vedtak omgjøres etter fvl. § 35. Dersom bygningsmyndighetene fatter et omgjøringsvedtak som innebærer at det gis en tillatelse etter plan- og bygningsloven, løper treårsfristen fra dette vedtaket, jf. pbl. § 21-9. Et omgjøringsvedtak er et enkeltvedtak som kan påklages. Dersom tillatelsen påklages, løper fristen fra klageinstansens endelige vedtak. Beslutning om ikke å etterkomme omgjøringsbegjæring – ingen ny treårsfrist En beslutning om ikke å etterkomme en omgjøringsbegjæring er ikke et enkeltvedtak, men en prosessledende avgjørelse som ikke er gjenstand for klage. Som "
     },
     {
       "id": "dok:data:kdd-2015-15-4533-2",
@@ -4527,7 +4527,7 @@
       ],
       "year": "2017",
       "date": "2017",
-      "text_snippet": "gnr-30-bnr-57---hvalstadasen-38-i-asker-kommune/id2572825/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 17/402-8 questionsummary: Vi viser til brev av 15 conclusionsummary: Videre registrerer vi at Fylkesmannen i vedtaket har gitt uttrykk for at de i denne saken ikke har \"funnet å legge vekt på det kommunale selvstyre ved prøvingen av det frie skjønn\" lawsections: related: --- Vi viser til brev av 15. januar 2017 der ansvarlig søker, Mostadbo Arkitektkontor AS, anmoder departementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016. Videre viser vi til Fylkesmannens uttalelse av 20. februar 2017, samt merknader fra ansvarlig søker mottatt 20. mars 2017. I vårt brev av 5. april 2017 varslet departementet mulig omgjøring av Fylkesmannens vedtak. Vi viser videre til merknader fra tiltakshaver datert 25. april 2017 og felles merknader fra naboene datert 2. mai 2017. Departementet beklager den lange saksbehandlingstiden. AVGJØRELSE Kommunal- og moderniseringsdepartementet omgjør Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016, jf. forvaltningsloven § 35 andre ledd jf. første ledd bokstav a. Saken sendes tilbake til Fylkesmannen i Oslo og Akershus for ny behandling. Sakens bakgrunn Saken gjelder gyldigheten av Fylkesmannens vedtak av 28. desember 2016 om å avslå søknad om rammetillatelse og dispensasjon for oppføring av bolig. Saken har en lengre forhistorie. Kommunen mottok søknad om rammetillatelse første gang i 2012. Tiltaket ble senere omprosjektert, og kommunen mottok ny søknad om rammetillatelse i 2014. Søknaden ble godkjent av kommunen, men ble senere opphevet av kommunen etter naboklager. Ansvarlig søker har etter dette gjort ytterligere endringer i prosjektet, spesielt når det gjelder garasje og atkomstløsning til boligen. Kommunen mottok ny søknad om rammetillatelse 18. mars 2016, og ga tillatelse 27. mai 2016. Nye kommuneplanbestemmelser for takterrasser trådte i kraft 18. november 2014. Det ble samtidig med rammetillatelsen innvilget dispensasjon fra kommuneplanen vedrørende utformingen av takterrassen. Vedtaket ble påklaget av naboer/gjenboere Wenche Zinke, Charlotta Jonsson, Olga Gjerde og Deaon Paul Fouche i brev av henholdsvis 7., 12. og 17. juni 2016. Klagerne anførte at nabovarsling ikke er korrekt, at nabosamtykke ikke kan vektlegges fordi det er tiltakshavers egen tomt, at huset har en byggeskikk som ikke har gode visuelle kvaliteter, at atkomstløsningen ikke er god nok, at byggeprosjektet vil føre til tap av sol og utsikt og at takterrassen må avslås etter ny plan. Asker kommune tok ikke klagene til følge, og saken ble oversendt til Fylkesmannen i Oslo og Akershus for endelig klagebehandling 24. august 2016. I Fylkesmannens vedtak av 28. desember 2016 tas klagene til følge og Fylkesmannen avslår omsøkte tiltak, jf. forvaltningsloven fvl. § 34 fjerde ledd. Fylkesmannen begrunnet avslaget med at tiltaket ikke tilfredsstiller kravene t"
+      "text_snippet": "gnr-30-bnr-57---hvalstadasen-38-i-asker-kommune/id2572825/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 17/402-8 questionsummary: Vi viser til brev av 15 conclusionsummary: Videre registrerer vi at Fylkesmannen i vedtaket har gitt uttrykk for at de i denne saken ikke har \"funnet å legge vekt på det kommunale selvstyre ved prøvingen av det frie skjønn\" lawsections: - pbl-29-2 related: --- Vi viser til brev av 15. januar 2017 der ansvarlig søker, Mostadbo Arkitektkontor AS, anmoder departementet om å omgjøre Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016. Videre viser vi til Fylkesmannens uttalelse av 20. februar 2017, samt merknader fra ansvarlig søker mottatt 20. mars 2017. I vårt brev av 5. april 2017 varslet departementet mulig omgjøring av Fylkesmannens vedtak. Vi viser videre til merknader fra tiltakshaver datert 25. april 2017 og felles merknader fra naboene datert 2. mai 2017. Departementet beklager den lange saksbehandlingstiden. AVGJØRELSE Kommunal- og moderniseringsdepartementet omgjør Fylkesmannen i Oslo og Akershus sitt vedtak av 28. desember 2016, jf. forvaltningsloven § 35 andre ledd jf. første ledd bokstav a. Saken sendes tilbake til Fylkesmannen i Oslo og Akershus for ny behandling. Sakens bakgrunn Saken gjelder gyldigheten av Fylkesmannens vedtak av 28. desember 2016 om å avslå søknad om rammetillatelse og dispensasjon for oppføring av bolig. Saken har en lengre forhistorie. Kommunen mottok søknad om rammetillatelse første gang i 2012. Tiltaket ble senere omprosjektert, og kommunen mottok ny søknad om rammetillatelse i 2014. Søknaden ble godkjent av kommunen, men ble senere opphevet av kommunen etter naboklager. Ansvarlig søker har etter dette gjort ytterligere endringer i prosjektet, spesielt når det gjelder garasje og atkomstløsning til boligen. Kommunen mottok ny søknad om rammetillatelse 18. mars 2016, og ga tillatelse 27. mai 2016. Nye kommuneplanbestemmelser for takterrasser trådte i kraft 18. november 2014. Det ble samtidig med rammetillatelsen innvilget dispensasjon fra kommuneplanen vedrørende utformingen av takterrassen. Vedtaket ble påklaget av naboer/gjenboere Wenche Zinke, Charlotta Jonsson, Olga Gjerde og Deaon Paul Fouche i brev av henholdsvis 7., 12. og 17. juni 2016. Klagerne anførte at nabovarsling ikke er korrekt, at nabosamtykke ikke kan vektlegges fordi det er tiltakshavers egen tomt, at huset har en byggeskikk som ikke har gode visuelle kvaliteter, at atkomstløsningen ikke er god nok, at byggeprosjektet vil føre til tap av sol og utsikt og at takterrassen må avslås etter ny plan. Asker kommune tok ikke klagene til følge, og saken ble oversendt til Fylkesmannen i Oslo og Akershus for endelig klagebehandling 24. august 2016. I Fylkesmannens vedtak av 28. desember 2016 tas klagene til følge og Fylkesmannen avslår omsøkte tiltak, jf. forvaltningsloven fvl. § 34 fjerde ledd. Fylkesmannen begrunnet avslaget med at tiltaket ikke tilfredsstille"
     },
     {
       "id": "dok:data:kdd-2017-17-4308-2",
@@ -4897,7 +4897,7 @@
       ],
       "year": "2018",
       "date": "2018",
-      "text_snippet": "fylkesmannen-i-vestfold/id2668864/ sourcename: KDD date: '2018' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 18/3451-2 questionsummary: Vi viser til brev av 6 conclusionsummary: 'Departementet er videre ikke enig med Fylkesmannens oppfatning av at verdien av investeringer er et \"til dels sentralt moment\". Verdien av eventuelle investeringer som er gjort er ' lawsections: related: --- Vi viser til brev av 6. august 2018 med anmodning om å omgjøre Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018. I dette vedtaket opphevet Fylkesmannen i Vestfold pålegg om retting fjerning fattet av xx kommune. Vi viser videre til departementets brev av 28. august 2018 der det ble varslet om mulig omgjøring av Fylkesmannen i Vestfold sitt vedtak. Departementets vedtak Anmodning om omgjøring av Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018 tas til følge. Kort om sakens bakgrunn Saksforholdet forutsettes kjent og departementet viser derfor bare til hovedtrekkene i den tidligere behandlingen. I vedtak av 28. juni 2001 ga xx kommune tillatelse til oppføring av enebolig med garasje og uthus på gnr/bnr xx, i xx. I vedtak av 3. oktober 2002 ble det gitt tillatelse til forstøtningsmur. Tiltakshaver og eier av eiendommen er xx. Kommunen gjennomførte befaring på eiendommen i 2014, og i brev av 24. november 2014 ble tiltakshaver varslet om at kommunen vurderte å gi pålegg om sikring av eiendommen. Kommunen foretok ny befaring i 2015, og i brev av 22. juli 2015 ble tiltakshaver informert om at tillatelsene som ble gitt i hhv. 2001 og 2002, var falt bort. I brev av 31. juli 2015 ble tiltakshaver bedt om å sikre eiendommen bl.a. fordi eiendommen lå i et boligområde hvor barn ferdes. I brev av 8. november 2016 gjentok kommunen til tiltakshaver at byggetillatelsene, var falt bort. I vedtak av 10. mai 2017 påla så xx kommune tiltakshaver om enten å sende inn ny byggesøknad, alternativt fjerne påbegynt tiltak retting, jf. pbl. § 32-3. I vedtaket er det også gitt et forhåndsvarsel om tvangsmulkt. Vedtaket ble påklaget av tiltakshaver ved advokat Linn Hinkel Østensjø i brev av 12. juni 2017. Xx kommune tok ikke klagen til følge i møte den 4. september 2017. Saken ble deretter oversendt Fylkesmannen i Vestfold for endelig avgjørelse. Fylkesmannen i Vestfold opphevet kommunens pålegg i vedtak av 29. mai 2018. Anmodning om omgjøring av Fylkesmannens vedtak av 29. mai 2018, og oppfølgingen av denne I brev mottatt av departementet 6. august 2018, har nabo, xx, anmodet om at Fylkesmannens vedtak omgjøres. Departementet varslet i brev av 28. august mulig omgjøring av Fylkesmannens vedtak. Berørte parter, dvs. tiltakshaver, nabo, Fylkesmannen i Vestfold og xx kommune, ble i brevet bedt om å inngi merknader. Det er innkommet merknader fra Fylkesmannen i Vestfold og tiltakshaver, ved advokat Linn Hinkel Østensjø. Merknader fra Fylkesmannen i Vestfold Fylkesmannen har inngitt merknader i brev av 9. oktober 2018. I korte trekk har Fylkesmannen gitt uttrykk for a"
+      "text_snippet": "fylkesmannen-i-vestfold/id2668864/ sourcename: KDD date: '2018' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 18/3451-2 questionsummary: Vi viser til brev av 6 conclusionsummary: 'Departementet er videre ikke enig med Fylkesmannens oppfatning av at verdien av investeringer er et \"til dels sentralt moment\". Verdien av eventuelle investeringer som er gjort er ' lawsections: - pbl-21-9 related: --- Vi viser til brev av 6. august 2018 med anmodning om å omgjøre Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018. I dette vedtaket opphevet Fylkesmannen i Vestfold pålegg om retting fjerning fattet av xx kommune. Vi viser videre til departementets brev av 28. august 2018 der det ble varslet om mulig omgjøring av Fylkesmannen i Vestfold sitt vedtak. Departementets vedtak Anmodning om omgjøring av Fylkesmannen i Vestfold sitt vedtak av 29. mai 2018 tas til følge. Kort om sakens bakgrunn Saksforholdet forutsettes kjent og departementet viser derfor bare til hovedtrekkene i den tidligere behandlingen. I vedtak av 28. juni 2001 ga xx kommune tillatelse til oppføring av enebolig med garasje og uthus på gnr/bnr xx, i xx. I vedtak av 3. oktober 2002 ble det gitt tillatelse til forstøtningsmur. Tiltakshaver og eier av eiendommen er xx. Kommunen gjennomførte befaring på eiendommen i 2014, og i brev av 24. november 2014 ble tiltakshaver varslet om at kommunen vurderte å gi pålegg om sikring av eiendommen. Kommunen foretok ny befaring i 2015, og i brev av 22. juli 2015 ble tiltakshaver informert om at tillatelsene som ble gitt i hhv. 2001 og 2002, var falt bort. I brev av 31. juli 2015 ble tiltakshaver bedt om å sikre eiendommen bl.a. fordi eiendommen lå i et boligområde hvor barn ferdes. I brev av 8. november 2016 gjentok kommunen til tiltakshaver at byggetillatelsene, var falt bort. I vedtak av 10. mai 2017 påla så xx kommune tiltakshaver om enten å sende inn ny byggesøknad, alternativt fjerne påbegynt tiltak retting, jf. pbl. § 32-3. I vedtaket er det også gitt et forhåndsvarsel om tvangsmulkt. Vedtaket ble påklaget av tiltakshaver ved advokat Linn Hinkel Østensjø i brev av 12. juni 2017. Xx kommune tok ikke klagen til følge i møte den 4. september 2017. Saken ble deretter oversendt Fylkesmannen i Vestfold for endelig avgjørelse. Fylkesmannen i Vestfold opphevet kommunens pålegg i vedtak av 29. mai 2018. Anmodning om omgjøring av Fylkesmannens vedtak av 29. mai 2018, og oppfølgingen av denne I brev mottatt av departementet 6. august 2018, har nabo, xx, anmodet om at Fylkesmannens vedtak omgjøres. Departementet varslet i brev av 28. august mulig omgjøring av Fylkesmannens vedtak. Berørte parter, dvs. tiltakshaver, nabo, Fylkesmannen i Vestfold og xx kommune, ble i brevet bedt om å inngi merknader. Det er innkommet merknader fra Fylkesmannen i Vestfold og tiltakshaver, ved advokat Linn Hinkel Østensjø. Merknader fra Fylkesmannen i Vestfold Fylkesmannen har inngitt merknader i brev av 9. oktober 2018. I korte trekk har Fylkesmannen gitt ut"
     },
     {
       "id": "dok:data:kdd-2018-18-3480-3",
@@ -5203,7 +5203,7 @@
       ],
       "year": "2019",
       "date": "2019",
-      "text_snippet": "tilbakemelding-pa-sporsmal-om-pbl--21-9---bortfall-av-tillatelse/id2690189/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/3602-3 questionsummary: Vi viser til din henvendelse av 3 conclusionsummary: På bakgrunn av det ovennevnte utelukker vi altså ikke at en igangssettingstillatelse gitt etter utløpet av treårsfristen for rammetillatelsen, kan være gyldig. Dette vil imidlertid lawsections: related: --- Vi viser til din henvendelse av 3. juli, og vårt foreløpige svar av 8. juli 2019. Vi gjør innledningsvis oppmerksom på at vi ikke uttaler oss til konkrete saker. Vår uttalelse er derfor gitt på generelt grunnlag. Departementets vurdering 1. Igangsettingstillatelse gitt tre år etter rammetillatelse, kan i særskilte tilfeller være gyldig Du spør om en igangsettingstillatelse som er gitt tre år etter dato for endelig rammetillatelse, er gyldig dersom kommunen oversitter plan- og bygningslovens pbl. krav til saksbehandlingstid.1 Du har i forbindelse med ditt spørsmål vist til en uttalelse fra Sivilombudsmannen, sak 2011/730, hvor kommunen av ulike årsaker hadde unnlatt å behandle en søknad om igangsettingstillatelse med den følge at rammetillatelsen falt bort. 1.1. Grunnleggende forutsetninger som må være oppfylt for å behandle søknad om igangsettingstillatelse Vi forutsetter at kommunen selv foretar en vurdering av om rammetillatelsen fortsatt er gyldig, før de tar søknad om igangsettingstillatelse under behandling. I vurderingen er det blant annet relevant å legge vekt på om tiltakshaver har sørget for å søke om igangsettingstillatelse i tilstrekkelig tid før utløpet av rammetillatelsen. Tiltakshaver må ta høyde for saksbehandlingstid på minimum tre uker samt muligheten for at søknaden er mangelfull og at supplering derfor kan være nødvendig. Tiltakshaver må i tillegg ta høyde for at arbeidet skal være fysisk satt i gang innen treårsfristen, for å unngå at rammetillatelsen faller bort. Det holder med andre ord ikke for tiltakshaver å søke om igangsettingstillatelse for eksempel tre uker før rammetillatelsen utløper. 1.2. Hovedregelen er at igangsettingstillatelse skal gis før utløpet av treårsfristen for rammetillatelsen En tillatelse varer i tre år. Treårsfristen skal blant annet sikre at tiltak blir satt i gang innen rimelig tid. Som du peker på i din henvendelse, åpner ikke plan- og bygningsloven for å forlenge varigheten av treårsfristen. Den generelle hovedregelen er derfor at søknad om igangsettingstillatelse må behandles og gis før treårsfristen for rammetillatelsen utløper. Når det gjelder situasjonen i uttalelsen fra ombudsmannen som du viser til, var denne spesiell i den forstand at kommunen urettmessig utsatte behandlingen av igangsettingstillatelsen i påvente av en reguleringsplan. Som ombudsmannen påpeker må loven med forarbeider leses \"ut fra den forutsetning at kommunen opptrer lovlig etter å ha mottatt søknaden om igangsettingstillatelse\". Vi kan derimot ikke se at sak 2011/730"
+      "text_snippet": "tilbakemelding-pa-sporsmal-om-pbl--21-9---bortfall-av-tillatelse/id2690189/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/3602-3 questionsummary: Vi viser til din henvendelse av 3 conclusionsummary: På bakgrunn av det ovennevnte utelukker vi altså ikke at en igangssettingstillatelse gitt etter utløpet av treårsfristen for rammetillatelsen, kan være gyldig. Dette vil imidlertid lawsections: - pbl-21-9 related: --- Vi viser til din henvendelse av 3. juli, og vårt foreløpige svar av 8. juli 2019. Vi gjør innledningsvis oppmerksom på at vi ikke uttaler oss til konkrete saker. Vår uttalelse er derfor gitt på generelt grunnlag. Departementets vurdering 1. Igangsettingstillatelse gitt tre år etter rammetillatelse, kan i særskilte tilfeller være gyldig Du spør om en igangsettingstillatelse som er gitt tre år etter dato for endelig rammetillatelse, er gyldig dersom kommunen oversitter plan- og bygningslovens pbl. krav til saksbehandlingstid.1 Du har i forbindelse med ditt spørsmål vist til en uttalelse fra Sivilombudsmannen, sak 2011/730, hvor kommunen av ulike årsaker hadde unnlatt å behandle en søknad om igangsettingstillatelse med den følge at rammetillatelsen falt bort. 1.1. Grunnleggende forutsetninger som må være oppfylt for å behandle søknad om igangsettingstillatelse Vi forutsetter at kommunen selv foretar en vurdering av om rammetillatelsen fortsatt er gyldig, før de tar søknad om igangsettingstillatelse under behandling. I vurderingen er det blant annet relevant å legge vekt på om tiltakshaver har sørget for å søke om igangsettingstillatelse i tilstrekkelig tid før utløpet av rammetillatelsen. Tiltakshaver må ta høyde for saksbehandlingstid på minimum tre uker samt muligheten for at søknaden er mangelfull og at supplering derfor kan være nødvendig. Tiltakshaver må i tillegg ta høyde for at arbeidet skal være fysisk satt i gang innen treårsfristen, for å unngå at rammetillatelsen faller bort. Det holder med andre ord ikke for tiltakshaver å søke om igangsettingstillatelse for eksempel tre uker før rammetillatelsen utløper. 1.2. Hovedregelen er at igangsettingstillatelse skal gis før utløpet av treårsfristen for rammetillatelsen En tillatelse varer i tre år. Treårsfristen skal blant annet sikre at tiltak blir satt i gang innen rimelig tid. Som du peker på i din henvendelse, åpner ikke plan- og bygningsloven for å forlenge varigheten av treårsfristen. Den generelle hovedregelen er derfor at søknad om igangsettingstillatelse må behandles og gis før treårsfristen for rammetillatelsen utløper. Når det gjelder situasjonen i uttalelsen fra ombudsmannen som du viser til, var denne spesiell i den forstand at kommunen urettmessig utsatte behandlingen av igangsettingstillatelsen i påvente av en reguleringsplan. Som ombudsmannen påpeker må loven med forarbeider leses \"ut fra den forutsetning at kommunen opptrer lovlig etter å ha mottatt søknaden om igangsettingstillatelse\". Vi kan derimot ikke se at s"
     },
     {
       "id": "dok:data:kdd-2019-19-3943-4",
@@ -5218,7 +5218,7 @@
       ],
       "year": "2019",
       "date": "2019",
-      "text_snippet": "departementet-svarer-pa-sporsmal-om-kommunen-kan-benytte-presedens-som-begrunnelse-for-avslag-etter-plan--og-bygningsloven--29-2/id2766308/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/3943-4 questionsummary: august 2019 der du stiller spørsmål om presedens kan være begrunnelse for avslag etter plan- og bygningsloven pbl. § 29-2 om visuelle kvaliteter conclusionsummary: Vurderingen av hva som er god og dårlig estetisk utforming vil være skjønnspreget. Det er derfor av stor betydning at kommunale bygningsmyndigheter og politikere har et gjennomtenk lawsections: related: --- Vi viser til din e-post datert 8. august 2019 der du stiller spørsmål om presedens kan være begrunnelse for avslag etter plan- og bygningsloven pbl. § 29-2 om visuelle kvaliteter. Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag. Departementets svar Kommunen kan ikke avslå søknader etter pbl. § 29-2 med presedens som eneste begrunnelse. Imidlertid kan kommunen vurdere tiltaket i sammenheng med sine bygde omgivelser. Dette betyr at kommunen i vurderingen for eksempel kan legge vekt på om tiltaket medfører at området mister sitt helhetlige preg. Departementets vurdering og begrunnelse - § 29-2 oppstiller krav til vurderingen av visuelle kvaliteter Plan- og bygningsloven pbl. § 29-2 gir to hovedelementer for vurderingen av hva som er god visuell kvalitet. Tiltaket skal både ha gode visuelle kvaliteter i seg selv, og i forhold til omgivelsene. Tiltaket må oppfylle begge kriterier. Det betyr at ett og samme hus kan være akseptabelt i et utbyggingsmiljø, men må avslås i et annet. Kravet til god visuell kvalitet skal også tolkes med tanke på tiltakets størrelse og synlighet. Når byggverket i seg selv skal vurderes, må det ses hen til byggets utforming med volum, dimensjonering og formuttrykk, samt materialbruk og fargevalg. Pbl. § 29-2 stiller også krav om at byggverkets utforming må harmonere med omgivelsene. Dette gjelder både naturgitte omgivelser som for eksempel eksisterende terreng, vegetasjon og tomtestruktur, samt bygde omgivelser der faktorer som volum, form, materiale og farger hører med i vurderingen. I byggesaksbehandlingen må det derfor foretas en vurdering av omkringliggende bebyggelse. - Vedtak om avslag etter pbl. § 29-2 må begrunnes godt Pbl. § 29-2 er en selvstendig avslagsgrunn. Det betyr at kommunen kan nekte å gi tillatelse til et tiltak av rent estetiske grunner, selv om tiltaket oppfyller alle andre krav. Dersom kommunen mener at et omsøkt tiltak mangler visuelle kvaliteter, bør kommunen ta opp saken med søkeren og gi veiledning om hvordan kravet kan oppfylles. Dette er lagt til grunn i flere uttalelser fra Sivilombudsmannen1. Hvis kommunen mener det er grunnlag for å avslå et tiltak, må vedtaket begrunnes. En avgjørelse om å avslå en søknad etter plan- og bygningsloven, er et enkeltvedtak etter forvaltningsloven § 2. Dette innebærer at reglene fo"
+      "text_snippet": "departementet-svarer-pa-sporsmal-om-kommunen-kan-benytte-presedens-som-begrunnelse-for-avslag-etter-plan--og-bygningsloven--29-2/id2766308/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/3943-4 questionsummary: august 2019 der du stiller spørsmål om presedens kan være begrunnelse for avslag etter plan- og bygningsloven pbl. § 29-2 om visuelle kvaliteter conclusionsummary: Vurderingen av hva som er god og dårlig estetisk utforming vil være skjønnspreget. Det er derfor av stor betydning at kommunale bygningsmyndigheter og politikere har et gjennomtenk lawsections: - pbl-29-2 related: --- Vi viser til din e-post datert 8. august 2019 der du stiller spørsmål om presedens kan være begrunnelse for avslag etter plan- og bygningsloven pbl. § 29-2 om visuelle kvaliteter. Departementet tar ikke stilling til konkrete enkeltsaker, og vår uttalelse gis derfor på generelt grunnlag. Departementets svar Kommunen kan ikke avslå søknader etter pbl. § 29-2 med presedens som eneste begrunnelse. Imidlertid kan kommunen vurdere tiltaket i sammenheng med sine bygde omgivelser. Dette betyr at kommunen i vurderingen for eksempel kan legge vekt på om tiltaket medfører at området mister sitt helhetlige preg. Departementets vurdering og begrunnelse - § 29-2 oppstiller krav til vurderingen av visuelle kvaliteter Plan- og bygningsloven pbl. § 29-2 gir to hovedelementer for vurderingen av hva som er god visuell kvalitet. Tiltaket skal både ha gode visuelle kvaliteter i seg selv, og i forhold til omgivelsene. Tiltaket må oppfylle begge kriterier. Det betyr at ett og samme hus kan være akseptabelt i et utbyggingsmiljø, men må avslås i et annet. Kravet til god visuell kvalitet skal også tolkes med tanke på tiltakets størrelse og synlighet. Når byggverket i seg selv skal vurderes, må det ses hen til byggets utforming med volum, dimensjonering og formuttrykk, samt materialbruk og fargevalg. Pbl. § 29-2 stiller også krav om at byggverkets utforming må harmonere med omgivelsene. Dette gjelder både naturgitte omgivelser som for eksempel eksisterende terreng, vegetasjon og tomtestruktur, samt bygde omgivelser der faktorer som volum, form, materiale og farger hører med i vurderingen. I byggesaksbehandlingen må det derfor foretas en vurdering av omkringliggende bebyggelse. - Vedtak om avslag etter pbl. § 29-2 må begrunnes godt Pbl. § 29-2 er en selvstendig avslagsgrunn. Det betyr at kommunen kan nekte å gi tillatelse til et tiltak av rent estetiske grunner, selv om tiltaket oppfyller alle andre krav. Dersom kommunen mener at et omsøkt tiltak mangler visuelle kvaliteter, bør kommunen ta opp saken med søkeren og gi veiledning om hvordan kravet kan oppfylles. Dette er lagt til grunn i flere uttalelser fra Sivilombudsmannen1. Hvis kommunen mener det er grunnlag for å avslå et tiltak, må vedtaket begrunnes. En avgjørelse om å avslå en søknad etter plan- og bygningsloven, er et enkeltvedtak etter forvaltningsloven § 2. Dette innebærer at"
     },
     {
       "id": "dok:data:kdd-2019-19-4093-4",
@@ -5293,7 +5293,7 @@
       ],
       "year": "2019",
       "date": "2019",
-      "text_snippet": "tilbakemelding-pa-sporsmal-om-nar-3-arsfristen-for-bortfall-i-plan--og-bygningsloven--21-9-begynner-a-lope/id2692646/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/5385-3 questionsummary: Vi viser til deres brev av 31 conclusionsummary: '4 Bestemmelsen har en videre krets ved at den stiller krav om underretning til andre utover tiltakshaver.' lawsections: related: --- Vi viser til deres brev av 31. oktober 2019 og vårt foreløpige svar av 15. november 2019. Vi beklager sen tilbakemelding. Bakgrunnen for henvendelsen er en konkret sak hvor det gikk nesten ni år mellom et vedtak som innebar at det ble innvilget dispensasjon, til tiltakshaver og naboer ble underrettet om vedtaket. Tillatelser, herunder dispensasjoner varer i tre år. Til tross for at det var gått nesten ni år, innvilget kommunen rammetillatelse med bakgrunn i dispensasjonen. Ut fra det vi forstår bygger dette på en tidligere uttalelse fra departementet, sak 18/1851, om når treårsfristen etter plan- og bygningsloven pbl. § 21-9 begynner å løpe. I uttalelsen er det lagt til grunn at fristen løper «fra det tidspunktet tillatelsen blir meddelt tiltakshaver». I henvendelsen peker dere på at det kan gå svært lang tid mellom vedtaksdato og dato for underretning, og både lov- og plangrunnlaget kan i mellomtiden ha blitt endret. Dere gir uttrykk for at dispensasjoner som partene ikke har fått melding om, kan skape problemer for framtidig arealplanlegging. Dere spør derfor departementet om å utdype uttalelsen i sak 18/1851. Slik vi forstår henvendelsen er problemstillingen om det kan tenkes unntak fra utgangspunktet om at treårsfristen i pbl. § 21-9 først begynner å løpe når tiltakshaver har mottatt underretning om tillatelse/dispensasjon. Vi bemerker for ordens skyld at vi ikke tar stilling til eller uttaler oss om konkrete enkeltsaker. Vår uttalelse er gitt på generelt grunnlag. Departementet bemerker Oppsummering Hovedregelen er at tiltakshaver skal få skriftlig underretning om vedtak. Er det gitt skriftlig underretning, begynner treårsfristen å løpe fra tiltakshaver har mottatt denne, jf. også vår uttalelse i sak 18/1851. Departementet mener imidlertid at det samlet sett er gode grunner for at det må innfortolkes unntak fra hovedregelen om at treårsfristen først løper fra underretning er gitt. Dette vil bero på en konkret vurdering hvor det må foretas en avveining mellom hensynene som treårsfristen skal ivareta og hensynet til tiltakshaver og andre som er berørt av vedtaket. Det er i den forbindelse relevant å legge vekt på hvor lang tid det har gått fra vedtak ble fattet til underretning ble gitt, og i hvilken grad tiltakshaver selv har opptrådt aktivt for å få avklart status på saken. - Innledning – treårsfristen etter pbl. § 21-9 skal ivareta flere hensyn Det følger av pbl. § 21-9 første ledd at dersom «tiltaket ikke er satt i gang senest 3 år etter at tillatelse er gitt, faller tillatelsen bort. Det samme gjelder hvis tiltaket in"
+      "text_snippet": "tilbakemelding-pa-sporsmal-om-nar-3-arsfristen-for-bortfall-i-plan--og-bygningsloven--21-9-begynner-a-lope/id2692646/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/5385-3 questionsummary: Vi viser til deres brev av 31 conclusionsummary: '4 Bestemmelsen har en videre krets ved at den stiller krav om underretning til andre utover tiltakshaver.' lawsections: - pbl-21-9 related: --- Vi viser til deres brev av 31. oktober 2019 og vårt foreløpige svar av 15. november 2019. Vi beklager sen tilbakemelding. Bakgrunnen for henvendelsen er en konkret sak hvor det gikk nesten ni år mellom et vedtak som innebar at det ble innvilget dispensasjon, til tiltakshaver og naboer ble underrettet om vedtaket. Tillatelser, herunder dispensasjoner varer i tre år. Til tross for at det var gått nesten ni år, innvilget kommunen rammetillatelse med bakgrunn i dispensasjonen. Ut fra det vi forstår bygger dette på en tidligere uttalelse fra departementet, sak 18/1851, om når treårsfristen etter plan- og bygningsloven pbl. § 21-9 begynner å løpe. I uttalelsen er det lagt til grunn at fristen løper «fra det tidspunktet tillatelsen blir meddelt tiltakshaver». I henvendelsen peker dere på at det kan gå svært lang tid mellom vedtaksdato og dato for underretning, og både lov- og plangrunnlaget kan i mellomtiden ha blitt endret. Dere gir uttrykk for at dispensasjoner som partene ikke har fått melding om, kan skape problemer for framtidig arealplanlegging. Dere spør derfor departementet om å utdype uttalelsen i sak 18/1851. Slik vi forstår henvendelsen er problemstillingen om det kan tenkes unntak fra utgangspunktet om at treårsfristen i pbl. § 21-9 først begynner å løpe når tiltakshaver har mottatt underretning om tillatelse/dispensasjon. Vi bemerker for ordens skyld at vi ikke tar stilling til eller uttaler oss om konkrete enkeltsaker. Vår uttalelse er gitt på generelt grunnlag. Departementet bemerker Oppsummering Hovedregelen er at tiltakshaver skal få skriftlig underretning om vedtak. Er det gitt skriftlig underretning, begynner treårsfristen å løpe fra tiltakshaver har mottatt denne, jf. også vår uttalelse i sak 18/1851. Departementet mener imidlertid at det samlet sett er gode grunner for at det må innfortolkes unntak fra hovedregelen om at treårsfristen først løper fra underretning er gitt. Dette vil bero på en konkret vurdering hvor det må foretas en avveining mellom hensynene som treårsfristen skal ivareta og hensynet til tiltakshaver og andre som er berørt av vedtaket. Det er i den forbindelse relevant å legge vekt på hvor lang tid det har gått fra vedtak ble fattet til underretning ble gitt, og i hvilken grad tiltakshaver selv har opptrådt aktivt for å få avklart status på saken. - Innledning – treårsfristen etter pbl. § 21-9 skal ivareta flere hensyn Det følger av pbl. § 21-9 første ledd at dersom «tiltaket ikke er satt i gang senest 3 år etter at tillatelse er gitt, faller tillatelsen bort. Det samme gjelder hvis "
     },
     {
       "id": "dok:data:kdd-2019-19-5689-3",
@@ -15736,7 +15736,7 @@
       "label": "SAK10 § 9-3",
       "title": "Fastsettelse av tiltaksklasser",
       "chapter": "kap:sak10-9",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:sak10§9-4",
@@ -15816,7 +15816,7 @@
       "label": "TEK17 § 11-1",
       "title": "Sikkerhet ved brann",
       "chapter": "kap:tek17-11",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§11-10",
@@ -15916,7 +15916,7 @@
       "label": "TEK17 § 11-3",
       "title": "Brannklasser",
       "chapter": "kap:tek17-11",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§11-4",
@@ -15986,7 +15986,7 @@
       "label": "TEK17 § 12-1",
       "title": "Krav til planløsning og universell utforming av byggverk",
       "chapter": "kap:tek17-12",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§12-10",
@@ -16086,7 +16086,7 @@
       "label": "TEK17 § 12-2",
       "title": "Krav om tilgjengelig boenhet",
       "chapter": "kap:tek17-12",
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§12-3",
@@ -18326,6 +18326,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§29-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§32-3",
           "relation": "tolker"
         },
@@ -18478,6 +18482,18 @@
         {
           "id": "lov:sak10§6-8",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-6",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -18584,6 +18600,10 @@
         {
           "id": "lov:sak10§14-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -18652,6 +18672,14 @@
         },
         {
           "id": "lov:sak10§9-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-3",
           "relation": "utfyller"
         }
       ],
@@ -18822,6 +18850,10 @@
         },
         {
           "id": "lov:tek17§6-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-5",
           "relation": "utfyller"
         }
       ],
@@ -20158,6 +20190,14 @@
         {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -20187,6 +20227,14 @@
         },
         {
           "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -20239,6 +20287,14 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -20288,6 +20344,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         },
         {
@@ -20378,6 +20442,14 @@
         {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -20408,6 +20480,14 @@
         },
         {
           "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -20452,6 +20532,14 @@
         },
         {
           "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -20882,6 +20970,14 @@
         {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -21111,6 +21207,10 @@
         {
           "id": "lov:pbl§4-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§11-6",
@@ -21798,11 +21898,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§8-2",
           "relation": "utfyller"
         },
         {
           "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-2",
           "relation": "utfyller"
         }
       ],
@@ -23138,6 +23246,10 @@
         {
           "id": "lov:sak10§8-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23448,6 +23560,14 @@
         {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23754,6 +23874,14 @@
         },
         {
           "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -24136,6 +24264,10 @@
         },
         {
           "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-1",
           "relation": "utfyller"
         }
       ],
@@ -24795,6 +24927,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§9-6",
           "relation": "utfyller"
         },
@@ -24861,6 +24997,10 @@
         },
         {
           "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-1",
           "relation": "utfyller"
         },
         {
@@ -25217,6 +25357,10 @@
         {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25362,6 +25506,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
         {
@@ -28488,6 +28636,10 @@
         {
           "id": "lov:sak10§14-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29773,6 +29925,10 @@
         {
           "id": "lov:sak10§8-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30105,6 +30261,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§11-6",
           "relation": "utfyller"
         },
@@ -30295,6 +30459,14 @@
         {
           "id": "lov:pbl§6-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§11-6",
@@ -30773,6 +30945,14 @@
         {
           "id": "lov:tek17§1-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30813,6 +30993,14 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30846,6 +31034,14 @@
         },
         {
           "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -30903,6 +31099,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§12-9",
           "relation": "utfyller"
         },
@@ -30956,7 +31160,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§9-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§11-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -30993,6 +31213,14 @@
         },
         {
           "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
           "relation": "utfyller"
         }
       ],
@@ -31635,6 +31863,10 @@
         {
           "id": "lov:pbl§4-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§3-1",
@@ -32600,6 +32832,10 @@
         {
           "id": "lov:pbl§19-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§11-4",
@@ -45038,6 +45274,7 @@
     ],
     "lov:pbl§29-2": [
       "data:h-07-97-estetikk",
+      "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2017-17-402-8",
       "dok:data:kdd-2018-18-5344-13",
@@ -45805,7 +46042,12 @@
       "dok:data:sak10-id2668778"
     ],
     "lov:sak10§14-2": [
-      "dok:data:kdd-2016-16-1798-2"
+      "dok:data:kdd-2014-14-1518-6",
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2024-24_2387",
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2015-1370"
     ],
     "lov:sak10§14-3": [
       "dok:data:kdd-2018-18-1449-2",
@@ -46049,6 +46291,7 @@
       "dok:data:kdd-2022-22-1002-2"
     ],
     "lov:sak10§8-1": [
+      "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2021-21-808-3",
       "dok:data:kdd-2023-23-1487",
       "dok:data:kdd-2023-23_1487",
@@ -46056,14 +46299,20 @@
       "dok:data:kdd-2024-24_4458"
     ],
     "lov:sak10§8-2": [
-      "dok:data:kdd-2016-16-3856-2"
+      "dok:data:kdd-2016-16-3856-2",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2024-24_2387"
     ],
     "lov:sak10§9-1": [
       "dok:data:sak10-id2609622",
       "dok:data:sak10-id2668778"
     ],
+    "lov:sak10§9-3": [
+      "dok:data:sak10-id3017031"
+    ],
     "lov:sak10§9-4": [
-      "dok:data:kdd-2023-23-3661-3"
+      "dok:data:kdd-2023-23-3661-3",
+      "dok:data:sak10-id3017031"
     ],
     "lov:tek17§1-2": [
       "dok:data:kdd-2014-14-1269-3",
@@ -46086,6 +46335,11 @@
       "dok:data:sak10-id3004551",
       "dok:data:sak10-id3005348"
     ],
+    "lov:tek17§11-1": [
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:kdd-2018-18-1449-2",
+      "dok:data:kdd-2022-22-3218-4"
+    ],
     "lov:tek17§11-12": [
       "dok:data:kdd-2023-23-2527",
       "dok:data:kdd-2023-23_2527"
@@ -46095,16 +46349,58 @@
       "dok:data:kdd-2020-20-2620-2"
     ],
     "lov:tek17§11-2": [
+      "dok:data:kdd-2023-23-3661-3",
       "dok:data:sak10-id3017031"
     ],
+    "lov:tek17§11-3": [
+      "dok:data:kdd-2023-23-3661-3"
+    ],
     "lov:tek17§11-4": [
+      "dok:data:kdd-2016-16-1798-2",
       "dok:data:somb-2015-1370"
     ],
     "lov:tek17§11-6": [
       "dok:data:kdd-2014-14-1518-6",
+      "dok:data:kdd-2016-16-1798-2",
       "dok:data:kdd-2024-24-2387",
       "dok:data:kdd-2024-24_2387",
       "dok:data:sak10-id3077778"
+    ],
+    "lov:tek17§12-1": [
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2020-20-4414-3",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id2960496",
+      "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348",
+      "dok:data:sak10-id3017031"
+    ],
+    "lov:tek17§12-2": [
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2020-20-4414-3",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id2960496",
+      "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348",
+      "dok:data:sak10-id3017031"
     ],
     "lov:tek17§12-3": [
       "dok:data:kdd-2023-23-2527",
@@ -46136,9 +46432,15 @@
       "dok:data:kdd-2023-23-4688-3"
     ],
     "lov:tek17§4-1": [
-      "dok:data:kdd-2016-16-3856-2"
+      "dok:data:kdd-2016-16-3856-2",
+      "dok:data:kdd-2021-21-808-3",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2023-23_1487",
+      "dok:data:kdd-2024-24-4458",
+      "dok:data:kdd-2024-24_4458"
     ],
     "lov:tek17§4-2": [
+      "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2024-24-2387",
       "dok:data:kdd-2024-24_2387"
     ],
@@ -46180,10 +46482,13 @@
       "dok:data:kdd-2019-19-5689-3",
       "dok:data:kdd-2019-19-6163-2",
       "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2021-21-3636-3",
       "dok:data:kdd-2022-22-1353-2",
       "dok:data:somb-2017-839"
     ],
     "lov:tek17§6-5": [
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2019-19-6163-2",
       "dok:data:kdd-2021-21-3636-3",
       "dok:data:kdd-2022-22-6331-4",
       "dok:data:kdd-2022-22-6368-4"
