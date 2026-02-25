@@ -572,7 +572,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
 
     Handles deduplication: the same document may appear in multiple theme
     directories. Each unique document (by id) gets ONE node and ONE hyperedge,
-    with topics merged from all occurrences.
+    with topics and law_sections merged from all occurrences.
 
     If all_files_def is provided, registers documents for cross-reference
     resolution (mapping case_reference → doc ID).
@@ -606,11 +606,14 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
                 "fm": fm,
                 "body": body,
                 "all_topics": set(fm.get("topics", []) or []),
+                "all_law_sections": set(fm.get("law_sections", []) or []),
             }
         else:
-            # Merge topics from this duplicate occurrence
+            # Merge topics and law_sections from this duplicate occurrence
             for t in (fm.get("topics", []) or []):
                 docs_data[file_id]["all_topics"].add(t)
+            for ls in (fm.get("law_sections", []) or []):
+                docs_data[file_id]["all_law_sections"].add(ls)
 
     # Second pass: create nodes and hyperedges from deduplicated data
     doc_count = 0
@@ -632,9 +635,9 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
         text_snippet = clean_text[:3000]
 
-        # Map law_sections from frontmatter to node IDs
+        # Map law_sections from frontmatter to node IDs (merged across all copies)
         section_ids = []
-        for sec_ref in fm.get("law_sections", []):
+        for sec_ref in sorted(data["all_law_sections"]):
             node_id = _kdd_law_section_to_node_id(sec_ref)
             if node_id is None:
                 continue
