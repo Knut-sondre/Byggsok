@@ -221,6 +221,9 @@ def extract_paragraphs(text: str) -> list[dict]:
         if m.start() in non_pbl_positions:
             continue
         section = m.group(1)
+        # Skip invalid section numbers (e.g. from old PBL-1985 references)
+        if not is_valid_section("pbl", section):
+            continue
         ledd = m.group(2)
         bokstav = m.group(3)
         node_id = f"lov:pbl§{section}"
@@ -517,11 +520,15 @@ def _kdd_law_section_to_node_id(section_ref: str) -> str | None:
     """Convert KDD law_section format (e.g. 'pbl-19-2') to node ID ('lov:pbl§19-2').
 
     Supports pbl, sak10, and tek17 prefixes.
+    Validates against structure YAML to filter out invalid references
+    (old PBL-1985 numbers, hallucinated sections, etc.).
     """
     for prefix in ("pbl-", "sak10-", "tek17-"):
         if section_ref.startswith(prefix):
             law = prefix.rstrip("-")
             section = section_ref[len(prefix):]
+            if not is_valid_section(law, section):
+                return None
             return f"lov:{law}§{section}"
     return None
 
@@ -1216,6 +1223,45 @@ LAW_LABEL_PREFIX = {
 }
 
 
+# --- Valid section whitelist ---
+# Built once from *_struktur.yaml files to filter out invalid paragraph nodes
+# (old PBL-1985 refs, hallucinated section numbers, etc.)
+_VALID_SECTIONS: dict[str, set[str]] | None = None
+
+
+def _load_valid_sections() -> dict[str, set[str]]:
+    """Load valid section numbers from law structure YAML files.
+
+    Returns dict mapping law_id → set of valid section numbers,
+    e.g. {"pbl": {"1-1", "1-2", ...}, "sak10": {"1-1", ...}, ...}
+    """
+    global _VALID_SECTIONS
+    if _VALID_SECTIONS is not None:
+        return _VALID_SECTIONS
+
+    _VALID_SECTIONS = {}
+    for law_id in ("pbl", "sak10", "tek17"):
+        structure = load_law_structure(law_id)
+        if not structure:
+            continue
+        sections = set()
+        for chap_info in structure.get("chapters", {}).values():
+            for sec_num in chap_info.get("sections", {}).keys():
+                sections.add(sec_num)
+        _VALID_SECTIONS[law_id] = sections
+        # Don't log here — this is called early and would be noisy
+
+    return _VALID_SECTIONS
+
+
+def is_valid_section(law_id: str, section: str) -> bool:
+    """Check if a section number is valid for the given law."""
+    valid = _load_valid_sections()
+    if law_id not in valid:
+        return True  # No structure file → can't validate, allow through
+    return section in valid[law_id]
+
+
 def _section_label(law_id: str, sec_num: str) -> str:
     """Generate a human-readable label like 'pbl. § 20-1' or 'SAK10 § 4-1'."""
     prefix = LAW_LABEL_PREFIX.get(law_id, law_id)
@@ -1341,6 +1387,11 @@ def build_hypergraph():
     # --- Inverted paragraph index ---
     paragraph_index = build_paragraph_index(hyperedges)
     print(f"  Paragraph index:  {len(paragraph_index)} sections indexed")
+
+    # --- Section validation stats ---
+    valid = _load_valid_sections()
+    for law_id, secs in valid.items():
+        print(f"  Valid sections loaded ({law_id}): {len(secs)}")
 
     # --- Law structure injection ---
     for law_id in ("pbl", "sak10", "tek17"):

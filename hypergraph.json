@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: Byggesaksforskriften (SAK10) + Sivilombudet + KDD (Kommunal- og distriktsdepartementet) + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-02-24",
+  "generated": "2026-02-25",
   "sources": [
     "sak10",
     "sivilombudet",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1437,
+    "total_nodes": 1375,
     "documents": 660,
     "documents_by_source": {
       "kdd": 342,
@@ -50,13 +50,13 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 533,
+    "law_sections": 471,
     "law_sections_by_law": {
-      "pbl": 298,
+      "pbl": 236,
       "sak10": 101,
       "tek17": 134
     },
-    "law_sections_with_documents": 296,
+    "law_sections_with_documents": 234,
     "law_sections_without_documents": 237,
     "themes": 30,
     "concepts": 71,
@@ -67,7 +67,7 @@
     "hyperedges": 699,
     "cross_refs_resolved": 3,
     "cross_refs_unresolved": 32,
-    "paragraph_index_sections": 312
+    "paragraph_index_sections": 250
   },
   "nodes": [
     {
@@ -11569,13 +11569,6 @@
       "text_snippet": "Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker Saksnummer: 2025/171 Dato: 17.09.2025 Kilde: Sivilombudet URL: https://www.sivilombudet.no/uttalelser/asker-kommunes-saksbehandlingstid-og-rutiner-i-byggesaker-og-ulovlighetssaker/ PBL-referanser: plan- og bygningsloven § 1-9, plan- og bygningsloven § 32-1 første ledd --- Asker kommunes saksbehandlingstid og rutiner i byggesaker og ulovlighetssaker Dato og saksnummer: 17.9.2025 2025/171 Skriv ut Publisert: 17.9.2025 Sist oppdatert: 18.9.2025 Oppsummering Saken gjelder saksbehandlingstiden for byggesaker og ulovlighetssaker i Asker kommune. På bakgrunn av flere klager hit, ba ombudet kommunen om generell informasjon om restanser og saksbehandlingstid for byggesaker, byggesaksklager og ulovlighetsvarsler. Kommunen har erkjent at de i dag har store utfordringer når det gjelder saksbehandlingstid, og at kommunen oversitter lovbestemte frister i en stor andel byggesaker og byggesaksklager. Kommunen mangler rutiner for fordeling og mottakskontroll, samt manglende oversikt over saksporteføljen. Sivilombudet er enig i at kommunen må etablere rutiner slik at saker ikke ligger ufordelt og uregistrert over tid. Saksbehandlingstiden er i dag ulovlig lang. Asker kommunes oppfølging av varsler om mulige ulovligheter er mangelfull og ikke i henhold til plan og bygningsloven § 1-4 og § 32-1. Saksbehandlingstiden i disse sakene er heller ikke i overenstemmelse med forvaltningslovens krav. Ombudet forutsetter at kommunen sørger for å få oversikt over saksporteføljen både i byggesaksavdelingene og på ulovlighetsfeltet. Videre må kommunen sette byggesaksenheten i stand til å oppfylle kommunens lovpålagte frister og plikter, og legge en plan for å nedarbeide ulovlighetsrestansene og byggesaksrestansene. Ombudet ber om en ny oppdatering innen 31. januar 2026. Innholdsfortegnelse 2025/171 Sakens bakgrunn 17. januar 2025 besluttet Sivilombudet av eget tiltak å undersøke saksbehandlingstiden i byggesaker, klagesaker og ulovlighetssaker etter plan- og bygningsloven i Asker kommune. Bakgrunnen for undersøkelsen var tre konkrete saker om lang saksbehandlingstid og/eller manglende svar som gjaldt Asker kommune. Våre undersøkelser I brev 17. januar 2025 ba vi kommunen redegjøre for saksbehandlingstiden og restansesituasjonen i byggesaksenheten. Vi spurte om kommunen overholdt saksbehandlingsfristene for byggesøknader og klagesaker samt plikten til å påse at plan- og bygningslovgivningen overholdes i kommunen. Vi stilte spørsmål om ressurssituasjonen på avdelingen, og om kommunens rutiner for utsending av foreløpig svar og forsinkelsesmeldinger/orienteringer under sakens gang. Kommunen svarte at den gjennomsnittlige saksbehandlingstiden i byggesaker lå innenfor plan- og bygningslovens frister. Per 14. februar 2025 hadde kommunen 81 ufordelte saker. Kommunen anslo at de «i snitt» hadde 360 saker til behandling, men at det var vanskelig å finne tall for sakene som var fordelt til saksbehandlerne. Kommu"
     },
     {
-      "id": "lov:pbl§1",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "1",
-      "label": "pbl. § 1"
-    },
-    {
       "id": "lov:pbl§1-1",
       "type": "law_section",
       "law": "pbl",
@@ -11584,13 +11577,6 @@
       "title": "Lovens formål",
       "chapter": "kap:pbl-1",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§1-12",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "1-12",
-      "label": "pbl. § 1-12"
     },
     {
       "id": "lov:pbl§1-2",
@@ -11673,13 +11659,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§10",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "10",
-      "label": "pbl. § 10"
-    },
-    {
       "id": "lov:pbl§10-1",
       "type": "law_section",
       "law": "pbl",
@@ -11688,27 +11667,6 @@
       "title": "Kommunal planstrategi",
       "chapter": "kap:pbl-10",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§10-32",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "10-32",
-      "label": "pbl. § 10-32"
-    },
-    {
-      "id": "lov:pbl§10-37",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "10-37",
-      "label": "pbl. § 10-37"
-    },
-    {
-      "id": "lov:pbl§106",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "106",
-      "label": "pbl. § 106"
     },
     {
       "id": "lov:pbl§11-1",
@@ -11881,13 +11839,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§116",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "116",
-      "label": "pbl. § 116"
-    },
-    {
       "id": "lov:pbl§12-1",
       "type": "law_section",
       "law": "pbl",
@@ -12048,13 +11999,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§13-15",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "13-15",
-      "label": "pbl. § 13-15"
-    },
-    {
       "id": "lov:pbl§13-2",
       "type": "law_section",
       "law": "pbl",
@@ -12085,20 +12029,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§13-5",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "13-5",
-      "label": "pbl. § 13-5"
-    },
-    {
-      "id": "lov:pbl§13-9",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "13-9",
-      "label": "pbl. § 13-9"
-    },
-    {
       "id": "lov:pbl§14-1",
       "type": "law_section",
       "law": "pbl",
@@ -12117,13 +12047,6 @@
       "title": "Virkeområde",
       "chapter": "kap:pbl-14",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§14-26",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "14-26",
-      "label": "pbl. § 14-26"
     },
     {
       "id": "lov:pbl§14-3",
@@ -12164,13 +12087,6 @@
       "title": "Kostnader",
       "chapter": "kap:pbl-14",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§15",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "15",
-      "label": "pbl. § 15"
     },
     {
       "id": "lov:pbl§15-1",
@@ -12251,13 +12167,6 @@
       "title": "Refusjon",
       "chapter": "kap:pbl-15",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§16",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "16",
-      "label": "pbl. § 16"
     },
     {
       "id": "lov:pbl§16-1",
@@ -12520,20 +12429,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§19-8",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "19-8",
-      "label": "pbl. § 19-8"
-    },
-    {
-      "id": "lov:pbl§2",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "2",
-      "label": "pbl. § 2"
-    },
-    {
       "id": "lov:pbl§2-1",
       "type": "law_section",
       "law": "pbl",
@@ -12542,13 +12437,6 @@
       "title": "Kart og stedfestet informasjon",
       "chapter": "kap:pbl-2",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§2-11",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "2-11",
-      "label": "pbl. § 2-11"
     },
     {
       "id": "lov:pbl§2-2",
@@ -12911,13 +12799,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§24",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "24",
-      "label": "pbl. § 24"
-    },
-    {
       "id": "lov:pbl§24-1",
       "type": "law_section",
       "law": "pbl",
@@ -12936,13 +12817,6 @@
       "title": "Gjennomføring av kontroll",
       "chapter": "kap:pbl-24",
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§24-25",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "24-25",
-      "label": "pbl. § 24-25"
     },
     {
       "id": "lov:pbl§25-1",
@@ -12995,13 +12869,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§26",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "26",
-      "label": "pbl. § 26"
-    },
-    {
       "id": "lov:pbl§26-1",
       "type": "law_section",
       "law": "pbl",
@@ -13010,13 +12877,6 @@
       "title": "Opprettelse og endring av eiendom",
       "chapter": "kap:pbl-26",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§27",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "27",
-      "label": "pbl. § 27"
     },
     {
       "id": "lov:pbl§27-1",
@@ -13077,13 +12937,6 @@
       "title": "Forskrifter om tilknytning",
       "chapter": "kap:pbl-27",
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§28",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "28",
-      "label": "pbl. § 28"
     },
     {
       "id": "lov:pbl§28-1",
@@ -13336,13 +13189,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§3",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "3",
-      "label": "pbl. § 3"
-    },
-    {
       "id": "lov:pbl§3-1",
       "type": "law_section",
       "law": "pbl",
@@ -13351,13 +13197,6 @@
       "title": "Oppgaver og hensyn i planlegging etter loven",
       "chapter": "kap:pbl-3",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§3-11",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "3-11",
-      "label": "pbl. § 3-11"
     },
     {
       "id": "lov:pbl§3-2",
@@ -13418,27 +13257,6 @@
       "title": "Overføring av planforberedelse til statlig eller regional myndighet",
       "chapter": "kap:pbl-3",
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§3-8",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "3-8",
-      "label": "pbl. § 3-8"
-    },
-    {
-      "id": "lov:pbl§3-9",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "3-9",
-      "label": "pbl. § 3-9"
-    },
-    {
-      "id": "lov:pbl§30",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "30",
-      "label": "pbl. § 30"
     },
     {
       "id": "lov:pbl§30-1",
@@ -13641,13 +13459,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§32",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "32",
-      "label": "pbl. § 32"
-    },
-    {
       "id": "lov:pbl§32-1",
       "type": "law_section",
       "law": "pbl",
@@ -13778,13 +13589,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§33-5",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "33-5",
-      "label": "pbl. § 33-5"
-    },
-    {
       "id": "lov:pbl§34-1",
       "type": "law_section",
       "law": "pbl",
@@ -13825,13 +13629,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§35",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "35",
-      "label": "pbl. § 35"
-    },
-    {
       "id": "lov:pbl§35-1",
       "type": "law_section",
       "law": "pbl",
@@ -13850,13 +13647,6 @@
       "title": "Endringer i andre lover (byggesaksdelen)",
       "chapter": "kap:pbl-35",
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§39",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "39",
-      "label": "pbl. § 39"
     },
     {
       "id": "lov:pbl§4-1",
@@ -13887,34 +13677,6 @@
       "title": "Samfunnssikkerhet og risiko- og sårbarhetsanalyse",
       "chapter": "kap:pbl-4",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§4-4",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "4-4",
-      "label": "pbl. § 4-4"
-    },
-    {
-      "id": "lov:pbl§40",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "40",
-      "label": "pbl. § 40"
-    },
-    {
-      "id": "lov:pbl§44",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "44",
-      "label": "pbl. § 44"
-    },
-    {
-      "id": "lov:pbl§5",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "5",
-      "label": "pbl. § 5"
     },
     {
       "id": "lov:pbl§5-1",
@@ -13987,20 +13749,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§51",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "51",
-      "label": "pbl. § 51"
-    },
-    {
-      "id": "lov:pbl§6",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "6",
-      "label": "pbl. § 6"
-    },
-    {
       "id": "lov:pbl§6-1",
       "type": "law_section",
       "law": "pbl",
@@ -14041,55 +13789,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§6-5",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "6-5",
-      "label": "pbl. § 6-5"
-    },
-    {
-      "id": "lov:pbl§6-6",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "6-6",
-      "label": "pbl. § 6-6"
-    },
-    {
-      "id": "lov:pbl§6-8",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "6-8",
-      "label": "pbl. § 6-8"
-    },
-    {
-      "id": "lov:pbl§65-67",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "65-67",
-      "label": "pbl. § 65-67"
-    },
-    {
-      "id": "lov:pbl§66",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "66",
-      "label": "pbl. § 66"
-    },
-    {
-      "id": "lov:pbl§68",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "68",
-      "label": "pbl. § 68"
-    },
-    {
-      "id": "lov:pbl§7",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7",
-      "label": "pbl. § 7"
-    },
-    {
       "id": "lov:pbl§7-1",
       "type": "law_section",
       "law": "pbl",
@@ -14098,20 +13797,6 @@
       "title": "Regional planstrategi",
       "chapter": "kap:pbl-7",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§7-12",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7-12",
-      "label": "pbl. § 7-12"
-    },
-    {
-      "id": "lov:pbl§7-13",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7-13",
-      "label": "pbl. § 7-13"
     },
     {
       "id": "lov:pbl§7-2",
@@ -14124,34 +13809,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§7-3",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7-3",
-      "label": "pbl. § 7-3"
-    },
-    {
-      "id": "lov:pbl§7-4",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7-4",
-      "label": "pbl. § 7-4"
-    },
-    {
-      "id": "lov:pbl§7-6",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "7-6",
-      "label": "pbl. § 7-6"
-    },
-    {
-      "id": "lov:pbl§70",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "70",
-      "label": "pbl. § 70"
-    },
-    {
       "id": "lov:pbl§8-1",
       "type": "law_section",
       "law": "pbl",
@@ -14160,27 +13817,6 @@
       "title": "Regional plan",
       "chapter": "kap:pbl-8",
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§8-11",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "8-11",
-      "label": "pbl. § 8-11"
-    },
-    {
-      "id": "lov:pbl§8-12",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "8-12",
-      "label": "pbl. § 8-12"
-    },
-    {
-      "id": "lov:pbl§8-16",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "8-16",
-      "label": "pbl. § 8-16"
     },
     {
       "id": "lov:pbl§8-2",
@@ -14221,41 +13857,6 @@
       "title": "Regional planbestemmelse",
       "chapter": "kap:pbl-8",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§8-9",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "8-9",
-      "label": "pbl. § 8-9"
-    },
-    {
-      "id": "lov:pbl§81",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "81",
-      "label": "pbl. § 81"
-    },
-    {
-      "id": "lov:pbl§84",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "84",
-      "label": "pbl. § 84"
-    },
-    {
-      "id": "lov:pbl§85",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "85",
-      "label": "pbl. § 85"
-    },
-    {
-      "id": "lov:pbl§86",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "86",
-      "label": "pbl. § 86"
     },
     {
       "id": "lov:pbl§9-1",
@@ -14326,41 +13927,6 @@
       "title": "Forskrift",
       "chapter": "kap:pbl-9",
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§9-8",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "9-8",
-      "label": "pbl. § 9-8"
-    },
-    {
-      "id": "lov:pbl§9-9",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "9-9",
-      "label": "pbl. § 9-9"
-    },
-    {
-      "id": "lov:pbl§90",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "90",
-      "label": "pbl. § 90"
-    },
-    {
-      "id": "lov:pbl§95",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "95",
-      "label": "pbl. § 95"
-    },
-    {
-      "id": "lov:pbl§99",
-      "type": "law_section",
-      "law": "pbl",
-      "section": "99",
-      "label": "pbl. § 99"
     },
     {
       "id": "lov:sak10§1-1",
@@ -17332,10 +16898,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§13-5",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§22-5",
           "relation": "tolker"
         },
@@ -17533,10 +17095,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§6-8",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§6-8",
           "relation": "utfyller"
         }
@@ -17556,10 +17114,6 @@
       "sections": [
         {
           "id": "lov:pbl§23-8",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-8",
           "relation": "tolker"
         },
         {
@@ -17805,10 +17359,6 @@
         },
         {
           "id": "lov:pbl§11-9",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§13-15",
           "relation": "tolker"
         },
         {
@@ -18324,19 +17874,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§2-11",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§3-3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-12",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
           "relation": "tolker"
         }
       ],
@@ -18386,10 +17924,6 @@
         },
         {
           "id": "lov:pbl§3-3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
           "relation": "tolker"
         }
       ],
@@ -18614,10 +18148,6 @@
         },
         {
           "id": "lov:pbl§5-6",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
           "relation": "tolker"
         }
       ],
@@ -18939,10 +18469,6 @@
         {
           "id": "lov:pbl§5-4",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -18977,14 +18503,6 @@
         },
         {
           "id": "lov:pbl§5-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-11",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
           "relation": "tolker"
         }
       ],
@@ -19259,10 +18777,6 @@
         {
           "id": "lov:pbl§5-4",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -19308,10 +18822,6 @@
         },
         {
           "id": "lov:pbl§5-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
           "relation": "tolker"
         }
       ],
@@ -19469,10 +18979,6 @@
         },
         {
           "id": "lov:pbl§29-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§3-9",
           "relation": "tolker"
         },
         {
@@ -19831,10 +19337,6 @@
         },
         {
           "id": "lov:pbl§19-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§24-25",
           "relation": "tolker"
         },
         {
@@ -20302,12 +19804,7 @@
     {
       "id": "he:somb_2019_4197",
       "document": "dok:somb_2019_4197",
-      "sections": [
-        {
-          "id": "lov:pbl§14-26",
-          "relation": "tolker"
-        }
-      ],
+      "sections": [],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -20995,10 +20492,6 @@
         {
           "id": "lov:pbl§27-2",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-12",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -21435,10 +20928,6 @@
         },
         {
           "id": "lov:pbl§19-2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§24-25",
           "relation": "tolker"
         }
       ],
@@ -22252,12 +21741,7 @@
     {
       "id": "he:somb_2011_870-2",
       "document": "dok:somb_2011_870-2",
-      "sections": [
-        {
-          "id": "lov:pbl§19-8",
-          "relation": "tolker"
-        }
-      ],
+      "sections": [],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -22837,10 +22321,6 @@
       "id": "he:somb_2011_870",
       "document": "dok:somb_2011_870",
       "sections": [
-        {
-          "id": "lov:pbl§19-8",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§27-2",
           "relation": "tolker"
@@ -23523,14 +23003,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§10-32",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§10-37",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§12-15",
           "relation": "tolker"
         }
@@ -24076,12 +23548,7 @@
     {
       "id": "he:somb_2009_1635",
       "document": "dok:somb_2009_1635",
-      "sections": [
-        {
-          "id": "lov:pbl§4-4",
-          "relation": "tolker"
-        }
-      ],
+      "sections": [],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -24099,10 +23566,6 @@
       "sections": [
         {
           "id": "lov:pbl§29-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§65-67",
           "relation": "tolker"
         }
       ],
@@ -24647,12 +24110,7 @@
     {
       "id": "he:somb_2008_961",
       "document": "dok:somb_2008_961",
-      "sections": [
-        {
-          "id": "lov:pbl§33-5",
-          "relation": "tolker"
-        }
-      ],
+      "sections": [],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -25312,10 +24770,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§6-8",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§12-1",
           "relation": "utfyller"
         },
@@ -25384,10 +24838,6 @@
       "id": "he:kdd:kdd-2017-17-4308-2",
       "document": "dok:data:kdd-2017-17-4308-2",
       "sections": [
-        {
-          "id": "lov:pbl§13-9",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§20-1",
           "relation": "tolker"
@@ -26115,10 +25565,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§1-12",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§1-4",
           "relation": "tolker"
         },
@@ -26333,10 +25779,6 @@
         },
         {
           "id": "lov:pbl§6-3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-5",
           "relation": "tolker"
         },
         {
@@ -27357,10 +26799,6 @@
         {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§86",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -27384,10 +26822,6 @@
         },
         {
           "id": "lov:pbl§6-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§70",
           "relation": "tolker"
         }
       ],
@@ -27477,18 +26911,6 @@
       "sections": [
         {
           "id": "lov:pbl§20-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§84",
           "relation": "tolker"
         }
       ],
@@ -27762,10 +27184,6 @@
         {
           "id": "lov:pbl§33-1",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-4",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -27927,10 +27345,6 @@
         {
           "id": "lov:pbl§20-5",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§86",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -28040,10 +27454,6 @@
         {
           "id": "lov:pbl§21-8",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§95",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -28066,10 +27476,6 @@
         {
           "id": "lov:pbl§7-1",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§95",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -28091,19 +27497,11 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§39",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§7-1",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§7-2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-3",
           "relation": "tolker"
         }
       ],
@@ -28120,10 +27518,6 @@
       "document": "dok:data:kdd-2016-16-3588-2",
       "sections": [
         {
-          "id": "lov:pbl§10",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§21-4",
           "relation": "tolker"
         },
@@ -28133,10 +27527,6 @@
         },
         {
           "id": "lov:pbl§27-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-6",
           "relation": "tolker"
         }
       ],
@@ -28165,10 +27555,6 @@
         },
         {
           "id": "lov:pbl§21-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§90",
           "relation": "tolker"
         }
       ],
@@ -28322,10 +27708,6 @@
       "document": "dok:data:kdd-2017-17-2108-2",
       "sections": [
         {
-          "id": "lov:pbl§106",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§20-3",
           "relation": "tolker"
         },
@@ -28389,10 +27771,6 @@
         {
           "id": "lov:pbl§21-5",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§44",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -28445,10 +27823,6 @@
         },
         {
           "id": "lov:pbl§5-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-6",
           "relation": "tolker"
         }
       ],
@@ -28922,10 +28296,6 @@
         {
           "id": "lov:pbl§20-3",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§24",
-          "relation": "tolker"
         }
       ],
       "themes": [],
@@ -29008,10 +28378,6 @@
         },
         {
           "id": "lov:pbl§21-5",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§27",
           "relation": "tolker"
         }
       ],
@@ -29125,14 +28491,6 @@
         },
         {
           "id": "lov:pbl§4-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§5",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§95",
           "relation": "tolker"
         }
       ],
@@ -29268,10 +28626,6 @@
         },
         {
           "id": "lov:pbl§21-7",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-6",
           "relation": "tolker"
         }
       ],
@@ -29591,10 +28945,6 @@
       "document": "dok:data:kdd-2022-22-3756-2",
       "sections": [
         {
-          "id": "lov:pbl§15",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§21-10",
           "relation": "tolker"
         }
@@ -29661,10 +29011,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§7-4",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§7-3",
           "relation": "utfyller"
         },
@@ -29692,10 +29038,6 @@
         },
         {
           "id": "lov:pbl§27-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§40",
           "relation": "tolker"
         }
       ],
@@ -29837,10 +29179,6 @@
         },
         {
           "id": "lov:pbl§4-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-5",
           "relation": "tolker"
         }
       ],
@@ -29985,18 +29323,6 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-13",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-16",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-9",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -30067,10 +29393,6 @@
         },
         {
           "id": "lov:pbl§23-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-8",
           "relation": "tolker"
         }
       ],
@@ -30240,10 +29562,6 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-8",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -30306,10 +29624,6 @@
       "id": "he:kdd:kdd-2023-23-4541",
       "document": "dok:data:kdd-2023-23-4541",
       "sections": [
-        {
-          "id": "lov:pbl§16",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
@@ -30518,10 +29832,6 @@
         },
         {
           "id": "lov:pbl§9-6",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§9-9",
           "relation": "tolker"
         }
       ],
@@ -30985,10 +30295,6 @@
         {
           "id": "lov:pbl§4-1",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§6-5",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -31370,16 +30676,7 @@
     {
       "id": "he:kdd:kdd-2098-98-6718",
       "document": "dok:data:kdd-2098-98-6718",
-      "sections": [
-        {
-          "id": "lov:pbl§1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§86",
-          "relation": "tolker"
-        }
-      ],
+      "sections": [],
       "themes": [
         "tema:dispensasjon"
       ],
@@ -32062,10 +31359,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§4-4",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§6-4",
           "relation": "tolker"
         },
@@ -32288,10 +31581,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§3-11",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§3-2",
           "relation": "tolker"
         },
@@ -32301,10 +31590,6 @@
         },
         {
           "id": "lov:pbl§3-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§3-8",
           "relation": "tolker"
         },
         {
@@ -32348,10 +31633,6 @@
         },
         {
           "id": "lov:pbl§5-2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-9",
           "relation": "tolker"
         },
         {
@@ -32938,10 +32219,6 @@
         {
           "id": "lov:pbl§30-5",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§85",
-          "relation": "tolker"
         }
       ],
       "themes": [],
@@ -33010,10 +32287,6 @@
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§30",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -33037,10 +32310,6 @@
       "id": "he:kdd:kdd-2018-18-4018-2",
       "document": "dok:data:kdd-2018-18-4018-2",
       "sections": [
-        {
-          "id": "lov:pbl§28",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§29-4",
           "relation": "tolker"
@@ -33138,10 +32407,6 @@
       "sections": [
         {
           "id": "lov:pbl§21-7",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7-4",
           "relation": "tolker"
         }
       ],
@@ -33285,10 +32550,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§7-3",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§5-4",
           "relation": "utfyller"
         },
@@ -33357,15 +32618,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§26",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§4-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§7",
           "relation": "tolker"
         }
       ],
@@ -33426,14 +32679,6 @@
         },
         {
           "id": "lov:pbl§26-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§5",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§51",
           "relation": "tolker"
         }
       ],
@@ -33676,10 +32921,6 @@
         {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§32",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -33846,10 +33087,6 @@
         {
           "id": "lov:pbl§6-1",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§81",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -33872,10 +33109,6 @@
         {
           "id": "lov:pbl§32-2",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§35",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -33897,15 +33130,7 @@
       "document": "dok:data:kdd-2012-12-5919",
       "sections": [
         {
-          "id": "lov:pbl§10",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§20-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§32",
           "relation": "tolker"
         }
       ],
@@ -33928,14 +33153,6 @@
         },
         {
           "id": "lov:pbl§34-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§95",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§99",
           "relation": "tolker"
         }
       ],
@@ -33977,10 +33194,6 @@
       "document": "dok:data:kdd-2013-13-2629-2",
       "sections": [
         {
-          "id": "lov:pbl§2",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§32-8",
           "relation": "tolker"
         },
@@ -34002,10 +33215,6 @@
       "id": "he:kdd:kdd-2014-14-2837-2",
       "document": "dok:data:kdd-2014-14-2837-2",
       "sections": [
-        {
-          "id": "lov:pbl§2",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§32-1",
           "relation": "tolker"
@@ -34033,14 +33242,6 @@
         {
           "id": "lov:pbl§32-8",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§35",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§9-8",
-          "relation": "tolker"
         }
       ],
       "themes": [
@@ -34066,15 +33267,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§32",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§5-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§68",
           "relation": "tolker"
         }
       ],
@@ -34115,19 +33308,7 @@
       "document": "dok:data:kdd-2018-18-3286-2",
       "sections": [
         {
-          "id": "lov:pbl§2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§3",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§32-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§35",
           "relation": "tolker"
         }
       ],
@@ -34217,10 +33398,6 @@
       "id": "he:kdd:kdd-2020-20-4795-3",
       "document": "dok:data:kdd-2020-20-4795-3",
       "sections": [
-        {
-          "id": "lov:pbl§116",
-          "relation": "tolker"
-        },
         {
           "id": "lov:pbl§32-10",
           "relation": "tolker"
@@ -34347,10 +33524,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§28",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§32-3",
           "relation": "tolker"
         }
@@ -34408,10 +33581,6 @@
         },
         {
           "id": "lov:pbl§4-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§8-16",
           "relation": "tolker"
         },
         {
@@ -34764,10 +33933,6 @@
       "sections": [
         {
           "id": "lov:pbl§21-3",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§28",
           "relation": "tolker"
         }
       ],
@@ -35440,10 +34605,6 @@
       "document": "dok:data:kdd-2025-25-386",
       "sections": [
         {
-          "id": "lov:pbl§1",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:pbl§16-1",
           "relation": "tolker"
         },
@@ -35487,10 +34648,6 @@
       "sections": [
         {
           "id": "lov:pbl§27-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§66",
           "relation": "tolker"
         }
       ],
@@ -37179,10 +36336,6 @@
     "kap:vtek17-11": [
       "data:tek17-kap11"
     ],
-    "lov:pbl§1": [
-      "dok:data:kdd-2025-25-386",
-      "dok:data:kdd-2098-98-6718"
-    ],
     "lov:pbl§1-1": [
       "data:pbl-kap19",
       "dok:data:kdd-2016-16-2522-2",
@@ -37220,9 +36373,6 @@
       "dok:somb_2024_1117",
       "dok:somb_2024_1708",
       "dok:somb_2024_5496"
-    ],
-    "lov:pbl§1-12": [
-      "dok:data:kdd-2017-17-1253-25"
     ],
     "lov:pbl§1-2": [
       "dok:data:kdd-2014-14-5428-2",
@@ -37389,25 +36539,12 @@
       "dok:somb_2024_682",
       "dok:somb_2025_171"
     ],
-    "lov:pbl§10": [
-      "dok:data:kdd-2012-12-5919",
-      "dok:data:kdd-2016-16-3588-2"
-    ],
     "lov:pbl§10-1": [
       "dok:somb_2007_985",
       "dok:somb_2008_1561",
       "dok:somb_2008_405",
       "dok:somb_2011_591",
       "dok:somb_2023_5332"
-    ],
-    "lov:pbl§10-32": [
-      "dok:somb_2011_591"
-    ],
-    "lov:pbl§10-37": [
-      "dok:somb_2011_591"
-    ],
-    "lov:pbl§106": [
-      "dok:data:kdd-2017-17-2108-2"
     ],
     "lov:pbl§11-1": [
       "dok:id2609622",
@@ -37526,9 +36663,6 @@
       "dok:somb_2021_894",
       "dok:somb_2022_1387",
       "dok:somb_2024_5496"
-    ],
-    "lov:pbl§116": [
-      "dok:data:kdd-2020-20-4795-3"
     ],
     "lov:pbl§12-1": [
       "data:t-2-09-plandelen",
@@ -37681,32 +36815,17 @@
       "dok:somb_2021_894",
       "dok:somb_2024_5496"
     ],
-    "lov:pbl§13-15": [
-      "dok:id3004551"
-    ],
     "lov:pbl§13-2": [
       "dok:id2609601"
     ],
     "lov:pbl§13-3": [
       "dok:somb_2012_606"
     ],
-    "lov:pbl§13-5": [
-      "dok:id2668777"
-    ],
-    "lov:pbl§13-9": [
-      "dok:data:kdd-2017-17-4308-2"
-    ],
     "lov:pbl§14-2": [
       "dok:data:kdd-2016-16-1798-2"
     ],
-    "lov:pbl§14-26": [
-      "dok:somb_2019_4197"
-    ],
     "lov:pbl§14-6": [
       "dok:data:kdd-2016-16-1798-2"
-    ],
-    "lov:pbl§15": [
-      "dok:data:kdd-2022-22-3756-2"
     ],
     "lov:pbl§15-2": [
       "dok:somb_2011_40"
@@ -37717,9 +36836,6 @@
     "lov:pbl§15-8": [
       "dok:data:kdd-2013-13-1178-2",
       "dok:data:kdd-2023-23-4688-3"
-    ],
-    "lov:pbl§16": [
-      "dok:data:kdd-2023-23-4541"
     ],
     "lov:pbl§16-1": [
       "dok:data:kdd-2013-13-1672-2",
@@ -37969,15 +37085,6 @@
       "dok:somb_2018_4012",
       "dok:somb_2020_4737"
     ],
-    "lov:pbl§19-8": [
-      "dok:somb_2011_870",
-      "dok:somb_2011_870-2"
-    ],
-    "lov:pbl§2": [
-      "dok:data:kdd-2013-13-2629-2",
-      "dok:data:kdd-2014-14-2837-2",
-      "dok:data:kdd-2018-18-3286-2"
-    ],
     "lov:pbl§2-1": [
       "dok:data:kdd-2014-14-7093-2",
       "dok:data:kdd-2018-18-1639-3",
@@ -37991,9 +37098,6 @@
       "dok:somb_2008_2300",
       "dok:somb_2014_1359",
       "dok:somb_2022_1465 og 2021_3166"
-    ],
-    "lov:pbl§2-11": [
-      "dok:somb_2024_1708"
     ],
     "lov:pbl§2-2": [
       "dok:id2609374",
@@ -38621,19 +37725,12 @@
       "dok:id2959787",
       "dok:id2959847"
     ],
-    "lov:pbl§24": [
-      "dok:data:kdd-2020-201011320eotkh-guh"
-    ],
     "lov:pbl§24-1": [
       "data:h-1-10-byggesaksdelen",
       "dok:data:kdd-2018-18-1449-2"
     ],
     "lov:pbl§24-2": [
       "data:h-1-10-byggesaksdelen"
-    ],
-    "lov:pbl§24-25": [
-      "dok:somb_2016_3220",
-      "dok:somb_2020_4737"
     ],
     "lov:pbl§25-1": [
       "dok:data:kdd-2023-23-4413-2",
@@ -38646,9 +37743,6 @@
     ],
     "lov:pbl§25-4": [
       "dok:data:kdd-2023-23-5576-3"
-    ],
-    "lov:pbl§26": [
-      "dok:data:kdd-2023-23-3414-2"
     ],
     "lov:pbl§26-1": [
       "data:h-1-10-byggesaksdelen",
@@ -38670,9 +37764,6 @@
       "dok:somb_2015_2658",
       "dok:somb_2016_713",
       "dok:somb_2018_194"
-    ],
-    "lov:pbl§27": [
-      "dok:data:kdd-2021-21-1713-3"
     ],
     "lov:pbl§27-1": [
       "data:h-01-06-opparbeidelse",
@@ -38778,11 +37869,6 @@
       "dok:somb_2012_3370",
       "dok:somb_2014_3195",
       "dok:somb_2020_4411"
-    ],
-    "lov:pbl§28": [
-      "dok:data:kdd-2018-18-4018-2",
-      "dok:data:kdd-2020-20-5393",
-      "dok:data:kdd-2023-23-5218"
     ],
     "lov:pbl§28-1": [
       "data:h-5-18-samfunnssikkerhet",
@@ -38987,10 +38073,6 @@
     "lov:pbl§29-9": [
       "dok:data:kdd-2017-17-2108-2"
     ],
-    "lov:pbl§3": [
-      "dok:data:kdd-2012-12-1934-2",
-      "dok:data:kdd-2018-18-3286-2"
-    ],
     "lov:pbl§3-1": [
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2024-24-969",
@@ -39001,9 +38083,6 @@
       "dok:somb_2017_4303",
       "dok:somb_2020_4737",
       "dok:somb_2022_1343"
-    ],
-    "lov:pbl§3-11": [
-      "dok:data:kdd-2022-22-4566-6"
     ],
     "lov:pbl§3-2": [
       "dok:data:kdd-2022-22-4566-6",
@@ -39030,15 +38109,6 @@
     "lov:pbl§3-5": [
       "dok:id2609622",
       "dok:somb_2015_947"
-    ],
-    "lov:pbl§3-8": [
-      "dok:data:kdd-2022-22-4566-6"
-    ],
-    "lov:pbl§3-9": [
-      "dok:somb_2021_3723"
-    ],
-    "lov:pbl§30": [
-      "dok:data:kdd-2015-15-4970-2"
     ],
     "lov:pbl§30-1": [
       "data:h-1-10-byggesaksdelen",
@@ -39152,11 +38222,6 @@
     "lov:pbl§31-6": [
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2018-18-1639-3"
-    ],
-    "lov:pbl§32": [
-      "dok:data:kdd-2012-12-5919",
-      "dok:data:kdd-2015-15-3058-22",
-      "dok:data:kdd-2017-17-1557-2"
     ],
     "lov:pbl§32-1": [
       "data:h-03-01-ulovlighetsoppfoelging",
@@ -39294,9 +38359,6 @@
     "lov:pbl§33-2": [
       "dok:somb_2011_709"
     ],
-    "lov:pbl§33-5": [
-      "dok:somb_2008_961"
-    ],
     "lov:pbl§34-1": [
       "dok:somb_2011_522"
     ],
@@ -39313,14 +38375,6 @@
       "dok:data:kdd-2013-13-1162-2",
       "dok:data:kdd-2013-13-2629-2",
       "dok:data:kdd-2018-18-3451-2"
-    ],
-    "lov:pbl§35": [
-      "dok:data:kdd-2012-12-1894-5",
-      "dok:data:kdd-2014-14-6631-7",
-      "dok:data:kdd-2018-18-3286-2"
-    ],
-    "lov:pbl§39": [
-      "dok:data:kdd-2016-16-3302-2"
     ],
     "lov:pbl§4-1": [
       "dok:data:kdd-2011-11-975-2",
@@ -39389,20 +38443,6 @@
       "dok:somb_2022_5348",
       "dok:somb_2023_5332"
     ],
-    "lov:pbl§4-4": [
-      "dok:data:kdd-2013-13-1705-2",
-      "dok:somb_2009_1635"
-    ],
-    "lov:pbl§40": [
-      "dok:data:kdd-2022-22-5196-6"
-    ],
-    "lov:pbl§44": [
-      "dok:data:kdd-2017-17-549-2"
-    ],
-    "lov:pbl§5": [
-      "dok:data:kdd-2021-21-4245-2",
-      "dok:data:kdd-2024-24-562"
-    ],
     "lov:pbl§5-1": [
       "dok:data:kdd-2015-15-5686-3",
       "dok:data:kdd-2020-20-3746-4",
@@ -39439,12 +38479,6 @@
     ],
     "lov:pbl§5-6": [
       "dok:somb_2023_5626"
-    ],
-    "lov:pbl§51": [
-      "dok:data:kdd-2024-24-562"
-    ],
-    "lov:pbl§6": [
-      "dok:data:kdd-2012-12-1934-2"
     ],
     "lov:pbl§6-1": [
       "dok:data:kdd-2008-08-2303-11",
@@ -39485,34 +38519,6 @@
       "dok:somb_2017_839",
       "dok:somb_2020_4737"
     ],
-    "lov:pbl§6-5": [
-      "dok:data:kdd-2021-21-3636-3",
-      "dok:data:kdd-2022-22-6331-4",
-      "dok:data:kdd-2022-22-6368-4"
-    ],
-    "lov:pbl§6-6": [
-      "dok:data:kdd-2016-16-3588-2",
-      "dok:data:kdd-2018-18-2456-2"
-    ],
-    "lov:pbl§6-8": [
-      "dok:data:kdd-2016-16-1798-2",
-      "dok:data:kdd-2023-23-1820",
-      "dok:data:kdd-2023-23-2723-2",
-      "dok:id2959787",
-      "dok:id2959847"
-    ],
-    "lov:pbl§65-67": [
-      "dok:somb_2009_533"
-    ],
-    "lov:pbl§66": [
-      "dok:data:kdd-2026-id2991611"
-    ],
-    "lov:pbl§68": [
-      "dok:data:kdd-2015-15-3058-22"
-    ],
-    "lov:pbl§7": [
-      "dok:data:kdd-2023-23-3414-2"
-    ],
     "lov:pbl§7-1": [
       "dok:data:kdd-2016-16-2572-2",
       "dok:data:kdd-2016-16-3302-2",
@@ -39521,46 +38527,8 @@
       "dok:somb_2013_964, 2013_1686 og 2013_1687",
       "dok:somb_2019_1262"
     ],
-    "lov:pbl§7-12": [
-      "dok:somb_2024_1708"
-    ],
-    "lov:pbl§7-13": [
-      "dok:data:kdd-2022-22-7494-2"
-    ],
     "lov:pbl§7-2": [
       "dok:data:kdd-2016-16-3302-2"
-    ],
-    "lov:pbl§7-3": [
-      "dok:data:kdd-2015-15-3058-7",
-      "dok:data:kdd-2016-16-3302-2"
-    ],
-    "lov:pbl§7-4": [
-      "dok:data:kdd-2014-14-4385-2",
-      "dok:data:kdd-2022-22-4963-4",
-      "dok:data:kdd-2024-24-4130"
-    ],
-    "lov:pbl§7-6": [
-      "dok:data:kdd-2022-22-1002-2"
-    ],
-    "lov:pbl§70": [
-      "dok:data:kdd-2011-11-2417-2"
-    ],
-    "lov:pbl§8-11": [
-      "dok:somb_2022_3102"
-    ],
-    "lov:pbl§8-12": [
-      "dok:somb_2018_1219",
-      "dok:somb_2022_1374",
-      "dok:somb_2022_1377",
-      "dok:somb_2022_3102",
-      "dok:somb_2022_5453",
-      "dok:somb_2023_5626",
-      "dok:somb_2024_1117",
-      "dok:somb_2024_1708"
-    ],
-    "lov:pbl§8-16": [
-      "dok:data:kdd-2017-17-1339-2",
-      "dok:data:kdd-2022-22-7494-2"
     ],
     "lov:pbl§8-2": [
       "dok:data:kdd-2016-16-3856-2"
@@ -39570,24 +38538,6 @@
     ],
     "lov:pbl§8-5": [
       "dok:data:kdd-2025-samtykke-regional-planbestemmelse"
-    ],
-    "lov:pbl§8-9": [
-      "dok:data:kdd-2015-15-5686-3",
-      "dok:data:kdd-2022-22-7494-2"
-    ],
-    "lov:pbl§81": [
-      "dok:data:kdd-2008-08-2303-11"
-    ],
-    "lov:pbl§84": [
-      "dok:data:kdd-2012-12-1934-2"
-    ],
-    "lov:pbl§85": [
-      "dok:data:kdd-2014-14-1518"
-    ],
-    "lov:pbl§86": [
-      "dok:data:kdd-2011-11-2390-2",
-      "dok:data:kdd-2015-15-3470-2",
-      "dok:data:kdd-2098-98-6718"
     ],
     "lov:pbl§9-1": [
       "dok:somb_2007_1423"
@@ -39601,24 +38551,6 @@
     ],
     "lov:pbl§9-7": [
       "dok:somb_2021_894"
-    ],
-    "lov:pbl§9-8": [
-      "dok:data:kdd-2014-14-6631-7"
-    ],
-    "lov:pbl§9-9": [
-      "dok:data:kdd-2024-24-4458"
-    ],
-    "lov:pbl§90": [
-      "dok:data:kdd-2016-16-3679-2"
-    ],
-    "lov:pbl§95": [
-      "dok:data:kdd-2013-13-1162-2",
-      "dok:data:kdd-2016-16-2557-2",
-      "dok:data:kdd-2016-16-2572-2",
-      "dok:data:kdd-2021-21-4245-2"
-    ],
-    "lov:pbl§99": [
-      "dok:data:kdd-2013-13-1162-2"
     ],
     "lov:sak10§11-1": [
       "dok:data:kdd-2016-16-5523-2",
