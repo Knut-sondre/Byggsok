@@ -7,45 +7,43 @@
 
 ## Aktive oppgaver — Prioritert
 
-### P1: Refaktorer hypergrafen til å kun lese fra `data/` ⚡ HØYESTE PRIORITET
+### P1: Refaktorer hypergrafen til å kun lese fra `data/` ⚡ FERDIG ✅
 
-**Status:** Ikke startet
+**Status:** Ferdig ✅
 **Kompleksitet:** Middels
-**Branch:** `claude/cleanup-duplicate-code-COgIN`
+**Branch:** `claude/refactor-hypergraph-pbl-wTdC7`
+**Dato:** 2026-02-25
 
-#### Problemet
+#### Hva ble gjort
 
-`build_hypergraph.py` leser tolkningsuttalelser fra to steder:
+PBL-tolkningsuttalelser leses nå kun fra `data/tolkningsuttalelser/kdd/` (KDD-format).
+Legacy-lesing fra `tolkningsuttalelser/pbl/` via `process_source()` er fjernet.
 
-1. **`tolkningsuttalelser/pbl/`** (301 rå-filer) via `process_source()` — bruker `_index.yaml`
-2. **`data/tolkningsuttalelser/kdd/`** (704 strukturerte filer) via `process_kdd_source()` — bruker frontmatter
+**Endringer i `build_hypergraph.py`:**
+- PBL fjernet fra `LAW_SOURCES` (kommentert ut, `process_source()` beholdt for fremtidig bruk)
+- `process_kdd_source()` refaktorert med deduplicering: 704 filer → 341 unike dokumenter
+- Temaer merges fra alle forekomster i ulike tema-mapper
+- Kryssreferanser ekstraheres nå fra KDD body-tekst (124 løst, 149 droppet)
+- Regex-basert paragrafekstraksjon supplerer frontmatter `law_sections`
+- Tema-noder opprettes eksplisitt (var tidligere avhengig av `process_source()`)
 
-De 704 KDD-filene er *beriket versjon* av de 301 rå PBL-filene (pluss 403 duplikater
-på tvers av temaer). De inneholder alt innholdet fra rå-filene pluss:
-- YAML-frontmatter med `summary`, `question_summary`, `conclusion_summary`
-- Tema-organisering i 27 kategorier
-- Strukturerte `law_sections` og `topics`
+**Endringer i `hypergraph_query.py`:**
+- `_resolve_doc_id()` helper: resolves legacy PBL-IDer via case_reference reverse lookup
+- `lookup_document()` og `related_documents()` bruker ny resolver
+- Reverse-indeks `_ref_to_doc_id` for oppslag fra gammel ID → ny KDD-ID
 
-**Mål:** Hypergrafen skal kun rute til `data/`-strukturen. Rå-filene i
-`tolkningsuttalelser/pbl/` beholdes som arkiv, men hypergrafen skal ikke
-lese dem. SAK10 og sivilombudet beholder nåværende ruting inntil de også
-konverteres til `data/`-strukturen.
+#### Resultat (før → etter)
 
-#### Implementeringsplan
-
-| # | Steg | Beskrivelse |
-|---|------|-------------|
-| 1 | Fjern PBL fra `LAW_SOURCES` | Ta ut `pbl`-entry fra listen i `build_hypergraph.py` |
-| 2 | Utvid `process_kdd_source()` | Oppdater til å håndtere alle 704 KDD-filer (i dag bare 9) |
-| 3 | Oppdater node-IDer | KDD-filer bruker `dok:data:` prefix — sørg for konsistens |
-| 4 | Oppdater `hypergraph_query.py` | `lookup_document()` må finne KDD-noder korrekt |
-| 5 | Rebuild og verifiser | Bygg hypergraf, sjekk at alle paragrafoppslag fungerer |
-| 6 | Oppdater statistikk | Verifiser at nøkkeltall stemmer etter migreringen |
-
-#### Risiko
-- KDD-filene finnes i **27 tema-mapper**, noen filer duplisert på tvers (samme uttalelse i flere temaer)
-- Må sikre at duplikater håndteres (én node per unikt dokument, ikke per filforekomst)
-- Kryssreferanser mellom dokumenter bruker `_index.yaml`-baserte IDer — må migrere
+| Metrikk | Før | Etter | Merknad |
+|---------|-----|-------|---------|
+| Dokumenter | 927 | 627 | -300 PBL-duplikater fjernet |
+| Hyperkanter | 1 440 | 781 | Dedup + fjernet PBL-duplikater |
+| §§ med dokumenter | 232 | 252 | +20 fra regex-ekstraksjon |
+| Temaer | 34 | 34 | Bevart |
+| Begreper | 82 | 82 | Bevart |
+| Kryssreferanser løst | 115 | 124 | +9 fra KDD body-tekst |
+| Gamle `dok:`-noder | 300 | 0 | Alle migrert til `dok:data:kdd-...` |
+| CLI bakoverkompatibilitet | — | ✅ | `doc 08_2303-11` fungerer |
 
 ---
 
@@ -639,7 +637,7 @@ Gjenstår: live evaluering (P7) og MCP-server (P8).
 ### Fase 5: Massekonvertering PBL → KDD — FERDIG
 
 301 PBL-filer konvertert til 704 strukturerte KDD-filer med sammendrag,
-organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
+organisert i 27 tema-kategorier. Integrert i hypergraf (P1 ferdig).
 
 ---
 
@@ -647,21 +645,19 @@ organisert i 27 tema-kategorier. Ikke integrert i hypergraf ennå (→ P1).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 739 |
-| Hyperkanter | 1 440 |
-| Dokumenter tilkoblet / totalt | 927 / 927 (100%) |
+| Noder i hypergraf | 1 439 |
+| Hyperkanter | 781 |
+| Dokumenter tilkoblet / totalt | 627 / 627 (100%) |
 | Dokumenter med `source: null` (isolerte) | 0 (0%) |
-| PBL-tolkningsuttalelser (rå) | 300 |
-| KDD-tolkningsuttalelser (strukturert) | 700 |
-| SAK10-tolkningsuttalelser | 27 |
+| KDD-tolkningsuttalelser (PBL + SAK10) | 368 (341 KDD + 27 SAK10) |
 | Sivilombudet-uttalelser | 259 |
 | Rettspraksis | 54 (HR + LG) |
 | Rundskriv | 21 |
 | Forarbeider | 7 proposisjoner |
 | Lovparagrafer totalt | 469 (PBL 236, SAK10 100, TEK17 133) |
-| Paragrafer MED dokumenter | 232 / 469 (49.5%) |
+| Paragrafer MED dokumenter | 252 / 469 (53.7%) |
 | Temaer (alle brukt) | 34 |
 | Begreper (alle brukt) | 82 |
-| Uløste kryssreferanser | 0 (101 droppet som eksterne) |
+| Kryssreferanser løst | 124 (149 droppet som eksterne) |
 | SAK10 veiledningstekster | 20 av 20 kapitler |
 | TEK17 veiledningstekster | 2 av 18 kapitler |

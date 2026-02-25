@@ -64,6 +64,17 @@ class HypergraphQuery:
         # Paragraph index (section id -> list of document ids)
         self._paragraph_index: dict[str, list[str]] = data.get("paragraph_index", {})
 
+        # Reverse index: reference string → document node ID.
+        # Enables lookup of legacy PBL IDs (e.g. "08_2303-11") that now
+        # live as KDD docs (e.g. "dok:data:kdd-2008-08-2303-11").
+        self._ref_to_doc_id: dict[str, str] = {}
+        for node in self._nodes_by_type.get("document", []):
+            ref = node.get("reference", "")
+            if ref:
+                self._ref_to_doc_id[ref] = node["id"]
+                # Also index normalized forms: 08/2303-11 → 08_2303-11
+                self._ref_to_doc_id[ref.replace("/", "_")] = node["id"]
+
     # ---- Node access ----
 
     def node(self, node_id: str) -> dict | None:
@@ -144,17 +155,12 @@ class HypergraphQuery:
         - theme_node: full theme node
         - concepts: concept nodes found in this document
         - cross_references: resolved cross-referenced document nodes
+
+        Supports legacy PBL IDs (e.g. "08_2303-11") by falling back to
+        a reference-based reverse lookup when the direct ID is not found.
         """
-        if not doc_id.startswith("dok:"):
-            doc_id = f"dok:{doc_id}"
+        doc_id = self._resolve_doc_id(doc_id) or doc_id
         node = self._nodes_by_id.get(doc_id)
-        # Fallback: try dok:data: prefix (used by KDD and other data/ sources)
-        if (not node or node["type"] != "document") and not doc_id.startswith("dok:data:"):
-            node = self._nodes_by_id.get(f"dok:data:{doc_id[4:]}")
-            if node and node["type"] == "document":
-                doc_id = node["id"]
-            else:
-                node = None
         if not node or node["type"] != "document":
             return None
 
@@ -281,14 +287,35 @@ class HypergraphQuery:
 
     # ---- Cross-reference traversal ----
 
+    def _resolve_doc_id(self, doc_id: str) -> str | None:
+        """Resolve a document ID to a valid node ID in the hypergraph.
+
+        Handles: full IDs, bare IDs, dok:data: prefix, and legacy PBL IDs
+        via case_reference reverse lookup.
+        """
+        if not doc_id.startswith("dok:"):
+            doc_id = f"dok:{doc_id}"
+        if doc_id in self._nodes_by_id:
+            return doc_id
+        # Try dok:data: prefix
+        if not doc_id.startswith("dok:data:"):
+            candidate = f"dok:data:{doc_id[4:]}"
+            if candidate in self._nodes_by_id:
+                return candidate
+        # Try reference-based lookup (legacy PBL IDs)
+        raw = doc_id[4:] if doc_id.startswith("dok:") else doc_id
+        resolved = self._ref_to_doc_id.get(raw) or self._ref_to_doc_id.get(raw.replace("_", "/"))
+        if resolved and resolved in self._nodes_by_id:
+            return resolved
+        return None
+
     def related_documents(self, doc_id: str, limit: int = 20) -> list[dict]:
         """Find documents related to a given document.
 
         Uses TF-IDF-like weighting: rare section references count more
         than common ones (e.g. § 31-6 in 3 docs > § 1-1 in 40 docs).
         """
-        if not doc_id.startswith("dok:"):
-            doc_id = f"dok:{doc_id}"
+        doc_id = self._resolve_doc_id(doc_id) or doc_id
         edge = self._edges_by_doc.get(doc_id)
         if not edge:
             return []

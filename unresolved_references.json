@@ -1,406 +1,598 @@
 [
   {
-    "from_document": "dok:10_818-2",
-    "raw_reference": "89/2592"
-  },
-  {
-    "from_document": "dok:12_1894-5",
-    "raw_reference": "09/1213"
-  },
-  {
-    "from_document": "dok:12_994-2",
-    "raw_reference": "08/1411"
-  },
-  {
-    "from_document": "dok:12_994-2",
-    "raw_reference": "10/2567"
-  },
-  {
-    "from_document": "dok:12_994-2",
-    "raw_reference": "12/471"
-  },
-  {
-    "from_document": "dok:13_1705-2",
-    "raw_reference": "87/4835"
-  },
-  {
-    "from_document": "dok:13_1705-2",
-    "raw_reference": "89/7600"
-  },
-  {
-    "from_document": "dok:14_1269-3",
-    "raw_reference": "05/1372"
-  },
-  {
-    "from_document": "dok:14_1269-3",
-    "raw_reference": "14/6138"
-  },
-  {
-    "from_document": "dok:14_1327-2",
-    "raw_reference": "91/3236"
-  },
-  {
-    "from_document": "dok:14_1637",
-    "raw_reference": "05/2730"
-  },
-  {
-    "from_document": "dok:14_2837-2",
-    "raw_reference": "12/1465"
-  },
-  {
-    "from_document": "dok:14_4385-2",
-    "raw_reference": "12/2860"
-  },
-  {
-    "from_document": "dok:14_4385-2",
-    "raw_reference": "14/480"
-  },
-  {
-    "from_document": "dok:14_4467-4",
-    "raw_reference": "06/769"
-  },
-  {
-    "from_document": "dok:14_4467-4",
-    "raw_reference": "15/483"
-  },
-  {
-    "from_document": "dok:14_6352-3",
-    "raw_reference": "13/919"
-  },
-  {
-    "from_document": "dok:15_1439-2",
-    "raw_reference": "03/3724"
-  },
-  {
-    "from_document": "dok:15_1439-2",
-    "raw_reference": "89/4624"
-  },
-  {
-    "from_document": "dok:15_2054-3",
-    "raw_reference": "15/949"
-  },
-  {
-    "from_document": "dok:15_3058-22",
-    "raw_reference": "16/712"
-  },
-  {
-    "from_document": "dok:15_3058-7",
-    "raw_reference": "05/2730"
-  },
-  {
-    "from_document": "dok:15_3974-2",
-    "raw_reference": "12/2860"
-  },
-  {
-    "from_document": "dok:15_5579-2",
-    "raw_reference": "94/6951"
-  },
-  {
-    "from_document": "dok:16_2147-2",
-    "raw_reference": "10/932"
-  },
-  {
-    "from_document": "dok:16_2572-2",
-    "raw_reference": "14/5773"
-  },
-  {
-    "from_document": "dok:16_3856-2",
-    "raw_reference": "16/2402"
-  },
-  {
-    "from_document": "dok:16_5325-2",
-    "raw_reference": "05/2730"
-  },
-  {
-    "from_document": "dok:17_1530-2",
-    "raw_reference": "11/1076-3"
-  },
-  {
-    "from_document": "dok:17_1530-2",
-    "raw_reference": "11/211-9"
-  },
-  {
-    "from_document": "dok:17_1530-2",
-    "raw_reference": "15/2411-2"
-  },
-  {
-    "from_document": "dok:17_3912-2",
-    "raw_reference": "17/3118"
-  },
-  {
-    "from_document": "dok:17_3912-2",
-    "raw_reference": "94/4176"
-  },
-  {
-    "from_document": "dok:17_4867-2",
-    "raw_reference": "04/3942"
-  },
-  {
-    "from_document": "dok:17_5351-2",
-    "raw_reference": "96/1615"
-  },
-  {
-    "from_document": "dok:17_5351-2",
-    "raw_reference": "98/4843"
-  },
-  {
-    "from_document": "dok:18_2402-6",
+    "from_document": "dok:data:kdd-2018-18-2402-6",
     "raw_reference": "08/1962"
   },
   {
-    "from_document": "dok:18_2456-2a",
-    "raw_reference": "17/4154"
-  },
-  {
-    "from_document": "dok:18_2456-2b",
-    "raw_reference": "17/4154"
-  },
-  {
-    "from_document": "dok:18_4121-2",
-    "raw_reference": "07/778"
-  },
-  {
-    "from_document": "dok:19_1117-2",
-    "raw_reference": "14/5773"
-  },
-  {
-    "from_document": "dok:19_1117-2",
-    "raw_reference": "93/835"
-  },
-  {
-    "from_document": "dok:19_1277-2",
-    "raw_reference": "11/2454"
-  },
-  {
-    "from_document": "dok:19_1277-6",
-    "raw_reference": "04/3942"
-  },
-  {
-    "from_document": "dok:19_2549-2",
-    "raw_reference": "18/2600"
-  },
-  {
-    "from_document": "dok:19_4093-4",
-    "raw_reference": "19/2224-2"
-  },
-  {
-    "from_document": "dok:19_5102-2",
-    "raw_reference": "12/590"
-  },
-  {
-    "from_document": "dok:19_5385-3",
-    "raw_reference": "93/835"
-  },
-  {
-    "from_document": "dok:19_6163-2",
-    "raw_reference": "19/2116"
-  },
-  {
-    "from_document": "dok:20_157-2",
-    "raw_reference": "02/4737"
-  },
-  {
-    "from_document": "dok:20_157-2",
-    "raw_reference": "03/4636"
-  },
-  {
-    "from_document": "dok:20_2620-2",
-    "raw_reference": "19/4795"
-  },
-  {
-    "from_document": "dok:20_3814-4",
-    "raw_reference": "13/1667"
-  },
-  {
-    "from_document": "dok:20_3814-4",
-    "raw_reference": "18/5046"
-  },
-  {
-    "from_document": "dok:20_3814-4",
-    "raw_reference": "88/4379"
-  },
-  {
-    "from_document": "dok:20_6897-2",
-    "raw_reference": "16/257"
-  },
-  {
-    "from_document": "dok:21_1883-4",
-    "raw_reference": "16/2873"
-  },
-  {
-    "from_document": "dok:21_2119-3",
-    "raw_reference": "92/1243"
-  },
-  {
-    "from_document": "dok:21_808-3",
-    "raw_reference": "05/3996-2"
-  },
-  {
-    "from_document": "dok:21_808-3",
-    "raw_reference": "20/6071-2"
-  },
-  {
-    "from_document": "dok:22_1002-2",
-    "raw_reference": "20/4111"
-  },
-  {
-    "from_document": "dok:22_1011-3",
-    "raw_reference": "16/2873"
-  },
-  {
-    "from_document": "dok:22_1011-3",
-    "raw_reference": "18/5386"
-  },
-  {
-    "from_document": "dok:22_1354-2a",
-    "raw_reference": "21/59938"
-  },
-  {
-    "from_document": "dok:22_1354-2b",
-    "raw_reference": "21/59938"
-  },
-  {
-    "from_document": "dok:22_2504-4",
-    "raw_reference": "03/3787"
-  },
-  {
-    "from_document": "dok:22_2504-4",
-    "raw_reference": "07/551-6"
-  },
-  {
-    "from_document": "dok:22_2520-2",
-    "raw_reference": "20/2798"
-  },
-  {
-    "from_document": "dok:22_3796-3",
-    "raw_reference": "10/399"
-  },
-  {
-    "from_document": "dok:22_4566-6",
-    "raw_reference": "19/4726"
-  },
-  {
-    "from_document": "dok:22_5204-4",
-    "raw_reference": "21/2341"
-  },
-  {
-    "from_document": "dok:22_6745-2",
-    "raw_reference": "17/1020"
-  },
-  {
-    "from_document": "dok:22_6745-2",
-    "raw_reference": "18/1468"
-  },
-  {
-    "from_document": "dok:22_734-2",
-    "raw_reference": "10/931"
-  },
-  {
-    "from_document": "dok:22_734-2",
-    "raw_reference": "15/4384"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "06/2036-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "16/2402-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "18/2655"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "18/2655-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "18/2679-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "18/2769-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "18/3872-2"
-  },
-  {
-    "from_document": "dok:23_1820",
-    "raw_reference": "20/1190-2"
-  },
-  {
-    "from_document": "dok:23_2210-2",
-    "raw_reference": "03/3299-2"
-  },
-  {
-    "from_document": "dok:23_2210-2",
-    "raw_reference": "18/2052-2"
-  },
-  {
-    "from_document": "dok:23_2595-4",
-    "raw_reference": "18/4189"
-  },
-  {
-    "from_document": "dok:23_2595-4",
-    "raw_reference": "19/2607-6"
-  },
-  {
-    "from_document": "dok:23_4413-2",
-    "raw_reference": "16/3447"
-  },
-  {
-    "from_document": "dok:23_4413-2",
-    "raw_reference": "16/5210"
-  },
-  {
-    "from_document": "dok:23_5177",
-    "raw_reference": "24/1200-2"
-  },
-  {
-    "from_document": "dok:23_5591-2",
+    "from_document": "dok:data:kdd-2023-23-5591-2",
     "raw_reference": "22/6902"
   },
   {
-    "from_document": "dok:24_2387",
-    "raw_reference": "12/1058-3"
+    "from_document": "dok:data:kdd-2012-12-994-2",
+    "raw_reference": "08/1411"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "00/4857"
+    "from_document": "dok:data:kdd-2012-12-994-2",
+    "raw_reference": "10/2567"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "06/979"
+    "from_document": "dok:data:kdd-2012-12-994-2",
+    "raw_reference": "12/471"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "14/6047"
+    "from_document": "dok:data:kdd-2015-15-2054-3",
+    "raw_reference": "15/949"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "21/971"
+    "from_document": "dok:data:kdd-2016-16-2147-2",
+    "raw_reference": "10/932"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "23/6388"
+    "from_document": "dok:data:kdd-2017-17-1530-2",
+    "raw_reference": "11/1076-3"
   },
   {
-    "from_document": "dok:24_4205-5",
-    "raw_reference": "89/2904"
+    "from_document": "dok:data:kdd-2017-17-1530-2",
+    "raw_reference": "11/211-9"
   },
   {
-    "from_document": "dok:25_359-4",
+    "from_document": "dok:data:kdd-2017-17-1530-2",
+    "raw_reference": "15/2411-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-3974-2",
+    "raw_reference": "12/2860"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-4707-2",
+    "raw_reference": "17/1486-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-4867-2",
+    "raw_reference": "04/3942"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-1117-2",
+    "raw_reference": "14/5773"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-1117-2",
+    "raw_reference": "93/835"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-1277-2",
+    "raw_reference": "11/2454"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-1277-6",
+    "raw_reference": "04/3942"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-5385-3",
+    "raw_reference": "93/835"
+  },
+  {
+    "from_document": "dok:data:kdd-2010-10-818-2",
+    "raw_reference": "89/2592"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-1439-2",
+    "raw_reference": "03/3724"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-1439-2",
+    "raw_reference": "89/4624"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-5579-2",
+    "raw_reference": "94/6951"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-3912-2",
+    "raw_reference": "17/3118"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-3912-2",
+    "raw_reference": "94/4176"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-1269-3",
+    "raw_reference": "05/1372"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-1269-3",
+    "raw_reference": "11/1161"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-1269-3",
+    "raw_reference": "14/6138"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-1327-2",
+    "raw_reference": "91/3236"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-1637",
+    "raw_reference": "05/2730"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-4385-2",
+    "raw_reference": "12/2860"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-4385-2",
+    "raw_reference": "14/480"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-4467-4",
+    "raw_reference": "06/769"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-4467-4",
+    "raw_reference": "15/483"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-6352-3",
+    "raw_reference": "13/919"
+  },
+  {
+    "from_document": "dok:data:kdd-2016-16-2572-2",
+    "raw_reference": "14/5773"
+  },
+  {
+    "from_document": "dok:data:kdd-2016-16-3856-2",
+    "raw_reference": "16/2402"
+  },
+  {
+    "from_document": "dok:data:kdd-2016-16-5378-3",
+    "raw_reference": "16/2408"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-5351-2",
+    "raw_reference": "96/1615"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17-5351-2",
+    "raw_reference": "98/4843"
+  },
+  {
+    "from_document": "dok:data:kdd-2018-18-1556-2",
+    "raw_reference": "11/1161"
+  },
+  {
+    "from_document": "dok:data:kdd-2018-18-2456-2",
+    "raw_reference": "17/4154"
+  },
+  {
+    "from_document": "dok:data:kdd-2018-18-4121-2",
+    "raw_reference": "07/778"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-2549-2",
+    "raw_reference": "18/2600"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-1933-2",
+    "raw_reference": "16/2408"
+  },
+  {
+    "from_document": "dok:data:kdd-2021-21-1883-4",
+    "raw_reference": "16/2873"
+  },
+  {
+    "from_document": "dok:data:kdd-2021-21-808-3",
+    "raw_reference": "05/3996-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2021-21-808-3",
+    "raw_reference": "20/6071-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-1002-2",
+    "raw_reference": "20/4111"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-1011-3",
+    "raw_reference": "16/2873"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-1011-3",
+    "raw_reference": "18/5386"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-1354-2",
+    "raw_reference": "21/59938"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-2504-4",
+    "raw_reference": "03/3787"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-2504-4",
+    "raw_reference": "07/551-6"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-3796-3",
+    "raw_reference": "10/399"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-5196-6",
+    "raw_reference": "16/5378"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-6745-2",
+    "raw_reference": "17/1020"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-6745-2",
+    "raw_reference": "18/1468"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "06/2036-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "16/2402-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "18/2655"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
     "raw_reference": "18/2655-2"
   },
   {
-    "from_document": "dok:id2979859",
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "18/2679-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "18/2769-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "18/3872-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-1820",
+    "raw_reference": "20/1190-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-2210-2",
+    "raw_reference": "03/3299-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-2210-2",
+    "raw_reference": "18/2052-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-2555",
+    "raw_reference": "11/1161"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24_2555",
+    "raw_reference": "11/1161"
+  },
+  {
+    "from_document": "dok:data:kdd-2025-25-359-4",
+    "raw_reference": "17/1486"
+  },
+  {
+    "from_document": "dok:data:kdd-2025-25-359-4",
+    "raw_reference": "17/1486-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2025-25-359-4",
+    "raw_reference": "18/2655-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2025-25-584-3",
+    "raw_reference": "17/1486-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2026-id2979859",
     "raw_reference": "13/919-2"
   },
   {
-    "from_document": "dok:id2979859",
+    "from_document": "dok:data:kdd-2026-id2979859",
     "raw_reference": "91/4891"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-6163-2",
+    "raw_reference": "19/2116"
+  },
+  {
+    "from_document": "dok:data:kdd-2021-21-2119-3",
+    "raw_reference": "92/1243"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-6897-2",
+    "raw_reference": "16/257"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-5177",
+    "raw_reference": "24/1200-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-5204-4",
+    "raw_reference": "21/2341"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-734-2",
+    "raw_reference": "10/931"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-734-2",
+    "raw_reference": "15/4384"
+  },
+  {
+    "from_document": "dok:data:kdd-2013-13-1705-2",
+    "raw_reference": "87/4835"
+  },
+  {
+    "from_document": "dok:data:kdd-2013-13-1705-2",
+    "raw_reference": "89/7600"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-4566-6",
+    "raw_reference": "19/4726"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-2620-2",
+    "raw_reference": "19/4795"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-3814-4",
+    "raw_reference": "13/1667"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-3814-4",
+    "raw_reference": "16/5378"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-3814-4",
+    "raw_reference": "18/5046"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-3814-4",
+    "raw_reference": "88/4379"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-1407-2",
+    "raw_reference": "16/5378"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-735-2",
+    "raw_reference": "16/5378"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-2595-4",
+    "raw_reference": "18/4189"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-2595-4",
+    "raw_reference": "19/2607-6"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-4413-2",
+    "raw_reference": "16/3447"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-4413-2",
+    "raw_reference": "16/5210"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "00/4857"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "06/979"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "14/6047"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "21/971"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "23/6388"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-4205-5",
+    "raw_reference": "89/2904"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-3058-7",
+    "raw_reference": "05/2730"
+  },
+  {
+    "from_document": "dok:data:kdd-2016-16-5325-2",
+    "raw_reference": "05/2730"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23-3414-2",
+    "raw_reference": "18/4121-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2022-22-2520-2",
+    "raw_reference": "20/2798"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-5102-2",
+    "raw_reference": "12/590"
+  },
+  {
+    "from_document": "dok:data:kdd-2012-12-1894-5",
+    "raw_reference": "09/1213"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14-2837-2",
+    "raw_reference": "12/1465"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15-3058-22",
+    "raw_reference": "16/712"
+  },
+  {
+    "from_document": "dok:data:kdd-2019-19-4093-4",
+    "raw_reference": "19/2224-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-157-2",
+    "raw_reference": "02/4737"
+  },
+  {
+    "from_document": "dok:data:kdd-2020-20-157-2",
+    "raw_reference": "03/4636"
+  },
+  {
+    "from_document": "dok:data:kdd-2014-14_1637",
+    "raw_reference": "05/2730"
+  },
+  {
+    "from_document": "dok:data:kdd-2015-15_3058-22",
+    "raw_reference": "16/712"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17_5351-2",
+    "raw_reference": "96/1615"
+  },
+  {
+    "from_document": "dok:data:kdd-2017-17_5351-2",
+    "raw_reference": "98/4843"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "06/2036-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "16/2402-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "18/2655"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "18/2655-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "18/2679-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "18/2769-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "18/3872-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_1820",
+    "raw_reference": "20/1190-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2023-23_5177",
+    "raw_reference": "24/1200-2"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24-2387",
+    "raw_reference": "12/1058-3"
+  },
+  {
+    "from_document": "dok:data:kdd-2024-24_2387",
+    "raw_reference": "12/1058-3"
+  },
+  {
+    "from_document": "dok:data:sak10-id2609622",
+    "raw_reference": "04/3790-3"
+  },
+  {
+    "from_document": "dok:data:sak10-id2668777",
+    "raw_reference": "17/5724"
+  },
+  {
+    "from_document": "dok:data:sak10-id2990009",
+    "raw_reference": "05/4047"
+  },
+  {
+    "from_document": "dok:data:sak10-id2990009",
+    "raw_reference": "07/615-2"
+  },
+  {
+    "from_document": "dok:data:sak10-id2990009",
+    "raw_reference": "15/2706-2"
+  },
+  {
+    "from_document": "dok:data:sak10-id3004551",
+    "raw_reference": "20/2798"
+  },
+  {
+    "from_document": "dok:data:sak10-id650376",
+    "raw_reference": "62/1993"
+  },
+  {
+    "from_document": "dok:data:sak10-id2626520",
+    "raw_reference": "05/1460"
+  },
+  {
+    "from_document": "dok:data:sak10-id3077776",
+    "raw_reference": "24/2213"
+  },
+  {
+    "from_document": "dok:data:sak10-id2917905",
+    "raw_reference": "16/3120"
+  },
+  {
+    "from_document": "dok:data:sak10-id2922478",
+    "raw_reference": "20/2786"
+  },
+  {
+    "from_document": "dok:data:sak10-id3077778",
+    "raw_reference": "24/2213-5"
+  },
+  {
+    "from_document": "dok:data:somb-2012-215",
+    "raw_reference": "11/1686"
+  },
+  {
+    "from_document": "dok:data:somb-2014-334",
+    "raw_reference": "12/496"
+  },
+  {
+    "from_document": "dok:data:somb-2015-1530",
+    "raw_reference": "14/7205"
+  },
+  {
+    "from_document": "dok:data:somb-2007-737",
+    "raw_reference": "00/5022"
+  },
+  {
+    "from_document": "dok:data:somb-2012-956",
+    "raw_reference": "92/4143"
+  },
+  {
+    "from_document": "dok:data:somb-2017-2921",
+    "raw_reference": "17/7250"
+  },
+  {
+    "from_document": "dok:data:somb-2022-3926",
+    "raw_reference": "19/2022"
+  },
+  {
+    "from_document": "dok:data:somb-2024-221",
+    "raw_reference": "23/3405"
+  },
+  {
+    "from_document": "dok:data:somb-2024-5496",
+    "raw_reference": "19/184"
   }
 ]
