@@ -21,15 +21,16 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 841 |
-| Hyperkanter | 1 379 |
-| Lovparagrafer dekket | 549 (PBL 316, SAK10 100, TEK17 133) |
-| Lovparagrafer med dokumenter | 312 (SAK10: 39 av 100) |
+| Noder i hypergraf | 1 831 |
+| Hyperkanter | 1 441 |
+| Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
+| Lovparagrafer med dokumenter | 232 |
+| Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
 | Tolkningsuttalelser | ~600 (PBL ~300, Sivilombudet 259, SAK10 27, KDD 9) |
-| Rettspraksis | 36 (HR 20, Lagmannsrett 16) |
+| Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
 | Forarbeider | 7 proposisjoner |
 | Rundskriv | 21 (10 gjeldende, 10 delvis oppdatert, 1 SPR) |
-| Strukturerte innholdsfiler | ~92 |
+| Strukturerte innholdsfiler | ~155 |
 
 ## Spørsmålsruting — VIKTIG
 
