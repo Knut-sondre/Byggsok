@@ -98,9 +98,30 @@ def clean_text(text: str) -> str:
     return text
 
 
+def tag_name(elem) -> str:
+    """Get tag name without namespace."""
+    t = elem.tag
+    return t.split("}")[-1] if "}" in t else t
+
+
 def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
     """
-    Parse a Lovdata XML file and extract all sections (paragraphs).
+    Parse a Lovdata XHTML file and extract all sections (paragraphs).
+
+    Lovdata XML is XHTML with this structure:
+      <html>
+        <body>
+          <section id="kapittel-1">          <!-- chapter level -->
+            <section id="kapittel-1-...">    <!-- sub-chapter -->
+              <h2>§ 1-1. Lovens formål</h2>  <!-- paragraph heading -->
+              <p>First ledd...</p>
+              <p>Second ledd...</p>
+            </section>
+          </section>
+        </body>
+      </html>
+
+    Paragraphs are identified by headings containing "§".
 
     Returns a dict with metadata and a list of sections, each containing:
       - number: e.g. "1-7"
@@ -109,88 +130,77 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
       - full_text: all paragraphs joined
     """
     root = ET.fromstring(xml_content)
-
-    # Lovdata XML uses various namespaces - try common patterns
-    # The structure varies but typically has article elements with class attributes
     sections = []
 
-    # Strategy 1: Look for legalArticle elements (HTML-like XML from Lovdata)
-    for article in root.iter():
-        tag = article.tag.split("}")[-1] if "}" in article.tag else article.tag
+    # Pattern to match paragraph headings: "§ 1-7. Title" or "§ 29-4. Title"
+    para_heading_re = re.compile(
+        r"§\s*([\d]+-[\d]+[a-z]?)\.\s*(.*)", re.DOTALL
+    )
 
-        if tag == "article":
-            cls = article.get("class", "")
-            if "legalArticle" not in cls:
-                continue
+    # Walk all elements looking for headings with "§"
+    # Then collect <p> siblings until next heading or section end
+    for elem in root.iter():
+        tn = tag_name(elem)
 
-            number = ""
-            title = ""
-            paragraphs = []
+        # Look for heading elements (h2, h3, h4, h5, h6)
+        if tn not in ("h2", "h3", "h4", "h5", "h6"):
+            continue
 
-            # Extract section number and title from h2
-            for h2 in article.iter():
-                h2_tag = h2.tag.split("}")[-1] if "}" in h2.tag else h2.tag
-                if h2_tag != "h2":
+        heading_text = clean_text(extract_text(elem))
+        match = para_heading_re.match(heading_text)
+        if not match:
+            continue
+
+        section_num = match.group(1)
+        title = match.group(2).strip()
+
+        # Collect <p> elements that follow this heading in the parent
+        parent = None
+        # Walk up to find the parent section
+        for candidate in root.iter():
+            if elem in list(candidate):
+                parent = candidate
+                break
+
+        paragraphs = []
+        if parent is not None:
+            # Collect all <p> direct children of the parent section
+            # that come after the heading
+            found_heading = False
+            for child in parent:
+                if child is elem:
+                    found_heading = True
                     continue
-                for span in h2.iter():
-                    span_tag = span.tag.split("}")[-1] if "}" in span.tag else span.tag
-                    if span_tag != "span":
-                        continue
-                    span_cls = span.get("class", "")
-                    if "legalArticleValue" in span_cls:
-                        number = clean_text(extract_text(span))
-                    elif "legalArticleTitle" in span_cls:
-                        title = clean_text(extract_text(span))
+                if not found_heading:
+                    continue
 
-            # Extract paragraphs (ledd)
-            for sub in article.iter():
-                sub_tag = sub.tag.split("}")[-1] if "}" in sub.tag else sub.tag
-                if sub_tag == "article":
-                    sub_cls = sub.get("class", "")
-                    if "legalP" in sub_cls:
-                        para_text = clean_text(extract_text(sub))
-                        if para_text:
-                            paragraphs.append(para_text)
+                child_tn = tag_name(child)
 
-            if number:
-                # Normalize section number: "§ 1-7" -> "1-7"
-                section_num = re.sub(r"^§\s*", "", number).strip()
-                # Remove trailing period
-                section_num = section_num.rstrip(".")
+                # Stop at the next heading
+                if child_tn in ("h2", "h3", "h4", "h5", "h6"):
+                    break
 
-                sections.append({
-                    "number": section_num,
-                    "title": title,
-                    "paragraphs": paragraphs,
-                    "full_text": "\n\n".join(paragraphs),
-                })
+                # Collect <p> elements
+                if child_tn == "p":
+                    para_text = clean_text(extract_text(child))
+                    if para_text:
+                        paragraphs.append(para_text)
 
-    # Strategy 2: If no legalArticle found, try alternative XML structure
-    if not sections:
-        # Some Lovdata XML uses <paragraf> or <bestemmelse> elements
-        for elem in root.iter():
-            tag = elem.tag.split("}")[-1] if "}" in elem.tag else elem.tag
-            if tag in ("paragraf", "bestemmelse", "section"):
-                number = elem.get("id", "") or elem.get("nr", "")
-                title = ""
-                paragraphs = []
+                # Also collect <section> or <div> that contain <p> elements
+                # (Lovdata sometimes wraps ledd in sub-elements)
+                elif child_tn in ("section", "div", "article"):
+                    for sub_p in child.iter():
+                        if tag_name(sub_p) == "p":
+                            para_text = clean_text(extract_text(sub_p))
+                            if para_text:
+                                paragraphs.append(para_text)
 
-                for child in elem:
-                    child_tag = child.tag.split("}")[-1] if "}" in child.tag else child.tag
-                    if child_tag in ("tittel", "title", "overskrift"):
-                        title = clean_text(extract_text(child))
-                    elif child_tag in ("ledd", "paragraph", "avsnitt"):
-                        para_text = clean_text(extract_text(child))
-                        if para_text:
-                            paragraphs.append(para_text)
-
-                if number:
-                    sections.append({
-                        "number": number,
-                        "title": title,
-                        "paragraphs": paragraphs,
-                        "full_text": "\n\n".join(paragraphs),
-                    })
+        sections.append({
+            "number": section_num,
+            "title": title,
+            "paragraphs": paragraphs,
+            "full_text": "\n\n".join(paragraphs),
+        })
 
     return {
         "law_id": law_id,
