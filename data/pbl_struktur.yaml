@@ -2,7 +2,7 @@
 # Komplett kapittel- og paragrafstruktur med titler.
 #
 # Kilde: lovdata.no/lov/2008-06-27-71
-# Sist oppdatert: 2026-02-21
+# Sist oppdatert: 2026-02-27
 
 law:
   id: pbl
@@ -51,6 +51,7 @@ chapters:
       "2-1": Kart og stedfestet informasjon
       "2-2": Krav til kart og geodata fra kommunen
       "2-3": Krav til den som utfører eller lar utføre tiltak
+      "2-4": Plikt til å melde inn data og rapporter om grunnundersøkelser og naturfareutredninger
 
   3:
     title: Oppgaver og myndighet i planleggingen
@@ -140,6 +141,7 @@ chapters:
       "11-15": Statlig arealplan
       "11-16": Unntak fra plankrav
       "11-17": Forskrift
+      "11-18": Begrensning i adgangen til å endre deler av kommuneplanens arealdel
 
   12:
     title: Reguleringsplan
@@ -159,6 +161,9 @@ chapters:
       "12-13": Innsigelse og vedtak av departementet
       "12-14": Endring og oppheving av reguleringsplan
       "12-15": Frist for vedtak av detaljregulering
+      "12-16": Sentral godkjenning for planforetak
+      "12-17": Tilbaketrekking av sentral godkjenning for planforetak
+      "12-18": Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg
 
   13:
     title: Midlertidig forbud mot tiltak
@@ -199,6 +204,12 @@ chapters:
       "16-4": Saksbehandling og offentlighet
       "16-5": Klage
       "16-6": Forskrift
+      "16-7": Tidspunkt for ekspropriasjon
+      "16-8": Forsøkstakst
+      "16-9": Utvidelse av ekspropriasjon
+      "16-10": Erstatningstomt, midlertidig husrom
+      "16-11": Statens og fylkets overtakelse av eiendom
+      "16-12": Skjønn
 
   17:
     title: Opparbeidelsesplikt
@@ -208,6 +219,8 @@ chapters:
       "17-3": Refusjon av opparbeidelseskostnader
       "17-4": Krav ved opparbeidelse av privat parkerings-, avkjørsels- og snuareal
       "17-5": Forskrift
+      "17-6": Saksbehandling, offentlighet og klage
+      "17-7": Forskrifter
 
   18:
     title: Fordeling av utgifter til veg, vann og avløp
@@ -223,6 +236,8 @@ chapters:
       "18-9": Betaling av refusjon
       "18-10": Foreløpig beregning av refusjonsandel
       "18-11": Forskrift
+      "18-12": Søksmål
+      "18-13": Infrastruktur med krav om grunneierfinansiering
 
   19:
     title: Dispensasjon
@@ -280,6 +295,7 @@ chapters:
       "23-6": Ansvarlig utførende
       "23-7": Ansvarlig kontrollerende
       "23-8": Ansvarsrett
+      "23-3b": Midlertidige tjenesteytere
       "23-9": Register over foretak med ansvarsrett
 
   24:

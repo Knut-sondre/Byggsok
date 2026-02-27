@@ -21,11 +21,11 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 439 |
+| Noder i hypergraf | 1 459 |
 | Hyperkanter | 781 |
-| Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
-| Lovparagrafer med dokumenter | 252 |
-| Lovparagrafer med full_text | 459 (av 469) |
+| Lovparagrafer dekket | 489 (PBL 252, SAK10 104, TEK17 133) |
+| Lovparagrafer med dokumenter | 262 |
+| Lovparagrafer med full_text | 477 (av 489) |
 | Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
 | Tolkningsuttalelser | 627 (KDD 368, Sivilombudet 259) |
 | Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
@@ -47,7 +47,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    results = hg.resolve_question("Kan jeg bygge garasje uten å søke?")
    ```
 
-   Dette kaller classifier.py som sender alle 469 paragraftitler til
+   Dette kaller classifier.py som sender alle 489 paragraftitler til
    Haiku i ett kall og får tilbake 1-5 rangerte paragraf-IDer.
 
 2. **Bruk resultatene.** Hver paragraf kommer med tilknyttede kilder

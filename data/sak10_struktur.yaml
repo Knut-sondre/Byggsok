@@ -3,7 +3,7 @@
 #
 # Kilde: lovdata.no/dokument/SF/forskrift/2010-03-26-488
 #        dibk.no/regelverk/sak
-# Sist oppdatert: 2026-02-21
+# Sist oppdatert: 2026-02-27
 
 law:
   id: sak10
@@ -150,6 +150,7 @@ chapters:
       "13-7": Overtredelsesgebyr ved brudd på reglene for sentral godkjenning
       "13-8": Register over foretak med sentral godkjenning for ansvarsrett
       "13-9": Gebyr for sentral godkjenning
+      "13-10": Klage. Klagenemnd
 
   14:
     title: Kontroll av tiltak
@@ -162,6 +163,8 @@ chapters:
       "14-6": Gjennomføring av uavhengig kontroll etter § 14-2 første ledd og annen uavhengig kontroll i tiltaksklasse 1
       "14-7": Gjennomføring av uavhengig kontroll i tiltaksklasse 2 og 3
       "14-8": Sluttkontroll
+      "14-9": "(Opphevet)"
+      "14-10": "(Opphevet)"
 
   15:
     title: Kommunens tilsyn
@@ -176,6 +179,7 @@ chapters:
       "16-1": Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse
       "16-2": Utmåling av overtredelsesgebyr
       "16-3": Kommunens varslingsplikt til påtalemyndigheten
+      "16-4": Krav til innhold i varsel om overtredelsesgebyr
 
   17:
     title: Refusjon

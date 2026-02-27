@@ -764,7 +764,7 @@ organisert i 27 tema-kategorier. Integrert i hypergraf (P1 ferdig).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 439 |
+| Noder i hypergraf | 1 459 |
 | Hyperkanter | 781 |
 | Dokumenter tilkoblet / totalt | 627 / 627 (100%) |
 | Dokumenter med `source: null` (isolerte) | 0 (0%) |
@@ -773,9 +773,9 @@ organisert i 27 tema-kategorier. Integrert i hypergraf (P1 ferdig).
 | Rettspraksis | 54 (HR + LG) |
 | Rundskriv | 21 |
 | Forarbeider | 7 proposisjoner |
-| Lovparagrafer totalt | 469 (PBL 236, SAK10 100, TEK17 133) |
-| Lovparagrafer med full_text | 459 / 469 (97.9%) |
-| Paragrafer MED dokumenter | 252 / 469 (53.7%) |
+| Lovparagrafer totalt | 489 (PBL 252, SAK10 104, TEK17 133) |
+| Lovparagrafer med full_text | 477 / 489 (97.5%) |
+| Paragrafer MED dokumenter | 262 / 489 (53.6%) |
 | Temaer (alle brukt) | 34 |
 | Begreper (alle brukt) | 82 |
 | Kryssreferanser løst | 124 (149 droppet som eksterne) |
