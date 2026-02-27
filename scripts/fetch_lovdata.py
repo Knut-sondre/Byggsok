@@ -39,22 +39,24 @@ URLS = {
     "forskrifter": "https://api.lovdata.no/v1/publicData/get/gjeldende-sentrale-forskrifter.tar.bz2",
 }
 
-# Laws and regulations we care about, mapped to their Lovdata identifiers
-# The tarball contains XML files named by their Lovdata document path
+# Laws and regulations we care about, mapped to their Lovdata identifiers.
+# Tarball file naming convention:
+#   Laws:        nl/nl-YYYYMMDD-NNN.xml  (e.g., nl-20080627-071)
+#   Regulations: sf/sf-YYYYMMDD-NNNN.xml (e.g., sf-20100326-0488)
 TARGETS = {
     "pbl": {
         "type": "lov",
-        "pattern": r"lov/2008-06-27-71",
+        "pattern": "nl-20080627-071",  # lov 2008-06-27 nr 71
         "label": "Plan- og bygningsloven",
     },
     "sak10": {
         "type": "forskrift",
-        "pattern": r"forskrift/2010-03-26-488",
+        "pattern": "sf-20100326-0488",  # forskrift 2010-03-26 nr 488
         "label": "Byggesaksforskriften (SAK10)",
     },
     "tek17": {
         "type": "forskrift",
-        "pattern": r"forskrift/2017-06-19-840",
+        "pattern": "sf-20170619-0840",  # forskrift 2017-06-19 nr 840
         "label": "Byggteknisk forskrift (TEK17)",
     },
 }
@@ -198,6 +200,36 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
     }
 
 
+def dump_xml_structure(xml_content: bytes, max_depth: int = 4) -> str:
+    """Show the XML tag structure for debugging."""
+    root = ET.fromstring(xml_content)
+    lines = []
+
+    def walk(elem, depth=0):
+        if depth > max_depth:
+            return
+        tag = elem.tag.split("}")[-1] if "}" in elem.tag else elem.tag
+        attrs = dict(elem.attrib)
+        # Shorten long attribute values
+        for k, v in attrs.items():
+            if len(v) > 50:
+                attrs[k] = v[:50] + "..."
+        attr_str = f" {attrs}" if attrs else ""
+        text_preview = ""
+        if elem.text and elem.text.strip():
+            t = elem.text.strip()[:60]
+            text_preview = f' → "{t}"'
+        lines.append(f"{'  ' * depth}<{tag}{attr_str}>{text_preview}")
+        for child in list(elem)[:5]:  # Limit children shown
+            walk(child, depth + 1)
+        remaining = len(list(elem)) - 5
+        if remaining > 0:
+            lines.append(f"{'  ' * (depth+1)}... ({remaining} more children)")
+
+    walk(root)
+    return "\n".join(lines[:50])
+
+
 def find_and_parse_from_tarball(tarball_data: bytes, targets: dict) -> dict:
     """
     Search a tarball for target law XML files and parse them.
@@ -217,9 +249,6 @@ def find_and_parse_from_tarball(tarball_data: bytes, targets: dict) -> dict:
             print(f"  Eksempler: {[m.name for m in xml_members[:5]]}")
 
         for law_id, info in targets.items():
-            if info["type"] == "lov" and "lover" not in str(tarball_data[:100]):
-                # Only search lover-tarball for laws
-                pass
             pattern = info["pattern"]
             matching = [m for m in xml_members if pattern in m.name]
 
@@ -233,8 +262,33 @@ def find_and_parse_from_tarball(tarball_data: bytes, targets: dict) -> dict:
                     parsed = parse_law_xml(xml_content, law_id)
                     results[law_id] = parsed
                     print(f"    → {parsed['section_count']} paragrafer funnet")
+
+                    # If no sections found, show XML structure for debugging
+                    if parsed["section_count"] == 0:
+                        print(f"    ADVARSEL: Ingen paragrafer funnet!")
+                        print(f"    XML-struktur (diagnostikk):")
+                        structure = dump_xml_structure(xml_content)
+                        for line in structure.split("\n"):
+                            print(f"      {line}")
+
+                        # Save raw XML for manual inspection
+                        debug_file = CACHE_DIR / f"{law_id}_raw_sample.xml"
+                        # Save first 10KB for inspection
+                        with open(debug_file, "wb") as df:
+                            df.write(xml_content[:10240])
+                        print(f"    Rå XML (første 10KB) lagret i: {debug_file}")
             else:
                 print(f"  {law_id}: ikke funnet (mønster: {pattern})")
+                # Show filenames that are closest to the pattern
+                candidates = sorted(
+                    xml_members,
+                    key=lambda m: sum(
+                        c1 == c2 for c1, c2 in zip(m.name, pattern)
+                    ),
+                    reverse=True,
+                )[:3]
+                if candidates:
+                    print(f"    Nærmeste filnavn: {[m.name for m in candidates]}")
 
     return results
 
