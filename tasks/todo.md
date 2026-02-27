@@ -1,4 +1,87 @@
-# Visuell kunnskapsgraf — Byggsok
+# Oppgaveliste — Byggsok
+
+---
+
+## Oppgave 2: Integrer Lovdata-lovtekster i repoet
+
+> Branch: `claude/framework-application-process-bUKoW`
+> Dato: 2026-02-27
+
+### Bakgrunn
+
+`fetch_lovdata.py` laster ned og parser lovtekster fra Lovdata Open Data:
+- PBL: 247 paragrafer (246 med lovtekst)
+- SAK10: 104 paragrafer
+- TEK17: 133 paragrafer
+
+Filene havner i `lovdata_cache/` som er gitignored. De må inn i repoet.
+
+Samtidig har `data/lov/pbl/` allerede 35 kapittel-filer med frontmatter,
+lovtekst og merknader — men disse er manuelt skrevet og kan være utdaterte.
+Lovdata-dataene er autoritative og oppdaterte (hentet direkte fra gjeldende lov).
+
+### Plan
+
+#### Fase 1: Flytt JSON til data/lovtekster/
+
+- [ ] Opprett `data/lovtekster/` som permanent lagringssted
+- [ ] Oppdater `fetch_lovdata.py` — endre output-mappe fra `lovdata_cache/` til `data/lovtekster/`
+- [ ] Fjern `lovdata_cache/` fra `.gitignore`
+- [ ] Legg til `lovdata_cache/` i `.gitignore` som alternativ cache (beholdes for bakoverkompatibilitet)
+- [ ] Commit JSON-filene (`pbl_sections.json`, `sak10_sections.json`, `tek17_sections.json`)
+
+#### Fase 2: Oppdater PBL-kapitlene med autoritativ lovtekst
+
+De 35 eksisterende kapitlene i `data/lov/pbl/` har verdifulle merknader.
+Strategien er å **oppdatere lovteksten** fra Lovdata men **bevare merknadene**.
+
+- [ ] Lag script `scripts/update_law_chapters.py` som:
+  1. Leser `data/lovtekster/pbl_sections.json` (autoritativ kilde)
+  2. Leser eksisterende `data/lov/pbl/kap*.md` (har merknader)
+  3. For hver paragraf: erstatter lovteksten med Lovdata-versjonen
+  4. Beholder `### Merknader`-seksjonene uendret
+  5. Beholder frontmatter uendret (oppdaterer bare `last_verified`)
+  6. Skriver oppdatert fil
+- [ ] Håndter nye paragrafer som finnes i Lovdata men mangler i kapitlene
+- [ ] Håndter opphevede paragrafer (markér med *Opphevet*)
+- [ ] Kjør scriptet og verifiser diff manuelt (spot-check)
+- [ ] Commit oppdaterte kapitler
+
+#### Fase 3: Oppdater SAK10- og TEK17-kapitlene
+
+Samme prosess for forskriftene:
+
+- [ ] Oppdater `data/forskrift/sak10/kap*.md` fra `sak10_sections.json`
+- [ ] Oppdater `data/forskrift/tek17/kap*.md` fra `tek17_sections.json`
+- [ ] Oppdater `_index.yaml`-filene — sett alle kapitler til `status: ferdig`
+- [ ] Commit
+
+#### Fase 4: Oppdater hypergraf-bygget
+
+- [ ] Oppdater `build_hypergraph.py` til å legge `full_text` på lovnoder
+  (les fra `data/lovtekster/*.json` eller de oppdaterte markdown-filene)
+- [ ] Bygg hypergrafen på nytt: `python scripts/build_hypergraph.py`
+- [ ] Verifiser via CLI: `python -m byggsok.cli section 29-4` skal vise lovtekst
+- [ ] Commit oppdatert `hypergraph.json`
+
+#### Fase 5: Oppdater CLAUDE.md
+
+- [ ] Oppdater nøkkeltall (lovparagrafer dekket osv.)
+- [ ] Dokumenter `data/lovtekster/` i repositorystrukturen
+- [ ] Dokumenter `fetch_lovdata.py` → `update_law_chapters.py` flyten
+
+### Designbeslutninger
+
+| Beslutning | Valg | Begrunnelse |
+|-----------|-------|------------|
+| JSON-plassering | `data/lovtekster/` | Matcher eksisterende `data/`-struktur |
+| Merge-strategi | Oppdater lovtekst, behold merknader | Merknadene er kuratert verdi |
+| Frontmatter | Behold eksisterende, oppdater `last_verified` | Unngå å miste topics, related |
+| Kapittelfiler | Oppdater in-place | Alle 35 PBL-kap finnes allerede |
+
+---
+
+## Oppgave 1: Visuell kunnskapsgraf
 
 > Oppgave: Bygg en interaktiv visuell kunnskapsgraf av hypergraph.json
 > Branch: `claude/visual-knowledge-graph-4Vejd`
