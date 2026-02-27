@@ -1,11 +1,104 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-02-24
+> Sist oppdatert: 2026-02-27
 > Formål: Holde oversikt over aktive oppgaver og teknisk gjeld.
 
 ---
 
 ## Aktive oppgaver — Prioritert
+
+### P0: Verifiser og oppdater lovtekster mot Lovdata 🔴 HØYESTE PRIORITET
+
+**Status:** Verktøy laget, venter på kjøring
+**Kompleksitet:** Middels–Høy
+**Branch:** `claude/framework-application-process-bUKoW`
+**Dato:** 2026-02-27
+
+#### Problemet
+
+Lovtekstene i `data/lov/` og `data/forskrift/` er **ufullstendige og delvis
+feilsiterte**. De er oppsummeringer/parafraseringer — ikke ordrett lovtekst
+fra Lovdata. Dette fører til:
+
+1. **Feil i spørsmålsklassifisering:** § 1-7 (Felles behandling av plan- og
+   byggesak) manglet teksten om rammetillatelse, slik at paragrafen ble usynlig
+   for spørsmål om rammesøknad før reguleringsplan.
+2. **Manglende krysshenvisninger:** Når lovteksten mangler «jf. §§ 12-15 og
+   21-4», mister hypergrafen viktige koblinger.
+3. **Manglende paragrafer:** 39 paragrafer finnes i strukturfilene men ikke
+   i markdown-filene (20 PBL, 8 SAK10, 11 TEK17).
+
+**Intern konsistenssjekk avdekket:**
+
+| Lov | Manglende §§ | Eksempler |
+|-----|-------------|-----------|
+| PBL | 20 | §§ 20-7–20-10, 29-7a–c, 31-7–31-14, 32-8a |
+| SAK10 | 8 | §§ 2-1, 2-2, 3-1, 3-2, 4-1–4-4 |
+| TEK17 | 11 | §§ 5-6–5-9, 11-9–11-11, 11-14–11-17 |
+
+#### Løsning: Tre-stegs verktøykjede
+
+Lovdata åpnet i november 2025 et **gratis API** (NLOD 2.0-lisens) med alle
+gjeldende lover og forskrifter:
+
+| Skript | Formål |
+|--------|--------|
+| `scripts/fetch_lovdata.py` | Henter offisielle lovtekster fra Lovdata API (`gjeldende-lover.tar.bz2` + `gjeldende-sentrale-forskrifter.tar.bz2`), parser XML, lagrer JSON i `lovdata_cache/` |
+| `scripts/verify_law_texts.py` | Sammenligner våre markdown-filer mot Lovdata-cache, genererer avviksrapport med diff og alvorlighetsgradering |
+| `scripts/update_law_texts.py` | Oppdaterer lovtekst i markdown-filene mens den **bevarer Merknader-seksjoner**. Støtter `--dry-run`, `--law`, `--section` |
+
+#### Oppgaveliste
+
+**Fase 1: Verktøy** ✅
+- [x] Lage `scripts/fetch_lovdata.py` (nedlasting + XML-parsing)
+- [x] Lage `scripts/verify_law_texts.py` (sammenligning + rapport)
+- [x] Lage `scripts/update_law_texts.py` (oppdatering med Merknader-bevaring)
+- [x] Intern konsistenssjekk (`--self-check`)
+
+**Fase 2: Hente og verifisere** — NESTE STEG
+- [ ] Kjøre `fetch_lovdata.py` fra maskin med nettverkstilgang til `api.lovdata.no`
+- [ ] Verifisere at XML-parseren håndterer Lovdata-formatet korrekt
+- [ ] Generere full avviksrapport med `verify_law_texts.py`
+- [ ] Gjennomgå rapport og vurdere omfang av avvik
+
+**Fase 3: Oppdatere lovtekster**
+- [ ] Kjøre `update_law_texts.py --dry-run` og kvalitetssjekke diff
+- [ ] Oppdatere PBL kapittel for kapittel
+- [ ] Oppdatere SAK10
+- [ ] Oppdatere TEK17
+- [ ] Legge til manglende paragrafer (39 stk) i markdown-filene
+
+**Fase 4: Rebuild og verifisere**
+- [ ] Rebuild hypergrafen etter oppdatering
+- [ ] Verifisere at krysshenvisninger i lovteksten skaper nye hyperkant-koblinger
+- [ ] Teste spørsmålsklassifisering for kjente problemspørsmål
+- [ ] Oppdatere nøkkeltall i CLAUDE.md og TASKS.md
+
+#### Bruk
+
+```bash
+# Steg 1: Hent offisielle tekster (krever nettverkstilgang til api.lovdata.no)
+python scripts/fetch_lovdata.py
+
+# Steg 2: Generer avviksrapport
+python scripts/verify_law_texts.py
+
+# Steg 3: Forhåndsvis endringer
+python scripts/update_law_texts.py --dry-run
+
+# Steg 4: Oppdater (paragraf for paragraf eller alt)
+python scripts/update_law_texts.py --law pbl --section 1-7
+python scripts/update_law_texts.py
+```
+
+#### Hvorfor dette er høyeste prioritet
+
+Alle andre forbedringer (bedre tematisering, krysslov-koblinger, ny rettspraksis)
+bygger på at **lovteksten er korrekt**. Feil i lovteksten propagerer gjennom
+hele systemet — fra nøkkelordsøk til LLM-klassifisering til brukersvar.
+Korrekt lovtekst er grunnmuren alt annet hviler på.
+
+---
 
 ### P1: Refaktorer hypergrafen til å kun lese fra `data/` ⚡ FERDIG ✅
 
