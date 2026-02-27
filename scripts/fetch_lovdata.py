@@ -104,24 +104,18 @@ def tag_name(elem) -> str:
     return t.split("}")[-1] if "}" in t else t
 
 
+def _build_parent_map(root):
+    """Build a child->parent mapping for the entire tree."""
+    return {child: parent for parent in root.iter() for child in parent}
+
+
 def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
     """
     Parse a Lovdata XHTML file and extract all sections (paragraphs).
 
-    Lovdata XML is XHTML with this structure:
-      <html>
-        <body>
-          <section id="kapittel-1">          <!-- chapter level -->
-            <section id="kapittel-1-...">    <!-- sub-chapter -->
-              <h2>§ 1-1. Lovens formål</h2>  <!-- paragraph heading -->
-              <p>First ledd...</p>
-              <p>Second ledd...</p>
-            </section>
-          </section>
-        </body>
-      </html>
-
-    Paragraphs are identified by headings containing "§".
+    Uses two strategies:
+      1. ElementTree: find heading elements with "§", collect sibling content
+      2. Regex fallback: split raw text at paragraph headings, extract <p> content
 
     Returns a dict with metadata and a list of sections, each containing:
       - number: e.g. "1-7"
@@ -132,13 +126,17 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
     root = ET.fromstring(xml_content)
     sections = []
 
+    # Build parent map once (proper ElementTree pattern)
+    parent_map = _build_parent_map(root)
+
     # Pattern to match paragraph headings: "§ 1-7. Title" or "§ 29-4. Title"
     para_heading_re = re.compile(
         r"§\s*([\d]+-[\d]+[a-z]?)\.\s*(.*)", re.DOTALL
     )
 
+    debug_count = 0
+
     # Walk all elements looking for headings with "§"
-    # Then collect <p> siblings until next heading or section end
     for elem in root.iter():
         tn = tag_name(elem)
 
@@ -154,18 +152,30 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
         section_num = match.group(1)
         title = match.group(2).strip()
 
-        # Collect <p> elements that follow this heading in the parent
-        parent = None
-        # Walk up to find the parent section
-        for candidate in root.iter():
-            if elem in list(candidate):
-                parent = candidate
-                break
+        # Find parent using parent_map
+        parent = parent_map.get(elem)
 
         paragraphs = []
         if parent is not None:
-            # Collect all <p> direct children of the parent section
-            # that come after the heading
+            # Debug: show structure for first 3 paragraphs
+            if debug_count < 3:
+                p_tn = tag_name(parent)
+                p_cls = parent.get("class", "")
+                p_id = parent.get("id", "")
+                children = list(parent)
+                print(f"    DEBUG §{section_num}: heading=<{tn}>, "
+                      f"parent=<{p_tn} id='{p_id}' class='{p_cls}'>, "
+                      f"{len(children)} children")
+                for i, ch in enumerate(children[:10]):
+                    ch_tn = tag_name(ch)
+                    ch_cls = ch.get("class", "")
+                    ch_txt = clean_text(extract_text(ch))[:60]
+                    is_h = " ← HEADING" if ch is elem else ""
+                    print(f"      [{i}] <{ch_tn} class='{ch_cls}'> "
+                          f"'{ch_txt}'{is_h}")
+                debug_count += 1
+
+            # Collect content after the heading element
             found_heading = False
             for child in parent:
                 if child is elem:
@@ -180,18 +190,20 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
                 if child_tn in ("h2", "h3", "h4", "h5", "h6"):
                     break
 
-                # Collect <p> elements
+                # Collect <p> elements (direct children)
                 if child_tn == "p":
                     para_text = clean_text(extract_text(child))
                     if para_text:
                         paragraphs.append(para_text)
 
-                # Also collect <section> or <div> that contain <p> elements
-                # (Lovdata sometimes wraps ledd in sub-elements)
-                elif child_tn in ("section", "div", "article"):
-                    for sub_p in child.iter():
-                        if tag_name(sub_p) == "p":
-                            para_text = clean_text(extract_text(sub_p))
+                # Also collect content nested in wrapper elements
+                # Lovdata uses <div class="markup ledd">, <article>,
+                # <section>, etc. to wrap paragraph text
+                else:
+                    for sub_elem in child.iter():
+                        sub_tn = tag_name(sub_elem)
+                        if sub_tn == "p":
+                            para_text = clean_text(extract_text(sub_elem))
                             if para_text:
                                 paragraphs.append(para_text)
 
@@ -202,12 +214,87 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
             "full_text": "\n\n".join(paragraphs),
         })
 
+    # If ET-based parsing found headings but no paragraph text, try regex
+    has_text = any(s["paragraphs"] for s in sections)
+    if sections and not has_text:
+        print(f"    ET-parsing fant {len(sections)} overskrifter men 0 ledd. "
+              f"Prøver regex-fallback...")
+        sections = _parse_with_regex(xml_content, law_id)
+
     return {
         "law_id": law_id,
         "label": TARGETS.get(law_id, {}).get("label", law_id),
         "section_count": len(sections),
         "sections": sections,
     }
+
+
+def _parse_with_regex(xml_content: bytes, law_id: str) -> list:
+    """
+    Regex-based fallback parser for when ET parsing finds headings but no text.
+
+    Splits the raw XML at paragraph heading patterns and extracts <p> content
+    from each section.
+    """
+    text = xml_content.decode("utf-8", errors="replace")
+
+    # Split at paragraph headings: look for heading tags containing "§ X-Y."
+    # Pattern matches: <hN>§ 1-7. Title</hN> or <hN><span>§ 1-7.</span> Title</hN>
+    heading_pattern = re.compile(
+        r'<h[2-6][^>]*>(.*?)</h[2-6]>',
+        re.DOTALL | re.IGNORECASE,
+    )
+
+    # Find all headings and their positions
+    headings = []
+    for m in heading_pattern.finditer(text):
+        inner = re.sub(r'<[^>]+>', '', m.group(1))  # strip inner tags
+        inner = re.sub(r'\s+', ' ', inner).strip()
+        para_match = re.match(r'§\s*([\d]+-[\d]+[a-z]?)\.\s*(.*)', inner)
+        if para_match:
+            headings.append({
+                "number": para_match.group(1),
+                "title": para_match.group(2).strip(),
+                "end_pos": m.end(),
+            })
+
+    # Extract <p> content between consecutive headings
+    sections = []
+    p_pattern = re.compile(r'<p[^>]*>(.*?)</p>', re.DOTALL | re.IGNORECASE)
+
+    for i, h in enumerate(headings):
+        start = h["end_pos"]
+        end = headings[i + 1]["end_pos"] if i + 1 < len(headings) else len(text)
+
+        # Find section boundary more precisely: stop at next heading tag
+        chunk = text[start:end]
+        next_heading = re.search(r'<h[2-6][^>]*>.*?§\s*[\d]+-[\d]+', chunk,
+                                 re.DOTALL | re.IGNORECASE)
+        if next_heading:
+            chunk = chunk[:next_heading.start()]
+
+        # Extract <p> elements
+        paragraphs = []
+        for pm in p_pattern.finditer(chunk):
+            # Strip HTML tags from paragraph content
+            para_text = re.sub(r'<[^>]+>', '', pm.group(1))
+            para_text = re.sub(r'\s+', ' ', para_text).strip()
+            if para_text and len(para_text) > 5:  # skip very short noise
+                paragraphs.append(para_text)
+
+        sections.append({
+            "number": h["number"],
+            "title": h["title"],
+            "paragraphs": paragraphs,
+            "full_text": "\n\n".join(paragraphs),
+        })
+
+    if sections:
+        with_text = sum(1 for s in sections if s["paragraphs"])
+        print(f"    Regex-fallback: {len(sections)} paragrafer, "
+              f"{with_text} med lovtekst")
+
+    return sections
 
 
 def dump_xml_structure(xml_content: bytes, max_depth: int = 4) -> str:
