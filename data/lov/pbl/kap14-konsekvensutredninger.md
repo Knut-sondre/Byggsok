@@ -19,7 +19,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-12
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -30,11 +30,14 @@ amendment_history: >
 related: []
 ---
 
+
 # Kapittel 14. Konsekvensutredninger for tiltak og planer etter annet lovverk
 
-## § 14-1. Formål
+## § 14-1. Virkeområde og formål
 
-Formålet med bestemmelsene i dette kapitlet er å sikre at hensynet til miljø og samfunn blir tatt i betraktning under forberedelsen av tiltaket eller planen, og når det tas stilling til om, og eventuelt på hvilke vilkår, tiltaket eller planen kan gjennomføres.
+Reglene i dette kapittel gjelder for tiltak etter annen lovgivning som kan få vesentlige virkninger for miljø og samfunn og for nærmere bestemte verneplaner etter naturmangfoldloven kapittel V eller eldre vernevedtak som nevnt i naturmangfoldloven § 77.
+
+Formålet med bestemmelsene er å sikre at hensynet til miljø og samfunn blir tatt i betraktning under forberedelsen av tiltaket eller planen, og når det tas stilling til om, og eventuelt på hvilke vilkår, tiltaket eller planen kan gjennomføres.
 
 ### Merknader
 - Formålsbestemmelsen understreker at miljø- og samfunnshensyn skal inngå som premiss for planlegging av tiltak, på linje med tekniske og økonomiske hensyn.
@@ -43,11 +46,15 @@ Formålet med bestemmelsene i dette kapitlet er å sikre at hensynet til miljø 
 
 ---
 
-## § 14-2. Virkeområde
+## § 14-2. Utarbeiding og behandling av utredningsprogram og konsekvensutredning
 
-Reglene i dette kapitlet gjelder for tiltak etter annen lovgivning som kan få vesentlige virkninger for miljø og samfunn og for nærmere bestemte verneplaner etter naturmangfoldloven kapittel V eller eldre vernevedtak som nevnt i naturmangfoldloven § 77.
+Kongen kan ved forskrift gi regler om hvilke tiltak og planer som omfattes av krav til melding med forslag til utredningsprogram.
 
-Dersom tiltak eller planer som behandles etter dette kapitlet kan få vesentlige negative miljøvirkninger i en annen stat, skal ansvarlig myndighet varsle berørte myndigheter i vedkommende stat og gi disse anledning til å medvirke i plan- eller utredningsprosessen etter disse bestemmelsene.
+For tiltak og planer som omfattes av krav til melding, skal det tidligst mulig under forberedelsen av tiltaket eller planen utarbeides melding med forslag til program for utredningsarbeidet. Forslaget skal gjøre rede for tiltaket, behovet for utredninger og opplegg for medvirkning. Melding med forslag til program skal sendes på høring og legges ut til offentlig ettersyn før programmet fastsettes.
+
+For tiltak og planer med vesentlige virkninger for miljø eller samfunn som ikke omfattes av krav til melding, skal virkning av tiltaket utredes som en del av søknadsbehandlingen.
+
+Søknad eller planforslag med konsekvensutredning sendes på høring og legges ut til offentlig ettersyn.
 
 ### Merknader
 - Virkeområdet omfatter tiltak etter sektorlovgivning, f.eks. energiloven, petroleumsloven, vannressursloven og vassdragsreguleringsloven.
@@ -56,13 +63,11 @@ Dersom tiltak eller planer som behandles etter dette kapitlet kan få vesentlige
 
 ---
 
-## § 14-3. Forskrift om konsekvensutredninger
+## § 14-3. Hensyntaken til konsekvensutredningen ved vedtak i saken
 
-Kongen kan ved forskrift gi regler om hvilke tiltak og planer som omfattes av krav til melding med forslag til utredningsprogram, og om utredningsprogrammets innhold, herunder om krav til å utrede relevante og realistiske alternativer. Kongen kan også gi forskrift om hvilke tiltak og planer med vesentlige virkninger for miljø og samfunn som skal utredes uten krav til melding.
+Av saksframlegget eller begrunnelsen for vedtak skal det framgå hvordan virkningene av planforslag eller søknad og innkomne uttalelser har vært vurdert, og hvilken betydning disse er tillagt ved vedtaket, særlig når det gjelder valg av alternativer. Vedtaket av søknad eller plan med begrunnelse skal offentliggjøres.
 
-For tiltak og planer som omfattes av krav til melding, skal det tidligst mulig under forberedelsen av tiltaket eller planen utarbeides melding med forslag til program for utredningsarbeidet. Forslaget skal gjøre rede for tiltaket, behovet for utredninger og opplegg for medvirkning.
-
-For tiltak og planer med vesentlige virkninger for miljø eller samfunn som ikke omfattes av krav til melding, skal virkningene av tiltaket utredes som en del av søknadsbehandlingen.
+I forbindelse med vedtaket skal det vurderes og i nødvendig grad stilles vilkår med sikte på å overvåke og avbøte mulige negative virkninger av vesentlig betydning. Vilkårene skal framgå av vedtaket.
 
 ### Merknader
 - Forskriftshjemmelen er benyttet i gjeldende **forskrift om konsekvensutredninger** av 21. juni 2017 nr. 854.
@@ -71,11 +76,11 @@ For tiltak og planer med vesentlige virkninger for miljø eller samfunn som ikke
 
 ---
 
-## § 14-4. Ivaretakelse av naturmangfold
+## § 14-4. Konsekvensutredninger ved grenseoverskridende virkninger og virkninger i marine områder utenfor nasjonal jurisdiksjon
 
-Søknad eller planforslag med konsekvensutredning sendes på høring og legges ut til offentlig ettersyn. Av saksframlegget eller begrunnelsen for vedtak skal det framgå hvordan virkningene av planforslag eller søknad og innkomne uttalelser har vært vurdert, og hvilken betydning disse er tillagt ved vedtaket, særlig når det gjelder valg av alternativer.
+Dersom tiltak eller planer som behandles etter dette kapitlet kan få vesentlige negative miljøvirkninger i en annen stat, skal ansvarlig myndighet varsle berørte myndigheter i vedkommende stat og gi anledning til å medvirke i plan- eller utredningsprosessen etter disse bestemmelser.
 
-Vedtaket av søknad eller plan med begrunnelse skal offentliggjøres. I forbindelse med vedtaket skal det vurderes og i nødvendig grad stilles vilkår med sikte på å overvåke og avbøte mulige negative virkninger av vesentlig betydning. Vilkårene skal framgå av vedtaket.
+Dersom tiltak som gjennomføres i marine områder, kan forårsake betydelig forurensning av eller vesentlige og skadelige forandringer i det marine miljøet i områder utenfor nasjonal jurisdiksjon, skal ansvarlig myndighet sørge for deling av nødvendig informasjon. Delingen skal skje gjennom Mekanismen for informasjonsutveksling, som er opprettet i medhold av Avtale om bevaring og bærekraftig bruk av marint biologisk mangfold i områder utenfor nasjonal jurisdiksjon under Havrettskonvensjonen. Første og andre punktum gjelder ikke for Forsvarets aktiviteter, inkludert Forsvarets aktiviteter utført av statlige fartøy og luftfartøy i ikke-kommersiell tjeneste.
 
 ### Merknader
 - Bestemmelsen sikrer at konsekvensutredninger undergis offentlig høring og ettersyn, slik at berørte kan gi innspill.
@@ -84,11 +89,9 @@ Vedtaket av søknad eller plan med begrunnelse skal offentliggjøres. I forbinde
 
 ---
 
-## § 14-5. Oppfyllelse av vedtak om konsekvensutredning
+## § 14-5. Kostnader
 
-Den som får tillatelse eller konsesjon, skal sørge for at vilkår som er fastsatt i eller i medhold av vedtaket, blir oppfylt. Ansvarlig myndighet kan gi pålegg om nødvendige tiltak for å gjennomføre vilkårene.
-
-Ansvarlig myndighet skal påse at det foreligger et tilstrekkelig opplegg for å overvåke og avbøte vesentlige negative virkninger som kan oppstå under gjennomføring og drift av tiltaket.
+Kostnadene ved utarbeiding av melding med forslag til utredningsprogram og konsekvensutredning bæres av forslagsstilleren.
 
 ### Merknader
 - Bestemmelsen pålegger tiltakshaver en selvstendig plikt til å oppfylle vilkår som er fastsatt i konsekvensutredningsvedtaket.
@@ -97,13 +100,13 @@ Ansvarlig myndighet skal påse at det foreligger et tilstrekkelig opplegg for å
 
 ---
 
-## § 14-6. Kostnader
+## § 14-6. Forskrift
 
-Kostnadene ved utarbeidelse av melding med forslag til utredningsprogram og konsekvensutredning bæres av forslagsstilleren. Kostnadene ved myndighetenes saksbehandling bæres av vedkommende myndighet.
-
-Kongen kan i forskrift gi utfyllende bestemmelser om hvilke tiltak og planer som omfattes av dette kapitlet samt utfyllende bestemmelser om utredningsprogram og konsekvensutredninger.
+Kongen kan i forskrift gi bestemmelser om hvilke tiltak og planer som omfattes av dette kapitlet samt utfyllende bestemmelser om utredningsprogram og konsekvensutredninger.
 
 ### Merknader
 - **Forslagsstiller** dekker alle kostnader ved utarbeiding av meldinger og konsekvensutredninger.
 - Myndighetene bærer sine egne saksbehandlingskostnader.
 - Forskriftshjemmelen i andre ledd gir grunnlag for den gjeldende KU-forskriften av 2017.
+
+---

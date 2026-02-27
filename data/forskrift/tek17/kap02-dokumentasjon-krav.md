@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_2
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -37,15 +37,16 @@ related:
   - tek17-kap4
 ---
 
+
 # Kapittel 2. Dokumentasjon for oppfyllelse av krav
 
 ## § 2-1. Dokumentasjon for oppfyllelse av krav. Generelt
 
-Det skal dokumenteres at kravene i forskriften er oppfylt i det ferdige byggverket.
+(1) Det skal dokumenteres at kravene i forskriften er oppfylt i det ferdige byggverket.
 
-Dokumentasjonen skal være skriftlig.
+(2) Dokumentasjonen skal være skriftlig.
 
-Oppfyllelse av krav og preaksepterte ytelser kan dokumenteres ved bruk av Norsk Standard eller likeverdig standard.
+(3) Oppfyllelse av krav og preaksepterte ytelser kan dokumenteres ved bruk av Norsk Standard eller likeverdig standard.
 
 ### Merknader
 
@@ -57,17 +58,13 @@ Oppfyllelse av krav og preaksepterte ytelser kan dokumenteres ved bruk av Norsk 
 
 ## § 2-2. Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering
 
-Kravene til ytelser som er gitt i forskriften skal oppfylles.
+(1) Kravene til ytelser som er gitt i forskriften skal oppfylles.
 
-Der kravene til ytelser ikke er gitt i forskriften, skal oppfyllelse av funksjonskravene dokumenteres enten:
+(2) Der kravene til ytelser ikke er gitt i forskriften, skal oppfyllelse av funksjonskravene i forskriften dokumenteres entenved bruk av preaksepterte ytelser, ellerved analyse som viser at ytelsene oppfyller funksjonskravene i forskriften.
 
-**a)** ved bruk av preaksepterte ytelser, eller
+(3) Dersom oppfyllelse av funksjonskravene i forskriften dokumenteres ved analyse, skal det påvises at den anvendte analysemetoden er egnet til og gyldig for formålet. Forutsetningene som legges til grunn skal være beskrevet og begrunnet. Analysen skal angi nødvendige sikkerhetsmarginer.
 
-**b)** ved analyse som viser at ytelsene oppfyller funksjonskravene.
-
-Dersom oppfyllelse dokumenteres ved analyse, skal det påvises at den anvendte analysemetoden er egnet til og gyldig for formålet. Forutsetningene som legges til grunn skal være beskrevet og begrunnet, og analysen skal angi nødvendige sikkerhetsmarginer.
-
-Dokumentasjonen skal beskrive hvordan byggverket skal utformes og hvilke ytelser som er lagt til grunn. De fastsatte ytelsene skal gi et tilstrekkelig underlag for detaljprosjekteringen.
+(4) Dokumentasjonen skal beskrive hvordan byggverket skal utformes og hvilke ytelser som er lagt til grunn. De fastsatte ytelsene skal gi et tilstrekkelig underlag for detaljprosjekteringen.
 
 ### Merknader
 
@@ -79,9 +76,9 @@ Dokumentasjonen skal beskrive hvordan byggverket skal utformes og hvilke ytelser
 
 ## § 2-3. Dokumentasjon for oppfyllelse av ytelser. Produksjonsunderlag
 
-Dokumentasjonen for oppfyllelse av ytelser skal beskrive de valgte løsninger og gi grunnlag for utførelsen. Produksjonsunderlaget skal angi produkter og utførelsesmetoder som er nødvendige for å oppnå de fastsatte ytelsene.
+(1) Det skal dokumenteres at de prosjekterte løsningene og produktspesifikasjonene oppfyller de fastsatte ytelsene.
 
-Produksjonsunderlaget skal inneholde tegninger, beskrivelser og beregninger i en slik detaljeringsgrad at det kan brukes som grunnlag for utførelsen.
+(2) Det skal utarbeides et produksjonsunderlag som er tilstrekkelig for utførelsen.
 
 ### Merknader
 
@@ -95,10 +92,10 @@ Produksjonsunderlaget skal inneholde tegninger, beskrivelser og beregninger i en
 
 Det skal dokumenteres at utførelsen og valgte produkter er i samsvar med produksjonsunderlaget.
 
-Produkter til byggverk skal ha dokumenterte egenskaper. Ved valg av produkter skal spesifikasjonene i produksjonsunderlaget være oppfylt. Produktdokumentasjonen, inklusiv monteringsanvisninger, skal foreligge i prosjektet.
-
 ### Merknader
 
 - Utførelsen dokumenteres ved det som er bygd, ved målinger og funksjonsprøving, i dagbøker, protokoller mv.
 - Aktuelle målinger omfatter blant annet **fuktmålinger**, **tetthetsmålinger** og **lydmålinger**.
 - Fotografier brukes for bygningsdeler som bygges inn og er vanskelig tilgjengelige for senere inspeksjon.
+
+---

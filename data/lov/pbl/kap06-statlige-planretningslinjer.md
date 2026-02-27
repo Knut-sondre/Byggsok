@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-4
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -37,11 +37,12 @@ related:
   - spr-strandsonen
 ---
 
+
 # Kapittel 6. Statlige planretningslinjer og planvedtak
 
-## § 6-1. Statlige planretningslinjer
+## § 6-1. Nasjonale forventninger til regional og kommunal planlegging
 
-Kongen kan stille opp mål og rammer og gi retningslinjer for den fysiske, økonomiske og sosiale utviklingen i fylker og kommuner som skal legges til grunn for planleggingen etter denne lov.
+For å fremme en bærekraftig utvikling skal Kongen hvert fjerde år utarbeide et dokument med nasjonale forventninger til regional og kommunal planlegging. Dette skal følges opp i planleggingen etter denne lov og legges til grunn for statens deltaking.
 
 ### Merknader
 
@@ -52,11 +53,15 @@ Kongen kan stille opp mål og rammer og gi retningslinjer for den fysiske, økon
 
 ---
 
-## § 6-2. Statlige planbestemmelser
+## § 6-2. Statlige planretningslinjer
 
-Kongen kan for et tidsrom av inntil ti år nedlegge forbud mot at det innenfor nærmere bestemte geografiske områder eller i hele landet blir iverksatt særskilt angitte bygge- eller anleggstiltak uten samtykke av departementet, eller bestemme at slike tiltak uten slikt samtykke bare kan iverksettes i samsvar med arealplan etter denne lov.
+Kongen kan gi statlige planretningslinjer for landet som helhet eller for et geografisk avgrenset område.
 
-Kongen kan forlenge forbudet med fem år av gangen.
+Statlige planretningslinjer skal legges til grunn ved:statlig, regional og kommunal planlegging etter loven her,enkeltvedtak som statlige, regionale og kommunale organer treffer etter loven her eller annen lovgivning.
+
+Forslag til statlige planretningslinjer skal sendes på høring med seks ukers frist for uttalelse før de vedtas.
+
+Departementet skal gjøre statlige planretningslinjer kjent for alle berørte offentlige organer, interesserte organisasjoner og institusjoner, og allmennheten.
 
 ### Merknader
 
@@ -67,13 +72,13 @@ Kongen kan forlenge forbudet med fem år av gangen.
 
 ---
 
-## § 6-3. Statlig arealplan
+## § 6-3. Statlige planbestemmelser
 
-Når gjennomføringen av viktige statlige eller regionale utbyggings-, anleggs- eller vernetiltak gjør det nødvendig, eller når andre samfunnsmessige hensyn tilsier det, kan departementet henstille til vedkommende kommune om å utarbeide arealdel til kommuneplan eller reguleringsplan etter lovens kapittel 11 og 12.
+Når det er nødvendig for å ivareta nasjonale eller regionale interesser, kan Kongen etter samråd med de berørte kommuner og regionale planmyndigheter for et tidsrom av inntil ti år nedlegge forbud mot at det innenfor nærmere avgrensede geografiske områder, eller i hele landet, blir iverksatt særskilt angitte bygge- eller anleggstiltak uten samtykke av departementet, eller bestemme at slike tiltak uten slikt samtykke bare kan iverksettes i samsvar med bindende arealdel av kommuneplan eller reguleringsplan etter denne lov. Kongen kan forlenge forbudet med fem år av gangen.
 
-Departementet kan selv utarbeide og vedta slik plan. Planen skal utarbeides i samarbeid med berørte kommuner og regionale myndigheter.
+Før vedtak fattes, skal forslag til bestemmelse sendes på høring og legges ut til offentlig ettersyn i de berørte kommuner med seks ukers frist for uttalelse, og gjøres tilgjengelig gjennom minst én avis som er alminnelig lest på stedet, og på internett.
 
-For slike planer gjelder de vanlige regler om behandlingsmåte og rettsvirkning av planer.
+Statlige planbestemmelser skal etter vedtak kunngjøres i Norsk Lovtidend og gjøres kjent for alle berørte offentlige organer, interesserte organisasjoner og institusjoner, og allmennheten.
 
 ### Merknader
 
@@ -84,13 +89,15 @@ For slike planer gjelder de vanlige regler om behandlingsmåte og rettsvirkning 
 
 ---
 
-## § 6-4. Statlig reguleringsplan
+## § 6-4. Statlig arealplan
 
-Staten kan utarbeide og vedta statlig reguleringsplan der det anses nødvendig for gjennomføring av viktige statlige eller regionale tiltak, eller der det foreligger andre samfunnsmessige hensyn som gjør det nødvendig.
+Når gjennomføringen av viktige statlige eller regionale utbyggings-, anleggs- eller vernetiltak gjør det nødvendig, eller når andre samfunnsmessige hensyn tilsier det, kan departementet henstille til vedkommende kommune om å utarbeide arealdel til kommuneplan eller reguleringsplan etter lovens kapittel 11 og 12.
 
-For statlige reguleringsplaner gjelder de vanlige regler om behandlingsmåte og rettsvirkning.
+På samme vilkår kan departementet selv utarbeide og vedta slik plan. Departementet trer da inn i myndigheten til kommunestyret. Vedkommende kommune plikter å gi departementet nødvendig bistand i arbeidet.
 
-Departementet kan bestemme at endelig konsesjon etter energiloven, vannressursloven eller vassdragsreguleringsloven uten videre skal ha virkning som statlig arealplan.
+Departementet kan i den enkelte sak bestemme at endelig konsesjon til kraftproduksjonsanlegg etter energiloven, vannressursloven eller vassdragsreguleringsloven uten videre skal ha virkning som statlig arealplan. Dette gjelder ikke for konsesjon til vindkraft- og solkraftanlegg på land etter energiloven § 3-1.
+
+Departementets vedtak om statlig arealplan kan ikke påklages.
 
 ### Merknader
 
@@ -98,3 +105,5 @@ Departementet kan bestemme at endelig konsesjon etter energiloven, vannressurslo
 - Brukes typisk for store infrastrukturprosjekter som vei, bane, energianlegg og militære anlegg.
 - Konsesjoner etter energilovgivningen kan gis virkning som statlig arealplan, noe som forenkler gjennomføringen av energiprosjekter.
 - Ordinære regler om behandlingsmåte gjelder, men det er departementet — ikke kommunestyret — som treffer planvedtaket.
+
+---

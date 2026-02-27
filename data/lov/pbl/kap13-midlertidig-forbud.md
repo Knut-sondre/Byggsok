@@ -17,7 +17,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-11
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -30,6 +30,7 @@ related:
   - pbl-kap12
   - pbl-kap16
 ---
+
 
 # Kapittel 13. Midlertidig forbud mot tiltak
 
@@ -52,9 +53,9 @@ Gjelder den påtenkte planen areal for omforming og fornyelse med hensynssone fo
 
 ---
 
-## § 13-2. Varighet
+## § 13-2. Varighet og frist
 
-Er planspørsmålet ikke endelig avgjort senest fire år etter at forbud er nedlagt, faller forbudet bort og tinglyst vedtak etter § 13-1 fjerde ledd skal slettes. Tidligere innsendte forslag til oppretting eller endring av eiendom og søknader om byggetillatelse tas straks opp til behandling og avgjørelse. Kommunen kan i tilfelle fastsette eiendomsgrenser og bebyggelsens beliggenhet, høyde og grad av utnytting.
+Er planspørsmålet ikke endelig avgjort senest fire år etter at forbud er nedlagt, faller forbudet bort og tinglyst vedtak etter § 13-1 tredje ledd skal slettes. Tidligere innsendte forslag til oppretting eller endring av eiendom og søknader om byggetillatelse tas straks opp til behandling og avgjørelse. Kommunen kan i tilfelle fastsette eiendomsgrenser og bebyggelsens beliggenhet, høyde og grad av utnytting.
 
 ### Merknader
 
@@ -65,13 +66,11 @@ Er planspørsmålet ikke endelig avgjort senest fire år etter at forbud er nedl
 
 ---
 
-## § 13-3. Fristforlengelse og innløsning
+## § 13-3. Fristforlengelse
 
-Kommunen kan i særlige tilfeller forlenge fristen etter § 13-2. Vedtak om forlengelse må treffes innen fristens utløp.
+Kommunen kan i særlige tilfeller forlenge fristen. Vedtak må treffes innen fristens utløp.
 
-Ved fristforlengelse kan kommunen eller departementet bestemme at berørte grunneiere, straks eller fra et bestemt tidspunkt, gis rett til å kreve innløsning som om eiendommen — eller den del av eiendommen som berøres av byggeforbudet — var blitt regulert til offentlig trafikkområde, friområde, fellesområde eller område angitt til omforming og fornyelse samt til statens, regionens og kommunens bygninger og gravplasser.
-
-Bestemmelsene i § 15-2 gis tilsvarende anvendelse.
+Ved fristforlengelse kan kommunen eller departementet bestemme at berørte grunneiere, straks eller fra et bestemt tidspunkt, gis rett til å kreve innløsning som om eiendommen – eller den del av eiendommen som berøres av byggeforbudet – var blitt regulert til offentlig trafikkområde, friområde, fellesområde eller område angitt til omforming og fornyelse samt til statens, regionens og kommunens bygninger og gravplasser. Bestemmelsene i § 15-2 gis tilsvarende anvendelse.
 
 ### Merknader
 
@@ -82,11 +81,9 @@ Bestemmelsene i § 15-2 gis tilsvarende anvendelse.
 
 ---
 
-## § 13-4. Statlig midlertidig forbud mot tiltak
+## § 13-4. Statlig bygge- og deleforbud
 
-I forbindelse med statlig planlegging etter §§ 6-3 og 6-4, herunder i forbindelse med vurdering av regional planbestemmelse, og for øvrig når særlige grunner foreligger, kan departementet treffe vedtak som nevnt i § 13-1 første ledd.
-
-Bestemmelsene i forvaltningsloven §§ 16 og 27 første og andre ledd gjelder i så fall tilsvarende i forhold til vedkommende kommune.
+I forbindelse med statlig planlegging etter §§ 6-3 og 6-4, herunder i forbindelse med vurdering av regional planbestemmelse, og for øvrig når særlige grunner foreligger, kan departementet treffe vedtak som nevnt i § 13-1 første ledd. Bestemmelsene i forvaltningsloven §§ 16 og 27 første og andre ledd gjelder i så fall tilsvarende i forhold til vedkommende kommune.
 
 ### Merknader
 
@@ -94,3 +91,5 @@ Bestemmelsene i forvaltningsloven §§ 16 og 27 første og andre ledd gjelder i 
 - Forvaltningslovens regler om forhåndsvarsling (§ 16) og underretning om vedtak (§ 27) gjelder overfor kommunen.
 - Bestemmelsen sikrer at statlige planinteresser kan ivaretas ved å forhindre tiltak som ville vanskeliggjort den statlige planleggingen.
 - Varighet og øvrige vilkår følger de samme reglene som for kommunale forbud etter §§ 13-2 og 13-3.
+
+---

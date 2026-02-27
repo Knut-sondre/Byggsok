@@ -27,7 +27,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-9
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -41,19 +41,16 @@ related:
   - tek17-kap7
 ---
 
+
 # Kapittel 28. Krav til byggetomta og ubebygd areal
 
 ## § 28-1. Byggegrunn, miljøforhold mv.
 
-Grunn kan bare bebygges, eller eiendom opprettes eller endres, dersom det er tilstrekkelig sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold. Det samme gjelder for flodbølge, stormflo, flom, ras, skred og annen naturfare.
+Grunn kan bare bebygges, eller eiendom opprettes eller endres, dersom det er tilstrekkelig sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold. Det samme gjelder for grunn som utsettes for fare eller vesentlig ulempe som følge av tiltak.
 
-Kommunen kan forby oppføring av byggverk eller sette særlige vilkår for byggetillatelse i områder som er eller kan bli utsatt for fare som nevnt i første ledd.
+For grunn som ikke er tilstrekkelig sikker, skal kommunen om nødvendig nedlegge forbud mot opprettelse eller endring av eiendom eller oppføring av byggverk, eller stille særlige krav til byggegrunn, bebyggelse og uteareal.
 
-Kommunen kan kreve at det foretas nødvendige undersøkelser av grunnens beskaffenhet og miljøforhold, herunder geotekniske undersøkelser, før byggetillatelse gis.
-
-For grunn som ikke er tilstrekkelig sikker, skal kommunen om nødvendig nedlegge forbud mot bebyggelse eller stille særlige krav til sikringstiltak.
-
-Departementet kan gi forskrifter om sikkerhet mot naturfare, herunder om kartlegging og dokumentasjon av fare.
+Departementet kan gi nærmere forskrifter om sikkerhetsnivå og krav til undersøkelser, sikringstiltak for person eller eiendom, dokumentasjon av tiltaket og særskilte sikringstiltak.
 
 ### Merknader
 
@@ -64,15 +61,11 @@ Departementet kan gi forskrifter om sikkerhet mot naturfare, herunder om kartleg
 
 ---
 
-## § 28-2. Sikringstiltak ved bygge- og gravearbeid
+## § 28-2. Sikringstiltak ved byggearbeid mv.
 
-Den som utfører bygge- eller gravearbeid plikter å sørge for at arbeidet ikke fører til skade på person eller eiendom, og at det gjennomføres slik at det ikke oppstår fare for skade på omgivelsene.
+Bygge- eller rivingsarbeid, graving, sprenging eller fylling kan ikke igangsettes uten at de ansvarlige på forhånd har truffet nødvendige tiltak for å sikre mot at skade kan oppstå på person eller eiendom, og for å opprettholde den offentlige trafikk.
 
-Arbeidet skal gjennomføres slik at nabogrunn og nærliggende byggverk ikke utsettes for skade eller ulempe utover det som er nødvendig.
-
-Kommunen kan stille krav om sikringstiltak, herunder spunting, avstivning, fundamentering og andre nødvendige tiltak for å hindre skade på omgivelsene.
-
-Dersom arbeidet kan medføre fare for skade på naboeiendommer, kan kommunen kreve at det gjennomføres tilstandsregistrering av nærliggende byggverk før arbeidet igangsettes.
+Maskiner, stillaser og alt utstyr for byggearbeid skal være forsvarlig innrettet og vedlikeholdt, og driften skal være ordnet slik at fare for liv og helse ikke oppstår. Kommunen kan gi de pålegg den finner påkrevd for at disse bestemmelser blir holdt, herunder om grunnundersøkelser.
 
 ### Merknader
 
@@ -85,11 +78,13 @@ Dersom arbeidet kan medføre fare for skade på naboeiendommer, kan kommunen kre
 
 ## § 28-3. Tiltak på nabogrunn
 
-Dersom det er nødvendig for å gjennomføre et tiltak etter denne lov, kan kommunen gi tillatelse til at tiltakshaveren foretar nødvendige tiltak på nabogrunn. Tillatelse kan bare gis dersom naboen er varslet og det ikke foreligger andre rimelige alternativer.
+Dersom byggverk kan bli utsatt for skade som følge av vannsig, overvann, ras eller utglidning fra nabogrunn, kan kommunen tillate at nødvendige forebyggende tiltak foretas på nabogrunnen.
 
-Tiltakshaver plikter å erstatte skade og ulempe som tiltak på nabogrunn påfører naboen.
+Kommunen kan tillate at nabogrunn i nødvendig utstrekning blir brukt for utføring av bygge- og vedlikeholdsarbeid – herunder atkomst – når arbeidet enten ikke lar seg utføre på annen måte, eller andre løsninger etter kommunens skjønn vil medføre vesentlig økte kostnader. Kommunen kan også tillate at skorstein som støter inntil naboens eiendom, festes til vegg eller tak på denne, eller at atkomst til skorstein skjer over taket på naboeiendom.
 
-Kommunen kan sette vilkår for tillatelsen, herunder om tidsbegrensning, omfang og istandsetting etter endt arbeid.
+Kommunen kan sette vilkår for tillatelsen, herunder at det på forhånd blir stilt slik sikkerhet som kommunen bestemmer.
+
+Erstatning til eiere av nabogrunn for eventuelle utgifter, skader og ulemper fastsettes om nødvendig ved skjønn. Er sikringstiltak som nevnt i første ledd nødvendig som følge av at naboen har forsømt sin plikt til å lede bort vannet eller å forebygge ras eller utglidning, kan naboen ved skjønn pålegges å erstatte tiltakshaverens kostnader, skade og ulempe.
 
 ### Merknader
 
@@ -100,11 +95,13 @@ Kommunen kan sette vilkår for tillatelsen, herunder om tidsbegrensning, omfang 
 
 ---
 
-## § 28-4. Gjerde
+## § 28-4. Sikring ved gjerde
 
-Eier av bebygd eiendom kan i samsvar med reguleringsplan settes opp gjerde mot naboeiendom og mot veg. Kommunen kan pålegge eier å sette opp gjerde eller annen lukking mot veg av hensyn til trafikksikkerheten.
+I tettbebygd strøk og i områder hvor det er bestemt i plan, skal tomt være forsynt med gjerde mot veg, når den ikke er fullt utbygd til veglinje. Utenfor tettbebygd strøk kan kommunen påby at tomt skal ha gjerde mot veg.
 
-Der det er regulert at gjerde skal settes opp, plikter eier å følge dette. Gjerdet skal utformes slik at det ikke er til fare eller urimelig ulempe.
+Kommunen kan frita for plikt til gjerde med mindre vegmyndighet finner at det bør være gjerde i medhold av veglova § 44.
+
+Bestemmelsen gjelder tilsvarende for eksisterende byggverk.
 
 ### Merknader
 
@@ -115,13 +112,9 @@ Der det er regulert at gjerde skal settes opp, plikter eier å følge dette. Gje
 
 ---
 
-## § 28-5. Orden på ubebygd areal. Sikringstiltak
+## § 28-5. Orden på og bruk av ubebygd areal. Sikringstiltak ved byggverk mv.
 
-Eier eller bruker av ubebygd areal plikter å holde arealet i ryddig og forsvarlig stand.
-
-Kommunen kan gi pålegg om opprydding, sikring eller vedlikehold av ubebygd areal dersom arealet utgjør en fare for helse, sikkerhet eller er til vesentlig ulempe for omgivelsene.
-
-Kommunen kan kreve at ubebygd areal sikres med gjerde eller annen innhegning dersom det er nødvendig for å hindre fare.
+Ubebygd areal i bebygde områder skal holdes i ryddig og ordentlig stand. Kommunen kan forby lagring eller annen bruk av ubebygd areal, når det etter kommunens skjønn vil gjøre opphold eller ferdsel farlig, virke sterkt skjemmende eller være til vesentlig ulempe. Der forhold ved lagring og annen bruk eller terreng i nærheten av byggverk kan gjøre opphold og ferdsel farlig, kan kommunen pålegge eier å gjennomføre sikringstiltak.
 
 ### Merknader
 
@@ -134,11 +127,11 @@ Kommunen kan kreve at ubebygd areal sikres med gjerde eller annen innhegning der
 
 ## § 28-6. Sikring av basseng, brønn og dam
 
-Eier av basseng, brønn, dam eller lignende innretning som er tilgjengelig for allmennheten eller barn, plikter å sørge for forsvarlig sikring mot drukning og andre ulykker.
+Basseng og brønn skal til enhver tid være sikret slik at personer hindres fra å falle i dem. Brønn eller dam som antas å medføre særlig fare for barn, kan kommunen pålegge gjenfylt eller sikret på annen måte innen en fastsatt frist. Kommunen kan ikke pålegge gjenfylling dersom brønn eller dam er påkrevd av hensyn til vannforsyning eller overvannshåndtering. Dammer som faller inn under vannressursloven, skal sikres etter reglene i vannressursloven.
 
-Kommunen kan gi pålegg om sikring og kan kreve innretningen gjenfylt eller fjernet dersom den utgjør fare.
+Grunneieren er ansvarlig for at anlegg er sikret som nevnt i første ledd. Er grunnen bortleid mer enn to år, påhviler ansvaret leieren eller festeren. Blir anleggene bare brukt av noen som ikke er ansvarlig etter foranstående regler, påhviler ansvaret brukeren.
 
-Departementet kan gi forskrift om sikring av basseng, brønn og dam.
+Departementet kan gi forskrifter med krav til sikkerhetsnivå og sikringstiltak for basseng, brønn og dam.
 
 ### Merknader
 
@@ -151,11 +144,15 @@ Departementet kan gi forskrift om sikring av basseng, brønn og dam.
 
 ## § 28-7. Den ubebygde del av tomta. Fellesareal
 
-Den ubebygde del av tomta skal opparbeides i samsvar med plan og tillatelse. Opparbeidelsen omfatter atkomst, parkering, lekeplasser, uteoppholdsarealer, beplantning og andre krav fastsatt i plan.
+Uteareal skal innenfor sin funksjon være universelt utformet i samsvar med forskrifter gitt av departementet. Uteareal for arbeidsbygg skal være universielt utformet i samsvar med forskrift gitt av departementet.
 
-For bygninger med felles bruk kan kommunen stille krav om fellesareal, herunder om lekeplass, uteoppholdsareal og renovasjonsanlegg.
+Uteareal på tomta skal gjennom størrelse, utforming og beliggenhet mv. sikre forsvarlig oppholdssted i det fri for beboerne og i nødvendig utstrekning muliggjøre lek, rekreasjon, avkjørsel og parkering av biler, motorsykler, sykler o.l. Opparbeidet uteareal på tomta skal kunne brukes av alle innenfor tillatelsens formål. Kommunen kan godta at fellesareal avsettes for flere eiendommer.
 
-Kommunen kan fastsette frist for ferdigstillelse av utearealene og kan kreve at det stilles sikkerhet for opparbeidelsen.
+Det kan bestemmes i kommuneplanen at kommunen kan samtykke i at det i stedet for parkeringsplass på egen grunn eller på fellesareal blir innbetalt et beløp for hver manglende plass til kommunen for bygging av parkeringsanlegg. Kommunestyret bestemmer hvilke satser som til enhver tid skal gjelde. Innbetalte beløp kan bare benyttes til opparbeiding av offentlige parkeringsanlegg.
+
+Bestemmelsen i første til tredje ledd gjelder tilsvarende ved bruksendring.
+
+Departementet kan gi forskrifter om rammene for anvendelse av denne bestemmelsen, herunder bruk av midler innbetalt etter tredje ledd.
 
 ### Merknader
 
@@ -168,7 +165,7 @@ Kommunen kan fastsette frist for ferdigstillelse av utearealene og kan kreve at 
 
 ## § 28-8. Forskrifter om ivaretakelse av miljø
 
-Departementet kan gi forskrift om krav til miljøtiltak ved oppføring, riving og endring av bygninger og andre tiltak etter denne lov, herunder om håndtering av avfall, forurensning og annen miljøpåvirkning.
+Departementet gir forskrifter for ivaretakelse av miljø, herunder naturmangfold, i forhold som omfattes av dette kapittelet.
 
 ### Merknader
 
@@ -181,7 +178,7 @@ Departementet kan gi forskrift om krav til miljøtiltak ved oppføring, riving o
 
 ## § 28-9. Forskrift om inndeling av campingplasser i parseller og etablering av branngater
 
-Departementet kan gi forskrift om inndeling av campingplasser i parseller og etablering av branngater, herunder om krav til avstand mellom enheter, atkomstveger og brannsikring.
+Departementet kan gi forskrift om inndeling av campingplasser i parseller, etablering av branngater på campingplasser og bredden på branngatene.
 
 ### Merknader
 
@@ -194,13 +191,11 @@ Departementet kan gi forskrift om inndeling av campingplasser i parseller og eta
 
 ## § 28-10. Håndtering av overvann
 
-Tiltak etter kapittel 20 skal ha forsvarlig håndtering av overvann slik at det ikke oppstår fare for skade eller vesentlig ulempe for omgivelsene.
+Tiltakshaver skal gjennomføre tiltak slik at overvann i størst mulig grad infiltreres eller fordrøyes på eiendommen. Forsvarlig avledning skal sikres og opparbeides så langt det er nødvendig. Første og andre punktum gjelder så langt ikke annet er bestemt i arealplan.
 
-Kommunen kan gi pålegg om tiltak for å håndtere overvann på en forsvarlig måte, herunder om etablering av lokal overvannshåndtering, fordrøyning eller andre tiltak for å redusere avrenning.
+Kommunen kan avslå tiltak som ikke oppfyller kravene i første ledd.
 
-Kommunen kan i reguleringsplan eller ved byggetillatelse fastsette krav til håndtering av overvann, herunder om infiltrasjon, fordrøyning, avledning og bortledning.
-
-Departementet kan gi forskrift om krav til håndtering av overvann.
+Departementet kan gi forskrift om hva som omfattes av kravene i første ledd, blant annet om hvilke overvannsmengder som skal håndteres.
 
 ### Merknader
 

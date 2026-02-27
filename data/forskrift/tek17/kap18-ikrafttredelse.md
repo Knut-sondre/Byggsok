@@ -15,7 +15,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_16
 source_name: Lovdata
 date: "2017-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -27,13 +27,16 @@ related:
   - tek17-kap17
 ---
 
+
 # Kapittel 18. Ikrafttredelse og overgangsbestemmelser
 
 ## § 18-1. Ikrafttredelse
 
-Forskriften trer i kraft 1. juli 2017. Fra samme tidspunkt oppheves forskrift 26. mars 2010 nr. 489 om tekniske krav til byggverk (Byggteknisk forskrift — TEK10).
+(1) Forskriften trer i kraft 1. juli 2017.
 
-Endringer i forskriften trer i kraft fra den dato som er fastsatt i den enkelte endringsforskrift. For endringer som innfører nye eller skjerpede krav, gjelder overgangsbestemmelsene i § 18-2.
+(2) Fra samme tidspunkt oppheves forskrift 26. mars 2010 nr. 489 om tekniske krav til byggverk.
+
+(3) Fra 1. juli 2021 oppheves § 8-10 Plassering av byggverk.
 
 ### Merknader
 
@@ -45,20 +48,14 @@ Endringer i forskriften trer i kraft fra den dato som er fastsatt i den enkelte 
 
 ## § 18-2. Overgangsbestemmelser
 
-For tiltak der søknad om tillatelse er mottatt av kommunen før forskriftens ikrafttredelse, kan tiltakshaver velge å følge kravene i TEK10 i stedet for TEK17.
+(1) For søknader som kommer inn til kommunen før 1. januar 2019 kan tiltakshaver velge om hele tiltaket skal følge denne forskriften eller bestemmelsene i forskrift 26. mars 2010 nr. 489 om tekniske krav til byggverk. Der tiltakshaver velger byggteknisk forskrift (TEK10) skal dette fremgå av søknad om tillatelse til tiltak.
 
-For endringer i enkeltbestemmelser gjelder følgende:
-
-**a)** Krav som endres ved endringsforskrift, får en overgangsperiode der tiltakshaver kan velge å følge de tidligere kravene. Overgangsperiodens lengde fastsettes i den enkelte endringsforskrift, normalt ett år fra ikrafttredelsen.
-
-**b)** Kravet om klimagassregnskap etter kapittel 17 gjelder for tiltak der søknad om tillatelse er sendt kommunen etter 1. juli 2023. For tiltak omsøkt før denne dato gjelder ikke kravet.
-
-**c)** For tiltak der det er gitt rammetillatelse før ikrafttredelsen av nye krav, kan tiltakshaver velge å følge kravene som gjaldt på tidspunktet for rammetillatelsen, forutsatt at igangsettingstillatelse søkes innen rimelig tid.
-
-Tiltakshaver skal opplyse i søknaden hvilket regelverk som legges til grunn for prosjekteringen.
+(2) Kommunen kan etter søknad tillate at forskrift 26. mars 2010 nr. 489 om tekniske krav til byggverk legges til grunn også for søknader som kommer inn etter 1. januar 2019. Dette gjelder kun for tiltak der prosjektering er påbegynt før 1. juli 2017 og der bruk av forskriften vil føre til omfattende og kostbare endringer.
 
 ### Merknader
 
 - Overgangsbestemmelsene gir tiltakshaver forutberegnelighet ved at prosjektering som er påbegynt etter gjeldende regelverk, ikke må gjøres om ved forskriftsendring.
 - Valgfriheten mellom nytt og gammelt regelverk i overgangsperioden forutsetter at hele det valgte regelverket følges — det er ikke adgang til å «plukke» enkeltbestemmelser fra hvert regelverk.
 - Kommunen skal påse at søknaden opplyser hvilket regelverk som er lagt til grunn, og kontrollere at tiltaket er prosjektert etter det valgte regelverket i sin helhet.
+
+---

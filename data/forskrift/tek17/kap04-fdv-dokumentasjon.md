@@ -22,7 +22,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_4
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -33,15 +33,14 @@ related:
   - tek17-kap2
 ---
 
+
 # Kapittel 4. Dokumentasjon for forvaltning, drift og vedlikehold (FDV)
 
 ## § 4-1. Dokumentasjon for driftsfasen
 
-Ansvarlig prosjekterende og ansvarlig utførende skal, innenfor sitt ansvarsområde, fremlegge nødvendig dokumentasjon for ansvarlig søker som grunnlag for hvordan igangsetting, forvaltning, drift og vedlikehold av byggverket, tekniske installasjoner og anlegg skal utføres på en tilfredsstillende måte.
+(1) Ansvarlig prosjekterende og ansvarlig utførende skal, innenfor sitt ansvarsområde, framlegge den nødvendige dokumentasjonen for ansvarlig søker. Dokumentasjonen skal gi grunnlag for hvordan igangsetting, forvaltning, drift og vedlikehold av byggverket, tekniske installasjoner og anlegg skal utføres på en tilfredsstillende måte.
 
-I tilfeller der slik dokumentasjon åpenbart er overflødig, bortfaller kravet.
-
-Ansvarlig søker skal påse at FDV-dokumentasjonen er samordnet og overlevert til eier mot kvittering.
+(2) I tilfeller der slik dokumentasjon åpenbart er overflødig, bortfaller kravet.
 
 ### Merknader
 
@@ -55,10 +54,10 @@ Ansvarlig søker skal påse at FDV-dokumentasjonen er samordnet og overlevert ti
 
 Dokumentasjon for driftsfasen skal overleveres til og oppbevares av eier av byggverket.
 
-Eier skal sørge for at dokumentasjonen oppbevares på en betryggende måte og at den holdes oppdatert ved endringer i bruksforutsetninger eller ved fysiske endringer i løpet av byggverkets levetid.
-
 ### Merknader
 
 - **Eier** har ansvaret for oppbevaring og ajourhold av FDV-dokumentasjonen gjennom hele byggverkets levetid.
 - Ved eierskifte skal FDV-dokumentasjonen overleveres til ny eier.
 - Dokumentasjonen skal oppdateres ved endringer, f.eks. ved ombygging, bruksendring eller utskifting av tekniske installasjoner.
+
+---

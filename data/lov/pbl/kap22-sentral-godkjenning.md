@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-3
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -34,19 +34,14 @@ related:
   - sak10-kap11
 ---
 
+
 # Kapittel 22. Sentral godkjenning av foretak
 
 ## § 22-1. Sentral godkjenning for ansvarsrett
 
-Foretak kan søke om sentral godkjenning for ansvarsrett.
+Sentral godkjenning for ansvarsrett gis til foretak som er kvalifisert til å påta seg oppgaven som ansvarlig søker etter § 23-4, ansvarlig prosjekterende etter § 23-5, ansvarlig utførende etter § 23-6 eller ansvarlig kontrollerende etter § 23-7, og som oppfyller krav gitt i forskrift etter § 22-3. Godkjenning gis i forskjellige tiltaksklasser.
 
-Sentral godkjenning gis til foretak som oppfyller krav fastsatt i forskrift etter § 22-3.
-
-Sentral godkjenning gis av det organet som departementet bestemmer.
-
-Sentral godkjenning er frivillig. Kommunen kan ikke kreve sentral godkjenning som vilkår for å gi ansvarsrett.
-
-Foretak med sentral godkjenning skal legge ved godkjenningsbevis ved erklæring om ansvarsrett. Kommunen skal legge sentral godkjenning til grunn, med mindre det foreligger forhold som gjør det nødvendig å foreta en ny vurdering av foretakets kvalifikasjoner.
+Sentral godkjenning for ansvarsrett gis av det godkjenningsorgan som departementet bestemmer. Vedtak om godkjenning registreres i et sentralt, åpent register.
 
 ### Merknader
 
@@ -57,13 +52,11 @@ Foretak med sentral godkjenning skal legge ved godkjenningsbevis ved erklæring 
 
 ---
 
-## § 22-2. Tilbaketrekking av sentral godkjenning
+## § 22-2. Tilbaketrekking av sentral godkjenning for ansvarsrett
 
-Sentral godkjenning skal trekkes tilbake dersom godkjenningsorganet finner at foretaket ikke lenger oppfyller kravene for godkjenning.
+Sentral godkjenning for ansvarsrett skal trekkes tilbake ved alvorlige eller gjentatte overtredelser av bestemmelser eller tillatelser gitt i eller i medhold av denne lov. Sentral godkjenning for ansvarsrett skal også trekkes tilbake dersom godkjent foretak ikke lenger innehar de nødvendige kvalifikasjoner for å ha godkjenning for ansvarsrett. Før det treffes vedtak om tilbaketrekking, skal foretaket gis varsel med frist til å uttale seg. Når særlig formildende hensyn gjør seg gjeldende, kan tilbaketrekking av sentral godkjenning for ansvarsrett likevel utelates. Ved mindre alvorlige overtredelser kan det gis advarsel.
 
-Sentral godkjenning kan trekkes tilbake dersom foretaket i vesentlig grad har unnlatt å oppfylle sine plikter etter plan- og bygningslovgivningen, eller har unnlatt å etterkomme pålegg gitt med hjemmel i plan- og bygningslovgivningen.
-
-Vedtak om tilbaketrekking kan påklages til den instans departementet bestemmer.
+Tilbaketrekking av sentral godkjenning for ansvarsrett kan skje inntil foretaket ved ny søknad kan dokumentere at det forhold som forårsaket tilbaketrekking er rettet og vilkårene for godkjenning for øvrig er tilstede.
 
 ### Merknader
 
@@ -74,19 +67,13 @@ Vedtak om tilbaketrekking kan påklages til den instans departementet bestemmer.
 
 ---
 
-## § 22-3. Forskrift om krav for sentral godkjenning
+## § 22-3. Forskrifter om sentral godkjenning
 
-Departementet kan gi forskrift om krav for å få og beholde sentral godkjenning, herunder om:
+Departementet kan gi forskrift om krav for å få sentral godkjenning, herunder krav om betalt skatt og merverdiavgift, oppfyllelse av krav i arbeidsmiljøloven og allmenngjøringsloven, revisjon av kvalitetssikringssystemer og andre forhold som er egnet til å vise foretakenes evne og vilje til lovlydig virksomhet. Departementet kan gi forskrift om at den sentrale godkjenningen også kan inneholde opplysninger om foretakenes forsikringer, godkjenninger foretakene har etter andre ordninger mv.
 
-a) krav til foretakets organisasjon og kvalifikasjoner, herunder krav til utdanning og praksis
+Departementet kan gi forskrift om sentral godkjenning av foretak som ikke skal være ansvarlig etter § 20-3 for alle arbeider som har direkte tilknytning til prosjektering, utførelse og ferdigstillelse av bygge- og anleggstiltak. Slik godkjenning forutsetter at foretaket dokumenterer relevant fagutdanning. Det kan stilles krav som nevnt i første ledd.
 
-b) krav til foretakets kvalitetssikringssystem
-
-c) godkjenningsområder og tiltaksklasser
-
-d) godkjenningens varighet og fornyelse
-
-e) gebyr for behandling av søknad om sentral godkjenning
+Departementet kan gi forskrift om saksbehandlingen av søknader om sentral godkjenning, tilbaketrekking, ordningens omfang og organisering, tidsfrister for behandling av søknader om sentral godkjenning og konsekvenser av fristoverskridelse. Departementet kan gi forskrift om innholdet i registeret over sentralt godkjente foretak. Departementet kan gi forskrift om gebyr for sentral godkjenning. Gebyret skal ikke overskride selvkost.
 
 ### Merknader
 
@@ -96,11 +83,17 @@ e) gebyr for behandling av søknad om sentral godkjenning
 
 ---
 
-## § 22-4. Overtredelsesgebyr
+## § 22-4. Overtredelsesgebyr for brudd på reglene om sentral godkjenning for ansvarsrett
 
-Godkjenningsorganet kan ilegge foretak med sentral godkjenning overtredelsesgebyr ved overtredelse av bestemmelser gitt i eller i medhold av denne loven.
+Departementet kan ilegge overtredelsesgebyr til foretak som forsettlig eller uaktsomtgir uriktige eller villedende opplysninger, eller unnlater å gi nødvendige opplysninger, i forbindelse med søknad om sentral godkjenning eller tilsyn med sentralt godkjent foretak, ellerbenytter merke for sentralt godkjente foretak uten å ha rett til det.
 
-Departementet kan gi forskrift om overtredelsesgebyr, herunder om utmåling, renter og registrering av vedtak om overtredelsesgebyr i et sentralt register.
+Når overtredelse som kan medføre overtredelsesgebyr, er begått av noen som har handlet på vegne av et foretak, ilegges overtredelsesgebyret foretaket. Dette gjelder selv om det ikke kan anvendes overtredelsesgebyr mot noen enkeltperson.
+
+Foretaket skal gis et skriftlig forhåndsvarsel før overtredelsesgebyr ilegges, og gis anledning til å uttale seg innen en frist på minst 3 uker.
+
+Overtredelsesgebyret tilfaller staten. Oppfyllelsesfristen er 4 uker fra vedtaket ble truffet, med mindre annet er fastsatt i vedtaket. Endelig vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg.
+
+Departementet skal gi forskrifter med nærmere regler om gjennomføring av denne bestemmelsen, herunder utmåling, renter og registrering av ilagt overtredelsesgebyr. Det skal fastsettes et maksimumsbeløp for overtredelsesgebyret.
 
 ### Merknader
 
@@ -110,22 +103,14 @@ Departementet kan gi forskrift om overtredelsesgebyr, herunder om utmåling, ren
 
 ---
 
-## § 22-5. Saksbehandling og organisering
+## § 22-5. Forskrifter om byggesaksbehandlingen for sentralt godkjente foretak
 
-Departementet kan gi forskrift om saksbehandling og organisering av ordningen med sentral godkjenning, herunder om:
-
-a) godkjenningsorganets organisering, oppgaver og myndighet
-
-b) behandling av søknader, klager og tilbaketrekking
-
-c) føring av register over foretak med sentral godkjenning
-
-d) offentliggjøring av opplysninger om foretak med sentral godkjenning
-
-e) varslingsplikt for kommunen overfor godkjenningsorganet
+Departementet kan gi forskrifter om at tiltak etter § 20-2 som forestås av sentralt godkjente foretak kan behandles etter særskilte regler. Forskriftene kan blant annet angi at tiltakene helt eller delvis unntas fra krav om uavhengig kontroll etter kapittel 24.
 
 ### Merknader
 
 - DiBK fører et offentlig tilgjengelig register over foretak med sentral godkjenning.
 - Kommunene har en **varslingsplikt** til godkjenningsorganet dersom de avdekker forhold ved foretak med sentral godkjenning.
 - Registeret er tilgjengelig på nett og gir transparens for tiltakshavere og myndigheter.
+
+---

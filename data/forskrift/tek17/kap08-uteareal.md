@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_6
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -36,15 +36,12 @@ related:
   - tek17-kap12
 ---
 
+
 # Kapittel 8. Opparbeidet uteareal
 
 ## § 8-1. Opparbeidet uteareal
 
-Opparbeidet uteareal skal utformes slik at det er egnet til sitt formål og tilrettelagt for den forutsatte bruken.
-
-Opparbeidet uteareal skal ha tilstrekkelig omfang og kvalitet tilpasset bygningens funksjon.
-
-Uteareal skal utformes slik at det oppnås god og hensiktsmessig visuell og fysisk tilgjengelighet.
+Opparbeidet uteareal skal utformes slik at det er tilstrekkelig egnet til sin funksjon.
 
 ### Merknader
 
@@ -55,17 +52,9 @@ Uteareal skal utformes slik at det oppnås god og hensiktsmessig visuell og fysi
 
 ## § 8-2. Opparbeidet uteareal med krav om universell utforming
 
-For følgende bygninger og anlegg skal opparbeidet uteareal og atkomst til disse ha universell utforming slik det følger av bestemmelsene i dette kapitlet:
+(1) Følgende opparbeidet uteareal skal være universelt utformet slik det følger av bestemmelser i forskriften:uteareal for allmennhetenuteareal for boligbygning med krav om heisuteareal for byggverk for publikumuteareal for arbeidsbygning.
 
-**a)** Bygning med krav om universell utforming av byggverk etter § 12-1.
-
-**b)** Uteoppholdsareal for allmennheten.
-
-**c)** Anlegg for persontransport (holdeplasser, terminaler o.l.).
-
-**d)** Parkeringsareal i tilknytning til bygninger og anlegg som nevnt i bokstav a til c.
-
-Kravet om universell utforming gjelder så langt det er praktisk mulig på den aktuelle eiendommen.
+(2) Første ledd gjelder ikke der utearealet eller deler av utearealet etter sin funksjon er uegnet for personer med funksjonsnedsettelse.
 
 ### Merknader
 
@@ -76,11 +65,15 @@ Kravet om universell utforming gjelder så langt det er praktisk mulig på den a
 
 ## § 8-3. Uteoppholdsareal
 
-Uteoppholdsareal skal ha tilfredsstillende solforhold, gode lokalklimatiske forhold og være skjermet mot forurensning, støy og annen helsefare.
+(1) Uteoppholdsarealer skal etter sin funksjon være egnet for rekreasjon, lek og aktiviteter for ulike aldersgrupper.
 
-Uteoppholdsareal skal plasseres og utformes slik at det er egnet for rekreasjon, lek og aktiviteter for ulike aldersgrupper.
+(2) Uteoppholdsarealer skal plasseres og utformes slik at det oppnås god kvalitet med hensyn tilsol- og lysforholdstøy- og annen miljøbelastning.
 
-For boligbygning med krav om heis etter § 12-3, skal det avsettes tilstrekkelig og egnet areal for lek og opphold.
+(3) Uteoppholdsarealer skal utformes slik at personer ikke utsettes for farer. Følgende skal minst være oppfylt:Lekearealer skal avskjermes mot trafikk.Nivåforskjeller skal sikres slik at fallskader forebygges.
+
+(4) Basseng, brønn eller lignende i uteoppholdsarealer skal sikres med gjerde, overdekking eller tilsvarende avstenging for å hindre at personer faller i dem.
+
+(5) Følgende gjelder i tillegg for uteoppholdsarealer med krav om universell utforming:Opparbeidet areal avsatt til lek og rekreasjon skal ha et horisontalt felt med fast dekke på minimum 1,6 m x 1,6 m som muliggjør deltakelse og likestilt bruk.Opparbeidet utendørs nivåforskjell skal være merket visuelt og taktilt.Stolper, rekkverk og lignende skal ha synlig kontrast til omgivelsene.Det skal være plass for rullestol der det anlegges sitteplasser.Opparbeidet badeplass skal være utstyrt eller utformet slik at det er lett å komme seg ned i og opp av vannet.
 
 ### Merknader
 
@@ -91,11 +84,9 @@ For boligbygning med krav om heis etter § 12-3, skal det avsettes tilstrekkelig
 
 ## § 8-4. Generelle krav til gangatkomst og ganglinjer
 
-Gangatkomst og ganglinjer skal være sikre og dimensjonert for forutsatt ferdsel og bruk. De skal ha jevnt og sklisikkert underlag og være fri for hindringer.
+(1) Gangatkomster skal være sikre og dimensjonert for forventet ferdsel og transport.
 
-Gangatkomst og ganglinjer skal kunne brukes av alle hele året. Stigning skal ikke være brattere enn 1:20 for ganglinjer til bygning med krav om universell utforming. For ganglinjer over 3,0 m lengde med stigning brattere enn 1:20 skal det være hvileplan.
-
-Gangatkomst skal ha fri bredde på minst 1,5 m. For kortere strekninger kan bredden reduseres til minst 0,9 m.
+(2) Sentrale ganglinjer som går over åpne arealer på større plasser og torg som skal være universelt utformet, skal ha tydelig avgrenset gangsone eller ledelinje. Mønstre i gategrunnen skal ikke gi villedende retningsinformasjon.
 
 ### Merknader
 
@@ -106,11 +97,13 @@ Gangatkomst skal ha fri bredde på minst 1,5 m. For kortere strekninger kan bred
 
 ## § 8-5. Gangatkomst til bygning med boenhet
 
-Gangatkomst til bygning med boenhet skal være trinnfri og ha fri bredde på minst 1,5 m. For kortere strekninger kan bredden reduseres til minst 0,9 m.
+(1) Gangatkomster til bygning med boenhet skalvære trinnfrieha stigning som ikke er brattere enn 1:15, unntatt for strekninger inntil 5,0 m som kan ha stigning som ikke er brattere enn 1:12ha hvileplan med lengde minimum 1,5 m for hver 1,0 m høydeforskjell.
 
-Gangatkomst til bygning med boenhet som har alle hovedfunksjoner på inngangsplanet, kan ha stigning inntil 1:15 for strekning inntil 3,0 m og stigning inntil 1:12 for strekning inntil 0,6 m.
+(2) Er terrenget for bratt til at det er mulig å oppfylle kravet til stigningsforhold, gjelder ikke første ledd for bygning med boenhet uten krav om heis.
 
-Kravet om trinnfrihet gjelder ikke gangatkomst til bygning med boenhet uten krav om heis eller tilgjengelig boenhet.
+(3) Gangatkomster til bygning med krav om tilgjengelig boenhet skal ha fri bredde på minimum 1,6 m. Fri bredde kan være minimum 1,4 m på strekninger inntil 5,0 m.
+
+(4) Gangatkomster til bygning med boenhet med krav om heis skal i tillegg hafri bredde minimum 1,8 m, unntatt for strekninger inntil 5,0 m som kan ha fri bredde minimum 1,4 mtverrfall på maksimum 1:50fast og sklisikkert dekkevisuell og taktil avgrensingnødvendig belysning.
 
 ### Merknader
 
@@ -121,13 +114,9 @@ Kravet om trinnfrihet gjelder ikke gangatkomst til bygning med boenhet uten krav
 
 ## § 8-6. Gangatkomst til byggverk med krav om universell utforming
 
-Gangatkomst til byggverk med krav om universell utforming skal være trinnfri.
+(1) Gangatkomster til byggverk med krav om universell utforming skalvære trinnfrieha stigning som ikke er brattere enn 1:15, unntatt for strekninger inntil 5,0 m som kan ha stigning som ikke er brattere enn 1:12ha hvileplan på minimum 1,6 m x 1,6 m for hver 1,0 m høydeforskjellha fri bredde minimum 1,8 m, unntatt for strekninger inntil 5,0 m som kan ha fri bredde minimum 1,4 mha tverrfall på maksimum 1:50ha fast og sklisikkert dekkeha visuell og taktil avgrensingha nødvendig belysning.
 
-Gangatkomst skal ha fri bredde på minst 1,8 m. For kortere strekninger kan bredden reduseres til minst 1,4 m.
-
-Stigning skal ikke være brattere enn 1:20. For strekninger inntil 3,0 m kan stigningen være inntil 1:12. For hver 0,6 m høydeforskjell skal det være hvileplan på minst 1,6 m x 1,6 m.
-
-Gangatkomsten skal ha tydelig visuell og taktil avgrensning. Retningsendringer skal markeres taktilt.
+(2) Der terrenget er for bratt til at kravet om stigningsforhold i første ledd bokstav b kan oppnås, skal stigningen være maksimum 1:10.
 
 ### Merknader
 
@@ -138,9 +127,11 @@ Gangatkomsten skal ha tydelig visuell og taktil avgrensning. Retningsendringer s
 
 ## § 8-7. Gangatkomst til uteoppholdsareal med krav om universell utforming
 
-Gangatkomst til uteoppholdsareal med krav om universell utforming etter § 8-2 skal oppfylle kravene i § 8-6.
+(1) Gangatkomster til uteoppholdsareal med krav om universell utforming skalvære trinnfrieha stigning som ikke er brattere enn 1:15, unntatt strekninger inntil 5,0 m som kan ha stigning som ikke er brattere enn 1:12ha hvileplan på minimum 1,6 m x 1,6 m for hver 1,0 m høydeforskjellha fri bredde minimum 1,8 m, unntatt for strekninger inntil 5,0 m som kan ha fri bredde minimum 1,4 mha tverrfall på maksimum 1:50ha fast og sklisikkert dekkeha visuell og taktil avgrensing.
 
-Det skal finnes minst én trinnfri tilgang til uteoppholdsarealet. Arealet skal ha tydelig visuell og taktil avgrensning.
+(2) Dersom flere uteoppholdsarealer har samme funksjon, er det tilstrekkelig at minst ett av disse har gangatkomst som oppfyller kravene i første ledd bokstav b. Øvrige gangatkomster skal ha stigning maksimum 1:10.
+
+(3) Der terrenget er for bratt til at kravet om stigningsforhold i første ledd bokstav b kan oppnås, skal stigningen være maksimum 1:10.
 
 ### Merknader
 
@@ -151,13 +142,15 @@ Det skal finnes minst én trinnfri tilgang til uteoppholdsarealet. Arealet skal 
 
 ## § 8-8. Parkeringsplass, annet oppstillingsareal og kjøreatkomst
 
-Parkeringsplasser, oppstillingsareal og kjøreatkomst skal utformes slik at de er hensiktsmessige og sikre.
+(1) Bygning med boenhet med krav om heis, byggverk med krav om universell utforming og uteareal for allmennheten, skal ha tilstrekkelig antall parkeringsplasser for forflytningshemmede der det er stilt krav om parkering i eller i medhold av plan- og bygningsloven. For disse parkeringsplassene gjelder følgende:Parkeringsplassen skal være nær hovedinngang.Parkeringsplassen skal ha tilfredsstillende belysning.Parkeringsplassen skal være tydelig skiltet og merket.
 
-Ved bygning med krav om universell utforming og ved felles parkeringsanlegg for boligbygning med krav om tilgjengelig boenhet, skal det avsettes et tilstrekkelig antall parkeringsplasser med universell utforming.
+(2) Bygning med boenhet med krav om heis, byggverk med krav om universell utforming og uteareal for allmennheten, skal ha tilstrekkelig oppstillingsareal for rullestol, barnevogn og lignende tilpasset byggverkets og utearealets størrelse og funksjon.
 
-Parkeringsplasser for forflytningshemmede skal ha bredde på minst 4,5 m og lengde på minst 6,0 m, og skal ligge nær hovedinngang.
+(3) Bygning med krav om tilgjengelig boenhet og byggverk med krav om universell utforming, der det ikke er stilt krav om parkering i eller i medhold av plan- og bygningsloven, skal ha tilfredsstillende kjøreatkomst.
 
-Kjøreatkomst til parkeringsareal skal ha tilstrekkelig bredde og fri høyde for forutsatt bruk.
+(4) Der det er stilt krav om parkering i eller i medhold av plan- og bygningsloven skal parkeringsplass klargjøres med føringsvei og plass for elektrisk infrastruktur for ladeanlegg til elbil.
+
+(5) Fjerde ledd gjelder ikke forfritidsbolig som ikke har kjøreatkomstbyggverk som ikke er koblet til strømnettettiltak på eksisterende byggverk som ikke er hovedombygginghovedombygging der kostnaden for oppfyllelse av kravet i fjerde ledd overstiger syv prosent av totalkostnaden ved hovedombyggingen.
 
 ### Merknader
 
@@ -168,21 +161,9 @@ Kjøreatkomst til parkeringsareal skal ha tilstrekkelig bredde og fri høyde for
 
 ## § 8-9. Trapp i uteareal
 
-Trapp i uteareal skal ha jevn stigning, sklisikkert underlag og håndlist.
+(1) Trapper i utearealer skal være lette og sikre å gå i.
 
-Trapp med krav om universell utforming skal ha:
-
-**a)** Jevn stigningsvinkel med opptrinn mellom 0,15 m og 0,18 m.
-
-**b)** Inntrinn på minst 0,28 m.
-
-**c)** Taktil oppmerksomhetsindikator ved topp og bunn.
-
-**d)** Synlig kontrastmarkering på trappenesene.
-
-**e)** Håndlist på begge sider i høyde 0,8 m og 0,9 m. Håndlist skal føres 0,3 m forbi øverste og nederste trinn.
-
-**f)** Fri bredde på minst 1,2 m mellom håndlistene.
+(2) Trapper i utearealer med krav om universell utforming skal i tillegg hajevn stigning og samme høyde på opptrinnhåndløper på begge sider som følger hele trappeløpet og avsluttes med avrundet kant etter første og siste trinntaktilt og visuelt farefelt foran det øverste trinnetoppmerksomhetsfelt foran og inntil det nederste trinnetsynlig kontrastmarkering på trappeforkanten på de øvrige inntrinnene.
 
 ### Merknader
 
@@ -191,11 +172,13 @@ Trapp med krav om universell utforming skal ha:
 
 ---
 
-## § 8-10. Plassering av byggverk (opphevet)
+## § 8-10. (Opphevet)
 
-Bestemmelsen er opphevet.
+*Opphevet*
 
 ### Merknader
 
 - § 8-10 om plassering av byggverk ble **opphevet** ved endringsforskrift.
 - Krav til plassering av byggverk følger nå av plan- og bygningsloven § 29-4 og kommuneplanbestemmelser.
+
+---

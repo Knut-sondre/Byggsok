@@ -22,7 +22,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_11
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -33,15 +33,24 @@ related:
   - tek17-kap14
 ---
 
+
 # Kapittel 13. Inneklima og helse
 
 ## § 13-1. Generelle krav til ventilasjon
 
-Byggverk skal ha ventilasjon tilpasset rommenes forurensningsbelastning slik at tilfredsstillende luftkvalitet sikres. Ventilasjonssystemet skal tilføre ren uteluft og fjerne forurensninger fra inneluft.
+(1) Bygningen skal ha ventilasjon som sikrer tilfredsstillende luftkvalitet ved atventilasjonen er tilpasset rommenes utforming, forutsatte bruk, forurensnings- og fuktbelastningluftkvaliteten i bygningen er tilfredsstillende med hensyn til luktinneluften ikke inneholder forurensning i konsentrasjoner som kan gi helseskade eller irritasjon.
 
-Ventilasjonsanlegget skal utformes slik at det ikke tilfører forurensninger til inneluften, herunder støv, mikroorganismer, lukt og helseskadelige stoffer. Luftinntak skal plasseres slik at forurenset luft ikke trekkes inn.
+(2) Bygningen og bygningens ventilasjonsanlegg skal plasseres og utformes slik at tilluftskvaliteten sikres. Uteluft som ikke har tilfredsstillende kvalitet, skal renses før den tilføres bygningen for å forebygge helseskade eller fare for tilsmussing av ventilasjonsinstallasjoner.
 
-Ventilasjonsanlegget skal være tilgjengelig for inspeksjon, renhold og vedlikehold. Filtre og kanaler skal kunne rengjøres eller skiftes.
+(3) Ventilasjonen skal være tilpasset forurensningsbelastning fra personer.
+
+(4) Luft skal ikke føres fra rom med lavere krav til luftkvalitet til rom med høyere krav til luftkvalitet.
+
+(5) Luftinntaket og avkastet skal utformes og plasseres slik at forurensning fra avkastet ikke tilbakeføres til inntaket og slik at luften ved inntaket er minst mulig forurenset.
+
+(6) Omluft skal ikke benyttes dersom den forurenser rom hvor mennesker er til stede.
+
+(7) Produkter til byggverk skal gi ingen eller lav forurensning til inneluften.
 
 ### Merknader
 
@@ -52,11 +61,13 @@ Ventilasjonsanlegget skal være tilgjengelig for inspeksjon, renhold og vedlikeh
 
 ## § 13-2. Ventilasjon i boligbygning
 
-Boligbygning skal ha ventilasjon som gir en frisklufttilførsel på minimum 1,2 m³ per time per m² gulvareal, alternativt 26 m³ per time per person i oppholdssoner.
+(1) Boenheter skal ha ventilasjon som sikrer en gjennomsnittlig frisklufttilførsel på minimum 1,2 m3 per time per m2 gulvareal når boenheten er bebodd.
 
-Kjøkken skal ha avtrekksmulighet med kapasitet på minimum 108 m³/t ved forsert drift. Bad og toalett skal ha avtrekk med minimum 54 m³/t ved forsert drift og 15 m³/t ved grunnventilasjon.
+(2) Soverom skal tilføres minimum 26 m3 friskluft per time per planlagt sengeplass når rommet er i bruk.
 
-Soverom skal ha tilstrekkelig ventilasjon til å opprettholde god luftkvalitet gjennom natten. Luftmengden skal minimum tilsvare 26 m³ per time per soveplass.
+(3) Rom som ikke er beregnet for varig opphold skal ha ventilasjon som sikrer minimum 0,7 m3 friskluft per time per m2 gulvareal.
+
+(4) Kjøkken, toalett og våtrom skal ha avtrekk med tilfredsstillende effektivitet.
 
 ### Merknader
 
@@ -67,11 +78,11 @@ Soverom skal ha tilstrekkelig ventilasjon til å opprettholde god luftkvalitet g
 
 ## § 13-3. Ventilasjon i byggverk for publikum og arbeidsbygning
 
-Byggverk for publikum og arbeidsbygninger skal ha mekanisk ventilasjon dimensjonert etter rommenes brukskategori og antall personer. Minimum frisklufttilførsel skal være 26 m³ per time per person pluss et tillegg for materialer og inventar.
+(1) Frisklufttilførsel på grunn av forurensninger fra personer med lett aktivitet skal være minimum 26 m3 per time per person. Ved annet aktivitetsnivå enn lett aktivitet, skal frisklufttilførselen tilpasses slik at luftkvaliteten blir tilfredsstillende.
 
-Ventilasjonssystemet skal kunne reguleres etter behov, herunder behovsstyring basert på tilstedeværelse, CO₂-nivå eller luftfuktighet der dette er hensiktsmessig.
+(2) Frisklufttilførsel på grunn av forurensning fra materialer, produkter og installasjoner skal være minimum2,5 m3 per time per m2 gulvareal når bruksenheten eller rommene er i bruk0,7 m3 per time per m2 gulvareal når bruksenheten eller rommene ikke er i bruk.
 
-I forsamlingslokaler og lokaler med varierende personbelastning skal ventilasjonen dimensjoneres for maksimal personbelastning, med mulighet for reduksjon ved lavere belastning.
+(3) Rom med forurensende aktiviteter og prosesser skal ha tilstrekkelig avtrekk til at det opprettholdes tilfredsstillende luftkvalitet.
 
 ### Merknader
 
@@ -82,9 +93,11 @@ I forsamlingslokaler og lokaler med varierende personbelastning skal ventilasjon
 
 ## § 13-4. Termisk inneklima
 
-Byggverk skal utformes slik at det oppnås tilfredsstillende termisk inneklima. Romtemperaturen skal kunne opprettholdes på et nivå tilpasset rommets funksjon uten utilfredsstillende trekk, strålingsubalanse eller store temperatursvingninger.
+(1) Termisk inneklima i rom for varig opphold skal tilrettelegges ut fra hensynet til helse og tilfredsstillende komfort ved forutsatt bruk.
 
-Byggverk skal utformes med tilstrekkelig varmeisolasjon, og oppvarmingsanlegget skal kunne gi tilfredsstillende temperatur i hele bygningen. Kjølebehov skal begrenses gjennom tiltak som solavskjerming, bygningsorientering og naturlig ventilasjon der det er hensiktsmessig.
+(2) I rom for varig opphold skal minst ett vindu eller én dør kunne åpnes mot det fri og til uteluft.
+
+(3) Annet ledd gjelder ikke for rom i arbeids- og publikumsbygg der åpningsbare vinduer er uønsket ut fra bruken.
 
 ### Merknader
 
@@ -95,9 +108,11 @@ Byggverk skal utformes med tilstrekkelig varmeisolasjon, og oppvarmingsanlegget 
 
 ## § 13-5. Radon
 
-Bygning med rom for varig opphold skal utformes med radonforebyggende tiltak slik at gjennomsnittlig radonkonsentrasjon i inneluft ikke overstiger 200 Bq/m³.
+(1) I bygning med rom for varig opphold skal årsmiddelverdi for radonkonsentrasjon ikke overstige 200 Bq/m3 .
 
-Bygning skal prosjekteres og utføres med radonsperre mot grunnen. Der det er grunn til å anta høye radonverdier i grunnen, skal det i tillegg legges til rette for installasjon av radonbrønn eller tilsvarende tiltak for trykkreduksjon under bygningen.
+(2) Bygning med rom for varig opphold skalha radonsperre mot grunnen, ogvære tilrettelagt for trykkreduserende tiltak i grunnen under bygningen som kan aktiveres når radonkonsentrasjonen i inneluften overstiger 100 Bq/m3 .
+
+(3) Annet ledd gjelder ikke dersom det kan dokumenteres at tiltakene er unødvendige for å tilfredsstille kravet i første ledd.
 
 ### Merknader
 
@@ -108,11 +123,13 @@ Bygning skal prosjekteres og utføres med radonsperre mot grunnen. Der det er gr
 
 ## § 13-6. Lyd og vibrasjoner
 
-Byggverk skal utformes slik at lyd- og vibrasjonsforhold blir tilfredsstillende med hensyn til helse og brukernes behov. Bygningskonstruksjoner som skiller ulike bruksenheter eller rom med ulike lydkrav, skal ha tilstrekkelig lydisolasjon.
+(1) Lydforhold skal være tilfredsstillende for personer som oppholder seg i byggverk og på uteoppholdsareal avsatt for rekreasjon og lek. Krav til lydforhold gjelder ut fra forutsatt bruk, og kan oppfylles ved å tilfredsstille lydklasse C i Norsk Standard NS 8175:2012 Lydforhold i bygninger Lydklasser for ulike bygningstyper.
 
-Tekniske installasjoner skal utformes og monteres slik at de ikke gir plagsom lyd eller vibrasjoner i rom for varig opphold.
+(2) For studentboliger som omfattes av § 1-2 sjette og sjuende ledd, er det tilstrekkelig luftlydisolasjon mellom rom for varig opphold i boenhet og fellesareal eller kommunikasjonsvei, dersom veid feltmålt lydreduksjonstall R'w er minimum 45 desibel.
 
-For boligbygninger og byggverk med krav til universell utforming gjelder lydklasse C i NS 8175 som minstekrav.
+(3) Vibrasjonsforhold skal være tilfredsstillende for personer som oppholder seg i byggverk og på uteoppholdsareal avsatt for rekreasjon og lek.
+
+(4) I byggverk for publikum og arbeidsbygning skal det være lyd- og taleoverføringsutstyr, med mindre det kan dokumenteres at dette er unødvendig for å oppnå god taleforståelse. Inngangen til rom med forsterket lyd- og taleoverføring skal være tydelig merket.
 
 ### Merknader
 
@@ -123,9 +140,11 @@ For boligbygninger og byggverk med krav til universell utforming gjelder lydklas
 
 ## § 13-7. Lys
 
-Rom for varig opphold skal ha tilfredsstillende tilgang på dagslys. Det skal dokumenteres at rommet har tilstrekkelig dagslysforhold, enten ved beregning av gjennomsnittlig dagslysfaktor på minimum 2,0 % eller ved at rommet har en glassflate mot det fri som utgjør minimum 10 % av bruksarealet.
+(1) Byggverk skal ha tilfredsstillende tilgang på lys.
 
-Belysning skal tilpasses rommets funksjon. I arbeidsbygg og publikumsbygg skal det vurderes om dagslysnivået er tilstrekkelig til å redusere behovet for kunstig belysning.
+(2) Rom for varig opphold skal ha tilfredsstillende tilgang på dagslys.
+
+(3) Annet ledd gjelder ikke for rom i arbeidsbygning og byggverk for publikum der den forutsatte bruken tilsier noe annet.
 
 ### Merknader
 
@@ -136,9 +155,9 @@ Belysning skal tilpasses rommets funksjon. I arbeidsbygg og publikumsbygg skal d
 
 ## § 13-8. Utsyn
 
-Rom for varig opphold i bolig skal ha vindu som gir tilfredsstillende utsyn. Vinduet skal ha brystningshøyde og plassering som gir utsyn for sittende person.
+(1) Rom for varig opphold skal ha vindu som gir tilfredsstillende utsyn.
 
-Vinduer som kun gir dagslys gjennom overlys eller høytsittende vinduer uten utsyn, oppfyller ikke kravet alene.
+(2) Første ledd gjelder ikke for rom i arbeidsbygning og byggverk for publikum der den forutsatte bruken tilsier noe annet.
 
 ### Merknader
 
@@ -149,9 +168,7 @@ Vinduer som kun gir dagslys gjennom overlys eller høytsittende vinduer uten uts
 
 ## § 13-9. Generelle krav om fukt
 
-Byggverk skal prosjekteres og utføres slik at fukt ikke fører til skade på konstruksjoner eller materialer, eller gir helseskadelige forhold for brukerne. Bygningsdeler skal ha så lav fuktighet at det ikke oppstår risiko for mugg, råte eller annen biologisk nedbrytning.
-
-Ved valg av materialer og konstruksjonsløsninger skal det tas hensyn til de fuktpåkjenninger bygningsdelen kan bli utsatt for gjennom bygningens levetid.
+Grunnvann, overvann, nedbør, bruksvann og luftfuktighet skal ikke trenge inn og gi fuktskader, soppdannelse eller andre hygieniske problemer.
 
 ### Merknader
 
@@ -162,9 +179,7 @@ Ved valg av materialer og konstruksjonsløsninger skal det tas hensyn til de fuk
 
 ## § 13-10. Fukt fra grunnen
 
-Byggverk skal sikres mot fuktinntrengning fra grunnen. Grunnmur, gulv på grunn og andre bygningsdeler mot grunnen skal ha fuktsikring tilpasset grunnforholdene.
-
-Drenering skal utføres slik at grunnvannet holdes under underkant gulv og underkant grunnmur. Dreneringssystemet skal dimensjoneres for de stedlige grunnforholdene og nedbørsmengdene.
+Rundt bygningsdeler under terreng og under gulvkonstruksjoner på bakken, skal det treffes nødvendige tiltak for å lede bort sigevann og hindre at fukt trenger inn i konstruksjonene.
 
 ### Merknader
 
@@ -175,9 +190,7 @@ Drenering skal utføres slik at grunnvannet holdes under underkant gulv og under
 
 ## § 13-11. Overvann
 
-Byggverk og byggegrunn skal sikres mot skade fra overvann. Terreng rundt byggverket skal ha tilstrekkelig fall fra bygningen, og overvann skal ledes bort slik at det ikke trenger inn i bygningen eller skader konstruksjoner.
-
-Det skal tas hensyn til forventede klimaendringer med økt nedbørsintensitet ved dimensjonering av tiltak for overvannshåndtering.
+Terreng rundt byggverk skal ha tilstrekkelig fall fra byggverket dersom ikke andre tiltak er utført for å lede bort overvann, inkludert takvann.
 
 ### Merknader
 
@@ -188,9 +201,11 @@ Det skal tas hensyn til forventede klimaendringer med økt nedbørsintensitet ve
 
 ## § 13-12. Nedbør
 
-Bygningens tak, vegger, vinduer, dører og andre bygningsdeler som er utsatt for nedbør, skal utformes slik at nedbør ikke trenger inn og skader konstruksjoner eller gir fuktproblemer innvendig.
+(1) Fasadekledning, vindu, dør og installasjon som går gjennom vegg, skal utformes slik at nedbør som trenger inn blir drenert bort og fukt kan tørke ut uten at det oppstår skader.
 
-Taktekkingen skal tåle de klimapåkjenninger som er forventet på stedet. Beslag, gjennomføringer og overganger mellom ulike bygningsdeler skal utføres vanntett.
+(2) Tak skal prosjekteres og utføres med tilstrekkelig fall og avløp slik at regn og smeltevann renner av. Nedbør, snøsmelting og ising skal ikke føre til skader på byggverket.
+
+(3) I luftede takkonstruksjoner, hvor det kan oppstå kondens på undersiden av taktekning, eller der taktekning ikke er tilstrekkelig tett til å hindre inntrenging av vann, skal den underliggende konstruksjonen beskyttes med vanntett undertak.
 
 ### Merknader
 
@@ -201,9 +216,7 @@ Taktekkingen skal tåle de klimapåkjenninger som er forventet på stedet. Besla
 
 ## § 13-13. Fukt fra inneluft
 
-Bygningskonstruksjoner skal utformes slik at fukt fra inneluft ikke skader konstruksjonen. Dampsperre eller lufttette sjikt skal plasseres slik at kondensdannelse i konstruksjonen unngås.
-
-Våtrom og andre rom med høy fuktproduksjon skal ha tilstrekkelig ventilasjon til å fjerne overskuddsfukt.
+Bygningsdeler og konstruksjoner skal prosjekteres og utføres slik at det ikke oppstår fuktskader på grunn av kondensert vanndamp fra inneluften.
 
 ### Merknader
 
@@ -214,9 +227,7 @@ Våtrom og andre rom med høy fuktproduksjon skal ha tilstrekkelig ventilasjon t
 
 ## § 13-14. Byggfukt
 
-Materialer og konstruksjoner som bygges inn skal ha så lav fuktighet at det ikke oppstår risiko for skader i den ferdige konstruksjonen. Det skal legges til rette for tilstrekkelig uttørking av byggfukt.
-
-Materialer som er utsatt for nedbør under byggeperioden, skal beskyttes mot oppfukting eller gis tilstrekkelig tid til uttørking før de lukkes inne.
+Produkter og konstruksjoner skal være så tørre ved innbygging eller forsegling at det ikke oppstår problemer med soppdannelse, nedbrytning av organiske materialer eller økt avgassing.
 
 ### Merknader
 
@@ -227,11 +238,11 @@ Materialer som er utsatt for nedbør under byggeperioden, skal beskyttes mot opp
 
 ## § 13-15. Våtrom og rom med vanninstallasjoner
 
-Våtrom skal ha sluk, vannbestandig gulv med fall til sluk, og vanntett overflate på vegger og gulv som er utsatt for vannsøl og vannsprut. Membran skal legges på gulv og vegger i hele våtsonen.
+(1) Våtrom skal prosjekteres og utføres slik at det ikke oppstår skade på konstruksjoner og produkter på grunn av bruksvann, vannsøl, lekkasjevann og kondens.
 
-Rom med vanninstallasjoner som ikke er våtrom, skal ha gulv som tåler vannsøl og oversvømmelse. Det skal legges til rette for at lekkasje fra installasjoner oppdages og kan ledes til sluk eller avløp.
+(2) I våtrom skal følgende minst være oppfylt:Rommet skal ha sluk.Gulv skal ha tilstrekkelig fall til sluk slik at bruksvann ledes bort.Lekkasjevann skal synliggjøres og ledes til sluk.Bakenforliggende konstruksjoner som kan påvirkes negativt av fukt, skal være beskyttet av et egnet vanntett sjikt. Gjennomføringer skal ikke svekke tettheten.
 
-Rør i bygning skal ha tilstrekkelig frostsikring og mulighet for inspeksjon og utskifting uten unødvendig inngrep i bærende konstruksjoner.
+(3) I øvrige rom med vanninstallasjoner gjelder:Gulv og vegger som kan bli utsatt for vannsøl, lekkasjevann eller kondens, skal utføres med fuktbestandige materialer.Rommet skal utformes slik at eventuell lekkasje synliggjøres.Bygningsdeler med innebygd sisterne eller lignende skal sikres mot fuktinntrengning fra lekkasje fra installasjonen.
 
 ### Merknader
 
@@ -242,9 +253,11 @@ Rør i bygning skal ha tilstrekkelig frostsikring og mulighet for inspeksjon og 
 
 ## § 13-16. Rengjøring før bygningen tas i bruk
 
-Byggverk skal rengjøres grundig før det tas i bruk. Rengjøringen skal omfatte fjerning av byggestøv og forurensninger fra byggeperioden, herunder ventilasjonskanaler, overflater og tilgjengelige hulrom.
+Overflater i rom, kanaler og lignende skal være rengjort før bygningen tas i bruk. Overflatene skal være frie for synlig støv og fett.
 
 ### Merknader
 
 - Formålet er å sikre at brukerne ikke utsettes for helsefarlige stoffer eller partikler fra byggeperioden.
 - Ventilasjonskanaler og aggregater skal rengjøres og filtre skiftes før innflytting.
+
+---

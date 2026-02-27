@@ -22,7 +22,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-8
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -34,15 +34,18 @@ related:
   - pbl-kap29
 ---
 
+
 # Kapittel 27. Tilknytning til infrastruktur
 
 ## § 27-1. Vannforsyning
 
-Bygning med rom for varig opphold, herunder boliger, fritidsboliger, lokaler for arbeidsopphold og publikumsbygg, kan ikke føres opp eller tas i bruk til slikt opphold med mindre det er tilfredsstillende adgang til hygienisk betryggende drikkevann, samt slokkevann.
+Bygning må ikke føres opp eller tas i bruk til opphold for mennesker eller dyr med mindre det er forsvarlig adgang til hygienisk betryggende og tilstrekkelig drikkevann, samt slokkevann. Det samme gjelder opprettelse eller endring av eiendom for slik bebyggelse. Rettighet til å føre vannledning over annens grunn, alternativt til å knytte seg til felles ledningsnett, skal være sikret ved tinglyst dokument eller på annen måte som kommunen godtar som tilfredsstillende.
 
-Hvor offentlig vannforsyning går over eller langs eiendommen, eller i veg som støter til den, eller over nærliggende areal, skal bygningen knyttes til denne vannforsyningen. Kommunen kan i andre tilfeller kreve slik tilknytning når særlige hensyn tilsier det.
+Når offentlig vannledning går over eiendommen eller i veg som støter til den, eller over nærliggende areal, skal bygning som ligger på eiendommen knyttes til vannledningen. Vil dette etter kommunens skjønn være forbundet med uforholdsmessig stor kostnad, eller særlige hensyn tilsier det, kan kommunen godkjenne en annen ordning.
 
-Kommunen kan godkjenne annen ordning enn tilknytning til offentlig vannledning, dersom tiltakshaveren godtgjør at vannforsyningen er tilstrekkelig og hygienisk betryggende.
+Kommunen kan i andre tilfeller enn nevnt i andre ledd, kreve at bygningen skal knyttes til offentlig vannledning når særlige hensyn tilsier det.
+
+Reglene i andre og tredje ledd gjelder også for eksisterende byggverk.
 
 ### Merknader
 
@@ -55,11 +58,15 @@ Kommunen kan godkjenne annen ordning enn tilknytning til offentlig vannledning, 
 
 ## § 27-2. Avløp
 
-Bygning med rom for varig opphold, herunder boliger, fritidsboliger, lokaler for arbeidsopphold og publikumsbygg, kan ikke føres opp eller tas i bruk til slikt opphold med mindre det er tilfredsstillende avløp for sanitært avløpsvann og overvann.
+Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal bortleding av avløpsvann være sikret og i samsvar med forurensningsloven. Rettighet til å føre avløpsledning over annens grunn, alternativt til å knytte seg til felles ledningsnett, skal være sikret ved tinglyst dokument eller på annen måte som kommunen godtar som tilfredsstillende.
 
-Hvor offentlig avløpsledning går over eller langs eiendommen, eller i veg som støter til den, eller over nærliggende areal, skal bygningen knyttes til denne avløpsledningen. Kommunen kan i andre tilfeller kreve slik tilknytning når særlige hensyn tilsier det.
+Når offentlig avløpsledning går over eiendommen eller i veg som støter til den, eller over nærliggende areal, skal bygning som ligger på eiendommen, knyttes til avløpsledningen. Vil dette etter kommunenes skjønn være forbundet med uforholdsmessig stor kostnad eller særlige hensyn tilsier det, kan kommunen godkjenne en annen ordning.
 
-Kommunen kan godkjenne annen ordning enn tilknytning til offentlig avløpsledning, dersom tiltakshaveren godtgjør at avløpsløsningen er tilfredsstillende med hensyn til forurensning.
+Kommunen kan i andre tilfeller enn nevnt i andre ledd, kreve at bygningen skal knyttes til avløpsledning når særlige hensyn tilsier det.
+
+Reglene i andre og tredje ledd gjelder også for eksisterende byggverk.
+
+Før oppføring av bygning blir godkjent, skal avledning av grunn- og drensvann være sikret. Tilsvarende gjelder ved vedlikehold av drenering for eksisterende byggverk.
 
 ### Merknader
 
@@ -70,13 +77,9 @@ Kommunen kan godkjenne annen ordning enn tilknytning til offentlig avløpslednin
 
 ---
 
-## § 27-3. Tilknytning til private vann- og avløpsanlegg
+## § 27-3. Tilknytning til eksisterende private anlegg
 
-Når offentlig vann- og avløpsledning ikke finnes, kan kommunen godkjenne tilknytning til private ledningsanlegg som tilfredsstiller kravene i §§ 27-1 og 27-2.
-
-Eier av privat ledningsanlegg plikter å la andre knytte seg til anlegget når det kan skje uten urimelig kostnad eller ulempe for eieren. Dersom det ikke oppnås enighet om vilkårene, fastsettes disse av kommunen.
-
-Kommunen kan pålegge eier av privat ledningsanlegg å utbedre anlegget dersom dette er nødvendig for at tilknytning etter andre ledd skal kunne skje.
+Plan- og bygningsmyndigheten kan tillate tilknytning til private vann- og avløpsanlegg. Eieren av anlegget kan i så fall kreve at den som blir tilknyttet anlegget foretar eller betaler de utvidelser og forandringer av anlegg som tilknytningen gjør nødvendig, eller at det blir stilt sikkerhet for dette. Eieren kan i tillegg kreve refusjon for de opprinnelige anleggsutgiftene og senere oppgraderinger. Kostnadene og refusjonen fastsettes ved skjønn. Utgiftene til skjønnet bæres av den som blir tilknyttet anlegget.
 
 ### Merknader
 
@@ -89,13 +92,9 @@ Kommunen kan pålegge eier av privat ledningsanlegg å utbedre anlegget dersom d
 
 ## § 27-4. Atkomst
 
-Bygning må ikke føres opp eller tas i bruk med mindre det er sikret lovlig atkomst til byggetomten og target av teknisk infrastruktur.
+Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal byggetomta enten være sikret lovlig atkomst til veg som er åpen for alminnelig ferdsel eller ved tinglyst dokument eller på annen måte være sikret vegforbindelse som kommunen godtar som tilfredsstillende. Avkjørsel fra offentlig veg må være godkjent av vedkommende vegmyndighet, jf. veglova §§ 40 til 43.
 
-Atkomsten skal være sikret til offentlig vei enten over egen grunn eller ved tinglyst rett over annen manns grunn.
-
-Der det er nødvendig med ny avkjøring eller endring av eksisterende avkjøring fra offentlig veg, kan byggetillatelse ikke gis uten at vegmyndigheten har gitt tillatelse etter veglova.
-
-Kommunen kan godkjenne en annen ordning, herunder midlertidig atkomstløsning, når særlige hensyn foreligger og forsvarlig atkomst er sikret.
+Dersom vegforbindelse etter kommunens skjønn ikke kan skaffes uten uforholdsmessig vanske eller utgift, kan kommunen godta en annen ordning.
 
 ### Merknader
 
@@ -108,9 +107,9 @@ Kommunen kan godkjenne en annen ordning, herunder midlertidig atkomstløsning, n
 
 ## § 27-5. Fjernvarmeanlegg
 
-I områder der det er gitt konsesjon for fjernvarme etter energiloven, kan kommunen vedta at nye bygninger skal tilknyttes fjernvarmeanlegget.
+Hvis et byggverk skal oppføres innenfor et konsesjonsområde for fjernvarme, og tilknytningsplikt for tiltaket er bestemt i plan, skal byggverket knyttes til fjernvarmeanlegget.
 
-Kommunen kan gjøre unntak fra tilknytningsplikten der tiltakshaveren dokumenterer at en alternativ løsning vil være miljømessig bedre enn fjernvarme.
+Kommunen kan gjøre helt eller delvis unntak fra tilknytningsplikten der det dokumenteres at bruk av alternative løsninger for tiltaket vil være miljømessig bedre enn tilknytning.
 
 ### Merknader
 
@@ -123,7 +122,7 @@ Kommunen kan gjøre unntak fra tilknytningsplikten der tiltakshaveren dokumenter
 
 ## § 27-6. Forskrifter om tilknytning
 
-Departementet kan gi forskrifter om tilknytning til infrastruktur, herunder om krav til dokumentasjon av at vilkårene i §§ 27-1 til 27-5 er oppfylt.
+Departementet kan gi forskrifter til §§ 27-1 til 27-5, herunder om tiltak som kan kreves tilknyttet til fjernvarmeanlegg og tilrettelegging for bruk av fjernvarme.
 
 ### Merknader
 

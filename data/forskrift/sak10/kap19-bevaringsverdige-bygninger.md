@@ -23,28 +23,31 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_19
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 related:
   - pbl-kap31
 ---
 
+
 # Kapittel 19. Pålegg om utbedring av bevaringsverdige bygninger
 
 ## § 19-1. Formål
 
-Bestemmelsene har som formål å **sikre bevaringsverdige bygninger mot forfall**. Kommunen kan gripe inn der eier forsømmer vedlikeholdet slik at bygningens bevaringsverdi er truet.
+Bygninger med høy bevaringsverdi skal ikke gå tapt på grunn av unnlatt sikring eller istandsetting. De verdier slike bygninger representerer skal ivaretas innenfor en økonomisk forsvarlig ramme.
 
 ---
 
 ## § 19-2. Pålegg om dokumentasjon, forhåndskonferanse, tilsyn
 
-Kommunen kan pålegge eier å:
+Der det er påviselig at tilstanden til en bevaringsverdig bygning er slik at det kan være aktuelt med pålegg etter denne forskrift, kan kommunen kreve de opplysninger av bygningens eier som er nødvendig for å vurdere grunnlaget for pålegg, og hva pålegget skal gå ut på.
 
-- Fremlegge **dokumentasjon** om bygningens tilstand
-- Gjennomføre **forhåndskonferanse** med kommunen om nødvendige tiltak
-- Gi kommunen tilgang for **tilsyn** med bygningens tilstand
+Kommunen skal tilby forhåndskonferanse. Plan- og bygningsloven § 21-1 og forskriften § 6-1 om forhåndskonferanse gis tilsvarende anvendelse.
+
+Dokumentasjonen skal vise bygningens tilstand og angi hvilke tiltak som kan iverksettes for å bringe bygningen til en tilstand som i tilstrekkelig grad ivaretar bevaringsverdiene. Eier eller den ansvarlige skal gis anledning til å fremme alternative forslag til bruk og utbedring, eventuelt riving, og skal fremlegge fremdriftsplan for gjennomføringen. Tiltakene kan omfatte bygningens eksteriør, samt fundament, bærende konstruksjoner, og andre bygnings- og vedlikeholdsmessige forhold med betydning for bevaring av bygningen.
+
+Ved utferdigelse av pålegg om dokumentasjon skal det settes rimelig frist for utarbeidelse av dokumentasjonen.
 
 ### Merknader
 
@@ -54,11 +57,9 @@ Kommunen kan pålegge eier å:
 
 ## § 19-3. Bevaringsverdige bygninger
 
-Som bevaringsverdige bygninger regnes:
+Følgende bygninger som etter plan- og bygningsloven er gitt bevaringsstatus, er å anse som bevaringsverdige etter denne forskrift:bygninger i område regulert til spesialområde for bevaring etter plan- og bygningsloven (1985) § 25 første ledd nr. 6,bygninger som etter plan- og bygningsloven § 11-8 annet ledd bokstav c eller § 12-6, ligger innenfor hensynssone for bevaring av kulturmiljø,bygninger etter plan- og bygningsloven § 11-9 nr. 7 eller § 12-7 nr. 6 som omfattes av bestemmelser til kommuneplanens arealdel eller bestemmelser i reguleringsplan, og som sikrer verneverdiene, ogbygninger etter plan- og bygningsloven § 12-5 annet ledd nr. 5 som innenfor landbruks-, natur-, frilufts- og reindriftsområder (LNFR) er vist med underformål vern av kulturmiljø eller kulturminne.
 
-- Bygninger som er **registrert i SEFRAK** (Sekretariatet for registrering av faste kulturminner)
-- Bygninger som er **kommunalt listeført** som bevaringsverdige
-- Bygninger som er regulert til **bevaring** i reguleringsplan eller kommuneplan
+Ved vurderingen av om andre bygninger enn de som omfattes av første ledd er bevaringsverdige etter denne forskrift skal det legges vekt på bygningensrepresentativitetautentisitetarkitektoniske verdiidentitetsverdisammenheng med kultur- eller naturmiljø.
 
 ### Merknader
 
@@ -68,38 +69,28 @@ Som bevaringsverdige bygninger regnes:
 
 ---
 
-## § 19-4. Varsel om pålegg
+## § 19-4. Varsel om pålegg om sikring eller utbedring
 
-Før kommunen gir pålegg om utbedring eller sikring, skal eier **varsles skriftlig**. Varselet skal inneholde:
-
-- Beskrivelse av bygningens tilstand og forfallsskader
-- Hvilke tiltak kommunen vurderer å pålegge
-- Frist for eier til å uttale seg
+Før pålegg etter § 19-5 gis, skal eier eller den ansvarlige gis varsel på minst 3 uker til å uttale seg. I varselet skal det fremgå hvilke forhold pålegget vil inneholde og hvordan pålegget skal etterkommes.
 
 ---
 
 ## § 19-5. Pålegg om utbedring
 
-Kommunen kan gi **pålegg om utbedring** dersom en bevaringsverdig bygning forfaller. Pålegget kan omfatte:
+Kommunen kan rette pålegg om utbedring mot eier eller den ansvarlige når forfall eller skader vil føre til at bygning med høy bevaringsverdi eller deler av den forfaller dersom det ikke skjer nødvendig utbedring.
 
-- Reparasjon av tak, vegger, vinduer og bærende konstruksjoner
-- Tiltak for å hindre videre forfall
-- Krav om vedlikeholdsplan
+Pålegget kan omfatte nødvendig utbedring for å bringe hele eller deler av bygningen til en tilstand som ivaretar den høye bevaringsverdien, herunder istandsetting av fundament, bærende konstruksjoner, og andre bygnings- og vedlikeholdsmessige forhold som er nødvendige for at bygningen ikke skal gå tapt.
 
-Pålegget skal være **forholdsmessig** — det skal stå i rimelig forhold til bygningens verdi og eierens økonomiske situasjon.
+Kostnadene ved gjennomføring av pålegget skal ikke være vesentlig høyere enn det forsvarlige vedlikehold ellers ville ha kostet, og skal stå i rimelig forhold til den bevaringsverdi som kan gå tapt. Pålegg kan ikke gis når fremtidige bruksmuligheter, eiendommens økonomiske bæreevne eller den ansvarliges situasjon etter en samlet vurdering taler mot det.
+
+Er mer omfattende utbedring planlagt i nær fremtid, kan midlertidige tiltak være tilstrekkelig. Det kan settes vilkår for å tillate midlertidige tiltak. Hvor konsekvensene av et pålegg om utbedring uansett vil virke urimelig tyngende, kan kommunen gi pålegg om sikring av bygningen, for å stanse påbegynt forfall.
+
+Ved utferdigelse av pålegg skal det settes rimelig frist for oppfyllelse. Kommunen kan forlenge fristen i påvente av økonomiske tilskudd, utredninger om alternativ bruk, omregulering mv. Eier eller den ansvarlige skal gi melding til kommunen om fremdrift og gjennomføring av pålegget.
 
 ---
 
 ## § 19-6. Pålegg om sikring
 
-Dersom en bevaringsverdig bygning er i **akutt fare** for sammenbrudd eller alvorlig skade, kan kommunen gi **pålegg om sikring**. Sikringstiltak kan omfatte:
+Hvis det er fare for at bygning som nevnt i § 19-1 kan bli skadet ved brann, hærverk eller lignende, eller forfallet av slike eller andre grunner er kommet så langt at bygningen ikke kan reddes dersom det ikke gripes inn umiddelbart, kan kommunen gi eier eller den ansvarlige pålegg om umiddelbare sikringstiltak for å avverge skade eller ytterligere forfall. Slikt pålegg kan gis uten forhåndsvarsel.
 
-- Midlertidig tildekking eller avstiving
-- Stenging av bygningen
-- Andre nødvendige tiltak for å forhindre ytterligere skade
-
-### Merknader til kapittelet
-
-- Bestemmelsene gir kommunen et viktig verktøy for å ivareta kulturarven gjennom plan- og bygningsloven.
-- Pålegg etter dette kapittelet kan følges opp med tvangsmulkt etter pbl. § 32-5 dersom eier ikke etterkommer pålegget.
-- Kommunen bør vurdere om det er grunnlag for tilskudd eller andre støtteordninger før pålegg gis, særlig der eiers økonomi er begrenset.
+---

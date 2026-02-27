@@ -29,7 +29,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_9
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 related:
@@ -37,16 +37,16 @@ related:
   - sak10-kap11
 ---
 
+
 # Kapittel 9. Foretak og tiltaksklasser
 
 ## § 9-1. Generelle krav
 
-Foretak som påtar seg ansvarsrett i byggesaker skal ha tilstrekkelige kvalifikasjoner til å gjennomføre det aktuelle tiltaket på en forsvarlig måte.
+Foretak som erklærer ansvarsrett for oppgaver som ansvarlig søker, prosjekterende, utførende eller kontrollerende i tiltak som krever ansvarsrett, skal ha gjennomføringsevne for oppgaver som er omfattet av ansvarsretten, og oppfylle forskriftens krav til kvalitetssikringsrutiner og kvalifikasjoner.
 
-**Foretaket skal ha:**
-- **Kompetanse** — faglig ledelse med relevant utdanning og praksis tilpasset tiltakets art og vanskelighetsgrad (jf. SAK10 kap. 11)
-- **Kapasitet** — tilstrekkelig bemanning og ressurser til å gjennomføre oppdraget
-- **System** — kvalitetssikringsrutiner som er tilpasset foretakets virksomhet og det aktuelle tiltaket (jf. SAK10 kap. 10)
+Sentral godkjenning for ansvarsrett er frivillig. Det er ikke tillatt å stille vilkår om sentral godkjenning ved offentlige anskaffelser, eller for å få tillatelser etter plan- og bygningsloven eller annet regelverk.
+
+Foretak som søker sentral godkjenning, skal ha en organisasjon med gjennomføringsevne for oppgaver som er omfattet av godkjenningsområdet, og oppfylle forskriftens krav til kvalitetssikringsrutiner og kvalifikasjoner.
 
 ### Merknader
 
@@ -59,18 +59,11 @@ Foretak som påtar seg ansvarsrett i byggesaker skal ha tilstrekkelige kvalifika
 
 ## § 9-2. Krav til foretak
 
-Foretak som har eller søker om ansvarsrett skal oppfylle følgende krav:
+Foretak, etater og andre offentlige organer kan erklære ansvarsrett i byggesak og søke om sentral godkjenning for ansvarsrett.
 
-### Kvalitetssikring
+Foretak skal være registrert i Foretaksregisteret eller Enhetsregisteret. Foretak fra annen EØS-stat eller land omfattet av WTO-avtalen som ikke er registrert i Foretaksregisteret eller Enhetsregisteret, må være registrert i tilsvarende foretaksregister eller bransjeregister i annen EØS-stat.
 
-- Foretaket skal ha et system for kvalitetssikring tilpasset foretakets virksomhet, jf. SAK10 kap. 10
-- Systemet skal sikre at foretaket gjennomfører tiltaket i samsvar med plan- og bygningslovgivningen
-- Rutinene skal dekke styring, kontroll og avviksbehandling
-
-### Forsikring
-
-- Foretaket skal ha forsikring som dekker det økonomiske ansvaret foretaket kan pådra seg i forbindelse med ansvarsretten
-- Forsikringen skal gi tilstrekkelig dekning i forhold til tiltakets art og omfang
+Kravene i første og annet ledd gjelder ikke for selvbygger etter § 6-8.
 
 ### Merknader
 
@@ -83,40 +76,9 @@ Foretak som har eller søker om ansvarsrett skal oppfylle følgende krav:
 
 ## § 9-3. Fastsettelse av tiltaksklasser
 
-Tiltaksklassene gjenspeiler vanskelighetsgraden og kompleksiteten i det aktuelle tiltaket. Det er tre tiltaksklasser:
+Oppgaver knyttet til tiltak skal inndeles i tiltaksklasse 1, 2 eller 3 innenfor ett eller flere fagområder basert på kompleksitet, vanskelighetsgrad og mulige konsekvenser mangler og feil kan få for helse, miljø og sikkerhet.
 
-### Tiltaksklasse 1 — Lav vanskelighetsgrad
-
-Tiltak av liten kompleksitet og vanskelighetsgrad. Feil eller mangler medfører liten fare for skade på liv, helse, miljø eller materielle verdier.
-
-**Eksempler:**
-- Enebolig og tomannsbolig i inntil 2 etasjer + kjeller
-- Garasje, uthus og lignende mindre bygninger
-- Enkle tilbygg og påbygg
-- Enkle konstruksjoner og installasjoner
-- Mindre tiltak i eksisterende byggverk
-
-### Tiltaksklasse 2 — Normal vanskelighetsgrad
-
-Tiltak av normal kompleksitet og vanskelighetsgrad, der feil eller mangler kan medføre middels stor fare for skade.
-
-**Eksempler:**
-- Boligblokker inntil 3 etasjer
-- Kontorbygg og forretningsbygg av normal størrelse
-- Skolebygg og barnehager
-- Konstruksjoner med moderat spennvidde eller belastning
-- Bygningsfysiske og branntekniske løsninger av middels kompleksitet
-
-### Tiltaksklasse 3 — Stor vanskelighetsgrad
-
-Tiltak av stor kompleksitet og vanskelighetsgrad, eller der konsekvensene av feil eller mangler er særlig store.
-
-**Eksempler:**
-- Store og komplekse byggverk (sykehus, høyhus, idrettshaller)
-- Byggverk med stor personbelastning
-- Konstruksjoner med store spennvidder, uvanlige laster eller vanskelige grunnforhold
-- Tiltak med komplekse branntekniske eller geotekniske utfordringer
-- Tiltak i fareområder (skred, flom)
+Oppgaver knyttet til tiltaket kan plasseres i ulik tiltaksklasse for den enkelte funksjon og fagområde. Kommunen godkjenner tiltaksklasser etter forslag fra ansvarlig søker.
 
 ### Merknader
 
@@ -129,22 +91,11 @@ Tiltak av stor kompleksitet og vanskelighetsgrad, eller der konsekvensene av fei
 
 ## § 9-4. Oppdeling i tiltaksklasser
 
-Et tiltak kan ha ulike tiltaksklasser for ulike fagområder og funksjoner.
+Tiltaksklasse 1 omfatter, uavhengig av funksjon og fagområde, tiltak eller oppgaver av liten kompleksitet og vanskelighetsgrad, og der mangler eller feil ved tiltaket fører til mindre konsekvenser for helse, miljø og sikkerhet.
 
-### Prinsipper for oppdeling
+Tiltaksklasse 2 omfatter, uavhengig av funksjon og fagområde, tiltak eller oppgaver avliten kompleksitet og vanskelighetsgrad, men der mangler eller feil kan føre til middels til store konsekvenser for helse, miljø og sikkerhet, ellermiddels kompleksitet og vanskelighetsgrad, men der mangler eller feil kan føre til små til middels konsekvenser for helse, miljø og sikkerhet.
 
-- Hvert fagområde (arkitektur, konstruksjon, brannsikkerhet, geoteknikk, VVS, elektro mv.) kan plasseres i ulik tiltaksklasse
-- Oppdelingen skal gjenspeile den faktiske kompleksiteten innenfor hvert fagområde
-- Ansvarlig søker har ansvar for å koordinere oppdelingen
-
-### Eksempel på oppdeling
-
-Et kontorbygg kan for eksempel ha:
-- Arkitektur: tiltaksklasse 2
-- Bærende konstruksjoner: tiltaksklasse 2
-- Brannsikkerhet: tiltaksklasse 3 (på grunn av stort personantall)
-- Geoteknikk: tiltaksklasse 3 (på grunn av vanskelige grunnforhold)
-- VVS-installasjoner: tiltaksklasse 1
+Tiltaksklasse 3 omfatter, uavhengig av funksjon og fagområde, tiltak eller oppgaver avmiddels kompleksitet og vanskelighetsgrad, men der mangler eller feil kan føre til store konsekvenser for helse, miljø og sikkerhet, ellerstor kompleksitet og vanskelighetsgrad.
 
 ### Merknader
 
@@ -153,7 +104,6 @@ Et kontorbygg kan for eksempel ha:
 - Kommunen skal vurdere om oppdelingen er forsvarlig og at tiltaksklassene er riktig fastsatt.
 - Gjennomføringsplanen (SAK10 § 5-3) skal vise oppdelingen i tiltaksklasser for de ulike fagområdene.
 
----
 
 ## Oppsummering — tiltaksklasser
 
@@ -162,3 +112,5 @@ Et kontorbygg kan for eksempel ha:
 | 1 | Lav | Eneboliger, garasjer, enkle tilbygg | Fag-/svennebrev + praksis |
 | 2 | Normal | Boligblokker, kontorbygg, skoler | Høgskole/universitet + praksis |
 | 3 | Stor | Sykehus, høyhus, komplekse konstruksjoner | Master/sivilingeniør + praksis |
+
+---

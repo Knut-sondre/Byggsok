@@ -27,7 +27,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_6
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -39,21 +39,12 @@ related:
   - tek17-kap5
 ---
 
+
 # Kapittel 6. Beregnings- og måleregler
 
 ## § 6-1. Etasjeantall
 
-Etasjeantallet i en bygning er summen av måleverdige plan som ligger over hverandre og som utgjør bygningens hoveddel og tilleggsdel.
-
-Følgende plan medregnes **ikke** i etasjeantallet:
-
-**a)** Kjeller som bare inneholder tilleggsdel og som har himling mindre enn 1,5 m over planert terrengs gjennomsnittsnivå rundt bygningen. Slik kjeller kan likevel inneholde garasje.
-
-**b)** Mellometasje som har et bruksareal mindre enn 1/5 av den underliggende hele etasjens bruksareal.
-
-**c)** Loft som bare inneholder tilleggsdel og som har et bruksareal mindre enn 1/3 av den underliggende etasjens bruksareal.
-
-Alle måleverdige plan som inneholder hoveddel, skal medregnes i etasjeantallet.
+Etasjeantallet i en bygning er summen av måleverdige plan som ligger over hverandre og som utgjør bygningens hoveddel og tilleggsdel. Følgende plan medregnes likevel ikke i etasjeantallet:kjellere som bare inneholder tilleggsdel og som har himling mindre enn 1,5 m over planert terrengs gjennomsnittsnivå rundt bygningenmellometasjer som har et bruksareal mindre enn 1/5 av den underliggende hele etasjens bruksarealloft som bare inneholder tilleggsdel og som har bruksareal mindre enn 1/3 av den underliggende etasjens bruksareal.
 
 ### Merknader
 
@@ -65,15 +56,13 @@ Alle måleverdige plan som inneholder hoveddel, skal medregnes i etasjeantallet.
 
 ## § 6-2. Høyde
 
-Gesimshøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til skjæringen mellom ytterveggens ytre flate og takflatens ytre flate.
+(1) Gesimshøyden er høyden til skjæringen mellom ytterveggens ytre flate og takflaten. Hvor taket er forsynt med et takoppbygg eller parapet som stikker mer enn 0,3 m opp over takflaten, regnes høyden til toppen av takoppbygget eller parapetet. Gesimshøyden måles i forhold til ferdig planert terrengs gjennomsnittsnivå rundt bygningen.
 
-Mønehøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til skjæringen mellom to skrå takflater. Der takflaten ikke har en tradisjonell form, regnes mønehøyden til takets høyeste punkt.
+(2) Mønehøyden er høyden til skjæringen mellom to skrå takflater. Mønehøyden måles i forhold til ferdig planert terrengs gjennomsnittsnivå rundt bygningen.
 
-Hvor taket er forsynt med parapeter, brystninger, arker, takopplett eller lignende som stikker mer enn 0,3 m opp over takflaten, regnes gesimshøyden til toppen av disse.
+(3) Høyde som beskrevet i plan- og bygningsloven § 29-4 annet ledd, er gjennomsnittlig gesimshøyde for fasaden mot tilliggende nabogrense.
 
-Høyde etter plan- og bygningsloven § 29-4 annet ledd er gjennomsnittlig gesimshøyde for fasaden mot tilliggende nabogrense, målt i forhold til planert terrengs gjennomsnittsnivå langs den aktuelle fasaden.
-
-Kommunen kan i planbestemmelser fastsette høyder på annen måte, for eksempel i forhold til ferdig planert terreng, eksisterende terreng, gatenivå eller en fastsatt kotehøyde.
+(4) Kommunen kan i planbestemmelsene fastsette at høyder skal måles i forhold til ferdig planert terreng, eksisterende terreng, gatenivå eller en nærmere fastsatt kotehøyde. For en bygning som går gjennom et kvartal, bestemmer kommunen hvilke høyder som skal brukes for de ulike deler av bygningen. Det samme gjelder for hjørnebygninger og for byggverk med meget stort areal eller uvanlig form.
 
 ### Merknader
 
@@ -85,9 +74,7 @@ Kommunen kan i planbestemmelser fastsette høyder på annen måte, for eksempel 
 
 ## § 6-3. Avstand
 
-Avstand måles som korteste avstand vannrett mellom byggverkets fasadeliv og nabogrense, regulert byggegrense, midt i regulert veigrunn, annet byggverk på eiendommen eller nabobebyggelse.
-
-Utspring og liknende med dybde inntil 1,0 m regnes ikke med. Har utspringet større dybde, skal avstanden økes tilsvarende det utspringet overskrider 1,0 m.
+Avstanden måles som korteste avstand horisontalt mellom byggverkets fasadeliv og nabobyggverkets fasadeliv eller nabogrense. Dersom byggverket har utstikkende bygningsdeler økes avstanden tilsvarende det bygningsdelen stikker mer enn 1,0 m ut fra fasadelivet.
 
 ### Merknader
 
@@ -99,9 +86,7 @@ Utspring og liknende med dybde inntil 1,0 m regnes ikke med. Har utspringet stø
 
 ## § 6-4. Areal
 
-Areal beregnes etter Norsk Standard NS-3940:2012.
-
-Mindre tiltak etter plan- og bygningsloven § 29-4 tredje ledd bokstav b er bygninger som verken har samlet bruksareal eller bebygd areal over 50 m², og andre mindre tiltak som ikke kan måles etter NS-3940:2012.
+Mindre tiltak etter plan- og bygningsloven § 29-4 tredje ledd bokstav b er bygninger som verken har samlet bruksareal eller bebygd areal over 50 m2 og andre mindre tiltak som ikke kan måles etter Norsk Standard NS 3940:2012 Areal- og volumberegninger av bygninger.
 
 ### Merknader
 
@@ -120,3 +105,5 @@ En frittliggende bygning etter plan- og bygningsloven § 29-4 tredje ledd boksta
 - Kravet om **1,0 m avstand** til andre bygninger på egen eiendom sikrer at bygningen regnes som frittliggende.
 - Frittliggende bygninger under 50 m² kan etter pbl. § 29-4 tredje ledd plasseres nærmere nabogrense enn 4 meter.
 - Avstanden måles fra **fasadeliv til fasadeliv**, ikke fra takutstikk eller andre utspring.
+
+---

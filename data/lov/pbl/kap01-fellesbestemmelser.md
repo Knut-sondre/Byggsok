@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_1-1
 source_name: Lovdata
 date: "2021-07-01"
-last_verified: "2026-02-20"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -39,6 +39,7 @@ related:
   - kdd-2025-dispensasjon-va-anlegg
 ---
 
+
 # Kapittel 1. Fellesbestemmelser
 
 ## § 1-1. Lovens formål
@@ -51,7 +52,7 @@ Byggesaksbehandling etter loven skal sikre at tiltak blir i samsvar med lov, for
 
 Planlegging og vedtak skal sikre åpenhet, forutsigbarhet og medvirkning for alle berørte interesser og myndigheter. Det skal legges vekt på langsiktige løsninger, og konsekvenser for miljø og samfunn skal beskrives.
 
-Prinsippet om universell utforming skal ivaretas i planleggingen og kravene til det enkelte byggetiltak. Det samme gjelder hensynet til barn og unges oppvekstvilkår og estetisk utforming av omgivelsene.
+Prinsippet om universell utforming skal ivaretas i planleggingen og kravene til det enkelte byggetiltak. Det samme gjelder hensynet til barn og unges oppvekstvilkår og estetisk utforming av omgivelsene. For boliger skal prinsippet om universell utforming ivaretas gjennom krav til tilgjengelighet.
 
 ### Merknader
 
@@ -63,7 +64,11 @@ Prinsippet om universell utforming skal ivaretas i planleggingen og kravene til 
 
 ## § 1-2. Lovens virkeområde
 
-Loven gjelder for hele landet, herunder vassdrag. For sjøområder gjelder loven ut til én nautisk mil utenfor grunnlinjene.
+Når ikke annet er bestemt, gjelder loven for hele landet, herunder vassdrag.
+
+I sjøområder gjelder loven ut til én nautisk mil utenfor grunnlinjene.
+
+Kongen kan bestemme at kapittel 14 skal gjelde for nærmere bestemte tiltak utenfor én nautisk mil utenfor grunnlinjene.
 
 Kongen kan bestemme at loven helt eller delvis skal gjelde for Svalbard.
 
@@ -76,19 +81,27 @@ Kongen kan bestemme at loven helt eller delvis skal gjelde for Svalbard.
 
 ## § 1-3. Tiltak som er unntatt fra loven
 
-Loven gjelder ikke for anlegg for Forsvaret eller for tiltak som behandles etter andre lover så langt det fremgår av vedkommende lov.
+Rørledninger i sjø for transport av petroleum omfattes ikke av loven.
+
+For anlegg for overføring eller omforming av elektrisk energi som nevnt i energiloven § 3-1 tredje ledd gjelder bare kapittel 2 og 14 og § 12 A-13.
 
 ---
 
-## § 1-4. Plan- og bygningsmyndighetenes oppgaver
+## § 1-4. Plan- og bygningsmyndighetenes oppgaver og andre myndigheters plikter overfor plan- og bygningsmyndighetene
 
-Plan- og bygningsmyndighetene skal utføre de gjøremål som er lagt til dem i denne loven, forskrift og planvedtak.
+Plan- og bygningsmyndighetene skal utføre de oppgaver som de har etter denne lov med tilhørende forskrifter, herunder påse at plan- og bygningslovgivningen overholdes i kommunen.
+
+Plan- og bygningsmyndighetene skal samarbeide med andre offentlige myndigheter som har interesse i saker etter plan- og bygningsloven og innhente uttalelse i spørsmål som hører under vedkommende myndighets saksområde.
+
+Finner noen som utfører offentlig besiktigelse, forhold som er i strid med bestemmelser gitt i eller i medhold av denne lov, skal vedkommende snarest melde forholdet til plan- og bygningsmyndighetene.
 
 ---
 
 ## § 1-5. Virkninger av planer
 
-Der det i denne lov er stilt krav om plan som grunnlag for utbygging, kan arbeid etter § 20-1 ikke finne sted før det foreligger plan som grunnlag for tiltaket.
+Virkningen av vedtatt plan etter denne lov for videre planlegging, forvaltning og vedtak om virksomhet, utbygging og vern framgår av bestemmelsene for de enkelte plantypene, jf. §§ 6-3, 8-2, 8-5, 11-3, 11-6 og 12-4, med den begrensning som fremgår av § 21-7 femte ledd.
+
+Ny plan eller statlig eller regional planbestemmelse går ved eventuell motstrid foran eldre plan eller planbestemmelse for samme areal med mindre annet er fastsatt i den nye planen eller statlig eller regional planbestemmelse.
 
 ### Merknader
 
@@ -99,7 +112,11 @@ Der det i denne lov er stilt krav om plan som grunnlag for utbygging, kan arbeid
 
 ## § 1-6. Tiltak
 
-Med tiltak etter loven menes oppføring, riving, endring, herunder fasadeendringer, endret bruk og andre tiltak knyttet til bygninger, konstruksjoner og anlegg, samt terrenginngrep og opprettelse og endring av eiendom, jf. § 20-1 første ledd bokstav a til m. Som tiltak regnes også annen virksomhet og endring av arealbruk som er i strid med arealformål, planbestemmelser og hensynssoner.
+Med tiltak etter loven menes oppføring, riving, endring, herunder fasadeendringer, endret bruk og andre tiltak knyttet til bygninger, konstruksjoner og anlegg, samt terrenginngrep og opprettelse og endring av eiendom, jf. § 20-1 første ledd bokstav a til n. Som tiltak regnes også annen virksomhet og endring av arealbruk som vil være i strid med arealformål, planbestemmelser og hensynssoner.
+
+Iverksetting av tiltak som omfattes av denne lov, kan bare skje dersom de ikke er i strid med lovens bestemmelser med tilhørende forskrifter, kommuneplanens arealdel og reguleringsplan, jf. kapittel 20 om søknadsplikt og tillatelse. Dette gjelder også hvis tiltaket er unntatt fra søknadsplikt etter §§ 20-5 og 20-6.
+
+Andre ledd kommer ikke til anvendelse for tiltak som omfattes av §§ 20-7 og 20-8 om skjermingsverdige objekter i medhold av sikkerhetsloven.
 
 ### Merknader
 
@@ -110,7 +127,7 @@ Med tiltak etter loven menes oppføring, riving, endring, herunder fasadeendring
 
 ## § 1-7. Felles behandling av plan- og byggesak
 
-Kommunen kan samordne behandling av reguleringsplanforslag med søknad om byggetillatelse.
+Søknad om rammetillatelse kan følge reguleringsplanforslaget og behandles sammen med planforslaget, jf. §§ 12-15 og 21-4.
 
 ---
 
@@ -118,13 +135,13 @@ Kommunen kan samordne behandling av reguleringsplanforslag med søknad om bygget
 
 I 100-metersbeltet langs sjøen og langs vassdrag skal det tas særlig hensyn til natur- og kulturmiljø, friluftsliv, landskap og andre allmenne interesser.
 
-Det er forbudt å iverksette følgende tiltak innenfor 100-metersbeltet langs sjøen:
-- oppføring av bygning, konstruksjon, anlegg eller innhegning
-- vesentlig endring av bygning, konstruksjon eller anlegg
-- fradeling eller opprettelse av ny grunneiendom
-- endring av eierform eller bruk
+Andre tiltak etter § 1-6 første ledd enn fasadeendringer kan ikke settes i verk nærmere sjøen enn 100 meter fra strandlinjen målt i horisontalplanet ved alminnelig høyvann. Dette er likevel ikke til hinder for fradeling ved innløsning av bebygd festetomt etter tomtefestelova.
 
-Forbudet i andre ledd gjelder ikke der kommuneplanens arealdel eller reguleringsplan har bestemmelser som tillater oppføring av nødvendige bygninger, mindre anlegg og opplag for landbruk, reindrift, fiske, akvakultur og sjørettet ferdsel, eller der slike tiltak er i samsvar med plan etter denne loven.
+Forbudet etter andre ledd gjelder så langt ikke annen byggegrense er fastsatt i kommuneplanens arealdel eller reguleringsplan, jf. §§ 11-9 nr. 5 og 12-7 nr. 2.
+
+Forbudet etter andre ledd gjelder ikke der kommunen i kommuneplanens arealdel har tillatt oppføring av nødvendige bygninger, mindre anlegg og opplag som skal tjene til landbruk, reindrift, fiske, akvakultur eller ferdsel til sjøs, jf. § 11-11 nr. 4.
+
+For områder langs vassdrag som har betydning for natur-, kulturmiljø- og friluftsinteresser, eller for vassdragets kapasitet, skal kommunen i kommuneplanens arealdel etter § 11-11 nr. 5 vurdere å fastsette grense på inntil 100 meter der bestemte angitte tiltak mv. ikke skal være tillatt.
 
 ### Merknader
 
@@ -139,10 +156,18 @@ Forbudet i andre ledd gjelder ikke der kommuneplanens arealdel eller regulerings
 
 Forvaltningsloven gjelder med de særlige bestemmelser som er gitt i denne loven.
 
-Departementet er klageinstans for enkeltvedtak etter denne lov, dersom ikke annet er bestemt. Fylkesmannen (statsforvalteren) er klageinstans for enkeltvedtak truffet av kommunen.
+Det kan i byggesaken ikke klages på forhold som er avgjort i bindende reguleringsplan, ved dispensasjon eller i tidligere vedtak i byggesaken, og hvor klagefristen for disse vedtakene er utløpt. Dersom det finnes hensiktsmessig, kan klagen realitetsbehandles i stedet for å avvises.
+
+Berørt statlig organ, herunder Sametinget, regionalt organ og kommune kan påklage enkeltvedtak etter loven dersom vedtaket direkte berører vedkommende myndighets saksområde. Dette gjelder likevel ikke i plansaker der vedkommende myndighet er gitt anledning til å fremme innsigelse.
+
+Enhver har rett til dokumentinnsyn etter offentleglova og miljøinformasjonsloven og har hos vedkommende myndighet krav på å gjøre seg kjent med alternative utkast til planer etter denne lov, herunder dokumenter som ligger til grunn for planutkastene med de unntak som følger av § 13 eller §§ 20 til 26 i offentleglova.
+
+Departementet er klageinstans for enkeltvedtak etter denne lov.
 
 ### Merknader
 
 - **Forvaltningsloven** gjelder i tillegg til plan- og bygningsloven.
 - Klager på kommunale vedtak (byggetillatelse, dispensasjon, etc.) behandles av **statsforvalteren**.
 - Klagefrist er 3 uker etter forvaltningslovens regler.
+
+---

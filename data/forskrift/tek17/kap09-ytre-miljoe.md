@@ -25,7 +25,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_7
 source_name: Lovdata
 date: "2023-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -38,15 +38,12 @@ related:
   - pbl-kap28
 ---
 
+
 # Kapittel 9. Ytre miljø
 
 ## § 9-1. Generelle krav til ytre miljø
 
-Byggverk skal prosjekteres, oppføres, driftes og rives slik at det gjennom hele livssyklusen i størst mulig grad ivaretar ytre miljø.
-
-Byggverk og byggevirksomhet skal ikke medføre vesentlig skade på naturmangfold, naturressurser eller det ytre miljø for øvrig.
-
-Ved valg av materialer og løsninger skal det legges vekt på å begrense miljøbelastningen.
+Byggverk skal prosjekteres, oppføres, driftes og rives på en måte som medfører minst mulig belastning på naturressurser og det ytre miljøet. Byggavfallet skal håndteres tilsvarende.
 
 ### Merknader
 
@@ -57,15 +54,7 @@ Ved valg av materialer og løsninger skal det legges vekt på å begrense miljø
 
 ## § 9-2. Helse- og miljøfarlige stoffer
 
-Byggverk skal prosjekteres og oppføres slik at bruk av helse- og miljøfarlige stoffer begrenses. Produkter til byggverk skal ha lavest mulig innhold av helse- og miljøfarlige stoffer.
-
-Det er forbudt å bruke følgende stoffer i byggverk:
-
-**a)** Stoffer oppført på myndighetenes prioritetsliste der det finnes egnede alternativer.
-
-**b)** Stoffer som er klassifisert som særlig problematiske etter REACH-forordningen (SVHC-stoffer) der det finnes egnede alternativer.
-
-Substitusjonsplikten etter produktkontrolloven gjelder.
+Det skal velges produkter uten eller med lavt innhold av helse- eller miljøfarlige stoffer.
 
 ### Merknader
 
@@ -76,11 +65,7 @@ Substitusjonsplikten etter produktkontrolloven gjelder.
 
 ## § 9-3. Forurensning i grunnen
 
-Ved oppføring av bygning på grunn som er forurenset, skal nødvendige tiltak gjennomføres for å sikre at forurensningen ikke medfører helse- eller miljøfare.
-
-Tiltakshaver skal sørge for at det foreligger tilstrekkelig dokumentasjon om grunnforholdene. Ved mistanke om forurensning i grunnen skal det gjennomføres nødvendige undersøkelser.
-
-Disponering av forurensede masser skal skje i samsvar med forurensningsforskriften.
+Ved planlegging av byggverk skal det undersøkes om det finnes forurenset grunn.
 
 ### Merknader
 
@@ -91,9 +76,7 @@ Disponering av forurensede masser skal skje i samsvar med forurensningsforskrift
 
 ## § 9-4. Utvalgte naturtyper
 
-Ved planlegging og utførelse av tiltak som kan berøre utvalgte naturtyper etter naturmangfoldloven, skal det tas særskilt hensyn til forekomsten av slike naturtyper.
-
-Tiltak skal plasseres og utformes slik at forekomster av utvalgte naturtyper i størst mulig grad bevares.
+Følgende bestemmelser gjelder når det er fastsatt forskrift i medhold av naturmangfoldloven § 52 og § 53 femte ledd om bestemte naturtyper, der forekomster finnes i kommunen og forholdet til naturtypen ikke er avklart gjennom en rettslig bindende plan:Ved oppføring, plassering og utforming av tiltaket skal det tas særskilt hensyn til forekomster av en utvalgt naturtype for å unngå forringelse av naturtypens utbredelse og forekomstens økologiske tilstand.Der konsekvensene for den utvalgte naturtypen ikke er klarlagt etter reglene om konsekvensvurderinger i plan- og bygningsloven kapittel 4, skal tiltakshaver utarbeide en konsekvensanalyse for tiltakets virkninger på naturtypen.
 
 ### Merknader
 
@@ -104,11 +87,9 @@ Tiltak skal plasseres og utformes slik at forekomster av utvalgte naturtyper i s
 
 ## § 9-5. Byggavfall og ombruk
 
-Byggverk skal prosjekteres og utføres slik at det legges til rette for at materialer i størst mulig grad kan brukes om igjen eller gjenvinnes ved framtidig endring eller riving.
+(1) Byggverket skal sikres en forsvarlig og tilsiktet levetid slik at avfallsmengden over byggverkets livsløp begrenses til et minimum.
 
-Ved riving og vesentlig endring av eksisterende byggverk skal materialer og bygningsdeler kartlegges med tanke på ombruk.
-
-Materialer og bygningsdeler som er egnet for ombruk skal så langt det er mulig tas ut for ombruk før riving.
+(2) Det skal velges produkter som er egnet for ombruk og materialgjenvinning. Byggverk skal prosjekteres og bygges slik at det er tilrettelagt for senere demontering når dette kan gjennomføres innenfor en praktisk og økonomisk forsvarlig ramme.
 
 ### Merknader
 
@@ -119,15 +100,9 @@ Materialer og bygningsdeler som er egnet for ombruk skal så langt det er mulig 
 
 ## § 9-6. Avfallsplan
 
-For følgende tiltak skal tiltakshaver utarbeide avfallsplan:
+(1) For følgende tiltak skal det utarbeides en avfallsplan som gjør rede for planlagt håndtering av byggavfallet fordelt på ulike avfallstyper og -mengder:oppføring, tilbygging, påbygging og underbygging av bygningen dersom tiltaket overskrider 300 m2 BRAvesentlig endring, herunder fasadeendring, eller vesentlig reparasjon av bygningen dersom tiltaket omfatter mer enn 100 m2 BRA av bygningenriving av bygning eller del av bygning som overskrider 100 m2 BRAoppføring, tilbygging, påbygging, underbygging, endring eller riving av bygninger, konstruksjoner og anlegg dersom tiltaket genererer over 10 tonn bygg- og rivningsavfall.
 
-**a)** Oppføring, tilbygging, påbygging og underbygging av bygning dersom tiltaket genererer over 10 tonn bygge- og riveavfall.
-
-**b)** Vesentlig endring, herunder fasadeendring, av bygning dersom tiltaket genererer over 10 tonn bygge- og riveavfall.
-
-**c)** Riving av bygning eller del av bygning som har bruksareal over 100 m².
-
-Avfallsplanen skal inneholde et estimat over mengder og typer bygge- og riveavfall fordelt på materialfraksjoner. Planen skal beskrive planlagt sorteringsgrad og håndtering av avfallet.
+(2) Tiltak som omfatter flere bygninger, konstruksjoner eller anlegg skal vurderes under ett.
 
 ### Merknader
 
@@ -138,17 +113,15 @@ Avfallsplanen skal inneholde et estimat over mengder og typer bygge- og riveavfa
 
 ## § 9-7. Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering
 
-For tiltak som nevnt i § 9-6 bokstav b og c, skal det gjennomføres kartlegging av:
+(1) For tiltak i eksisterende byggverk skal det foretas kartlegging av bygningsdeler, installasjoner og lignende som kan utgjøre farlig avfall etter avfallsforskriften. Det samme gjelder andre bygningsfraksjoner som avfallsforskriften stiller krav om å fjerne.
 
-**a)** Farlig avfall.
+(2) For tiltak nevnt i § 9-6 første ledd bokstav b til d skal det utarbeides en egen rapport fra miljøkartleggingen.
 
-**b)** Bygningsfraksjoner som inneholder helse- og miljøfarlige stoffer og som skal fjernes.
+(3) For søknadspliktige tiltak nevnt i § 9-6 første ledd bokstav b til d skal det for eksisterende boligblokk og yrkesbygning kartlegges om noen av bygningsfraksjonene som skal fjernes, er egnet for ombruk. Det skal utarbeides en egen rapport fra ombrukskartleggingen.
 
-**c)** Materialer og bygningsdeler som er egnet for ombruk.
+(4) Rapporten fra miljøkartleggingen skal minst inneholde opplysninger omhvem kartleggingen er utført avdato for kartleggingenbyggeår og tidligere bruk, hvis dette er kjentresultat av representative materialprøver og analyserforekomsten og mengden av farlig avfall og andre bygningsfraksjoner som må fjernes, fordelt på typeplassering av farlig avfall og andre bygningsfraksjoner som må fjernes i byggverket, angitt med bilde eller tegning der det kan være tvilhvordan farlig avfall er identifisert gjennom merking, skilting eller andre tiltakhvordan det farlige avfallet og andre bygningsfraksjoner som må fjernes, er planlagt fjernethvor det farlige avfallet er planlagt levertalle funn av farlig avfall og andre bygningsfraksjoner som må fjernes, sammenstilt i en tabell.
 
-Kartleggingen skal utføres av person med relevant kompetanse.
-
-Resultatet av kartleggingen skal rapporteres til kommunen som del av søknaden.
+(5) Rapporten fra ombrukskartleggingen skal minst inneholde opplysninger omhvem kartleggingen er utført avdato for kartleggingennavn på kommune, gnr. og bnr.byggeår og tidligere bruk, hvis dette er kjentforekomsten av, mengden av og typen materialer eller bygningsfraksjoner egnet for ombruk, samt vurdering av restlevetidopprinnelig byggevaredokumentasjon, hvis dette finnesalle identifiserte materialer eller bygningsfraksjoner egnet for ombruk sammenstilt i en tabell i henhold til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
 
 ### Merknader
 
@@ -159,29 +132,7 @@ Resultatet av kartleggingen skal rapporteres til kommunen som del av søknaden.
 
 ## § 9-8. Avfallssortering
 
-Bygge- og riveavfall skal sorteres i følgende avfallsfraksjoner:
-
-**a)** Tre.
-
-**b)** Metall.
-
-**c)** Betong, tegl og andre tunge byggematerialer.
-
-**d)** Gips.
-
-**e)** Papir, papp og kartong.
-
-**f)** Plast.
-
-**g)** Glass.
-
-**h)** EE-avfall (elektrisk og elektronisk avfall).
-
-**i)** Farlig avfall.
-
-Minst 70 vektprosent av avfallet skal sorteres for gjenvinning eller ombruk.
-
-Avfall som ikke er sortert på byggeplass, skal leveres til godkjent sorteringsanlegg.
+Minimum 70 vektprosent av avfallet som oppstår i tiltak etter § 9-6 første ledd skal sorteres i rene avfallstyper, og alt avfall skal leveres til godkjent avfallsmottak, ombruk eller direkte til gjenvinning.
 
 ### Merknader
 
@@ -192,19 +143,7 @@ Avfall som ikke er sortert på byggeplass, skal leveres til godkjent sorteringsa
 
 ## § 9-9. Sluttrapport for faktisk disponering av avfall
 
-For tiltak som er omfattet av § 9-6, skal tiltakshaver utarbeide sluttrapport som viser faktisk disponering av avfallet.
-
-Sluttrapporten skal inneholde:
-
-**a)** Oversikt over faktiske mengder og typer avfall fordelt på materialfraksjoner.
-
-**b)** Dokumentasjon på levering til godkjent mottak eller sorteringsanlegg.
-
-**c)** Oppnådd sorteringsgrad.
-
-**d)** Beskrivelse av materialer og bygningsdeler som er tatt ut for ombruk.
-
-Sluttrapporten skal sendes til kommunen innen 3 måneder etter at tiltaket er ferdigstilt.
+For tiltak etter § 9-6 første ledd skal det utarbeides en sluttrapport som viser faktisk disponering av avfallet, fordelt på ulike avfallstyper og avfallsmengder. Levering til godkjent avfallsmottak, ombruk eller direkte til gjenvinning skal dokumenteres.
 
 ### Merknader
 
@@ -215,17 +154,13 @@ Sluttrapporten skal sendes til kommunen innen 3 måneder etter at tiltaket er fe
 
 ## § 9-10. Utslippskrav til vedovner
 
-Ny vedovn og peis med innsats skal ved installasjon ha dokumentert utslipp av partikler som ikke overstiger:
+(1) Lukket ildsted for vedfyring skal utføres slik at det oppnås tilfredsstillende sikkerhet mot forurensning. Utslipp av partikler fra slikt ildsted skal ikke overstige verdiene gitt i Norsk Standard NS 3059:1994 Lukkede vedfyrte ildsteder – Røykutslipp – Krav.
 
-**a)** 5 g/kg for lukket ildsted (vedovn og peis med innsats).
-
-**b)** 10 g/kg for åpen peis.
-
-Dokumentasjon av utslipp skal foreligge i henhold til NS-3058 eller NS-3059.
-
-Kravet gjelder ikke antikvariske ildsteder som rehabiliteres i fredede eller verneverdige bygninger.
+(2) Der eldre bevaringsverdig ildsted er nødvendig av hensyn til interiøret i kulturhistorisk, antikvarisk eller verneverdig bygning, kan bevaringsverdig ildsted likevel tas i bruk.
 
 ### Merknader
 
 - Utslippskravet på **5 g/kg** for lukkede ildsteder sikrer at nye vedovner har vesentlig lavere partikkelutslipp enn eldre modeller.
 - Kravet gjelder ved **installasjon av ny ovn**, ikke ved bruk av eksisterende ovn. Det er ingen krav i TEK17 om utskifting av eksisterende vedovner, men mange kommuner har egne tilskuddsordninger for utskifting.
+
+---

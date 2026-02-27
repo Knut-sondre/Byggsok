@@ -27,7 +27,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_3
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-20"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -38,21 +38,14 @@ related:
   - pbl-kap20
 ---
 
+
 # Kapittel 5. Grad av utnytting
 
-## § 5-1. Definisjoner
+## § 5-1. Fastsetting av grad av utnytting
 
-I dette kapittel menes med:
+(1) Formålet er å regulere bygningers volum over terreng og bygningers totale areal sett i forhold til behovet for uteoppholdsareal, belastning på infrastruktur og forholdet til omgivelsene. Grad av utnytting fastsettes i bestemmelsene til kommuneplanens arealdel eller i reguleringsplanen for et avgrenset område.
 
-**a) Bebygd areal (BYA):** Det areal som byggverk, overbygd åpent areal og konstruksjoner over bakken opptar av terrenget. Bebygd areal beregnes etter Norsk Standard NS-3940.
-
-**b) Bruksareal (BRA):** Bruttoareal minus arealet som opptas av yttervegger. Bruksareal beregnes etter NS-3940.
-
-**c) Prosent bebygd areal (%-BYA):** Forholdet mellom bebygd areal og tomtens areal, angitt i prosent.
-
-**d) Prosent bruksareal (%-BRA):** Forholdet mellom bruksareal og tomtens areal, angitt i prosent.
-
-**e) Tillatt bruksareal (T-BRA):** En øvre grense for tillatt bruksareal på en tomt.
+(2) Grad av utnytting skal fastsettes etter en eller flere av følgende metoder:bebygd areal (BYA)prosent bebygd areal (%-BYA)bruksareal (BRA)prosent bruksareal (%-BRA).I områder for kjøpesentre og forretninger skal grad av utnytting alltid fastsettes som bruksareal (BRA).
 
 ### Merknader
 
@@ -64,16 +57,7 @@ I dette kapittel menes med:
 
 ## § 5-2. Bebygd areal (BYA)
 
-Bebygd areal beregnes etter NS-3940 og omfatter:
-
-- Bygningens fotavtrykk (projisert areal)
-- Overbygde åpne arealer (f.eks. carport, overbygget terrasse)
-- Konstruksjoner over bakken som dekker underliggende terreng
-
-Følgende medregnes **ikke** i BYA:
-- Takutstikk inntil 1,0 m
-- Åpent balkongutspring
-- Nødvendige konstruksjoner for tilgjengelighet (ramper o.l.)
+Bebygd areal beregnes etter Norsk Standard NS 3940:2012 Areal- og volumberegninger av bygninger, men slik at parkeringsarealet inngår i beregningsgrunnlaget etter § 5-7. Bebygd areal på en tomt skrives m2-BYA og angis i hele tall.
 
 ### Merknader
 
@@ -83,20 +67,9 @@ Følgende medregnes **ikke** i BYA:
 
 ---
 
-## § 5-3. Bruksareal (BRA)
+## § 5-3. Prosent bebygd areal (%-BYA)
 
-Bruksareal beregnes etter NS-3940 og omfatter arealet innenfor ytterveggenes innside for alle plan og etasjer.
-
-Følgende medregnes i BRA:
-- Alle oppholdsrom
-- Bodarealer
-- Tekniske rom
-- Felles kommunikasjonsareal (trapper, korridorer)
-- Innglassede balkonger
-
-Følgende medregnes **ikke** i BRA:
-- Arealer med takhøyde under 1,9 m (men under 0,6 m teller aldri)
-- Åpne balkonger
+Prosent bebygd areal angir forholdet mellom bebygd areal etter § 5-2 og tomtearealet. Prosent bebygd areal skrives %-BYA og angis i hele tall.
 
 ### Merknader
 
@@ -105,11 +78,11 @@ Følgende medregnes **ikke** i BRA:
 
 ---
 
-## § 5-4. Etasjeantall, gesims- og mønehøyde
+## § 5-4. Bruksareal (BRA)
 
-Gesimshøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til skjæringen mellom ytterveggens ytre flate og takflaten.
+(1) Bruksareal for bebyggelse på en tomt skrives m2-BRA og angis i hele tall.
 
-Mønehøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til mønet.
+(2) Bruksareal beregnes etter Norsk Standard NS 3940:2012 Areal- og volumberegninger av bygninger, men slik at parkeringsarealet inngår i beregningsgrunnlaget etter § 5-7. I tillegg gjelder følgende:For bygninger med etasjehøyde over 3 m beregnes bruksareal som om det var lagt et horisontalplan for hver tredje meter. Det kan fastsettes i bestemmelsene til arealplan at bruksarealet skal regnes uten tillegg for tenkte plan.Planbestemmelsene skal fastsette hvordan bruksareal helt eller delvis under terreng medregnes i grad av utnytting. Der planen ikke fastsetter noe annet, regnes bruksarealet under terreng med i bruksarealet.Ved beregning av bruksareal som underlag for energiberegning skal det ikke legges inn et horisontalplan for hver tredje meter der bygningen har etasjehøyde over 3 m.
 
 ### Merknader
 
@@ -120,12 +93,38 @@ Mønehøyde beregnes fra planert terrengs gjennomsnittsnivå rundt bygningen til
 
 ---
 
-## § 5-5. Parkering
+## § 5-5. Prosent bruksareal (%-BRA)
 
-Parkeringsareal beregnes etter NS-3940. Kommunen fastsetter krav til parkering i arealplan.
+Prosent bruksareal angir forholdet mellom bruksareal etter § 5-4 og tomtearealet. Prosent bruksareal skrives %-BRA og angis i hele tall.
 
 ### Merknader
 
 - Parkeringskrav følger av **reguleringsplan eller kommuneplanens arealdel**.
 - TEK17 gir beregningsreglene, men selve kravet (antall plasser per boenhet/areal) fastsettes i plan.
 - Parkeringsareal kan inngå i BYA og/eller BRA avhengig av utforming.
+
+---
+
+## § 5-6. Minste uteoppholdsareal (MUA)
+
+For boliger, skoler, barnehager og andre bygninger der det etter kommunens skjønn er nødvendig å avsette et minste uteoppholdsareal, bør det i planbestemmelsene angis minste uteoppholdsareal inklusiv lekeareal. MUA angis i m2 hele tall per enhet, bolig, skoleelev eller barnehagebarn mv. og skrives m2 MUA. Uteoppholdsareal er de delene av tomten som er egnet til formålet og som ikke er bebygd eller avsatt til kjøring og parkering. Kommunen kan bestemme at hele eller deler av ikke overbygd del av terrasser og takterrasser kan regnes som uteoppholdsareal.
+
+---
+
+## § 5-7. Parkeringsareal
+
+Søknad om tiltak skal vise hvordan parkeringen løses. Parkeringsarealet skal inngå i beregningsgrunnlaget for grad av utnytting. Antall plasser og parkeringsløsning som medregnes skal være i samsvar med gjeldende reguleringsplan eller kommuneplanbestemmelser.
+
+---
+
+## § 5-8. Tomt
+
+Med tomt menes i dette kapittelet det arealet som er avsatt til område for bebyggelse og anlegg i kommuneplanens arealdel eller i reguleringsplanen. Hvis det ikke er fastsatt noe annet i bestemmelsene til den enkelte planen, så gjelder den fastsatte grad av utnytting også for den enkelte tomten.
+
+---
+
+## § 5-9. Bygningers høyde
+
+Gesims- og mønehøyde skal måles etter § 6-2 og skal angis med kotetall eller i meter fra planert terreng. Avvik fra høydebestemmelsene i plan- og bygningsloven § 29-4 første ledd skal fastsettes i den enkelte planen. Kommunen kan i bestemmelsene til en plan, fastsette høyder for ulike deler av en bygning.
+
+---

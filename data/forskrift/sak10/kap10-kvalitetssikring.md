@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_10
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 related:
@@ -32,35 +32,14 @@ related:
   - sak10-kap9
 ---
 
+
 # Kapittel 10. Krav til kvalitetssikring
 
 ## § 10-1. Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven
 
-Ansvarlige foretak skal ha system for kvalitetssikring som er tilpasset foretakets virksomhet og som sikrer at plan- og bygningslovgivningens krav blir oppfylt.
+Foretak som påtar seg ansvarsrett skal ha rutiner innenfor eget ansvarsområde som sikrer etterlevelse i tiltaket av krav gitt i eller med hjemmel i plan- og bygningsloven. Rutiner for kvalitetssikring skal omfatte:rutiner for å identifisere, ivareta, herunder verifisere, og dokumentere oppfyllelse av relevante krav gitt i eller med hjemmel i plan- og bygningsloven som gjelder for foretakets ansvarsområde i tiltaket, jf. § 1-2 bokstav drutiner for å ivareta de plikter og oppgaver som følger av foretakets ansvar og funksjon i tiltaket, jf. kap. 12rutiner for å styre andre foretak som foretaket knytter til segrutiner for å identifisere, behandle og lukke avvik fra krav gitt i eller med hjemmel i plan- og bygningsloven.
 
-### Krav til kvalitetssikringsrutiner
-
-Rutinene skal som minimum dekke:
-
-**Organisering og styring:**
-- Organisasjonskart med ansvarsfordeling
-- Rutiner for å sikre at foretaket har tilstrekkelig kompetanse for det aktuelle tiltaket
-- Rutiner for håndtering av underleverandører og innleid arbeidskraft
-
-**Prosjektgjennomføring:**
-- Rutiner for å identifisere og ivareta relevante krav i plan- og bygningslovgivningen
-- Rutiner for å sikre at prosjektering og utførelse er i samsvar med tillatelsen og gjeldende regelverk
-- Rutiner for grensesnitt og koordinering mellom ulike ansvarsområder
-
-**Kontroll:**
-- Rutiner for egenkontroll av eget arbeid
-- Rutiner for å verifisere at krav er oppfylt på ulike stadier i prosessen
-- Sjekklister tilpasset det aktuelle tiltaket og fagområdet
-
-**Avviksbehandling:**
-- Rutiner for å oppdage, registrere og lukke avvik
-- Rutiner for å varsle andre berørte parter og kommunen ved alvorlige avvik
-- Rutiner for korrigerende tiltak
+Foretak som søker sentral godkjenning for ansvarsrett skal ha rutiner innenfor eget godkjenningsområde som sikrer etterlevelse av krav gitt i eller med hjemmel i plan- og bygningsloven. Rutiner for kvalitetssikring skal omfatte:rutiner for å identifisere, ivareta, herunder verifisere, og dokumentere oppfyllelse av relevante krav gitt i eller med hjemmel i plan- og bygningsloven som gjelder for foretakets godkjenningsområde, jf. § 1-2 bokstav c, for å sikre at alle relevante krav og vilkår oppfylles i tiltaketrutiner for å ivareta de plikter og oppgaver som følger av foretakets ansvar og funksjon, jf. kap. 12rutiner for å styre andre foretak som foretaket knytter til segrutiner for å identifisere, behandle og lukke avvik, herunder hindre gjentagelse av avvik, fra krav gitt i eller med hjemmel i plan- og bygningslovenrutiner for å ivareta registrering, versjonshåndtering, videreformidling og oppbevaring av dokumentasjon som viser at krav gitt i eller med hjemmel i plan- og bygningsloven er oppfyltorganisasjonsplan, jf. § 1-2 første ledd bokstav erutiner for å sikre at foretaket har nødvendige og oppdaterte kunnskaper om krav gitt i eller med hjemmel i plan- og bygningsloven som er relevante for foretakets godkjenningsområderutiner for å sikre jevnlig gjennomgang og oppdatering av kvalitetssikring.
 
 ### Merknader
 
@@ -73,25 +52,9 @@ Rutinene skal som minimum dekke:
 
 ## § 10-2. Dokumentasjon for oppfyllelse av kvalitetssikringsrutiner
 
-Foretak skal kunne dokumentere at kvalitetssikringsrutinene er etablert og følges i praksis.
+I erklæring om ansvarsrett skal foretaket bekrefte at det vil bruke tilstrekkelige kvalitetssikringsrutiner tilpasset det aktuelle tiltaket for å løse de oppgavene det påtar seg. Ved tilsyn skal foretaket dokumentere at det oppfyller krav til rutiner som angitt i § 10-1 første ledd.
 
-### Krav til dokumentasjon
-
-**Systemdokumentasjon:**
-- Skriftlig beskrivelse av kvalitetssikringsrutinene
-- Prosedyrer, instrukser og sjekklister som inngår i systemet
-- Dokumentasjon av at rutinene er kjent og tilgjengelig for relevante medarbeidere
-
-**Prosjektdokumentasjon:**
-- Dokumentasjon av gjennomført kvalitetssikring i det aktuelle tiltaket
-- Utfylte sjekklister og kontrollskjemaer
-- Registrerte avvik og dokumentasjon av avviksbehandling
-- Dokumentasjon av korrigerende tiltak
-
-**Dokumentasjon overfor kommunen:**
-- Samsvarserklæringer som bekrefter at arbeidet er utført i samsvar med tillatelsen og gjeldende regelverk
-- Kontrollerklæringer fra kontrollerende foretak (ved uavhengig kontroll)
-- Gjennomføringsplanen skal oppdateres fortløpende for å vise status
+Foretak eller andre skal ved søknad om sentral godkjenning for ansvarsrett, skriftlig og på en oversiktlig måte, dokumentere at det oppfyller krav til kvalitetssikringsrutiner som angitt i § 10-1 annet ledd. Dokumentasjonen kan kreves fremlagt i en nærmere angitt form som viser hvordan kravene er ivaretatt, jf. § 5-1 tredje ledd.
 
 ### Merknader
 
@@ -101,7 +64,6 @@ Foretak skal kunne dokumentere at kvalitetssikringsrutinene er etablert og følg
 - Manglende eller mangelfull kvalitetssikring kan gi grunnlag for tilbaketrekking av ansvarsrett (pbl. § 23-3) eller sentral godkjenning (SAK10 § 13-6).
 - Digital dokumentasjon er likestilt med papirbasert dokumentasjon, forutsatt at den er tilgjengelig og etterprøvbar.
 
----
 
 ## Oppsummering — kvalitetssikring
 
@@ -112,3 +74,5 @@ Foretak skal kunne dokumentere at kvalitetssikringsrutinene er etablert og følg
 | Kontroll | Egenkontroll, sjekklister, verifikasjon | Fange opp feil underveis |
 | Avviksbehandling | Registrering, lukking, korrigering | Håndtere avvik systematisk |
 | Dokumentasjon | System- og prosjektdokumentasjon | Etterprøvbarhet og sporbarhet |
+
+---

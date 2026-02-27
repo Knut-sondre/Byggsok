@@ -22,7 +22,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-6
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -36,15 +36,16 @@ related:
   - sak10-kap15
 ---
 
+
 # Kapittel 25. Tilsyn
 
 ## § 25-1. Tilsynsplikt
 
-Kommunen har plikt til å føre tilsyn i byggesaker med at tiltaket gjennomføres i samsvar med gitte tillatelser og bestemmelser gitt i eller i medhold av denne lov.
+Kommunen har plikt til å føre tilsyn i byggesaker med at tiltaket gjennomføres i samsvar med gitte tillatelser og bestemmelser gitt i eller i medhold av denne lov, og at ansvarlig foretak er kvalifisert.
 
-Kommunen skal føre tilsyn i slikt omfang at den kan avdekke regelbrudd.
+Kommunen skal føre tilsyn i slikt omfang at den kan avdekke regelbrudd. Kommunen skal føre tilsyn ved allerede gitte pålegg og når den blir oppmerksom på ulovligheter utover bagatellmessige forhold. Kommunen skal føre tilsyn med særlige forhold etter nærmere forskrift fra departementet.
 
-Departementet kan gi forskrift om kommunens tilsynsplikt, herunder om tilsynets omfang og innhold.
+Kommunen kan samarbeide med andre kommuner eller instanser om tilsyn.
 
 ### Merknader
 
@@ -55,21 +56,13 @@ Departementet kan gi forskrift om kommunens tilsynsplikt, herunder om tilsynets 
 
 ---
 
-## § 25-2. Tilsynets innhold og omfang
+## § 25-2. Gjennomføring av tilsynet
 
-Tilsyn kan omfatte alle forhold ved tiltaket, herunder:
+Utover tilsynsplikten i § 25-1 avgjør kommunen i hvilke saker og på hvilke områder det skal føres tilsyn. Tilsynet gjennomføres på den måte, i det omfang og med den intensitet som kommunen finner hensiktsmessig.
 
-a) at tiltaket er i samsvar med gitte tillatelser og bestemmelser gitt i eller i medhold av denne lov
+Kommunen kan føre tilsyn når som helst i løpet av byggesaken og inntil 5 år etter at ferdigattest er gitt, jf. § 23-3 syvende ledd. Hvis tilsynet viser vesentlig svikt som ikke er ivaretatt ved uavhengig kontroll, kan kommunen kreve sakkyndig bistand eller utføre tekniske prøver for tiltakshavers regning. Tilsynet skal avsluttes med en sluttrapport.
 
-b) at ansvarlige foretak oppfyller sine plikter
-
-c) at kontroll er gjennomført i samsvar med bestemmelsene
-
-d) at det foreligger tilstrekkelig dokumentasjon
-
-Kommunen kan kreve nødvendig dokumentasjon fremlagt, og kan foreta de undersøkelser som er nødvendige for å gjennomføre tilsynet.
-
-Kommunen kan gi de pålegg som er nødvendige for å sikre gjennomføring av tilsynet.
+Departementet kan gi forskrift om innhold, gjennomføring og rapportering av tilsyn.
 
 ### Merknader
 
@@ -80,11 +73,9 @@ Kommunen kan gi de pålegg som er nødvendige for å sikre gjennomføring av til
 
 ---
 
-## § 25-3. Departementets tilsyn
+## § 25-3. Tilsyn fra overordnet myndighet
 
-Departementet fører tilsyn med kommunens virksomhet etter denne lov.
-
-Departementet kan gi pålegg til kommunen om å bringe ulovlige forhold i orden.
+Departementet kan etter ønske fra kommunen føre tilsyn med ansvarlige foretak. Forhold i strid med loven eller forskrifter gitt i medhold av loven som avdekkes under tilsynet, rapporteres til kommunen. Kommunen vurderer hvordan de avdekkede forholdene skal følges opp.
 
 ### Merknader
 
@@ -96,9 +87,9 @@ Departementet kan gi pålegg til kommunen om å bringe ulovlige forhold i orden.
 
 ## § 25-4. Tilsyn med eksisterende byggverk og arealer
 
-Kommunen kan føre tilsyn med eksisterende byggverk og arealer for å sikre at krav gitt i eller i medhold av denne lov er oppfylt.
+I tillegg til tilsynsplikten etter § 1-4 og § 25-1, kan plan- og bygningsmyndighetene også føre tilsyn med eksisterende byggverk og arealer. Tilsyn etter denne bestemmelsen kan bare føres dersom deter grunn til å tro at det foreligger bruk eller forhold som er i strid med denne loven, og som kan føre til fare eller vesentlig ulempe for person, eiendom eller miljø, ellerskal vurderes pålegg etter §§ 31-6, 31-7 og 31-12.
 
-Kommunen kan pålegge eier eller den ansvarlige å iverksette nødvendige tiltak for å bringe byggverk eller areal i samsvar med krav gitt i eller i medhold av denne lov.
+Tilsyn i private hjem krever forhåndsvarsel. Tilsynet skal begrenses til den delen av hjemmet der det foreligger forhold som nevnt i første ledd andre punktum bokstav a, eller som kan bli omfattet av pålegg som nevnt i første ledd andre punktum bokstav b.
 
 ### Merknader
 
@@ -109,11 +100,9 @@ Kommunen kan pålegge eier eller den ansvarlige å iverksette nødvendige tiltak
 
 ---
 
-## § 25-5. Plikt til å gi opplysninger og adgang
+## § 25-5. Eier eller brukers plikter ved tilsyn etter § 25-4
 
-Eier, tiltakshaver og ansvarlig foretak plikter å gi de opplysninger som er nødvendige for at tilsynsmyndigheten kan utføre sine oppgaver.
-
-Tilsynsmyndigheten skal gis adgang til byggverk, areal og virksomhet i den utstrekning det er nødvendig for tilsynet.
+For at plan- og bygningsmyndighetene skal kunne gjennomføre oppgaver etter § 25-4, har eier eller bruker plikt til å gi adgang til arealet eller byggverket og å legge frem tilgjengelig dokumentasjon og nødvendige opplysninger.
 
 ### Merknader
 
@@ -121,3 +110,5 @@ Tilsynsmyndigheten skal gis adgang til byggverk, areal og virksomhet i den utstr
 - **Adgangsretten** gir tilsynsmyndigheten rett til fysisk inspeksjon av byggverk og byggeplass.
 - Manglende etterlevelse av opplysningsplikt eller nektelse av adgang kan følges opp med tvangsmulkt etter § 32-5.
 - Bestemmelsen er nødvendig for at tilsynet skal kunne fungere effektivt i praksis.
+
+---

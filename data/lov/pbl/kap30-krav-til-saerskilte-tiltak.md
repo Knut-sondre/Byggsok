@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-11
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -38,13 +38,16 @@ related:
   - sak10-kap2-4
 ---
 
+
 # Kapittel 30. Krav til særskilte tiltak
 
 ## § 30-1. Driftsbygninger i landbruket
 
-For driftsbygninger i landbruket gjelder bestemmelsene i denne lov. Departementet kan gi forskrift om at loven helt eller delvis ikke skal gjelde for slike bygninger, om lempeligere krav til saksbehandlingen og om andre særlige regler.
+Bestemmelsene i § 27-1 andre til fjerde ledd, § 27-2 andre til femte ledd og § 27-4 gjelder ikke for oppføring av driftsbygning i landbruket eller for endring og reparasjon av bestående driftsbygning.
 
-Departementet kan gi forskrift om lempeligere tekniske krav for driftsbygninger i landbruket enn det som følger av forskrifter gitt med hjemmel i denne lov.
+Departementet kan gi forskrift om at også andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde, og om det saklige virkeområdet for denne bestemmelsen.
+
+Bestemmelsen gjelder tilsvarende for husvære for seterbruk, reindrift eller skogsdrift.
 
 ### Merknader
 
@@ -55,13 +58,13 @@ Departementet kan gi forskrift om lempeligere tekniske krav for driftsbygninger 
 
 ---
 
-## § 30-2. Byggverk som medfører fare eller særlig ulempe
+## § 30-2. Byggverk og virksomhet som kan medføre fare eller særlig ulempe
 
-Kommunen kan forby oppføring av byggverk eller nekte å gi tillatelse til bruk av byggverk dersom det kan medføre fare, vesentlig ulempe eller vesentlig forurensning.
+I og i tilknytning til boligstrøk kan kommunen forby eller stille særskilte krav til byggverk eller virksomhet som kan medføre fare eller særlig ulempe.
 
-Kommunen kan stille særlige krav til byggverk som på grunn av sin størrelse, konstruksjon, bruk eller beliggenhet kan medføre fare eller særlig ulempe for person, eiendom eller miljø.
+Bestemmelsen gjelder tilsvarende for eksisterende byggverk og virksomhet.
 
-Dersom det oppstår fare som følge av et byggverks tilstand, kan kommunen gi pålegg om nødvendige sikringstiltak og om nødvendig kreve byggverket fjernet.
+Departementet kan i forskrift gi nærmere regler om plassering av byggverk og virksomhet som kan medføre fare eller særlig ulempe.
 
 ### Merknader
 
@@ -74,13 +77,11 @@ Dersom det oppstår fare som følge av et byggverks tilstand, kan kommunen gi p�
 
 ## § 30-3. Skilt- og reklameinnretninger
 
-Skilt- og reklameinnretninger skal godkjennes av kommunen før de settes opp. Kommunen kan gi bestemmelser om utforming, størrelse, belysning og plassering av slike innretninger.
+Skilt- og reklameinnretninger må ikke virke skjemmende eller sjenerende i seg selv, i forhold til omgivelsene eller for trafikken, eller i strid med ønsket utvikling i kommunen.
 
-I reguleringsplan kan det fastsettes bestemmelser om skilt- og reklameinnretninger, herunder forbud i bestemte områder.
+Tillatelse til skilt- og reklameinnretning kan gis permanent, for et bestemt tidsrom eller inntil videre. Dersom tillatelsen er gitt inntil videre, kan kommunen gi pålegg om å fjerne eller endre enhver skilt- og reklameinnretning som etter kommunens skjønn strider mot kravene i første ledd. Innretning som antas å medføre fare kan i alle tilfelle kreves fjernet ved pålegg fra kommunen.
 
-Kommunen kan gi pålegg om å fjerne eller endre skilt- og reklameinnretninger som er i strid med bestemmelser gitt i eller i medhold av denne lov.
-
-Departementet kan gi forskrift om skilt- og reklameinnretninger.
+Departementet kan i forskrift gi nærmere bestemmelser om materielle krav til skilt- og reklameinnretninger.
 
 ### Merknader
 
@@ -91,11 +92,11 @@ Departementet kan gi forskrift om skilt- og reklameinnretninger.
 
 ---
 
-## § 30-4. Varige konstruksjoner og anlegg
+## § 30-4. Andre varige konstruksjoner eller anlegg. Vesentlige terrenginngrep mv.
 
-Varige konstruksjoner og anlegg som ikke er bygninger, omfattes av bestemmelsene i denne lov. Departementet kan gi forskrift om at loven helt eller delvis ikke skal gjelde for slike konstruksjoner og anlegg, og om særlige krav.
+For varige konstruksjoner eller anlegg, vesentlige terrenginngrep og anlegg av veg eller parkeringsplass, gjelder bestemmelsene gitt i eller i medhold av denne loven så langt de passer, uansett om tiltaket utføres på eller i grunnen, i vassdrag eller i sjøområder.
 
-Varige konstruksjoner og anlegg omfatter blant annet bruer, tunneler, støttemurer, kaier, moloer, master, tårn og andre lignende innretninger.
+Kommunen kan fastsette høyde og form på terreng. Departementet kan gi forskrift om at bestemmelser gitt i eller i medhold av denne lovs bestemmelser om byggesaker ikke skal gjelde, og om det saklige virkeområde for paragrafen her.
 
 ### Merknader
 
@@ -108,13 +109,7 @@ Varige konstruksjoner og anlegg omfatter blant annet bruer, tunneler, støttemur
 
 ## § 30-5. Midlertidige bygninger, konstruksjoner eller anlegg
 
-Midlertidige bygninger, konstruksjoner eller anlegg, herunder anleggsbrakker og lignende, kan ikke plasseres uten at kommunen har gitt tillatelse. Tillatelsen skal være tidsbegrenset.
-
-Kommunen kan sette vilkår for tillatelsen, herunder om plassering, utforming og varighet. Når tillatelsens gyldighetstid er utløpt, skal tiltaket fjernes og terrenget istandsettes.
-
-Ved fristens utløp kan kommunen kreve tiltaket fjernet og terrenget istandsatt. Kommunen kan forlenge fristen dersom det foreligger særlige grunner.
-
-Departementet kan gi forskrift om midlertidige bygninger, konstruksjoner eller anlegg, herunder om varigheten av tillatelser.
+Midlertidige bygninger, konstruksjoner eller anlegg, jf. § 20-1 første ledd bokstav j, må ikke plasseres slik at de hindrer allmenn ferdsel eller friluftsliv, eller på annen måte fører til vesentlig ulempe for omgivelsene. For ovennevnte tiltak gjelder bestemmelser gitt i eller i medhold av loven så langt de passer. Departementet kan gi forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg. Departementet kan videre gi forskrifter om hvilke krav som gjelder for anleggsbrakker som skal stå lenger enn to år i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår.
 
 ### Merknader
 
@@ -125,11 +120,9 @@ Departementet kan gi forskrift om midlertidige bygninger, konstruksjoner eller a
 
 ---
 
-## § 30-6. Forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg
+## § 30-6. Fritidsbebyggelse
 
-Departementet kan gi forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg, herunder om lempeligere tekniske krav enn det som ellers følger av forskrifter gitt i medhold av denne lov.
-
-Forskrift kan blant annet fastsette krav om sikkerhet, helse og tilgjengelighet tilpasset tiltakets art og varighet.
+Lovens bestemmelser i § 27-1 andre til fjerde ledd og § 27-2 andre til fjerde ledd gjelder for fritidsbebyggelse bare når dette er bestemt i plan. Departementet kan gi forskrift om at andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde for fritidsbebyggelse.
 
 ### Merknader
 

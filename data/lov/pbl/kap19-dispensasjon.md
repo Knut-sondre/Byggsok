@@ -25,7 +25,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_5-4
 source_name: Lovdata
 date: "2021-07-01"
-last_verified: "2026-02-20"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2021-07-01"
 amendment_history: >
@@ -51,13 +51,14 @@ related:
   - h-2-14-innsigelse
 ---
 
+
 # Kapittel 19. Dispensasjon
 
-## § 19-1. Søknad om dispensasjon
+## § 19-1. Adgang til å gi dispensasjon
 
-Dispensasjon krever grunngitt søknad. Før vedtak treffes, skal naboer varsles på den måten som nevnt i § 21-3. Særskilt varsel er likevel ikke nødvendig når dispensasjonssøknad fremmes samtidig med søknad om tillatelse etter kapittel 20, eller når søknaden åpenbart ikke berører naboers interesser.
+Dispensasjon krever grunngitt søknad. Før vedtak treffes, skal naboer varsles på den måten som nevnt i § 21-3. Særskilt varsel er likevel ikke nødvendig når dispensasjonssøknad fremmes samtidig med søknad om tillatelse etter kapittel 20, eller når søknaden åpenbart ikke berører naboens interesser. Regionale og statlige myndigheter hvis saksområde blir direkte berørt, skal få mulighet til å uttale seg før det gis dispensasjon fra planer, plankrav og forbudet i § 1-8.
 
-Regionale og statlige myndigheter hvis saksområde blir direkte berørt, skal få mulighet til å uttale seg før det gis dispensasjon fra planer, plankrav og forbudet i § 1-8.
+Det kan ikke dispenseres fra bestemmelsene i kapittel 12 A, bestemmelsene i kapittel 17 eller saksbehandlingsregler.
 
 ### Merknader
 
@@ -69,42 +70,21 @@ Regionale og statlige myndigheter hvis saksområde blir direkte berørt, skal f�
 
 ## § 19-2. Dispensasjonsvedtaket
 
-Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen. Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt.
+Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen.
 
-Fordelene ved å gi dispensasjon skal være klart større enn ulempene.
+Dispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene.
 
-Ved dispensasjon fra loven og forskrifter til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.
+Ved dispensasjon fra loven og forskriften til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.
 
-### Vilkår for dispensasjon
-
-Bestemmelsen stiller to kumulative vilkår:
-
-**Vilkår 1 — Ikke vesentlig tilsidesetting:**
-Hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse (§ 1-1) eller nasjonale eller regionale interesser, kan ikke bli **vesentlig tilsidesatt**. Dette er en absolutt skranke — er vilkåret ikke oppfylt, kan dispensasjon ikke gis uansett.
-
-**Vilkår 2 — Fordeler klart større enn ulemper:**
-Fordelene ved å gi dispensasjon skal være **klart større** enn ulempene. Ordlyden «klart» innebærer at det kreves kvalifisert interesseovervekt.
-
-### «Kan»-skjønnet
-
-Selv om begge vilkår er oppfylt, har kommunen ingen plikt til å gi dispensasjon. Ordet «kan» innebærer at kommunen har et fritt skjønn. Ingen har rettskrav på dispensasjon.
-
-### Relevante fordeler og ulemper
-
-Det er generelle **areal- og ressursdisponeringshensyn** som primært er relevante som fordeler og ulemper i vurderingen. Rent personlige fordeler (f.eks. økonomi, helse, familieforhold) er som hovedregel ikke relevante, men det er en snever adgang til å gjøre unntak fra dette.
-
-### Lovendringen i 2021
-
-Ved lov 18. juni 2021 nr. 120 ble bestemmelsen endret:
-- Første ledd fikk en presisering om at nasjonale og regionale interesser ikke kan bli vesentlig tilsidesatt.
-- «Etter en samlet vurdering» ble fjernet fra andre ledd. Departementet la til grunn at dette forenkler praktiseringen. Det er omdiskutert om dette innebærer at fordeler og ulemper ved flere samtidige dispensasjoner skal vurderes enkeltvis eller samlet.
-- Fjerde ledd (om strengere krav til dispensasjon fra planer/plankrav/§ 1-8) ble opphevet som overflødig, ettersom nasjonale og regionale interesser nå er dekket av første ledd.
+Departementet kan i forskrift gi regler for omfanget av dispensasjoner og fastsette tidsfrist for behandling av dispensasjonssaker, herunder fastsette tidsfrist for andre myndigheters uttalelse i dispensasjonssaker og gi regler om beregning av frister, adgang til fristforlengelse og konsekvenser av fristoverskridelse.
 
 ---
 
 ## § 19-3. Midlertidig dispensasjon
 
-Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid. Dispensasjonen kan inneholde vilkår, herunder om plikt til å fjerne eller endre det utførte, eller å opphøre med den midlertidige bruken, ved dispensasjonstidens utløp eller ved pålegg.
+Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid. Ved dispensasjonstidens utløp eller ved pålegg må søkeren uten utgift for kommunen fjerne eller endre det utførte, eller opphøre med midlertidig tillatt bruk, eller oppfylle det krav det er gitt utsettelse med, og hvis det kreves, gjenopprette den tidligere tilstand.
+
+Dispensasjon kan gjøres betinget av erklæring der også eier eller fester for sin del aksepterer disse forpliktelser. Erklæringen kan kreves tinglyst. Den er bindende for panthavere og andre rettighetshavere i eiendommen uten hensyn til når retten er stiftet og uten hensyn til om erklæringen er tinglyst.
 
 ### Merknader
 
@@ -118,9 +98,11 @@ Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid. Dispensasjo
 
 Myndigheten til å gi dispensasjon tilligger kommunen.
 
-Departementet kan i forskrift legge myndigheten til å gi dispensasjon fra nærmere bestemte bestemmelser til statlig eller regional myndighet. Departementet kan i forskrift gi nærmere bestemmelser om dispensasjon, herunder om varslingsplikt til statlige og regionale myndigheter.
+Dersom det er nødvendig for å ivareta nasjonale eller viktige regionale interesser og hensyn i nærmere angitte deler av strandsonen eller fjellområder, kan Kongen i forskrift legge myndigheten til å gi dispensasjon fra bestemte planer, eller for bestemte typer tiltak, midlertidig til regionalt eller statlig organ.
 
 ### Merknader
 
 - Dispensasjonsmyndigheten er lagt til **kommunen** som hovedregel.
 - Departementet kan i forskrift flytte myndigheten for bestemte tilfeller.
+
+---

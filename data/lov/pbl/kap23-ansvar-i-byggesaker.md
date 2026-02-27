@@ -24,7 +24,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-4
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -39,15 +39,20 @@ related:
   - sak10-kap12
 ---
 
+
 # Kapittel 23. Ansvar i byggesaker
 
-## § 23-1. Tiltakshavers ansvar
+## § 23-1. Ansvar i byggesaker
 
 Tiltakshaver er ansvarlig for at tiltak utføres i samsvar med de krav som følger av bestemmelser gitt i eller i medhold av denne lov.
 
-Tiltakshaver skal sørge for at det foreligger nødvendig og tilstrekkelig dokumentasjon for å ivareta kravene.
+Tiltak som omfattes av § 20-3, skal forestås av ansvarlige foretak for søknad, prosjektering, utførelse og kontroll. Ansvarlige i byggesaker innestår for at tiltaket blir utført i samsvar med krav gitt i eller i medhold av denne lov.
 
-For tiltak etter § 20-4 har tiltakshaver ansvaret for at tiltaket utføres i samsvar med de krav som følger av bestemmelser gitt i eller i medhold av denne lov.
+Ved tiltak etter § 20-3 plikter tiltakshaver å videreføre sitt ansvar til ansvarlige foretak. Der det ikke er krav om ansvarlig foretak, eller på de områder av tiltaket som ikke er tilstrekkelig belagt med ansvarlige foretak, har tiltakshaver ansvaret alene, jf. første ledd.
+
+Der kommunen finner at tiltaket ikke er tilstrekkelig dekket med ansvar, jf. § 21-4 andre ledd, kan den kreve ytterligere ansvarlige foretak.
+
+Kommunen kan unnta fra krav om ansvarsrett der dette er klart unødvendig.
 
 ### Merknader
 
@@ -57,13 +62,9 @@ For tiltak etter § 20-4 har tiltakshaver ansvaret for at tiltaket utføres i sa
 
 ---
 
-## § 23-2. Ansvarlige foretak
+## § 23-2. Tiltakshaver
 
-I tiltak der det kreves ansvarsrett etter § 20-2, skal tiltakshaver sørge for at det benyttes foretak som har ansvarsrett.
-
-Ansvarlig foretak har ansvar for at tiltaket er i samsvar med krav gitt i eller i medhold av denne lov, innenfor det ansvarsområde foretaket er tildelt.
-
-Ansvarlig foretak plikter å erstatte eventuelle ansvarlige foretak som er gått ut av oppdraget.
+Tiltakshaver etter denne lov er den person eller foretak tiltaket utføres på vegne av. Skifte av tiltakshaver under gjennomføringen skal straks meldes til kommunen av både den opprinnelige og nye tiltakshaver.
 
 ### Merknader
 
@@ -73,11 +74,21 @@ Ansvarlig foretak plikter å erstatte eventuelle ansvarlige foretak som er gått
 
 ---
 
-## § 23-3. Kvalifikasjonskrav
+## § 23-3. Krav til ansvarlig foretak. Omfang og varighet av ansvaret
 
-Ansvarlig foretak skal ha kvalifikasjoner som er tilpasset det aktuelle tiltakets art og vanskelighetsgrad.
+Ansvarlig foretak skal oppfylle de kravene til kvalifikasjoner, pålitelighet og dugelighet som følger av forskrift gitt med hjemmel i § 23-8.
 
-Departementet kan gi forskrift om krav til utdanning, praksis og kvalitetssikring for ansvarlige foretak i ulike tiltaksklasser.
+Ansvarsrett inntrer ved at signert erklæring sendes kommunen. Erklæringen skal enten sendes sammen med søknad om tiltaket eller senest før foretaket starter arbeidet. Foretaket har ansvar overfor bygningsmyndighetene for at plan- og bygningslovgivningens krav er oppfylt og dokumentert for det ansvarsområdet foretaket har påtatt seg gjennom erklæring til kommunen. Det ansvarlige foretakets ansvar omfatter også underleverandørers utførelse og prosjektering, med mindre disse selv har ansvarsrett for arbeidet.
+
+Kommunen skal treffe vedtak om å frata foretak ansvarsrett ved alvorlige overtredelser av bestemmelser eller tillatelser gitt i eller i medhold av denne lov, eller dersom den finner at ansvarlig foretak ikke fyller de krav som stilles til kvalifikasjoner, pålitelighet og dugelighet. Før det treffes slikt vedtak, skal foretaket gis varsel med frist til å uttale seg. Dersom kommunen finner det nødvendig, kan den straks sette ansvarsretten ut av kraft inntil saken er endelig avgjort.
+
+Når særlig formildende hensyn gjør seg gjeldende, kan kommunen likevel unnlate å frata foretaket ansvarsretten. Ved mindre alvorlige overtredelser kan det gis advarsel.
+
+Kommunen skal melde fra til den sentrale godkjenningsordningen når den har fattet vedtak om å frata ansvarsrett. Det samme gjelder advarsel kommunen gir foretaket.
+
+Ansvarsrett opphører ved utstedelse av ferdigattest.
+
+Kommunen kan gi pålegg om retting eller utbedring innen fem år etter at ferdigattest er gitt dersom den oppdager vesentlige forhold i strid med lovgivning eller den gitte tillatelsen, og som den ansvarlige har ansvaret for.
 
 ### Merknader
 
@@ -87,13 +98,21 @@ Departementet kan gi forskrift om krav til utdanning, praksis og kvalitetssikrin
 
 ---
 
+## § 23-3b. Midlertidige tjenesteytere
+
+Bestemmelser gitt i eller i medhold av denne lov som knytter seg til krav til ansvarlige foretak, gjelder tilsvarende for midlertidige tjenesteytere fra andre EØS-land. Det samme gjelder for land omfattet av WTO-avtalen.
+
+Ved tilsyn med midlertidige tjenesteytere skal kommunen ta hensyn til krav eller kontroller som den midlertidige tjenesteyteren har oppfylt i annet EØS-land. Det kan ikke pålegges krav eller kontroll som svarer til krav tjenesteyteren allerede har oppfylt i annet EØS-land, jf. tjenesteloven § 10 andre ledd. Ved tilsyn med midlertidige tjenesteytere etter § 25-1 skal kommunen anvende Det indre markeds informasjonssystem IMI.
+
+---
+
 ## § 23-4. Ansvarlig søker
 
-I tiltak der det kreves ansvarsrett, skal tiltakshaver utpeke ett foretak som ansvarlig søker. Ansvarlig søker har ansvar for at søknaden oppfyller krav i lov og forskrift, og at det foreligger tilstrekkelig dokumentasjon.
+Ansvarlig søker er tiltakshavers representant overfor kommunen, og har ansvar for at søknaden inneholder nødvendige opplysninger for at kommunen skal kunne ta stilling til om tiltaket er i samsvar med bestemmelser og tillatelser gitt i eller i medhold av denne lov.
 
-Ansvarlig søker er bindeleddet mellom tiltakshaver, kommunen og de ansvarlige foretak i byggesaken. Ansvarlig søker har ansvar for at det er samsvar mellom søknaden og ansvarsrettene.
+Ansvarlig søker skal samordne de ansvarlige prosjekterende, utførende og kontrollerende, og påse at alle oppgaver er belagt med ansvar.
 
-Ansvarlig søker skal samordne de ansvarlige foretak og påse at ansvarsområdene i tiltaket er dekket. Ansvarlig søker skal sende inn søknad, erklæringer om ansvarsrett, gjennomføringsplan og søknad om ferdigattest.
+Ansvarlig søker har ansvar for at tiltaket avsluttes ved innsending av nødvendige opplysninger for kommunens utstedelse av ferdigattest.
 
 ### Merknader
 
@@ -106,11 +125,9 @@ Ansvarlig søker skal samordne de ansvarlige foretak og påse at ansvarsområden
 
 ## § 23-5. Ansvarlig prosjekterende
 
-Ansvarlig prosjekterende har ansvar for at prosjekteringen er i samsvar med krav gitt i eller i medhold av denne lov.
+Ansvarlig prosjekterende har ansvar for at tiltaket prosjekteres i samsvar med bestemmelser og tillatelser gitt i eller i medhold av denne lov. Forutsetningene og løsningene som ligger til grunn for prosjekteringen skal dokumenteres.
 
-Ansvarlig prosjekterende har ansvar for at det foreligger tilstrekkelig grunnlag for å utføre tiltaket. Der ansvarlig prosjekterende engasjerer andre prosjekterende foretak, skal ansvarlig prosjekterende sørge for at grensesnitt mellom egen og andres prosjektering er klarlagt.
-
-Ansvarlig prosjekterende har ansvar for at underlaget for kontrollen foreligger.
+Ansvarlig prosjekterende er ansvarlig for prosjektering av nødvendige sikringstiltak etter § 28-2.
 
 ### Merknader
 
@@ -122,11 +139,9 @@ Ansvarlig prosjekterende har ansvar for at underlaget for kontrollen foreligger.
 
 ## § 23-6. Ansvarlig utførende
 
-Ansvarlig utførende har ansvar for at tiltaket utføres på grunnlag av og i samsvar med prosjekteringen, og at utførelsen er i samsvar med krav gitt i eller i medhold av denne lov.
+Ansvarlig utførende har ansvar for at tiltaket utføres på grunnlag av og i samsvar med prosjekteringen, og i samsvar med krav eller tillatelser til utførelsen gitt i eller i medhold av denne lov.
 
-Der ansvarlig utførende engasjerer andre utførende foretak, skal ansvarlig utførende sørge for at grensesnitt mellom egen og andres utførelse er klarlagt.
-
-Ansvarlig utførende har ansvar for at underlaget for kontrollen foreligger.
+Ansvarlig utførende er ansvarlig for gjennomføring av nødvendige sikringstiltak under utførelsen etter § 28-2.
 
 ### Merknader
 
@@ -138,11 +153,11 @@ Ansvarlig utførende har ansvar for at underlaget for kontrollen foreligger.
 
 ## § 23-7. Ansvarlig kontrollerende
 
-Ansvarlig kontrollerende foretak skal være uavhengig av det foretak som utfører arbeidet som kontrolleres.
+Ansvarlig kontrollerende skal være uavhengig av det foretaket som utfører arbeidet som kontrolleres.
 
-Ansvarlig kontrollerende har ansvar for at det gjennomføres kontroll av at prosjektering og utførelse er i samsvar med krav gitt i eller i medhold av denne lov, innenfor kontrollområdet.
+Ansvarlig kontrollerende for prosjekteringen har ansvar for å kontrollere at prosjekteringsgrunnlaget og de prosjekterte løsninger som er utarbeidet for tiltaket, er dokumentert og i samsvar med krav og tillatelser gitt i eller i medhold av denne lov.
 
-Ansvarlig kontrollerende skal ved avdekking av avvik melde fra til ansvarlig foretak, som skal rette opp forholdet. Dersom avviket ikke rettes, skal kontrollerende melde fra til kommunen.
+Ansvarlig kontrollerende for utførelsen har ansvar for å kontrollere at det foreligger tilstrekkelig prosjektert grunnlag for utførelsen, at utførelsen er dokumentert å være i samsvar med krav og tillatelser gitt i eller i medhold av denne lov, og at utførelsen er i samsvar med prosjekteringsgrunnlaget.
 
 ### Merknader
 
@@ -153,15 +168,13 @@ Ansvarlig kontrollerende skal ved avdekking av avvik melde fra til ansvarlig for
 
 ---
 
-## § 23-8. Ansvarsrett
+## § 23-8. Forskrifter om ansvarsrett
 
-Foretak som skal ha ansvarsrett etter § 20-2, skal erklære ansvarsrett. Erklæring om ansvarsrett sendes kommunen.
+Departementet kan gi utfyllende forskrifter om innholdet i erklæring om ansvarsrett, om inntreden, gjennomføring og bortfall av ansvar og ansvarsrett, og om å frata foretak ansvarsrett.
 
-Foretak med sentral godkjenning etter kapittel 22 skal legge ved godkjenningsbevis. Kommunen skal legge den sentrale godkjenningen til grunn, med mindre det foreligger forhold som gjør det nødvendig å foreta en selvstendig vurdering av foretakets kvalifikasjoner.
+Departementet kan gi forskrift om at tiltakshaver kan bygge egen bolig og fritidsbolig, og om ansvarsregler og dokumentasjon i slike tilfeller.
 
-Foretak uten sentral godkjenning kan erklære ansvarsrett på grunnlag av de kvalifikasjoner foretaket besitter. Kommunen skal vurdere foretakets kvalifikasjoner.
-
-Kommunen kan trekke ansvarsretten tilbake dersom foretaket ikke fyller vilkårene for ansvarsrett, eller i vesentlig grad har unnlatt å ivareta sine plikter.
+Departementet skal gi forskrifter om ansvarlige foretaks evne til å tilfredsstille kravene til tiltak gitt i eller i medhold av denne lov. Forskriftene kan gjelde kvalifikasjoner i foretakene basert på utdanning og praksis, pålitelighet og dugelighet og rutiner for oppfyllelse av krav til tiltak. Det kan fastsettes forskjellige krav ut fra tiltakets vanskelighetsgrad og konsekvenser av feil, inndelt etter tiltaksklasser.
 
 ### Merknader
 
@@ -172,12 +185,14 @@ Kommunen kan trekke ansvarsretten tilbake dersom foretaket ikke fyller vilkåren
 
 ---
 
-## § 23-9. Register over foretak med ansvarsrett
+## § 23-9. Register over foretak som har påtatt seg ansvarsrett
 
-Kommunen skal føre register over foretak som har fått ansvarsrett i byggesaker i kommunen.
+Departementet kan gi forskrift om et register over foretak som har påtatt seg ansvarsrett, til bruk for bygningsmyndighetene. Forskriften kan gi regler om innholdet i registeret, herunder opplysninger om tilsyn, og foretak som er fratatt ansvarsrett. Forskriften kan pålegge foretak, tiltakshaver eller kommunen å gi opplysninger om ansvarlige foretak til registeret.
 
 ### Merknader
 
 - Registeret gir kommunen oversikt over foretak som har påtatt seg ansvar i byggesaker.
 - Registeret kan brukes ved **tilsyn** og oppfølging av foretak som har utvist mangler.
 - Opplysningene i registeret kan deles med godkjenningsorganet for sentral godkjenning.
+
+---
