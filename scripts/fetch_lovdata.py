@@ -134,8 +134,6 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
         r"§\s*([\d]+-[\d]+[a-z]?)\.\s*(.*)", re.DOTALL
     )
 
-    debug_count = 0
-
     # Walk all elements looking for headings with "§"
     for elem in root.iter():
         tn = tag_name(elem)
@@ -157,25 +155,16 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
 
         paragraphs = []
         if parent is not None:
-            # Debug: show structure for first 3 paragraphs
-            if debug_count < 3:
-                p_tn = tag_name(parent)
-                p_cls = parent.get("class", "")
-                p_id = parent.get("id", "")
-                children = list(parent)
-                print(f"    DEBUG §{section_num}: heading=<{tn}>, "
-                      f"parent=<{p_tn} id='{p_id}' class='{p_cls}'>, "
-                      f"{len(children)} children")
-                for i, ch in enumerate(children[:10]):
-                    ch_tn = tag_name(ch)
-                    ch_cls = ch.get("class", "")
-                    ch_txt = clean_text(extract_text(ch))[:60]
-                    is_h = " ← HEADING" if ch is elem else ""
-                    print(f"      [{i}] <{ch_tn} class='{ch_cls}'> "
-                          f"'{ch_txt}'{is_h}")
-                debug_count += 1
 
-            # Collect content after the heading element
+            # Collect content after the heading element.
+            # Lovdata structure: each ledd is an <article class="legalP">
+            # or <article class="numberedLegalP">. The law text is directly
+            # in these elements (not wrapped in <p>). Skip "changesToParent"
+            # elements which contain amendment notes, not law text.
+            LEDD_CLASSES = ("legalP", "numberedLegalP", "listLegalP",
+                            "listDefaultP")
+            SKIP_CLASSES = ("changesToParent",)
+
             found_heading = False
             for child in parent:
                 if child is elem:
@@ -185,27 +174,27 @@ def parse_law_xml(xml_content: bytes, law_id: str) -> dict:
                     continue
 
                 child_tn = tag_name(child)
+                child_cls = child.get("class", "")
 
                 # Stop at the next heading
                 if child_tn in ("h2", "h3", "h4", "h5", "h6"):
                     break
 
-                # Collect <p> elements (direct children)
-                if child_tn == "p":
+                # Skip amendment notes
+                if child_cls in SKIP_CLASSES:
+                    continue
+
+                # Ledd articles: extract text directly from the article
+                if child_cls in LEDD_CLASSES:
                     para_text = clean_text(extract_text(child))
                     if para_text:
                         paragraphs.append(para_text)
 
-                # Also collect content nested in wrapper elements
-                # Lovdata uses <div class="markup ledd">, <article>,
-                # <section>, etc. to wrap paragraph text
-                else:
-                    for sub_elem in child.iter():
-                        sub_tn = tag_name(sub_elem)
-                        if sub_tn == "p":
-                            para_text = clean_text(extract_text(sub_elem))
-                            if para_text:
-                                paragraphs.append(para_text)
+                # Direct <p> elements
+                elif child_tn == "p":
+                    para_text = clean_text(extract_text(child))
+                    if para_text:
+                        paragraphs.append(para_text)
 
         sections.append({
             "number": section_num,
@@ -258,8 +247,15 @@ def _parse_with_regex(xml_content: bytes, law_id: str) -> list:
                 "end_pos": m.end(),
             })
 
-    # Extract <p> content between consecutive headings
+    # Extract ledd content between consecutive headings.
+    # Lovdata uses <article class="legalP"> for ledd, not <p>.
     sections = []
+    # Match both <article class="legalP"> and <article class="numberedLegalP">
+    ledd_pattern = re.compile(
+        r'<article\s+class="(?:numbered)?legalP"[^>]*>(.*?)</article>',
+        re.DOTALL | re.IGNORECASE,
+    )
+    # Also try <p> as fallback
     p_pattern = re.compile(r'<p[^>]*>(.*?)</p>', re.DOTALL | re.IGNORECASE)
 
     for i, h in enumerate(headings):
@@ -273,14 +269,20 @@ def _parse_with_regex(xml_content: bytes, law_id: str) -> list:
         if next_heading:
             chunk = chunk[:next_heading.start()]
 
-        # Extract <p> elements
+        # Try ledd articles first, then fall back to <p> elements
         paragraphs = []
-        for pm in p_pattern.finditer(chunk):
-            # Strip HTML tags from paragraph content
+        for pm in ledd_pattern.finditer(chunk):
             para_text = re.sub(r'<[^>]+>', '', pm.group(1))
             para_text = re.sub(r'\s+', ' ', para_text).strip()
-            if para_text and len(para_text) > 5:  # skip very short noise
+            if para_text and len(para_text) > 5:
                 paragraphs.append(para_text)
+
+        if not paragraphs:
+            for pm in p_pattern.finditer(chunk):
+                para_text = re.sub(r'<[^>]+>', '', pm.group(1))
+                para_text = re.sub(r'\s+', ' ', para_text).strip()
+                if para_text and len(para_text) > 5:
+                    paragraphs.append(para_text)
 
         sections.append({
             "number": h["number"],
