@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-5
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -34,23 +34,16 @@ related:
   - sak10-kap14
 ---
 
+
 # Kapittel 24. Kvalitetssikring og kontroll med prosjektering og utførelse av tiltak
 
 ## § 24-1. Kvalitetssikring og kontroll med prosjektering og utførelse
 
-Ansvarlig foretak i tiltaksklasse 2 og 3 skal ha system for kvalitetssikring som sikrer etterlevelse av krav gitt i eller i medhold av denne lov.
+Ansvarlig prosjekterende og ansvarlig utførende skal ha system for å sikre og dokumentere at plan- og bygningslovgivningens krav er oppfylt. I tillegg skal det gjennomføres uavhengig kontroll av ansvarlige kontrollforetak når:det foreligger viktige og kritiske områder og oppgaverkommunen krever det etter en konkret vurdering.
 
-For nærmere bestemte tiltak og fagområder skal det gjennomføres uavhengig kontroll.
+Kommunen kan gjøre unntak fra krav om uavhengig kontroll etter forskrift gitt av departementet.
 
-Departementet kan gi forskrift om krav til kvalitetssikring og kontroll, herunder om:
-
-a) krav til kvalitetssikringssystemer
-
-b) hvilke tiltak og fagområder som skal underlegges uavhengig kontroll
-
-c) om ansvarlig kontrollerendes oppgaver, kvalifikasjoner og uavhengighet
-
-d) om sluttkontroll som vilkår for ferdigattest
+Departementet gir forskrift om kriterier for når det skal føres uavhengig kontroll etter første ledd bokstav a og b. Departementet kan gi forskrift om uavhengig kontroll av særskilte områder ved fare eller andre samfunnsmessig viktige forhold.
 
 ### Merknader
 
@@ -63,13 +56,13 @@ d) om sluttkontroll som vilkår for ferdigattest
 
 ## § 24-2. Gjennomføring av kontroll
 
-Kontroll skal gjennomføres av uavhengig foretak. Kontrollforetaket skal være uavhengig av det foretaket som har utført arbeidet som kontrolleres.
+Kontroll skal gjennomføres uavhengig og helhetlig, og skal ivareta grenseflater mellom forskjellige fagområder.
 
-Kontroll skal gjennomføres ved å verifisere at prosjektering og utførelse er i samsvar med krav gitt i eller i medhold av denne lov.
+Kontroll skal gjennomføres på grunnlag av planer for gjennomføring av tiltaket, som også skal omfatte sluttkontroll. Omfang, detaljering og gjennomføring av kontrollen skal tilpasses arbeidets vanskelighet, risiko for og konsekvenser ved feil, og foretakenes pålitelighet og dugelighet.
 
-Kontrollerende foretak skal ved avdekking av avvik varsle ansvarlig foretak, som skal lukke avviket. Dersom avvik ikke lukkes, skal kontrollerende foretak melde fra til kommunen.
+Tiltakshaver og de ansvarlige foretak har plikt til å gi de opplysninger som er nødvendige for gjennomføringen av kontrollen. Ved feil som er påpekt av kontrollforetaket, og som ikke blir rettet, og ved uenighet om tekniske løsninger, skal kontrollforetaket informere kommunen.
 
-Kontrollerende foretak skal ved sluttkontroll avgi kontrollerklæring som bekrefter at kontrollen er gjennomført og at eventuelle avvik er lukket.
+Departementet gir forskrifter om gjennomføring av kontroll.
 
 ### Merknader
 
@@ -77,3 +70,5 @@ Kontrollerende foretak skal ved sluttkontroll avgi kontrollerklæring som bekref
 - Kontrollen er **dokumentbasert** — kontrollerende foretak verifiserer at dokumentasjonen er i samsvar med regelverket, og at utførelsen er i samsvar med prosjekteringen.
 - **Avvikshåndtering** følger en fastsatt rekkefølge: først varsel til ansvarlig foretak, deretter melding til kommunen dersom avviket ikke lukkes.
 - **Kontrollerklæringen** er et sentralt dokument som skal foreligge før ferdigattest kan utstedes, jf. SAK10 § 14-8.
+
+---

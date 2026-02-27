@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-9
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -33,6 +33,7 @@ related:
   - pbl-kap12
   - pbl-kap19
 ---
+
 
 # Kapittel 11. Kommuneplan
 
@@ -46,6 +47,8 @@ Det kan utarbeides kommunedelplan for bestemte områder, temaer eller virksomhet
 
 Kommuneplanen skal ha en handlingsdel som angir hvordan planen skal følges opp de fire påfølgende år eller mer, og revideres årlig. Økonomiplanen etter kommuneloven § 14-2 bokstav a kan inngå i eller utgjøre handlingsdelen.
 
+Kongen kan gi forskrift om:innhold i generelle bestemmelser til kommuneplanens arealdel, jf. § 11-9underformål av arealformål, jf. §§ 11-7 og 12-5behandling av kommuneplanen, jf. §§ 11-12 til 11-17samordnet gjennomføring av samfunnsdelen av kommuneplan og økonomiplan etter kommuneloven, jf. §§ 11-2 til 11-12.
+
 ### Merknader
 
 - Kommuneplanen er kommunens **overordnede styringsdokument** og består av en samfunnsdel med handlingsdel og en arealdel.
@@ -57,7 +60,9 @@ Kommuneplanen skal ha en handlingsdel som angir hvordan planen skal følges opp 
 
 Kommuneplanens samfunnsdel skal ta stilling til langsiktige utfordringer, mål og strategier for kommunesamfunnet som helhet og kommunen som organisasjon. Den bør inneholde en beskrivelse og vurdering av alternative strategier for utviklingen i kommunen.
 
-Kommuneplanens samfunnsdel skal være grunnlag for sektorenes planer og virksomhet i kommunen. Kommuneplanens samfunnsdel skal gi retningslinjer for hvordan kommunens egne mål og strategier skal gjennomføres i kommunal virksomhet og ved medvirkning fra andre offentlige organer og private.
+Kommuneplanens samfunnsdel skal være grunnlag for sektorenes planer og virksomhet i kommunen. Den skal gi retningslinjer for hvordan kommunens egne mål og strategier skal gjennomføres i kommunal virksomhet og ved medvirkning fra andre offentlige organer og private.
+
+Kommunedelplaner for temaer eller virksomhetsområder skal ha en handlingsdel som angir hvordan planen skal følges opp de fire påfølgende år eller mer. Handlingsdelen skal revideres årlig.
 
 For utarbeiding og vedtak av kommuneplanens samfunnsdel gjelder §§ 11-12 til 11-15.
 
@@ -68,7 +73,7 @@ For utarbeiding og vedtak av kommuneplanens samfunnsdel gjelder §§ 11-12 til 1
 
 ---
 
-## § 11-3. Virkning av kommuneplanens samfunnsdel
+## § 11-3. Virkningen av kommuneplanens samfunnsdel
 
 Kommuneplanens samfunnsdel skal legges til grunn for kommunens egen virksomhet og for statens og regionale myndigheters virksomhet i kommunen.
 
@@ -81,11 +86,11 @@ Kommuneplanens handlingsdel gir grunnlag for kommunens prioritering av ressurser
 
 ---
 
-## § 11-4. Revisjon av kommuneplanens samfunnsdel og kommunedelplan
+## § 11-4. Revisjon av kommuneplanens samfunnsdel og kommunedelplan og rullering av handlingsdel
 
-Kommuneplanens samfunnsdel og kommunedelplan skal revideres så ofte kommunestyret finner det nødvendig, og senest innen ett år etter konstituering av nytt kommunestyre.
+Ved revisjon av kommuneplanens samfunnsdel og kommunedelplaner gjelder bestemmelsene om kommunal planstrategi, jf. § 10-1, og om behandling av kommuneplan, jf. §§ 11-12 til 11-15.
 
-Kommunestyret tar stilling til revisjonsbehov i forbindelse med den kommunale planstrategien, jf. § 10-1.
+For den årlige rullering av kommuneplanens handlingsdel, jf. § 11-1, skal kommunen innhente synspunkter fra berørte statlige og regionale organer og andre som har ansvar for gjennomføring av tiltak i handlingsdelen. Forslag til vedtak i kommunestyret skal gjøres offentlig minst 14 dager før kommunestyrets behandling.
 
 ### Merknader
 
@@ -96,13 +101,13 @@ Kommunestyret tar stilling til revisjonsbehov i forbindelse med den kommunale pl
 
 ## § 11-5. Kommuneplanens arealdel
 
-Kommunen skal ha en arealplan for hele kommunen (kommuneplanens arealdel) som viser sammenhengen mellom framtidig samfunnsutvikling og arealbruk.
+Kommunen skal ha en arealplan for hele kommunen (kommuneplanens arealdel) som viser sammenhengen mellom framtidig samfunnsutvikling og arealbruk. Det kan utarbeides arealplaner for deler av kommunens område.
 
-Kommuneplanens arealdel skal angi hovedtrekkene i arealdisponeringen og rammer og betingelser for hvilke nye tiltak og ny arealbruk som kan settes i verk, samt hvilke viktige hensyn som må ivaretas ved disponeringen av arealene. Kommuneplanens arealdel skal omfatte plankart, bestemmelser og planbeskrivelse.
+Kommuneplanens arealdel skal angi hovedtrekkene i arealdisponeringen og rammer og betingelser for hvilke nye tiltak og ny arealbruk som kan settes i verk, samt hvilke viktige hensyn som må ivaretas ved disponeringen av arealene. Kommuneplanens arealdel skal omfatte plankart, bestemmelser og planbeskrivelse hvor det framgår hvordan nasjonale mål og retningslinjer, og overordnede planer for arealbruk, er ivaretatt.
 
-Det kan utarbeides arealplaner for deler av kommunens område.
+Plankartet skal i nødvendig utstrekning vise hovedformål og hensynssoner for bruk og vern av arealer.
 
-Kommuneplanens arealdel skal vise arealformål og hensynssoner for bruk og vern av arealer i kommunen, jf. §§ 11-7 og 11-8.
+Kommunen kan etter vurdering av eget behov detaljere kommuneplanens arealdel for hele eller deler av kommunens område med nærmere angitte underformål for arealbruk, hensynssoner og bestemmelser, jf. §§ 11-7 til 11-11.
 
 ### Merknader
 
@@ -117,7 +122,7 @@ Kommuneplanens arealdel fastsetter framtidig arealbruk for området og er ved ko
 
 Tiltak etter § 1-6 må ikke være i strid med planens arealformål og generelle bestemmelser, samt bestemmelser knyttet til arealformål og hensynssoner.
 
-Der det ikke gjelder eller er stilt krav om reguleringsplan, jf. § 12-1 andre og tredje ledd, skal kommuneplanens arealdel følges ved avgjørelse av søknad om tillatelse eller ved foreståelsen av tiltak etter reglene i §§ 20-2 til 20-5.
+Der det ikke gjelder eller er stilt krav om reguleringsplan, jf. § 12-1 andre ledd, skal kommuneplanens arealdel følges ved avgjørelse av søknad om tillatelse eller ved foreståelsen av tiltak etter reglene i §§ 20-2 til 20-5.
 
 ### Merknader
 
@@ -128,33 +133,11 @@ Der det ikke gjelder eller er stilt krav om reguleringsplan, jf. § 12-1 andre o
 
 ## § 11-7. Arealformål i kommuneplanens arealdel
 
-Kommuneplanens arealdel skal i nødvendig utstrekning vise arealformål som er angitt i nr. 1 til 6, med nedenfor angitte underformål. Hovedformålene kan etter behov inndeles i angitte underformål. Arealformål kan kombineres innbyrdes og med hensynssoner.
+Kommuneplanens arealdel skal i nødvendig utstrekning vise arealformål som er angitt i nr. 1 til 6. Hovedformålene kan etter behov inndeles i angitte underformål.
 
-1. Bebyggelse og anlegg.
+Arealformål:Bebyggelse og anlegg.Underformål:boligbebyggelse, fritidsbebyggelse, sentrumsformål, kjøpesenter, forretninger, bebyggelse for offentlig eller privat tjenesteyting, fritids- og turistformål, råstoffutvinning, næringsbebyggelse, idrettsanlegg, andre typer anlegg, uteoppholdsarealer, gravplasser.Samferdselsanlegg og teknisk infrastruktur.Underformål:veg, bane, lufthavn, havn, hovednett for sykkel, kollektivnett, kollektivknutepunkt, parkeringsplasser, traseer for teknisk infrastruktur.Grønnstruktur.Underformål:naturområder, turdrag, friområder og parker.Forsvaret.Underformål:ulike typer militære formål.Landbruks-, natur- og friluftsformål samt reindrift.Underformål:areal for nødvendige tiltak for landbruk og reindrift og gårdstilknyttet næringsvirksomhet basert på gårdens ressursgrunnlag,areal for spredt bolig-, fritids- eller næringsbebyggelse mv., jf. § 11-11 nr. 2.Bruk og vern av sjø og vassdrag, med tilhørende strandsone.Underformål:ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder hver for seg eller i kombinasjon.
 
-   Underformål: boligbebyggelse, fritidsbebyggelse, sentrumsformål, kjøpesenter, forretninger, bebyggelse for offentlig eller privat tjenesteyting, fritids- og turistformål, råstoffutvinning, næringsbebyggelse, idrettsanlegg, andre typer anlegg, uteoppholdsarealer, grav- og urnelunder.
-
-2. Samferdselsanlegg og teknisk infrastruktur.
-
-   Underformål: veg, bane, lufthavn, havn, hovednett for sykkel, kollektivnett, kollektivknutepunkt, parkeringsplasser, traseer for teknisk infrastruktur.
-
-3. Grønnstruktur.
-
-   Underformål: naturområder, turdrag, friområder, parker.
-
-4. Forsvaret.
-
-   Underformål: ulike typer militære formål.
-
-5. Landbruks-, natur- og friluftsformål samt reindrift, samlet eller hver for seg.
-
-   a) areal for nødvendige tiltak for landbruk og reindrift og gårdstilknyttet næringsvirksomhet basert på gårdens ressursgrunnlag
-
-   b) areal for spredt bolig-, fritids- eller næringsbebyggelse, jf. § 11-11 nr. 2
-
-6. Bruk og vern av sjø og vassdrag, med tilhørende strandsone.
-
-   Underformål: ferdsel, farleder, fiske, akvakultur, drikkevann, natur- og friluftsområder, hver for seg eller i kombinasjon.
+I områder hvor arealplanen bare angir hovedformål for arealbruk, skal det i nødvendig utstrekning gis bestemmelser som klargjør vilkårene for bruk og vern av arealene, jf. §§ 11-9 til 11-11.
 
 ### Merknader
 
@@ -165,21 +148,11 @@ Kommuneplanens arealdel skal i nødvendig utstrekning vise arealformål som er a
 
 ## § 11-8. Hensynssoner
 
-Kommuneplanens arealdel skal i nødvendig utstrekning vise hensyn og restriksjoner som har betydning for bruken av areal. Hensyn og forhold som inngår i andre ledd bokstav a til f, kan markeres i arealdelen som hensynssoner med tilhørende retningslinjer og bestemmelser som konkretiserer innholdet i sonen. Det kan angis flere soner for samme areal.
+Kommuneplanens arealdel skal i nødvendig utstrekning vise hensyn og restriksjoner som har betydning for bruken av areal. Hensyn og forhold som inngår i tredje ledd bokstav a til f, kan markeres i arealdelen som hensynssoner med tilhørende retningslinjer og bestemmelser. Det kan angis flere soner for samme areal.
 
 Til hensynssone skal det i nødvendig utstrekning angis hvilke bestemmelser og retningslinjer som gjelder eller skal gjelde i medhold av loven eller andre lover for å ivareta det hensynet sonen viser.
 
-a) Sikrings-, støy- og faresoner med angivelse av fareårsak eller miljørisiko. Det kan gis bestemmelser som forbyr eller setter vilkår for tiltak og virksomheter, jf. § 1-6, innenfor sonen.
-
-b) Sone med særlige krav til infrastruktur med angivelse av type infrastruktur. Det kan gis bestemmelser om krav til infrastruktur i et utbyggingsområde, jf. § 11-9 nr. 3 og 4.
-
-c) Sone med særlige hensyn til landbruk, reindrift, mineralressurser, friluftsliv, grønnstruktur, landskap eller bevaring av naturmiljø eller kulturmiljø, med angivelse av interesse. For randsonen til nasjonalparker og landskapsvernområder kan det fastsettes bestemmelser for å hindre vesentlig forringelse av verneverdiene i verneområdet.
-
-d) Sone for båndlegging i påvente av vedtak etter plan- og bygningsloven eller andre lover, eller som er båndlagt etter slikt rettsgrunnlag, med angivelse av formålet. Båndlegging i påvente av vedtak etter plan- og bygningsloven eller andre lover er tidsbegrenset til fire år, men kan etter søknad til departementet forlenges med fire år.
-
-e) Sone med krav om felles planlegging for flere eiendommer, herunder med særlige samarbeids- eller eierformer, samt omforming og fornyelse, jf. § 11-8 a.
-
-f) Sone hvor gjeldende reguleringsplan skal gjelde uendret. Ved bruk av denne hensynssonen skal kommunen vurdere om reguleringsplanene er i samsvar med nasjonale og regionale interesser.
+Det kan fastsettes følgende hensynssoner:Sikrings-, støy- og faresoner med angivelse av fareårsak eller miljørisiko.Det kan gis bestemmelser som forbyr eller setter vilkår for tiltak eller virksomheter, jf. § 1-6, innenfor sonen.Sone med særlige krav til infrastruktur med angivelse av type infrastruktur.Det kan gis bestemmelser om krav til infrastruktur i et utbyggingsområde etter § 11-9 nr. 3, og om omfang, utforming, funksjons- og kvalitetskrav, standardnivå, avstand til midtlinje i veg og byggegrenser, samt forbud mot eller påbud om bestemte løsninger.Sone med særlig hensyn til landbruk, reindrift, mineralressurser, friluftsliv, grønnstruktur, landskap eller bevaring av naturmiljø eller kulturmiljø, med angivelse av interesse.For randsonen til nasjonalparker og landskapsvernområder kan det, samtidig med fastsetting av verneforskrift for nytt verneområde eller revisjon av verneforskrift eller forvaltningsplan for etablerte verneområder, fastsettes bestemmelser for å hindre vesentlig forringelse av verneverdiene i verneområdet.Det kan gis retningslinjer om begrensninger av virksomhet og vilkår for tiltak for å ivareta interessen i sonen.Det kan gis retningslinjer om hvilke hensyn som skal vektlegges ved praktisering av annen lovgivning så langt kommunen er tillagt myndighet etter vedkommende lov.Sone for båndlegging i påvente av vedtak etter plan- og bygningsloven eller andre lover, eller som er båndlagt etter slikt rettsgrunnlag, med angivelse av formålet.Båndlegging i påvente av vedtak etter plan- og bygningsloven eller andre lover er tidsbegrenset til fire år, men kan etter søknad til departementet forlenges med fire år.Sone som gjelder felles planlegging for flere eiendommer, fortetting, omforming og fornyelse og bruk av særskilte gjennomføringsvirkemidler.Ved bruk av denne hensynssonen gjelder § 11-8 a.Sone hvor gjeldende reguleringsplan fortsatt skal gjelde uendret. Ved bruk av denne hensynssonen skal kommunen vurdere om reguleringsplanene er i samsvar med nasjonale og regionale interesser.
 
 ### Merknader
 
@@ -190,23 +163,7 @@ f) Sone hvor gjeldende reguleringsplan skal gjelde uendret. Ved bruk av denne he
 
 ## § 11-9. Generelle bestemmelser til kommuneplanens arealdel
 
-Til kommuneplanens arealdel kan kommunen uavhengig av arealformål vedta bestemmelser om:
-
-1. krav om reguleringsplan for visse arealer eller for visse tiltak, herunder at det skal foreligge områderegulering før detaljregulering kan vedtas
-
-2. innholdet i utbyggingsavtaler, jf. § 17-2
-
-3. krav til infrastruktur i et utbyggingsområde og om rekkefølgen på utbygging og infrastruktur i et område
-
-4. rekkefølgekrav for å sikre etablering av samfunnsservice, teknisk infrastruktur, grønnstruktur før området tas i bruk og tidspunkt for når områder kan tas i bruk til bygge- og anleggsformål, herunder rekkefølgen på utbyggingen
-
-5. byggegrenser, utbyggingsvolum og funksjonskrav, herunder om universell utforming, leke-, ute- og oppholdsplasser, skilt og reklame, parkering, frikjøp av parkeringsplasser etter § 28-7 og krav om tilstrekkelig boligbygging i et område
-
-6. miljøkvalitet, estetikk, natur, landskap og grønnstruktur, herunder om midlertidige og flyttbare konstruksjoner og tiltak
-
-7. hensyn som skal tas til bevaring av eksisterende bygninger og annet kulturmiljø
-
-8. forhold som skal avklares og vilkår som skal være oppfylt før det gis tillatelse til tiltak etter loven, herunder krav til detaljreguleringens innhold
+Kommunen kan uavhengig av arealformål vedta bestemmelser til kommuneplanens arealdel om:krav om reguleringsplan for visse arealer eller for visse tiltak, herunder at det skal foreligge områderegulering før detaljregulering kan vedtas,innholdet i utbyggingsavtaler, jf. § 17-2,krav til nærmere angitte løsninger for vannforsyning, avløp, avrenning, avfallssystem, veg og annen transport i forbindelse med nye bygge- og anleggstiltak, herunder forbud mot eller påbud om slike løsninger, og krav til det enkelte anlegg, jf. § 18-1. Det kan også gis bestemmelse om tilrettelegging for forsyning av vannbåren varme til ny bebyggelse, jf. § 27-5,rekkefølgekrav for å sikre etablering av samfunnsservice, teknisk infrastruktur, grønnstruktur før områder tas i bruk og tidspunkt for når områder kan tas i bruk til bygge- og anleggsformål, herunder rekkefølgen på utbyggingen,tomtestørrelse, byggegrenser, utbyggingsvolum og funksjonskrav, herunder om universell utforming, leke-, ute- og oppholdsplasser, skilt og reklame, parkering, frikjøp av parkeringsplasser etter § 28-7 og oppdeling av boenheter til hybler,miljøkvalitet, estetikk, natur, landskap og grønnstruktur, herunder om midlertidige og flyttbare konstruksjoner og anlegg,hensyn som skal tas til bevaring av eksisterende bygninger og annet kulturmiljø,forhold som skal avklares og belyses i videre reguleringsarbeid, herunder bestemmelser om miljøoppfølging og -overvåking.
 
 ### Merknader
 
@@ -217,13 +174,7 @@ Til kommuneplanens arealdel kan kommunen uavhengig av arealformål vedta bestemm
 
 ## § 11-10. Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4
 
-Til arealformålene nr. 1, 2, 3 og 4 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:
-
-1. at mindre utbyggingstiltak ikke krever ytterligere plan dersom det er gitt bestemmelser om utbyggingsvolum og uteareal, og forholdet til transportnett og annet lovverk er ivaretatt
-
-2. om fysisk utforming av anlegg
-
-3. i hvilke områder Forsvaret selv kan fatte vedtak om virksomhet, bygg og anlegg i medhold av § 20-7
+Til arealformål nr. 1, 2, 3 og 4 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:at mindre utbyggingstiltak ikke krever ytterligere plan dersom det er gitt bestemmelser om utbyggingsvolum og uteareal, og forholdet til transportnett og annet lovverk er ivaretatt,fysisk utforming av anlegg,hvilke arealer som skal være til offentlige formål eller fellesareal,lokalisering, bruk og strenghetsklasser for avkjørsler til veg,i hvilke områder Forsvaret i medhold av § 20-7 selv kan fatte vedtak om virksomhet, bygg og anlegg.
 
 ### Merknader
 
@@ -234,13 +185,7 @@ Til arealformålene nr. 1, 2, 3 og 4 i § 11-7 kan det i nødvendig utstrekning 
 
 ## § 11-11. Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
 
-Til arealformål nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:
-
-1. omfang, lokalisering og utforming av bygninger og anlegg til landbruk og reindrift som nevnt i § 11-7 andre ledd nr. 5
-
-2. at spredt bolig-, fritids- eller næringsbebyggelse og annen bebyggelse kan tillates i LNFR-områder og tilhørende strandsoner på grunnlag av bestemmelser om omfang, lokalisering og utforming. Det kan stilles krav om detaljregulering etter § 12-1
-
-3. bruk og vern av vannflate, vannsøyle og bunn, samt bruk av tilhørende strandsone
+Til arealformålene nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:omfang, lokalisering og utforming av bygninger og anlegg til landbruk og reindrift som nevnt i § 11-7 andre ledd nr. 5,at spredt bolig-, fritids- eller næringsbebyggelse og annen bebyggelse kan tillates gjennom behandling av enkeltvise søknader eller reguleringsplan når formålet, bebyggelsens omfang og lokalisering er nærmere angitt i arealplanen,bruk og vern av vannflate, vannsøyle og bunn,å tillate nødvendige bygninger, mindre anlegg og opplag i 100-metersbeltet langs sjøen med sikte på landbruk, reindrift, fiske, fangst, akvakultur og ferdsel til sjøs,at det for områder inntil 100 meter langs vassdrag skal være forbudt å sette i verk bestemt angitte bygge- og anleggstiltak. I slikt område kan det også gis bestemmelser for å sikre eller opprettholde kantvegetasjon, og for å sikre allmennhetens tilgang til strandsonen,ferdsel i områder med spesielle vernehensyn og på sjøen,hvilke artsgrupper eller arter av akvakultur som enkeltvis eller i kombinasjon kan etableres.
 
 ### Merknader
 
@@ -249,15 +194,11 @@ Til arealformål nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis beste
 
 ---
 
-## § 11-12. Behandling av kommuneplanens arealdel
+## § 11-12. Oppstart av arbeid med kommuneplan
 
-For utarbeiding av kommuneplanens arealdel gjelder §§ 4-1, 4-2 og 5-2.
+Kommuneplanen kan utarbeides samlet eller for samfunnsdel og kommuneplanens arealdel hver for seg, jf. §§ 11-2 og 11-5.
 
-Forslag til kommuneplanens arealdel skal ved offentlig ettersyn ha vedlagt planbeskrivelse, jf. § 4-2, og konsekvensutredning i henhold til forskrift, jf. § 4-2 andre ledd. Forslaget skal gjøres tilgjengelig gjennom elektroniske medier.
-
-Forslag til kommuneplanens arealdel sendes på høring og legges ut til offentlig ettersyn, jf. § 5-2. Fristen for å gi uttalelse og for å fremme innsigelse skal være minst seks uker.
-
-Etter offentlig ettersyn legger kommunen planen fram for kommunestyret til vedtak, eventuelt med de endringer som er nødvendige etter den offentlige høringen. Dersom kommunestyret vil ta hensyn til en innsigelse, kan kommunestyret vedta planen med de nødvendige endringene. Dersom kommunestyret ikke vil ta hensyn til innsigelsen, sendes planen til departementet etter § 11-16.
+Når planarbeid, herunder revisjon av plan, igangsettes, skal berørte offentlige organer og andre interesserte varsles om formål og viktige problemstillinger for planarbeidet. Det skal alltid kunngjøres en melding om dette i minst én avis som er alminnelig lest på stedet, og på internett.
 
 ### Merknader
 
@@ -266,11 +207,11 @@ Etter offentlig ettersyn legger kommunen planen fram for kommunestyret til vedta
 
 ---
 
-## § 11-13. Innsigelse og vedtak av departementet
+## § 11-13. Utarbeiding av planprogram
 
-For innsigelse til kommuneplanens arealdel gjelder § 5-4. Dersom innsigelse knytter seg til klart avgrensede deler av planen, kan kommunestyret vedta de øvrige delene av planen.
+For kommuneplan skal det utarbeides planprogram etter reglene i § 4-1. Forslag til planprogram skal sendes på høring og legges ut til offentlig ettersyn normalt samtidig med varsel om oppstart og kunngjøring av planarbeidet, og gjøres tilgjengelig på internett. Fristen for å gi uttalelse skal være minst seks uker.
 
-Kommunen skal foreta de endringer i planen som departementet bestemmer. Kommunen kan likevel kreve at planen endres av kommunestyret selv.
+Planprogrammet fastsettes av kommunestyret. Kommunestyret kan delegere myndigheten i samsvar med kommunelovens regler. Kommuneplaner med retningslinjer eller rammer for framtidig utbygging skal inneholde en særskilt vurdering og beskrivelse av planens virkninger for miljø og samfunn, jf. § 4-2 andre ledd.
 
 ### Merknader
 
@@ -279,11 +220,11 @@ Kommunen skal foreta de endringer i planen som departementet bestemmer. Kommunen
 
 ---
 
-## § 11-14. Endring og oppheving av kommuneplanens arealdel
+## § 11-14. Høring av planforslag
 
-For endring og oppheving av kommuneplanens arealdel gjelder de samme bestemmelsene som for utarbeiding av ny plan.
+Forslag til kommuneplanens samfunnsdel og kommuneplanens arealdel sendes på høring og legges ut til offentlig ettersyn, kunngjøres i minst én avis som er alminnelig lest på stedet og gjøres tilgjengelig på internett. Fristen for å gi uttalelse og eventuelt å fremme innsigelse til kommuneplanens arealdel skal være minst seks uker.
 
-Kommunestyret kan delegere myndighet til å vedta mindre endringer i kommuneplanens arealdel etter kommuneloven eller etter denne lov. Før det treffes slikt vedtak, skal saken forelegges berørte myndigheter.
+Av saksframlegget skal det framgå hvordan virkningene av planen og innkomne uttalelser til planforslaget har vært vurdert, og hvilken betydning disse er tillagt ved vedtaket, jf. § 11-8 a femte ledd. Det skal også framgå hvordan planen ivaretar nasjonale og regionale hensyn.
 
 ### Merknader
 
@@ -292,11 +233,13 @@ Kommunestyret kan delegere myndighet til å vedta mindre endringer i kommuneplan
 
 ---
 
-## § 11-15. Statlig arealplan
+## § 11-15. Vedtak av kommuneplan
 
-Når gjennomføringen av viktige statlige eller regionale utbyggings-, anleggs- eller vernetiltak gjør det nødvendig, eller når andre samfunnsmessige hensyn tilsier det, kan departementet henstille til vedkommende kommune om å utarbeide arealdel til kommuneplan eller reguleringsplan etter bestemmelsene i §§ 11-5 til 11-17 og §§ 12-1 til 12-14.
+Kommunestyret selv vedtar kommuneplanen. Dersom kommunestyret vil treffe vedtak om kommuneplanens arealdel som medfører en bruk av arealer som ikke har vært gjenstand for høring under planbehandlingen, må de deler av planen som ønskes endret, tas opp til ny behandling.
 
-Departementet kan selv utarbeide og vedta slik plan. For slik plan gjelder §§ 11-12 til 11-14 tilsvarende. Departementet trer da i kommunestyrets sted.
+Planen skal kunngjøres og gjøres tilgjengelig på internett. Et eksemplar av planen skal sendes til departementet, statsforvalteren, regional planmyndighet og berørte statlige myndigheter.
+
+Kommunestyrets vedtak om kommuneplan kan ikke påklages.
 
 ### Merknader
 
@@ -305,9 +248,15 @@ Departementet kan selv utarbeide og vedta slik plan. For slik plan gjelder §§ 
 
 ---
 
-## § 11-16. Unntak fra plankrav
+## § 11-16. Innsigelse og vedtak av departementet
 
-Kommunen kan gi samtykke til at tiltak som er i tråd med arealformålet og bestemmelsene i kommuneplanens arealdel gjennomføres uten reguleringsplan, selv om det er stilt krav om slik plan, når tiltaket er i samsvar med hovedtrekk og rammer i arealdelen.
+For innsigelse til kommuneplanens arealdel gjelder §§ 5-4 til 5-6. Dersom innsigelsen knytter seg til klart avgrensede deler av planen, kan kommunestyret likevel vedta at de øvrige delene av kommuneplanens arealdel skal ha rettsvirkning.
+
+Departementet avgjør om innsigelsen skal tas til følge og kan i den forbindelse gjøre de endringer i kommuneplanens arealdel som finnes påkrevd.
+
+Departementet kan, selv om det ikke er reist innsigelse, oppheve hele eller deler av planen eller gjøre de endringer som finnes påkrevd, dersom den strider mot nasjonale interesser eller regional plan. Kommunen skal ha fått mulighet til å uttale seg før departementet treffer vedtak. Kommunen må innen tre måneder etter at departementet har mottatt den være underrettet om at planen kan bli endret.
+
+Departementets vedtak kan ikke påklages.
 
 ### Merknader
 
@@ -316,19 +265,19 @@ Kommunen kan gi samtykke til at tiltak som er i tråd med arealformålet og best
 
 ---
 
-## § 11-17. Forskrift
+## § 11-17. Endring og oppheving av kommuneplanens arealdel
 
-Kongen kan gi forskrift om:
-
-1. nærmere presisering av innholdet i generelle bestemmelser etter § 11-9
-
-2. nærmere presisering og eventuell ytterligere inndeling av arealformål etter §§ 11-7 og 12-5
-
-3. utfyllende saksbehandlingsregler for utarbeiding av plan etter §§ 11-12 til 11-15
-
-4. eventuell samordnet gjennomføring av samfunnsdelen av kommuneplan og økonomiplan etter kommuneloven
+For endring og oppheving av planen gjelder samme bestemmelser som for utarbeiding av ny plan. Kommunestyret kan delegere myndighet til å vedta mindre endringer i planen i samsvar med kommunelovens regler. Før det treffes slikt vedtak, skal saken forelegges berørte myndigheter. Jf. for øvrig § 1-9.
 
 ### Merknader
 
 - Forskriftshjemmelen gir Kongen (regjeringen) mulighet til å gi utfyllende regler til bestemmelsene i kapittel 11.
 - Bestemmelsen ble tilføyd ved lov 25. juni 2010 nr. 48.
+
+---
+
+## § 11-18. Begrensning i adgangen til å endre deler av kommuneplanens arealdel
+
+Når nasjonale eller viktige regionale eller kommunale hensyn tilsier det, kan Kongen bestemme at nærmere angitte deler av arealdelen ikke skal kunne endres eller oppheves innen en nærmere angitt tidsramme uten etter samtykke av departementet. Slikt vedtak må treffes innen tolv uker etter at departementet har mottatt planen.
+
+---

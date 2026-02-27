@@ -32,7 +32,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_5
 source_name: Lovdata
 date: "2024-01-01"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -47,37 +47,20 @@ related:
   - sak10-kap1
 ---
 
+
 # Kapittel 5. Søknad og dokumentasjon
 
 ## § 5-1. Generelle krav til søknad, erklæring om ansvarsrett og dokumentasjon
 
-Bestemmelsen fastsetter overordnede krav til form, presentasjon og språk for søknader, erklæringer om ansvarsrett og tilhørende dokumentasjon.
+Søknad med vedlegg og erklæring om ansvarsrett skal presenteres i en oversiktlig form og sendes kommunen i ett eksemplar. Kopi av erklæring om ansvarsrett skal samtidig sendes ansvarlig søker.
 
-### Krav til form og innsendelse
+Ved bruk av elektronisk søknad skal ansvarlig søker kunne dokumentere tiltakshavers underskrift dersom kommunen krever det.
 
-- Søknad med vedlegg og erklæring om ansvarsrett skal presenteres i en **oversiktlig form** og sendes kommunen i ett eksemplar
-- Kopi av erklæring om ansvarsrett skal samtidig sendes ansvarlig søker
-- Direktoratet for byggkvalitet kan bestemme at opplysninger og dokumentasjon skal fremlegges i en nærmere fastsatt form eller elektronisk format
+Direktoratet for byggkvalitet kan bestemme at opplysninger og dokumentasjon som skal sendes kommunen må fremsettes i en nærmere fastsatt form eller elektronisk format.
 
-### Elektronisk søknad
-
-Ved bruk av elektronisk søknad skal ansvarlig søker kunne dokumentere tiltakshavers underskrift dersom kommunen krever det. Det finnes flere digitale verktøy for byggesøknad som tar utgangspunkt i DiBKs nasjonale sjekklister.
-
-### Standardiserte blanketter
-
-Når søknad og erklæring om ansvarsrett gir opplysninger i samsvar med standardiserte blanketter eller elektronisk byggesøknad, **kan kommunen ikke kreve** at opplysningene fremlegges på annen måte. Det er ikke nødvendig å bruke standardiserte blanketter, men de er tilstrekkelige dersom de er korrekt utfylt.
-
-### Språkkrav
+Når søknad og erklæring om ansvarsrett gir opplysninger i samsvar med standardiserte blanketter eller elektronisk byggesøknad, kan kommunen ikke kreve at opplysningene fremlegges på annen måte.
 
 Søknad med vedlegg, erklæring om ansvarsrett og dokumentasjon som ikke er utferdiget på norsk, svensk eller dansk, skal vedlegges en oversettelse til ett av disse språkene.
-
-### Erklæring om ansvarsrett — innhold
-
-I erklæring om ansvarsrett skal foretaket bekrefte at:
-
-- Det vil bruke tilstrekkelige kvalitetssikringsrutiner tilpasset det aktuelle tiltaket
-- Faglig ledelse oppfyller krav til relevant utdanning og praksis etter kapittel 11
-- Faglig ledelse benytter personell med nødvendige og relevante kvalifikasjoner for forsvarlig gjennomføring
 
 ### Merknader
 
@@ -88,52 +71,15 @@ I erklæring om ansvarsrett skal foretaket bekrefte at:
 
 ## § 5-2. Varsel til naboer og gjenboere
 
-Bestemmelsen regulerer nabovarsling i byggesaker, jf. pbl. § 21-3. Nabovarsel skal sendes før søknad om tiltak sendes kommunen.
+Når nabo- eller gjenboereiendom er en festet tomt (matrikulert festeenhet), skal både eier og fester varsles.
 
-### Hvem skal varsles
+Varsel skal inneholde de opplysninger etter § 5-4 som skal gis ved søknad, i den grad det berører naboers eller gjenboeres interesser. Målsatt situasjonsplan, snitt- og fasadetegninger skal vedlegges varselet, med mindre det ikke er relevant. Når tiltaket medfører endret bruk, skal nabovarsel også inneholde opplysninger om tidligere bruk. Dersom tiltaket er avhengig av dispensasjon, skal det opplyses om hvilken bestemmelse det er behov for å dispensere fra. Hvis dispensasjonen berører interesser til naboer eller gjenboere, skal begrunnelsen for søknaden om dispensasjon vedlegges. Nabovarsel og kvittering for nabovarsel kan gis ved elektronisk kommunikasjon, personlig overlevering eller registrert postsending.
 
-- **Naboeiendommer** — eiendommer med felles grense med tiltakseiendommen
-- **Gjenboere** — eiere/festere av eiendom på motsatt side av vei
-- Når nabo- eller gjenboereiendom er en festet tomt (matrikulert festeenhet), skal **både eier og fester** varsles
-- Har en eiendom flere eiere, skal **alle eiere** varsles
-- Kommunen kan kreve at også andre eiendommer enn naboer og gjenboere varsles, dersom de blir berørt av tiltaket
+Dersom søknad sendes kommunen senere enn ett år etter utsending av nabovarsel, og det ikke er gitt varsel etter plan- og bygningsloven § 12-10 tredje ledd, skal det sendes nytt nabovarsel til alle naboer og gjenboere.
 
-### Innhold i nabovarselet
+Tidsfristen på 5 år etter plan- og bygningsloven § 21-3 femte ledd om unntak fra nabovarsling gjelder fra naboer og gjenboere ble varslet etter plan- og bygningsloven § 12-10.
 
-Varsel skal inneholde de opplysninger etter § 5-4 som er relevante for naboers og gjenboeres interesser:
-
-- Målsatt situasjonsplan, snitt- og fasadetegninger skal vedlegges, med mindre det ikke er relevant
-- Når tiltaket medfører endret bruk, skal nabovarselet også inneholde opplysninger om tidligere bruk
-- Det skal fremgå om tiltaket krever **dispensasjon**, med angivelse av hvilken bestemmelse det søkes dispensasjon fra og begrunnelse
-- Det skal fremgå tydelig hvor naboene skal sende eventuelle merknader
-
-### Frist for merknader
-
-Naboer og gjenboere skal gis en frist på **minst 14 dager** etter at varselet er sendt og grunnlagsmaterialet for søknaden er gjort tilgjengelig. Søker bestemmer om fristen skal være lenger enn to uker.
-
-### Varselets gyldighet
-
-Dersom søknad sendes kommunen **senere enn ett år** etter utsending av nabovarsel, og det ikke er gitt varsel etter pbl. § 12-10 tredje ledd, skal det sendes nytt nabovarsel til alle naboer og gjenboere.
-
-### Unntak fra varslingsplikt
-
-Nabovarsel er ikke nødvendig når tiltaket i **liten grad berører** naboers og gjenboeres interesser:
-
-- Tiltak på store eiendommer med stor avstand til nabogrensen
-- Mindre utvendige tiltak som naboen ikke kan se fra sin eiendom
-- **Innvendige fysiske arbeider** (f.eks. våtrom) berører normalt ikke nabointeresser og krever ikke nabovarsel
-
-**Unntak ved detaljert reguleringsplan:** Dersom tiltaket er i samsvar med reguleringsplan som er så detaljert at naboer og gjenboere kunne vurdere konsekvensene, og de ble varslet om at det ikke blir ny nabovarsling i byggesak, gjelder unntak. Unntaket bortfaller dersom det er mer enn **5 år** siden naboer og gjenboere fikk slikt varsel.
-
-### Oversendelsesmåte
-
-Nabovarsel og kvittering kan gis ved:
-
-- Elektronisk kommunikasjon
-- Personlig overlevering
-- Registrert postsending
-
-Ved e-post må det dokumenteres at naboen har svart — en automatisk lesebekreftelse er ikke tilstrekkelig.
+Det kreves ikke nabovarsel for innvendige fysiske arbeider i eksisterende byggverk. Det samme gjelderved riving av gjenstående deler av eksisterende byggverk som er ødelagt av brann, naturskade, ulykke eller lignende akutt hendelse, ellerder kommunen har gitt pålegg etter plan- og bygningsloven § 31-5 og pålegget ikke omfatter tillatelse til riving.
 
 ### Merknader
 
@@ -144,35 +90,15 @@ Ved e-post må det dokumenteres at naboen har svart — en automatisk lesebekref
 
 ## § 5-3. Gjennomføringsplan
 
-Gjennomføringsplanen er en overordnet plan som gir kommunen oversikt over gjennomføringen av tiltaket. Den benyttes i alle søknadspliktige tiltak der det er krav om ansvarlige foretak.
+Søker skal utarbeide gjennomføringsplan for søknadspliktige tiltak der det er krav om ansvarlig foretak. I den grad det er relevant for tiltaket, skal gjennomføringsplanen inneholde oversikt over ansvarsområder oppdelt i funksjon og tiltaksklasser, ansvarlige foretak og gjennomføring av oppgavene.
 
-### Formål
+Oversikt over inndelingen i ansvarsområder skal følge av gjennomføringsplan i tillegg til de enkelte erklæringer om ansvarsrett. Der det er manglende samsvar mellom ansvarsinndelingen i gjennomføringsplanen og de enkelte erklæringer om ansvarsrett, går erklæringene foran.
 
-Gjennomføringsplanen erstatter tidligere krav om separat kontrollplan, ansvarsoppgave, samsvarserklæringer, kontrollerklæringer og sluttrapport fra kontrollerende — disse trenger ikke lenger sendes separat til kommunen.
+Ansvarlige foretak skal bistå søker med nødvendig dokumentasjon for utarbeidelse, oppdatering og sluttføring av gjennomføringsplanen. Gjennomføringsplan skal være oppdatert på grunnlag av samsvarserklæringer fra de ansvarlige for prosjektering og utførelse, og kontrollerklæringer og sluttrapport fra de kontrollerende.
 
-### Innhold
+Gjennomføringsplanen skal signeres av søker og sendes kommunen når det søkes om rammetillatelse, igangsettingstillatelse, endringstillatelse, midlertidig brukstillatelse og ferdigattest, samt når det sendes erklæring om ny eller endring av tidligere ansvarsrett. Ved tilsyn kan kommunen kreve innsyn i grunnlagsmaterialet for gjennomføringsplanen, herunder planlegging av kontroll, kontrollerklæringer, samsvarserklæringer og avviksbehandling.
 
-Søker skal utarbeide gjennomføringsplan som i den grad det er relevant inneholder:
-
-- Oversikt over **ansvarsområder** oppdelt i funksjon og tiltaksklasser
-- Oversikt over **ansvarlige foretak** for hvert ansvarsområde
-- Status for **gjennomføring av oppgavene** (planlagt, igangsatt, fullført)
-- Bekreftelse på at **kontroll** er planlagt og gjennomført
-
-### Bruk gjennom byggesaken
-
-Gjennomføringsplanen skal oppdateres gjennom tiltakets gang og sendes inn ved flere anledninger:
-
-1. **Søknad om rammetillatelse** — med oversikt over kjente ansvarsområder og foretak
-2. **Søknad om igangsettingstillatelse** — oppdatert med detaljert ansvarsfordeling
-3. **Endringssøknader** — oppdatert ved endringer i ansvarsforhold
-4. **Søknad om ferdigattest** — sluttført plan som viser at alle oppgaver er fullført og kontroll er gjennomført
-
-### Vilkår
-
-- Gjennomføringsplanen utarbeides av **ansvarlig søker**
-- Planen skal vise at det er samsvar mellom ansvarsområder og de oppgavene som tiltaket krever
-- Ved søknad om ferdigattest skal planen bekrefte at tiltaket er fullført
+Ved søknad om ferdigattest skal gjennomføringsplanen vise at tiltaket er fullført og at kontrollen er fullført. Sluttført og signert gjennomføringsplan er grunnlag for ferdigattest. Ved søknad om midlertidig brukstillatelse skal gjennomføringsplanen vise gjenstående arbeid og kontroll, og tidsplan for ferdigstillelse.
 
 ### Merknader
 
@@ -183,53 +109,13 @@ Gjennomføringsplanen skal oppdateres gjennom tiltakets gang og sendes inn ved f
 
 ## § 5-4. Opplysninger som skal gis ved søknad om tillatelse til tiltak
 
-Bestemmelsen angir uttømmende hvilke opplysninger kommunen kan kreve i en byggesøknad. Kommunen kan ikke kreve opplysninger utover det som følger av denne bestemmelsen — eventuelle behov for ytterligere opplysninger må dekkes gjennom tilsyn.
+Søknad om tillatelse til tiltak etter plan- og bygningsloven § 20-2 og § 20-4 skal inneholde opplysninger som nevnt nedenfor i tredje ledd bokstav a til q i den utstrekning de er relevante for tiltaket og nødvendige for kommunens behandling.
 
-### Opplysninger som skal gis (bokstav a-q)
+For midlertidige tiltak etter plan- og bygningsloven § 20-4 bokstav c skal det i tillegg opplyses om plasseringens varighet, og søknaden skal i nødvendig utstrekning inneholde opplysninger om hvordan kravene i plan- og bygningsloven § 30-5 er ivaretatt.
 
-Søknad om tillatelse til tiltak etter pbl. § 20-2 og § 20-4 skal inneholde følgende opplysninger i den utstrekning de er **relevante for tiltaket og nødvendige for kommunens behandling**:
+Opplysninger som er relevante ved søknad ertiltakshavereiendom og eksisterende bebyggelse som berøres av tiltaketbeskrivelse av tiltakets arttiltakets størrelse og grad av utnyttingforhold til plangrunnlaget og plan- og bygningsloven § 1-8ivaretakelse av krav til universell utforming og arkitektonisk utforming, herunder visuelle kvalitetertiltakets sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold, og behov for eventuelle sikringstiltakkonsekvensanalyse som framgår av byggteknisk forskrift § 9-4minsteavstand til annen bebyggelse, kraftlinjer, vegmidte, vann- og avløpsledningeratkomst, vannforsyning, avløp, avledning av overvann, flomveier for overvann og fjernvarmetilknytning.eventuelt behov og grunnlag for dispensasjonom det er avholdt forhåndskonferansetegninger og målsatt situasjonsplanredegjørelse for nabovarsling og nabomerknader, samt kvittering for nabovarselforholdet til andre myndighetergjennomføringsplanerklæringer om ansvarsrett.
 
-a) **Tiltakshaver** — navn og kontaktinformasjon
-
-b) **Eiendom og eksisterende bebyggelse** som berøres av tiltaket
-
-c) **Beskrivelse av tiltakets art** — hva som skal gjøres
-
-d) **Tiltakets størrelse og grad av utnytting** — areal, høyder, utnyttelsesgrad
-
-e) **Forhold til plangrunnlaget** og pbl. § 1-8 (forbud mot tiltak langs sjø og vassdrag)
-
-f) **Ivaretakelse av krav** til universell utforming og arkitektonisk utforming
-
-g) **Estetisk redegjørelse** — tiltakets tilpasning til omgivelsene
-
-h) **Plassering** — situasjonsplan med koordinater og kotehøyder
-
-i) **Tegninger** — plan-, snitt- og fasadetegninger i målestokk
-
-j) **Beregning av grad av utnytting** — BYA, BRA, prosent BYA
-
-k) **Avstand til nabogrense, vei og annen bebyggelse**
-
-l) **Sikkerhet mot naturpåkjenninger** — flom, skred, radon
-
-m) **Forhold til tilknyttede infrastrukturkrav** — vann, avløp, avkjørsel
-
-n) **Dispensasjonssøknad** — dersom det søkes om dispensasjon
-
-o) **Gjennomføringsplan** etter § 5-3
-
-p) **Kvittering for nabovarsel** etter § 5-2
-
-q) **Eventuelle merknader fra naboer** med søkers kommentarer
-
-### Tiltakshaver som søker selv
-
-Søknad om tiltak som kan forestås av tiltakshaver (pbl. § 20-4) skal inneholde de samme opplysningene, med unntak av gjennomføringsplan og erklæring om ansvarsrett.
-
-### Midlertidige tiltak
-
-For midlertidige tiltak etter pbl. § 20-4 bokstav c skal det i tillegg opplyses om plasseringens varighet og ivaretakelse av krav i pbl. § 30-5.
+Ved søknad om rammetillatelse, jf. § 6-4, må alle opplysninger som er nevnt i tredje ledd følge søknaden i den utstrekning de er relevante for tiltaket, med følgende unntakuniversell utforming og arkitektonisk utforming, jf. tredje ledd bokstav f, skal bare dokumenteres i den utstrekning forholdet avklares i rammetillatelsenfor forhold som gjelder sikring mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold, jf. tredje ledd bokstav g, er det tilstrekkelig at faren er identifisert og muligheten for sikring er utredetfor forhold som atkomst, vannforsyning, avløp og fjernvarmetilknytning, jf. tredje ledd bokstav j, er det tilstrekkelig at det er dokumentert at nødvendige rettigheter er sikretdet er tilstrekkelig å dokumentere hvilke myndigheter tiltaket er avklart i forhold til, jf. tredje ledd bokstav oerklæringer om ansvarsrett, jf. tredje ledd bokstav q, kreves for ansvarlig søker og for ansvarlig prosjekterende for forhold som avklares i rammetillatelsen.
 
 ### Merknader
 
@@ -241,43 +127,7 @@ For midlertidige tiltak etter pbl. § 20-4 bokstav c skal det i tillegg opplyses
 
 ## § 5-5. Dokumentasjon som skal foreligge i tiltaket
 
-Bestemmelsen regulerer hvilken dokumentasjon som skal foreligge i selve tiltaket — det vil si dokumentasjon som ikke sendes kommunen, men som skal være tilgjengelig for de ansvarlige og ved tilsyn.
-
-### Hovedprinsipp
-
-Dokumentasjon som viser oppfyllelse av krav gitt i eller med hjemmel i plan- og bygningsloven skal:
-
-- Foreligge i tiltaket
-- Være kjent for den ansvarlige i den grad det er relevant for foretakets oppgaver
-- Være tilgjengelig ved tilsyn
-- Være på norsk eller et annet skandinavisk språk
-
-### Dokumentasjon som skal foreligge
-
-a) **Tillatelsen** — rammetillatelse, igangsettingstillatelse og eventuelle endringer
-
-b) **Tegningsmateriale og annet produksjonsunderlag** — detaljert nok for utførelse
-
-c) **Samsvarserklæringer og kontrollerklæringer** — utarbeidet av ansvarlig prosjekterende, utførende og kontrollerende
-
-d) **Dokumentasjon for driftsfasen** — FDV-dokumentasjon (forvaltning, drift og vedlikehold)
-
-e) **Dokumentasjon for oppfyllelse av byggteknisk forskrift** kapittel 2 og § 3-1 tredje ledd
-
-f) **Dokumentasjon for oppfyllelse av kvalifikasjonskrav** — utdanning, praksis og kvalitetssikringsrutiner
-
-g) **Kopi av søknad med tiltakshavers signatur** ved bruk av elektronisk søknad
-
-### Samsvarserklæringer og kontrollerklæringer
-
-- Ansvarlige foretak skal utarbeide samsvarserklæringer for prosjektering og utførelse
-- Ansvarlig kontrollerende skal utarbeide kontrollerklæringer for utført kontroll
-- Ansvarlig søker skal motta disse og innarbeide dem i gjennomføringsplanen, jf. § 5-3
-- Erklæringene skal være tilgjengelige i tiltaket
-
-### FDV-dokumentasjon
-
-Senest ved søknad om ferdigattest skal ansvarlig søker bekrefte at dokumentasjonsgrunnlaget for forvaltning, drift og vedlikehold (FDV) er overlevert byggverkets eier. Eieren skal kvittere for mottak, og kvitteringen skal kunne fremvises ved tilsyn.
+Dokumentasjon som viser oppfyllelse av krav gitt i eller med hjemmel i plan- og bygningsloven skal foreligge i tiltaket og være kjent for den ansvarlige i den grad de er relevante for foretakets oppgaver. Dokumentasjonen skal være tilgjengelig ved tilsyn. Dokumentasjon skal være på norsk eller et annet skandinavisk språk. Dette gjelder blant annettillatelsentegningsmateriale og annet produksjonsunderlagsamsvarserklæringer og kontrollerklæringerdokumentasjon for driftsfasen, jf. byggteknisk forskrift kapittel 4dokumentasjon for oppfyllelsen av byggteknisk forskrift kapittel 2 og § 3-1 tredje ledddokumentasjon for oppfyllelse av kvalifikasjonskrav som følger av kapittel 9 til 11kopi av søknad med tiltakshavers signatur ved bruk av elektronisk søknad, jf. § 5-1 andre leddavfallsplan, dokumentasjon på faktisk disponering av avfallet og rapport fra miljøkartlegging, jf. byggteknisk forskrift § 9-6, § 9-7 og § 9-9.
 
 ### Merknader
 
@@ -285,7 +135,6 @@ Senest ved søknad om ferdigattest skal ansvarlig søker bekrefte at dokumentasj
 - Dokumentasjon på oppfyllelse av kvalifikasjonskrav sendes **ikke** til kommunen, men skal foreligge i tiltaket.
 - FDV-dokumentasjon er en forutsetning for utstedelse av ferdigattest, jf. SAK10 § 8-2.
 
----
 
 ## Oppsummering — søknad og dokumentasjon
 
@@ -296,3 +145,5 @@ Senest ved søknad om ferdigattest skal ansvarlig søker bekrefte at dokumentasj
 | Gjennomføringsplan | § 5-3 | Oversikt over ansvarsområder, foretak og status |
 | Søknadsinnhold | § 5-4 | Uttømmende liste (a-q) over påkrevde opplysninger |
 | Dokumentasjon i tiltaket | § 5-5 | Tilgjengelig ved tilsyn, FDV-dokumentasjon |
+
+---

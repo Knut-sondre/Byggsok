@@ -1480,6 +1480,40 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+def inject_lovdata_texts(nodes: dict):
+    """Load Lovdata section texts and add full_text to law_section nodes.
+
+    Reads data/lovdata_cache/{law_id}_sections.json for each law and sets
+    the full_text field on matching law_section nodes.
+    """
+    lovdata_dir = DATA_DIR / "lovdata_cache"
+    total = 0
+
+    for law_id in ("pbl", "sak10", "tek17"):
+        path = lovdata_dir / f"{law_id}_sections.json"
+        if not path.exists():
+            print(f"  WARN: {path} not found, skipping Lovdata texts for {law_id}",
+                  file=sys.stderr)
+            continue
+
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+
+        count = 0
+        for section in data["sections"]:
+            node_id = f"lov:{law_id}§{section['number']}"
+            if node_id in nodes:
+                full_text = section.get("full_text", "").strip()
+                if full_text:
+                    nodes[node_id]["full_text"] = full_text
+                    count += 1
+
+        total += count
+        print(f"  Lovdata texts ({law_id}): {count} sections enriched with full_text")
+
+    return total
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -1533,6 +1567,9 @@ def build_hypergraph():
         structure = load_law_structure(law_id)
         if structure:
             inject_law_structure(structure, nodes, paragraph_index)
+
+    # --- Lovdata full_text injection ---
+    inject_lovdata_texts(nodes)
 
     # --- Remove phantom law_section nodes not in any law structure ---
     # Nodes created by regex extraction from body text may reference

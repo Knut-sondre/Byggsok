@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-3
 source_name: Lovdata
 date: "2017-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -37,11 +37,12 @@ related:
   - h-2-14-innsigelse
 ---
 
+
 # Kapittel 5. Medvirkning i planleggingen
 
 ## § 5-1. Medvirkning
 
-Enhver som fremmer planforslag, skal legge til rette for medvirkning. Kommunen skal påse at dette kravet er oppfylt i planprosesser som utføres av andre offentlige organer eller private.
+Enhver som fremmer planforslag, skal legge til rette for medvirkning. Kommunen skal påse at dette er oppfylt i planprosesser som utføres av andre offentlige organer eller private.
 
 Kommunen har et særlig ansvar for å sikre aktiv medvirkning fra grupper som krever spesiell tilrettelegging, herunder barn og unge. Grupper og interesser som ikke er i stand til å delta direkte, skal sikres gode muligheter for medvirkning på annen måte.
 
@@ -58,9 +59,11 @@ Kommunen har et særlig ansvar for å sikre aktiv medvirkning fra grupper som kr
 
 Når loven her bestemmer at et planforslag skal sendes på høring, skal forslaget sendes til alle statlige, regionale og kommunale myndigheter og andre offentlige organer, private organisasjoner og institusjoner, som blir berørt av forslaget, til uttalelse innen en fastsatt frist.
 
-Når loven bestemmer at et planforslag skal legges ut til offentlig ettersyn, skal minst ett eksemplar av forslaget være lett tilgjengelig for alle, slik at enhver kan sette seg inn i det. Ved kunngjøring av offentlig ettersyn skal det gjøres oppmerksom på om det foreligger alternative planforslag som ikke har vært eller vil bli kunngjort.
+Når loven her bestemmer at et forslag skal legges ut til offentlig ettersyn, skal minst ett eksemplar av forslaget være lett tilgjengelig for alle, slik at enhver kan sette seg inn i det. Ved kunngjøring av planutkast skal det gjøres oppmerksom på om det foreligger alternative utkast til planen som ikke har vært eller vil bli kunngjort. Det skal i tilfelle også opplyses at de er tilgjengelige på planmyndighetens kontor.
 
-Det skal settes en frist for å gi uttalelse som ikke skal være kortere enn seks uker.
+Det skal legges til rette for elektronisk presentasjon og dialog i alle faser av planprosessen.
+
+Nærmere krav til høring og offentlig ettersyn framgår av bestemmelsene for den enkelte plantype.
 
 ### Merknader
 
@@ -77,6 +80,8 @@ I hver region skal det være et regionalt planforum. I planforumet skal statlige
 
 Regional planmyndighet oppretter regionalt planforum. Statlige og regionale organer og kommuner som er berørt av den aktuelle sak, skal delta. Andre representanter for berørte interesser kan inviteres til å delta i planforumets møter.
 
+Regional planmyndighet har ansvar for planforumets ledelse og sekretariat.
+
 ### Merknader
 
 - **Regionalt planforum** er en obligatorisk arena for samordning mellom stat, region og kommune.
@@ -86,13 +91,17 @@ Regional planmyndighet oppretter regionalt planforum. Statlige og regionale orga
 
 ---
 
-## § 5-4. Myndigheter med innsigelseskompetanse
+## § 5-4. Myndighet til å fremme innsigelse til planforslag
 
 Berørt statlig og regionalt organ kan fremme innsigelse til forslag til kommuneplanens arealdel og reguleringsplan i spørsmål som er av nasjonal eller vesentlig regional betydning, eller som av andre grunner er av vesentlig betydning for vedkommende organs saksområde.
 
 Andre kommuner kan fremme innsigelse mot forslag til slike planer i spørsmål som er av vesentlig betydning for kommunens innbyggere, for næringslivet eller natur- eller kulturmiljøet i kommunen, eller for kommunens egen virksomhet eller planlegging.
 
 Sametinget kan fremme innsigelse mot slike planer i spørsmål som er av vesentlig betydning for samisk kultur eller næringsutøvelse.
+
+Dersom planforslaget er i strid med bestemmelser i loven, forskrift, statlig planretningslinje, statlig eller regional planbestemmelse, eller overordnet plan, kan det fremmes innsigelse.
+
+Innsigelse skal fremmes så tidlig som mulig og senest innen den frist som er fastsatt for høringen av planforslaget. Innsigelse skal begrunnes. Innsigelse fra statlig og regionalt organ skal være begrunnet i vedtatte nasjonale eller regionale mål, rammer og retningslinjer.
 
 ### Merknader
 
@@ -105,13 +114,11 @@ Sametinget kan fremme innsigelse mot slike planer i spørsmål som er av vesentl
 
 ## § 5-5. Begrensning i adgangen til å fremme innsigelse
 
-Innsigelse kan ikke fremmes mot forhold i planen som det tidligere har vært fremmet innsigelse mot, og som har blitt avgjort i løpet av de ti foregående år.
+Det kan ikke fremmes ny innsigelse mot forhold fastsatt i formål og bestemmelser som det tidligere har vært fremmet innsigelse mot, og som har blitt avgjort i løpet av de ti foregående år. Det kan heller ikke fremmes innsigelse mot forhold i plansak som det kunne ha vært fremmet innsigelse mot i forbindelse med en tidligere plan om samme forhold vedtatt i løpet av de ti foregående år. Dersom kommunen og innsigelsesorganet er uenig om adgangen til å fremme innsigelse etter denne bestemmelsen er avskåret, avgjør departementet spørsmålet når innsigelsessaken er sendt til departementet.
 
-Det kan heller ikke fremmes innsigelse mot forhold i plan som er i samsvar med overordnet plan vedtatt i løpet av de ti foregående år, der det aktuelle forholdet var gjenstand for behandling.
+I tilfeller som nevnt i første ledd tredje punktum får kommunens planvedtak først virkning når departementet har avgjort at innsigelsesadgangen er avskåret. Dersom departementet finner at innsigelsesadgangen er i behold, behandles saken videre på vanlig måte.
 
-Innsigelse skal fremmes så tidlig som mulig og senest innen den fristen som er fastsatt for høringen av planforslaget. Innsigelse som er fremmet etter denne fristen, kan avvises.
-
-Departementet avgjør om en innsigelse som er fremmet etter fristen, skal tas under behandling.
+Retten til å fremme innsigelse bortfaller dersom kravet til deltakelse i planprosessen etter § 3-2 tredje ledd ikke er oppfylt, forutsatt at planmyndigheten har oppfylt sin varslingsplikt og kravene til varsling for vedkommende plantype.
 
 ### Merknader
 
@@ -124,9 +131,11 @@ Departementet avgjør om en innsigelse som er fremmet etter fristen, skal tas un
 
 ## § 5-6. Mekling og avgjørelse av departementet
 
-Finner kommunen ikke å kunne ta hensyn til innsigelsen, skal det ordinært foretas mekling mellom partene. Meklingen skal tilrettelegges av statsforvalteren.
+Finner kommunen ikke å kunne ta hensyn til innsigelsen, skal det ordinært foretas mekling mellom partene. Dersom enighet ikke oppnås, treffer kommunen planvedtak og sender planen og innsigelsen, med meklerens tilråding, til departementet. Departementet avgjør om innsigelsen skal tas til følge og planen endres.
 
-Dersom partene ikke blir enige gjennom mekling, treffer kommunen planvedtak og sender planen og innsigelsen til departementet. Departementet avgjør om innsigelsen skal tas til følge og kan i den forbindelse gjøre de endringer i planen som finnes påkrevd.
+Kommunen skal innen to uker etter kommunestyrets vedtak oversende saken til statsforvalteren. Statsforvalteren bør innen fire uker etter at saken er mottatt fra kommunen, oversende innsigelsene til departementet. Fristen for statsforvalteren kan forlenges med ytterligere seks uker dersom det er nødvendig i store og kompliserte saker, og der det er behov for ytterligere avklaring mv.
+
+Kongen avgjør hvem som skal være mekler.
 
 ### Merknader
 
@@ -137,11 +146,9 @@ Dersom partene ikke blir enige gjennom mekling, treffer kommunen planvedtak og s
 
 ---
 
-## § 5-7. Overføring av innsigelsesmyndighet til kommunen
+## § 5-7. Søksmål om gyldigheten av innsigelse og departementets avgjørelse
 
-Departementet kan bestemme at nærmere bestemte kommuner helt eller delvis skal unntas fra innsigelsesordningen for nærmere bestemte planer.
-
-Departementet kan stille vilkår for vedtaket.
+En kommune kan reise søksmål om gyldigheten av en innsigelse etter § 5-4 og departementets avgjørelse etter § 5-6. Søksmålet må reises innen seks måneder etter at innsigelsen ble fremmet eller avgjørelsen truffet. Søksmål om gyldigheten av en innsigelse kan ikke reises etter at det er foretatt mekling etter § 5-6. Forvaltningens behandling av innsigelsen stilles i bero mens søksmålet er til behandling i domstolene.
 
 ### Merknader
 
@@ -149,3 +156,5 @@ Departementet kan stille vilkår for vedtaket.
 - Ordningen er ment å styrke det kommunale selvstyret i planleggingen der forutsetningene er til stede.
 - Departementet kan sette **vilkår** for slik overføring, for eksempel om rapportering eller evaluering.
 - Bestemmelsen ble tilføyd i 2017 og har så langt vært lite brukt i praksis.
+
+---

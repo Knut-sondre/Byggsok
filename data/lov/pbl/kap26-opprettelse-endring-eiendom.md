@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_6-7
 source_name: Lovdata
 date: "2015-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -34,17 +34,12 @@ related:
   - pbl-kap19
 ---
 
+
 # Kapittel 26. Opprettelse og endring av eiendom
 
 ## § 26-1. Opprettelse og endring av eiendom
 
-Opprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, eller arealoverføring, jf. § 20-1 første ledd bokstav l, må ikke gjøres på en slik måte at det oppstår forhold som strider mot denne lov, forskrift eller plan. Heller ikke må det dannes tomter som er uegnet til bebyggelse på grunn av sin størrelse, form eller beliggenhet.
-
-Kommunen kan sette vilkår for tillatelse, blant annet om regulering av felles atkomst, parkering, felles leke- og uteoppholdsareal, og om bygningers plassering, høyde og avstand fra nabogrense.
-
-Før tillatelse gis, skal kommunen ha mottatt bekreftelse fra tinglysingsmyndigheten om at vilkårene for matrikkelføring er oppfylt.
-
-Departementet kan gi forskrift om krav til oppmåling, dokumentasjon og andre vilkår for opprettelse og endring av eiendom.
+Opprettelse av ny grunneiendom og andre tiltak som nevnt i § 20-1 første ledd bokstav m må ikke gjøres på en slik måte at det oppstår forhold som strider mot denne lov, forskrift eller plan, eller på en måte som ikke kan matrikkelføres etter matrikkellova. Opprettelse eller endring som nevnt i første punktum, må heller ikke gjøres slik at det dannes tomter som er uegnet til bebyggelse på grunn av sin størrelse, form eller plassering etter reglene i denne lov.
 
 ### Merknader
 

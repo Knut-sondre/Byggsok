@@ -21,10 +21,11 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 439 |
+| Noder i hypergraf | 1 459 |
 | Hyperkanter | 781 |
-| Lovparagrafer dekket | 469 (PBL 236, SAK10 100, TEK17 133) |
-| Lovparagrafer med dokumenter | 252 |
+| Lovparagrafer dekket | 489 (PBL 252, SAK10 104, TEK17 133) |
+| Lovparagrafer med dokumenter | 262 |
+| Lovparagrafer med full_text | 477 (av 489) |
 | Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
 | Tolkningsuttalelser | 627 (KDD 368, Sivilombudet 259) |
 | Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
@@ -46,7 +47,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    results = hg.resolve_question("Kan jeg bygge garasje uten å søke?")
    ```
 
-   Dette kaller classifier.py som sender alle 469 paragraftitler til
+   Dette kaller classifier.py som sender alle 489 paragraftitler til
    Haiku i ett kall og får tilbake 1-5 rangerte paragraf-IDer.
 
 2. **Bruk resultatene.** Hver paragraf kommer med tilknyttede kilder
@@ -77,13 +78,18 @@ Byggsok/
 │   └── __main__.py
 ├── scripts/
 │   ├── build_hypergraph.py      # Bygger hypergraph.json
+│   ├── update_law_chapters.py   # Oppdaterer kapittel-MD med Lovdata-tekster
 │   └── convert_sivilombudet.py  # Konverterer sivilombudet-data
 ├── data/                        # Strukturert innhold
 │   ├── pbl_struktur.yaml        # PBL paragrafstruktur (236 §§)
 │   ├── sak10_struktur.yaml      # SAK10 paragrafstruktur (100 §§)
 │   ├── tek17_struktur.yaml      # TEK17 paragrafstruktur (133 §§)
-│   ├── lov/                     # Lovtekster (pbl, nml)
-│   ├── forskrift/               # Forskriftstekster (sak10, tek17)
+│   ├── lovdata_cache/           # Lovdata-seksjoner (autoritativ kilde)
+│   │   ├── pbl_sections.json    # 247 PBL-paragrafer fra Lovdata
+│   │   ├── sak10_sections.json  # 104 SAK10-paragrafer fra Lovdata
+│   │   └── tek17_sections.json  # 133 TEK17-paragrafer fra Lovdata
+│   ├── lov/                     # Lovtekster (pbl, nml) — oppdatert fra Lovdata
+│   ├── forskrift/               # Forskriftstekster (sak10, tek17) — oppdatert fra Lovdata
 │   ├── forarbeider/             # Proposisjoner
 │   ├── rundskriv/               # Rundskriv
 │   ├── rettspraksis/            # Rettspraksis (36 dommer, HR + LG)

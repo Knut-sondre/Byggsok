@@ -18,7 +18,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-7
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -26,13 +26,16 @@ amendment_history: >
 related: []
 ---
 
+
 # Kapittel 9. Interkommunalt plansamarbeid
 
 ## § 9-1. Interkommunalt plansamarbeid
 
-To eller flere kommuner bør samarbeide om planlegging etter denne loven når det er hensiktsmessig å samordne planleggingen over kommunegrensene.
+To eller flere kommuner bør samarbeide om planlegging etter denne lov når det er hensiktsmessig å samordne planleggingen over kommunegrenser. Samarbeidet kan omfatte alle kommunale plantyper.
 
-Departementet kan pålegge kommuner å inngå i et slikt samarbeid når det er nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune.
+Interkommunalt plansamarbeid kan igangsettes som gjennomføring av regional planstrategi. Regional planmyndighet eller statlige myndigheter kan anmode kommunene om å innlede et slikt samarbeid når det anses nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune.
+
+Når det anses nødvendig for å ivareta og løse nasjonale og viktige regionale hensyn og oppgaver, kan departementet pålegge kommuner å inngå i et slikt plansamarbeid. Herunder kan det bestemme organisering av plansamarbeidet, om hvilke oppgaver samarbeidet skal gjelde og om hvilket geografisk område det skal omfatte. Før slike bestemmelser gis, skal vedkommende kommuner ha hatt anledning til å uttale seg.
 
 ### Merknader
 
@@ -44,9 +47,9 @@ Departementet kan pålegge kommuner å inngå i et slikt samarbeid når det er n
 
 ## § 9-2. Organisering
 
-Kommunene organiserer selv samarbeidet. Det skal opprettes et eget styre for plansamarbeidet. Representanter for berørte statlige og regionale organer kan delta i styret.
+Planarbeidet ledes av et styre med samme antall representanter fra hver kommune, med mindre kommunene er enige om noe annet. Med mindre annet er vedtatt av kommunene, fastsetter styret selv regler for sitt arbeid og organiserer planarbeidet slik det finner det hensiktsmessig.
 
-Styret skal ha en leder som velges av styret selv.
+Kongen kan i forskrift gi bestemmelser om organisering av interkommunalt plansamarbeid.
 
 ### Merknader
 
@@ -56,9 +59,13 @@ Styret skal ha en leder som velges av styret selv.
 
 ---
 
-## § 9-3. Planprosessen
+## § 9-3. Planprosess og planinnhold
 
-Styret leder planprosessen og utarbeider planforslaget. For planarbeidet gjelder de alminnelige reglene om behandling av planer i denne lov.
+For planprosess og innhold i planene gjelder reglene for vedkommende plantype, jf. kapittel 11 og 12. Hver kommune har ansvar for at saksbehandlingsreglene følges innenfor sitt område.
+
+De deltakende kommuner kan overføre til styret den myndighet til å treffe vedtak om planprosessen som etter loven er lagt til kommunen.
+
+Hvert kommunestyre treffer endelig planvedtak for sitt område.
 
 ### Merknader
 
@@ -68,11 +75,13 @@ Styret leder planprosessen og utarbeider planforslaget. For planarbeidet gjelder
 
 ---
 
-## § 9-4. Planbehandling og klage
+## § 9-4. Overføring til regional plan
 
-Planforslaget sendes til ordinær politisk behandling i den enkelte kommune. Kommunestyret selv treffer endelig planvedtak for sitt område.
+Et flertall av kommunene kan til enhver tid anmode regional planmyndighet om å ta over planarbeidet som regional plan, på grunnlag av det planarbeidet som er utført.
 
-Klage over vedtaket behandles etter de alminnelige reglene i denne lov.
+Regional planmyndighet og statlig myndighet kan anmode kommunene om at arbeidet føres videre som regional plan når det anses nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune. Et flertall av kommunene kan samtykke i dette.
+
+Departementet kan bestemme at planarbeidet skal føres videre som regional plan. Før slikt vedtak treffes, skal kommunene ha fått anledning til å uttale seg.
 
 ### Merknader
 
@@ -82,11 +91,13 @@ Klage over vedtaket behandles etter de alminnelige reglene i denne lov.
 
 ---
 
-## § 9-5. Gjennomføring
+## § 9-5. Uenighet
 
-Kommunene har plikt til å gjennomføre interkommunal plan som er vedtatt av det enkelte kommunestyret.
+Er kommunene uenige om innholdet i et samlet planforslag, kan styret eller den enkelte kommune anmode statsforvalteren eller regional planmyndighet om å mekle.
 
-Dersom en kommune ikke følger opp sitt vedtak, kan de øvrige kommunene eller departementet kreve at kommunen gjennomfører planen.
+En kommune kan med tre måneders skriftlig varsel tre ut av plansamarbeidet. De øvrige kommunene kan fortsette plansamarbeidet for det området de dekker.
+
+Departementet kan pålegge den enkelte kommune fortsatt å delta i samarbeidet.
 
 ### Merknader
 
@@ -96,11 +107,11 @@ Dersom en kommune ikke følger opp sitt vedtak, kan de øvrige kommunene eller d
 
 ---
 
-## § 9-6. Departementets myndighet
+## § 9-6. Gjennomføring og endring
 
-Departementet kan gi bestemmelser om organisering av og innholdet i interkommunalt plansamarbeid.
+Partene i et interkommunalt plansamarbeid bør inngå avtale om gjennomføring av planer som er vedtatt på grunnlag av slikt samarbeid, når det er behov for samordning av bruk av virkemidler for gjennomføring.
 
-Departementet kan gi pålegg om at kommuner skal delta i interkommunalt plansamarbeid. Departementet kan fastsette nærmere rammer for samarbeidet, herunder om det skal utarbeides felles planstrategi.
+Dersom en kommune eller regional planmyndighet ensidig ønsker å endre en plan etter kapitlet her, skal de øvrige deltakende og berørte parter få skriftlig varsel om dette før planarbeidet starter.
 
 ### Merknader
 
@@ -110,11 +121,15 @@ Departementet kan gi pålegg om at kommuner skal delta i interkommunalt plansama
 
 ---
 
-## § 9-7. Forskrift
+## § 9-7. Plansamarbeid mellom regioner og kommuner
 
-Kongen kan gi forskrift om interkommunalt plansamarbeid.
+Reglene i dette kapittel gjelder tilsvarende for plansamarbeid mellom en eller flere regioner og en eller flere kommuner.
+
+Departementet kan pålegge slikt plansamarbeid når det er nødvendig for å løse planleggingsoppgaver for større områder under ett. Herunder kan departementet gi bestemmelser om formålet med samarbeidet, hvilke oppgaver samarbeidet skal gjelde, hvilket geografisk område det skal omfatte, organisering av nødvendige samarbeidsorganer, og statens medvirkning. Før slike bestemmelser gis, skal vedkommende regioner og kommuner ha hatt anledning til å uttale seg.
 
 ### Merknader
 
 - Forskriftshjemmelen gir Kongen adgang til å gi **utfyllende regler** om interkommunalt plansamarbeid.
 - Per i dag er det ikke gitt forskrift med hjemmel i denne bestemmelsen.
+
+---

@@ -23,7 +23,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_3
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -35,20 +35,17 @@ related:
   - tek17-kap2
 ---
 
+
 # Kapittel 3. Dokumentasjon av byggevarer
 
 ## § 3-1. Dokumentasjon av byggevarer til byggverk
 
-Byggevarer skal ha forsvarlige egenskaper som bidrar til at byggverk oppfyller kravene i denne forskriften. Egenskapene skal kunne dokumenteres.
-
-En byggevare er enhver vare og ethvert byggesett som er produsert og bragt i omsetning med sikte på å inngå permanent i byggverk eller deler av byggverk, og hvis ytelse påvirker byggverkets ytelse når det gjelder de grunnleggende krav til byggverket.
-
-Byggevarer som er omfattet av en harmonisert europeisk standard (hEN), skal ha CE-merke og ytelseserklæring i samsvar med EUs byggevareforordning. Tilsvarende gjelder dersom det er utarbeidet en europeisk teknisk vurdering (ETA) for byggevaren.
-
-Dersom byggevaren ikke er omfattet av en harmonisert standard eller ETA, skal egenskapene dokumenteres på annen forsvarlig måte.
+En byggevare skal ha forsvarlige egenskaper, som bidrar til at byggverk oppfyller kravene i denne forskriften. Egenskapene må kunne dokumenteres.
 
 ### Merknader
 
 - **CE-merking** dokumenterer at byggevarens egenskaper er deklarert i samsvar med en harmonisert standard — det er ikke et kvalitetsmerke, men sikrer fri omsetning i EØS.
 - Det er **ikke krav** om at tiltakshaver må bruke CE-merkede byggevarer, men ansvarlig foretak har ansvar for å velge byggevarer som sikrer at byggverket oppfyller forskriftens krav.
 - Dersom produktdokumentasjonen mangler eller er uriktig, skal byggevarens egenskaper **verifiseres** gjennom testing eller annen kontroll.
+
+---

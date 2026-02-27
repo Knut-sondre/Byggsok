@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-2
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -35,17 +35,18 @@ related:
   - pbl-kap1
 ---
 
+
 # Kapittel 4. Generelle utredningskrav
 
 ## § 4-1. Planprogram
 
-For alle regionale planer og kommuneplaner, og for reguleringsplaner som kan ha vesentlige virkninger for miljø og samfunn, skal det som ledd i varsling av planoppstart utarbeides et planprogram som grunnlag for planarbeidet.
+For alle regionale planer og kommuneplaner, og for reguleringsplaner som kan få vesentlige virkninger for miljø og samfunn, skal det som ledd i varsling av planoppstart utarbeides et planprogram som grunnlag for planarbeidet. Kongen kan ved forskrift gjøre unntak fra kravet om planprogram for reguleringsplaner.
 
-Planprogrammet skal gjøre rede for formålet med planarbeidet, planprosessen med frister og deltakere, opplegget for medvirkning, spesielt i forhold til grupper som antas å bli særlig berørt, hvilke alternativer som vil bli vurdert og behovet for utredninger.
+Planprogrammet skal gjøre rede for formålet med planarbeidet, planprosessen med frister og deltakere, opplegget for medvirkning, spesielt i forhold til grupper som antas å bli særlig berørt, hvilke alternativer som vil bli vurdert og behovet for utredninger. Forslag til planprogram sendes på høring og legges ut til offentlig ettersyn normalt samtidig med varsling av planoppstart. Planprogrammet fastsettes ordinært av planmyndigheten.
 
-Forslag til planprogram sendes på høring og legges ut til offentlig ettersyn senest samtidig med varsling av planoppstart. Planprogrammet fastsettes ordinært av planmyndigheten.
+Dersom berørte regionale og statlige myndigheter på grunnlag av forslag til planprogram vurderer at planen kan komme i konflikt med nasjonale eller viktige regionale hensyn, skal dette framgå av uttalelsen til forslaget til planprogram.
 
-Departementet kan gi forskrift om planprogram.
+Dersom planen kan få vesentlige miljøvirkninger i en annen stat, skal planmyndigheten sende forslag til program for planarbeidet til berørte myndigheter i denne staten til uttalelse.
 
 ### Merknader
 
@@ -58,13 +59,11 @@ Departementet kan gi forskrift om planprogram.
 
 ## § 4-2. Planbeskrivelse og konsekvensutredning
 
-Alle forslag til planer etter loven skal ved offentlig ettersyn ha en planbeskrivelse som beskriver planens formål, hovedinnhold og virkninger, samt planens forhold til rammer og retningslinjer som gjelder for området.
+Alle forslag til planer etter loven skal ved offentlig ettersyn ha en planbeskrivelse som beskriver planens formål, hovedinnhold og virkninger, samt planens forhold til rammer og retningslinjer som gjelder for området, jf. også § 11-8 a femte ledd.
 
-For regionale planer og kommuneplaner med retningslinjer eller rammer for fremtidig utbygging og for reguleringsplaner som kan få vesentlige virkninger for miljø og samfunn, skal planbeskrivelsen gi en særskilt vurdering og beskrivelse — konsekvensutredning — av planens virkninger for miljø og samfunn.
+For regionale planer og kommuneplaner med retningslinjer eller rammer for framtidig utbygging og for reguleringsplaner som kan få vesentlige virkninger for miljø og samfunn, skal planbeskrivelsen gi en særskilt vurdering og beskrivelse – konsekvensutredning – av planens virkninger for miljø og samfunn.1
 
-Konsekvensutredningen skal utrede relevante og realistiske alternativer og de vesentlige virkningene av planen og de alternativene som er vurdert.
-
-Departementet kan gi forskrift om planbeskrivelse og konsekvensutredning, herunder om hvilke planer og tiltak som omfattes av kravet om konsekvensutredning.
+Kongen kan gi forskrift om planprogram, planbeskrivelse og konsekvensutredninger, herunder om behandling av planer med grenseoverskridende virkninger.
 
 ### Merknader
 
@@ -77,7 +76,7 @@ Departementet kan gi forskrift om planbeskrivelse og konsekvensutredning, herund
 
 ## § 4-3. Samfunnssikkerhet og risiko- og sårbarhetsanalyse
 
-Ved utarbeidelse av planer for utbygging skal planmyndigheten påse at risiko- og sårbarhetsanalyse gjennomføres for planområdet, eller selv foreta slik analyse. Analysen skal vise alle risiko- og sårbarhetsforhold som har betydning for om arealet er egnet til utbyggingsformål, og eventuelle endringer i slike forhold som følge av planlagt utbygging. Område med fare, risiko eller sårbarhet avmerkes i planen som hensynssone, jf. §§ 11-8 og 12-6.
+Ved utarbeidelse av planer for utbygging skal planmyndigheten påse at risiko- og sårbarhetsanalyse gjennomføres for planområdet, eller selv foreta slik analyse. Analysen skal vise alle risiko- og sårbarhetsforhold som har betydning for om arealet er egnet til utbyggingsformål, og eventuelle endringer i slike forhold som følge av planlagt utbygging. Område med fare, risiko eller sårbarhet avmerkes i planen som hensynssone, jf. §§ 11-8 og 12-6. Planmyndigheten skal i arealplaner vedta slike bestemmelser om utbyggingen i sonen, herunder forbud, som er nødvendig for å avverge skade og tap.
 
 Kongen kan gi forskrift om risiko- og sårbarhetsanalyser.
 
@@ -87,3 +86,5 @@ Kongen kan gi forskrift om risiko- og sårbarhetsanalyser.
 - Analysen skal avdekke om arealet er **egnet til utbyggingsformål** med hensyn til risiko og sårbarhet.
 - Fareområder skal avmerkes som **hensynssoner** i plankart og bestemmelser.
 - Typiske risikoforhold som skal vurderes: flom, skred, radon, støy, forurensning, klimaendringer og stormflo.
+
+---

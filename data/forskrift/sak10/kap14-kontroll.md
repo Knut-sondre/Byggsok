@@ -30,7 +30,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_14
 source_name: Lovdata
 date: "2010-03-26"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 amendment_history: >
@@ -41,6 +41,7 @@ related:
   - sak10-kap12
 ---
 
+
 # Kapittel 14. Kontroll av tiltak
 
 Kapittel 14 utdyper kravene til uavhengig kontroll i pbl. kapittel 24. Formålet med uavhengig kontroll er å sikre at prosjektering og utførelse av tiltak oppfyller kravene i plan- og bygningslovgivningen. Kontrollen skal gjennomføres av et foretak som er uavhengig av det foretaket som har utført arbeidet som kontrolleres.
@@ -49,182 +50,84 @@ Kapittel 14 utdyper kravene til uavhengig kontroll i pbl. kapittel 24. Formålet
 
 ## § 14-1. Krav til uavhengighet for kontrollerende foretak
 
-Kontrollforetaket skal ha tilstrekkelig uavhengighet fra det foretaket som kontrolleres.
+Kontrollerende foretak skal være en annen juridisk enhet enn det foretaket som utfører arbeid som kontrolleres.
 
-**Krav til uavhengighet:**
-- Kontrollforetaket kan ikke kontrollere eget arbeid — verken prosjektering eller utførelse
-- Det skal ikke foreligge organisatorisk, økonomisk eller personlig tilknytning som er egnet til å svekke kontrollens uavhengighet
-- Foretak i samme konsern kan ikke kontrollere hverandre
-- Kontrollforetaket kan ikke ha hatt andre oppdrag i det aktuelle tiltaket som omfattes av kontrollen
-
-**Merknader:**
-- Kravet om uavhengighet er absolutt — det er ikke tilstrekkelig med organisatoriske skillevegger («kinesiske murer») innenfor samme foretak.
-- Uavhengighetskravet gjelder for det konkrete tiltaket. Et foretak kan kontrollere andre foretak i andre tiltak, selv om de normalt samarbeider.
-- Kommunen kan kreve dokumentasjon av kontrollforetakets uavhengighet.
+Kontrollerende foretak skal ikke ha personlig eller økonomisk tilknytning som kan påvirke kontrollen. Dette skal bekreftes i erklæring om ansvarsrett, og gjelder i forhold til de foretak som prosjekterer eller utfører arbeidet som skal kontrolleres.
 
 ---
 
 ## § 14-2. Obligatoriske krav om uavhengig kontroll
 
-Følgende fagområder er underlagt obligatorisk uavhengig kontroll:
+Det skal gjennomføres uavhengig kontroll i samsvar med § 14-6 av fuktsikring ved søknadspliktig bygging av våtrom i boliger, når dette arbeidet omfattes av plan- og bygningsloven § 20-1 første ledd bokstav a eller b, og med lufttetthet i nye boliger. Det samme gjelder for fritidsboliger med mer enn én boenhet. Ansvarlig kontrollerende skal kontrollere at det er gjennomført tilstrekkelig prosjektering av fuktsikring, herunder utforming av viktige løsninger, at det foreligger nødvendig produksjonsunderlag innenfor kontrollområdet, og at utførelsen er gjennomført i samsvar med produksjonsunderlaget.
 
-**Obligatorisk kontroll av prosjektering:**
-- **Fuktsikring** ved utførelse av våtrom i boliger (alle tiltaksklasser)
-- **Brannsikkerhet** i tiltak i tiltaksklasse 2 og 3
-- **Konstruksjonssikkerhet** i tiltak i tiltaksklasse 2 og 3
-- **Geoteknikk** i tiltak i tiltaksklasse 2 og 3
+I tillegg til uavhengig kontroll etter første ledd skal det også gjennomføres uavhengig kontroll i samsvar med § 14-7 for følgende oppgaver i tiltaksklasse 2 og 3:Bygningsfysikk, hvor kontrollkravet for prosjektering begrenses til energieffektivitet og detaljprosjektering av lufttetthet og fuktsikring i yttervegger, tak og terrasser, og kontrollkravet for utførelse begrenses til byggfukt, lufttetthet og ventilasjon, og at dette er gjennomført og dokumentert som prosjektertKonstruksjonssikkerhet, hvor kontrollkravet for prosjektering begrenses til risiko for sammenbrudd i hovedbæresystem, herunder prosjekteringsgrunnlaget, lastantakelser, stabilitet og materialegenskaper, og kontrollkravet for utførelse begrenses til at hovedbæresystem er gjennomført og dokumentert som prosjektert, herunder at valgte materialer har egenskaper som bestemt i prosjekteringenGeoteknikk, hvor kontrollkravet for prosjektering begrenses til kontroll av at det er gjort kvalifisert undersøkelse for å bestemme geoteknisk kategori og fastsettelse av pålitelighetsklasse, og kontrollkravet for utførelse begrenses til at geotekniske oppgaver er gjennomført og dokumentert som prosjektert, herunder at de er fulgt opp og rapportert slik som anvist av prosjekterendebrannsikkerhet, hvor kontrollkravet begrenses til prosjektering av brannsikkerhetskonsept.
 
-**Obligatorisk kontroll av utførelse:**
-- **Fuktsikring** ved utførelse av våtrom i boliger (alle tiltaksklasser)
-- **Lufttetthet** i nye boliger (alle tiltaksklasser)
-- **Brannsikkerhet** i tiltak i tiltaksklasse 2 og 3
-- **Konstruksjonssikkerhet** i tiltak i tiltaksklasse 2 og 3
-- **Geoteknikk** i tiltak i tiltaksklasse 2 og 3
+Når prosjektering, utførelse og kvalitetssikring er gjennomført i samsvar med relevant, gjeldende Norsk Standard med kontrollanvisninger (eller likeverdig europeisk standard) begrenses kontrollkravet til kontroll av at standardens anvisninger er fulgt.
 
-**Merknader:**
-- De obligatoriske kontrollområdene er valgt ut fordi feil på disse områdene kan ha alvorlige konsekvenser for liv, helse og sikkerhet.
-- Fuktsikring og lufttetthet i boliger kontrolleres i alle tiltaksklasser — dette reflekterer at fuktskader er en av de mest utbredte byggskadene i Norge.
-- Brannsikkerhet, konstruksjonssikkerhet og geoteknikk kontrolleres i tiltaksklasse 2 og 3 der konsekvensene av feil er størst.
+For frittliggende boligbygning inntil 30 m2 BRA med én boenhet i én etasje uten kjeller som ikke på noe punkt overstiger en høyde på 4,5 m over bakken, er det ikke krav om uavhengig kontroll etter første ledd.
 
 ---
 
 ## § 14-3. Krav om uavhengig kontroll etter kommunens vurdering
 
-Kommunen kan i det enkelte tiltak pålegge uavhengig kontroll ut over de obligatoriske kravene.
+Kommunen kan etter en konkret vurdering av tiltaket stille krav om uavhengig kontroll også for forhold som ikke faller inn under § 14-2, når det på grunnlag av planbestemmelser, forhåndskonferanse, søknadsbehandlingen eller ved tilsyn anses å foreligge forhold som gjør det nødvendig med kontroll for å sikre kvalitet i det ferdige byggverket.
 
-**Kommunen kan pålegge kontroll:**
-- For fagområder som ikke er omfattet av § 14-2
-- Når det er grunn til å tro at kravene ikke vil bli oppfylt
-- Ved spesielle grunnforhold eller kompleksitet i tiltaket
-- Når foretaket har vist manglende kompetanse i tidligere tiltak
-- Ved bruk av nye eller ukjente metoder eller materialer
-
-**Merknader:**
-- Kommunens vedtak om å pålegge ekstra kontroll er et enkeltvedtak som kan påklages.
-- Kommunen skal begrunne hvorfor ekstra kontroll er nødvendig.
-- Pålagt kontroll følger de samme reglene for gjennomføring som obligatorisk kontroll.
+Kommunen kan stille krav om uavhengig kontroll av forhold som gjenstår etter gitt midlertidig brukstillatelse, jf. § 8-1 sjette ledd bokstav a.
 
 ---
 
 ## § 14-4. Tidsavgrensede krav om uavhengig kontroll
 
-Departementet kan fastsette tidsavgrensede krav om uavhengig kontroll for bestemte fagområder.
-
-**Formål:**
-- Rette oppmerksomhet mot fagområder der det i en periode er avdekket særlige utfordringer
-- Sikre kvalitet på nye regelverksområder i en innføringsperiode
-- Gi grunnlag for å vurdere om krav om kontroll bør gjøres permanent
-
-**Merknader:**
-- Tidsavgrensede krav fastsettes ved forskriftsendring.
-- Kravene gjelder for en bestemt periode og opphører automatisk ved periodens utløp med mindre de forlenges.
-- Hittil har denne hjemmelen vært lite brukt i praksis.
+(ikke gitt)
 
 ---
 
 ## § 14-5. Unntak fra krav om obligatorisk uavhengig kontroll
 
-Visse tiltak er unntatt fra kravet om obligatorisk uavhengig kontroll.
-
-**Unntak gjelder for:**
-- Småhus (eneboliger, tomannsboliger og rekkehus) i tiltaksklasse 1 — unntatt fra obligatorisk kontroll av brannsikkerhet, konstruksjonssikkerhet og geoteknikk
-- Tiltak som er så enkle at kontroll ikke anses nødvendig
-
-**Merk at følgende kontroll likevel er obligatorisk for småhus i tiltaksklasse 1:**
-- Fuktsikring av våtrom
-- Lufttetthet
-
-**Merknader:**
-- Unntaket for småhus reflekterer at disse tiltakene normalt har lavere kompleksitet og risiko.
-- Fuktsikring og lufttetthet er ikke unntatt fordi fuktskader og dårlig lufttetthet er utbredte problemer også i småhus.
-- Kommunen kan likevel pålegge uavhengig kontroll etter § 14-3, også for tiltak som er unntatt obligatorisk kontroll.
+Kommunen kan i særlige tilfeller gjøre helt eller delvis unntak fra krav om obligatorisk uavhengig kontroll etter § 14-2, når kontroll er unødvendig for å sikre at tiltaket er i samsvar med tillatelser og bestemmelser gitt i eller med hjemmel i plan- og bygningsloven. Unntak fra kravet om uavhengig kontroll skal fremgå av tillatelsen.
 
 ---
 
 ## § 14-6. Gjennomføring av uavhengig kontroll etter § 14-2 første ledd og annen uavhengig kontroll i tiltaksklasse 1
 
-I tiltaksklasse 1 gjennomføres kontrollen med et forenklet omfang.
+Kontrollen skal gjennomføres på fagområder i henhold til § 14-2 første ledd og § 14-3 og i overensstemmelse med ansvaret til ansvarlig kontrollerende etter § 12-5. Kontrollområdet skal angis i gjennomføringsplanen og beskrives i erklæring om ansvarsrett for kontroll.
 
-**Kontrollens innhold i tiltaksklasse 1:**
-- Kontroll av at det foreligger tilstrekkelig prosjekteringsgrunnlag (rutinekontroll)
-- Kontroll av at utførelsen er i samsvar med prosjekteringen
-- Kontroll av at det foreligger dokumentasjon av kritiske kontrollpunkter
-- For fuktsikring: kontroll av at våtromsløsningen er prosjektert og utført i samsvar med anerkjente løsninger
-- For lufttetthet: kontroll av at krav til lufttetthet er oppfylt, normalt ved trykktest
+Ansvarlig kontrollerende skalkontrollere at utførende har rutiner for kvalitetssikring av arbeidet som skal utføres innenfor kontrollområdet i henhold til relevante krav i eller i medhold av plan- og bygningsloven, og at disse er fulgt og dokumentertkontrollere at det er foretatt tilstrekkelig prosjektering, jf. § 14-2 første ledd, og foreta en enkel kontroll av at utførelsen er gjennomført i samsvar med produksjonsunderlaget, at nødvendig produktdokumentasjon for byggevarer er tilgjengelig, og at produktene er brukt i samsvar med forutsetningenekontrollere at avvik lukkes, enten ved å etterkomme kontrollerendes merknad eller ved verifikasjon av samsvar med krav. Der avvik ikke lukkes, skal det gis melding om dette, jf. § 12-5 bokstav d.
 
-**Gjennomføring:**
-- Kontrollforetaket utarbeider kontrollplan basert på gjennomføringsplanen
-- Avvik dokumenteres og meldes til ansvarlig søker
-- Kontrollerklæring utstedes ved avsluttet kontroll
-- Åpne avvik som ikke lukkes rapporteres til kommunen
-
-**Merknader:**
-- I tiltaksklasse 1 er kontrollen mer overordnet og basert på stikkprøver og rutinekontroll.
-- Kontrollen skal likevel være tilstrekkelig til å avdekke vesentlige avvik.
-- Trykktest er den vanligste metoden for kontroll av lufttetthet og utføres normalt ved ferdigstillelse.
+Når prosjektering, utførelse og kvalitetssikring er gjennomført i samsvar med relevant anerkjent bransjestandard eller norm, begrenses kontrollkravet til kontroll av at bransjestandardens eller normens anvisninger er fulgt.
 
 ---
 
 ## § 14-7. Gjennomføring av uavhengig kontroll i tiltaksklasse 2 og 3
 
-I tiltaksklasse 2 og 3 gjennomføres kontrollen med et mer detaljert omfang.
+Kontrollen skal gjennomføres på fagområder i henhold til § 14-2 andre ledd og § 14-3 og i overensstemmelse med ansvaret til ansvarlig kontrollerende etter § 12-5. Kontrollen skal angis i gjennomføringsplanen og beskrives i erklæring om ansvarsrett for kontroll.
 
-**Kontrollens innhold i tiltaksklasse 2 og 3:**
-- Kontroll av at prosjekteringen tilfredsstiller kravene i plan- og bygningslovgivningen, herunder TEK17
-- Kontroll av at utførelsen er i samsvar med prosjekteringen
-- Kontroll av beregninger, tegninger og spesifikasjoner
-- Kontroll av grensesnitt mellom fagområder
-- Kontroll av at avviksbehandling er gjennomført
-- For brannsikkerhet: kontroll av brannsikkerhetsstrategi, rømningsveier, branncelleoppbygging og branntekniske installasjoner
-- For konstruksjonssikkerhet: kontroll av bærende konstruksjoner, dimensjonering og stabilitet
-- For geoteknikk: kontroll av grunnundersøkelser, geoteknisk prosjektering og fundamentering
+Der kontrollen berører flere fagområder skal den ha fokus på grensesnitt mellom fagområdene og ansvarsområdene.
 
-**Gjennomføring:**
-- Kontrollforetaket utarbeider detaljert kontrollplan
-- Kontrollen omfatter både dokumentgjennomgang og fysisk kontroll på byggeplass
-- Avvik klassifiseres etter alvorlighetsgrad og dokumenteres systematisk
-- Det gjennomføres sluttkontroll ved ferdigstillelse (§ 14-8)
-- Kontrollerklæring utstedes ved avsluttet kontroll
-- Åpne avvik rapporteres til kommunen med beskrivelse av avvikets karakter og mulige konsekvenser
+I kontroll av prosjektering skal det kontrolleresat ansvarlig prosjekterende har rutiner for kvalitetssikring av arbeidet som skal utføres innenfor kontrollområdet i henhold til relevante krav i eller med hjemmel i plan- og bygningsloven, og at rutinene og kravene er fulgt og dokumentertat utarbeidet konsept gir tilstrekkelig grunnlag for detaljprosjekteringat detaljprosjekteringen er tilstrekkelig som produksjonsunderlag for utførelsenat avvik lukkes ved å etterkomme kontrollerendes merknad eller ved verifikasjon av samsvar med tekniske krav. Der avvik ikke lukkes, skal det gis melding om dette, jf. § 12-5 første ledd bokstav d.
 
-**Merknader:**
-- Kontrollen i tiltaksklasse 2 og 3 er mer omfattende enn i tiltaksklasse 1 og inkluderer detaljert gjennomgang av beregninger og løsninger.
-- Kontrollforetaket skal ha kvalifikasjoner som minst tilsvarer det foretaket som kontrolleres.
-- Ved alvorlige avvik som ikke lukkes, har kontrollforetaket plikt til å varsle kommunen uavhengig av ansvarlig søkers vurdering.
+I kontroll av utførelse skal det kontrolleresat ansvarlig utførende har rutiner for kvalitetssikring av arbeidet som skal utføres innenfor kontrollområdet i henhold til relevante krav i eller med hjemmel i plan- og bygningsloven, og at rutinene og kravene er fulgt og dokumentertat produksjonsunderlaget er tilgjengelig på byggeplassen og at tiltaket blir utført i henhold til produksjonsunderlagetat nødvendig produktdokumentasjon er tilgjengelig, og at produktene brukes i samsvar med forutsetningeneat avvik lukkes ved å etterkomme kontrollerendes merknad eller ved verifikasjon av samsvar med tekniske krav. Der avvik ikke lukkes skal det gis melding om dette, jf. § 12-5 første ledd bokstav d.
+
+Kontrollen av prosjekteringen etter tredje ledd bokstav b og c og utførelsen etter fjerde ledd bokstav b, skal tilpasses den dokumenterte kvalitetssikringen. Ved godt gjennomført og dokumentert kvalitetssikring, kan kontrollen av prosjekteringen og utførelsen forenkles.
 
 ---
 
 ## § 14-8. Sluttkontroll
 
-Kontrollforetaket skal gjennomføre sluttkontroll som en samlet vurdering av kontrollarbeidet ved ferdigstillelse av tiltaket.
+Ansvarlig kontrollerende skal ved sluttkontroll vise at kontrollområdene i tiltaket oppfyller krav gitt i eller med hjemmel i plan- og bygningsloven. Ansvarlig kontrollerende skal påse at kontrollen er dokumentert, at alle avvik er bekreftet lukket, og at dette er meldt til ansvarlig søker som grunnlag for sluttføring av gjennomføringsplanen.
 
-**Sluttkontrollens innhold:**
-- Gjennomgang av at alle kontrollpunkter i kontrollplanen er gjennomført
-- Verifisering av at alle avvik er lukket eller rapportert
-- Vurdering av om prosjektering og utførelse samlet sett oppfyller kravene
-- Kontroll av at nødvendig sluttdokumentasjon foreligger
-- Utstedelse av samlet kontrollerklæring
-
-**Kontrollforetakets rapportering:**
-- Kontrollerklæring sendes til ansvarlig søker for videresending til kommunen
-- Kontrollerklæringen er et vilkår for utstedelse av ferdigattest
-- Eventuelle åpne avvik beskrives i kontrollerklæringen med vurdering av konsekvenser
-- Ved avvik som utgjør fare for liv, helse eller sikkerhet, skal kommunen varsles umiddelbart
-
-**Merknader:**
-- Sluttkontrollen er den siste kvalitetssikringen før kommunen utsteder ferdigattest.
-- Uten kontrollerklæring kan kommunen ikke utstede ferdigattest (jf. pbl. § 21-10).
-- Kontrollforetaket har et selvstendig ansvar for å vurdere om tiltaket samlet sett oppfyller kravene — det er ikke tilstrekkelig bare å kontrollere enkeltpunkter.
+Ansvarlig kontrollerende skal dokumentere at kontrollen er utført tilfredsstillende ved en sluttrapport som vedlegg til kontrollerklæringer. Sluttrapporten for kontrollen skal inneholde en oppsummering av kontrollarbeidet med en kort beskrivelse av hva som er kontrollert, hvilke avvik som er funnet og at disse er lukket. Rapporten skal sendes til ansvarlig søker. Hvis tiltaket ikke har ansvarlig søker, skal rapporten sendes til tiltakshaver.
 
 ---
 
-## Oppsummering — obligatorisk kontroll
+## § 14-9. (Opphevet)
 
-| Fagområde | Tiltaksklasse 1 | Tiltaksklasse 2-3 | Referanse |
-|-----------|----------------|-------------------|-----------|
-| Fuktsikring (våtrom) | Ja — prosjektering og utførelse | Ja — prosjektering og utførelse | SAK10 § 14-2 |
-| Lufttetthet (boliger) | Ja — utførelse | Ja — utførelse | SAK10 § 14-2 |
-| Brannsikkerhet | Nei (unntak småhus tiltaksklasse 1) | Ja — prosjektering og utførelse | SAK10 § 14-2 / § 14-5 |
-| Konstruksjonssikkerhet | Nei (unntak småhus tiltaksklasse 1) | Ja — prosjektering og utførelse | SAK10 § 14-2 / § 14-5 |
-| Geoteknikk | Nei (unntak småhus tiltaksklasse 1) | Ja — prosjektering og utførelse | SAK10 § 14-2 / § 14-5 |
-| Kommunepålagt kontroll | Mulig (§ 14-3) | Mulig (§ 14-3) | SAK10 § 14-3 |
+*Opphevet*
+
+---
+
+## § 14-10. (Opphevet)
+
+*Opphevet*
+
+---

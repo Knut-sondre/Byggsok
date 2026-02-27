@@ -17,7 +17,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_8-2
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -29,15 +29,12 @@ related:
   - pbl-kap34
 ---
 
+
 # Kapittel 35. Endringer i annet lovverk
 
-## § 35-1. Endringer i andre lover (plandelen)
+## § 35-1. Endringer i andre lover – del I
 
-Fra den tid plandelen av loven trer i kraft, gjøres følgende endringer i andre lover:
-
-Bestemmelsen inneholdt en rekke endringer i andre lover som var nødvendige for å tilpasse øvrig lovgivning til den nye plandelens bestemmelser. Endringene omfattet blant annet tilpasninger i jordskifteloven, naturvernloven, friluftsloven, energiloven, veglova, jordlova og flere andre lover der det ble henvist til plan- og bygningsloven av 1985. Henvisningene ble oppdatert til å gjelde den nye loven.
-
-De konkrete endringene er ikke gjengitt her, da de er innarbeidet i de respektive lovene. For den opprinnelige endringsopplistingen vises det til Ot.prp. nr. 32 (2007–2008) og Besl. O. nr. 84 (2007–2008).
+*Opphevet*
 
 ### Merknader
 
@@ -47,16 +44,14 @@ De konkrete endringene er ikke gjengitt her, da de er innarbeidet i de respektiv
 
 ---
 
-## § 35-2. Endringer i andre lover (byggesaksdelen)
+## § 35-2. Endringer i andre lover – del II
 
-Fra den tid byggesaksdelen av loven trer i kraft, gjøres følgende endringer i andre lover:
-
-Bestemmelsen inneholdt endringer i andre lover som var nødvendige for å tilpasse øvrig lovgivning til den nye byggesaksdelens bestemmelser. Endringene omfattet tilpasninger i blant annet lov om eierseksjoner, matrikkellova, brann- og eksplosjonsvernloven, arbeidsmiljøloven, kulturminneloven og flere andre lover med henvisninger til plan- og bygningsloven av 1985.
-
-De konkrete endringene er ikke gjengitt her, da de er innarbeidet i de respektive lovene. For den opprinnelige endringsopplistingen vises det til Ot.prp. nr. 45 (2007–2008) og Besl. O. nr. 68 (2008–2009).
+Fra den tid loven trer i kraft, endres følgende lover: – – –
 
 ### Merknader
 
 - Endringene var **tekniske tilpasninger** av henvisninger til plan- og bygningsloven i andre lover.
 - Endringene trådte i kraft **1. juli 2010** samtidig med byggesaksdelen.
 - De spesifikke endringene finnes i de respektive lovene og i forarbeidene (Ot.prp. nr. 45 (2007–2008)).
+
+---

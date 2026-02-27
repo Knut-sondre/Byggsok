@@ -25,42 +25,29 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2010-03-26-488/KAPITTEL_8
 source_name: Lovdata
 date: "2010-07-01"
-last_verified: "2026-02-24"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2010-07-01"
 related:
   - pbl-kap21
 ---
 
+
 # Kapittel 8. Ferdigstillelse
 
 ## § 8-1. Ferdigstillelse av tiltak
 
-### Ferdigattest
+Kommunen skal etter søknad utstede ferdigattest for alle søknadspliktige tiltak når vilkårene i plan- og bygningsloven § 21-10 foreligger. Følgende søknadspliktige tiltak skal ikke avsluttes med ferdigattest:Opprettelse av ny eiendom, festegrunn eller arealoverføring etter plan- og bygningsloven § 20-1 første ledd bokstav mmidlertidige bygninger, konstruksjoner eller anlegg som nevnt i plan- og bygningsloven § 20-4 første ledd bokstav c som ikke skal brukes til varig oppholdSkilt- og reklameinnretninger der tillatelse er gitt for et bestemt tidsrom.
 
-Kommunen skal utstede ferdigattest når det foreligger tilstrekkelig dokumentasjon for at tiltaket er prosjektert og utført i samsvar med tillatelsen og bestemmelser gitt i eller i medhold av plan- og bygningsloven.
+Ved søknad om ferdigattest skal søker bekrefte at tilstrekkelig dokumentasjon som grunnlag for driftsfasen er overlevert byggverkets eier.
 
-**Krav til dokumentasjon ved søknad om ferdigattest:**
-- Sluttrapport fra ansvarlig søker som bekrefter at tiltaket er gjennomført i samsvar med tillatelsen
-- Oppdatert gjennomføringsplan som viser at alle oppgaver er utført
-- Samsvarserklæringer fra alle ansvarlige foretak for sine respektive ansvarsområder
-- Kontrollerklæringer fra kontrollerende foretak der uavhengig kontroll er påkrevd
-- Dokumentasjon for oppfyllelse av tekniske krav (TEK17)
-- Eventuell tilleggsdokumentasjon som kommunen har stilt krav om i tillatelsen
+Der det søkes om midlertidig brukstillatelse, skal søker identifisere gjenstående arbeid, bekrefte at byggverket har, eller innen 14 dager vil få, tilfredsstillende sikkerhetsnivå, og angi tidspunkt for ferdigstillelse. Dersom byggverket ikke har tilfredsstillende sikkerhetsnivå på søknadstidspunktet, skal søker innen 14 dager sende en bekreftelse til kommunen på at kravet er oppfylt.
 
-**Tiltak kan ikke tas i bruk før ferdigattest er gitt**, med mindre det er gitt midlertidig brukstillatelse.
+Der det kreves gjennomføringsplan, jf. § 5-3, skal denne vedlegges søknad om ferdigattest og midlertidig brukstillatelse. Der det kreves avfallsplan eller rapport fra miljøkartlegging, jf. byggteknisk forskrift § 9-6 og § 9-7, skal sluttrapport som dokumenterer faktisk disponering av avfallet vedlegges søknad om ferdigattest.
 
-### Midlertidig brukstillatelse
+Dersom det er foretatt justeringer i forhold til tillatelsen som ikke krever endringssøknad, skal søker senest ved søknad om ferdigattest eller midlertidig brukstillatelse sende oppdatert situasjonsplan, tegninger og dokumentasjon om tiltakets plassering slik den er utført. Dokumentasjon om tiltakets plassering skal enten skje ved innmålte koordinatverdier eller ved inntegning på tidligere godkjent situasjonsplan.
 
-Kommunen kan gi midlertidig brukstillatelse for hele eller deler av tiltaket dersom det gjenstår mindre vesentlige arbeider og det ikke er fare for personers helse, miljø eller sikkerhet.
-
-**Vilkår for midlertidig brukstillatelse:**
-- Det skal fremgå klart hvilke arbeider som gjenstår
-- Det skal settes frist for ferdigstillelse av gjenstående arbeider
-- Gjenstående arbeider skal ikke utgjøre fare for helse, miljø eller sikkerhet
-- Tiltakshaver er ansvarlig for at gjenstående arbeider ferdigstilles innen fristen
-
-**Merk:** Dersom ferdigattest ikke er søkt om innen fristen i midlertidig brukstillatelse, kan kommunen utstede pålegg og fastsette tvangsmulkt etter pbl. § 32-5.
+For tiltak der søknad om byggetillatelse ble sendt kommunen i perioden fra og med 1. januar 1998 til og med 30. juni 2010, og det er gitt midlertidig brukstillatelse, skal kommunen utstede ferdigattest når det enten:ikke gjenstod alvorlige forhold etter gitt midlertidig brukstillatelse, og foretak med ansvarsrett for relevant fagområde vurderer og avgir erklæring om at de gjenstående forholdene er utført i samsvar med byggetillatelsen, ellerkun gjenstod forhold av mindre betydning etter gitt midlertidig brukstillatelse, og eier eller tiltakshaver har gitt erklæring om at arbeidene er utført i samsvar med byggetillatelsen.Der det søkes om ferdigattest etter bokstav b, avgjør kommunen om gjenstående arbeider er av en slik art at bestemmelsen kan benyttes.
 
 ### Merknader
 
@@ -74,19 +61,7 @@ Kommunen kan gi midlertidig brukstillatelse for hele eller deler av tiltaket der
 
 ## § 8-2. Overlevering av dokumentasjon for forvaltning, drift og vedlikehold
 
-Ansvarlig søker skal sørge for at FDV-dokumentasjon (forvaltning, drift og vedlikehold) overleveres til eier av byggverket mot kvittering senest ved søknad om ferdigattest.
-
-### Krav til FDV-dokumentasjon
-
-FDV-dokumentasjonen skal inneholde tilstrekkelig informasjon til at eier kan ivareta sitt ansvar for å drifte og vedlikeholde byggverket i samsvar med forutsetningene i tillatelsen.
-
-**Dokumentasjonen skal blant annet omfatte:**
-- Beskrivelse av byggverkets konstruksjoner og materialvalg
-- Driftsinstrukser for tekniske installasjoner (ventilasjon, varme, sanitær, elektro)
-- Vedlikeholdsplan med anbefalte intervaller
-- Tegninger som viser utførte arbeider (as-built)
-- Produktdokumentasjon for byggevarer som er benyttet
-- Brannteknisk dokumentasjon, herunder brannkonsept og rømningsplaner
+Søker skal senest ved søknad om ferdigattest påse at nødvendig dokumentasjon for driftsfasen som angitt i byggteknisk forskrift § 4-1, er fremlagt av de ansvarlige foretak innenfor sine ansvarsområder. Søker skal overlevere dokumentasjonen til byggverkets eier mot kvittering.
 
 ### Merknader
 
@@ -96,7 +71,6 @@ FDV-dokumentasjonen skal inneholde tilstrekkelig informasjon til at eier kan iva
 - Manglende overlevering av FDV-dokumentasjon kan være grunnlag for å nekte ferdigattest.
 - For tiltak etter SAK10 kap. 3 (tiltakshaver selv) er tiltakshaver ansvarlig for at nødvendig dokumentasjon foreligger.
 
----
 
 ## Oppsummering — ferdigstillelse
 
@@ -108,3 +82,5 @@ FDV-dokumentasjonen skal inneholde tilstrekkelig informasjon til at eier kan iva
 | FDV-dokumentasjon | Må være overlevert | Kan overleveres senere |
 | Samsvarserklæringer | Alle må foreligge | Alle må foreligge for utførte arbeider |
 | Kontrollerklæringer | Alle må foreligge | Alle må foreligge for utførte arbeider |
+
+---

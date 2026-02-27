@@ -20,7 +20,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_12
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -32,17 +32,22 @@ related:
   - tek17-kap15
 ---
 
+
 # Kapittel 14. Energi
 
 ## § 14-1. Generelle krav
 
-Byggverk skal prosjekteres og utføres slik at lavt energibehov og miljøriktig energiforsyning fremmes. Energikravene skal oppfylles for bygningen som helhet, og det skal dokumenteres at kravene er oppfylt gjennom energiberegninger i henhold til NS 3031.
+(1) Bygninger skal prosjekteres og utføres slik at det tilrettelegges for forsvarlig energibruk.
 
-Det er to likeverdige metoder for å dokumentere at energikravene er oppfylt:
+(2) Energikravene gjelder for bygningens oppvarmede bruksareal (BRA).
 
-**a) Energirammer:** Samlet netto energibehov for bygningen skal ikke overstige energirammen angitt i § 14-2.
+(3) U-verdier skal beregnes som gjennomsnitt for de ulike bygningsdelene.
 
-**b) Minstekrav med energitiltak:** Bygningen oppfyller alle minstekrav til enkeltkomponenter i § 14-3 og tiltakslisten.
+(4) For bygning eller del av en bygning som skal holde lav innetemperatur, gjelder ikke energikravene dersom energibehovet holdes på et forsvarlig nivå.
+
+(5) Dersom kravene i dette kapitlet ikke kan forenes med bevaring av kulturminner og antikvariske verdier, gjelder kravene så langt de passer.
+
+(6) Delegert kommisjonsforordning (EU) nr. 244/2012 om utfylling av europaparlaments- og rådsdirektiv 2010/31/EU om bygningers energiytelse gjennom fastsettelse av en ramme for sammenligningsmetoder for beregning av kostnadsoptimale nivåer for minstekrav til bygningers og bygningselementers energiytelse, som inntatt i EØS-avtalen vedlegg IV nr. 17a, gjelder som forskrift. Delegert kommisjonsforordning gjelder med tilpasningene som følger av vedlegg IV, protokoll 1 til avtalen og avtalen for øvrig.
 
 ### Merknader
 
@@ -54,23 +59,17 @@ Det er to likeverdige metoder for å dokumentere at energikravene er oppfylt:
 
 ## § 14-2. Krav til energieffektivitet
 
-Bygningens samlede netto energibehov skal ikke overstige energirammen for den aktuelle bygningskategorien. Energirammene er angitt i kWh/m² oppvarmet BRA per år:
+(1) Det totale netto energibehovet for bygningen skal ikke overstige energirammene i tabellen i bokstav a samtidig som kravene i § 14-3 oppfylles.Tabell: Energirammer BygningskategoriTotalt netto energibehov[kWh/m2 oppvarmet BRA per år]Småhus, samt fritidsbolig over 150 m2 oppvarmet BRA100 + 1600/m2 oppvarmet BRABoligblokk95Barnehage135Kontorbygning115Skolebygning110Universitet/høyskole125Sykehus225 (265)Sykehjem195 (230)Hotellbygning170Idrettsbygning145Forretningsbygning180Kulturbygning130Lett industri/verksteder140 (160)Kravene gitt i parentes gjelder for arealer der varmegjenvinning av ventilasjonsluft medfører risiko for spredning av forurensning eller smitte.
 
-| Bygningskategori | Energiramme (kWh/m²·år) |
-|---|---|
-| Småhus | 100 + 1600/oppvarmet BRA |
-| Boligblokk | 95 |
-| Barnehage | 135 |
-| Kontorbygning | 115 |
-| Skolebygning | 110 |
-| Sykehus | 225 (netto) |
-| Hotellbygning | 170 |
-| Idrettsbygning | 145 |
-| Forretningsbygning | 180 |
-| Lett industri/verksted | 140 |
-| Kulturbygning | 130 |
+(2) For boligbygning kan kravet til energieffektivitet som alternativ til første ledd, oppfylles ved å følge punktene 1-9 i tabellen. Energitiltakene kan fravikes forutsatt at bygningens varmetapstall ikke øker, samtidig som kravene i § 14-3 oppfylles.
 
-Netto energibehov omfatter energi til oppvarming, ventilasjonsvarme, varmtvann, viftedrift, pumpedrift, belysning og kjøling.
+(3) I flerfunksjonsbygninger skal bygningen deles opp i soner ut fra bygningskategori og de respektive energirammene skal oppfylles for hver sone.
+
+(4) Beregningene av bygningers energibehov og varmetapstall skal utføres i samsvar med Norsk Standard NS 3031:2014 Beregning av bygningers energiytelse – Metode og data.
+
+(5) For yrkesbygning skal det beregnes et energibudsjett med reelle verdier for den konkrete bygningen. Denne beregningen kommer i tillegg til kontrollberegningen med normerte verdier.
+
+(6) Boligblokker med sentralt varmeanlegg og yrkesbygninger skal ha formålsdelte energimålere for oppvarming og tappevann.
 
 ### Merknader
 
@@ -82,21 +81,9 @@ Netto energibehov omfatter energi til oppvarming, ventilasjonsvarme, varmtvann, 
 
 ## § 14-3. Minimumsnivå for energieffektivitet
 
-Uavhengig av beregningsmetode skal følgende minstekrav til bygningskroppen overholdes:
+(1) Følgende minimumsnivå skal alltid være oppfylt:Alle bygninger, unntatt boligbygning og fritidsbolig med laftede yttervegger, skal ha:Tabell: MinimumsnivåU-verdi yttervegg [W/(m2K)]U-verdi tak [W/(m2K)]U-verdi gulv på grunn og mot det fri [W/(m2K)]U-verdi vindu og dør, inkludert karm/ramme [W/(m2K)]Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time)≤ 0,22≤ 0,18≤ 0,18≤ 1,2≤ 1,5Boligbygning og fritidsbolig med laftede yttervegger skal ha:Tabell: MinimumsnivåDimensjon ytterveggU-verdi tak [W/(m2K)]U-verdi gulv på grunn og mot det fri [W/(m2K)]U-verdi vindu og dør, inkludert karm/ramme [W/(m2K)]Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time)≥ 6″ laft≤ 0,18≤ 0,18≤ 1,2≤ 6
 
-**a) U-verdi yttervegger:** Skal ikke overstige 0,22 W/(m²·K) for oppvarmede bygninger.
-
-**b) U-verdi tak:** Skal ikke overstige 0,18 W/(m²·K).
-
-**c) U-verdi gulv på grunn og mot det fri:** Skal ikke overstige 0,18 W/(m²·K).
-
-**d) U-verdi vinduer og dører (inkludert karm og ramme):** Skal ikke overstige 1,2 W/(m²·K) for boliger og 1,2 W/(m²·K) for øvrige bygninger.
-
-**e) Lekkasjetall:** Bygningens luftlekkasje ved 50 Pa trykkforskjell (n₅₀) skal ikke overstige 1,5 luftvekslinger per time for småhus og 1,0 for øvrige bygninger.
-
-**f) Kuldebroer:** Normalisert kuldebroverdien skal ikke overstige 0,05 W/(m²·K) for oppvarmet BRA for småhus og 0,03 W/(m²·K) for øvrige bygninger.
-
-**g) Varmegjenvinner:** Årsgjennomsnittlig temperaturvirkningsgrad for ventilasjonsluft skal ikke være lavere enn 80 %.
+(2) Rør, utstyr og kanaler som er knyttet til bygningens varmesystem skal isoleres. Isolasjonstykkelsen skal være økonomisk optimal beregnet etter norsk standard eller en likeverdig europeisk standard.
 
 ### Merknader
 
@@ -108,13 +95,13 @@ Uavhengig av beregningsmetode skal følgende minstekrav til bygningskroppen over
 
 ## § 14-4. Krav til løsninger for energiforsyning
 
-Byggverk over 1 000 m² oppvarmet BRA skal ha energifleksible varmesystemer. Det innebærer at minimum 60 % av netto varmebehov for romoppvarming og ventilasjon skal kunne dekkes med annen energiforsyning enn direktevirkende elektrisitet.
+(1) Det er ikke tillatt å installere varmeinstallasjon for fossilt brensel.
 
-Kravet kan oppfylles med:
-- Vannbårent distribusjonssystem tilknyttet varmepumpe, fjernvarme, solvarme, biobrensel eller kombinasjoner
-- Andre løsninger som gir tilsvarende energifleksibilitet
+(2) Bygning med over 1 000 m2 oppvarmet BRA skalha energifleksible varmesystemer som dekker minimum 60 prosent av normert netto varmebehov beregnet etter Norsk Standard NS 3031:2014 Beregning av bygningers energiytelse – Metode og data, ogtilrettelegges for bruk av lavtemperatur varmeløsninger, ogha felles varmesentral.
 
-For boliger under 1 000 m² oppvarmet BRA gjelder ikke kravet om energifleksible varmesystemer, men det anbefales tilrettelegging for fleksibel oppvarming.
+(3) Kravene i annet ledd gjelder ikke for småhus.
+
+(4) Boenhet i småhus skal oppføres med skorstein. Kravet gjelder ikke dersomboenheten oppføres med vannbåren varme, ellerårlig netto energibehov til oppvarming ikke overstiger kravet til passivhus, beregnet etter Norsk Standard NS 3700:2013 Kriterier for passivhus og lavenergibygninger – Boligbygninger.
 
 ### Merknader
 
@@ -126,16 +113,20 @@ For boliger under 1 000 m² oppvarmet BRA gjelder ikke kravet om energifleksible
 
 ## § 14-5. Unntak og krav til særskilte tiltak
 
-For bygninger der det er særlige grunner til at energikravene ikke kan oppfylles fullt ut, kan kommunen gi unntak. Særlige grunner kan være:
+(1) For frittstående bygning til og med 70 m2 oppvarmet BRA gjelder i dette kapitlet kun § 14-1, § 14-3 og § 14-4 første ledd.
 
-**a)** Bygningens kulturminneverdi, herunder verneverdige og fredede bygninger der energitiltak vil endre bygningens karakter vesentlig.
+(2) For fritidsbolig til og med 70 m2 oppvarmet BRA gjelder ikke kravene i kapittel 14.
 
-**b)** Bygninger med svært lavt energibehov til oppvarming, der ytterligere tiltak gir uforholdsmessig høye kostnader i forhold til energibesparelsen.
+(3) For fritidsbolig over 70 m2 til og med 150 m2 oppvarmet BRA gjelder i dette kapitlet kun kravene i § 14-1, § 14-3 og § 14-4 første ledd.
 
-For fritidsboliger med én boenhet og BRA under 70 m² gjelder reduserte energikrav. Disse skal oppfylle minstekrav til U-verdier, men er ikke underlagt energirammeberegning.
+(4) For boligbygning og fritidsbolig med laftede yttervegger gjelder ikke § 14-2. For fritidsbolig over 70 m2 til og med 150 m2 oppvarmet BRA med laftede yttervegger gjelder heller ikke § 14-4 fjerde ledd. Bygning med laftede yttervegger tilfredsstiller kravet til energieffektivitet når verdiene i punktene 1-5 i tabellen under er oppfylt. Energitiltakene kan fravikes forutsatt at bygningens varmetapstall ikke øker, samtidig som kravene i § 14-3 oppfylles.
+
+(5) Rammekravet for energieffektivitet i § 14-2 første ledd kan økes med inntil 10 kWh/m2 oppvarmet BRA per år. Dette forutsetter at det på eiendommen produseres fornybar elektrisitet til bygningen, minst 20 kWh/m2 oppvarmet BRA per år.
 
 ### Merknader
 
 - Unntak for kulturminneverdige bygninger forutsetter en konkret vurdering av forholdet mellom verneverdi og energibesparelse.
 - Fritidsboliger under 70 m² har et forenklet regime der tiltakslisten og minstekravene til bygningskroppen er tilstrekkelig.
 - Kommunen har skjønnsmessig adgang til å gi unntak, men det kreves dokumentasjon av at vilkårene foreligger.
+
+---

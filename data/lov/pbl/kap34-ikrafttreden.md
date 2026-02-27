@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_8-1
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -33,13 +33,14 @@ related:
   - pbl-kap20
 ---
 
+
 # Kapittel 34. Ikrafttreden og overgangsbestemmelser
 
-## § 34-1. Ikrafttreden av plandelen
+## § 34-1. Ikrafttreden – plandelen
 
-Loven del II kapittel 3 til 14 gjelder fra den tid Kongen bestemmer. Fra samme tidspunkt oppheves plan- og bygningsloven 14. juni 1985 nr. 77 første del, annen del kapittel IV til VII-a og fjerde del.
+Loven trer i kraft fra den tid1 Kongen bestemmer.
 
-Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid.
+Fra samme tidspunkt oppheves plan- og bygningsloven av 14. juni 1985 nr. 77 kapittel I til VII-a.2
 
 ### Merknader
 
@@ -51,19 +52,29 @@ Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid.
 
 ## § 34-2. Overgangsbestemmelser til plandelen
 
-Kongen skal snarest mulig og innen to år etter lovens ikrafttreden legge fram for Stortinget en samlet oversikt over statens forventninger til regional og kommunal planlegging, jf. § 6-1.
+Kongen skal snarest mulig og innen to år etter lovens ikrafttreden presentere et dokument med nasjonale forventninger til regional og kommunal planlegging, jf. § 6-1.
 
-Innen utgangen av første år etter valg av nytt kommunestyre og fylkesting skal kommunen utarbeide og vedta kommunal planstrategi etter § 10-1, og regional planmyndighet skal utarbeide og vedta regional planstrategi etter § 7-1.
+Innen utgangen av første år etter valg av nytt kommunestyre og fylkesting skal kommunen utarbeide og vedta kommunal planstrategi etter § 10-1 og fylkeskommunen/regional planmyndighet utarbeide og vedta regional planstrategi etter § 7-1.
 
-Gjeldende rikspolitiske retningslinjer og bestemmelser etter plan- og bygningsloven 14. juni 1985 nr. 77 § 17-1 gjelder inntil de blir endret, opphevet eller erstattet etter reglene i denne lov kapittel 6. Rikspolitiske retningslinjer gjelder som statlige planretningslinjer etter § 6-2. Rikspolitiske bestemmelser gjelder som statlige planbestemmelser etter § 6-3.
+Gjeldende rikspolitiske retningslinjer og bestemmelser etter plan- og bygningsloven av 1985 § 17-1 fortsetter å gjelde. Endringer av slike retningslinjer og bestemmelser skal skje etter reglene i denne lov kapittel 6.
 
 Gjeldende fylkesplan, kommuneplan, herunder arealdel av kommuneplan, reguleringsplan og bebyggelsesplan gjelder inntil de blir endret, opphevet, erstattet eller satt til side av ny plan etter denne lov.
 
-Bestemmelser i og i medhold av plan- og bygningsloven 14. juni 1985 nr. 77, kapittel VIII til kapittel XXI, gjelder for ekspropriasjon, utbygging, refusjon, behandling av søknader, sanksjoner mv. for planer utarbeidet før denne lovs ikrafttreden.
+Begrensning i klageadgangen i § 1-9 andre ledd første punktum, og i adgangen til å fremme innsigelse etter § 5-5 siste ledd, gjelder bare i forhold til planvedtak truffet i medhold av denne lov.
 
-Forslag til arealdel av kommuneplan, reguleringsplan og bebyggelsesplan som var lagt ut til offentlig ettersyn ved lovens ikrafttreden, kan ferdigbehandles etter de reglene som gjaldt da de ble lagt ut. For øvrige planer gjelder reglene i denne lov.
+Bestemmelser i og i medhold av plan- og bygningsloven 14. juni 1985 nr. 77 kapittel VIII til kapittel XXI gjelder fortsatt for ekspropriasjon, opparbeidelse, refusjon, behandling av søknader, sanksjoner, mv. for planer utarbeidet før denne lovs ikrafttreden.
 
-Kommunale forskrifter og vedtekter gitt i medhold av plan- og bygningsloven 14. juni 1985 nr. 77 § 3, § 67 nr. 3, § 69 nr. 4, § 78 tredje ledd, § 85 tredje ledd og § 91a første ledd gjelder inntil de blir erstattet av nye planbestemmelser, forskrifter eller vedtekter. Slike kommunale forskrifter og vedtekter faller bort senest åtte år etter ikrafttreden av denne lov.
+Eldre reguleringsplan og bebyggelsesplan er fortsatt grunnlag for ekspropriasjon innenfor ti-årsfristen for ekspropriasjon.
+
+Unntaket i plan- og bygningsloven av 1985 § 17-2 tredje ledd nr. 1 for bygning, konstruksjon, anlegg eller innhegning som er nødvendig i landbruket fortsetter å gjelde inntil det er vedtatt bestemmelser etter § 11-11 nr. 4, men faller uansett bort etter fire år fra lovens ikrafttreden.
+
+Kommunale forskrifter og vedtekter gjelder inntil de erstattes av nye planbestemmelser, forskrifter eller vedtekter. Kommunale vedtekter gitt med hjemmel i plan- og bygningsloven § 3, § 67 nr. 3, § 69 nr. 4, § 78 tredje ledd, § 85 tredje ledd og § 91a første ledd faller bort senest åtte år etter ikrafttreden av denne lov. Kommunen kan gi dispensasjon fra vedtekter etter reglene i kapittel 19.
+
+Forslag til arealdel til kommuneplan, reguleringsplan og bebyggelsesplan som var lagt ut til offentlig ettersyn ved lovens ikrafttreden, kan ferdigbehandles etter de reglene som gjaldt da de ble lagt ut. For andre planer gjelder reglene i denne lov.
+
+For tiltak som krever konsekvensutredning etter reglene i kapittel VII-a i gjeldende lov, og hvor planprogram er godkjent, kan konsekvensutredningen fullføres etter disse reglene.
+
+Departementet kan i forskrift gi nærmere bestemmelser om hvordan reglene i plan- og bygningsloven 14. juni 1985 nr. 77 skal virke sammen med bestemmelser i loven her.
 
 ### Merknader
 
@@ -74,11 +85,11 @@ Kommunale forskrifter og vedtekter gitt i medhold av plan- og bygningsloven 14. 
 
 ---
 
-## § 34-3. Ikrafttreden av byggesaksdelen
+## § 34-3. Ikrafttreden – byggesaksdelen
 
-Loven del IV kapittel 20 til 31 og del V kapittel 32 til 33 gjelder fra den tid Kongen bestemmer. Fra samme tidspunkt oppheves plan- og bygningsloven 14. juni 1985 nr. 77 tredje del kapittel VIII til XXI.
+Loven trer i kraft fra den tid Kongen bestemmer.1 Fra samme tidspunkt oppheves plan- og bygningsloven 14. juni 1985 nr. 77 kapittel VIII til XXI.
 
-Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid.
+Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Det kan fastsettes en særskilt ikraftsetting av reglene om godkjenning, herunder krav om obligatorisk godkjenning av ansvarlig kontrollerende.
 
 ### Merknader
 
@@ -90,20 +101,20 @@ Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid.
 
 ## § 34-4. Overgangsbestemmelser til byggesaksdelen
 
-Bestemmelser i forskrifter gitt i medhold av plan- og bygningsloven 14. juni 1985 nr. 77 gjelder så langt de passer inntil de erstattes av nye forskrifter.
+Særskilte skjønnsretter vedtatt etter plan- og bygningsloven 14. juni 1985 § 60 kan behandle skjønn som er begjært innen en frist departementet fastsetter, men ikke senere enn 1. januar 2013. For oppnevning av skjønnsrettens leder og medlemmer gjelder reglene i plan- og bygningsloven 14. juni 1985 nr. 77 § 60. Ved regulativ kan også fastsettes gebyr for avskrifter og attester fra de særskilte skjønnsretter.
 
-Gjeldende godkjenningsområder for ansvarsrett gjelder inntil nye tiltaksklasser og godkjenningsområder er fastsatt.
+Vedtak etter plan- og bygningsloven 14. juni 1985 nr. 77 § 86b om byggearbeid innenfor en bedrifts område står ved lag. Slikt byggearbeid må ikke utføres før melding om arbeidet er sendt til kommunen. Blir arbeidet ikke satt i gang eller innstilt, gjelder § 21-9 første til tredje ledd tilsvarende.
 
-Kommunale forskrifter og vedtekter gitt i medhold av plan- og bygningsloven 14. juni 1985 nr. 77 gjelder inntil de erstattes av nye planbestemmelser, forskrifter eller vedtekter. Slike kommunale forskrifter og vedtekter faller bort senest åtte år etter ikrafttreden av denne lov.
+Krav om tinglysing av utsatt opparbeidelsesplikt etter § 18-1 tredje ledd gjelder bare vedtak om utsettelse gitt etter lovens ikrafttreden.
 
-Saker om tillatelse etter §§ 93 eller 106a i plan- og bygningsloven 14. juni 1985 nr. 77 sendt kommunen før loven trådte i kraft, skal for hele tiltaket behandles etter de tidligere reglene for behandling av slike saker. Tillatelser gitt etter eldre regler gjelder etter sitt innhold. Søknader om endring av tillatelse gitt etter eldre regler som sendes kommunen etter lovens ikrafttreden, behandles etter reglene i denne lov.
+Melding i medhold av §§ 81 eller 86a sendt kommunen før loven er trådt i kraft skal behandles etter de tidligere reglene for behandling av slike meldinger. Tilsvarende gjelder for de som har bedt om samtykke o.l. etter §§ 85, 91a og 107. Saker om tillatelse etter §§ 93 eller 106a sendt kommunen før loven er trådt i kraft, skal for hele tiltaket behandles etter de tidligere reglene for behandling av slike saker. Kongen kan fastsette overgangsperioder.
 
-Krav om registrering av utsatt utbyggingsplikt etter § 18-1 tredje ledd gjelder bare vedtak om utsettelse truffet etter lovens ikrafttreden.
-
-For refusjonssaker gjelder plan- og bygningsloven 14. juni 1985 nr. 77 for saker der refusjonskravet har forfalt før lovens ikrafttreden.
+Refusjonskrav forfalt før ikrafttreden behandles etter de regler som gjaldt da kravet oppsto.
 
 ### Merknader
 
 - **Søknader mottatt før 1. juli 2010** behandles etter eldre regler for hele tiltaket — inkludert eventuelle endringssøknader knyttet til den opprinnelige søknaden.
 - **Tillatelser gitt etter eldre regler** gjelder etter sitt innhold, men endringssøknader sendt etter 1. juli 2010 behandles etter ny lov.
 - Kommunale vedtekter etter PBL-1985 falt bort senest åtte år etter ikrafttreden.
+
+---

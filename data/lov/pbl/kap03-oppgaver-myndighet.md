@@ -21,7 +21,7 @@ topics:
 source_url: https://lovdata.no/dokument/NL/lov/2008-06-27-71/KAPITTEL_2-1
 source_name: Lovdata
 date: "2009-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2009-07-01"
 amendment_history: >
@@ -36,29 +36,18 @@ related:
   - pbl-kap6
 ---
 
+
 # Kapittel 3. Oppgaver og myndighet i planleggingen
 
 ## § 3-1. Oppgaver og hensyn i planlegging etter loven
 
-Innenfor rammen av § 1-1 skal planer etter denne lov:
-
-a) sette mål for den fysiske, miljømessige, økonomiske, sosiale og kulturelle utviklingen i kommuner og regioner, avklare samfunnsmessige behov og oppgaver, og angi hvordan oppgavene kan løses
-
-b) sikre jordressursene, kvaliteter i landskapet og vern av verdifulle landskap og kulturmiljøer
-
-c) sikre naturgrunnlaget for samisk kultur, næringsutøvelse og samfunnsliv
-
-d) legge til rette for verdiskaping og næringsutvikling
-
-e) legge til rette for god forming av bygde omgivelser, gode bomiljøer og gode oppvekst- og levekår i alle deler av landet
-
-f) fremme befolkningens helse og motvirke sosiale helseforskjeller, samt bidra til å forebygge kriminalitet
-
-g) ta klimahensyn gjennom løsninger for energiforsyning og transport
-
-h) fremme samfunnssikkerhet ved å forebygge risiko for tap av liv, skade på helse, miljø og viktig infrastruktur, materielle verdier mv.
+Innenfor rammen av § 1-1 skal planer etter denne lov:sette mål for den fysiske, miljømessige, økonomiske, sosiale og kulturelle utviklingen i kommuner og regioner, avklare samfunnsmessige behov og oppgaver, og angi hvordan oppgavene kan løsessikre jordressursene, kvaliteter i landskapet og vern av verdifulle landskap og kulturmiljøersikre naturgrunnlaget for samisk kultur, næringsutøvelse og samfunnslivlegge til rette for verdiskaping, næringsutvikling og tilstrekkelig boligbygginglegge til rette for god forming av bygde omgivelser, gode bomiljøer og gode oppvekst- og levekår i alle deler av landetfremme befolkningens helse og motvirke sosiale helseforskjeller, samt bidra til å forebygge kriminalitetta klimahensyn gjennom reduksjon av klimagassutslipp og tilpasning til forventede klimaendringer, herunder gjennom løsninger for energiforsyning, areal og transportfremme samfunnssikkerhet ved å forebygge risiko for tap av liv, skade på helse, miljø og viktig infrastruktur, materielle verdier mv.legge til rette for helhetlig forvaltning av vannets kretsløp, med nødvendig infrastruktur.
 
 Planleggingen skal fremme helhet ved at sektorer, oppgaver og interesser i et område ses i sammenheng gjennom samordning og samarbeid om oppgaveløsning mellom sektormyndigheter og mellom statlige, regionale og kommunale organer, private organisasjoner og institusjoner, og allmennheten.
+
+Planleggingen skal bygge på økonomiske og andre ressursmessige forutsetninger for gjennomføring og ikke være mer omfattende enn nødvendig.
+
+Planer skal bidra til å gjennomføre internasjonale konvensjoner og avtaler innenfor lovens virkeområde.
 
 Vedtatte planer skal være et felles grunnlag for kommunal, regional, statlig og privat virksomhet i planområdet.
 
@@ -75,9 +64,11 @@ Vedtatte planer skal være et felles grunnlag for kommunal, regional, statlig og
 
 Ansvaret for planlegging etter loven ligger til kommunestyrene, regionale planmyndigheter og Kongen, jf. §§ 3-3 til 3-7.
 
-Offentlige organer og private har rett til å fremme planforslag etter reglene i §§ 3-7 og 12-3. Private har rett til å fremme forslag til detaljregulering.
+Offentlige organer og private har rett til å fremme planforslag etter reglene i §§ 3-7 og 12-3, jf. § 12-11.
 
-Alle offentlige organer har rett og plikt til å delta i planleggingen når den berører deres saksfelt eller deres egne planer og vedtak, og skal gi planleggingsmyndighetene informasjon som kan ha betydning for planleggingen.
+Alle offentlige organer har rett og plikt til å delta i planleggingen når den berører deres saksfelt eller deres egne planer og vedtak og skal gi planleggingsmyndighetene informasjon som kan ha betydning for planleggingen. Dette gjelder også for Sametinget.
+
+Statsforvalteren skal påse at kommunene oppfyller plikten til planlegging etter loven. Regional planmyndighet skal veilede og bistå kommunene i deres planleggingsoppgaver.
 
 ### Merknader
 
@@ -89,9 +80,13 @@ Alle offentlige organer har rett og plikt til å delta i planleggingen når den 
 
 ## § 3-3. Kommunens planoppgaver og planleggingsmyndighet
 
-Kommunestyret selv har ledelsen av den kommunale planleggingen og skal sørge for at plan- og bygningslovgivningen følges i kommunen.
+Kommunal planlegging har til formål å legge til rette for utvikling og samordnet oppgaveløsning i kommunen gjennom forvaltning av arealene og naturressursene i kommunen, og ved å gi grunnlag for gjennomføring av kommunal, regional, statlig og privat virksomhet.
 
-Kommunestyret skal vedta kommunal planstrategi, kommuneplan og reguleringsplan. Kommunen organiserer arbeidet med den kommunale planleggingen etter kapittel 10 til 12 og oppretter de utvalg og treffer de tiltak som finnes nødvendig for gjennomføring av planleggingen.
+Kommunestyret selv har ledelsen av den kommunale planleggingen og skal sørge for at plan- og bygningslovgivningen følges i kommunen. Kommunestyret skal vedta kommunal planstrategi, kommuneplan og reguleringsplan. Kommunen organiserer arbeidet med den kommunale planleggingen etter kapittel 10 til 12 og oppretter de utvalg og treffer de tiltak som finnes nødvendig for gjennomføring av planleggingen.
+
+Kommunestyret skal sørge for å etablere en særskilt ordning for å ivareta barn og unges interesser i planleggingen.
+
+Kommunestyret skal sikre at kommunen har tilgang til nødvendig planfaglig kompetanse.
 
 ### Merknader
 
@@ -103,11 +98,13 @@ Kommunestyret skal vedta kommunal planstrategi, kommuneplan og reguleringsplan. 
 
 ## § 3-4. Regionens planoppgaver og planleggingsmyndighet
 
-Regional planmyndighet skal utføre de oppgavene som er pålagt i denne loven, og de planleggingsoppgavene som følger av § 3-4 og kapittel 7 og 8.
+Regional planlegging har til formål å stimulere den fysiske, miljømessige, helsemessige, økonomiske, sosiale og kulturelle utviklingen i en region.
 
-Regional planmyndighet har ansvar for å utarbeide regionale planer og planbestemmelser og for å veilede og bistå kommunene i deres planlegging.
+Regional planmyndighet har ansvaret for og ledelsen av arbeidet med regional planstrategi, regionale planer og regional planbestemmelse etter reglene i kapittel 7 og 8. Regional planmyndighets kompetanse til å vedta regional plan kan ikke overføres eller delegeres til annet organ.
 
-Regional planmyndighet skal sørge for at det innenfor regionens område er tilstrekkelig planfaglig kompetanse og kapasitet.
+Regional planmyndighet skal sørge for å ha tilgang til nødvendig planfaglig kompetanse for utarbeiding og behandling av planer og planfaglig veiledningsvirksomhet etter loven.
+
+Fylkestinget er regional planmyndighet.
 
 ### Merknader
 
@@ -120,11 +117,13 @@ Regional planmyndighet skal sørge for at det innenfor regionens område er tils
 
 ## § 3-5. Statlige planoppgaver og planleggingsmyndighet
 
-Departementet har det administrative hovedansvaret for statens planleggingsoppgaver etter loven.
+Statlige planretningslinjer og planvedtak har til formål å ivareta nasjonale eller regionale interesser i planleggingen. Dette omfatter nasjonale forventninger til regional og kommunal planlegging, statlige planretningslinjer, statlige planbestemmelser og statlig arealplan.
 
-Departementet skal arbeide for at de vedtak som treffes nasjonalt blir fulgt opp i den regionale og kommunale planleggingen.
+Kongen har ansvaret for og ledelsen av planleggingsvirksomheten på nasjonalt nivå.
 
-Departementet kan stille krav til planleggingen i kommune og region der det er nødvendig for å ivareta nasjonale eller viktige regionale hensyn.
+Departementet har det administrative hovedansvaret for statens planleggingsoppgaver etter loven og skal arbeide for at de vedtak som treffes nasjonalt blir fulgt opp i den regionale og kommunale planleggingen.
+
+Departementet skal føre tilsyn med at plikten til regional planlegging i medhold av denne lov blir overholdt.
 
 ### Merknader
 
@@ -136,9 +135,9 @@ Departementet kan stille krav til planleggingen i kommune og region der det er n
 
 ## § 3-6. Felles planleggingsoppgaver
 
-Statlig, regional og kommunal myndighet skal samarbeide om planlegging etter loven når det er hensiktsmessig.
+Statlig og regional myndighet kan starte arbeid med planer etter denne lov på områder der staten, regional planmyndighet og kommunene sammen har ansvar for å løse planoppgaver av regional eller nasjonal betydning, herunder samordnet areal- og transportplanlegging, planlegging av større sammenhengende natur- og friluftsområder omkring byer og tettsteder, samordnet vannplanlegging og kystsoneplanlegging.
 
-Kongen kan pålegge statlige myndigheter, fylkeskommunen og kommuner å samarbeide om planlegging når det anses nødvendig for å løse planoppgaver som går ut over den enkelte kommunes eller regions grense, eller som strekker seg over grenser mellom regioner.
+Kongen kan ved forskrift fastsette nærmere hvilke oppgaver, områder og myndigheter dette gjelder, herunder at det til planer for større sammenhengende natur- og friluftsområder omkring byer og tettsteder kan fastsettes felles planbestemmelser om utøvelse av næringsvirksomhet og om ferdsel.
 
 ### Merknader
 
@@ -150,11 +149,15 @@ Kongen kan pålegge statlige myndigheter, fylkeskommunen og kommuner å samarbei
 
 ## § 3-7. Overføring av planforberedelse til statlig eller regional myndighet
 
-Departementet kan bestemme at statlig eller regional myndighet skal overta kommunens arbeid med å utarbeide eller revidere en plan etter denne lov, dersom viktige statlige eller regionale hensyn gjør det nødvendig, eller dersom kommunen ikke har oppfylt sin plikt til å utarbeide plan.
+Etter nærmere avtale mellom partene kan statlig eller regional myndighet helt eller delvis overta de oppgavene planadministrasjonen i kommunen og regional planmyndighet har med å organisere planarbeidet og utarbeide planforslag.
 
-Kommunens rettigheter i planprosessen skal ivaretas.
+Oppnås ikke enighet mellom vedkommende myndighet og kommunen eller regional planmyndighet om organisering av planarbeidet, treffer departementet avgjørelsen.
 
-Når planforslaget er ferdig utarbeidet, sendes det til kommunen som legger planen ut til offentlig ettersyn og treffer planvedtak etter reglene for vedkommende plantype.
+Myndigheter med ansvar for større samferdselsanlegg og teknisk infrastruktur kan etter samråd med planmyndigheten utarbeide og fremme forslag til arealplan for slike tiltak og beslutte å legge slike planer ut til offentlig ettersyn etter bestemmelsene for vedkommende plantype. Tilsvarende kan departementet i forskrift legge slik myndighet til et statlig utbyggingsselskap for veg. Gjeldende kommunale eller regionale planstrategier skal vurderes i forbindelse med planarbeidet.
+
+Etter samtykke fra kommunen kan konsesjonsmyndigheten etter energiloven sende et forslag til områderegulering for vindkraftanlegg på høring og legge forslaget ut til offentlig ettersyn etter bestemmelsene i § 12-10 for reguleringsplaner.
+
+For planleggingen gjelder for øvrig de vanlige regler om behandling og rettsvirkning av vedkommende plantype.
 
 ### Merknader
 
@@ -162,3 +165,5 @@ Når planforslaget er ferdig utarbeidet, sendes det til kommunen som legger plan
 - Forutsetningen er at viktige statlige eller regionale hensyn gjør det nødvendig, eller at kommunen ikke har oppfylt sin planplikt.
 - Kommunens rettigheter i planprosessen skal **ivaretas** — planvedtaket treffes fortsatt av kommunen.
 - Bestemmelsen brukes sjelden i praksis, men kan være aktuell der kommunen ikke følger opp nasjonale forventninger.
+
+---

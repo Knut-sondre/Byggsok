@@ -25,7 +25,7 @@ topics:
 source_url: https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_8
 source_name: Lovdata
 date: "2022-07-01"
-last_verified: "2026-02-25"
+last_verified: "2026-02-27"
 status: gjeldende
 effective_date: "2017-07-01"
 amendment_history: >
@@ -36,17 +36,12 @@ related:
   - pbl-kap28
 ---
 
+
 # Kapittel 10. Konstruksjonssikkerhet
 
 ## § 10-1. Personlig og materiell sikkerhet
 
-Byggverk skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet for personer og husdyr, og slik at det ikke oppstår skade på materielle verdier.
-
-Byggverk skal tåle de laster og påvirkninger det kan forventes å bli utsatt for i sin levetid, med tilstrekkelig pålitelighet.
-
-Konstruksjoner skal ha tilstrekkelig bæreevne, stivhet og stabilitet i byggetilstanden og i brukstilstanden.
-
-Byggverk skal ha tilstrekkelig robusthet slik at en lokal skade ikke fører til progressiv kollaps av hele eller en uforholdsmessig stor del av konstruksjonen.
+Byggverket skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet for personer og husdyr, og slik at det ikke oppstår sammenbrudd eller ulykke som fører til uakseptabelt store materielle eller samfunnsmessige skader.
 
 ### Merknader
 
@@ -57,15 +52,11 @@ Byggverk skal ha tilstrekkelig robusthet slik at en lokal skade ikke fører til 
 
 ## § 10-2. Konstruksjonssikkerhet
 
-Konstruksjoner og geoteknikk skal prosjekteres og utføres slik at de har tilfredsstillende sikkerhet mot brudd og tilfredsstillende egenskaper i brukstilstanden.
+(1) Materialer og produkter i byggverket skal ha slike egenskaper at grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet blir tilfredsstilt.
 
-Prosjektering av konstruksjoner skal utføres etter Eurokodene (NS-EN 1990 til NS-EN 1999) med tilhørende nasjonale tillegg, eller etter andre likeverdige og anerkjente metoder.
+(2) Byggverket skal prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot brudd og tilstrekkelig stivhet og stabilitet for laster som kan oppstå under forutsatt bruk. Kravet gjelder byggverk under utførelse og i endelig tilstand.
 
-Konstruksjoner skal plasseres i pålitelighetsklasse som angitt i NS-EN 1990 med nasjonalt tillegg. Pålitelighetsklassen bestemmer sikkerhetsnivået og de partialkoeffisienter som skal benyttes ved prosjektering.
-
-Geoteknisk prosjektering skal utføres etter NS-EN 1997 med nasjonalt tillegg.
-
-Prosjekterende skal angi forutsetninger for drift og vedlikehold som er nødvendige for å opprettholde byggets bæreevne og stabilitet gjennom levetiden.
+(3) Grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet, herunder grunnforhold og sikringstiltak under utførelse og i endelig tilstand, kan oppfylles ved prosjektering av konstruksjoner etter Norsk Standard NS-EN 1990 Eurokode: Grunnlag for prosjektering av konstruksjoner og underliggende standarder i serien NS-EN 1991 til NS-EN 1999, med tilhørende nasjonale tillegg.
 
 ### Merknader
 
@@ -76,15 +67,15 @@ Prosjekterende skal angi forutsetninger for drift og vedlikehold som er nødvend
 
 ## § 10-3. Nedfall fra og sammenstøt med byggverk
 
-Byggverk skal prosjekteres og utføres slik at det ikke oppstår fare for personer eller husdyr som følge av nedfall fra byggverket.
+(1) Tak- og fasadematerialer med påmontert utstyr og innretninger skal utføres og festes slik at de ikke faller ned under forutsatte klimatiske forhold og dimensjonerende laster.
 
-Byggverk som kan utsettes for sammenstøt fra kjøretøy, skal dimensjoneres for påkjørselslast i samsvar med Eurokodene, eller det skal etableres tilstrekkelig beskyttelse mot påkjørsel.
+(2) Byggverket skal sikres slik at is og snø ikke kan falle ned på steder hvor personer og husdyr kan oppholde seg.
 
-Bygningsdeler, installasjoner og utrustning som er montert utvendig på bygning, skal festes og sikres slik at de ikke faller ned ved forutsatte laster og påkjenninger, herunder vind og snølast.
-
-Tak skal utformes og sikres slik at snø og is ikke faller ned på arealer der personer eller husdyr kan oppholde seg, eller det skal etableres sikringstiltak som forhindrer personskade.
+(3) Avstanden fra underliggende terreng til takutspring og andre overliggende faste eller bevegelige deler av byggverket skal være tilfredsstillende slik at sammenstøt unngås.
 
 ### Merknader
 
 - Kravet om sikring mot **snø- og isnedfall** er særlig aktuelt i norske forhold og medfører at bygninger ofte må ha snøfangere eller andre tiltak for å hindre ras fra tak mot fortau og atkomstveier.
 - Dimensjonering for **påkjørselslast** er relevant for bygninger nær veier, parkeringsanlegg og ramper, og følger reglene i NS-EN 1991-1-7 (ulykkeslaster).
+
+---
