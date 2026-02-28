@@ -120,7 +120,7 @@ Full splitting vurderes etter at Tier 1+2 temaer har stabilisert seg.
 
 ---
 
-## DEL B: BEGREPER (113 totalt)
+## DEL B: BEGREPER (118 totalt)
 
 ### Eksisterende begreper — BEHOLDES (80)
 
@@ -142,16 +142,19 @@ Beholdes som regex for backward-compat, men vektes ned i søkeresultater:
 | `begrep:tillatelse` | 408 | Matcher 49% av seksjoner. Null diskrimineringsverdi |
 | `begrep:forvaltningsrett` | 317 | For bredt. Gir støy |
 
-### Nye begreper — TIER 1: Grensedragninger og terskelbegreper (14 stk)
+### Nye begreper — TIER 1: Grensedragninger, terskelbegreper og § 20-1 tiltakstyper (19 stk)
 
 Disse utløser tolkningstvil og genererer tolkningsuttalelser.
+Inkluderer nå **alle sentrale tiltakstyper fra PBL § 20-1** som mangler.
+
+**Grensedragninger og terskelbegreper (14):**
 
 | # | Begrep-ID | Regex | Diskriminerende verdi |
 |---|-----------|-------|----------------------|
-| 81 | `begrep:hovedombygging` | `\bhovedomb[yø]gging(?:en)?\b` | Terskel for full TEK17-compliance. PBL §31-2 |
+| 81 | `begrep:hovedombygging` | `\bhovedomb[yø]gging(?:en)?\b` | § 20-1 n). Terskel for full TEK17. PBL §31-2 |
 | 82 | `begrep:vedlikehold` | `\bvedlikehold(?:et|sarbeid)?\b` | Grensedragning mot søknadspliktig tiltak |
-| 83 | `begrep:paabygg` | `\bpåbygg(?:et|ing)?\b` | Distinkt fra tilbygg. Vertikal utvidelse |
-| 84 | `begrep:vesentlig-endring` | `\bvesentlig(?:e)?\s+endring\b` | Sentral terskel i søknadspliktvurdering |
+| 83 | `begrep:paabygg` | `\bpåbygg(?:et|ing)?\b` | § 20-1 a). Distinkt fra tilbygg. Vertikal utvidelse |
+| 84 | `begrep:vesentlig-endring` | `\bvesentlig(?:e)?\s+(?:endring|reparasjon)\b` | § 20-1 b). Sentral terskel i søknadspliktvurdering |
 | 85 | `begrep:arealformaal` | `\barealformål(?:et|ene)?\b` | Kjernen i planvurdering |
 | 86 | `begrep:hensynssone` | `\bhensynssone(?:n|r)?\b` | Planrestriksjoner. Gjennomgangsbegrep |
 | 87 | `begrep:tiltaksklasse` | `\btiltaksklasse(?:n|r)?\b` | SAK10-klassifisering. Styrer ansvar og kontroll |
@@ -163,24 +166,39 @@ Disse utløser tolkningstvil og genererer tolkningsuttalelser.
 | 93 | `begrep:kumulering` | `\bkumul(?:ering|ative|ert)\b` | Søknadsunntak: flere små tiltak = søknadsplikt |
 | 94 | `begrep:moenehoyde` | `\bmønehøyde(?:n)?\b` | Planbestemmelse. Pendant til gesimshøyde |
 
+**§ 20-1 tiltakstyper som mangler (5):**
+
+> PBL § 20-1 definerer 14 tiltakstyper (a–n). Av disse dekkes kun 5
+> av eksisterende begreper (bruksendring, oppdeling-boenhet,
+> terrenginngrep, fradeling, parkering). Påbygg og hovedombygging
+> dekkes av listen over. Disse 5 mangler og er høyfrekvente:
+
+| # | Begrep-ID | Regex | § 20-1 | Diskriminerende verdi |
+|---|-----------|-------|--------|----------------------|
+| 95 | `begrep:tilbygg` | `\btilbygg(?:et|ing)?\b` | a) | Hyppigste tiltakstype i brukerspørsmål. «Tilbygg uten søknad?» |
+| 96 | `begrep:riving` | `\briving(?:en|stillatelse)?\b\|\brive\b\|\brives\b` | e) | Har tema men mangler begrep — asymmetri |
+| 97 | `begrep:fasadeendring` | `\bfasadeendring(?:en|er)?\b` | c) | «Er vindusbytte fasadeendring?» Klassisk spørsmål |
+| 98 | `begrep:teknisk-installasjon` | `\bbyggingsteknisk(?:e)?\s+installasjon(?:er)?\b\|\bteknisk(?:e)?\s+installasjon\b` | f) | Pipe, ildsted, heis, varmepumpe, ventilasjon |
+| 99 | `begrep:innhegning` | `\binnhegning(?:en|er)?\b\|\bgjerde(?:t|r)?\b` | h) | Gjerde mot veg. Egen tiltakstype med tolkningsspørsmål |
+
 ### Nye begreper — TIER 2: Høy brukerfrekvens (12 stk)
 
 Hyppige i tolkningsuttalelser og viktige for minst to personaer.
 
 | # | Begrep-ID | Regex | Diskriminerende verdi |
 |---|-----------|-------|----------------------|
-| 95 | `begrep:solceller` | `\bsolcelle(?:r\|anlegg\|panel)?\b` | Unntaksvurdering. Utbredt tiltak |
-| 96 | `begrep:ildsted` | `\bildsted(?:et\|er)?\b` | Søknadsplikt-grense |
-| 97 | `begrep:varmepumpe` | `\bvarmepumpe(?:n\|r)?\b` | Utvendig installasjon, tolkningsspørsmål |
-| 98 | `begrep:overvann` | `\bovervann(?:shåndtering)?\b` | Nytt kravområde 2024. PBL §28-10 |
-| 99 | `begrep:radon` | `\bradon(?:tiltak\|sikring\|konsentrasjon)?\b` | TEK17-krav. Hensynssone |
-| 100 | `begrep:avkjoersel` | `\bavkjørsel(?:en\|er)?\b` | Infrastruktur, atkomstvurdering |
-| 101 | `begrep:preakseptert-ytelse` | `\bpreakseptert(?:e)?\s+ytelse(?:r)?\b` | TEK17-tolkningsmetode. DiBK-veiledere |
-| 102 | `begrep:driftsbygg` | `\bdriftsbygg(?:ning)?(?:en\|er)?\b` | LNF-unntaksbehandling. SAK10 §3-2 |
-| 103 | `begrep:takhoyde` | `\btakhøyde(?:n)?\b` | Krav ved tilleggsdel→hoveddel konvertering |
-| 104 | `begrep:forurenset-grunn` | `\bforurenset\s+grunn\b\|\bgrunnforurensning\b` | Undersøkelsesplikt. Forurensningsforskriften |
-| 105 | `begrep:flomvei` | `\bflomvei(?:en\|er)?\b` | Nytt krav 2024. SAK10 §5-4(j) |
-| 106 | `begrep:tilfluktsrom` | `\btilfluktsrom(?:met)?\b` | DSB-krav ved >1000 m² BRA |
+| 100 | `begrep:solceller` | `\bsolcelle(?:r\|anlegg\|panel)?\b` | Unntaksvurdering. Utbredt tiltak |
+| 101 | `begrep:ildsted` | `\bildsted(?:et\|er)?\b` | Søknadsplikt-grense |
+| 102 | `begrep:varmepumpe` | `\bvarmepumpe(?:n\|r)?\b` | Utvendig installasjon, tolkningsspørsmål |
+| 103 | `begrep:overvann` | `\bovervann(?:shåndtering)?\b` | Nytt kravområde 2024. PBL §28-10 |
+| 104 | `begrep:radon` | `\bradon(?:tiltak\|sikring\|konsentrasjon)?\b` | TEK17-krav. Hensynssone |
+| 105 | `begrep:avkjoersel` | `\bavkjørsel(?:en\|er)?\b` | Infrastruktur, atkomstvurdering |
+| 106 | `begrep:preakseptert-ytelse` | `\bpreakseptert(?:e)?\s+ytelse(?:r)?\b` | TEK17-tolkningsmetode. DiBK-veiledere |
+| 107 | `begrep:driftsbygg` | `\bdriftsbygg(?:ning)?(?:en\|er)?\b` | LNF-unntaksbehandling. SAK10 §3-2 |
+| 108 | `begrep:takhoyde` | `\btakhøyde(?:n)?\b` | Krav ved tilleggsdel→hoveddel konvertering |
+| 109 | `begrep:forurenset-grunn` | `\bforurenset\s+grunn\b\|\bgrunnforurensning\b` | Undersøkelsesplikt. Forurensningsforskriften |
+| 110 | `begrep:flomvei` | `\bflomvei(?:en\|er)?\b` | Nytt krav 2024. SAK10 §5-4(j) |
+| 111 | `begrep:tilfluktsrom` | `\btilfluktsrom(?:met)?\b` | DSB-krav ved >1000 m² BRA |
 
 ### Nye begreper — TIER 3: Fra rapportens innsikter (7 stk)
 
@@ -188,24 +206,45 @@ Sektormyndighets- og vernebegreper som rapporten korrekt identifiserer.
 
 | # | Begrep-ID | Regex | Kilde | Diskriminerende verdi |
 |---|-----------|-------|-------|----------------------|
-| 107 | `begrep:risikoklasse` | `\brisikoklasse(?:n\|r)?\b` | Rapport | Brann/TEK17 kap 11. RKL 1-6 |
-| 108 | `begrep:fredning` | `\bfred(?:et\|ning\|ede)\b` | Plan | Kulturminneloven. Vernestatus |
-| 109 | `begrep:SEFRAK` | `\bSEFRAK\b` | Plan | Kulturminneregister |
-| 110 | `begrep:dagslys` | `\bdagslys(?:krav)?\b` | Rapport | TEK17 kap 13. Inneklima |
-| 111 | `begrep:stormflo` | `\bstormflo(?:nivå)?\b` | Plan | Naturfarehensynssone |
-| 112 | `begrep:fjernvarme` | `\bfjernvarme(?:tilknytning)?\b` | Plan | Tilknytningsplikt |
-| 113 | `begrep:avfallsplan` | `\bavfallsplan(?:en)?\b` | Plan | Riving/rehabilitering |
+| 112 | `begrep:risikoklasse` | `\brisikoklasse(?:n\|r)?\b` | Rapport | Brann/TEK17 kap 11. RKL 1-6 |
+| 113 | `begrep:fredning` | `\bfred(?:et\|ning\|ede)\b` | Plan | Kulturminneloven. Vernestatus |
+| 114 | `begrep:SEFRAK` | `\bSEFRAK\b` | Plan | Kulturminneregister |
+| 115 | `begrep:dagslys` | `\bdagslys(?:krav)?\b` | Rapport | TEK17 kap 13. Inneklima |
+| 116 | `begrep:stormflo` | `\bstormflo(?:nivå)?\b` | Plan | Naturfarehensynssone |
+| 117 | `begrep:fjernvarme` | `\bfjernvarme(?:tilknytning)?\b` | Plan | Tilknytningsplikt |
+| 118 | `begrep:avfallsplan` | `\bavfallsplan(?:en)?\b` | Plan | Riving/rehabilitering |
+
+### § 20-1 dekning — komplett oversikt
+
+> Etter revisjon dekker begreper alle 14 tiltakstyper i PBL § 20-1:
+
+| Bokstav | Tiltakstype | Begrep | Status |
+|---------|-------------|--------|--------|
+| a) | oppføring, tilbygg, påbygg, underbygg, plassering | `tilbygg` (NY), `paabygg` (NY) | underbygg → keyword |
+| b) | vesentlig endring/reparasjon | `vesentlig-endring` (NY) | OK |
+| c) | fasadeendring | `fasadeendring` (NY) | OK |
+| d) | bruksendring | `bruksendring` (finnes) | OK |
+| e) | riving | `riving` (NY) | OK |
+| f) | bygningsteknisk installasjon | `teknisk-installasjon` (NY) | OK |
+| g) | oppdeling/sammenføyning boenhet | `oppdeling-boenhet` (finnes) | OK |
+| h) | innhegning mot veg | `innhegning` (NY) | OK |
+| i) | skilt/reklame | — | → keyword |
+| j) | midlertidige bygninger | — | Dekkes av `tema:midlertidige-tiltak` |
+| k) | terrenginngrep | `terrenginngrep` (finnes) | OK |
+| l) | veg, parkering, landingsplass | `parkering` (finnes) | OK |
+| m) | fradeling, arealoverføring | `fradeling` (finnes) | OK |
+| n) | hovedombygging | `hovedombygging` (NY) | OK |
 
 ### Begreper som IKKE legges til (håndteres som keywords)
 
-Rapportens forslag som er for granulære for begrep-noder. Legges i stedet
-inn som `keywords`-felt i YAML-strukturfilene (Fase 1).
+Rapportens forslag og § 20-1-ord som er for granulære eller generiske
+for begrep-noder. Legges inn som `keywords` i YAML-strukturfilene.
 
-| Rapportens forslag | Keyword-plassering |
-|--------------------|--------------------|
+| Forslag | Keyword-plassering |
+|---------|--------------------|
+| underbygg (§20-1a), skilt-og-reklame (§20-1i) | PBL §20-1 keywords |
 | terrasse, balkong, takterrasse, platting | PBL §20-5, SAK10 §4-1 keywords |
 | carport, pergola, mikrohus, anneks | PBL §20-5, SAK10 §4-1 keywords |
-| underbygg, skilt-og-reklame | PBL §20-1 keywords |
 | BTA, %-BYA, MUA, P-rom, S-rom | TEK17 kap 5 keywords |
 | etasjeantall, kotehøyde, tomteareal | TEK17 kap 5 keywords |
 | detaljregulering, områderegulering | PBL kap 12 keywords |
@@ -281,8 +320,9 @@ bør tagges med de nye begrepene ved neste rebuild.
 | Kategori | Nåtilstand | Etter Tier 1+2 | Etter komplett |
 |----------|------------|----------------|----------------|
 | **Temaer** | 34 | 43 | 48 |
-| **Begreper** | 82 | 106 | 113 |
+| **Begreper** | 82 | 111 | 118 |
 | **Keywords** | 0 | ~80 | ~120 |
+| **§ 20-1 dekning** | 5/14 (36%) | 12/14 (86%) | 12/14 (86%) |
 | **Saksbehandling-andel** | 65% | ~55% | ~45% |
 | **TEK17-dekning** | 23% | ~50% | ~65% |
 | **Orphan-seksjoner** | 222 (45%) | ~150 (31%) | ~100 (20%) |
