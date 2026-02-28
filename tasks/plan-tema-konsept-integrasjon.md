@@ -47,10 +47,16 @@ null konsepter. Disse er fullstendig usynlige for temabasert navigering.
 | SAK10 | 60 | 57.7% | Definisjoner (§1-1–3), kvalitetssikring (§10), sertifisering (§13), kontroll (§14) |
 | TEK17 | 97 | 72.9% | Brannsikkerhet (§11-5–16), sikkerhet (§10), tilgjengelighet (§12), energi (§14) |
 
-### Overbelastet tema: "saksbehandling"
+### Overbelastet tema: "saksbehandling" → FJERNES
 
 `tema:saksbehandling` er tagget i 405 av 627 dokumenter (65%) og kobler til
 203 av 489 seksjoner. Temaet er for bredt til å gi verdi som navigasjonskategori.
+
+**Analyse viser at 91% av dokumentene allerede har mer presise temaer.**
+Bare ~35 dokumenter er KUN tagget med saksbehandling, og disse fordeler seg
+på tidsfrister (→ `tema:tidsfrist`), samordning (→ `tema:samordning`),
+og irrelevante sivilombudet-saker uten PBL-tilknytning. Se Fase 0 for
+full splittingsplan.
 
 ### Nåværende tema/konsept-kvalitet
 
@@ -89,7 +95,7 @@ og `konsekvensutredning` representerer reelle juridiske kategorier.
 | 38 | `tema:brannsikkerhet` | TEK17 kapittel 11 (15 paragrafer) er HELT uten tematilknytning. Livssikkerhet. Gjelder alle byggprosjekter. | TEK17 §11-1–§11-17; PBL §28-9; SAK10 §14-2 | Alle |
 | 39 | `tema:universell-utforming` | Lovkrav for alle nye bygg. 28+ seksjoner nevner konseptet. PBL §29-3, TEK17 kap 12. Håndhevingsbestemmelser (§31-12, §31-13) er fullstendig orphaned. | PBL §1-1, §29-3, §31-12, §31-13; TEK17 §1-1, §12-* | Alle |
 | 40 | `tema:vedlikehold-vs-tiltak` | DEN klassiske grensedragningen i byggesak. Når blir vedlikehold et søknadspliktig tiltak? Gjennomgangstema i tolkningsuttalelsene. Fanges verken av søknadsplikt eller unntak-søknadsplikt. | PBL §20-1, §20-5, §31-2; SAK10 §2-1, §3-1 | Ansvarlig søker, Byggesaksbehandler |
-| 41 | `tema:klage` | Forvaltningsrettslig kjernekategori. 22 tolkningsuttalelser i KDD/klage-mappen. Klagefrist, klagerett, klageinstans, omgjøring. Viktig for alle tre personaer. | PBL §1-9, §27; SAK10 §7-1 | Alle |
+| 41 | `tema:tidsfrist` | Saksbehandlingsfrister, fristberegning, 12-ukersfristen, oppreisning for fristoversittelse. ~29 tolkningsuttalelser handler primært om frister. Absorberer også frist-relaterte dokumenter fra saksbehandling-splitting (se nedenfor). | PBL §21-7, §21-8; SAK10 §7-1–§7-4 | Alle |
 
 #### Nye temaer — TIER 2: Høy prioritet (6 stk)
 
@@ -102,28 +108,46 @@ og `konsekvensutredning` representerer reelle juridiske kategorier.
 | 46 | `tema:overvann` | Nytt lovkrav fra 1.1.2024 (pbl §28-10, TEK17 §15-8). Eget rettsområde med egen infrastruktur og beregningsmetodikk. | PBL §28-10; TEK17 §15-8; SAK10 §5-4j | Alle |
 | 47 | `tema:kontroll` | Uavhengig tredjepartskontroll (SAK10 kap 14). Distinkt fra tilsyn (som er kommunal overvåking). Obligatorisk for en rekke tiltakstyper. | SAK10 §14-1–§14-7; PBL §24-1, §24-2 | Ansvarlig søker, Byggesaksbehandler |
 
-#### Nye temaer — TIER 3: Bør legges til (3 stk)
+#### Nye temaer — TIER 3: Bør legges til (4 stk)
 
 | # | Nytt tema | Begrunnelse | Primær-§§ | Persona |
 |---|-----------|-------------|-----------|---------|
 | 48 | `tema:rammetillatelse` | Distinkt tillatelsestype med egen juridisk regime: gyldighetsperiode, vilkår, relasjon til igangsettingstillatelse. Bruker nevnte "rammesøknad" som manglende elementært begrep. | PBL §21-4; SAK10 §5-3, §6-4 | Ansvarlig søker, Eiendomsinvestor |
 | 49 | `tema:igangsettingstillatelse` | Trinn 2 i to-trinns søknadsprosessen. Egne dokumentasjonskrav og forutsetninger. Bruker nevnte "igangsetting" som manglende. | PBL §21-4; SAK10 §5-3, §6-3 | Ansvarlig søker |
 | 50 | `tema:midlertidig-brukstillatelse` | Alternativ til ferdigattest med egne vilkår og tidsbegrensning. Bruker nevnte dette spesifikt som manglende elementært konsept. | PBL §21-10 tredje ledd; SAK10 §8-1 | Ansvarlig søker, Byggesaksbehandler |
+| 51 | `tema:samordning` | Samordningsplikt mellom bygningsmyndigheter og andre myndigheter (§21-5, SAK10 §6-2). Lite volum (5 dokumenter) men distinkt prosessuell kategori uten annen dekning. | PBL §21-4, §21-5; SAK10 §6-2 | Byggesaksbehandler |
 
-**Total etter revisjon: 50 temaer** (34 eksisterende + 16 nye)
+**Total etter revisjon: 51 temaer** (34 eksisterende + 17 nye)
 
-#### Saksbehandling-splitting (separat fase, etter nye temaer er på plass)
+#### Saksbehandling-splitting (gjøres som del av Fase 0)
 
-I stedet for umiddelbar splitting av `tema:saksbehandling` (som krever
-omtagging av 405 dokumenter), peeler vi gradvis av undertemaer:
+**Analyse viser at `tema:saksbehandling` bør FJERNES, ikke splittes.**
 
-- `tema:klage` (ny — Tier 1) tar klage-relaterte dokumenter
-- `tema:overgangsbestemmelser` (ny — Tier 2) tar overgangsrelaterte
-- `tema:kontroll` (ny — Tier 2) tar kontroll-relaterte
+Av 405 dokumenter med `tema:saksbehandling`:
 
-Over tid vil `saksbehandling` naturlig bli smalere når dokumenter tagges
-med de nye, mer presise temaene. Full splitting vurderes etter at nye
-temaer har stabilisert seg.
+| Faktisk innhold | Antall | Handling |
+|-----------------|-------:|----------|
+| Har allerede `tema:dispensasjon` | 71 | Fjern saksbehandling, beholdes av dispensasjon |
+| Har allerede `tema:soknadsplikt` | 59 | Fjern saksbehandling, beholdes av søknadsplikt |
+| Har allerede `tema:plankrav` | 40 | Fjern saksbehandling, beholdes av plankrav |
+| Har allerede `tema:infrastruktur-tilknytning` | 31 | Fjern saksbehandling, beholdes av infrastruktur |
+| Tidsfrister/fristberegning | 29 | → `tema:tidsfrist` (ny Tier 1) |
+| Har allerede `tema:ulovlighetsoppfoelging` | 26 | Fjern saksbehandling, beholdes av ulovlighet |
+| Har allerede `tema:avstand-hovedregel` | 15 | Fjern saksbehandling, beholdes av avstand |
+| Generell saksbehandling | 10 | Tagges med `tema:tidsfrist` eller `tema:samordning` |
+| Irrelevant (ingen §§, ikke PBL) | 9 | Fjern saksbehandling helt |
+| Samordningsplikt | 5 | → `tema:samordning` (ny Tier 3) |
+| Diverse andre temaer | 110 | Fjern saksbehandling, dekket av eksisterende |
+
+**Viktig funn om "klage"-dokumenter:** 51 dokumenter inneholdt ordet "klage"
+i tittelen, men bare 20 handlet faktisk om klageprosessen. De resterende 31
+brukte "klage" bare som kontekst (noen klaget på et dispensasjonsvedtak,
+ulovlighetsvedtak osv.). Av de 20 ekte klage-prosess-dokumentene:
+- 12 er allerede dekket av eksisterende temaer (dispensasjon, plankrav, ulovlighet, gebyr, avstand)
+- 8 handler om saksbehandlingstid/klagefrist → absorberes av `tema:tidsfrist`
+
+**Konklusjon:** `tema:klage` er IKKE nødvendig som eget tema. Dokumentene
+dekkes av sine substansielle temaer + `tema:tidsfrist` for frist-relaterte.
 
 ---
 
@@ -337,17 +361,18 @@ Disse brukes i `lookup_section()` i tillegg til hyperkant-deriverte temaer.
 
 | # | Oppgave | Fase | Effekt | Filer |
 |---|---------|:---:|--------|-------|
-| 1 | Revidere tema-liste (16 nye) | 0 | Kritisk | `scripts/build_hypergraph.py` |
+| 1 | Revidere tema-liste (17 nye) | 0 | Kritisk | `scripts/build_hypergraph.py` |
 | 2 | Revidere konsept-liste (33 nye, 2 fjernet) | 0 | Kritisk | `scripts/build_hypergraph.py` |
-| 3 | Rebuild hypergraf med nye temaer/konsepter | 0 | Kritisk | `hypergraph.json` |
-| 4 | Script: generer keywords fra full_text | 1 | Høy | `scripts/generate_keywords.py` |
-| 5 | Keyword-annotering i YAML (~80 stk) | 1 | Høy | `data/*_struktur.yaml` |
-| 6 | Utvid `build_section_list()` med nøkkelord | 1 | Høy | `byggsok/classifier.py` |
-| 7 | Konsept-ekstraksjon fra spørsmål | 2 | Middels | `byggsok/classifier.py` |
-| 8 | Konsept→seksjon-lookup | 2 | Middels | `byggsok/hypergraph_query.py` |
-| 9 | Merge i `resolve_question()` | 2 | Høy | `byggsok/hypergraph_query.py` |
-| 10 | Direkte tema/konsept for isolerte §§ | 3 | Middels | `scripts/build_hypergraph.py` |
-| 11 | Rebuild hypergraf og oppdater statistikk | — | — | `hypergraph.json`, `CLAUDE.md` |
+| 3 | Fjern `tema:saksbehandling` fra 405 dokumenter | 0 | Kritisk | `scripts/build_hypergraph.py` |
+| 4 | Rebuild hypergraf med nye temaer/konsepter | 0 | Kritisk | `hypergraph.json` |
+| 5 | Script: generer keywords fra full_text | 1 | Høy | `scripts/generate_keywords.py` |
+| 6 | Keyword-annotering i YAML (~80 stk) | 1 | Høy | `data/*_struktur.yaml` |
+| 7 | Utvid `build_section_list()` med nøkkelord | 1 | Høy | `byggsok/classifier.py` |
+| 8 | Konsept-ekstraksjon fra spørsmål | 2 | Middels | `byggsok/classifier.py` |
+| 9 | Konsept→seksjon-lookup | 2 | Middels | `byggsok/hypergraph_query.py` |
+| 10 | Merge i `resolve_question()` | 2 | Høy | `byggsok/hypergraph_query.py` |
+| 11 | Direkte tema/konsept for isolerte §§ | 3 | Middels | `scripts/build_hypergraph.py` |
+| 12 | Rebuild hypergraf og oppdater statistikk | — | — | `hypergraph.json`, `CLAUDE.md` |
 
 ## Verifikasjon
 
@@ -376,8 +401,9 @@ Test med disse spørsmålene som har kjente gaps:
 
 ## Risiko og avveininger
 
-- **Antall temaer**: 50 temaer for 489 seksjoner (~1:10) er proporsjonalt.
+- **Antall temaer**: 51 temaer for 489 seksjoner (~1:10) er proporsjonalt.
   DiBK organiserer selv byggeforskrifter i ~40-50 temaområder.
+  NB: `tema:saksbehandling` fjernes (netto: 50 aktive temaer etter fjerning + 17 nye).
 - **Token-kostnad**: Fase 1 øker prompt med ~1000 tokens. Neglisjerbart.
 - **Falske positiver konsepter**: Noen nye regex-er kan matche for bredt
   (f.eks. "vedlikehold" er et vanlig ord). Mitigering: bruk i ranking, ikke filtrering.
