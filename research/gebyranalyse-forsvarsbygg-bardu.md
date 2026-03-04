@@ -84,12 +84,22 @@ PBL § 20-1 bokstav j omfatter «plassering av midlertidige bygninger, konstruks
 
 Fakturaen viser at Bardu kommune automatisk dobler gebyret for tiltak «oppført uten nødvendig tillatelse omsøkt i etterkant» (ANTALL = 2 i stedet for 1).
 
-**Bardu kommunes gebyrregulativ (K-sak 80/2023, gjeldende fra 01.01.2025)** har følgende ordning:
+**Bardu kommunes gebyrregulativ (K-sak 51/25, gjeldende fra 01.01.2026)** punkt 3.12 «Ulovlighetsoppfølging - Tilsyn» lyder:
 
-- **Ulovlighetsoppfølging (kommunen avdekker forholdet):** Det kreves gebyr for ulovlighetsoppfølging «med et beløp tilsvarende gebyr for denne type tiltak» + ordinært søknadsgebyr. Dvs. **dobbelt gebyr**.
-- **Frivillig etterhåndssøknad (tiltakshaver søker uoppfordret):** Kun ordinært gebyr — **ikke** gebyr for ulovlighetsoppfølging.
+> *«For oppfølging av ulovlige tiltak som er igangsatt/utført uten nødvendig tillatelse, kan det kreves gebyr for ulovlighetsoppfølging med et beløp tilsvarende gebyr for denne type tiltak i henhold til regulativet.*
+>
+> *Ved eventuell etterfølgende søknad om godkjenning av tiltaket betales i tillegg ordinært gebyr for søknadsbehandlingen.*
+>
+> *Der tiltakshaver uoppfordret søker om godkjenning av tiltak etter at det er utført, betales ordinært gebyr og ikke gebyr for ulovlighetsoppfølging etter første ledd.*
+>
+> *Ved særlig omfattende og ressurskrevende ulovlighetsoppfølging kan det kreves gebyr etter medgått tid.»*
 
-**Sentralt spørsmål:** Søkte Forsvarsbygg **uoppfordret** (= kun ordinært gebyr), eller ble søknaden utløst av kommunens ulovlighetsoppfølging (= dobbelt gebyr)? Fakturaen spesifiserer ikke dette.
+Regulativet skiller altså mellom:
+
+- **Kommunen avdekker forholdet (1. og 2. ledd):** Gebyr for ulovlighetsoppfølging (= ordinært gebyr) + ordinært søknadsgebyr = **dobbelt gebyr**.
+- **Frivillig etterhåndssøknad (3. ledd):** Kun ordinært gebyr — **ikke** gebyr for ulovlighetsoppfølging.
+
+**Sentralt spørsmål:** Søkte Forsvarsbygg **uoppfordret** (= kun ordinært gebyr etter 3. ledd), eller ble søknaden utløst av kommunens oppfølging (= dobbelt gebyr etter 1.–2. ledd)? Fakturaen med «ANTALL = 2» tyder på at kommunen har lagt til grunn at det ikke var en uoppfordret søknad, men dette er ikke dokumentert på fakturaen.
 
 **Uavhengig av regulativets ordning** reiser doblingen rettslige problemer. **KDD tolkningsuttalelse 15/1054-7** (mars 2017) er retningsgivende:
 
