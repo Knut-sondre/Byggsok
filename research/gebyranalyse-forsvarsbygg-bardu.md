@@ -80,11 +80,18 @@ PBL § 20-1 bokstav j omfatter «plassering av midlertidige bygninger, konstruks
 
 **Vurdering:** Militære telt settes normalt opp i forbindelse med øvelser og beredskapsoperasjoner og har begrenset levetid. Det er sentralt å avklare hvor lenge teltene faktisk har stått/skal stå. Dersom under 2 måneder → søknadsfritak → ingen gebyrhjemmel. Også dersom teltene sto 2 mnd–2 år gjelder forenklede regler etter § 20-4 bokstav c, og gebyrnivået bør gjenspeile dette.
 
-### 2.3 Doblingen av gebyret — Ingen lovhjemmel
+### 2.3 Doblingen av gebyret — Bardu kommunes gebyrregulativ og lovligheten
 
 Fakturaen viser at Bardu kommune automatisk dobler gebyret for tiltak «oppført uten nødvendig tillatelse omsøkt i etterkant» (ANTALL = 2 i stedet for 1).
 
-**KDD tolkningsuttalelse 15/1054-7** (mars 2017) er retningsgivende:
+**Bardu kommunes gebyrregulativ (K-sak 80/2023, gjeldende fra 01.01.2025)** har følgende ordning:
+
+- **Ulovlighetsoppfølging (kommunen avdekker forholdet):** Det kreves gebyr for ulovlighetsoppfølging «med et beløp tilsvarende gebyr for denne type tiltak» + ordinært søknadsgebyr. Dvs. **dobbelt gebyr**.
+- **Frivillig etterhåndssøknad (tiltakshaver søker uoppfordret):** Kun ordinært gebyr — **ikke** gebyr for ulovlighetsoppfølging.
+
+**Sentralt spørsmål:** Søkte Forsvarsbygg **uoppfordret** (= kun ordinært gebyr), eller ble søknaden utløst av kommunens ulovlighetsoppfølging (= dobbelt gebyr)? Fakturaen spesifiserer ikke dette.
+
+**Uavhengig av regulativets ordning** reiser doblingen rettslige problemer. **KDD tolkningsuttalelse 15/1054-7** (mars 2017) er retningsgivende:
 
 > *«Departementet vil ikke utelukke at det kan være mer arbeid med behandling av en søknad om etterhåndsgodkjenning sammenlignet med søknader om forhåndsgodkjenning og at det derfor er anledning til å gi høyere gebyr for saker om etterhåndsgodkjenning.»*
 
@@ -96,14 +103,15 @@ Videre:
 
 > *«Arbeid som er utført før søknaden er innkommet, f.eks. arbeid med å avdekke et ulovlig forhold og varsle pålegg om retting [...] vanskelig kan gebyrlegges den som søker om å få et tiltak godkjent i ettertid.»*
 
-**En automatisk dobling (x2) bryter mot alle departementets retningslinjer:**
+**Regulativets doblings-bestemmelse er i strid med departementets retningslinjer:**
 
-1. **Ikke dokumentert merarbeid.** En fast doblingsfaktor forutsetter at etterhåndssøknader alltid krever dobbelt så mye arbeid — dette er ikke dokumentert og er åpenbart usannsynlig.
-2. **Fremstår som straff.** En fast dobling er de facto en sanksjon for ulovlig bygging, forkledd som byggesaksgebyr. Departementet er uttrykkelig at gebyret ikke skal «fremstå som straff».
-3. **Omgår rettssikkerhetsgarantier.** Overtredelsesgebyr etter PBL § 32-8 krever eget vedtak med forhåndsvarsel, konkret utmåling etter SAK10 § 16-2, og har en øvre grense på 400 000 kr. En dobling av byggesaksgebyret omgår alle disse garantiene.
-4. **Bryter selvkostprinsippet.** Tillegget på 130 000 kr representerer ikke dokumenterte merkostnader for kommunen.
+1. **Ulovlighetsoppfølging kan ikke gebyrlegges direkte.** KDD 15/1054-7 fastslår at «kommunen i konkrete saker om ulovlighetsoppfølging ikke kan gi gebyr for ulovlighetsoppfølgingen». Bardu kommunes regulativ gjør nettopp dette ved å kreve et «gebyr for ulovlighetsoppfølging» som tillegges søknadsgebyret.
+2. **Ikke dokumentert merarbeid.** En fast doblingsfaktor forutsetter at etterhåndssøknader alltid krever dobbelt så mye arbeid — dette er ikke dokumentert og er åpenbart usannsynlig for likeartede telt.
+3. **Fremstår som straff.** En fast dobling er de facto en sanksjon for ulovlig bygging, forkledd som byggesaksgebyr. Departementet er uttrykkelig at gebyret ikke skal «fremstå som straff».
+4. **Omgår rettssikkerhetsgarantier.** Overtredelsesgebyr etter PBL § 32-8 krever eget vedtak med forhåndsvarsel, konkret utmåling etter SAK10 § 16-2, og har en øvre grense på 400 000 kr. En dobling av byggesaksgebyret omgår alle disse garantiene.
+5. **Bryter selvkostprinsippet.** Tillegget på 130 000 kr representerer ikke dokumenterte merkostnader for kommunen.
 
-**Konklusjon:** Doblingen av gebyret (tillegget på ca. 130 000 kr) er med svært høy sannsynlighet ulovlig.
+**Konklusjon:** Doblingen av gebyret (tillegget på ca. 130 000 kr) er med svært høy sannsynlighet ulovlig — uavhengig av om regulativet hjemler den. Regulativets bestemmelse om «gebyr for ulovlighetsoppfølging» er trolig selv i strid med PBL § 33-1 og KDD 15/1054-7. Dersom Forsvarsbygg søkte uoppfordret, er doblingen klart ulovlig også etter kommunens eget regulativ.
 
 ### 2.4 Selvkostprinsippet — PBL § 33-1
 
@@ -148,7 +156,7 @@ Overtredelsesgebyr krever:
 |----------------|-----------|-------|
 | **§ 20-7 Unntak for Forsvaret** | Dersom Setermoen er skjermingsverdig → hele gebyret uten hjemmel | Kritisk |
 | **§ 20-5 Midlertidige tiltak < 2 mnd** | Dersom teltene sto < 2 måneder → ingen søknadsplikt → ingen gebyrhjemmel | Høy |
-| **Dobling av gebyr (x2)** | Ingen lovhjemmel; strider mot KDD 15/1054-7; fremstår som straff | Høy |
+| **Dobling av gebyr (x2)** | Regulativets doblings-bestemmelse strider mot KDD 15/1054-7; gebyr for ulovlighetsoppfølging er ikke tillatt direkte; fremstår som straff. Dersom Forsvarsbygg søkte uoppfordret: ulovlig også etter kommunens eget regulativ | Høy |
 | **Selvkostprinsippet** | 347 500 kr for telt i én sak er trolig over selvkost; krever dokumentasjon | Middels–Høy |
 | **Separate gebyrer per telt** | Atypisk sak; standardiserte satser gir urimelig resultat | Middels |
 | **Manglende overtredelsesgebyr-vedtak** | Sanksjonen er «skjult» i byggesaksgebyret uten rettssikkerhetsgarantier | Høy |
@@ -163,10 +171,13 @@ Overtredelsesgebyr krever:
 
 2. **Dokumenter teltenes varighet.** Dersom teltene sto/skal stå under 2 måneder: bestrid gebyret med grunnlag i PBL § 20-5 andre ledd.
 
-3. **Klag på gebyrvedtaket.** Gebyrfastsettelsen er et enkeltvedtak som kan påklages til Statsforvalteren i Troms og Finnmark. Klagen bør fokusere på:
-   - Manglende hjemmel for dobling
+3. **Avklar om søknaden var frivillig.** Bardu kommunes gebyrregulativ sier at frivillig etterhåndssøknad (tiltakshaver søker uoppfordret) kun utløser ordinært gebyr — ikke dobbelt. Dersom Forsvarsbygg søkte uoppfordret, er doblingen ulovlig også etter kommunens eget regulativ.
+
+4. **Klag på gebyrvedtaket.** Gebyrfastsettelsen er et enkeltvedtak som kan påklages til Statsforvalteren i Troms og Finnmark. Klagen bør fokusere på:
+   - Manglende hjemmel for dobling (KDD 15/1054-7: ulovlighetsoppfølging kan ikke gebyrlegges)
    - Brudd på selvkostprinsippet
    - Eventuelt § 20-7 eller § 20-5 fritak
+   - Frivillig etterhåndssøknad etter kommunens eget regulativ
 
 ### B. Subsidiære argumenter
 
