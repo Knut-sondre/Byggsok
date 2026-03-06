@@ -155,10 +155,11 @@ KNOWN_CONCEPTS = {
     "innsigelse": r"\binnsigelse(?:n|r)?\b",
 }
 
-# Regex patterns for themes absorbed from concepts (v3.1).
-# These were previously in KNOWN_CONCEPTS as begrep:X but are now tema:X.
-# Matches produce theme tags instead of concept tags.
+# Regex patterns for themes — used both for concept absorption (v3.1) and
+# fulltext-based enrichment of law_section nodes.
+# Keys must match theme IDs used in hypergraph (tema:X).
 THEME_REGEX = {
+    # --- Themes absorbed from concepts (v3.1) ---
     "bruksendring": r"\bbruksendring(?:en|er)?\b",
     "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
     "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
@@ -183,6 +184,27 @@ THEME_REGEX = {
     "arealformaal": r"\barealformål(?:et|ene)?\b",
     "hensynssone": r"\bhensynssone(?:n|r)?\b",
     "tiltaksklasse": r"\btiltaksklasse(?:n|r)?\b",
+    # --- 12 themes that previously lacked regex ---
+    "saksbehandling": r"\bsaksbehandl(?:ing|en|er)\b",
+    "infrastruktur-tilknytning": r"\btilknytning(?:splikt|en)?\b.*\b(?:vann|avløp|vei|energi)\b|\binfrastruktur\b",
+    "ulovlighetsoppfoelging": r"\bulovlighetsoppfølg(?:ing|en)\b|\bulovlig(?:e)?\s+(?:tiltak|bygg|arbeid)\b",
+    "avstand-hovedregel": r"\bavstand\b.*\b(?:4\s*meter|nabogrense)\b|\bavstandskrav(?:et)?\b",
+    "unntak-soknadsplikt": r"\b(?:unnta(?:tt|k)\b.*\bsøknadsplikt|uten\s+(?:å\s+)?søk(?:e|nad))\b",
+    "midlertidige-tiltak": r"\bmidlertidig(?:e)?\s+(?:tiltak|bygning|konstruksjon|installasjon)\b",
+    "avstand-spesialtiltak": r"\bavstand\b.*\b(?:garasje|uthus|tilbygg|frittliggende)\b",
+    "bortfall-av-tillatelse": r"\bbortfall\b.*\btillatelse\b|\btillatelse\b.*\bbortfall\b",
+    "medvirkning": r"\bmedvirkning(?:en|sprosess)?\b",
+    "statlig-planlegging": r"\bstatlig(?:e)?\s+(?:plan|arealplan|planretningslinje)\b",
+    "konsekvensutredning": r"\bkonsekvensutredning(?:en|er)?\b",
+    "midlertidig-forbud": r"\bmidlertidig(?:e)?\s+(?:forbud|dele-?\s*og\s*bygge-?forbud)\b",
+    # --- Themes in REMOVED_THEMES (regex for fulltext detection only) ---
+    "estetikk": r"\bestetik(?:k|ken)\b|visuelle?\s+kvalitet",
+    "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
+    "nabovarsling": r"\bnabovars(?:el|ling)(?:en)?\b",
+    "frittliggende-smaabygg": r"\bfrittliggende\b.*\b(?:småbygg|bygning|garasje)\b",
+    "nabosamtykke-plassering": r"\bnabosamtykke\b|\bplassering\b.*\bnabogrense\b",
+    "innsigelse": r"\binnsigelse(?:n|r)?\b",
+    "innlosning": r"\binnløsning(?:en)?\b",
 }
 
 # Concept IDs absorbed into themes (v3.1). These should NOT appear as begrep:X.
@@ -237,82 +259,6 @@ THEME_LABELS = {
     "arealformaal": "Arealformål",
     "hensynssone": "Hensynssone",
     "tiltaksklasse": "Tiltaksklasse",
-}
-
-# Regex patterns for matching themes in law section full_text and titles.
-# Used by enrich_sections_from_fulltext() to tag law_section nodes directly.
-# Keys must match theme IDs used in hypergraph (tema:X).
-THEME_REGEX = {
-    # --- Themes already in KNOWN_CONCEPTS (dual use) ---
-    "bruksendring": r"\bbruksendring(?:en|er)?\b",
-    "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
-    "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
-    "ferdigattest": r"\bferdigattest(?:en|er)?\b",
-    "tilsyn": r"\btilsyn(?:et|splikt|srapport)?\b",
-    "ansvarsrett": r"\bansvarsrett(?:en)?\b",
-    "fradeling": r"\bfradeling(?:en|er|ssak)?\b",
-    "strandsone": r"\bstrandsone(?:n|r)?\b|100-meters?beltet",
-    "naturfare": r"\bnaturfare(?:r)?\b",
-    "plankrav": r"\bplankrav(?:et)?\b",
-    "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
-    "eksisterende-byggverk": r"\beksisterende\s+(?:bygg(?:verk|ning)?|bebyggelse)\b",
-    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
-    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
-    "universell-utforming": r"\buniversell\s+utforming\b",
-    "grad-av-utnytting": r"\bgrad\s+av\s+utnytting\b|\butnyttingsgrad(?:en)?\b",
-    # --- Themes without prior regex (12 new) ---
-    "saksbehandling": r"\bsaksbehandl(?:ing|en|er)\b",
-    "infrastruktur-tilknytning": r"\btilknytning(?:splikt|en)?\b.*\b(?:vann|avløp|vei|energi)\b|\binfrastruktur\b",
-    "ulovlighetsoppfoelging": r"\bulovlighetsoppfølg(?:ing|en)\b|\bulovlig(?:e)?\s+(?:tiltak|bygg|arbeid)\b",
-    "avstand-hovedregel": r"\bavstand\b.*\b(?:4\s*meter|nabogrense)\b|\bavstandskrav(?:et)?\b",
-    "unntak-soknadsplikt": r"\b(?:unnta(?:tt|k)\b.*\bsøknadsplikt|uten\s+(?:å\s+)?søk(?:e|nad))\b",
-    "midlertidige-tiltak": r"\bmidlertidig(?:e)?\s+(?:tiltak|bygning|konstruksjon|installasjon)\b",
-    "avstand-spesialtiltak": r"\bavstand\b.*\b(?:garasje|uthus|tilbygg|frittliggende)\b",
-    "bortfall-av-tillatelse": r"\bbortfall\b.*\btillatelse\b|\btillatelse\b.*\bbortfall\b",
-    "medvirkning": r"\bmedvirkning(?:en|sprosess)?\b",
-    "statlig-planlegging": r"\bstatlig(?:e)?\s+(?:plan|arealplan|planretningslinje)\b",
-    "konsekvensutredning": r"\bkonsekvensutredning(?:en|er)?\b",
-    "midlertidig-forbud": r"\bmidlertidig(?:e)?\s+(?:forbud|dele-?\s*og\s*bygge-?forbud)\b",
-    # --- Additional themes with keyword patterns ---
-    "estetikk": r"\bestetik(?:k|ken)\b|visuelle?\s+kvalitet",
-    "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
-    "nabovarsling": r"\bnabovars(?:el|ling)(?:en)?\b",
-    "frittliggende-smaabygg": r"\bfrittliggende\b.*\b(?:småbygg|bygning|garasje)\b",
-    "nabosamtykke-plassering": r"\bnabosamtykke\b|\bplassering\b.*\bnabogrense\b",
-    "innsigelse": r"\binnsigelse(?:n|r)?\b",
-    "innlosning": r"\binnløsning(?:en)?\b",
-}
-
-# Canonical labels for theme nodes created by enrichment.
-THEME_LABELS = {
-    "saksbehandling": "Saksbehandling",
-    "soknadsplikt": "Søknadsplikt",
-    "plankrav": "Plankrav",
-    "dispensasjon": "Dispensasjon",
-    "infrastruktur-tilknytning": "Infrastruktur Tilknytning",
-    "ansvarsrett": "Ansvarsrett",
-    "ulovlighetsoppfoelging": "Ulovlighetsoppfølging",
-    "avstand-hovedregel": "Avstand Hovedregel",
-    "strandsone": "Strandsone",
-    "bruksendring": "Bruksendring",
-    "ferdigattest": "Ferdigattest",
-    "unntak-soknadsplikt": "Unntak Søknadsplikt",
-    "eksisterende-byggverk": "Eksisterende Byggverk",
-    "tilsyn": "Tilsyn",
-    "grad-av-utnytting": "Grad av Utnytting",
-    "fradeling": "Fradeling",
-    "midlertidige-tiltak": "Midlertidige Tiltak",
-    "naturfare": "Naturfare",
-    "avstand-spesialtiltak": "Avstand Spesialtiltak",
-    "bortfall-av-tillatelse": "Bortfall av Tillatelse",
-    "rekkefolgekrav": "Rekkefølgekrav",
-    "reguleringsplan": "Reguleringsplan",
-    "kommuneplan": "Kommuneplan",
-    "medvirkning": "Medvirkning",
-    "statlig-planlegging": "Statlig Planlegging",
-    "konsekvensutredning": "Konsekvensutredning",
-    "midlertidig-forbud": "Midlertidig Forbud",
-    "universell-utforming": "Universell Utforming",
     "estetikk": "Estetikk",
     "gebyr": "Gebyr",
     "nabovarsling": "Nabovarsling",
@@ -320,14 +266,6 @@ THEME_LABELS = {
     "nabosamtykke-plassering": "Nabosamtykke Plassering",
     "innsigelse": "Innsigelse",
     "innlosning": "Innløsning",
-    "overgangsbestemmelser": "Overgangsbestemmelser",
-    "rammetillatelse": "Rammetillatelse",
-    "igangsettingstillatelse": "Igangsettingstillatelse",
-    "midlertidig-brukstillatelse": "Midlertidig Brukstillatelse",
-    "hovedombygging": "Hovedombygging",
-    "arealformaal": "Arealformål",
-    "hensynssone": "Hensynssone",
-    "tiltaksklasse": "Tiltaksklasse",
 }
 
 
@@ -1801,19 +1739,6 @@ def inject_lovdata_texts(nodes: dict):
 # === Fulltext-based enrichment functions ===
 
 
-def _ensure_theme_node(theme_id: str, nodes: dict):
-    """Ensure a theme node exists for the given theme ID."""
-    tnid = f"tema:{theme_id}"
-    if tnid not in nodes:
-        nodes[tnid] = {
-            "id": tnid,
-            "type": "theme",
-            "label": THEME_LABELS.get(theme_id, theme_id.replace("-", " ").title()),
-            "description": "",
-            "paragraphs": [],
-        }
-
-
 def _extract_section_refs(text: str, source_law: str) -> list[str]:
     """Extract §-references from law text, returning valid node IDs.
 
@@ -1887,18 +1812,23 @@ def enrich_sections_from_fulltext(nodes: dict, hyperedges: list) -> dict:
         if not combined.strip():
             continue
 
-        # 1. Match themes via THEME_REGEX
+        # 1. Match themes via THEME_REGEX (skip removed themes)
         matched_themes = []
         for theme_id, pattern in THEME_REGEX.items():
+            if theme_id in REMOVED_THEMES:
+                continue
             if re.search(pattern, combined, re.IGNORECASE):
                 matched_themes.append(theme_id)
                 _ensure_theme_node(theme_id, nodes)
 
-        # 2. Match concepts via KNOWN_CONCEPTS
+        # 2. Match concepts via KNOWN_CONCEPTS (skip absorbed/removed)
         matched_concepts = []
         for concept_id, pattern in KNOWN_CONCEPTS.items():
+            full_id = f"begrep:{concept_id}"
+            if full_id in ABSORBED_CONCEPTS or full_id in REMOVED_CONCEPTS:
+                continue
             if re.search(pattern, combined, re.IGNORECASE):
-                matched_concepts.append(f"begrep:{concept_id}")
+                matched_concepts.append(full_id)
 
         # 3. Store on node for query layer
         if matched_themes:
