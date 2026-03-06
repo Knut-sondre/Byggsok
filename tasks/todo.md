@@ -1,60 +1,34 @@
-# Visuell kunnskapsgraf — Byggsok
+# Systematisk berikelse av hypergrafen
 
-> Oppgave: Bygg en interaktiv visuell kunnskapsgraf av hypergraph.json
-> Branch: `claude/visual-knowledge-graph-4Vejd`
-> Dato: 2026-02-24
-
-## Arkitektur
-
-### Teknologivalg
-- **Sigma.js v3** — WebGL-basert grafrendering (høy ytelse for 1400+ noder)
-- **graphology** — In-memory grafstruktur
-- **ForceAtlas2** — Force-directed layout (web worker)
-- **Vanilla JS** — Ingen byggeverktøy nødvendig, CDN-laster biblioteker
-
-### Datakonvertering: Hypergraf → Graf
-Hypergrafen har N:M-relasjoner (én hyperkant → flere seksjoner/temaer/begreper).
-Sigma.js støtter kun parvise kanter, så vi dekomponerer:
-
-```
-Hyperkant he:123 {document: "dok:X", sections: [A, B], themes: [T], concepts: [C]}
-  → Kant: dok:X → A (type: tolker)
-  → Kant: dok:X → B (type: utfyller)
-  → Kant: dok:X → T (type: tema)
-  → Kant: dok:X → C (type: begrep)
-```
-
-### Nodestrategi
-| Nodetype | Farge | Størrelse | Posisjon |
-|----------|-------|-----------|----------|
-| law_section (PBL) | Blå (#3b82f6) | 6 | Klynge venstre |
-| law_section (SAK10) | Grønn (#10b981) | 6 | Klynge topp-høyre |
-| law_section (TEK17) | Oransje (#f59e0b) | 6 | Klynge bunn-høyre |
-| document | Lilla (#8b5cf6) | 3 | Nær tilknyttede seksjoner |
-| chapter | Indigo (#6366f1) | 10 | Sentrum av sine seksjoner |
-| theme | Rosa (#ec4899) | 8 | Distribuert |
-| concept | Teal (#14b8a6) | 5 | Distribuert |
-| court_ruling | Rød (#ef4444) | 5 | Nær tilknyttede seksjoner |
-| circular | Amber (#d97706) | 5 | Nær tilknyttede seksjoner |
-
-### Interaktivitet
-- [ ] Klikk node → vis detaljer i sidepanel
-- [ ] Hover → highlight naboer, dim resten
-- [ ] Søkefelt → finn paragrafer, dokumenter, temaer
-- [ ] Filter per lov (PBL/SAK10/TEK17)
-- [ ] Filter per nodetype
-- [ ] Filter per relasjonstype
-- [ ] Zoom/pan
+> Oppgave: Koble alle paragrafer til temaer, begreper og dokumenter
+> Branch: `claude/framework-application-timing-7zZum`
+> Dato: 2026-03-06
 
 ## Implementeringsplan
 
-- [x] Planlegg arkitektur
-- [ ] Bygg HTML/CSS-skjelett med kontrollpanel
-- [ ] Last Sigma.js + graphology fra CDN
-- [ ] Konverter hypergraph.json → graphology-graf
-- [ ] Implementer ForceAtlas2 layout
-- [ ] Legg til node hover/klikk-interaksjon
-- [ ] Legg til sidepanel med nodedetaljer
-- [ ] Legg til søk og filtrering
-- [ ] Test med fullstendig datasett
-- [ ] Commit og push
+- [x] Legg til THEME_REGEX (34 mønstre) for alle aktive temaer
+- [x] Legg til RE_SECTION_RANGE og RE_JF_REF for kryssreferanser
+- [x] Implementer `_extract_section_refs()` — §-referanser fra lovtekst
+- [x] Implementer `enrich_sections_from_fulltext()` — tema/begrep-tagging + xref-kanter
+- [x] Implementer `propagate_chapter_themes()` — kapittel→paragraf tema-arv
+- [x] Legg til CROSS_LAW_PBL_SAK10 (15 koblinger) + `enrich_cross_law_refs_pbl_sak10()`
+- [x] Utvid CROSS_LAW_SAK10_TEK17 med 8 nye koblinger (totalt 18)
+- [x] Integrer alle nye funksjoner i `build_hypergraph()`
+- [x] Oppdater `hypergraph_query.py` — merge detected_themes/concepts med edge-baserte
+- [x] Fiks `diagnose_hypergraph.py` — robust import av v3.1-spesifikke symboler
+- [x] Kjør build + diagnose — verifiser resultater
+- [x] Commit + push
+- [x] Oppdater CLAUDE.md med nye nøkkeltall
+- [ ] Opprett PR
+
+## Resultater
+
+| Metrikk | Før | Etter |
+|---------|-----|-------|
+| Hyperkanter | 781 | 927 (+146) |
+| Tema-tags på noder | 0 | 542 |
+| Begrep-tags på noder | 0 | 657 |
+| Paragrafer med temaer | 53.6% | 66.5% |
+| TEK17 tema-dekning | 27% | 45.1% |
+| PBL isolerte | 25.8% | 20.2% |
+| SAK10 isolerte | 57.7% | 49.0% |

@@ -155,10 +155,11 @@ KNOWN_CONCEPTS = {
     "innsigelse": r"\binnsigelse(?:n|r)?\b",
 }
 
-# Regex patterns for themes absorbed from concepts (v3.1).
-# These were previously in KNOWN_CONCEPTS as begrep:X but are now tema:X.
-# Matches produce theme tags instead of concept tags.
+# Regex patterns for themes — used both for concept absorption (v3.1) and
+# fulltext-based enrichment of law_section nodes.
+# Keys must match theme IDs used in hypergraph (tema:X).
 THEME_REGEX = {
+    # --- Themes absorbed from concepts (v3.1) ---
     "bruksendring": r"\bbruksendring(?:en|er)?\b",
     "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
     "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
@@ -183,6 +184,27 @@ THEME_REGEX = {
     "arealformaal": r"\barealformål(?:et|ene)?\b",
     "hensynssone": r"\bhensynssone(?:n|r)?\b",
     "tiltaksklasse": r"\btiltaksklasse(?:n|r)?\b",
+    # --- 12 themes that previously lacked regex ---
+    "saksbehandling": r"\bsaksbehandl(?:ing|en|er)\b",
+    "infrastruktur-tilknytning": r"\btilknytning(?:splikt|en)?\b.*\b(?:vann|avløp|vei|energi)\b|\binfrastruktur\b",
+    "ulovlighetsoppfoelging": r"\bulovlighetsoppfølg(?:ing|en)\b|\bulovlig(?:e)?\s+(?:tiltak|bygg|arbeid)\b",
+    "avstand-hovedregel": r"\bavstand\b.*\b(?:4\s*meter|nabogrense)\b|\bavstandskrav(?:et)?\b",
+    "unntak-soknadsplikt": r"\b(?:unnta(?:tt|k)\b.*\bsøknadsplikt|uten\s+(?:å\s+)?søk(?:e|nad))\b",
+    "midlertidige-tiltak": r"\bmidlertidig(?:e)?\s+(?:tiltak|bygning|konstruksjon|installasjon)\b",
+    "avstand-spesialtiltak": r"\bavstand\b.*\b(?:garasje|uthus|tilbygg|frittliggende)\b",
+    "bortfall-av-tillatelse": r"\bbortfall\b.*\btillatelse\b|\btillatelse\b.*\bbortfall\b",
+    "medvirkning": r"\bmedvirkning(?:en|sprosess)?\b",
+    "statlig-planlegging": r"\bstatlig(?:e)?\s+(?:plan|arealplan|planretningslinje)\b",
+    "konsekvensutredning": r"\bkonsekvensutredning(?:en|er)?\b",
+    "midlertidig-forbud": r"\bmidlertidig(?:e)?\s+(?:forbud|dele-?\s*og\s*bygge-?forbud)\b",
+    # --- Themes in REMOVED_THEMES (regex for fulltext detection only) ---
+    "estetikk": r"\bestetik(?:k|ken)\b|visuelle?\s+kvalitet",
+    "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
+    "nabovarsling": r"\bnabovars(?:el|ling)(?:en)?\b",
+    "frittliggende-smaabygg": r"\bfrittliggende\b.*\b(?:småbygg|bygning|garasje)\b",
+    "nabosamtykke-plassering": r"\bnabosamtykke\b|\bplassering\b.*\bnabogrense\b",
+    "innsigelse": r"\binnsigelse(?:n|r)?\b",
+    "innlosning": r"\binnløsning(?:en)?\b",
 }
 
 # Concept IDs absorbed into themes (v3.1). These should NOT appear as begrep:X.
@@ -237,6 +259,13 @@ THEME_LABELS = {
     "arealformaal": "Arealformål",
     "hensynssone": "Hensynssone",
     "tiltaksklasse": "Tiltaksklasse",
+    "estetikk": "Estetikk",
+    "gebyr": "Gebyr",
+    "nabovarsling": "Nabovarsling",
+    "frittliggende-smaabygg": "Frittliggende Småbygg",
+    "nabosamtykke-plassering": "Nabosamtykke Plassering",
+    "innsigelse": "Innsigelse",
+    "innlosning": "Innløsning",
 }
 
 
@@ -296,6 +325,14 @@ RE_DATE_LONG = re.compile(
     re.IGNORECASE,
 )
 RE_DATE_SHORT = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})")
+
+# Match range references like "§§ 12-15 og 21-4" or "§§ 20-1 til 20-5"
+RE_SECTION_RANGE = re.compile(
+    r"§§\s*(\d{1,2}-\d{1,2})\s+(?:og|til|–|-)\s+(\d{1,2}-\d{1,2})"
+)
+
+# Match "jf. § X-Y" forward references
+RE_JF_REF = re.compile(r"jf\.?\s*§+\s*(\d{1,2}-\d{1,2})")
 
 MONTH_MAP = {
     "januar": "01", "februar": "02", "mars": "03", "april": "04",
@@ -714,6 +751,18 @@ CROSS_LAW_SAK10_TEK17 = {
     # SAK10 § 8-1 (ferdigattest) → TEK17 § 4-1 (FDV-dokumentasjon)
     "sak10§8-1": ["tek17§4-1"],
     "sak10§8-2": ["tek17§4-1", "tek17§4-2"],
+    # SAK10 kap 3 (tiltaksklasser/søknad) → TEK17 kap 1-2 (virkeområde/dokumentasjon)
+    "sak10§3-1": ["tek17§1-2"],
+    "sak10§3-2": ["tek17§1-2", "tek17§2-1"],
+    # SAK10 § 6 (dokumentasjon) → TEK17 kap 3 (beregningskrav)
+    "sak10§6-1": ["tek17§3-1"],
+    "sak10§6-2": ["tek17§3-1", "tek17§3-2"],
+    # SAK10 § 7 (ferdigattest utfyllende) → TEK17 kap 4 (kontroll)
+    "sak10§7-1": ["tek17§4-1"],
+    # SAK10 kap 11 (kvalitetssikring) → TEK17 kap 11 (brannsikkerhet)
+    "sak10§11-1": ["tek17§11-1"],
+    # SAK10 kap 12 (godkjenning) → TEK17 kap 12 (universell utforming)
+    "sak10§12-1": ["tek17§12-1", "tek17§12-2"],
 }
 
 # Reverse mapping: TEK17 → SAK10 (built automatically)
@@ -1687,6 +1736,265 @@ def inject_lovdata_texts(nodes: dict):
     return total
 
 
+# === Fulltext-based enrichment functions ===
+
+
+def _extract_section_refs(text: str, source_law: str) -> list[str]:
+    """Extract §-references from law text, returning valid node IDs.
+
+    Uses context-aware parsing: PBL references use RE_PARAGRAPH with
+    non-PBL filtering, SAK10/TEK17 references use dedicated patterns.
+    """
+    refs = set()
+
+    # PBL references (only when source is PBL, to avoid misattribution)
+    if source_law == "pbl":
+        non_pbl_positions = set()
+        for m in RE_NON_PBL_CONTEXT.finditer(text):
+            para_pos = text.find("§", m.start() + 1)
+            if para_pos != -1 and para_pos < m.end() + 5:
+                non_pbl_positions.add(para_pos)
+
+        for m in RE_PARAGRAPH.finditer(text):
+            if m.start() in non_pbl_positions:
+                continue
+            sec = m.group(1)
+            if is_valid_section("pbl", sec):
+                refs.add(f"lov:pbl§{sec}")
+
+    # SAK10 references (from any law)
+    for m in RE_SAK10.finditer(text):
+        sec = m.group(1)
+        if is_valid_section("sak10", sec):
+            refs.add(f"lov:sak10§{sec}")
+
+    # TEK17 references (from any law)
+    for m in RE_TEK.finditer(text):
+        sec = m.group(1)
+        if is_valid_section("tek17", sec):
+            refs.add(f"lov:tek17§{sec}")
+
+    # §§ range references (e.g., "§§ 12-15 og 21-4")
+    for m in RE_SECTION_RANGE.finditer(text):
+        for g in (m.group(1), m.group(2)):
+            if is_valid_section(source_law, g):
+                refs.add(f"lov:{source_law}§{g}")
+
+    # "jf. § X-Y" forward references
+    for m in RE_JF_REF.finditer(text):
+        sec = m.group(1)
+        # Check non-PBL context for jf-refs too
+        preceding = text[max(0, m.start() - 60):m.start()]
+        if RE_NON_PBL_CONTEXT.search(preceding):
+            continue
+        if is_valid_section(source_law, sec):
+            refs.add(f"lov:{source_law}§{sec}")
+
+    return sorted(refs)
+
+
+def enrich_sections_from_fulltext(nodes: dict, hyperedges: list) -> dict:
+    """Tag law_section nodes with themes/concepts from full_text + title.
+
+    Creates new 'structural' hyperedges for cross-references found in law text.
+    Returns enrichment stats.
+    """
+    stats = {"themes_added": 0, "concepts_added": 0, "xref_edges": 0}
+
+    for nid, node in list(nodes.items()):
+        if node["type"] != "law_section":
+            continue
+
+        text = node.get("full_text", "")
+        title = node.get("title", "")
+        combined = f"{title}\n{text}"
+
+        if not combined.strip():
+            continue
+
+        # 1. Match themes via THEME_REGEX (skip removed themes)
+        matched_themes = []
+        for theme_id, pattern in THEME_REGEX.items():
+            if theme_id in REMOVED_THEMES:
+                continue
+            if re.search(pattern, combined, re.IGNORECASE):
+                matched_themes.append(theme_id)
+                _ensure_theme_node(theme_id, nodes)
+
+        # 2. Match concepts via KNOWN_CONCEPTS (skip absorbed/removed)
+        matched_concepts = []
+        for concept_id, pattern in KNOWN_CONCEPTS.items():
+            full_id = f"begrep:{concept_id}"
+            if full_id in ABSORBED_CONCEPTS or full_id in REMOVED_CONCEPTS:
+                continue
+            if re.search(pattern, combined, re.IGNORECASE):
+                matched_concepts.append(full_id)
+
+        # 3. Store on node for query layer
+        if matched_themes:
+            node["detected_themes"] = sorted(set(matched_themes))
+            stats["themes_added"] += len(matched_themes)
+        if matched_concepts:
+            node["detected_concepts"] = sorted(set(matched_concepts))
+            stats["concepts_added"] += len(matched_concepts)
+
+        # 4. Extract §-references from full_text → structural xref edges
+        if text:
+            source_law = node.get("law", "pbl")
+            xrefs = _extract_section_refs(text, source_law)
+            valid_xrefs = [x for x in xrefs if x in nodes and x != nid]
+            if valid_xrefs:
+                edge_id = f"he:xref:{nid.replace('lov:', '')}"
+                hyperedges.append({
+                    "id": edge_id,
+                    "document": nid,
+                    "type": "law_cross_reference",
+                    "sections": [{"id": x, "relation": "refererer"}
+                                 for x in valid_xrefs],
+                    "themes": matched_themes[:3] if matched_themes else [],
+                    "concepts": matched_concepts[:3] if matched_concepts else [],
+                })
+                stats["xref_edges"] += 1
+
+    return stats
+
+
+def propagate_chapter_themes(nodes: dict) -> int:
+    """Infer themes for sections based on chapter title keywords.
+
+    Returns count of theme tags added.
+    """
+    CHAPTER_THEME_MAP = {
+        # PBL chapters
+        "søknad og tillatelse": ["soknadsplikt", "saksbehandling"],
+        "dispensasjon": ["dispensasjon"],
+        "krav til tiltaket": ["soknadsplikt"],
+        "ansvar": ["ansvarsrett"],
+        "ulovlighetsoppfølging": ["ulovlighetsoppfoelging"],
+        "ferdigstillelse": ["ferdigattest"],
+        "reguleringsplan": ["reguleringsplan"],
+        "kommuneplanens arealdel": ["kommuneplan"],
+        "konsekvensutredninger": ["konsekvensutredning"],
+        "midlertidig forbud mot tiltak": ["midlertidig-forbud"],
+        "innløsning og erstatning": ["innlosning"],
+        "ekspropriasjon": ["innlosning"],
+        "utbyggingsavtale": ["rekkefolgekrav"],
+        "refusjon": ["infrastruktur-tilknytning"],
+        "medvirkning": ["medvirkning"],
+        # TEK17 chapters
+        "sikkerhet ved brann": ["naturfare"],
+        "planløsning": ["universell-utforming"],
+        "miljø og helse": ["naturfare"],
+        # SAK10 chapters
+        "tilsyn": ["tilsyn"],
+        "godkjenning av foretak": ["ansvarsrett"],
+        "kontroll": ["tilsyn"],
+        "tiltaksklasser": ["soknadsplikt"],
+        "ferdigattest": ["ferdigattest"],
+    }
+
+    count = 0
+    for nid, node in nodes.items():
+        if node["type"] != "chapter":
+            continue
+        title_lower = node.get("title", "").lower()
+        for keyword, themes in CHAPTER_THEME_MAP.items():
+            if keyword in title_lower:
+                for sec_id in node.get("sections", []):
+                    if sec_id in nodes:
+                        existing = set(nodes[sec_id].get("detected_themes", []))
+                        before = len(existing)
+                        existing.update(themes)
+                        if len(existing) > before:
+                            nodes[sec_id]["detected_themes"] = sorted(existing)
+                            for tid in themes:
+                                _ensure_theme_node(tid, nodes)
+                            count += len(existing) - before
+    return count
+
+
+# === PBL ↔ SAK10 cross-law mappings ===
+
+CROSS_LAW_PBL_SAK10 = {
+    "pbl§20-1": ["sak10§2-1", "sak10§2-2"],
+    "pbl§20-2": ["sak10§3-1", "sak10§3-2"],
+    "pbl§20-3": ["sak10§3-1"],
+    "pbl§20-4": ["sak10§4-1"],
+    "pbl§20-5": ["sak10§4-1"],
+    "pbl§21-2": ["sak10§5-1", "sak10§5-2"],
+    "pbl§21-4": ["sak10§7-1", "sak10§7-2"],
+    "pbl§22-1": ["sak10§6-1", "sak10§6-2"],
+    "pbl§23-1": ["sak10§9-1", "sak10§9-2"],
+    "pbl§23-3": ["sak10§10-1"],
+    "pbl§24-1": ["sak10§14-1", "sak10§14-2"],
+    "pbl§25-1": ["sak10§15-1"],
+    "pbl§29-4": ["sak10§4-1"],
+    "pbl§32-1": ["sak10§16-1"],
+    "pbl§19-2": ["sak10§19-1"],
+}
+
+# Reverse mapping: SAK10 → PBL
+CROSS_LAW_SAK10_PBL = {}
+for pbl_sec, sak_secs in CROSS_LAW_PBL_SAK10.items():
+    for sak_sec in sak_secs:
+        CROSS_LAW_SAK10_PBL.setdefault(sak_sec, []).append(pbl_sec)
+
+
+def enrich_cross_law_refs_pbl_sak10(hyperedges: list, nodes: dict) -> int:
+    """Enrich hyperedges with PBL ↔ SAK10 structural connections.
+
+    For each hyperedge referencing a PBL section with a known SAK10 counterpart
+    (or vice versa), add the counterpart with relation 'utfyller'.
+    """
+    added = 0
+    for edge in hyperedges:
+        existing_ids = {s["id"] for s in edge.get("sections", [])}
+        new_sections = []
+
+        for sec in list(edge.get("sections", [])):
+            sec_id = sec["id"]
+            bare_id = sec_id.replace("lov:", "")
+
+            # PBL → SAK10
+            for sak_sec in CROSS_LAW_PBL_SAK10.get(bare_id, []):
+                sak_node_id = f"lov:{sak_sec}"
+                if sak_node_id not in existing_ids:
+                    law, section = sak_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": sak_node_id, "relation": "utfyller"})
+                        existing_ids.add(sak_node_id)
+                        if sak_node_id not in nodes:
+                            nodes[sak_node_id] = {
+                                "id": sak_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+            # SAK10 → PBL
+            for pbl_sec in CROSS_LAW_SAK10_PBL.get(bare_id, []):
+                pbl_node_id = f"lov:{pbl_sec}"
+                if pbl_node_id not in existing_ids:
+                    law, section = pbl_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": pbl_node_id, "relation": "utfyller"})
+                        existing_ids.add(pbl_node_id)
+                        if pbl_node_id not in nodes:
+                            nodes[pbl_node_id] = {
+                                "id": pbl_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+        edge["sections"].extend(new_sections)
+        added += len(new_sections)
+
+    return added
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -1743,6 +2051,20 @@ def build_hypergraph():
 
     # --- Lovdata full_text injection ---
     inject_lovdata_texts(nodes)
+
+    # --- Fulltext-based enrichment (themes, concepts, cross-references) ---
+    enrichment = enrich_sections_from_fulltext(nodes, hyperedges)
+    print(f"  Fulltext enrichment: {enrichment['themes_added']} theme tags, "
+          f"{enrichment['concepts_added']} concept tags, "
+          f"{enrichment['xref_edges']} cross-reference edges")
+
+    # --- Chapter-theme propagation ---
+    chapter_themes = propagate_chapter_themes(nodes)
+    print(f"  Chapter-theme propagation: {chapter_themes} theme tags added")
+
+    # --- PBL ↔ SAK10 cross-law enrichment ---
+    pbl_sak10_added = enrich_cross_law_refs_pbl_sak10(hyperedges, nodes)
+    print(f"  PBL↔SAK10 enrichment: {pbl_sak10_added} new connections added")
 
     # --- Remove phantom law_section nodes not in any law structure ---
     # Nodes created by regex extraction from body text may reference

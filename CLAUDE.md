@@ -21,18 +21,18 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 472 |
-| Hyperkanter | 781 |
+| Noder i hypergraf | 1 460 |
+| Hyperkanter | 927 |
 | Lovparagrafer dekket | 489 (PBL 252, SAK10 104, TEK17 133) |
-| Lovparagrafer med dokumenter | 262 |
+| Lovparagrafer med dokumenter | 264 |
 | Lovparagrafer med full_text | 477 (av 489) |
+| Lovparagrafer med tema-tags | 325 (66.5%) |
 | Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
 | Tolkningsuttalelser | 627 (KDD 368, Sivilombudet 259) |
 | Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
 | Forarbeider | 7 proposisjoner |
 | Rundskriv | 21 (10 gjeldende, 10 delvis oppdatert, 1 SPR) |
-| Temaer | 36 |
-| Konsepter | 93 |
+| Temaer | 35 |
 | Strukturerte innholdsfiler | ~155 |
 
 ## Spørsmålsruting — VIKTIG
@@ -78,7 +78,8 @@ Byggsok/
 │   ├── __init__.py
 │   └── __main__.py
 ├── scripts/
-│   ├── build_hypergraph.py      # Bygger hypergraph.json
+│   ├── build_hypergraph.py      # Bygger hypergraph.json (inkl. fulltext-berikelse)
+│   ├── diagnose_hypergraph.py   # Diagnoseverktøy for dekningsgrad
 │   ├── update_law_chapters.py   # Oppdaterer kapittel-MD med Lovdata-tekster
 │   └── convert_sivilombudet.py  # Konverterer sivilombudet-data
 ├── data/                        # Strukturert innhold
