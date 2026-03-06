@@ -491,9 +491,15 @@ class HypergraphQuery:
         looks up each via the hypergraph.
 
         Returns a list of enriched section dicts (same as lookup_section),
-        ranked by relevance. Returns [] on error or irrelevant questions.
+        ranked by relevance.
+
+        Raises on API/auth errors so callers can handle them explicitly.
+        Returns [] only for irrelevant questions (classifier returns no matches).
         """
+        import logging
         from byggsok.classifier import classify
+
+        logger = logging.getLogger(__name__)
 
         section_ids = classify(question, model=model, api_key=api_key)
         results = []
@@ -501,6 +507,8 @@ class HypergraphQuery:
             section = self.lookup_section(sid)
             if section:
                 results.append(section)
+            else:
+                logger.warning("Klassifisert paragraf %s finnes ikke i hypergrafen", sid)
         return results
 
     # ---- Coverage analysis ----

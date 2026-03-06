@@ -15,9 +15,12 @@ Usage:
 from __future__ import annotations
 
 import json
+import logging
 import os
 from pathlib import Path
 from typing import Any
+
+logger = logging.getLogger(__name__)
 
 try:
     import yaml
@@ -157,6 +160,13 @@ def classify(
     valid_ids = _valid_section_ids()
 
     key = api_key or os.environ.get("ANTHROPIC_API_KEY")
+    if not key:
+        logger.error("ANTHROPIC_API_KEY er ikke satt. Klassifisering krever API-nøkkel.")
+        raise EnvironmentError(
+            "ANTHROPIC_API_KEY er ikke satt. "
+            "Sett miljøvariabelen eller send api_key-parameter."
+        )
+
     client = anthropic.Anthropic(api_key=key)
 
     try:
@@ -166,8 +176,26 @@ def classify(
             system=system,
             messages=[{"role": "user", "content": question}],
         )
-    except Exception:
-        return []
+    except anthropic.AuthenticationError:
+        logger.error("Ugyldig ANTHROPIC_API_KEY. Sjekk at nøkkelen er korrekt.")
+        raise
+    except anthropic.RateLimitError:
+        logger.warning("Rate limit nådd for Anthropic API. Prøv igjen om litt.")
+        raise
+    except anthropic.APIConnectionError as e:
+        logger.error("Kunne ikke koble til Anthropic API: %s", e)
+        raise
+    except Exception as e:
+        logger.error("Uventet feil ved klassifisering: %s: %s", type(e).__name__, e)
+        raise
 
     text = response.content[0].text if response.content else ""
-    return _parse_response(text, valid_ids)
+    result = _parse_response(text, valid_ids)
+    if not result:
+        logger.warning(
+            "Klassifisering returnerte ingen paragrafer for: %r (LLM-svar: %r)",
+            question, text,
+        )
+    else:
+        logger.info("Klassifiserte %r → %s", question, result)
+    return result
