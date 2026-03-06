@@ -734,9 +734,9 @@ KDD_TOPIC_TO_THEME = {
 # mandates independent control for fire safety, which is governed by TEK17 kap 11.
 
 CROSS_LAW_SAK10_TEK17 = {
-    # SAK10 kap 14 (kontroll) → TEK17 kap 11 (brann)
-    # SAK10 § 14-2 first para lists mandatory control areas including fire safety
-    "sak10§14-2": ["tek17§11-1", "tek17§11-4", "tek17§11-6"],
+    # SAK10 kap 14 (kontroll) → TEK17 kap 11 (brann) + kap 10, 13
+    # SAK10 § 14-2 lists mandatory control areas: fire, structural, ventilation
+    "sak10§14-2": ["tek17§11-1", "tek17§11-4", "tek17§11-6", "tek17§10-2", "tek17§13-1"],
     "sak10§14-3": ["tek17§11-1"],
     "sak10§14-6": ["tek17§11-1"],
     "sak10§14-7": ["tek17§11-1"],
@@ -748,21 +748,28 @@ CROSS_LAW_SAK10_TEK17 = {
     "sak10§2-2": ["tek17§12-1", "tek17§12-2"],
     # SAK10 § 5-5 (dokumentasjon) → TEK17 kap 2 (dokumentasjonskrav)
     "sak10§5-5": ["tek17§2-1"],
+    # SAK10 § 5-4 (opplysninger i søknad) → TEK17 kap 2 (dokumentasjonskrav)
+    "sak10§5-4": ["tek17§2-1", "tek17§2-2"],
     # SAK10 § 8-1 (ferdigattest) → TEK17 § 4-1 (FDV-dokumentasjon)
     "sak10§8-1": ["tek17§4-1"],
     "sak10§8-2": ["tek17§4-1", "tek17§4-2"],
     # SAK10 kap 3 (tiltaksklasser/søknad) → TEK17 kap 1-2 (virkeområde/dokumentasjon)
     "sak10§3-1": ["tek17§1-2"],
     "sak10§3-2": ["tek17§1-2", "tek17§2-1"],
-    # SAK10 § 6 (dokumentasjon) → TEK17 kap 3 (beregningskrav)
-    "sak10§6-1": ["tek17§3-1"],
-    "sak10§6-2": ["tek17§3-1", "tek17§3-2"],
     # SAK10 § 7 (ferdigattest utfyllende) → TEK17 kap 4 (kontroll)
     "sak10§7-1": ["tek17§4-1"],
-    # SAK10 kap 11 (kvalitetssikring) → TEK17 kap 11 (brannsikkerhet)
-    "sak10§11-1": ["tek17§11-1"],
-    # SAK10 kap 12 (godkjenning) → TEK17 kap 12 (universell utforming)
-    "sak10§12-1": ["tek17§12-1", "tek17§12-2"],
+    # SAK10 § 4-1 (unntak) → TEK17 kap 5-6 (grad av utnytting, måleregler)
+    "sak10§4-1": ["tek17§5-2", "tek17§5-4", "tek17§6-1", "tek17§6-2", "tek17§6-3"],
+    # SAK10 § 6-3 (plassering) → TEK17 kap 6 (beregnings- og måleregler)
+    "sak10§6-3": ["tek17§6-1", "tek17§6-2", "tek17§6-3"],
+    # SAK10 § 10-1 (kvalitetssikring) → TEK17 kap 2 (dokumentasjon)
+    "sak10§10-1": ["tek17§2-1"],
+    # SAK10 § 12-3 (ansvarlig prosjekterende) → TEK17 § 2-2
+    "sak10§12-3": ["tek17§2-2"],
+    # SAK10 § 12-4 (ansvarlig utførende) → TEK17 § 2-3, 2-4
+    "sak10§12-4": ["tek17§2-3", "tek17§2-4"],
+    # SAK10 § 19-3 (bevaringsverdige bygninger) → TEK17 § 1-2 (virkeområde)
+    "sak10§19-3": ["tek17§1-2"],
 }
 
 # Reverse mapping: TEK17 → SAK10 (built automatically)
@@ -1916,20 +1923,49 @@ def propagate_chapter_themes(nodes: dict) -> int:
 # === PBL ↔ SAK10 cross-law mappings ===
 
 CROSS_LAW_PBL_SAK10 = {
-    "pbl§20-1": ["sak10§2-1", "sak10§2-2"],
+    # PBL kap 20 (søknadsplikt) → SAK10 kap 2-4
+    "pbl§20-1": ["sak10§2-1", "sak10§2-2", "sak10§4-1"],
     "pbl§20-2": ["sak10§3-1", "sak10§3-2"],
     "pbl§20-3": ["sak10§3-1"],
     "pbl§20-4": ["sak10§4-1"],
     "pbl§20-5": ["sak10§4-1"],
+    # PBL kap 21 (søknadsbehandling) → SAK10 kap 5-8
+    "pbl§21-1": ["sak10§6-1"],
     "pbl§21-2": ["sak10§5-1", "sak10§5-2"],
+    "pbl§21-3": ["sak10§5-2"],
     "pbl§21-4": ["sak10§7-1", "sak10§7-2"],
+    "pbl§21-7": ["sak10§7-1", "sak10§7-2", "sak10§7-3"],
+    "pbl§21-10": ["sak10§8-1", "sak10§8-2"],
+    # PBL kap 22 (sentral godkjenning) → SAK10 kap 13
     "pbl§22-1": ["sak10§6-1", "sak10§6-2"],
+    "pbl§22-2": ["sak10§13-6"],
+    "pbl§22-3": ["sak10§13-1", "sak10§13-2"],
+    # PBL kap 23 (ansvar) → SAK10 kap 9, 11, 12
     "pbl§23-1": ["sak10§9-1", "sak10§9-2"],
+    "pbl§23-2": ["sak10§12-2", "sak10§12-3", "sak10§12-4", "sak10§12-5"],
     "pbl§23-3": ["sak10§10-1"],
+    "pbl§23-4": ["sak10§12-2"],
+    "pbl§23-5": ["sak10§12-3"],
+    "pbl§23-6": ["sak10§12-4"],
+    "pbl§23-7": ["sak10§12-5"],
+    "pbl§23-8": ["sak10§11-1", "sak10§11-3"],
+    # PBL kap 24 (kontroll) → SAK10 kap 14
     "pbl§24-1": ["sak10§14-1", "sak10§14-2"],
+    "pbl§24-2": ["sak10§14-6", "sak10§14-7", "sak10§14-8"],
+    # PBL kap 25 (tilsyn) → SAK10 kap 15
     "pbl§25-1": ["sak10§15-1"],
+    "pbl§25-2": ["sak10§15-2"],
+    # PBL kap 29 (krav til tiltaket) → SAK10 kap 4-5
+    "pbl§29-1": ["sak10§5-4"],
     "pbl§29-4": ["sak10§4-1"],
+    # PBL kap 30 (særskilte tiltak) → SAK10 kap 3
+    "pbl§30-1": ["sak10§3-2"],
+    # PBL kap 31 (eksisterende bygg) → SAK10 kap 19
+    "pbl§31-12": ["sak10§19-1", "sak10§19-5"],
+    # PBL kap 32 (ulovlighet) → SAK10 kap 16
     "pbl§32-1": ["sak10§16-1"],
+    "pbl§32-8": ["sak10§16-1", "sak10§16-2"],
+    # PBL dispensasjon → SAK10
     "pbl§19-2": ["sak10§19-1"],
 }
 
@@ -1974,6 +2010,97 @@ def enrich_cross_law_refs_pbl_sak10(hyperedges: list, nodes: dict) -> int:
 
             # SAK10 → PBL
             for pbl_sec in CROSS_LAW_SAK10_PBL.get(bare_id, []):
+                pbl_node_id = f"lov:{pbl_sec}"
+                if pbl_node_id not in existing_ids:
+                    law, section = pbl_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": pbl_node_id, "relation": "utfyller"})
+                        existing_ids.add(pbl_node_id)
+                        if pbl_node_id not in nodes:
+                            nodes[pbl_node_id] = {
+                                "id": pbl_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+        edge["sections"].extend(new_sections)
+        added += len(new_sections)
+
+    return added
+
+
+# === PBL ↔ TEK17 cross-law mappings ===
+# PBL establishes the legal basis; TEK17 provides technical specifications.
+
+CROSS_LAW_PBL_TEK17 = {
+    # PBL kap 27 (tilknytning til infrastruktur) → TEK17 kap 15 (installasjoner)
+    "pbl§27-1": ["tek17§15-5", "tek17§15-7"],       # vannforsyning
+    "pbl§27-2": ["tek17§15-6", "tek17§15-8"],       # avløp
+    "pbl§27-5": ["tek17§14-1", "tek17§14-4"],       # fjernvarme → energi
+    # PBL kap 28 (byggetomt, sikkerhet) → TEK17 kap 7, 8, 9
+    "pbl§28-1": ["tek17§7-1", "tek17§7-2", "tek17§7-3", "tek17§9-3"],  # byggegrunn
+    "pbl§28-7": ["tek17§8-1", "tek17§8-3"],         # ubebygd del av tomta
+    "pbl§28-10": ["tek17§13-11", "tek17§15-8"],     # overvannshåndtering
+    # PBL kap 29 (krav til tiltaket) → TEK17 multiple chapters
+    "pbl§29-3": ["tek17§12-1", "tek17§12-2", "tek17§12-3", "tek17§8-2"],  # universell utforming
+    "pbl§29-4": ["tek17§6-1", "tek17§6-2", "tek17§6-3", "tek17§5-1"],    # plassering, høyde, avstand
+    "pbl§29-5": ["tek17§11-1", "tek17§10-1", "tek17§13-1", "tek17§14-1"],  # tekniske krav (delegering)
+    "pbl§29-6": ["tek17§15-1", "tek17§15-2", "tek17§15-3"],  # tekniske installasjoner
+    "pbl§29-7": ["tek17§3-1"],                       # produkter til byggverk
+    "pbl§29-8": ["tek17§9-5", "tek17§9-6", "tek17§9-7", "tek17§9-8"],  # avfallshåndtering
+    "pbl§29-9": ["tek17§15-12", "tek17§15-13", "tek17§16-1"],  # heis, rulletrapp
+    "pbl§29-10": ["tek17§9-1", "tek17§9-2", "tek17§13-1", "tek17§17-1"],  # miljøkrav
+    # PBL kap 30 (særskilte tiltak) → TEK17 kap 10
+    "pbl§30-4": ["tek17§10-1", "tek17§10-2"],       # varige konstruksjoner
+    "pbl§30-5": ["tek17§1-2"],                       # midlertidige bygninger
+    # PBL kap 31 (eksisterende bygg) → TEK17
+    "pbl§31-2": ["tek17§1-2"],                       # tiltak på eksisterende
+    "pbl§31-13": ["tek17§12-1"],                     # UU for eksisterende bygg
+}
+
+# Reverse mapping: TEK17 → PBL (built automatically)
+CROSS_LAW_TEK17_PBL = {}
+for pbl_sec, tek_secs in CROSS_LAW_PBL_TEK17.items():
+    for tek_sec in tek_secs:
+        CROSS_LAW_TEK17_PBL.setdefault(tek_sec, []).append(pbl_sec)
+
+
+def enrich_cross_law_refs_pbl_tek17(hyperedges: list, nodes: dict) -> int:
+    """Enrich hyperedges with PBL ↔ TEK17 structural connections.
+
+    For each hyperedge referencing a PBL section with a known TEK17 counterpart
+    (or vice versa), add the counterpart with relation 'utfyller'.
+    """
+    added = 0
+    for edge in hyperedges:
+        existing_ids = {s["id"] for s in edge.get("sections", [])}
+        new_sections = []
+
+        for sec in list(edge.get("sections", [])):
+            sec_id = sec["id"]
+            bare_id = sec_id.replace("lov:", "")
+
+            # PBL → TEK17
+            for tek_sec in CROSS_LAW_PBL_TEK17.get(bare_id, []):
+                tek_node_id = f"lov:{tek_sec}"
+                if tek_node_id not in existing_ids:
+                    law, section = tek_sec.split("§")
+                    if is_valid_section(law, section):
+                        new_sections.append({"id": tek_node_id, "relation": "utfyller"})
+                        existing_ids.add(tek_node_id)
+                        if tek_node_id not in nodes:
+                            nodes[tek_node_id] = {
+                                "id": tek_node_id,
+                                "type": "law_section",
+                                "law": law,
+                                "section": section,
+                                "label": _section_label(law, section),
+                            }
+
+            # TEK17 → PBL
+            for pbl_sec in CROSS_LAW_TEK17_PBL.get(bare_id, []):
                 pbl_node_id = f"lov:{pbl_sec}"
                 if pbl_node_id not in existing_ids:
                     law, section = pbl_sec.split("§")
@@ -2065,6 +2192,10 @@ def build_hypergraph():
     # --- PBL ↔ SAK10 cross-law enrichment ---
     pbl_sak10_added = enrich_cross_law_refs_pbl_sak10(hyperedges, nodes)
     print(f"  PBL↔SAK10 enrichment: {pbl_sak10_added} new connections added")
+
+    # --- PBL ↔ TEK17 cross-law enrichment ---
+    pbl_tek17_added = enrich_cross_law_refs_pbl_tek17(hyperedges, nodes)
+    print(f"  PBL↔TEK17 enrichment: {pbl_tek17_added} new connections added")
 
     # --- Remove phantom law_section nodes not in any law structure ---
     # Nodes created by regex extraction from body text may reference

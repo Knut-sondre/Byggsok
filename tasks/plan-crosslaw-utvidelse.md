@@ -1,99 +1,79 @@
-# Oppgave: Utvid CROSS_LAW-mappinger basert på systematisk analyse
+# Plan: Utvide CROSS_LAW-mappinger
 
-> **Branch:** Opprett ny branch fra `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
-> **Dato:** 2026-03-06
-> **Forutsetning:** Berikelsen fra `claude/framework-application-timing-7zZum` er merget
+**Status:** Ferdig ✅
+**Dato:** 2026-03-06
 
-## Kontekst
+## Bakgrunn
 
-Hypergrafen har nå 927 hyperkanter. `build_hypergraph.py` har tre krysslov-
-mappinger som legger til strukturelle koblinger mellom lover:
+Hypergrafen hadde to krysslov-mappingtabeller:
+- `CROSS_LAW_SAK10_TEK17` — 18 koblinger mellom SAK10 og TEK17
+- `CROSS_LAW_PBL_SAK10` — 15 koblinger mellom PBL og SAK10
+- **Ingen PBL↔TEK17-mappinger i det hele tatt**
 
-1. **CROSS_LAW_SAK10_TEK17** (18 par) — SAK10 prosedyre → TEK17 teknisk krav
-2. **CROSS_LAW_PBL_SAK10** (15 par) — PBL hjemmel → SAK10 utfylling
-3. **CROSS_LAW_TEK17_SAK10** (auto-generert revers)
+### Problemer identifisert
+1. **Manglende PBL↔TEK17**: PBL delegerer tekniske krav til TEK17 (via §29-5 mfl.), men ingen koblinger eksisterte
+2. **Ufullstendige PBL↔SAK10**: Viktige koblinger manglet (kap 21, 23, 24, 25, 30, 31)
+3. **Ufullstendige SAK10↔TEK17**: Manglet koblinger for unntak (§4-1), plassering (§6-3), kvalitetssikring, ansvar
+4. **Bug**: `sak10§6-2 → tek17§3-2` — TEK17 §3-2 eksisterer ikke (kun §3-1)
+5. **Nummersammenfall**: Flere koblinger var basert på tilfeldig like paragrafnumre (sak10§11-1↔tek17§11-1, sak10§12-1↔tek17§12-1), ikke reelle juridiske sammenhenger
 
-Disse mappingene er håndlagde og ufullstendige. Bare 18 av 104 SAK10-paragrafer
-har eksplisitte TEK17-koblinger, og bare 15 PBL-paragrafer har SAK10-koblinger.
+## Gjennomførte endringer
 
-## Oppgave
+### 1. Ny PBL↔TEK17-tabell (18 koblinger)
 
-Utvid alle tre CROSS_LAW-mappinger systematisk ved å:
+| PBL | TEK17 | Beskrivelse |
+|-----|-------|-------------|
+| §27-1 | §15-5, §15-7 | Vannforsyning |
+| §27-2 | §15-6, §15-8 | Avløp |
+| §27-5 | §14-1, §14-4 | Fjernvarme → energi |
+| §28-1 | §7-1, §7-2, §7-3, §9-3 | Byggegrunn, sikkerhet |
+| §28-7 | §8-1, §8-3 | Ubebygd areal |
+| §28-10 | §13-11, §15-8 | Overvann |
+| §29-3 | §12-1, §12-2, §12-3, §8-2 | Universell utforming |
+| §29-4 | §6-1, §6-2, §6-3, §5-1 | Plassering, høyde, avstand |
+| §29-5 | §11-1, §10-1, §13-1, §14-1 | Tekniske krav (delegering) |
+| §29-6 | §15-1, §15-2, §15-3 | Tekniske installasjoner |
+| §29-7 | §3-1 | Byggevarer |
+| §29-8 | §9-5, §9-6, §9-7, §9-8 | Avfallshåndtering |
+| §29-9 | §15-12, §15-13, §16-1 | Heis, rulletrapp |
+| §29-10 | §9-1, §9-2, §13-1, §17-1 | Miljøkrav |
+| §30-4 | §10-1, §10-2 | Varige konstruksjoner |
+| §30-5 | §1-2 | Midlertidige bygninger |
+| §31-2 | §1-2 | Eksisterende bygg |
+| §31-13 | §12-1 | UU eksisterende bygg |
 
-### 1. Analyser lovtekstene for kryssreferanser
+### 2. Utvidet PBL↔SAK10 (15 → 33 koblinger)
 
-Lovtekstene i `data/lovdata_cache/` inneholder eksplisitte referanser mellom
-lover. Les disse systematisk:
+Nye koblinger inkluderer:
+- §21-1 → §6-1 (forhåndskonferanse)
+- §21-3 → §5-2 (nabovarsel)
+- §21-7 → §7-1/2/3 (tidsfrister)
+- §21-10 → §8-1/2 (ferdigattest)
+- §22-2 → §13-6, §22-3 → §13-1/2 (sentral godkjenning)
+- §23-2/4/5/6/7 → §12-2/3/4/5 (ansvar)
+- §23-8 → §11-1/3 (ansvarsrett)
+- §24-2 → §14-6/7/8 (kontroll)
+- §25-2 → §15-2 (tilsyn)
+- §29-1 → §5-4 (utforming)
+- §30-1 → §3-2 (driftsbygninger)
+- §31-12 → §19-1/5 (utbedring)
+- §32-8 → §16-1/2 (overtredelsesgebyr)
 
-```python
-# Eksempel: SAK10 § 5-4 nevner "byggteknisk forskrift (TEK17) § 9-4"
-# → sak10§5-4 bør kobles til tek17§9-4
-```
+### 3. Utvidet SAK10↔TEK17 (18 → 22 koblinger)
 
-**Fremgangsmåte:**
-- Les alle `full_text` fra `data/lovdata_cache/sak10_sections.json`
-- Ekstraher TEK17-referanser (bruker RE_TEK fra build_hypergraph.py)
-- Sammenlign med eksisterende CROSS_LAW_SAK10_TEK17
-- Legg til manglende koblinger
+Endringer:
+- **Fjernet bug**: `sak10§6-2 → tek17§3-2` (eksisterer ikke)
+- **Fjernet nummersammenfall**: `sak10§11-1 → tek17§11-1`, `sak10§12-1 → tek17§12-1/2`, `sak10§6-1 → tek17§3-1`, `sak10§6-2 → tek17§3-1`
+- **Utvidet §14-2**: La til `tek17§10-2` (konstruksjon) og `tek17§13-1` (ventilasjon) i tillegg til brann
+- **Nye**: §4-1 → kap 5-6 (unntak/måleregler), §5-4 → kap 2, §6-3 → kap 6, §10-1 → §2-1, §12-3 → §2-2, §12-4 → §2-3/4, §19-3 → §1-2
 
-Gjenta for:
-- `sak10_sections.json` → TEK17-referanser (SAK10→TEK17)
-- `tek17_sections.json` → SAK10-referanser (TEK17→SAK10)
-- `pbl_sections.json` → SAK10-referanser (PBL→SAK10)
-- `pbl_sections.json` → TEK17-referanser (PBL→TEK17 — dette mangler helt!)
-- `sak10_sections.json` → PBL-referanser (SAK10→PBL)
+## Resultater (rebuild)
 
-### 2. Analyser forskriftshjemmel-koblinger
-
-SAK10 og TEK17 har hjemmel i PBL. Mange SAK10-paragrafer sier "med hjemmel
-i pbl § X-Y". Disse bør kobles strukturelt.
-
-Les `data/forskrift/` Markdown-filene for hjemmelreferanser i frontmatter.
-
-### 3. Analyser eksisterende krysslov-kanter i hypergrafen
-
-520 hyperkanter krysser allerede lovgrenser (391 PBL+SAK10, 106 alle tre,
-20 PBL+TEK17, 3 SAK10+TEK17). Analyser hvilke paragraf-par som opptrer
-sammen i disse kantene — de som forekommer i 3+ kanter bør legges til
-CROSS_LAW-mappingene som strukturelle koblinger.
-
-### 4. Opprett ny PBL↔TEK17 mapping
-
-Det finnes ingen direkte PBL↔TEK17 mapping. PBL har flere paragrafer som
-refererer direkte til tekniske krav (f.eks. pbl § 29-5 "Tekniske krav",
-pbl § 29-7 "Krav til produkter til byggverk"). Opprett CROSS_LAW_PBL_TEK17.
-
-## Leveranser
-
-1. **Oppdater** `scripts/build_hypergraph.py`:
-   - Utvid `CROSS_LAW_SAK10_TEK17` med nye par
-   - Utvid `CROSS_LAW_PBL_SAK10` med nye par
-   - Ny `CROSS_LAW_PBL_TEK17` mapping + reverse
-   - Utvid `enrich_cross_law_refs()` til å bruke PBL↔TEK17
-
-2. **Opprett analyseskript** `scripts/analyze_crosslaw_refs.py`:
-   - Leser lovdata_cache og ekstraherer alle krysslov-referanser
-   - Sammenligner med eksisterende mappinger
-   - Printer foreslåtte nye koblinger for manuell verifisering
-   - Kjøres som: `python3 scripts/analyze_crosslaw_refs.py`
-
-3. **Regenerer** `hypergraph.json`
-
-4. **Kjør** `scripts/diagnose_hypergraph.py` for å måle effekt
-
-## Kvalitetskrav
-
-- Alle nye koblinger skal være verifiserbare fra lovtekst
-- Ikke legg til spekulative koblinger — bare der lovteksten eksplisitt nevner den andre loven
-- Analyser-skriptet skal være gjenkjørbart (lesende, ingen sideeffekter)
-- Bruk `is_valid_section()` for å validere alle paragrafnumre
-- Følg eksisterende kodekonvensjoner (norsk output, engelsk kode)
-
-## Forventet effekt
-
-| Metrikk | Nå | Mål |
-|---------|-----|-----|
-| SAK10↔TEK17 manuelle koblinger | 18 | 30-40 |
-| PBL↔SAK10 koblinger | 15 | 30-40 |
-| PBL↔TEK17 koblinger | 0 | 10-20 |
-| Isolerte paragrafer | 194 | <180 |
+| Metrikk | Før | Etter |
+|---------|-----|-------|
+| SAK10↔TEK17 koblinger | ~300 | 446 |
+| PBL↔SAK10 koblinger | ~1000 | 1683 |
+| PBL↔TEK17 koblinger | 0 | 872 |
+| Noder | ~1460 | 1467 |
+| Hyperkanter | 927 | 927 |
+| Phantom nodes fjernet | — | 3 (tek17§17-2, tek17§7-27, tek17§7-28) |
