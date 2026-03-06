@@ -508,6 +508,7 @@ class HypergraphQuery:
         section_ids: list[str],
         theme_ids: list[str] | None = None,
         *,
+        keywords: list[str] | None = None,
         limit: int = 15,
     ) -> list[dict]:
         """Resolve pre-classified sections + themes to ranked documents.
@@ -517,11 +518,17 @@ class HypergraphQuery:
         2. Relation type — 'tolker' counts more than 'utfyller'/'refererer'
         3. Theme match — documents tagged with the classified themes rank higher
 
+        Optional keyword supplement: searches document labels and text_snippets
+        for keyword matches, adding documents that classification alone might
+        miss. Keyword-matched docs get a small bonus (+2 per keyword hit) so
+        they appear in results but below structurally-matched documents.
+
         Falls back to full unranked results if ranking yields no hits.
 
         Args:
             section_ids: Classified section IDs, e.g. ["lov:pbl§1-8", ...]
             theme_ids: Optional classified theme IDs, e.g. ["strandsone", ...]
+            keywords: Optional search terms from the question, e.g. ["lekestue", "platting"]
             limit: Max documents to return (default 15)
 
         Returns:
@@ -611,6 +618,55 @@ class HypergraphQuery:
             result["relevance_score"] = score
             result["matched_sections"] = entry["matched_sections"]
             results.append(result)
+
+        # ── Keyword supplement ──
+        # Search text_snippet + label for keyword matches to catch documents
+        # that classification missed (e.g. documents not linked to the
+        # classified sections in the hypergraph but containing relevant terms).
+        if keywords:
+            seen_doc_ids = {r["id"] for r in results}
+            keyword_patterns = [
+                re.compile(re.escape(kw), re.IGNORECASE) for kw in keywords
+            ]
+            for doc_node in self._nodes_by_type.get("document", []):
+                doc_id = doc_node["id"]
+                if doc_id in seen_doc_ids:
+                    # Already scored via classification — add keyword bonus
+                    for r in results:
+                        if r["id"] == doc_id:
+                            searchable = (
+                                doc_node.get("label", "") + " " +
+                                doc_node.get("text_snippet", "")
+                            )
+                            kw_hits = sum(
+                                1 for p in keyword_patterns if p.search(searchable)
+                            )
+                            if kw_hits:
+                                r["relevance_score"] += kw_hits
+                                r["keyword_hits"] = kw_hits
+                            break
+                    continue
+
+                searchable = (
+                    doc_node.get("label", "") + " " +
+                    doc_node.get("text_snippet", "")
+                )
+                kw_hits = sum(
+                    1 for p in keyword_patterns if p.search(searchable)
+                )
+                if kw_hits > 0:
+                    entry = dict(doc_node)
+                    entry["relevance_score"] = kw_hits * 2  # small bonus
+                    entry["matched_sections"] = []
+                    entry["keyword_hits"] = kw_hits
+                    entry["keyword_only"] = True
+                    results.append(entry)
+
+            logger.info(
+                "Keyword-supplement: %d søkeord, %d ekstra dokumenter lagt til",
+                len(keywords),
+                sum(1 for r in results if r.get("keyword_only")),
+            )
 
         results.sort(key=lambda d: d["relevance_score"], reverse=True)
 
