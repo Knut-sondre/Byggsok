@@ -54,8 +54,8 @@
       "sak10": 104,
       "tek17": 133
     },
-    "law_sections_with_documents": 264,
-    "law_sections_without_documents": 225,
+    "law_sections_with_documents": 268,
+    "law_sections_without_documents": 221,
     "themes": 36,
     "concepts": 88,
     "law_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 927,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 321
+    "paragraph_index_sections": 325
   },
   "nodes": [
     {
@@ -19517,7 +19517,7 @@
       "label": "TEK17 § 10-1",
       "title": "Personlig og materiell sikkerhet",
       "chapter": "kap:tek17-10",
-      "has_documents": false,
+      "has_documents": true,
       "full_text": "Byggverket skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet for personer og husdyr, og slik at det ikke oppstår sammenbrudd eller ulykke som fører til uakseptabelt store materielle eller samfunnsmessige skader."
     },
     {
@@ -19528,7 +19528,7 @@
       "label": "TEK17 § 10-2",
       "title": "Konstruksjonssikkerhet",
       "chapter": "kap:tek17-10",
-      "has_documents": false,
+      "has_documents": true,
       "full_text": "(1) Materialer og produkter i byggverket skal ha slike egenskaper at grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet blir tilfredsstilt.\n\n(2) Byggverket skal prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot brudd og tilstrekkelig stivhet og stabilitet for laster som kan oppstå under forutsatt bruk. Kravet gjelder byggverk under utførelse og i endelig tilstand.\n\n(3) Grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet, herunder grunnforhold og sikringstiltak under utførelse og i endelig tilstand, kan oppfylles ved prosjektering av konstruksjoner etter Norsk Standard NS-EN 1990 Eurokode: Grunnlag for prosjektering av konstruksjoner og underliggende standarder i serien NS-EN 1991 til NS-EN 1999, med tilhørende nasjonale tillegg."
     },
     {
@@ -20890,7 +20890,7 @@
       "label": "TEK17 § 5-3",
       "title": "Prosent bebygd areal (%‑BYA)",
       "chapter": "kap:tek17-5",
-      "has_documents": false,
+      "has_documents": true,
       "full_text": "Prosent bebygd areal angir forholdet mellom bebygd areal etter § 5-2 og tomtearealet. Prosent bebygd areal skrives %-BYA og angis i hele tall.",
       "detected_concepts": [
         "begrep:bya"
@@ -20904,7 +20904,7 @@
       "label": "TEK17 § 5-4",
       "title": "Bruksareal (BRA)",
       "chapter": "kap:tek17-5",
-      "has_documents": false,
+      "has_documents": true,
       "full_text": "(1) Bruksareal for bebyggelse på en tomt skrives m2-BRA og angis i hele tall.\n\n(2) Bruksareal beregnes etter Norsk Standard NS 3940:2012 Areal- og volumberegninger av bygninger, men slik at parkeringsarealet inngår i beregningsgrunnlaget etter § 5-7. I tillegg gjelder følgende:For bygninger med etasjehøyde over 3 m beregnes bruksareal som om det var lagt et horisontalplan for hver tredje meter. Det kan fastsettes i bestemmelsene til arealplan at bruksarealet skal regnes uten tillegg for tenkte plan.Planbestemmelsene skal fastsette hvordan bruksareal helt eller delvis under terreng medregnes i grad av utnytting. Der planen ikke fastsetter noe annet, regnes bruksarealet under terreng med i bruksarealet.Ved beregning av bruksareal som underlag for energiberegning skal det ikke legges inn et horisontalplan for hver tredje meter der bygningen har etasjehøyde over 3 m.",
       "detected_themes": [
         "grad-av-utnytting"
@@ -22688,6 +22688,22 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§10-1",
           "relation": "utfyller"
         },
@@ -22701,6 +22717,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -22878,7 +22906,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§24-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -22954,6 +22998,14 @@
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23008,6 +23060,10 @@
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23044,6 +23100,10 @@
         },
         {
           "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
           "relation": "utfyller"
         }
       ],
@@ -23137,6 +23197,14 @@
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23160,6 +23228,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23205,6 +23285,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23236,11 +23328,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23275,11 +23391,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23305,6 +23445,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23354,6 +23506,26 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -23413,6 +23585,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23458,6 +23642,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23502,6 +23698,22 @@
         {
           "id": "lov:pbl§22-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23534,6 +23746,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23572,6 +23796,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23601,6 +23837,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23636,6 +23884,14 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23665,6 +23921,14 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
           "relation": "utfyller"
         }
       ],
@@ -23718,6 +23982,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -23739,6 +24015,26 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -23798,6 +24094,14 @@
         {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -23844,7 +24148,31 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23895,6 +24223,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -23912,6 +24252,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -23965,6 +24317,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -23982,6 +24346,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -24025,11 +24401,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -24117,6 +24517,26 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24161,6 +24581,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -24174,6 +24606,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -24207,7 +24651,23 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -24235,6 +24695,26 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -24287,6 +24767,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24332,6 +24824,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
         },
@@ -24341,6 +24845,14 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
           "relation": "utfyller"
         }
       ],
@@ -24390,6 +24902,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24438,7 +24962,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§32-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
           "relation": "utfyller"
         }
       ],
@@ -24465,6 +25001,22 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24497,11 +25049,19 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         }
       ],
@@ -24533,6 +25093,14 @@
         {
           "id": "lov:pbl§32-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24557,6 +25125,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24593,6 +25165,10 @@
         {
           "id": "lov:pbl§34-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24655,7 +25231,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -24697,6 +25289,10 @@
         {
           "id": "lov:sak10§4-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24724,6 +25320,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24774,6 +25374,10 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24815,6 +25419,22 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24872,6 +25492,14 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24909,6 +25537,22 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -24938,6 +25582,14 @@
         {
           "id": "lov:pbl§31-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25001,6 +25653,14 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25042,6 +25702,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -25104,6 +25772,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -25117,6 +25797,34 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -25190,6 +25898,18 @@
         },
         {
           "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -25313,6 +26033,14 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25355,6 +26083,18 @@
         },
         {
           "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -25421,6 +26161,22 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25481,6 +26237,10 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25531,6 +26291,14 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -25601,6 +26369,18 @@
         {
           "id": "lov:pbl§20-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25640,6 +26420,14 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -25719,7 +26507,15 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -25744,6 +26540,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
         },
@@ -25761,6 +26569,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -25804,6 +26624,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25836,6 +26668,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
         },
@@ -25849,6 +26693,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -25912,6 +26768,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
@@ -25921,6 +26781,10 @@
         },
         {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -25952,6 +26816,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         }
       ],
@@ -26022,6 +26894,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -26210,6 +27090,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -26230,11 +27118,27 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
           "relation": "utfyller"
         }
       ],
@@ -26282,6 +27186,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -26303,6 +27219,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -26368,6 +27296,10 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-8",
           "relation": "utfyller"
         },
         {
@@ -26448,6 +27380,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -26464,7 +27408,39 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -26530,6 +27506,18 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -26589,6 +27577,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         },
         {
@@ -26689,6 +27685,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -26770,6 +27774,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -26837,6 +27853,10 @@
         },
         {
           "id": "lov:pbl§32-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
           "relation": "utfyller"
         }
       ],
@@ -26952,6 +27972,18 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -27014,6 +28046,18 @@
         {
           "id": "lov:pbl§7-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -27058,7 +28102,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -27094,6 +28150,10 @@
         },
         {
           "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
         {
@@ -27147,6 +28207,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§5-1",
           "relation": "utfyller"
         },
@@ -27160,6 +28224,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
           "relation": "utfyller"
         },
         {
@@ -27292,7 +28360,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -27390,6 +28474,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27420,6 +28516,18 @@
         {
           "id": "lov:pbl§29-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -27443,6 +28551,10 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§16-1",
@@ -27504,6 +28616,34 @@
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-10",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -27554,6 +28694,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27567,6 +28715,18 @@
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
           "relation": "utfyller"
         }
       ],
@@ -27621,7 +28781,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -27687,6 +28875,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27700,6 +28896,18 @@
         },
         {
           "id": "lov:pbl§20-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
           "relation": "utfyller"
         }
       ],
@@ -27802,7 +29010,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
           "relation": "utfyller"
         },
         {
@@ -27823,6 +29043,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -27888,6 +29120,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -27913,6 +29157,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -27992,6 +29248,30 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-10",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
           "relation": "utfyller"
         }
       ],
@@ -28088,6 +29368,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -28146,7 +29438,15 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -28228,6 +29528,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28245,6 +29557,18 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28297,6 +29621,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28326,6 +29662,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28368,6 +29716,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
         },
@@ -28377,6 +29737,14 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
           "relation": "utfyller"
         }
       ],
@@ -28462,7 +29830,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28505,6 +29889,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -28518,6 +29910,38 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28554,7 +29978,31 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28604,6 +30052,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28621,6 +30081,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28675,6 +30147,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28692,6 +30176,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -28720,6 +30216,10 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -28762,6 +30262,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
           "relation": "utfyller"
         }
       ],
@@ -28848,7 +30352,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -28891,6 +30407,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29103,6 +30631,10 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29130,6 +30662,18 @@
         },
         {
           "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -29198,6 +30742,22 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29252,11 +30812,19 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         },
         {
@@ -29310,6 +30878,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29331,6 +30911,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -29369,6 +30961,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29390,6 +30994,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -29434,6 +31050,10 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29465,6 +31085,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         }
       ],
@@ -29579,6 +31203,22 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29674,6 +31314,30 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29709,11 +31373,39 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-10",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-13",
           "relation": "utfyller"
         }
       ],
@@ -29742,6 +31434,10 @@
         {
           "id": "lov:pbl§32-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29855,6 +31551,18 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29880,6 +31588,18 @@
         {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -29969,6 +31689,22 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30015,6 +31751,14 @@
         },
         {
           "id": "lov:sak10§4-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
           "relation": "utfyller"
         },
         {
@@ -30132,11 +31876,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-5",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -30192,6 +31960,10 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30236,6 +32008,10 @@
         },
         {
           "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
           "relation": "utfyller"
         },
         {
@@ -30351,6 +32127,10 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -30397,6 +32177,10 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30432,7 +32216,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -30493,6 +32289,18 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -30621,7 +32429,31 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -30669,6 +32501,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         }
       ],
@@ -30724,7 +32560,15 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -30778,7 +32622,31 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -30864,6 +32732,18 @@
         {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30908,6 +32788,10 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30949,6 +32833,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -30971,6 +32867,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31067,6 +32975,22 @@
         {
           "id": "lov:sak10§15-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-10",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31112,6 +33036,10 @@
         {
           "id": "lov:pbl§32-6",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§10-1",
@@ -31220,6 +33148,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31404,6 +33344,18 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31502,6 +33454,18 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31548,6 +33512,14 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         }
       ],
@@ -31632,6 +33604,10 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31652,6 +33628,10 @@
         {
           "id": "lov:pbl§21-10",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31679,6 +33659,10 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§16-1",
@@ -31732,6 +33716,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -31753,6 +33749,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -31793,6 +33801,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -31810,6 +33830,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -31881,6 +33913,26 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -31931,6 +33983,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
@@ -31948,6 +34012,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -31983,6 +34059,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32038,6 +34126,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
@@ -32082,11 +34174,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32133,6 +34249,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
@@ -32146,6 +34274,30 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32245,6 +34397,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -32284,6 +34448,14 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -32316,6 +34488,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32350,6 +34534,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -32359,6 +34555,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32446,7 +34654,51 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32498,6 +34750,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -32527,6 +34791,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -32769,6 +35045,14 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -32859,6 +35143,10 @@
         {
           "id": "lov:sak10§4-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -32900,6 +35188,18 @@
         {
           "id": "lov:pbl§32-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -32984,6 +35284,26 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33054,11 +35374,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -33121,6 +35453,18 @@
         },
         {
           "id": "lov:tek17§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
           "relation": "utfyller"
         }
       ],
@@ -33222,6 +35566,10 @@
         {
           "id": "lov:sak10§15-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-8",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33263,6 +35611,18 @@
         },
         {
           "id": "lov:tek17§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
           "relation": "utfyller"
         }
       ],
@@ -33364,6 +35724,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33388,6 +35760,14 @@
         {
           "id": "lov:pbl§26-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33450,6 +35830,26 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33506,6 +35906,26 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33558,7 +35978,27 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         },
         {
@@ -33567,6 +36007,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -33612,6 +36064,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33648,6 +36112,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
@@ -33657,6 +36133,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -33685,6 +36173,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -33704,6 +36204,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -33739,6 +36251,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -33794,6 +36318,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
@@ -33819,6 +36355,18 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -33983,6 +36531,18 @@
         {
           "id": "lov:pbl§20-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -34023,6 +36583,22 @@
         },
         {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -34113,6 +36689,10 @@
         {
           "id": "lov:pbl§27-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -34147,6 +36727,10 @@
         {
           "id": "lov:pbl§6-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-1",
@@ -34215,6 +36799,10 @@
         {
           "id": "lov:pbl§30-6",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -34275,6 +36863,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
           "relation": "utfyller"
         }
       ],
@@ -34496,6 +37088,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
@@ -34553,6 +37153,14 @@
         },
         {
           "id": "lov:tek17§9-9",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-8",
           "relation": "utfyller"
         }
       ],
@@ -34777,6 +37385,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -34798,6 +37418,30 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -34835,6 +37479,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -34868,6 +37524,14 @@
         },
         {
           "id": "lov:sak10§4-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
           "relation": "utfyller"
         },
         {
@@ -34950,6 +37614,30 @@
         {
           "id": "lov:pbl§20-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35006,6 +37694,18 @@
         {
           "id": "lov:sak10§7-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35040,6 +37740,14 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35069,6 +37777,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35089,6 +37809,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35131,6 +37863,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35225,6 +37969,30 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35292,6 +38060,26 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35326,6 +38114,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
@@ -35335,6 +38135,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35401,6 +38213,14 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35450,6 +38270,14 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35486,6 +38314,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35585,6 +38425,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35606,6 +38458,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35667,6 +38531,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35688,6 +38564,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35819,6 +38707,14 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -35904,6 +38800,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -35933,6 +38841,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -35997,6 +38917,10 @@
         },
         {
           "id": "lov:tek17§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
           "relation": "utfyller"
         }
       ],
@@ -36063,7 +38987,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -36224,6 +39164,10 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -36313,6 +39257,14 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-8",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -36400,6 +39352,26 @@
         },
         {
           "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
           "relation": "utfyller"
         }
       ],
@@ -36499,6 +39471,10 @@
         {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -36571,6 +39547,18 @@
         },
         {
           "id": "lov:pbl§20-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
           "relation": "utfyller"
         }
       ],
@@ -36710,6 +39698,10 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -36837,11 +39829,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         },
         {
@@ -36881,11 +39881,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -36949,6 +39973,18 @@
         {
           "id": "lov:pbl§22-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37006,6 +40042,18 @@
         },
         {
           "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
           "relation": "utfyller"
         }
       ],
@@ -37074,6 +40122,18 @@
         },
         {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -37153,6 +40213,26 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37196,6 +40276,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37237,6 +40329,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -37336,6 +40440,14 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37395,6 +40507,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -37408,6 +40528,18 @@
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
           "relation": "utfyller"
         }
       ],
@@ -37440,6 +40572,10 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -37534,6 +40670,30 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37563,7 +40723,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -37624,6 +40796,18 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -37781,6 +40965,30 @@
         {
           "id": "lov:pbl§20-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37821,6 +41029,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -37830,6 +41050,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -37984,6 +41216,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§10-1",
           "relation": "utfyller"
         }
@@ -38059,7 +41295,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§23-8",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§24-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -38124,6 +41376,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         }
       ],
@@ -38270,6 +41526,14 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38334,7 +41598,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§23-8",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§24-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -38384,6 +41664,18 @@
         },
         {
           "id": "lov:sak10§7-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         }
       ],
@@ -38445,7 +41737,51 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -38581,6 +41917,14 @@
         {
           "id": "lov:sak10§10-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38643,6 +41987,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§10-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§11-1",
           "relation": "utfyller"
         },
@@ -38651,7 +42003,27 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§23-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
           "relation": "utfyller"
         }
       ],
@@ -38699,11 +42071,43 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§10-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§11-1",
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§23-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
           "relation": "utfyller"
         }
       ],
@@ -38758,6 +42162,14 @@
         {
           "id": "lov:tek17§11-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§28-9",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38781,6 +42193,14 @@
         {
           "id": "lov:sak10§6-8",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38803,6 +42223,14 @@
         },
         {
           "id": "lov:sak10§6-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
           "relation": "utfyller"
         }
       ],
@@ -38864,6 +42292,18 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38924,6 +42364,14 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -38975,6 +42423,14 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -39062,6 +42518,18 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -39143,6 +42611,18 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -39196,6 +42676,18 @@
         },
         {
           "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
           "relation": "utfyller"
         }
       ],
@@ -39311,6 +42803,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39328,6 +42828,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39366,6 +42878,14 @@
         },
         {
           "id": "lov:sak10§4-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
           "relation": "utfyller"
         },
         {
@@ -39443,6 +42963,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39460,6 +42992,18 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39513,6 +43057,10 @@
         },
         {
           "id": "lov:pbl§32-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
           "relation": "utfyller"
         }
       ],
@@ -39568,6 +43116,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
         },
@@ -39581,6 +43141,30 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39649,6 +43233,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
         },
@@ -39658,6 +43254,30 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39692,6 +43312,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
@@ -39701,6 +43333,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39732,6 +43376,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39757,6 +43413,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39805,6 +43473,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39826,6 +43506,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39868,11 +43560,35 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39914,6 +43630,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39931,6 +43659,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -39997,6 +43737,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -40018,6 +43770,38 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40100,11 +43884,27 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-8",
           "relation": "utfyller"
         },
         {
@@ -40117,6 +43917,30 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40164,6 +43988,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40203,6 +44039,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40257,6 +44105,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40290,6 +44150,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40345,6 +44217,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40389,6 +44273,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40418,6 +44314,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40467,6 +44375,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
         },
@@ -40484,6 +44404,18 @@
         },
         {
           "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40529,7 +44461,27 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40566,6 +44518,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40613,6 +44577,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40657,6 +44633,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40700,6 +44688,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40791,6 +44791,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -40844,6 +44856,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§6-2",
           "relation": "utfyller"
         },
@@ -40861,6 +44885,14 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -40902,6 +44934,10 @@
         },
         {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         }
       ],
@@ -40950,6 +44986,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         }
@@ -40990,6 +45030,10 @@
         },
         {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         }
       ],
@@ -41044,6 +45088,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -41061,6 +45117,18 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -41373,6 +45441,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§23-8",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§24-1",
           "relation": "utfyller"
         }
@@ -41470,6 +45542,14 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -41520,6 +45600,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -41699,6 +45791,10 @@
         {
           "id": "lov:sak10§5-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -41734,6 +45830,10 @@
         },
         {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         }
       ],
@@ -41833,6 +45933,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -42365,6 +46477,14 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -42424,7 +46544,39 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -42674,6 +46826,14 @@
         {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -42841,11 +47001,31 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§22-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-7",
           "relation": "utfyller"
         }
       ],
@@ -42963,6 +47143,30 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -43006,6 +47210,18 @@
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -43048,6 +47264,18 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -43083,6 +47311,18 @@
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -43118,6 +47358,18 @@
         },
         {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
           "relation": "utfyller"
         }
       ],
@@ -43155,6 +47407,26 @@
         {
           "id": "lov:pbl§28-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -44152,6 +48424,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -44350,6 +48634,18 @@
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -44714,6 +49010,18 @@
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -44751,6 +49059,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -45009,6 +49329,18 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -45046,6 +49378,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         }
       ],
@@ -45090,6 +49426,18 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -45363,6 +49711,14 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -45390,6 +49746,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -45420,6 +49788,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -45439,6 +49819,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -45714,6 +50106,10 @@
         {
           "id": "lov:sak10§7-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -45813,7 +50209,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -45936,6 +50344,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -46406,6 +50826,18 @@
         {
           "id": "lov:pbl§20-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -46624,6 +51056,14 @@
         {
           "id": "lov:pbl§21-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -46645,6 +51085,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -46779,6 +51231,14 @@
         {
           "id": "lov:pbl§21-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -46812,6 +51272,14 @@
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -46920,6 +51388,14 @@
         {
           "id": "lov:pbl§21-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -47023,6 +51499,10 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
           "relation": "utfyller"
         }
       ],
@@ -47161,11 +51641,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -47216,6 +51708,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -47452,7 +51956,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -47475,6 +51991,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -47838,11 +52366,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -48020,11 +52560,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -48307,6 +52859,14 @@
         {
           "id": "lov:pbl§21-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -48370,6 +52930,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -48441,11 +53013,23 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-12",
           "relation": "utfyller"
         }
       ],
@@ -48662,6 +53246,10 @@
         {
           "id": "lov:pbl§32-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -48739,6 +53327,18 @@
         },
         {
           "id": "lov:sak10§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -48908,6 +53508,10 @@
         },
         {
           "id": "lov:pbl§32-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§33-2",
           "relation": "utfyller"
         }
       ],
@@ -51260,6 +55864,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§5-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
         },
@@ -51269,6 +55881,14 @@
         },
         {
           "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-5",
           "relation": "utfyller"
         },
         {
@@ -51292,11 +55912,43 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§14-1",
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-2",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
           "relation": "utfyller"
         }
       ],
@@ -51325,6 +55977,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -51340,6 +56004,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -51440,6 +56116,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -51517,6 +56205,18 @@
         {
           "id": "lov:pbl§4-3",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -51569,6 +56269,18 @@
         {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -51620,6 +56332,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -52150,6 +56874,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52220,6 +56948,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52255,6 +56995,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52364,6 +57108,14 @@
         {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52425,6 +57177,18 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52442,6 +57206,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -52462,6 +57238,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -52530,6 +57318,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -52551,6 +57343,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -52986,6 +57790,14 @@
         {
           "id": "lov:pbl§23-8",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53140,6 +57952,10 @@
         {
           "id": "lov:pbl§21-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53158,6 +57974,10 @@
         {
           "id": "lov:sak10§5-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53177,6 +57997,10 @@
         {
           "id": "lov:sak10§11-2",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53212,6 +58036,10 @@
         {
           "id": "lov:sak10§8-1",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53269,6 +58097,18 @@
         {
           "id": "lov:pbl§28-7",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53601,6 +58441,14 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53722,6 +58570,10 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53813,6 +58665,18 @@
         {
           "id": "lov:sak10§10-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-10",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53837,6 +58701,10 @@
         {
           "id": "lov:pbl§32-8",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:tek17§3-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53891,6 +58759,22 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53916,6 +58800,10 @@
         {
           "id": "lov:pbl§21-9",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§7-5",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -53953,6 +58841,14 @@
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
           "relation": "utfyller"
         },
         {
@@ -54350,6 +59246,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54380,6 +59288,10 @@
         {
           "id": "lov:tek17§17-1",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54433,6 +59345,10 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54450,6 +59366,18 @@
         {
           "id": "lov:pbl§29-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54472,6 +59400,22 @@
         {
           "id": "lov:pbl§29-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54533,6 +59477,18 @@
         {
           "id": "lov:pbl§6-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -54574,6 +59530,10 @@
         {
           "id": "lov:tek17§9-6",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54618,6 +59578,10 @@
         {
           "id": "lov:pbl§30-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54665,6 +59629,18 @@
         {
           "id": "lov:pbl§21-7",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -54911,6 +59887,10 @@
         {
           "id": "lov:sak10§6-1",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-5",
+          "relation": "utfyller"
         },
         {
           "id": "lov:pbl§22-1",
@@ -55466,6 +60446,10 @@
         {
           "id": "lov:pbl§4-2",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -55534,6 +60518,10 @@
         {
           "id": "lov:tek17§12-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -55908,6 +60896,26 @@
         {
           "id": "lov:pbl§23-7",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -55992,6 +61000,10 @@
         {
           "id": "lov:pbl§29-7",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:tek17§3-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -56056,6 +61068,10 @@
         {
           "id": "lov:pbl§31-10",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -56091,6 +61107,10 @@
           "relation": "refererer"
         },
         {
+          "id": "lov:pbl§21-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§21-2",
           "relation": "utfyller"
         }
@@ -56115,6 +61135,10 @@
         {
           "id": "lov:tek17§9-6",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-2",
@@ -56149,6 +61173,10 @@
         {
           "id": "lov:sak10§5-1",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:pbl§21-2",
@@ -56193,6 +61221,10 @@
           "relation": "refererer"
         },
         {
+          "id": "lov:pbl§23-8",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§24-1",
           "relation": "utfyller"
         }
@@ -56234,6 +61266,10 @@
         {
           "id": "lov:sak10§11-2",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -56247,6 +61283,10 @@
         {
           "id": "lov:tek17§7-3",
           "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§28-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -56309,6 +61349,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
           "relation": "utfyller"
         }
       ],
@@ -59375,6 +64427,7 @@
       "dok:data:kdd-2019-19-6163-2",
       "dok:data:kdd-2020-20-2310-2",
       "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2020-20-4715-3",
       "dok:data:kdd-2020-20-6033-2",
       "dok:data:kdd-2020-201011320eotkh-guh",
       "dok:data:kdd-2020-201011320eotkh_guh",
@@ -59412,6 +64465,8 @@
       "dok:data:kdd-2017-17-5351-2",
       "dok:data:kdd-2017-17_5351-2",
       "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2020-20-4715-3",
       "dok:data:kdd-2021-21-5812-2",
       "dok:data:kdd-2022-22-5989-2",
       "dok:data:sak10-id2960743",
@@ -59587,6 +64642,14 @@
       "dok:data:sak10-id3004551",
       "dok:data:sak10-id3005348"
     ],
+    "lov:tek17§10-1": [
+      "dok:data:sak10-id2609622",
+      "dok:data:sak10-id2668778"
+    ],
+    "lov:tek17§10-2": [
+      "dok:data:sak10-id2609622",
+      "dok:data:sak10-id2668778"
+    ],
     "lov:tek17§11-1": [
       "dok:data:kdd-2016-16-1798-2",
       "dok:data:kdd-2016-16-5523-2",
@@ -59737,8 +64800,197 @@
       "dok:data:kdd-2024-24_2387"
     ],
     "lov:tek17§5-2": [
+      "dok:data:kdd-2010-",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2011-11-814-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3246-2",
+      "dok:data:kdd-2015-15-3336-2",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:kdd-2016-16-2147-2",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2017-17-5351-2",
+      "dok:data:kdd-2017-17_5351-2",
+      "dok:data:kdd-2018-18-1556-2",
       "dok:data:kdd-2018-18-2978-2",
-      "dok:data:kdd-2020-20-4715-3"
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2021-21-5812-2",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2023-23_5028",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2024-24_3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id2917905",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id2959989",
+      "dok:data:sak10-id2960743",
+      "dok:data:sak10-id2989935",
+      "dok:data:sak10-id3025750",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id3077778",
+      "dok:data:sak10-id650376",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2017-839",
+      "dok:data:somb-2022-5706"
+    ],
+    "lov:tek17§5-3": [
+      "dok:data:kdd-2010-",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2011-11-814-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3246-2",
+      "dok:data:kdd-2015-15-3336-2",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:kdd-2016-16-2147-2",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2017-17-5351-2",
+      "dok:data:kdd-2017-17_5351-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2021-21-5812-2",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2023-23_5028",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2024-24_3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id2917905",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id2959989",
+      "dok:data:sak10-id2960743",
+      "dok:data:sak10-id2989935",
+      "dok:data:sak10-id3025750",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id3077778",
+      "dok:data:sak10-id650376",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2017-839",
+      "dok:data:somb-2022-5706"
+    ],
+    "lov:tek17§5-4": [
+      "dok:data:kdd-2010-",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2011-11-814-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3246-2",
+      "dok:data:kdd-2015-15-3336-2",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:kdd-2016-16-2147-2",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2023-23_5028",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2024-24_3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id2917905",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id2959989",
+      "dok:data:sak10-id2989935",
+      "dok:data:sak10-id3025750",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2017-839",
+      "dok:data:somb-2022-5706"
     ],
     "lov:tek17§5-7": [
       "dok:data:kdd-2020-20-4715-3",
