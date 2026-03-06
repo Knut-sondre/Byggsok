@@ -24,7 +24,7 @@ Bruker spør: *"Er det mulig å omsøke rammesøknad for et tiltak før reguleri
 2. **Ingen konsept-boost** — `begrep:rammetillatelse` er allerede knyttet til § 1-7 via
    hyperkanter, men denne informasjonen brukes ALDRI i klassifiseringen.
 
-3. **Ingen temaer/konsepter i prompt** — De 34 temaene og 82 konseptene er usynlige
+3. **Ingen temaer/konsepter i prompt** — De 36 temaene og 93 konseptene er usynlige
    for klassifikatoren. De brukes kun som etterpåklokskap etter at seksjoner er valgt.
 
 ### Systemisk gap
@@ -54,15 +54,14 @@ null konsepter. Disse er fullstendig usynlige for temabasert navigering.
 
 ### Nåværende tema/konsept-kvalitet
 
-**Temaer (34 stk):** Fungerer som navigasjonskategorier. 26 av 34 har
-dokumenter; 8 har bare noder (innlosning, innsigelse, kommuneplan,
-konsekvensutredning, medvirkning, midlertidig-forbud, reguleringsplan,
-statlig-planlegging).
+**Temaer (36 stk, etter v3.1):** Fungerer som navigasjonskategorier.
+24 tidligere konsepter absorbert til temaer, 7 temaer fjernet, 9 nye
+temaer lagt til. Ingen duplikater mellom tema og konsept.
 
-**Konsepter (82 stk):** Fungerer som søketermer via regex-matching i
-dokumenttekst. Noen er for brede (begrep:tillatelse treffer 242 §§,
-begrep:forvaltningsrett 183 §§). Noen er for nisje (begrep:villrein 2 §§,
-begrep:sakskostnader 1 §).
+**Konsepter (93 stk, etter v3.1):** Fungerer som søketermer via regex-matching
+i dokumenttekst. 33 nye konsepter lagt til, 2 fjernet (villrein, sakskostnader),
+24 absorbert til temaer. Noen er fortsatt brede (begrep:tillatelse,
+begrep:forvaltningsrett).
 
 ---
 
@@ -128,6 +127,10 @@ temaer har stabilisert seg.
 ---
 
 ### 0b. Revidert konseptliste
+
+> **STATUS: FULLFØRT** — v3.1-registeret er implementert i `build_hypergraph.py`.
+> Se branch `claude/review-hypergraph-duplicates-SoxEr`.
+> Resultat: 36 temaer, 93 konsepter, 0 duplikater mellom tema/konsept.
 
 #### Eksisterende konsepter — STATUS
 
@@ -220,8 +223,10 @@ Spesialiserte begreper og meta-juridiske konsepter.
 
 ## Løsningsstrategi — Faseoversikt
 
-### Fase 0: Revidert tema- og konseptliste ← DU ER HER
-Se ovenfor. Produserer den definitive listen som alle påfølgende faser bygger på.
+### Fase 0: Revidert tema- og konseptliste ✅ FULLFØRT
+Deduplisert register (v3.1) implementert. 24 konsepter absorbert til temaer,
+7 temaer fjernet, 33 nye konsepter, 9 nye temaer. Hypergrafen har 1 472 noder,
+36 temaer, 93 konsepter, 0 duplikater.
 
 ### Fase 1: Berik klassifikator-kontekst (HØY effekt, lav risiko)
 
@@ -337,9 +342,9 @@ Disse brukes i `lookup_section()` i tillegg til hyperkant-deriverte temaer.
 
 | # | Oppgave | Fase | Effekt | Filer |
 |---|---------|:---:|--------|-------|
-| 1 | Revidere tema-liste (16 nye) | 0 | Kritisk | `scripts/build_hypergraph.py` |
-| 2 | Revidere konsept-liste (33 nye, 2 fjernet) | 0 | Kritisk | `scripts/build_hypergraph.py` |
-| 3 | Rebuild hypergraf med nye temaer/konsepter | 0 | Kritisk | `hypergraph.json` |
+| 1 | ~~Revidere tema-liste (16 nye)~~ | 0 | ✅ | `scripts/build_hypergraph.py` |
+| 2 | ~~Revidere konsept-liste (33 nye, 2 fjernet)~~ | 0 | ✅ | `scripts/build_hypergraph.py` |
+| 3 | ~~Rebuild hypergraf med nye temaer/konsepter~~ | 0 | ✅ | `hypergraph.json` |
 | 4 | Script: generer keywords fra full_text | 1 | Høy | `scripts/generate_keywords.py` |
 | 5 | Keyword-annotering i YAML (~80 stk) | 1 | Høy | `data/*_struktur.yaml` |
 | 6 | Utvid `build_section_list()` med nøkkelord | 1 | Høy | `byggsok/classifier.py` |
