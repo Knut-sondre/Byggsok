@@ -141,16 +141,47 @@ def _parse_response(text: str, valid_ids: set[str]) -> list[str]:
     return result[:5]
 
 
+def classification_context() -> tuple[str, set[str]]:
+    """Return the section list prompt and valid IDs for external classification.
+
+    Use this when the calling LLM (e.g. Claude Code) can classify directly
+    without needing a separate API call.
+
+    Returns:
+        (section_context, valid_ids) — the section list text and the set of
+        valid section IDs for validation.
+
+    Example workflow for Claude Code:
+        context, valid_ids = classification_context()
+        # Claude Code reads context, identifies relevant sections
+        # Then calls resolve_sections() with the IDs
+    """
+    return build_section_context(), _valid_section_ids()
+
+
+def parse_classification(text: str) -> list[str]:
+    """Parse a classification response from any LLM (including Claude Code).
+
+    Accepts a JSON array string like '["lov:pbl§20-5", "lov:sak10§4-1"]'
+    and validates against known section IDs.
+    """
+    valid_ids = _valid_section_ids()
+    return _parse_response(text, valid_ids)
+
+
 def classify(
     question: str,
     *,
     model: str = "claude-haiku-4-5-20251001",
     api_key: str | None = None,
 ) -> list[str]:
-    """Classify a question to 1-5 relevant section IDs.
+    """Classify a question to 1-5 relevant section IDs via Anthropic API.
 
     Returns a list of section IDs like ["lov:pbl§20-5", "lov:sak10§4-1"],
-    ranked by relevance. Returns [] on error or irrelevant questions.
+    ranked by relevance.
+
+    Requires ANTHROPIC_API_KEY. For use without API key (e.g. from Claude Code),
+    use classification_context() + parse_classification() instead.
     """
     if anthropic is None:
         raise ImportError("anthropic SDK is required: pip install anthropic")

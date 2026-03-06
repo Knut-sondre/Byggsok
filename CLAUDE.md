@@ -39,17 +39,29 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
-1. **Klassifiser ALLTID først.** Bruk `resolve_question()` eller CLI `ask`
-   for å identifisere relevante paragrafer FØR du søker i hypergrafen.
+1. **Klassifiser ALLTID først — du gjør det selv.**
+   Du (Claude Code) er allerede en LLM og kan klassifisere direkte.
+   Ingen API-nøkkel trengs. Bruk dette workflowet:
 
    ```python
+   from byggsok.classifier import classification_context, parse_classification
    from byggsok.hypergraph_query import HypergraphQuery
+
+   # Steg 1: Hent paragraf-kontekst
+   section_context, valid_ids = classification_context()
+
+   # Steg 2: Les section_context og identifiser 1-5 relevante paragrafer
+   #          basert på brukerens spørsmål. Returner som JSON-array:
+   #          ["lov:pbl§20-5", "lov:sak10§4-1"]
+
+   # Steg 3: Valider og slå opp i hypergrafen
+   section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
    hg = HypergraphQuery()
-   results = hg.resolve_question("Kan jeg bygge garasje uten å søke?")
+   results = hg.resolve_sections(section_ids)
    ```
 
-   Dette kaller classifier.py som sender alle 489 paragraftitler til
-   Haiku i ett kall og får tilbake 1-5 rangerte paragraf-IDer.
+   **Alternativt (med API-nøkkel):** `hg.resolve_question(question)` kaller
+   Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
 
 2. **Bruk resultatene.** Hver paragraf kommer med tilknyttede kilder
    (tolkningsuttalelser, forarbeider, rundskriv, sivilombudet).
@@ -59,10 +71,8 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
    pbl§1-8 + pbl§20-5 + sak10§4-1).
 
-4. **Fallback.** Hvis klassifiseringen returnerer tom liste (API-feil,
-   irrelevant spørsmål), bruk `hg.search(text=...)` som reserve.
-
-**Krever**: `ANTHROPIC_API_KEY` miljøvariabel for LLM-klassifisering.
+4. **Fallback.** Hvis klassifiseringen returnerer tom liste,
+   bruk `hg.search(text=...)` som reserve.
 
 ## Repositorystruktur
 

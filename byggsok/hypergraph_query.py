@@ -478,6 +478,31 @@ class HypergraphQuery:
 
     # ---- Question resolution (LLM-powered) ----
 
+    def resolve_sections(self, section_ids: list[str]) -> list[dict]:
+        """Look up pre-classified section IDs in the hypergraph.
+
+        Use this with classifier.classification_context() and
+        classifier.parse_classification() when the calling LLM does
+        classification directly (e.g. Claude Code without API key).
+
+        Args:
+            section_ids: List like ["lov:pbl§20-5", "lov:sak10§4-1"]
+
+        Returns:
+            List of enriched section dicts (same as lookup_section).
+        """
+        import logging
+        logger = logging.getLogger(__name__)
+
+        results = []
+        for sid in section_ids:
+            section = self.lookup_section(sid)
+            if section:
+                results.append(section)
+            else:
+                logger.warning("Paragraf %s finnes ikke i hypergrafen", sid)
+        return results
+
     def resolve_question(
         self,
         question: str,
@@ -487,29 +512,18 @@ class HypergraphQuery:
     ) -> list[dict]:
         """Resolve a natural-language question to enriched section results.
 
-        Uses LLM classification to identify relevant sections, then
-        looks up each via the hypergraph.
+        Uses Anthropic API for LLM classification. Requires ANTHROPIC_API_KEY.
 
-        Returns a list of enriched section dicts (same as lookup_section),
-        ranked by relevance.
-
-        Raises on API/auth errors so callers can handle them explicitly.
-        Returns [] only for irrelevant questions (classifier returns no matches).
+        For use without API key (e.g. from Claude Code), use:
+            1. classifier.classification_context() — get section list
+            2. Classify the question yourself
+            3. classifier.parse_classification() — validate the IDs
+            4. hg.resolve_sections() — look up in hypergraph
         """
-        import logging
         from byggsok.classifier import classify
 
-        logger = logging.getLogger(__name__)
-
         section_ids = classify(question, model=model, api_key=api_key)
-        results = []
-        for sid in section_ids:
-            section = self.lookup_section(sid)
-            if section:
-                results.append(section)
-            else:
-                logger.warning("Klassifisert paragraf %s finnes ikke i hypergrafen", sid)
-        return results
+        return self.resolve_sections(section_ids)
 
     # ---- Coverage analysis ----
 
