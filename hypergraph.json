@@ -23243,11 +23243,31 @@
       "document": "dok:data:kdd-2010-10-2664-2",
       "sections": [
         {
+          "id": "lov:pbl§28-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-3",
           "relation": "utfyller"
         },
         {
@@ -23288,6 +23308,10 @@
         },
         {
           "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-5",
           "relation": "tolker"
         },
         {
@@ -23419,6 +23443,10 @@
       "document": "dok:data:kdd-2015-15-3336-2",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "tolker"
         },
@@ -23451,7 +23479,11 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:pbl§20-1",
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
         {
@@ -25287,6 +25319,10 @@
       "document": "dok:data:kdd-2017-17-4867-2",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-10",
           "relation": "tolker"
         },
@@ -25297,6 +25333,18 @@
         {
           "id": "lov:pbl§32-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§8-1",
@@ -25327,8 +25375,24 @@
       "document": "dok:data:kdd-2018-18-1851-2",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25399,6 +25463,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-2",
           "relation": "tolker"
         },
@@ -25416,6 +25484,18 @@
         },
         {
           "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
           "relation": "utfyller"
         },
         {
@@ -25502,8 +25582,24 @@
       "document": "dok:data:kdd-2019-19-1277-6",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-9",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -25771,8 +25867,24 @@
       "document": "dok:data:kdd-2011-11-751-2",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§34-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -26019,7 +26131,40 @@
     {
       "id": "he:kdd:kdd-2015-15-5579-2",
       "document": "dok:data:kdd-2015-15-5579-2",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:bruksendring",
         "tema:avstand-hovedregel",
@@ -26153,7 +26298,24 @@
     {
       "id": "he:kdd:kdd-2017-17-3912-2",
       "document": "dok:data:kdd-2017-17-3912-2",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:bruksendring",
         "tema:saksbehandling",
@@ -27054,6 +27216,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27487,6 +27653,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "tolker"
         },
@@ -27508,6 +27682,10 @@
         },
         {
           "id": "lov:tek17§11-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
         {
@@ -28276,6 +28454,10 @@
       "document": "dok:data:kdd-2016-16-2557-2",
       "sections": [
         {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-7",
           "relation": "tolker"
         },
@@ -28286,6 +28468,14 @@
         {
           "id": "lov:pbl§7-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-1",
@@ -28314,6 +28504,10 @@
       "document": "dok:data:kdd-2016-16-2572-2",
       "sections": [
         {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-2",
           "relation": "tolker"
         },
@@ -28331,6 +28525,14 @@
         },
         {
           "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         },
         {
@@ -29704,6 +29906,10 @@
       "document": "dok:data:kdd-2018-18-4121-2",
       "sections": [
         {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§12-7",
           "relation": "tolker"
         },
@@ -30753,6 +30959,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§4-1",
           "relation": "tolker"
         },
@@ -30766,6 +30976,14 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         }
       ],
@@ -31779,6 +31997,10 @@
       "id": "he:kdd:kdd-2022-22-3756-2",
       "document": "dok:data:kdd-2022-22-3756-2",
       "sections": [
+        {
+          "id": "lov:pbl§13-1",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§21-10",
           "relation": "tolker"
@@ -37058,8 +37280,16 @@
       "document": "dok:data:kdd-2020-20-130-2",
       "sections": [
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§33-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -37250,7 +37480,12 @@
     {
       "id": "he:kdd:kdd-2022-22-7831-2",
       "document": "dok:data:kdd-2022-22-7831-2",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§29-2",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:grad-av-utnytting",
@@ -37605,6 +37840,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
         },
@@ -37614,6 +37853,14 @@
         },
         {
           "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
           "relation": "utfyller"
         }
       ],
@@ -38958,7 +39205,15 @@
       "document": "dok:data:kdd-2023-23-3414-2",
       "sections": [
         {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§12-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
           "relation": "tolker"
         },
         {
@@ -38987,6 +39242,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
         {
@@ -39972,12 +40231,24 @@
       "document": "dok:data:kdd-2013-13-1162-2",
       "sections": [
         {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§32-8",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§34-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§16-1",
@@ -42900,8 +43171,20 @@
       "document": "dok:data:kdd-2026-id2991611",
       "sections": [
         {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -48893,7 +49176,24 @@
     {
       "id": "he:sivilombudet:somb-2007-2067",
       "document": "dok:data:somb-2007-2067",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:plankrav",
         "tema:saksbehandling",
@@ -48912,7 +49212,12 @@
     {
       "id": "he:sivilombudet:somb-2007-2262",
       "document": "dok:data:somb-2007-2262",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:plankrav",
         "tema:saksbehandling",
@@ -48932,8 +49237,16 @@
       "document": "dok:data:somb-2007-2389",
       "sections": [
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1",
@@ -48957,7 +49270,32 @@
     {
       "id": "he:sivilombudet:somb-2007-312",
       "document": "dok:data:somb-2007-312",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§18-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:dispensasjon",
         "tema:fradeling",
@@ -48996,7 +49334,20 @@
     {
       "id": "he:sivilombudet:somb-2007-474",
       "document": "dok:data:somb-2007-474",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:saksbehandling",
         "tema:avstand-hovedregel",
@@ -49050,7 +49401,12 @@
     {
       "id": "he:sivilombudet:somb-2007-737",
       "document": "dok:data:somb-2007-737",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§18-6",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:saksbehandling",
         "tema:ulovlighetsoppfoelging",
@@ -49068,7 +49424,44 @@
     {
       "id": "he:sivilombudet:somb-2007-810",
       "document": "dok:data:somb-2007-810",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:saksbehandling",
         "tema:dispensasjon",
@@ -49097,8 +49490,20 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§12-7",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§17-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49122,7 +49527,12 @@
     {
       "id": "he:sivilombudet:somb-2007-953",
       "document": "dok:data:somb-2007-953",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§18-6",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -49143,6 +49553,22 @@
         {
           "id": "lov:pbl§17-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49164,8 +49590,32 @@
       "document": "dok:data:somb-2008-1325",
       "sections": [
         {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§4-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49184,7 +49634,32 @@
     {
       "id": "he:sivilombudet:somb-2008-1395",
       "document": "dok:data:somb-2008-1395",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§28-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:infrastruktur-tilknytning",
         "tema:saksbehandling",
@@ -49214,8 +49689,20 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§32-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§32-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§16-1",
@@ -49251,7 +49738,40 @@
     {
       "id": "he:sivilombudet:somb-2008-2545",
       "document": "dok:data:somb-2008-2545",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:dispensasjon",
@@ -49269,7 +49789,20 @@
     {
       "id": "he:sivilombudet:somb-2008-2767",
       "document": "dok:data:somb-2008-2767",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:ferdigattest",
         "tema:saksbehandling"
@@ -49287,7 +49820,16 @@
     {
       "id": "he:sivilombudet:somb-2008-365",
       "document": "dok:data:somb-2008-365",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:dispensasjon",
         "tema:saksbehandling",
@@ -49322,6 +49864,14 @@
         {
           "id": "lov:pbl§17-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49341,7 +49891,36 @@
     {
       "id": "he:sivilombudet:somb-2009-1191",
       "document": "dok:data:somb-2009-1191",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:ferdigattest",
         "tema:saksbehandling",
@@ -49361,7 +49940,20 @@
     {
       "id": "he:sivilombudet:somb-2009-1233",
       "document": "dok:data:somb-2009-1233",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:infrastruktur-tilknytning",
         "tema:saksbehandling",
@@ -49381,6 +49973,10 @@
       "id": "he:sivilombudet:somb-2009-1306",
       "document": "dok:data:somb-2009-1306",
       "sections": [
+        {
+          "id": "lov:pbl§12-5",
+          "relation": "tolker"
+        },
         {
           "id": "lov:pbl§27-1",
           "relation": "tolker"
@@ -49408,7 +50004,48 @@
     {
       "id": "he:sivilombudet:somb-2009-1336",
       "document": "dok:data:somb-2009-1336",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:dispensasjon",
@@ -49429,7 +50066,12 @@
     {
       "id": "he:sivilombudet:somb-2009-1588",
       "document": "dok:data:somb-2009-1588",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§13-1",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:plankrav",
         "tema:saksbehandling"
@@ -49446,6 +50088,10 @@
       "sections": [
         {
           "id": "lov:pbl§2-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§26-1",
           "relation": "tolker"
         },
         {
@@ -49466,7 +50112,36 @@
     {
       "id": "he:sivilombudet:somb-2009-1635",
       "document": "dok:data:somb-2009-1635",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
@@ -49493,8 +50168,20 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§12-5",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§17-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49515,7 +50202,48 @@
     {
       "id": "he:sivilombudet:somb-2009-196",
       "document": "dok:data:somb-2009-196",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
@@ -49544,6 +50272,30 @@
         {
           "id": "lov:pbl§1-3",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§18-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§28-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-3",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49562,8 +50314,20 @@
       "document": "dok:data:somb-2009-260",
       "sections": [
         {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§27-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49601,7 +50365,40 @@
     {
       "id": "he:sivilombudet:somb-2009-2923",
       "document": "dok:data:somb-2009-2923",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:dispensasjon",
@@ -49622,11 +50419,31 @@
       "document": "dok:data:somb-2009-533",
       "sections": [
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§27-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
           "relation": "utfyller"
         },
         {
@@ -49699,7 +50516,40 @@
     {
       "id": "he:sivilombudet:somb-2009-752",
       "document": "dok:data:somb-2009-752",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:dispensasjon",
@@ -49720,7 +50570,48 @@
     {
       "id": "he:sivilombudet:somb-2009-767",
       "document": "dok:data:somb-2009-767",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
@@ -49747,8 +50638,16 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-6",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49769,12 +50668,40 @@
       "document": "dok:data:somb-2010-108",
       "sections": [
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§26-1",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§28-2",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -49792,7 +50719,24 @@
     {
       "id": "he:sivilombudet:somb-2010-14",
       "document": "dok:data:somb-2010-14",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:saksbehandling",
         "tema:soknadsplikt",
@@ -49822,7 +50766,40 @@
     {
       "id": "he:sivilombudet:somb-2010-2416",
       "document": "dok:data:somb-2010-2416",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:fradeling",
         "tema:saksbehandling",
@@ -49836,12 +50813,40 @@
       "document": "dok:data:somb-2010-2823",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§27-1",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§15-5",
@@ -49890,7 +50895,44 @@
     {
       "id": "he:sivilombudet:somb-2010-3197",
       "document": "dok:data:somb-2010-3197",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
@@ -49905,7 +50947,36 @@
     {
       "id": "he:sivilombudet:somb-2010-3235",
       "document": "dok:data:somb-2010-3235",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:rekkefolgekrav",
         "tema:saksbehandling",
@@ -49938,7 +51009,31 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
           "relation": "utfyller"
         }
       ],
@@ -50003,7 +51098,40 @@
     {
       "id": "he:sivilombudet:somb-2011-1412",
       "document": "dok:data:somb-2011-1412",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:rekkefolgekrav",
         "tema:saksbehandling",
@@ -50021,7 +51149,36 @@
     {
       "id": "he:sivilombudet:somb-2011-1482",
       "document": "dok:data:somb-2011-1482",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:ferdigattest",
         "tema:saksbehandling",
@@ -50048,8 +51205,24 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-4",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-1",
@@ -50079,7 +51252,12 @@
     {
       "id": "he:sivilombudet:somb-2011-1789",
       "document": "dok:data:somb-2011-1789",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -50090,7 +51268,20 @@
     {
       "id": "he:sivilombudet:somb-2011-1906",
       "document": "dok:data:somb-2011-1906",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:saksbehandling",
         "tema:strandsone",
@@ -50137,6 +51328,10 @@
       "document": "dok:data:somb-2011-237",
       "sections": [
         {
+          "id": "lov:pbl§21-10",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§21-6",
           "relation": "tolker"
         },
@@ -50153,6 +51348,22 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§15-5",
           "relation": "utfyller"
         },
@@ -50166,6 +51377,22 @@
         },
         {
           "id": "lov:tek17§15-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
           "relation": "utfyller"
         }
       ],
@@ -50222,7 +51449,40 @@
     {
       "id": "he:sivilombudet:somb-2011-268",
       "document": "dok:data:somb-2011-268",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
         "tema:dispensasjon",
         "tema:saksbehandling",
@@ -50240,12 +51500,20 @@
       "document": "dok:data:somb-2011-2824",
       "sections": [
         {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§27-2",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§28-1",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§15-6",
@@ -53364,7 +54632,12 @@
     {
       "id": "he:sivilombudet:somb-2021-659",
       "document": "dok:data:somb-2021-659",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§27-4",
+          "relation": "tolker"
+        }
+      ],
       "themes": [
         "tema:saksbehandling"
       ],
@@ -59460,6 +60733,53 @@
       ]
     },
     {
+      "id": "he:xref:pbl§20-5",
+      "document": "lov:pbl§20-5",
+      "type": "law_cross_reference",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§20-2",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-5",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:tilbakeforing",
+        "begrep:grensejustering",
+        "begrep:tillatelse"
+      ]
+    },
+    {
       "id": "he:xref:pbl§31-2",
       "document": "lov:pbl§31-2",
       "type": "law_cross_reference",
@@ -59965,53 +61285,6 @@
         "statlig-planlegging"
       ],
       "concepts": []
-    },
-    {
-      "id": "he:xref:pbl§20-5",
-      "document": "lov:pbl§20-5",
-      "type": "law_cross_reference",
-      "sections": [
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:pbl§20-2",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:pbl§21-5",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:sak10§2-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§2-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§3-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§3-2",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "soknadsplikt"
-      ],
-      "concepts": [
-        "begrep:tilbakeforing",
-        "begrep:grensejustering",
-        "begrep:tillatelse"
-      ]
     },
     {
       "id": "he:xref:pbl§13-3",
@@ -61035,6 +62308,44 @@
       "concepts": []
     },
     {
+      "id": "he:xref:pbl§13-1",
+      "document": "lov:pbl§13-1",
+      "type": "law_cross_reference",
+      "sections": [
+        {
+          "id": "lov:pbl§1-6",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "refererer"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "hensynssone",
+        "midlertidig-forbud"
+      ],
+      "concepts": [
+        "begrep:tillatelse"
+      ]
+    },
+    {
       "id": "he:xref:pbl§32-7",
       "document": "lov:pbl§32-7",
       "type": "law_cross_reference",
@@ -61088,44 +62399,6 @@
         "arealformaal"
       ],
       "concepts": []
-    },
-    {
-      "id": "he:xref:pbl§13-1",
-      "document": "lov:pbl§13-1",
-      "type": "law_cross_reference",
-      "sections": [
-        {
-          "id": "lov:pbl§1-6",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:pbl§11-8",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:pbl§21-7",
-          "relation": "refererer"
-        },
-        {
-          "id": "lov:sak10§7-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§7-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§7-3",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "hensynssone",
-        "midlertidig-forbud"
-      ],
-      "concepts": [
-        "begrep:tillatelse"
-      ]
     },
     {
       "id": "he:xref:pbl§13-4",
@@ -63398,6 +64671,7 @@
       "dok:data:somb-2007-1084",
       "dok:data:somb-2007-1086",
       "dok:data:somb-2007-1914",
+      "dok:data:somb-2011-1906",
       "dok:data:somb-2011-2155",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2011-571",
@@ -63603,16 +64877,20 @@
       "data:hr-2015-1092-a",
       "data:rt-2000-1066",
       "data:t-2-09-plandelen",
+      "dok:data:kdd-2014-14-1518-6",
       "dok:data:kdd-2016-16-2137",
       "dok:data:kdd-2016-16_2137",
       "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-4121-2",
       "dok:data:kdd-2019-19-2614-8",
       "dok:data:kdd-2021-21-2119-3",
       "dok:data:kdd-2021-21-790-3",
+      "dok:data:kdd-2023-23-3414-2",
       "dok:data:kdd-2023-dispensasjon-vindkraft",
       "dok:data:kdd-2024-24-1648",
       "dok:data:kdd-2024-24_1648",
       "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "dok:data:somb-2011-1412",
       "dok:data:somb-2011-2413",
       "dok:data:somb-2011-595",
       "dok:data:somb-2011-666",
@@ -63734,6 +65012,8 @@
       "data:rt-1998-416",
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2016-16-2279-2",
+      "dok:data:somb-2009-1306",
+      "dok:data:somb-2009-1939",
       "dok:data:somb-2012-783",
       "dok:data:somb-2021-1831"
     ],
@@ -63769,6 +65049,7 @@
       "dok:data:kdd-2023-23-3414-2",
       "dok:data:kdd-2023-23-4274-3",
       "dok:data:kdd-2023-23_1848",
+      "dok:data:somb-2007-928",
       "dok:data:somb-2013-2341",
       "dok:data:somb-2014-1190",
       "dok:data:somb-2018-3829",
@@ -63789,9 +65070,11 @@
     "lov:pbl§13-1": [
       "data:rt-2002-683",
       "dok:data:kdd-2020-20-6272-4",
+      "dok:data:kdd-2022-22-3756-2",
       "dok:data:kdd-2022-22-6460-3",
       "dok:data:kdd-2023-23-1069",
       "dok:data:kdd-2023-23_1069",
+      "dok:data:somb-2009-1588",
       "dok:data:somb-2011-720",
       "dok:data:somb-2011-817",
       "dok:data:somb-2012-606",
@@ -63911,6 +65194,7 @@
     "lov:pbl§17-3": [
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
+      "dok:data:somb-2007-2262",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
@@ -63933,6 +65217,7 @@
       "dok:data:kdd-2023-23-5451",
       "dok:data:kdd-2023-23_1487",
       "dok:data:kdd-2023-23_5451",
+      "dok:data:somb-2007-312",
       "dok:data:somb-2012-2705",
       "dok:data:somb-2014-314",
       "dok:data:somb-2018-3058"
@@ -63954,6 +65239,9 @@
       "dok:data:kdd-2023-23-1487",
       "dok:data:kdd-2023-23-2595-4",
       "dok:data:kdd-2023-23_1487",
+      "dok:data:somb-2007-737",
+      "dok:data:somb-2007-953",
+      "dok:data:somb-2009-210",
       "dok:data:somb-2015-1194"
     ],
     "lov:pbl§18-7": [
@@ -64001,6 +65289,7 @@
       "data:t-2-09-plandelen",
       "dok:data:kdd-2012-12-2853-2",
       "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-1518-6",
       "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2015-15-3058-7",
       "dok:data:kdd-2015-15-4533-2",
@@ -64013,6 +65302,7 @@
       "dok:data:kdd-2019-19-2614-8",
       "dok:data:kdd-2019-19-6163-2",
       "dok:data:kdd-2019-byggegrense-strandsonen",
+      "dok:data:kdd-2020-20-130-2",
       "dok:data:kdd-2020-20-2310-2",
       "dok:data:kdd-2020-20-3307-4",
       "dok:data:kdd-2021-21-2119-3",
@@ -64032,6 +65322,7 @@
       "dok:data:kdd-2023-23-1820",
       "dok:data:kdd-2023-23-1999-2",
       "dok:data:kdd-2023-23-2210-2",
+      "dok:data:kdd-2023-23-3414-2",
       "dok:data:kdd-2023-23-5028",
       "dok:data:kdd-2023-23_1487",
       "dok:data:kdd-2023-23_1820",
@@ -64056,11 +65347,30 @@
       "dok:data:somb-2007-124",
       "dok:data:somb-2007-1783",
       "dok:data:somb-2007-1914",
+      "dok:data:somb-2007-2389",
+      "dok:data:somb-2007-312",
+      "dok:data:somb-2007-928",
+      "dok:data:somb-2007-985",
+      "dok:data:somb-2008-1561",
+      "dok:data:somb-2008-2545",
+      "dok:data:somb-2008-365",
+      "dok:data:somb-2008-985",
+      "dok:data:somb-2009-1336",
+      "dok:data:somb-2009-1939",
+      "dok:data:somb-2009-2923",
+      "dok:data:somb-2009-533",
+      "dok:data:somb-2009-752",
+      "dok:data:somb-2009-979",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2010-2416",
       "dok:data:somb-2011-1023",
       "dok:data:somb-2011-1167",
+      "dok:data:somb-2011-1906",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2011-2413",
+      "dok:data:somb-2011-268",
       "dok:data:somb-2011-2812",
+      "dok:data:somb-2011-2824",
       "dok:data:somb-2011-3124",
       "dok:data:somb-2011-585",
       "dok:data:somb-2011-87",
@@ -64172,6 +65482,7 @@
       "data:rt-1983-1067",
       "data:rt-2010-291",
       "dok:data:kdd-2010-10-2102-3",
+      "dok:data:kdd-2011-11-751-2",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2011-11-988-2",
       "dok:data:kdd-2012-12-1270-3",
@@ -64204,6 +65515,7 @@
       "dok:data:kdd-2015-15-2054-3",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2015-15-3336-2",
       "dok:data:kdd-2015-15-3516-2",
       "dok:data:kdd-2015-15-4970-2",
       "dok:data:kdd-2015-15_1665",
@@ -64216,18 +65528,23 @@
       "dok:data:kdd-2017-17-1398-2",
       "dok:data:kdd-2017-17-1539-2",
       "dok:data:kdd-2017-17-1557-2",
+      "dok:data:kdd-2017-17-3912-2",
       "dok:data:kdd-2017-17-4308-2",
+      "dok:data:kdd-2017-17-4867-2",
       "dok:data:kdd-2017-17-5351-2",
       "dok:data:kdd-2017-17_1557-2",
       "dok:data:kdd-2017-17_5351-2",
       "dok:data:kdd-2018-18-1556-2",
       "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2018-18-1851-2",
       "dok:data:kdd-2018-18-2978-2",
       "dok:data:kdd-2018-18-3013-2",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2018-18-3480-3",
       "dok:data:kdd-2018-18-4565-2",
       "dok:data:kdd-2018-18-5118-2",
+      "dok:data:kdd-2019-19-1117-2",
+      "dok:data:kdd-2019-19-1277-6",
       "dok:data:kdd-2019-19-2549-2",
       "dok:data:kdd-2020-20-2310-2",
       "dok:data:kdd-2020-20-281-2",
@@ -64291,6 +65608,17 @@
       "dok:data:sak10-id3077776",
       "dok:data:sak10-id3077778",
       "dok:data:sak10-id650376",
+      "dok:data:somb-2009-1191",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2009-767",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2010-14",
+      "dok:data:somb-2010-2416",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2010-3197",
+      "dok:data:somb-2011-1412",
+      "dok:data:somb-2011-1482",
+      "dok:data:somb-2011-1557b",
       "dok:data:somb-2011-709",
       "dok:data:somb-2012-1175",
       "dok:data:somb-2013-2962",
@@ -64471,7 +65799,9 @@
     ],
     "lov:pbl§20-5": [
       "data:h-1-10-byggesaksdelen",
+      "dok:data:kdd-2012-12-1934-2",
       "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-1799-1",
       "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-3470-2",
       "dok:data:kdd-2015-15-4970-2",
@@ -64515,6 +65845,9 @@
       "dok:data:sak10-id3077776",
       "dok:data:sak10-id3077778",
       "dok:data:somb-2007-124",
+      "dok:data:somb-2007-985",
+      "dok:data:somb-2009-1635",
+      "dok:data:somb-2009-767",
       "dok:data:somb-2017-142",
       "dok:data:somb-2017-839"
     ],
@@ -64550,12 +65883,16 @@
       "data:h-1-10-byggesaksdelen",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-1426-3",
+      "dok:data:kdd-2013-13-1162-2",
+      "dok:data:kdd-2016-16-2557-2",
+      "dok:data:kdd-2016-16-2572-2",
       "dok:data:kdd-2016-16-3588-2",
       "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2017-17-1486-2",
       "dok:data:kdd-2017-17-4707-2",
       "dok:data:kdd-2017-17-4867-2",
       "dok:data:kdd-2018-18-2389-2",
+      "dok:data:kdd-2021-21-4245-2",
       "dok:data:kdd-2021-21-808-3",
       "dok:data:kdd-2022-22-1011-3",
       "dok:data:kdd-2022-22-3414-2",
@@ -64570,7 +65907,15 @@
       "dok:data:kdd-2024-24-4458",
       "dok:data:kdd-2024-24_4458",
       "dok:data:kdd-2025-25-359-4",
-      "dok:data:kdd-2025-25-584-3"
+      "dok:data:kdd-2025-25-584-3",
+      "dok:data:somb-2007-2067",
+      "dok:data:somb-2008-2767",
+      "dok:data:somb-2009-1191",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2010-3235",
+      "dok:data:somb-2011-1412",
+      "dok:data:somb-2011-1482",
+      "dok:data:somb-2011-237"
     ],
     "lov:pbl§21-2": [
       "data:h-1-10-byggesaksdelen",
@@ -64655,6 +66000,9 @@
       "dok:data:kdd-2024-24_1648",
       "dok:data:kdd-2024-24_969",
       "dok:data:sak10-id3004551",
+      "dok:data:somb-2007-474",
+      "dok:data:somb-2007-810",
+      "dok:data:somb-2010-3235",
       "dok:data:somb-2011-1557b",
       "dok:data:somb-2011-720",
       "dok:data:somb-2011-730",
@@ -64916,6 +66264,8 @@
       "dok:data:kdd-2024-24_562",
       "dok:data:kdd-2024-24_797",
       "dok:data:somb-2006-1631",
+      "dok:data:somb-2009-1608",
+      "dok:data:somb-2010-108",
       "dok:data:somb-2012-3370",
       "dok:data:somb-2015-2658",
       "dok:data:somb-2016-713",
@@ -64937,6 +66287,7 @@
       "dok:data:kdd-2020-20-6897-2",
       "dok:data:kdd-2021-21-1883-4",
       "dok:data:kdd-2022-22-1011-3",
+      "dok:data:kdd-2022-22-1407-2",
       "dok:data:kdd-2022-22-4016-2",
       "dok:data:kdd-2022-22-5570-2",
       "dok:data:kdd-2022-22-732-2",
@@ -64946,11 +66297,17 @@
       "dok:data:kdd-2024-24-4205-5",
       "dok:data:kdd-2024-24-969",
       "dok:data:kdd-2024-24_969",
+      "dok:data:kdd-2026-id2991611",
       "dok:data:somb-2007-1890",
+      "dok:data:somb-2007-312",
+      "dok:data:somb-2008-1395",
+      "dok:data:somb-2009-1233",
       "dok:data:somb-2009-1306",
       "dok:data:somb-2009-1936",
       "dok:data:somb-2009-2016",
+      "dok:data:somb-2009-260",
       "dok:data:somb-2009-424",
+      "dok:data:somb-2009-533",
       "dok:data:somb-2010-2823",
       "dok:data:somb-2011-237",
       "dok:data:somb-2011-709",
@@ -65029,10 +66386,12 @@
       "dok:data:somb-2011-237",
       "dok:data:somb-2012-3370",
       "dok:data:somb-2014-3195",
-      "dok:data:somb-2020-4411"
+      "dok:data:somb-2020-4411",
+      "dok:data:somb-2021-659"
     ],
     "lov:pbl§28-1": [
       "data:h-5-18-samfunnssikkerhet",
+      "dok:data:kdd-2010-10-2664-2",
       "dok:data:kdd-2014-14-1637",
       "dok:data:kdd-2014-14_1637",
       "dok:data:kdd-2015-15-3058-22",
@@ -65045,6 +66404,7 @@
       "dok:data:kdd-2023-23-4688-3",
       "dok:data:somb-2007-124",
       "dok:data:somb-2009-1936",
+      "dok:data:somb-2009-210",
       "dok:data:somb-2010-2823",
       "dok:data:somb-2011-2824",
       "dok:data:somb-2011-87",
@@ -65078,6 +66438,7 @@
       "dok:data:kdd-2024-24-797",
       "dok:data:kdd-2024-24_797",
       "dok:data:somb-2006-1631",
+      "dok:data:somb-2008-1395",
       "dok:data:somb-2016-713"
     ],
     "lov:pbl§28-8": [
@@ -65105,6 +66466,7 @@
       "dok:data:kdd-2020-20-6272-4",
       "dok:data:kdd-2022-22-1719-2",
       "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2022-22-7831-2",
       "dok:data:kdd-2023-23-5177",
       "dok:data:kdd-2023-23_5177",
       "dok:data:sak10-id2922478",
@@ -65142,6 +66504,7 @@
       "dok:data:kdd-2015-15-3336-2",
       "dok:data:kdd-2015-15-4556-2",
       "dok:data:kdd-2015-15-5258-2",
+      "dok:data:kdd-2015-15-5579-2",
       "dok:data:kdd-2016-16-2137",
       "dok:data:kdd-2016-16-2147-2",
       "dok:data:kdd-2016-16-2522-2",
@@ -65203,8 +66566,21 @@
       "dok:data:sak10-id3077776",
       "dok:data:sak10-id650376",
       "dok:data:somb-2007-124",
+      "dok:data:somb-2007-810",
+      "dok:data:somb-2008-1325",
+      "dok:data:somb-2008-2545",
+      "dok:data:somb-2009-1336",
+      "dok:data:somb-2009-1635",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2009-2923",
       "dok:data:somb-2009-533",
+      "dok:data:somb-2009-752",
+      "dok:data:somb-2009-767",
+      "dok:data:somb-2010-3197",
+      "dok:data:somb-2011-1023",
       "dok:data:somb-2011-2256",
+      "dok:data:somb-2011-237",
+      "dok:data:somb-2011-268",
       "dok:data:somb-2011-3124",
       "dok:data:somb-2012-1852",
       "dok:data:somb-2012-1956",
@@ -65371,6 +66747,7 @@
       "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2015-15-5579-2",
       "dok:data:kdd-2016-16-4200-2",
       "dok:data:kdd-2017-17-1530-2",
       "dok:data:kdd-2018-18-3055-2",
@@ -65388,7 +66765,9 @@
       "dok:data:kdd-2023-23-4597-2",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:kdd-2023-23_2527",
-      "dok:data:sak10-id3077778"
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2009-1336",
+      "dok:data:somb-2010-2416"
     ],
     "lov:pbl§31-3": [
       "dok:data:kdd-2013-13-1048-2",
@@ -65494,6 +66873,7 @@
       "dok:data:kdd-2023-23_5218",
       "dok:data:kdd-2023-23_5451",
       "dok:data:kdd-2024-24-183-4",
+      "dok:data:somb-2008-1561",
       "dok:data:somb-2011-591",
       "dok:data:somb-2011-947",
       "dok:data:somb-2012-823",
@@ -65579,6 +66959,10 @@
       "dok:data:kdd-2024-24_969",
       "dok:data:somb-2007-1279",
       "dok:data:somb-2007-1423",
+      "dok:data:somb-2007-2067",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2010-3235",
+      "dok:data:somb-2011-1789",
       "dok:data:somb-2011-709",
       "dok:data:somb-2012-1067",
       "dok:data:somb-2012-1166",

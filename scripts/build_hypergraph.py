@@ -800,20 +800,60 @@ def _parse_frontmatter(md_path: Path) -> dict | None:
         return None
 
 
+# PBL-1985 (plan- og bygningsloven 14. juni 1985 nr. 77) → PBL-2008 mapping.
+# Used as fallback when frontmatter contains old single-number paragraph refs.
+PBL_1985_TO_2008: dict[str, str] = {
+    "7": "19-2",       # Dispensasjon
+    "14": "11-1",      # Kommuneplan
+    "15": "13-1",      # Midlertidig forbud mot tiltak
+    "20": "12-1",      # Reguleringsplan
+    "23": "12-7",      # Reguleringsbestemmelser
+    "25": "12-5",      # Arealformål i reguleringsplan
+    "26": "12-1",      # Bebyggelsesplan (nå del av reguleringsplan)
+    "27-1": "27-4",    # Tilknytning til vei
+    "27-2": "27-1",    # Tilknytning til vann og avløp
+    "30": "28-1",      # Byggegrunn / naturfare
+    "31": "31-2",      # Krav til eksisterende byggverk
+    "33": "33-1",      # Gebyr
+    "63": "26-1",      # Deling av eiendom
+    "64-c": "17-3",    # Utbyggingsavtaler (§ 64c)
+    "65": "27-1",      # Tilknytning til vann og avløp
+    "66": "27-1",      # Vei og avløp
+    "67": "18-1",      # Opparbeidelsesplikt
+    "69": "28-7",      # Krav til uteoppholdsareal
+    "70": "29-4",      # Byggverkets plassering, høyde og avstand
+    "74": "29-2",      # Visuelle kvaliteter / estetikk
+    "84": "20-5",      # Mindre tiltak (unntak fra søknadsplikt)
+    "87": "31-2",      # Eksisterende byggverk
+    "88": "31-3",      # Vedlikehold og utbedring
+    "93": "20-1",      # Søknadsplikt
+    "94": "21-4",      # Søknadsbehandling / vedtak
+    "95": "21-10",     # Ferdigattest
+    "96": "20-1",      # Bruksendringstillatelse
+    "109": "18-6",     # Refusjon
+    "113": "32-3",     # Pålegg om retting og stans
+}
+
+
 def _kdd_law_section_to_node_id(section_ref: str) -> str | None:
     """Convert KDD law_section format (e.g. 'pbl-19-2') to node ID ('lov:pbl§19-2').
 
     Supports pbl, sak10, and tek17 prefixes.
-    Validates against structure YAML to filter out invalid references
-    (old PBL-1985 numbers, hallucinated sections, etc.).
+    Validates against structure YAML to filter out invalid references.
+    Falls back to PBL_1985_TO_2008 mapping for old single-number PBL refs.
     """
     for prefix in ("pbl-", "sak10-", "tek17-"):
         if section_ref.startswith(prefix):
             law = prefix.rstrip("-")
             section = section_ref[len(prefix):]
-            if not is_valid_section(law, section):
-                return None
-            return f"lov:{law}§{section}"
+            if is_valid_section(law, section):
+                return f"lov:{law}§{section}"
+            # Fallback: try PBL-1985 → PBL-2008 mapping
+            if law == "pbl":
+                new_section = PBL_1985_TO_2008.get(section)
+                if new_section and is_valid_section("pbl", new_section):
+                    return f"lov:pbl§{new_section}"
+            return None
     return None
 
 
