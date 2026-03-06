@@ -7,11 +7,14 @@ Analyzes all law nodes in hypergraph.json to identify:
 - Under-connected sections (1-2 hyperedges)
 - Missing themes and concepts
 - Cross-references extractable from full_text
-- Suggested theme assignments for orphaned sections
+- Suggested theme/concept assignments for orphaned sections
 
 Output: terminal report + tasks/hypergraph_diagnosis.json
 
 Designed for repeated runs — pure read-only, no side effects on hypergraph.json.
+Run before and after changes to measure improvement.
+
+Imports regex patterns directly from build_hypergraph.py to avoid duplication.
 """
 
 import json
@@ -21,46 +24,23 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+# Import patterns from build_hypergraph.py (single source of truth)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from build_hypergraph import (
+    KNOWN_CONCEPTS,
+    THEME_REGEX,
+    ABSORBED_CONCEPTS,
+    REMOVED_THEMES,
+    REMOVED_CONCEPTS,
+    RE_PARAGRAPH,
+    RE_SAK10,
+    RE_TEK,
+    RE_NON_PBL_CONTEXT,
+)
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 HYPERGRAPH_FILE = BASE_DIR / "hypergraph.json"
 OUTPUT_FILE = BASE_DIR / "tasks" / "hypergraph_diagnosis.json"
-
-# === Regex patterns (reused from build_hypergraph.py) ===
-
-RE_PARAGRAPH = re.compile(
-    r"§\s*(\d{1,2}-\d{1,2})"
-    r"(?:\s+(første|andre|tredje|fjerde|femte)\s+ledd)?"
-    r"(?:\s+bokstav\s+([a-z])\)?)?"
-)
-
-RE_SAK10 = re.compile(
-    r"(?:SAK(?:\s*10)?|byggesaksforskriften|forskrift\s+om\s+byggesak(?:er)?)"
-    r"(?:\s*\(SAK\s*10?\))?"
-    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
-    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
-    r"\s*§\s*(\d{1,2}-\d{1,2})",
-    re.IGNORECASE,
-)
-
-RE_TEK = re.compile(
-    r"(?:TEK\s*\d{2}|byggteknisk\s+forskrift)"
-    r"(?:\s*\(TEK\s*\d{2}\))?"
-    r"\s*§\s*(\d{1,2}-\d{1,2})",
-    re.IGNORECASE,
-)
-
-RE_NON_PBL_CONTEXT = re.compile(
-    r"(?:SAK(?:\s*10)?|byggesaksforskriften|TEK\s*\d{2}|byggteknisk\s+forskrift|"
-    r"forvaltningsloven|fvl\.|eierseksjonsloven|veglova|naturmangfoldloven|"
-    r"jordskiftelova|friluftsloven|forurensningsloven|kulturminneloven|"
-    r"havne-\s*og\s*farvannsloven|matrikkellova|grannelova|"
-    r"forskrift\s+om\s+byggesak(?:er)?)"
-    r"(?:\s*\(SAK\s*10?\))?"
-    r"(?:\s+\d{1,2}\.\s*(?:januar|februar|mars|april|mai|juni|juli|august|"
-    r"september|oktober|november|desember)\s+\d{4}\s+nr\.\s*\d+)?"
-    r"\s*§",
-    re.IGNORECASE,
-)
 
 # Additional patterns for cross-reference extraction from full_text
 RE_SECTION_RANGE = re.compile(
@@ -68,130 +48,20 @@ RE_SECTION_RANGE = re.compile(
 )
 RE_JF_REF = re.compile(r"jf\.?\s*§+\s*(\d{1,2}-\d{1,2})")
 
-# === Known concepts (from build_hypergraph.py) ===
-
-KNOWN_CONCEPTS = {
-    "bruksendring": r"\bbruksendring(?:en|er)?\b",
-    "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
-    "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
-    "ferdigattest": r"\bferdigattest(?:en|er)?\b",
-    "midlertidig-brukstillatelse": r"\bmidlertidig(?:e)?\s+brukstillatelse\b",
-    "tvangsmulkt": r"\btvangsmulkt(?:en|er)?\b",
-    "overtredelsesgebyr": r"\bovertredelsesgebyr(?:et|ene)?\b",
-    "tilbakeforing": r"\btilbakeføring(?:en)?\b",
-    "nabovarsling": r"\bnabovars(?:el|ling)(?:en)?\b",
-    "nabosamtykke": r"\bnabosamtykke(?:t)?\b",
-    "tilsyn": r"\btilsyn(?:et|splikt|srapport)?\b",
-    "ansvarsrett": r"\bansvarsrett(?:en)?\b",
-    "selvbygger": r"\bselvbygger(?:en|e)?\b",
-    "fradeling": r"\bfradeling(?:en|er|ssak)?\b",
-    "grensejustering": r"\bgrensejustering(?:en)?\b",
-    "terrenginngrep": r"\bterrenginngrep(?:et|ene)?\b",
-    "stottemur": r"\bstøttemur(?:en|er)?\b",
-    "boenhet": r"\bboenhet(?:en|er)?\b",
-    "hybel": r"\bhybel(?:en|er|leilighet)?\b",
-    "brannsikkerhet": r"\bbrann(?:sikkerhet|celle|krav)\b",
-    "naturfare": r"\bnaturfare(?:r)?\b",
-    "kvikkleire": r"\bkvikkleire\b",
-    "flom": r"\bflom(?:fare|vurdering|sone)?\b",
-    "ras": r"\b(?:skred|ras)(?:fare|sikring|vurdering)?\b",
-    "strandsone": r"\bstrandsone(?:n|r)?\b|100-meters?beltet",
-    "estetikk": r"\bestetik(?:k|ken)\b|visuelle?\s+kvalitet",
-    "gesimshojde": r"\bgesimshøyde(?:n)?\b",
-    "utnyttingsgrad": r"\butnyttingsgrad(?:en)?\b",
-    "bya": r"\bBYA\b|bebygd\s+areal",
-    "bra": r"\bBRA\b|bruksareal(?:et)?\b",
-    "plankrav": r"\bplankrav(?:et)?\b",
-    "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
-    "utbyggingsavtale": r"\butbyggingsavtale(?:r|n)?\b",
-    "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
-    "garasje": r"\bgarasje(?:n|r)?\b",
-    "bod": r"\bbod(?:en|er)\b",
-    "levegg": r"\blevegg(?:en|er)?\b",
-    "flytebrygge": r"\bflytebrygge(?:n|r)?\b",
-    "campingvogn": r"\bcampingvogn(?:en|er)?\b",
-    "husbaat": r"\bhusbåt(?:en|er)?\b",
-    "atkomst": r"\b(?:atkomst|tilkomst)(?:en|veg|vei)?\b",
-    "vannforsyning": r"\bvannforsyning(?:en)?\b",
-    "avlop": r"\bavløp(?:s(?:anlegg|vann|ledning))?\b",
-    "va-anlegg": r"\bVA-anlegg\b|vann-?\s*og\s*avløp",
-    "bortfall-tillatelse": r"\bbortfall\b.*\btillatelse\b",
-    "enkeltvedtak": r"\benkeltvedtak(?:et)?\b",
-    "forvaltningsrett": r"\bforvaltnings(?:loven|rett(?:en)?)\b",
-    "privatrettslig": r"\bprivatrettslig(?:e)?\s+forhold\b",
-    "eksisterende-byggverk": r"\beksisterende\s+(?:bygg(?:verk|ning)?|bebyggelse)\b",
-    "tekniske-krav": r"\btekniske\s+krav\b",
-    "samordningsplikt": r"\bsamordningsplikt(?:en)?\b",
-    "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
-    "tiltaksbegrep": r"\btiltaksbegrepet?\b",
-    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
-    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
-    "tillatelse": r"\btillatelse(?:n|r)?\b",
-    "rammetillatelse": r"\brammetillatelse(?:n|r)?\b",
-    "igangsettingstillatelse": r"\bigangsettingstillatelse(?:n|r)?\b",
-    "forhandskonferanse": r"\bforhåndskonferanse(?:n|r)?\b",
-    "refusjon": r"\brefusjon(?:en|er|skrav)?\b",
-    "oppdeling-boenhet": r"\boppdeling\b.*\bboenhet\b|\boppdeling\b.*\bbruksenhet\b",
-    "hoveddel": r"\bhoveddel(?:en|er)?\b",
-    "tilleggsdel": r"\btilleggsdel(?:en|er)?\b",
-    "romhojde": r"\bromhøyde(?:n)?\b",
-    "seksjonering": r"\bseksjonering(?:en)?\b",
-    "universell-utforming": r"\buniversell\s+utforming\b",
-    "tilgjengelighet": r"\btilgjengelighet(?:en|skrav)?\b",
-    "parkering": r"\bparkering(?:en|splass|snorm|skrav)?\b",
-    "uteoppholdsareal": r"\buteoppholdsareal(?:et|ene)?\b",
-    "byggegrense": r"\bbyggegrense(?:n|r)?\b",
-    "tomtegrense": r"\btomtegrense(?:n|r)?\b",
-    "sakskostnader": r"\bsakskostnad(?:er|ene)?\b",
-}
-
-# === Theme keyword mapping for suggesting themes from full_text ===
-# Each theme maps to keywords/phrases that indicate relevance.
-
+# Theme keyword mapping for suggesting themes from full_text.
+# Supplements THEME_REGEX (which is regex-based) with broader keyword matching
+# for themes that don't have regex patterns in build_hypergraph.py.
 THEME_KEYWORDS = {
-    "dispensasjon": [
-        r"\bdispensasjon",
-        r"\bunntak\s+fra\b",
-        r"\bfravike\b",
-    ],
-    "strandsone": [
-        r"\bstrandsone",
-        r"\b100-meter",
-        r"\bbyggeforbud\s+(?:i|langs)\s+sjø",
-        r"\bsjøområde",
-    ],
-    "soknadsplikt": [
-        r"\bsøknadsplikt",
-        r"\bsøknad\s+om\s+tillatelse",
-        r"\btiltak\s+som\s+krever\s+søknad",
-    ],
-    "unntak-soknadsplikt": [
-        r"\bunnta(?:tt|k)\s+fra\s+søknadsplikt",
-        r"\buten\s+(?:å\s+)?søk(?:e|nad)",
-        r"\bikke\s+søknadsplikt",
-    ],
     "saksbehandling": [
         r"\bsaksbehandling",
         r"\bvedtak\b",
         r"\bklage(?:rett|frist|behandling)",
         r"\bforhåndskonferanse",
     ],
-    "plankrav": [
-        r"\bplankrav",
-        r"\breguleringsplan",
-        r"\bplanforslag",
-        r"\bdetaljregulering",
-        r"\bomraderegulering",
-    ],
-    "ansvarsrett": [
-        r"\bansvarsrett",
-        r"\bansvarlig\s+(?:søker|prosjekterende|utførende|kontrollerende)",
-        r"\bgodkjenning\s+(?:av|for)\s+foretak",
-    ],
-    "ferdigattest": [
-        r"\bferdigattest",
-        r"\bmidlertidig\s+brukstillatelse",
-        r"\bsluttdokumentasjon",
+    "unntak-soknadsplikt": [
+        r"\bunnta(?:tt|k)\s+fra\s+søknadsplikt",
+        r"\buten\s+(?:å\s+)?søk(?:e|nad)",
+        r"\bikke\s+søknadsplikt",
     ],
     "ulovlighetsoppfoelging": [
         r"\bulovlig(?:het)?",
@@ -199,9 +69,6 @@ THEME_KEYWORDS = {
         r"\btvangsmulkt",
         r"\bovertredelsesgebyr",
         r"\btilbakeføring",
-    ],
-    "tilsyn": [
-        r"\btilsyn(?:et|splikt|srapport|smyndighet)",
     ],
     "avstand-hovedregel": [
         r"\bavstand\s+(?:til|fra)\s+(?:nabo|grense)",
@@ -211,43 +78,6 @@ THEME_KEYWORDS = {
     "avstand-spesialtiltak": [
         r"\bavstand.*(?:garasje|carport|bod|uthus)",
         r"\b1\s+meter\s+(?:fra|til)\s+(?:nabo|grense)",
-    ],
-    "bruksendring": [
-        r"\bbruksendring",
-        r"\bendre\s+bruk\b",
-    ],
-    "eksisterende-byggverk": [
-        r"\beksisterende\s+(?:bygg|bebyggelse)",
-        r"\btiltak\s+på\s+eksisterende",
-        r"\bpåbygg",
-        r"\btilbygg",
-    ],
-    "estetikk": [
-        r"\bestetik",
-        r"\bvisuell(?:e|t)?\s+kvalitet",
-        r"\barkitektonisk",
-    ],
-    "fradeling": [
-        r"\bfradeling",
-        r"\bgrensejustering",
-        r"\boppmåling",
-    ],
-    "frittliggende-smaabygg": [
-        r"\bfrittliggende",
-        r"\bsmåbygg",
-        r"\bbod\b",
-        r"\buthus\b",
-    ],
-    "gebyr": [
-        r"\bgebyr(?:et|ene|fastsettelse)",
-        r"\bbetalingsregulativ",
-    ],
-    "grad-av-utnytting": [
-        r"\butnyttingsgrad",
-        r"\bBYA\b",
-        r"\bBRA\b",
-        r"\bbebygd\s+areal",
-        r"\bbruksareal",
     ],
     "infrastruktur-tilknytning": [
         r"\btilknytningsplikt",
@@ -259,62 +89,25 @@ THEME_KEYWORDS = {
     "midlertidige-tiltak": [
         r"\bmidlertidig(?:e)?\s+(?:tiltak|bygg|konstruksjon|tillatelse)",
     ],
-    "nabovarsling": [
-        r"\bnabovars(?:el|ling)",
-        r"\bnabosamtykke",
-    ],
-    "nabosamtykke-plassering": [
-        r"\bnabosamtykke.*plassering",
-        r"\bsamtykke.*nabo.*(?:avstand|grense)",
-    ],
-    "naturfare": [
-        r"\bnaturfare",
-        r"\bflom(?:fare)?",
-        r"\bskredfare",
-        r"\bkvikkleire",
-        r"\bgrunnforhold",
-    ],
-    "rekkefolgekrav": [
-        r"\brekkefølgekrav",
-        r"\brekkefølgebestemmelse",
-    ],
     "bortfall-av-tillatelse": [
         r"\bbortfall\b.*\btillatelse",
         r"\btillatelse.*bortfal",
         r"\b3\s+år\b.*\btillatelse",
-    ],
-    "reguleringsplan": [
-        r"\breguleringsplan",
-        r"\bdetaljregulering",
-        r"\bomraderegulering",
-    ],
-    "kommuneplan": [
-        r"\bkommuneplan",
-        r"\barealdel",
-    ],
-    "innsigelse": [
-        r"\binnsigelse",
-        r"\bmekling\b",
     ],
     "medvirkning": [
         r"\bmedvirkning",
         r"\bhøring\b",
         r"\boffentlig\s+ettersyn",
     ],
-    "midlertidig-forbud": [
-        r"\bmidlertidig\s+forbud",
+    "statlig-planlegging": [
+        r"\bstatlig\s+(?:plan|regulering|arealplan)",
     ],
     "konsekvensutredning": [
         r"\bkonsekvensutredning",
         r"\bKU\b",
     ],
-    "innlosning": [
-        r"\binnløsning",
-        r"\berstatning\b",
-        r"\bekspropriasjon",
-    ],
-    "statlig-planlegging": [
-        r"\bstatlig\s+(?:plan|regulering|arealplan)",
+    "midlertidig-forbud": [
+        r"\bmidlertidig\s+forbud",
     ],
 }
 
@@ -361,7 +154,6 @@ def analyze_edge_coverage(hg: dict) -> dict:
             for c in edge.get("concepts", []):
                 section_concepts[sid].add(c)
 
-    # Classify each law section
     orphaned = []
     under_connected = []
     moderate = []
@@ -372,6 +164,7 @@ def analyze_edge_coverage(hg: dict) -> dict:
         entry = {
             "id": nid,
             "label": node.get("label", ""),
+            "title": node.get("title", ""),
             "law": classify_law(nid),
             "chapter": extract_chapter(nid),
             "edge_count": edge_count,
@@ -431,13 +224,11 @@ def extract_fulltext_xrefs(hg: dict) -> dict:
                 refs.add(ref_id)
 
         # Extract PBL references (context-aware: skip non-PBL contexts)
-        # Build set of positions where non-PBL context starts
         non_pbl_positions = set()
         for m in RE_NON_PBL_CONTEXT.finditer(full_text):
-            non_pbl_positions.add(m.end() - 1)  # position of the § character
+            non_pbl_positions.add(m.end() - 1)
 
         for m in RE_PARAGRAPH.finditer(full_text):
-            # Skip if this § is part of a non-PBL context
             para_pos = full_text.rfind("§", 0, m.start() + 2)
             if para_pos in non_pbl_positions:
                 continue
@@ -455,10 +246,9 @@ def extract_fulltext_xrefs(hg: dict) -> dict:
 
         # Extract jf. references
         for m in RE_JF_REF.finditer(full_text):
-            # Check context
             prefix_text = full_text[max(0, m.start() - 80):m.start()]
             if RE_SAK10.search(prefix_text) or RE_TEK.search(prefix_text):
-                continue  # handled above
+                continue
             ref_id = f"lov:pbl§{m.group(1)}"
             if ref_id != nid and ref_id in all_law_ids:
                 refs.add(ref_id)
@@ -470,32 +260,47 @@ def extract_fulltext_xrefs(hg: dict) -> dict:
 
 
 def suggest_themes_for_section(full_text: str) -> list[str]:
-    """Suggest themes based on keyword matching in full_text."""
+    """Suggest themes based on THEME_REGEX (from build_hypergraph.py) + THEME_KEYWORDS."""
     if not full_text:
         return []
+    suggestions = set()
+
+    # First: use THEME_REGEX from build_hypergraph.py (authoritative patterns)
+    for theme_id, pattern in THEME_REGEX.items():
+        if theme_id in REMOVED_THEMES:
+            continue
+        if re.search(pattern, full_text, re.IGNORECASE):
+            suggestions.add(theme_id)
+
+    # Second: supplement with THEME_KEYWORDS (broader matching for non-THEME_REGEX themes)
     text_lower = full_text.lower()
-    suggestions = []
     for theme, patterns in THEME_KEYWORDS.items():
+        if theme in REMOVED_THEMES or theme in suggestions:
+            continue
         for pattern in patterns:
             if re.search(pattern, text_lower):
-                suggestions.append(theme)
+                suggestions.add(theme)
                 break
+
     return sorted(suggestions)
 
 
 def suggest_concepts_for_section(full_text: str) -> list[str]:
-    """Suggest concepts based on KNOWN_CONCEPTS regex matching in full_text."""
+    """Suggest concepts using KNOWN_CONCEPTS from build_hypergraph.py."""
     if not full_text:
         return []
     concepts = []
     for concept_id, pattern in KNOWN_CONCEPTS.items():
-        if re.search(pattern, full_text):
-            concepts.append(f"begrep:{concept_id}")
+        full_id = f"begrep:{concept_id}"
+        if full_id in ABSORBED_CONCEPTS or full_id in REMOVED_CONCEPTS:
+            continue
+        if re.search(pattern, full_text, re.IGNORECASE):
+            concepts.append(full_id)
     return sorted(concepts)
 
 
 def find_inconsistencies(coverage: dict) -> list[dict]:
-    """Find data inconsistencies (e.g. has_documents=true but 0 edges)."""
+    """Find data inconsistencies."""
     issues = []
     for entry in coverage["orphaned"]:
         if entry["has_documents"]:
@@ -538,7 +343,7 @@ def build_report(hg: dict) -> dict:
         if concepts:
             suggested_concepts[entry["id"]] = concepts
 
-    # Also suggest for under-connected (they may benefit from additional themes)
+    # Also suggest for under-connected sections
     for entry in coverage["under_connected"]:
         node = nodes[entry["id"]]
         full_text = node.get("full_text", "")
@@ -549,7 +354,6 @@ def build_report(hg: dict) -> dict:
             if new_themes:
                 suggested_themes[entry["id"]] = new_themes
 
-    # Per-law summary
     total = len(coverage["orphaned"]) + len(coverage["under_connected"]) + \
             len(coverage["moderate"]) + len(coverage["well_covered"])
 
@@ -570,9 +374,11 @@ def build_report(hg: dict) -> dict:
             if total_law > 0 else 0,
         }
 
-    # Count orphaned with full_text
     orphaned_with_text = sum(1 for e in coverage["orphaned"] if e["has_full_text"])
     orphaned_with_xrefs = sum(1 for e in coverage["orphaned"] if e["id"] in xrefs)
+
+    # Hypergraph metadata for comparison across runs
+    hg_stats = hg.get("stats", {})
 
     summary = {
         "total_sections": total,
@@ -590,6 +396,13 @@ def build_report(hg: dict) -> dict:
 
     return {
         "generated": str(date.today()),
+        "hypergraph_generated": hg.get("generated", "unknown"),
+        "hypergraph_stats": {
+            "total_nodes": hg_stats.get("total_nodes", len(hg["nodes"])),
+            "hyperedges": hg_stats.get("hyperedges", len(hg["hyperedges"])),
+            "themes": hg_stats.get("themes", "?"),
+            "concepts": hg_stats.get("concepts", "?"),
+        },
         "summary": summary,
         "by_law": by_law,
         "orphaned_sections": coverage["orphaned"],
@@ -605,10 +418,14 @@ def print_report(report: dict):
     """Print human-readable report to terminal."""
     s = report["summary"]
     bl = report["by_law"]
+    hs = report["hypergraph_stats"]
 
     print("=" * 60)
     print("  BYGGSOK HYPERGRAF — DIAGNOSE")
     print(f"  Generert: {report['generated']}")
+    print(f"  Hypergraf: {report['hypergraph_generated']} "
+          f"({hs['total_nodes']} noder, {hs['hyperedges']} kanter, "
+          f"{hs['themes']} temaer, {hs['concepts']} konsepter)")
     print("=" * 60)
 
     print(f"\nSAMMENDRAG")
@@ -627,14 +444,14 @@ def print_report(report: dict):
     print(f"\nKRITISKE FUNN:")
     if report["data_inconsistencies"]:
         for issue in report["data_inconsistencies"]:
-            print(f"  • {issue['section']}: {issue['description']}")
+            print(f"  * {issue['section']}: {issue['description']}")
     else:
-        print(f"  • Ingen datainkonsistenser funnet")
+        print(f"  * Ingen datainkonsistenser funnet")
 
-    print(f"  • {s['orphaned_with_full_text']} isolerte paragrafer har full_text → kan auto-tagges")
-    print(f"  • {s['orphaned_with_xrefs']} isolerte paragrafer har kryssreferanser i full_text")
-    print(f"  • {s['suggested_theme_count']} isolerte/under-connected paragrafer fikk tema-forslag")
-    print(f"  • {s['suggested_concept_count']} isolerte paragrafer fikk begrep-forslag")
+    print(f"  * {s['orphaned_with_full_text']} isolerte paragrafer har full_text (kan auto-tagges)")
+    print(f"  * {s['orphaned_with_xrefs']} isolerte paragrafer har kryssreferanser i full_text")
+    print(f"  * {s['suggested_theme_count']} paragrafer fikk tema-forslag")
+    print(f"  * {s['suggested_concept_count']} isolerte paragrafer fikk begrep-forslag")
 
     # Group orphaned by law and chapter
     print(f"\nISOLERTE PARAGRAFER ({s['orphaned']} stk):")
@@ -650,12 +467,12 @@ def print_report(report: dict):
             entries = by_chapter[ch]
             ids = ", ".join(e["id"].split("§")[1] for e in entries)
             has_text = sum(1 for e in entries if e["has_full_text"])
-            print(f"    Kap {ch:>2s}: §§ {ids} ({has_text}/{len(entries)} med full_text)")
+            print(f"    Kap {ch:>2s}: {ids} ({has_text}/{len(entries)} med full_text)")
 
     # Show theme suggestions (first 20)
     st = report["suggested_themes"]
     if st:
-        print(f"\nFORESLÅTTE TEMAER (viser {min(20, len(st))} av {len(st)}):")
+        print(f"\nFORESLATTE TEMAER (viser {min(20, len(st))} av {len(st)}):")
         for i, (sid, themes) in enumerate(sorted(st.items())):
             if i >= 20:
                 print(f"  ... og {len(st) - 20} til")
@@ -672,7 +489,7 @@ def print_report(report: dict):
             if i >= 15:
                 print(f"  ... og {len(orphaned_xrefs) - 15} til")
                 break
-            print(f"  {sid} → {', '.join(refs)}")
+            print(f"  {sid} -> {', '.join(refs)}")
 
     # Summary of cross-reference statistics
     total_xrefs = sum(len(v) for v in xrefs.values())
