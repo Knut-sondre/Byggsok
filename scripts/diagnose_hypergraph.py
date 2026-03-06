@@ -29,14 +29,25 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_hypergraph import (
     KNOWN_CONCEPTS,
     THEME_REGEX,
-    ABSORBED_CONCEPTS,
-    REMOVED_THEMES,
-    REMOVED_CONCEPTS,
     RE_PARAGRAPH,
     RE_SAK10,
     RE_TEK,
     RE_NON_PBL_CONTEXT,
 )
+
+# These may not exist on all branches — provide defaults
+try:
+    from build_hypergraph import ABSORBED_CONCEPTS
+except ImportError:
+    ABSORBED_CONCEPTS = frozenset()
+try:
+    from build_hypergraph import REMOVED_THEMES
+except ImportError:
+    REMOVED_THEMES = set()
+try:
+    from build_hypergraph import REMOVED_CONCEPTS
+except ImportError:
+    REMOVED_CONCEPTS = frozenset()
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 HYPERGRAPH_FILE = BASE_DIR / "hypergraph.json"

@@ -135,6 +135,15 @@ class HypergraphQuery:
         for edge in edges:
             theme_ids.update(edge.get("themes", []))
             concept_ids.update(edge.get("concepts", []))
+
+        # Merge node-level detected themes/concepts (from fulltext enrichment)
+        for dt in node.get("detected_themes", []):
+            tid = f"tema:{dt}" if not dt.startswith("tema:") else dt
+            theme_ids.add(tid)
+        for dc in node.get("detected_concepts", []):
+            cid = dc if dc.startswith("begrep:") else f"begrep:{dc}"
+            concept_ids.add(cid)
+
         result["themes"] = [self._nodes_by_id[t] for t in sorted(theme_ids) if t in self._nodes_by_id]
         result["concepts"] = [self._nodes_by_id[c] for c in sorted(concept_ids) if c in self._nodes_by_id]
 
@@ -243,11 +252,18 @@ class HypergraphQuery:
         result["documents"] = docs
         result["document_count"] = len(docs)
 
-        # Collect all sections referenced by documents in this theme
+        # Collect sections from edge-based theme links
         section_ids = set()
         for edge in self._edges_by_theme.get(theme, []):
             for s in edge.get("sections", []):
                 section_ids.add(s["id"] if isinstance(s, dict) else s)
+
+        # Also include sections with this theme via fulltext detection
+        theme_bare = theme.replace("tema:", "")
+        for node_item in self._nodes_by_type.get("law_section", []):
+            if theme_bare in node_item.get("detected_themes", []):
+                section_ids.add(node_item["id"])
+
         result["sections"] = [
             self._nodes_by_id[s] for s in sorted(section_ids) if s in self._nodes_by_id
         ]
