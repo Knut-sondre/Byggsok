@@ -141,6 +141,21 @@ def _parse_response(text: str, valid_ids: set[str]) -> list[str]:
     return result[:5]
 
 
+VALID_THEMES = [
+    "ansvarsrett", "arealformaal", "avstand-hovedregel", "avstand-spesialtiltak",
+    "bortfall-av-tillatelse", "bruksendring", "dispensasjon",
+    "eksisterende-byggverk", "ferdigattest", "fradeling", "grad-av-utnytting",
+    "hensynssone", "hovedombygging", "igangsettingstillatelse",
+    "infrastruktur-tilknytning", "kommuneplan", "konsekvensutredning",
+    "medvirkning", "midlertidig-brukstillatelse", "midlertidig-forbud",
+    "midlertidige-tiltak", "naturfare", "overgangsbestemmelser", "plankrav",
+    "rammetillatelse", "reguleringsplan", "rekkefolgekrav", "saksbehandling",
+    "soknadsplikt", "statlig-planlegging", "strandsone", "tilsyn",
+    "tiltaksklasse", "ulovlighetsoppfoelging", "universell-utforming",
+    "unntak-soknadsplikt",
+]
+
+
 def classification_context() -> tuple[str, set[str]]:
     """Return the section list prompt and valid IDs for external classification.
 
@@ -153,10 +168,50 @@ def classification_context() -> tuple[str, set[str]]:
 
     Example workflow for Claude Code:
         context, valid_ids = classification_context()
-        # Claude Code reads context, identifies relevant sections
-        # Then calls resolve_sections() with the IDs
+        # Claude Code reads context, identifies relevant sections and themes
+        # Then calls resolve_question_ranked() with sections + themes
     """
     return build_section_context(), _valid_section_ids()
+
+
+def theme_context() -> str:
+    """Return the theme list for LLM classification.
+
+    The LLM should pick 1-3 themes that best match the question,
+    in addition to classifying sections.
+    """
+    lines = ["=== Temaer ==="]
+    for theme_id in VALID_THEMES:
+        lines.append(f"  {theme_id}")
+    return "\n".join(lines)
+
+
+def parse_themes(text: str) -> list[str]:
+    """Parse theme IDs from LLM output. Validates against known themes."""
+    text = text.strip()
+    start = text.find("[")
+    end = text.rfind("]")
+    if start == -1 or end == -1:
+        return []
+
+    try:
+        raw = json.loads(text[start:end + 1])
+    except json.JSONDecodeError:
+        return []
+
+    if not isinstance(raw, list):
+        return []
+
+    result = []
+    for item in raw:
+        if not isinstance(item, str):
+            continue
+        # Strip tema: prefix if present
+        bare = item.replace("tema:", "")
+        if bare in VALID_THEMES and bare not in result:
+            result.append(bare)
+
+    return result[:3]
 
 
 def parse_classification(text: str) -> list[str]:

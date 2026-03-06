@@ -503,6 +503,135 @@ class HypergraphQuery:
                 logger.warning("Paragraf %s finnes ikke i hypergrafen", sid)
         return results
 
+    def resolve_question_ranked(
+        self,
+        section_ids: list[str],
+        theme_ids: list[str] | None = None,
+        *,
+        limit: int = 15,
+    ) -> list[dict]:
+        """Resolve pre-classified sections + themes to ranked documents.
+
+        Scores each document on three dimensions:
+        1. Section overlap — how many classified sections it connects to
+        2. Relation type — 'tolker' counts more than 'utfyller'/'refererer'
+        3. Theme match — documents tagged with the classified themes rank higher
+
+        Falls back to full unranked results if ranking yields no hits.
+
+        Args:
+            section_ids: Classified section IDs, e.g. ["lov:pbl§1-8", ...]
+            theme_ids: Optional classified theme IDs, e.g. ["strandsone", ...]
+            limit: Max documents to return (default 15)
+
+        Returns:
+            List of document dicts with 'relevance_score' and 'matched_sections',
+            sorted by score descending.
+        """
+        import logging
+        logger = logging.getLogger(__name__)
+
+        target_sections = set(section_ids)
+        target_themes = set()
+        if theme_ids:
+            target_themes = {
+                t if t.startswith("tema:") else f"tema:{t}"
+                for t in theme_ids
+            }
+
+        # Relation weights
+        RELATION_WEIGHT = {
+            "tolker": 3,
+            "hjemmel": 2,
+            "utfyller": 1,
+            "veileder": 1,
+            "anvender": 1,
+            "refererer": 0,
+            "forarbeid-til": 1,
+        }
+
+        # Collect candidate documents from all classified sections
+        scored: dict[str, dict] = {}
+        for sec_id in target_sections:
+            for edge in self._edges_by_section.get(sec_id, []):
+                doc_id = edge["document"]
+                if doc_id not in scored:
+                    scored[doc_id] = {
+                        "overlap": 0,
+                        "relation_score": 0,
+                        "theme_score": 0,
+                        "matched_sections": [],
+                        "edge": edge,
+                    }
+
+                entry = scored[doc_id]
+
+                # 1. Section overlap
+                edge_sections = {
+                    s["id"] if isinstance(s, dict) else s
+                    for s in edge.get("sections", [])
+                }
+                overlap = target_sections & edge_sections
+                entry["overlap"] = len(overlap)
+                entry["matched_sections"] = sorted(overlap)
+
+                # 2. Relation type score (sum of weights for matched sections)
+                rel_sum = 0
+                for s in edge.get("sections", []):
+                    s_id = s["id"] if isinstance(s, dict) else s
+                    if s_id in target_sections:
+                        rel = s.get("relation", "refererer") if isinstance(s, dict) else "refererer"
+                        rel_sum += RELATION_WEIGHT.get(rel, 0)
+                entry["relation_score"] = rel_sum
+
+                # 3. Theme match
+                if target_themes:
+                    edge_themes = set(edge.get("themes", []))
+                    theme_overlap = len(target_themes & edge_themes)
+                    entry["theme_score"] = theme_overlap
+
+        if not scored:
+            logger.info("Ingen dokumenter funnet for %s, faller tilbake til resolve_sections", section_ids)
+            return self.resolve_sections(section_ids)
+
+        # Compute final score
+        results = []
+        for doc_id, entry in scored.items():
+            doc_node = self._nodes_by_id.get(doc_id)
+            if not doc_node:
+                continue
+
+            score = (
+                entry["overlap"] * 3
+                + entry["relation_score"] * 2
+                + entry["theme_score"] * 5
+            )
+
+            result = dict(doc_node)
+            result["relevance_score"] = score
+            result["matched_sections"] = entry["matched_sections"]
+            results.append(result)
+
+        results.sort(key=lambda d: d["relevance_score"], reverse=True)
+
+        # Fallback: if top results are all low-scoring, include full section results
+        if results and results[0]["relevance_score"] <= 2:
+            logger.info(
+                "Lav score for toppresultat (%d), faller tilbake til fullt søk",
+                results[0]["relevance_score"],
+            )
+            return self.resolve_sections(section_ids)
+
+        top = results[:limit]
+        logger.info(
+            "Rangerte %d dokumenter for %s (tema: %s), returnerer topp %d (score %d-%d)",
+            len(results), section_ids, theme_ids or [],
+            len(top),
+            top[0]["relevance_score"] if top else 0,
+            top[-1]["relevance_score"] if top else 0,
+        )
+        return top
+
     def resolve_question(
         self,
         question: str,
@@ -515,10 +644,10 @@ class HypergraphQuery:
         Uses Anthropic API for LLM classification. Requires ANTHROPIC_API_KEY.
 
         For use without API key (e.g. from Claude Code), use:
-            1. classifier.classification_context() — get section list
-            2. Classify the question yourself
-            3. classifier.parse_classification() — validate the IDs
-            4. hg.resolve_sections() — look up in hypergraph
+            1. classifier.classification_context() + theme_context()
+            2. Classify the question to sections + themes yourself
+            3. classifier.parse_classification() + parse_themes()
+            4. hg.resolve_question_ranked(sections, themes)
         """
         from byggsok.classifier import classify
 
