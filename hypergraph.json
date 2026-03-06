@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1474,
+    "total_nodes": 1472,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -57,7 +57,7 @@
     "law_sections_with_documents": 262,
     "law_sections_without_documents": 227,
     "themes": 36,
-    "concepts": 95,
+    "concepts": 93,
     "law_texts": 36,
     "regulation_texts": 36,
     "preparatory_works": 7,
@@ -2000,11 +2000,6 @@
       "label": "Romhojde"
     },
     {
-      "id": "begrep:sakskostnader",
-      "type": "concept",
-      "label": "Sakskostnader"
-    },
-    {
       "id": "begrep:samordningsplikt",
       "type": "concept",
       "label": "Samordningsplikt"
@@ -2133,11 +2128,6 @@
       "id": "begrep:vesentlig-endring",
       "type": "concept",
       "label": "Vesentlig Endring"
-    },
-    {
-      "id": "begrep:villrein",
-      "type": "concept",
-      "label": "Villrein"
     },
     {
       "id": "data:hr-2010-412-a",
@@ -34946,7 +34936,6 @@
         "begrep:klage",
         "begrep:kumulering",
         "begrep:omgjoering",
-        "begrep:sakskostnader",
         "begrep:tillatelse"
       ]
     },
@@ -35155,8 +35144,7 @@
         "begrep:fordel-ulempe-vurdering",
         "begrep:forvaltningsrett",
         "begrep:klage",
-        "begrep:omgjoering",
-        "begrep:villrein"
+        "begrep:omgjoering"
       ]
     },
     {
@@ -35235,8 +35223,7 @@
         "begrep:fortetting",
         "begrep:klage",
         "begrep:omgjoering",
-        "begrep:tillatelse",
-        "begrep:villrein"
+        "begrep:tillatelse"
       ]
     },
     {

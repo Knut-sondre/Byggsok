@@ -196,6 +196,9 @@ REMOVED_THEMES = {
     "nabosamtykke-plassering", "innsigelse", "innlosning",
 }
 
+# Concepts removed in v3.1 — too narrow or not operationally relevant.
+REMOVED_CONCEPTS = frozenset({"begrep:villrein", "begrep:sakskostnader"})
+
 # Canonical labels for all active themes (avoids .title() issues with Norwegian).
 THEME_LABELS = {
     "saksbehandling": "Saksbehandling",
@@ -378,7 +381,7 @@ def extract_concepts(text: str) -> list[str]:
         if re.search(pattern, text_lower if pattern[0] != "\\" or pattern[1] != "b" else text,
                       re.IGNORECASE):
             full_id = f"begrep:{concept_id}"
-            if full_id not in ABSORBED_CONCEPTS:
+            if full_id not in ABSORBED_CONCEPTS and full_id not in REMOVED_CONCEPTS:
                 found.append(full_id)
     return sorted(found)
 
@@ -892,7 +895,9 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
         # filtering out absorbed concepts (now themes)
         for c in (fm.get("concepts", []) or []):
             concept_id = f"begrep:{c}"
-            if concept_id not in concepts and concept_id not in ABSORBED_CONCEPTS:
+            if (concept_id not in concepts
+                    and concept_id not in ABSORBED_CONCEPTS
+                    and concept_id not in REMOVED_CONCEPTS):
                 concepts.append(concept_id)
         for c in concepts:
             if c not in nodes:
