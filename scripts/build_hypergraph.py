@@ -55,39 +55,29 @@ LAW_SOURCES = [
 
 # Known legal concepts to extract from document text.
 # Keys are canonical IDs, values are regex patterns to match in text.
+# NOTE: Concepts absorbed into themes (v3.1) are in THEME_REGEX below.
 KNOWN_CONCEPTS = {
-    "bruksendring": r"\bbruksendring(?:en|er)?\b",
-    "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
-    "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
-    "ferdigattest": r"\bferdigattest(?:en|er)?\b",
-    "midlertidig-brukstillatelse": r"\bmidlertidig(?:e)?\s+brukstillatelse\b",
+    # --- Existing concepts (not absorbed) ---
     "tvangsmulkt": r"\btvangsmulkt(?:en|er)?\b",
     "overtredelsesgebyr": r"\bovertredelsesgebyr(?:et|ene)?\b",
     "tilbakeforing": r"\btilbakeføring(?:en)?\b",
     "nabovarsling": r"\bnabovars(?:el|ling)(?:en)?\b",
     "nabosamtykke": r"\bnabosamtykke(?:t)?\b",
-    "tilsyn": r"\btilsyn(?:et|splikt|srapport)?\b",
-    "ansvarsrett": r"\bansvarsrett(?:en)?\b",
     "selvbygger": r"\bselvbygger(?:en|e)?\b",
-    "fradeling": r"\bfradeling(?:en|er|ssak)?\b",
     "grensejustering": r"\bgrensejustering(?:en)?\b",
     "terrenginngrep": r"\bterrenginngrep(?:et|ene)?\b",
     "stottemur": r"\bstøttemur(?:en|er)?\b",
     "boenhet": r"\bboenhet(?:en|er)?\b",
     "hybel": r"\bhybel(?:en|er|leilighet)?\b",
     "brannsikkerhet": r"\bbrann(?:sikkerhet|celle|krav)\b",
-    "naturfare": r"\bnaturfare(?:r)?\b",
     "kvikkleire": r"\bkvikkleire\b",
     "flom": r"\bflom(?:fare|vurdering|sone)?\b",
     "ras": r"\b(?:skred|ras)(?:fare|sikring|vurdering)?\b",
-    "strandsone": r"\bstrandsone(?:n|r)?\b|100-meters?beltet",
     "estetikk": r"\bestetik(?:k|ken)\b|visuelle?\s+kvalitet",
     "gesimshojde": r"\bgesimshøyde(?:n)?\b",
     "utnyttingsgrad": r"\butnyttingsgrad(?:en)?\b",
     "bya": r"\bBYA\b|bebygd\s+areal",
     "bra": r"\bBRA\b|bruksareal(?:et)?\b",
-    "plankrav": r"\bplankrav(?:et)?\b",
-    "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
     "utbyggingsavtale": r"\butbyggingsavtale(?:r|n)?\b",
     "gebyr": r"\bgebyr(?:et|ene|fastsettelse)?\b",
     "garasje": r"\bgarasje(?:n|r)?\b",
@@ -104,16 +94,10 @@ KNOWN_CONCEPTS = {
     "enkeltvedtak": r"\benkeltvedtak(?:et)?\b",
     "forvaltningsrett": r"\bforvaltnings(?:loven|rett(?:en)?)\b",
     "privatrettslig": r"\bprivatrettslig(?:e)?\s+forhold\b",
-    "eksisterende-byggverk": r"\beksisterende\s+(?:bygg(?:verk|ning)?|bebyggelse)\b",
     "tekniske-krav": r"\btekniske\s+krav\b",
     "samordningsplikt": r"\bsamordningsplikt(?:en)?\b",
-    "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
     "tiltaksbegrep": r"\btiltaksbegrepet?\b",
-    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
-    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
     "tillatelse": r"\btillatelse(?:n|r)?\b",
-    "rammetillatelse": r"\brammetillatelse(?:n|r)?\b",
-    "igangsettingstillatelse": r"\bigangsettingstillatelse(?:n|r)?\b",
     "forhandskonferanse": r"\bforhåndskonferanse(?:n|r)?\b",
     "refusjon": r"\brefusjon(?:en|er|skrav)?\b",
     "oppdeling-boenhet": r"\boppdeling\b.*\bboenhet\b|\boppdeling\b.*\bbruksenhet\b",
@@ -121,12 +105,138 @@ KNOWN_CONCEPTS = {
     "tilleggsdel": r"\btilleggsdel(?:en|er)?\b",
     "romhojde": r"\bromhøyde(?:n)?\b",
     "seksjonering": r"\bseksjonering(?:en)?\b",
-    "universell-utforming": r"\buniversell\s+utforming\b",
     "tilgjengelighet": r"\btilgjengelighet(?:en|skrav)?\b",
     "parkering": r"\bparkering(?:en|splass|snorm|skrav)?\b",
     "uteoppholdsareal": r"\buteoppholdsareal(?:et|ene)?\b",
     "byggegrense": r"\bbyggegrense(?:n|r)?\b",
     "tomtegrense": r"\btomtegrense(?:n|r)?\b",
+    "frittliggende-smaabygg": r"\bfrittliggende\b.*\bsmåbygg\b|\bfrittliggende\b.*\bbygg\b",
+    "fordel-ulempe-vurdering": r"\bfordel(?:er)?.*\bulempe(?:r)?\b",
+    "midlertidig-dispensasjon": r"\bmidlertidig(?:e)?\s+dispensasjon\b",
+    "byggetillatelse": r"\bbyggetillatelse(?:n|r)?\b",
+    "fortetting": r"\bfortetting(?:en)?\b",
+    "etterhaandssoknad": r"\betterhåndssøknad\b",
+    "omgjoering": r"\bomgjøring(?:en)?\b",
+    "LNF-omraade": r"\bLNF-område\b|\bLNF-formål\b",
+    # --- New concepts (v3.1) ---
+    "vedlikehold": r"\bvedlikehold(?:et|sarbeid)?\b",
+    "paabygg": r"\bpåbygg(?:et|ing)?\b",
+    "vesentlig-endring": r"\bvesentlig(?:e)?\s+endring(?:er)?\b",
+    "gjennomfoeringsplan": r"\bgjennomføringsplan(?:en)?\b",
+    "baerende-konstruksjon": r"\bbærende\s+konstruksjon(?:er)?\b",
+    "brannskille": r"\bbrannskille(?:t|r)?\b|\bbranncelle(?:r)?\b",
+    "oppholdsrom": r"\boppholdsrom(?:met)?\b",
+    "vaatrom": r"\bvåtrom(?:met)?\b",
+    "kumulering": r"\bkumuler(?:ing|ende|t)\b|\bkumulative?\b",
+    "moenehoyde": r"\bmønehøyde(?:n)?\b",
+    "riving": r"\briving(?:en|stillatelse)?\b|\brive\b",
+    "overvann": r"\bovervann(?:s(?:håndtering|tiltak))?\b",
+    "avkjoersel": r"\bavkjørsel(?:en|er)?\b",
+    "driftsbygg": r"\bdriftsbygg(?:ning)?\b",
+    "solceller": r"\bsolcelle(?:r|anlegg|panel)?\b",
+    "ildsted": r"\bildsted(?:et|er)?\b",
+    "varmepumpe": r"\bvarmepumpe(?:n|r)?\b",
+    "radon": r"\bradon(?:tiltak|sikring)?\b",
+    "forurenset-grunn": r"\bforurenset(?:e)?\s+grunn\b",
+    "takhoyde": r"\btakhøyde(?:n)?\b",
+    "preakseptert-ytelse": r"\bpreakseptert(?:e)?\s+ytelse(?:r)?\b",
+    "tilfluktsrom": r"\btilfluktsrom(?:met)?\b",
+    "flomvei": r"\bflomvei(?:er)?\b",
+    "klage": r"\bklage(?:n|r|frist|rett|behandling)?\b",
+    "teknisk-installasjon": r"\bteknisk(?:e)?\s+installasjon(?:er)?\b",
+    "energikrav": r"\benergikrav(?:et|ene)?\b|\benergirammer?\b",
+    "kontroll": r"\buavhengig\s+kontroll\b|\bobligatorisk\s+kontroll\b",
+    "fasadeendring": r"\bfasadeendring(?:er)?\b",
+    "stormflo": r"\bstormflo\b",
+    "fjernvarme": r"\bfjernvarme(?:tilknytning)?\b",
+    "avfallsplan": r"\bavfallsplan(?:en)?\b",
+    "SEFRAK": r"\bSEFRAK\b",
+    "legalitetsprinsippet": r"\blegalitetsprinsippet?\b",
+    "innsigelse": r"\binnsigelse(?:n|r)?\b",
+}
+
+# Regex patterns for themes absorbed from concepts (v3.1).
+# These were previously in KNOWN_CONCEPTS as begrep:X but are now tema:X.
+# Matches produce theme tags instead of concept tags.
+THEME_REGEX = {
+    "bruksendring": r"\bbruksendring(?:en|er)?\b",
+    "soknadsplikt": r"\bsøknadsplikt(?:en|ig|ige)?\b",
+    "dispensasjon": r"\bdispensasjon(?:en|er|søknad)?\b",
+    "ferdigattest": r"\bferdigattest(?:en|er)?\b",
+    "midlertidig-brukstillatelse": r"\bmidlertidig(?:e)?\s+brukstillatelse\b",
+    "tilsyn": r"\btilsyn(?:et|splikt|srapport)?\b",
+    "ansvarsrett": r"\bansvarsrett(?:en)?\b",
+    "fradeling": r"\bfradeling(?:en|er|ssak)?\b",
+    "strandsone": r"\bstrandsone(?:n|r)?\b|100-meters?beltet",
+    "naturfare": r"\bnaturfare(?:r)?\b",
+    "plankrav": r"\bplankrav(?:et)?\b",
+    "rekkefolgekrav": r"\brekkefølgekrav(?:et)?\b",
+    "eksisterende-byggverk": r"\beksisterende\s+(?:bygg(?:verk|ning)?|bebyggelse)\b",
+    "overgangsbestemmelser": r"\bovergangsbestemmelse(?:r|n)?\b",
+    "kommuneplan": r"\bkommuneplan(?:en|ens?)?\b",
+    "reguleringsplan": r"\breguleringsplan(?:en|er)?\b",
+    "rammetillatelse": r"\brammetillatelse(?:n|r)?\b",
+    "igangsettingstillatelse": r"\bigangsettingstillatelse(?:n|r)?\b",
+    "universell-utforming": r"\buniversell\s+utforming\b",
+    "grad-av-utnytting": r"\bgrad\s+av\s+utnytting\b|\butnyttingsgrad(?:en)?\b",
+    "hovedombygging": r"\bhovedomb(?:ygging|ygning)(?:en)?\b",
+    "arealformaal": r"\barealformål(?:et|ene)?\b",
+    "hensynssone": r"\bhensynssone(?:n|r)?\b",
+    "tiltaksklasse": r"\btiltaksklasse(?:n|r)?\b",
+}
+
+# Concept IDs absorbed into themes (v3.1). These should NOT appear as begrep:X.
+# Derived from THEME_REGEX keys — any concept with a matching theme is absorbed.
+ABSORBED_CONCEPTS = frozenset(f"begrep:{k}" for k in THEME_REGEX)
+
+# Themes removed in v3.1 — these should NOT produce theme nodes.
+# Documents tagged with these will keep their concept links.
+REMOVED_THEMES = {
+    "gebyr", "estetikk", "nabovarsling", "frittliggende-smaabygg",
+    "nabosamtykke-plassering", "innsigelse", "innlosning",
+}
+
+# Concepts removed in v3.1 — too narrow or not operationally relevant.
+REMOVED_CONCEPTS = frozenset({"begrep:villrein", "begrep:sakskostnader"})
+
+# Canonical labels for all active themes (avoids .title() issues with Norwegian).
+THEME_LABELS = {
+    "saksbehandling": "Saksbehandling",
+    "soknadsplikt": "Søknadsplikt",
+    "plankrav": "Plankrav",
+    "dispensasjon": "Dispensasjon",
+    "infrastruktur-tilknytning": "Infrastruktur Tilknytning",
+    "ansvarsrett": "Ansvarsrett",
+    "ulovlighetsoppfoelging": "Ulovlighetsoppfølging",
+    "avstand-hovedregel": "Avstand Hovedregel",
+    "strandsone": "Strandsone",
+    "bruksendring": "Bruksendring",
+    "ferdigattest": "Ferdigattest",
+    "unntak-soknadsplikt": "Unntak Søknadsplikt",
+    "eksisterende-byggverk": "Eksisterende Byggverk",
+    "tilsyn": "Tilsyn",
+    "grad-av-utnytting": "Grad av Utnytting",
+    "fradeling": "Fradeling",
+    "midlertidige-tiltak": "Midlertidige Tiltak",
+    "naturfare": "Naturfare",
+    "avstand-spesialtiltak": "Avstand Spesialtiltak",
+    "bortfall-av-tillatelse": "Bortfall av Tillatelse",
+    "rekkefolgekrav": "Rekkefølgekrav",
+    "reguleringsplan": "Reguleringsplan",
+    "kommuneplan": "Kommuneplan",
+    "medvirkning": "Medvirkning",
+    "statlig-planlegging": "Statlig Planlegging",
+    "konsekvensutredning": "Konsekvensutredning",
+    "midlertidig-forbud": "Midlertidig Forbud",
+    "rammetillatelse": "Rammetillatelse",
+    "igangsettingstillatelse": "Igangsettingstillatelse",
+    "midlertidig-brukstillatelse": "Midlertidig Brukstillatelse",
+    "overgangsbestemmelser": "Overgangsbestemmelser",
+    "universell-utforming": "Universell Utforming",
+    "hovedombygging": "Hovedombygging",
+    "arealformaal": "Arealformål",
+    "hensynssone": "Hensynssone",
+    "tiltaksklasse": "Tiltaksklasse",
 }
 
 
@@ -260,14 +370,58 @@ def extract_tek(text: str) -> list[str]:
 
 
 def extract_concepts(text: str) -> list[str]:
-    """Extract known legal concepts from text."""
+    """Extract known legal concepts from text.
+
+    Concepts absorbed into themes (v3.1) are excluded — they are
+    detected via extract_themes_from_text() instead.
+    """
     text_lower = text.lower()
     found = []
     for concept_id, pattern in KNOWN_CONCEPTS.items():
         if re.search(pattern, text_lower if pattern[0] != "\\" or pattern[1] != "b" else text,
                       re.IGNORECASE):
-            found.append(f"begrep:{concept_id}")
+            full_id = f"begrep:{concept_id}"
+            if full_id not in ABSORBED_CONCEPTS and full_id not in REMOVED_CONCEPTS:
+                found.append(full_id)
     return sorted(found)
+
+
+def extract_themes_from_text(text: str) -> list[str]:
+    """Extract theme IDs from text using THEME_REGEX patterns.
+
+    Returns theme IDs (without 'tema:' prefix) for themes detected in text.
+    Used for absorbed concepts that are now themes.
+    """
+    found = []
+    for theme_id, pattern in THEME_REGEX.items():
+        if re.search(pattern, text, re.IGNORECASE):
+            found.append(theme_id)
+    return sorted(found)
+
+
+def _theme_label(theme_id: str) -> str:
+    """Get canonical label for a theme, falling back to title-cased ID."""
+    return THEME_LABELS.get(theme_id, theme_id.replace("-", " ").title())
+
+
+def _ensure_theme_node(theme_id: str, nodes: dict):
+    """Ensure a theme node exists, creating it if needed. Skips removed themes."""
+    if theme_id in REMOVED_THEMES:
+        return
+    tnid = f"tema:{theme_id}"
+    if tnid not in nodes:
+        nodes[tnid] = {
+            "id": tnid,
+            "type": "theme",
+            "label": _theme_label(theme_id),
+            "description": "",
+            "paragraphs": [],
+        }
+
+
+def _filter_themes(theme_ids: list[str]) -> list[str]:
+    """Filter out removed themes from a theme ID list."""
+    return [t for t in theme_ids if t not in REMOVED_THEMES]
 
 
 def extract_cross_refs(text: str, own_ref: str) -> list[str]:
@@ -322,8 +476,10 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
     # Register all file IDs so cross-references can resolve across sources
     all_files_def.update(files_def)
 
-    # Theme nodes
+    # Theme nodes (skip removed themes)
     for theme_id, theme_info in themes_def.items():
+        if theme_id in REMOVED_THEMES:
+            continue
         nid = f"tema:{theme_id}"
         if nid not in nodes:
             nodes[nid] = {
@@ -428,6 +584,16 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                 }
             section_ids.append(tek_id)
 
+        # Enrich with regex-detected themes from body text
+        seen_themes = set(theme_ids)
+        for tid in extract_themes_from_text(text):
+            if tid not in seen_themes:
+                seen_themes.add(tid)
+                theme_ids.append(tid)
+
+        # Filter out removed themes (v3.1)
+        theme_ids = _filter_themes(theme_ids)
+
         # Create concept nodes
         for c in concepts:
             if c not in nodes:
@@ -438,18 +604,9 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
                     "label": label,
                 }
 
-        # Create theme nodes for all themes
+        # Ensure theme nodes exist
         for tid in theme_ids:
-            tnid = f"tema:{tid}"
-            if tnid not in nodes and tid in themes_def:
-                tinfo = themes_def[tid]
-                nodes[tnid] = {
-                    "id": tnid,
-                    "type": "theme",
-                    "label": tinfo["title"],
-                    "description": tinfo.get("description", ""),
-                    "paragraphs": tinfo.get("paragraphs", []),
-                }
+            _ensure_theme_node(tid, nodes)
 
         # Build hyperedge for this document — with typed relations
         theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
@@ -480,6 +637,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
 
 
 # === Mapping from KDD topic keywords to existing theme IDs ===
+# Updated for v3.1: removed themes are excluded, new themes added.
 KDD_TOPIC_TO_THEME = {
     "dispensasjon": "dispensasjon",
     "strandsone": "strandsone",
@@ -492,8 +650,8 @@ KDD_TOPIC_TO_THEME = {
     "infrastruktur": "infrastruktur-tilknytning",
     "teknisk infrastruktur": "infrastruktur-tilknytning",
     "allerede utført tiltak": "ulovlighetsoppfoelging",
-    "reguleringsplan": "plankrav",
-    "statlig reguleringsplan": "plankrav",
+    "reguleringsplan": "reguleringsplan",
+    "statlig reguleringsplan": "statlig-planlegging",
     "planbehandling": "plankrav",
     "arealforvaltning": "plankrav",
     "byggegrense": "strandsone",
@@ -504,16 +662,11 @@ KDD_TOPIC_TO_THEME = {
     "bortfall-av-tillatelse": "bortfall-av-tillatelse",
     "bruksendring": "bruksendring",
     "eksisterende-byggverk": "eksisterende-byggverk",
-    "estetikk": "estetikk",
     "ferdigattest": "ferdigattest",
     "fradeling": "fradeling",
-    "frittliggende-smaabygg": "frittliggende-smaabygg",
-    "gebyr": "gebyr",
     "grad-av-utnytting": "grad-av-utnytting",
     "infrastruktur-tilknytning": "infrastruktur-tilknytning",
     "midlertidige-tiltak": "midlertidige-tiltak",
-    "nabosamtykke-plassering": "nabosamtykke-plassering",
-    "nabovarsling": "nabovarsling",
     "naturfare": "naturfare",
     "plankrav": "plankrav",
     "rekkefolgekrav": "rekkefolgekrav",
@@ -522,6 +675,16 @@ KDD_TOPIC_TO_THEME = {
     "tilsyn": "tilsyn",
     "ulovlighetsoppfoelging": "ulovlighetsoppfoelging",
     "unntak-soknadsplikt": "unntak-soknadsplikt",
+    # New themes (v3.1)
+    "rammetillatelse": "rammetillatelse",
+    "igangsettingstillatelse": "igangsettingstillatelse",
+    "midlertidig-brukstillatelse": "midlertidig-brukstillatelse",
+    "overgangsbestemmelser": "overgangsbestemmelser",
+    "universell-utforming": "universell-utforming",
+    "hovedombygging": "hovedombygging",
+    "arealformaal": "arealformaal",
+    "hensynssone": "hensynssone",
+    "tiltaksklasse": "tiltaksklasse",
 }
 
 # === Cross-law reference mappings ===
@@ -712,23 +875,29 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             if theme and theme not in seen_themes:
                 seen_themes.add(theme)
                 theme_ids.append(theme)
-                # Ensure theme node exists
-                tnid = f"tema:{theme}"
-                if tnid not in nodes:
-                    nodes[tnid] = {
-                        "id": tnid,
-                        "type": "theme",
-                        "label": theme.replace("-", " ").title(),
-                        "description": "",
-                        "paragraphs": [],
-                    }
+
+        # Enrich with regex-detected themes from body text
+        for tid in extract_themes_from_text(body):
+            if tid not in seen_themes:
+                seen_themes.add(tid)
+                theme_ids.append(tid)
+
+        # Filter out removed themes (v3.1)
+        theme_ids = _filter_themes(theme_ids)
+
+        # Ensure theme nodes exist
+        for tid in theme_ids:
+            _ensure_theme_node(tid, nodes)
 
         # Extract concepts from body text (regex-based)
         concepts = extract_concepts(body)
-        # Merge with frontmatter concepts (from LLM enrichment)
+        # Merge with frontmatter concepts (from LLM enrichment),
+        # filtering out absorbed concepts (now themes)
         for c in (fm.get("concepts", []) or []):
             concept_id = f"begrep:{c}"
-            if concept_id not in concepts:
+            if (concept_id not in concepts
+                    and concept_id not in ABSORBED_CONCEPTS
+                    and concept_id not in REMOVED_CONCEPTS):
                 concepts.append(concept_id)
         for c in concepts:
             if c not in nodes:
@@ -923,13 +1092,10 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                     nodes[c] = {"id": c, "type": "concept", "label": label}
 
             # Build theme node IDs from topics
-            theme_node_ids = []
+            theme_ids_raw = []
             if fm_type in ("rettspraksis", "rundskriv", "forarbeid"):
                 seen_themes = set()
                 for topic in (fm.get("topics", []) or []):
-                    # For rundskriv/forarbeid, map through KDD_TOPIC_TO_THEME
-                    # to ensure only known themes are used.
-                    # Rettspraksis uses standardized theme IDs directly.
                     if fm_type in ("rundskriv", "forarbeid"):
                         tid = KDD_TOPIC_TO_THEME.get(topic)
                         if tid is None:
@@ -939,16 +1105,20 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                     if tid in seen_themes:
                         continue
                     seen_themes.add(tid)
-                    tnid = f"tema:{tid}"
-                    theme_node_ids.append(tnid)
-                    if tnid not in nodes:
-                        nodes[tnid] = {
-                            "id": tnid,
-                            "type": "theme",
-                            "label": tid.replace("-", " ").title(),
-                            "description": "",
-                            "paragraphs": [],
-                        }
+                    theme_ids_raw.append(tid)
+
+                # Enrich with regex-detected themes from body text
+                for tid in extract_themes_from_text(body):
+                    if tid not in seen_themes:
+                        seen_themes.add(tid)
+                        theme_ids_raw.append(tid)
+
+            # Filter out removed themes and ensure nodes exist
+            theme_ids_raw = _filter_themes(theme_ids_raw)
+            theme_node_ids = []
+            for tid in theme_ids_raw:
+                _ensure_theme_node(tid, nodes)
+                theme_node_ids.append(f"tema:{tid}")
 
             hyperedge = {
                 "id": f"he:data:{file_id}",
@@ -1047,17 +1217,20 @@ def process_rettspraksis(rettspraksis_file: Path, nodes: dict, hyperedges: list)
                         "label": _section_label(law, section),
                     }
 
-            # Ensure theme nodes exist
+            # Filter removed themes and ensure theme nodes exist
+            theme_ids = _filter_themes(theme_ids)
+
+            # Enrich with regex-detected themes from ratio text
+            if ratio:
+                seen = set(theme_ids)
+                for tid in extract_themes_from_text(ratio):
+                    if tid not in seen:
+                        seen.add(tid)
+                        theme_ids.append(tid)
+                theme_ids = _filter_themes(theme_ids)
+
             for tid in theme_ids:
-                tnid = f"tema:{tid}"
-                if tnid not in nodes:
-                    nodes[tnid] = {
-                        "id": tnid,
-                        "type": "theme",
-                        "label": tid.replace("-", " ").title(),
-                        "description": "",
-                        "paragraphs": [],
-                    }
+                _ensure_theme_node(tid, nodes)
 
             # Extract concepts from the ratio text
             concepts = extract_concepts(ratio) if ratio else []
