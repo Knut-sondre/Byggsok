@@ -39,30 +39,53 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
-1. **Klassifiser ALLTID først.** Bruk `resolve_question()` eller CLI `ask`
-   for å identifisere relevante paragrafer FØR du søker i hypergrafen.
+1. **Klassifiser ALLTID først — du gjør det selv.**
+   Du (Claude Code) er allerede en LLM og kan klassifisere direkte.
+   Ingen API-nøkkel trengs. Bruk dette workflowet:
 
    ```python
+   from byggsok.classifier import (
+       classification_context, parse_classification,
+       theme_context, parse_themes,
+   )
    from byggsok.hypergraph_query import HypergraphQuery
+
+   # Steg 1: Hent paragraf- og tema-kontekst
+   section_context, valid_ids = classification_context()
+   themes = theme_context()
+
+   # Steg 2: Les section_context og identifiser:
+   #   a) 1-5 relevante paragrafer: ["lov:pbl§20-5", "lov:sak10§4-1"]
+   #   b) 1-3 relevante temaer: ["strandsone", "soknadsplikt"]
+
+   # Steg 3: Valider og slå opp med rangering
+   section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
+   theme_ids = parse_themes('["strandsone", "soknadsplikt"]')
    hg = HypergraphQuery()
-   results = hg.resolve_question("Kan jeg bygge garasje uten å søke?")
+   results = hg.resolve_question_ranked(section_ids, theme_ids)
    ```
 
-   Dette kaller classifier.py som sender alle 489 paragraftitler til
-   Haiku i ett kall og får tilbake 1-5 rangerte paragraf-IDer.
+   Rangeringen scorer dokumenter på tre dimensjoner:
+   - **Paragraf-overlapp** — treff på flere klassifiserte §§ scorer høyere
+   - **Relasjonstype** — dokumenter som *tolker* en § scorer høyere enn de
+     som bare *refererer* til den
+   - **Tema-match** — dokumenter tagget med klassifisert tema scorer høyere
 
-2. **Bruk resultatene.** Hver paragraf kommer med tilknyttede kilder
-   (tolkningsuttalelser, forarbeider, rundskriv, sivilombudet).
+   Faller automatisk tilbake til fullt søk hvis rangeringen gir tomme resultater.
+
+   **Alternativt (med API-nøkkel):** `hg.resolve_question(question)` kaller
+   Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
+
+2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
+   `matched_sections`. Les de 3-5 høyest rangerte for å svare.
 
 3. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
    gir for bred treffmengde og mangler juridisk forståelse. Klassifiseringen
    forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
-   pbl§1-8 + pbl§20-5 + sak10§4-1).
+   pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
 
-4. **Fallback.** Hvis klassifiseringen returnerer tom liste (API-feil,
-   irrelevant spørsmål), bruk `hg.search(text=...)` som reserve.
-
-**Krever**: `ANTHROPIC_API_KEY` miljøvariabel for LLM-klassifisering.
+4. **Fallback.** Hvis klassifiseringen returnerer tom liste,
+   bruk `hg.search(text=...)` som reserve.
 
 ## Repositorystruktur
 
