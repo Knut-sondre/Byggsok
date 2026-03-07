@@ -389,34 +389,64 @@ score kan fungere godt.
 
 ### Fase 1: Vektet keyword-matching (størst effekt, minst arbeid)
 
-Endre `resolve_question_ranked()` til å vekte label-treff ×3 og normalisere
-fulltekst-treff for lengde. Krever kun endring i `hypergraph_query.py`.
+Endre `resolve_question_ranked()` til å vekte label-treff ×5 og snippet-treff
+×1. Bruker `text_snippet` (allerede i hypergrafen) i stedet for full-text
+cache — null ekstra I/O-kostnad.
 
-*Estimert effekt: 70% av total forbedring.*
+*Estimert effekt: 60-70% av total forbedring.*
 
-### Fase 2: Adaptiv tier-allokering + content cap
+### Fase 2: Adaptiv tier-allokering + gap-deteksjon
 
-Reduser fra 23 til maks 15 dokumenter. Innfør score-basert cutoff og
-per-dokument innholdscap. Halverer token-budsjett.
+Reduser fra 23 til maks 15 dokumenter. Bruk gap-basert cutoff (finn det
+største relative score-droppet) i stedet for fast prosentgrense. Nye tier-
+størrelser: 5 (full innhold, maks 8k tegn) + 5 (text_snippet) + 5 (label).
 
-*Estimert effekt: 20% av total forbedring (gjennom redusert støy).*
+*Estimert effekt: 50% token-reduksjon.*
 
-### Fase 3: Summary-matching (valgfritt)
+### Fase 3: Synonym-ekspansjon
 
-Legg til question_summary/conclusion_summary som ekstra scoringsfelt.
-Enten via lazy cache (fra frontmatter) eller ved å legge dem i hypergrafen.
+Enkel synonym-tabell (~30 entries) for vanlige juridiske begreper. Forbedrer
+recall når spørsmål bruker andre ord enn dokumentene (tomtegrense → nabogrense).
 
-*Estimert effekt: 10% av total forbedring (polering av rekkefølge).*
+*Estimert effekt: 10-15% bedre recall.*
 
 ### Fremtidig: Vurder embeddings eller LLM re-ranking
 
-Hvis keyword-matching viser seg utilstrekkelig for semantisk matching
-(synonymer, omskrivninger), evaluer en lokal embedding-modell som
-`all-MiniLM-L6-v2` eller valgfri Haiku-reranking.
+Kun hvis synonym-ekspansjon viser seg utilstrekkelig for semantisk matching.
+Evaluer en lokal embedding-modell (`all-MiniLM-L6-v2`) eller valgfri
+Haiku-reranking.
 
 ---
 
-## 9. Konklusjon
+## 9. Implementert løsning
+
+> Implementert 2026-03-07. Se `plans/ranking-improvement-plan.md` for
+> detaljert vurdering av tradeoffs.
+
+### Endringer i `hypergraph_query.py`
+
+1. **Vektet keyword-scoring**: Label-treff ×5, text_snippet-treff ×1.
+   Bruker data som allerede er i hypergrafen — ingen full-text cache.
+
+2. **Gap-basert cutoff** (`_find_gap_cutoff()`): Finner det største relative
+   score-droppet mellom påfølgende resultater og kutter der (min 5, maks 15).
+
+3. **Synonym-ekspansjon** (`_expand_keywords()`, `LEGAL_SYNONYMS`): ~30
+   synonym-par for juridiske begreper. "avstand" → "avstandskrav",
+   "avstandsbestemmelse"; "nabogrense" → "tomtegrense", "grense".
+
+4. **Nye tier-størrelser**: Tier 1 (5 docs, full innhold maks 8k tegn),
+   Tier 2 (5 docs, text_snippet), Tier 3 (5 docs, bare label+metadata).
+
+### Resultater
+
+For "avstand til nabogrense" (§29-4, 148 docs):
+
+| Metrikk | Før | Etter |
+|---------|-----|-------|
+| Topp-score variasjon | Alle 105 på 16 | 28-38 (differensiert) |
+| Token-bruk | ~25k | ~15k |
+| Topp-5 relevans | Tilfeldig | Alle handler om avstand/nabogrense |
 
 Kjerneproblemet er ikke at vi mangler data — det er at vi ikke **bruker**
 dataen vi allerede har. Label-feltet, som er 100% tilgjengelig og allerede
@@ -424,7 +454,3 @@ i hypergrafen, er et sterkt relevanssignal som i dag vektes likt med
 30 000-tegns fulltekst. Ved å bare endre vektingen i eksisterende
 keyword-logikk går vi fra tilfeldig utvalg til reell rangering, uten nye
 avhengigheter eller infrastruktur-endringer.
-
-Den foreslåtte løsningen følger prinsippet om å gjøre mest mulig med
-minst mulig — 80% av gevinsten kommer fra å fikse vektingen,
-ikke fra å bygge ny infrastruktur.

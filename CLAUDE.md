@@ -68,11 +68,19 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    )
    ```
 
-   Rangeringen scorer dokumenter på tre dimensjoner:
+   Rangeringen scorer dokumenter på fire dimensjoner:
    - **Paragraf-overlapp** — treff på flere klassifiserte §§ scorer høyere
    - **Relasjonstype** — dokumenter som *tolker* en § scorer høyere enn de
      som bare *refererer* til den
    - **Tema-match** — dokumenter tagget med klassifisert tema scorer høyere
+   - **Keyword-relevans** — label-treff ×5, snippet-treff ×1, med
+     synonym-ekspansjon for juridiske begreper
+
+   **Adaptiv resultatstørrelse:** Gap-basert cutoff finner naturlige
+   score-dropp og returnerer 5-15 dokumenter. Tre tiers:
+   - Tier 1 (topp 5): Full innhold (maks 8k tegn/doc)
+   - Tier 2 (neste 5): text_snippet (~2.7k tegn)
+   - Tier 3 (neste 5): Bare label + metadata
 
    **Automatisk feedback-loop:** Hvis resultatene er svake (lav score, få
    strukturelle treff, eller få resultater totalt), utvides søket automatisk:
@@ -90,7 +98,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
 3. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
    `resolve_question_with_feedback()` inneholder full dokumenttekst
-   (~35-45k tokens totalt) som er for stort for subagent-output.
+   (~10-20k tokens totalt) som er for stort for subagent-output.
    Kjør oppslaget direkte med Bash i hovedkonteksten:
 
    ```bash

@@ -22,6 +22,50 @@ from typing import Any
 
 DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
 
+# Synonym table for common legal terms in Norwegian building law.
+# Improves keyword recall when questions use different words than documents.
+LEGAL_SYNONYMS: dict[str, list[str]] = {
+    "tomtegrense": ["nabogrense", "grense"],
+    "nabogrense": ["tomtegrense", "grense"],
+    "bygge": ["oppføre", "tiltak", "oppføring"],
+    "oppføre": ["bygge", "tiltak", "oppføring"],
+    "garasje": ["frittliggende", "småhus"],
+    "søke": ["søknadsplikt", "søknad"],
+    "søknad": ["søknadsplikt", "søke"],
+    "søknadsplikt": ["søknad", "søke"],
+    "dispensasjon": ["unntak", "fravikelse"],
+    "unntak": ["dispensasjon", "fravikelse"],
+    "avstand": ["avstandskrav", "avstandsbestemmelse"],
+    "avstandskrav": ["avstand", "avstandsbestemmelse"],
+    "høyde": ["gesimshøyde", "mønehøyde", "byggehøyde"],
+    "gesimshøyde": ["høyde", "mønehøyde"],
+    "mønehøyde": ["høyde", "gesimshøyde"],
+    "tilbygg": ["påbygg", "utvidelse"],
+    "påbygg": ["tilbygg", "utvidelse"],
+    "ferdigattest": ["brukstillatelse", "sluttkontroll"],
+    "brukstillatelse": ["ferdigattest", "midlertidig brukstillatelse"],
+    "ansvarsrett": ["ansvar", "sentral godkjenning"],
+    "ulovlig": ["ulovlighet", "ulovlighetsoppfølging"],
+    "reguleringsplan": ["detaljregulering", "regulering"],
+    "bruksendring": ["bruksformål", "omregulering"],
+    "rivning": ["rive", "riving"],
+    "rive": ["rivning", "riving"],
+    "strandsone": ["100-metersbeltet", "byggeforbud sjø"],
+    "rekkefølgekrav": ["rekkefølgebestemmelse"],
+    "tilsyn": ["tilsynsmyndighet", "kontroll"],
+}
+
+
+def _expand_keywords(keywords: list[str]) -> list[str]:
+    """Expand keywords with legal synonyms for better recall."""
+    expanded = list(keywords)
+    for kw in keywords:
+        kw_lower = kw.lower()
+        for synonym in LEGAL_SYNONYMS.get(kw_lower, []):
+            if synonym not in expanded and synonym.lower() not in {k.lower() for k in expanded}:
+                expanded.append(synonym)
+    return expanded
+
 
 class HypergraphQuery:
     """In-memory query engine over the Byggsok regulatory hypergraph."""
@@ -487,21 +531,22 @@ class HypergraphQuery:
     def enrich_with_full_content(
         self,
         results: list[dict],
-        top_n: int = 8,
-        mid_n: int = 6,
-        mid_limit: int = 6000,
+        top_n: int = 5,
+        mid_n: int = 5,
+        max_content_chars: int = 8000,
     ) -> list[dict]:
         """Read full or extended content for top results in tiers.
 
-        Tier 1 (top_n): Full file content for the highest-ranked results.
-        Tier 2 (mid_n): Extended snippet (mid_limit chars) for the next batch.
-        Remaining results keep their original text_snippet (~3000 chars).
+        Tier 1 (top_n): Full file content for the highest-ranked results,
+            capped at max_content_chars per document.
+        Tier 2 (mid_n): Keeps text_snippet (already in hypergraph, ~2700 chars).
+        Tier 3 (remaining): Label + metadata only (text_snippet removed).
 
         Args:
             results: Ranked document dicts (must have 'id' field).
-            top_n: Number of top results to get full content (default 8).
-            mid_n: Number of mid-tier results to get extended snippet (default 6).
-            mid_limit: Max chars for mid-tier snippets (default 6000).
+            top_n: Number of top results to get full content (default 5).
+            mid_n: Number of mid-tier results to keep text_snippet (default 5).
+            max_content_chars: Max chars for Tier 1 full content (default 8000).
 
         Returns:
             The same list, with entries enriched in-place.
@@ -510,16 +555,17 @@ class HypergraphQuery:
             if i < top_n:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
-                    result["full_content"] = full_text
-                    result.pop("text_snippet", None)
-            elif i < top_n + mid_n:
-                full_text = self.read_full_content(result["id"])
-                if full_text:
-                    if len(full_text) <= mid_limit:
+                    if len(full_text) <= max_content_chars:
                         result["full_content"] = full_text
                     else:
-                        result["extended_snippet"] = full_text[:mid_limit]
+                        result["full_content"] = full_text[:max_content_chars]
                     result.pop("text_snippet", None)
+            elif i < top_n + mid_n:
+                # Tier 2: keep text_snippet as-is (already in hypergraph)
+                pass
+            else:
+                # Tier 3: label + metadata only
+                result.pop("text_snippet", None)
         return results
 
     # ---- Search ----
@@ -735,52 +781,49 @@ class HypergraphQuery:
 
         results = list(results_by_dedup.values())
 
-        # ── Keyword supplement ──
-        # Search text_snippet + label for keyword matches to catch documents
-        # that classification missed (e.g. documents not linked to the
-        # classified sections in the hypergraph but containing relevant terms).
+        # ── Keyword supplement with weighted scoring ──
+        # Uses label (×5) and text_snippet (×1) for differentiated scoring.
+        # Label hits are high-signal (~104 chars avg), snippet hits are weaker
+        # (~2700 chars avg). Synonym expansion improves recall for legal terms.
         if keywords:
+            expanded_keywords = _expand_keywords(keywords)
             seen_doc_ids = {self._dedup_key(r["id"]) for r in results}
             keyword_patterns = [
-                re.compile(re.escape(kw), re.IGNORECASE) for kw in keywords
+                re.compile(re.escape(kw), re.IGNORECASE) for kw in expanded_keywords
             ]
             for doc_node in self._nodes_by_type.get("document", []):
                 doc_id = doc_node["id"]
+                label = doc_node.get("label", "")
+                snippet = doc_node.get("text_snippet", "")
+
+                label_hits = sum(1 for p in keyword_patterns if p.search(label))
+                snippet_hits = sum(1 for p in keyword_patterns if p.search(snippet))
+                content_score = (label_hits * 5) + (snippet_hits * 1)
+
                 if self._dedup_key(doc_id) in seen_doc_ids:
-                    # Already scored via classification — add keyword bonus
-                    for r in results:
-                        if r["id"] == doc_id:
-                            searchable = (
-                                doc_node.get("label", "") + " " +
-                                self._get_search_text(doc_node)
-                            )
-                            kw_hits = sum(
-                                1 for p in keyword_patterns if p.search(searchable)
-                            )
-                            if kw_hits:
-                                r["relevance_score"] += kw_hits
-                                r["keyword_hits"] = kw_hits
-                            break
+                    # Already scored via classification — add weighted keyword bonus
+                    if content_score > 0:
+                        for r in results:
+                            if r["id"] == doc_id:
+                                r["relevance_score"] += content_score
+                                r["keyword_hits"] = label_hits + snippet_hits
+                                r["label_hits"] = label_hits
+                                break
                     continue
 
-                searchable = (
-                    doc_node.get("label", "") + " " +
-                    self._get_search_text(doc_node)
-                )
-                kw_hits = sum(
-                    1 for p in keyword_patterns if p.search(searchable)
-                )
-                if kw_hits > 0:
+                if content_score > 0:
                     entry = dict(doc_node)
-                    entry["relevance_score"] = kw_hits * 2  # small bonus
+                    entry["relevance_score"] = content_score
                     entry["matched_sections"] = []
-                    entry["keyword_hits"] = kw_hits
+                    entry["keyword_hits"] = label_hits + snippet_hits
+                    entry["label_hits"] = label_hits
                     entry["keyword_only"] = True
                     results.append(entry)
 
             logger.info(
-                "Keyword-supplement: %d søkeord, %d ekstra dokumenter lagt til",
-                len(keywords),
+                "Keyword-supplement: %d søkeord (%d med synonymer), "
+                "%d ekstra dokumenter lagt til",
+                len(keywords), len(expanded_keywords),
                 sum(1 for r in results if r.get("keyword_only")),
             )
 
@@ -830,24 +873,61 @@ class HypergraphQuery:
 
         return neighbor_ids
 
+    @staticmethod
+    def _find_gap_cutoff(results: list[dict], min_results: int = 5, max_results: int = 15) -> int:
+        """Find the optimal cutoff point using score gap detection.
+
+        Looks for the largest relative score drop between consecutive results.
+        A large gap indicates a natural boundary between relevant and less
+        relevant documents.
+
+        Args:
+            results: Sorted (descending) list of result dicts with 'relevance_score'.
+            min_results: Minimum number of results to keep (default 5).
+            max_results: Maximum number of results to keep (default 15).
+
+        Returns:
+            Index at which to cut the results list.
+        """
+        if len(results) <= min_results:
+            return len(results)
+
+        scores = [r.get("relevance_score", 0) for r in results]
+        best_gap_idx = max_results
+        best_gap_ratio = 0.0
+
+        for i in range(min_results, min(len(scores), max_results)):
+            prev = scores[i - 1]
+            if prev > 0:
+                gap_ratio = (prev - scores[i]) / prev
+                if gap_ratio > best_gap_ratio and gap_ratio > 0.3:
+                    best_gap_ratio = gap_ratio
+                    best_gap_idx = i
+
+        return min(best_gap_idx, max_results)
+
     def resolve_question_with_feedback(
         self,
         section_ids: list[str],
         theme_ids: list[str] | None = None,
         *,
         keywords: list[str] | None = None,
-        limit: int = 23,
+        limit: int = 15,
         score_threshold: int = 5,
         min_structural: int = 3,
-        top_n_full_content: int = 8,
-        mid_n_extended: int = 6,
-        mid_snippet_limit: int = 6000,
+        top_n_full_content: int = 5,
+        mid_n_snippets: int = 5,
+        max_content_chars: int = 8000,
     ) -> list[dict]:
         """Resolve sections + themes to ranked documents with automatic feedback loop.
 
         First runs resolve_question_ranked(). If results are deemed insufficient
         (low scores, too few structural matches), automatically expands the search
         with neighbor sections and broader keyword matching.
+
+        Uses gap-based cutoff to adaptively size the result set: finds the
+        largest relative score drop between consecutive results and cuts there
+        (between min 5 and max 15 documents).
 
         Feedback triggers (any one is sufficient):
         1. Top result score <= score_threshold
@@ -863,17 +943,17 @@ class HypergraphQuery:
             section_ids: Classified section IDs
             theme_ids: Optional classified theme IDs
             keywords: Optional search terms from the question
-            limit: Max documents to return (default 23)
+            limit: Max documents to return (default 15)
             score_threshold: Minimum top score to consider "good" (default 5)
             min_structural: Minimum non-keyword-only results needed (default 3)
-            top_n_full_content: Full file content for top N results (default 8).
+            top_n_full_content: Full file content for top N results (default 5).
                 Set to 0 to disable all enrichment.
-            mid_n_extended: Extended snippets for next N results (default 6).
-            mid_snippet_limit: Max chars for extended snippets (default 6000).
+            mid_n_snippets: Number of mid-tier results keeping text_snippet (default 5).
+            max_content_chars: Max chars for Tier 1 full content (default 8000).
 
         Returns:
             List of document dicts with 'relevance_score', 'matched_sections',
-            'full_content' (for top 8), 'extended_snippet' (for next 6),
+            'full_content' (for top 5), text_snippet (for next 5),
             and 'feedback_expanded' flag if retry was triggered.
         """
         import logging
@@ -912,9 +992,12 @@ class HypergraphQuery:
             logger.info(
                 "Feedback-loop: resultatene er gode nok, ingen utvidelse nødvendig"
             )
+            # Apply gap-based cutoff
+            cutoff = self._find_gap_cutoff(initial, min_results=5, max_results=limit)
+            initial = initial[:cutoff]
             if top_n_full_content > 0:
                 self.enrich_with_full_content(
-                    initial, top_n_full_content, mid_n_extended, mid_snippet_limit,
+                    initial, top_n_full_content, mid_n_snippets, max_content_chars,
                 )
             return initial
 
@@ -959,13 +1042,14 @@ class HypergraphQuery:
                     doc["feedback_expanded"] = True
                     merged.append(doc)
 
-        # Re-sort by score
+        # Re-sort by score and apply gap-based cutoff
         merged.sort(key=lambda d: d.get("relevance_score", 0), reverse=True)
+        cutoff = self._find_gap_cutoff(merged, min_results=5, max_results=limit)
+        top = merged[:cutoff]
 
-        top = merged[:limit]
         if top_n_full_content > 0:
             self.enrich_with_full_content(
-                top, top_n_full_content, mid_n_extended, mid_snippet_limit,
+                top, top_n_full_content, mid_n_snippets, max_content_chars,
             )
         logger.info(
             "Feedback-loop ferdig: %d → %d dokumenter "
