@@ -498,6 +498,8 @@ class HypergraphQuery:
         for sid in section_ids:
             section = self.lookup_section(sid)
             if section:
+                section.setdefault("relevance_score", 0)
+                section.setdefault("matched_sections", [sid])
                 results.append(section)
             else:
                 logger.warning("Paragraf %s finnes ikke i hypergrafen", sid)
