@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-06",
+  "generated": "2026-03-07",
   "sources": [
     "kdd",
     "sak10",
@@ -14763,6 +14763,7 @@
       "title": "Erstatning",
       "chapter": "kap:pbl-15",
       "has_documents": false,
+      "full_text": "Reglene om erstatning i lov 6. april 1984 nr. 17 (vederlagsloven) gjelder tilsvarende så langt de passer.",
       "detected_themes": [
         "innlosning"
       ]
@@ -14789,6 +14790,7 @@
       "title": "Fredete eiendommer",
       "chapter": "kap:pbl-15",
       "has_documents": false,
+      "full_text": "Kongen kan frita eiendommer av staten for innløsning og ekspropriasjon etter denne del av loven.",
       "detected_themes": [
         "innlosning"
       ]
@@ -15025,6 +15027,7 @@
       "has_documents": true,
       "full_text": "Med utbyggingsavtale menes en avtale mellom kommunen og grunneiere eller utbyggere om utbygging av et område, som har sitt grunnlag i kommunens planmyndighet etter denne loven, og som gjelder gjennomføring av kommuneplanens arealdel eller reguleringsplan.\n\nKommunen kan ikke kreve at det skal inngås utbyggingsavtale.\n\nKommunen kan ikke inngå bindende utbyggingsavtale for et område før kommuneplanens arealdel eller reguleringsplanen for utbyggingen er vedtatt.",
       "detected_themes": [
+        "infrastruktur-tilknytning",
         "kommuneplan",
         "reguleringsplan"
       ],
@@ -15045,6 +15048,7 @@
       "has_documents": true,
       "full_text": "En utbyggingsavtale skal ha grunnlag i et vedtak fattet av kommunestyret selv. Vedtaket skal angi i hvilke tilfeller utbygging forutsetter en utbyggingsavtale, og synliggjøre kommunens forventninger til avtalen. Vedtaket skal så langt som mulig synliggjøre hvilke områder som omfattes av vedtaket, og hvilke typer tiltak utbyggingsavtalene forventes å gjelde.\n\nKommunen skal legge til rette for medvirkning fra berørte grupper og interesser for å klarlegge hvilke forutsetninger som skal til for at et område kan bygges ut.",
       "detected_themes": [
+        "infrastruktur-tilknytning",
         "medvirkning"
       ],
       "detected_concepts": [
@@ -15095,7 +15099,10 @@
       "title": "Forskrift",
       "chapter": "kap:pbl-17",
       "has_documents": false,
-      "full_text": "Departementet kan etter søknad gi samtykke til å fravike reglene i § 17-3 og § 17-4 dersom samfunnsmessige interesser tilsier det og grunneieren eller utbyggeren er enig."
+      "full_text": "Departementet kan etter søknad gi samtykke til å fravike reglene i § 17-3 og § 17-4 dersom samfunnsmessige interesser tilsier det og grunneieren eller utbyggeren er enig.",
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
     },
     {
       "id": "lov:pbl§17-6",
@@ -15108,6 +15115,7 @@
       "has_documents": false,
       "full_text": "Kommunen skal:kunngjøre oppstarten av forhandlinger om utbyggingsavtalelegge ut et fremforhandlet forslag til utbyggingsavtale til offentlig ettersyn med 30 dagers frist for merknaderkunngjøre en inngått utbyggingsavtale.\n\nFørste ledd gjelder tilsvarende ved endringer i en inngått utbyggingsavtale, med mindre endringene er uvesentlige.\n\nFor utbyggingsavtale hvor den private partens forpliktelser etter § 17-3 første ledd bokstav a i all hovedsak omfattes av § 18-1 og § 18-2, kan kommunen unnta fra kravene i første og andre ledd, § 17-1 tredje ledd og § 17-2.\n\nEn utbyggingsavtale kan ikke påklages.",
       "detected_themes": [
+        "infrastruktur-tilknytning",
         "saksbehandling"
       ],
       "detected_concepts": [
@@ -15127,6 +15135,9 @@
       "full_text": "Departementet kan gi forskrift om krav til inngåelsen av utbyggingsavtaler, typer av tiltak som kan omfattes eller ikke omfattes, omfanget av bidrag som kan avtales, hvordan vilkårene i loven skal anvendes og hvordan avtalevilkårene skal gjennomføres.",
       "detected_concepts": [
         "begrep:utbyggingsavtale"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15142,6 +15153,7 @@
       "detected_themes": [
         "dispensasjon",
         "eksisterende-byggverk",
+        "infrastruktur-tilknytning",
         "kommuneplan"
       ],
       "detected_concepts": [
@@ -15162,7 +15174,10 @@
       "title": "Foreløpig beregning av refusjonsandel",
       "chapter": "kap:pbl-18",
       "has_documents": false,
-      "full_text": "Refusjonsbeløpet forfaller til betaling fem uker etter at refusjonsvedtaket er meddelt de refusjonspliktige.\n\nFor areal som er refusjonspliktig etter § 18-6 første ledd andre og tredje punktum, forfaller refusjonsbeløpet likevel ikke før oppmålingsforretning om opprettelse eller endring av eiendom blir rekvirert eller bygging blir gjennomført. For areal som på grunn av midlertidig byggeforbud eller annen særlig grunn som ikke skyldes den refusjonspliktige, ikke kan nyttes på den måte som refusjonsplikten forutsetter, forfaller refusjonsbeløpet først når adgangen til slik utnytting inntrer. Refusjonsbeløp som har utsatt forfall skal indeksreguleres etter konsumprisindeksen fra det er meddelt de refusjonspliktige og til forfall.\n\nDersom eieren eller festeren ønsker det, kan et refusjonsbeløp som det offentlige har krav på, betales over inntil fem år i årlige terminer med en rentesats fastsatt av departementet.\n\nFra forfallstidspunktet plikter refusjonsdebitor å betale den til enhver tid gjeldende forsinkelsesrente. Forsinkelsesrenteloven gjelder tilsvarende."
+      "full_text": "Refusjonsbeløpet forfaller til betaling fem uker etter at refusjonsvedtaket er meddelt de refusjonspliktige.\n\nFor areal som er refusjonspliktig etter § 18-6 første ledd andre og tredje punktum, forfaller refusjonsbeløpet likevel ikke før oppmålingsforretning om opprettelse eller endring av eiendom blir rekvirert eller bygging blir gjennomført. For areal som på grunn av midlertidig byggeforbud eller annen særlig grunn som ikke skyldes den refusjonspliktige, ikke kan nyttes på den måte som refusjonsplikten forutsetter, forfaller refusjonsbeløpet først når adgangen til slik utnytting inntrer. Refusjonsbeløp som har utsatt forfall skal indeksreguleres etter konsumprisindeksen fra det er meddelt de refusjonspliktige og til forfall.\n\nDersom eieren eller festeren ønsker det, kan et refusjonsbeløp som det offentlige har krav på, betales over inntil fem år i årlige terminer med en rentesats fastsatt av departementet.\n\nFra forfallstidspunktet plikter refusjonsdebitor å betale den til enhver tid gjeldende forsinkelsesrente. Forsinkelsesrenteloven gjelder tilsvarende.",
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
     },
     {
       "id": "lov:pbl§18-11",
@@ -15176,6 +15191,9 @@
       "full_text": "Eier av det refusjonspliktige arealet er ansvarlig for betaling, om ikke annet følger av avtale med tidligere eier. Endelig fastsatt refusjonskrav har panterett i det refusjonspliktige areal eller den eiendom arealet er en del av. Refusjonskravet er tvangsgrunnlag for utlegg.\n\nEr grunnen bortfestet til bolig eller fritidshus, er festeren ansvarlig for betalingen. Er grunnen bortfestet til andre formål, er festeren ansvarlig når det ved forfall er minst 30 år igjen av festetiden, eller festeren kan kreve festeavtalen forlenget for så lang tid. Grunneieren er likevel ansvarlig om dette følger av avtale med festeren.",
       "detected_concepts": [
         "begrep:refusjon"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15187,7 +15205,10 @@
       "title": "Søksmål",
       "chapter": "kap:pbl-18",
       "has_documents": false,
-      "full_text": "Søksmål for å prøve lovligheten av refusjonsvedtaket må anlegges innen 2 måneder fra det er meddelt. Er vedtaket påklaget, regnes fristen for tidspunktet fra vedtaket er endelig. Det kan ikke gis oppfriskning for fristoverskridelse.\n\nBerørte grunneiere som ikke er gjort til parter gjennom stevning, skal varsles av retten om adgangen til å tre inn som part. Blir refusjonsvedtaket kjent ugyldig, skal det oppheves i sin helhet og henvises til ny behandling i kommunen."
+      "full_text": "Søksmål for å prøve lovligheten av refusjonsvedtaket må anlegges innen 2 måneder fra det er meddelt. Er vedtaket påklaget, regnes fristen for tidspunktet fra vedtaket er endelig. Det kan ikke gis oppfriskning for fristoverskridelse.\n\nBerørte grunneiere som ikke er gjort til parter gjennom stevning, skal varsles av retten om adgangen til å tre inn som part. Blir refusjonsvedtaket kjent ugyldig, skal det oppheves i sin helhet og henvises til ny behandling i kommunen.",
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
     },
     {
       "id": "lov:pbl§18-13",
@@ -15220,6 +15241,9 @@
         "begrep:avkjoersel",
         "begrep:overvann",
         "begrep:tillatelse"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15233,6 +15257,7 @@
       "has_documents": true,
       "full_text": "Den som vil legge, omlegge, fornye eller utvide godkjent offentlig veg, godkjent offentlig hovedledning for vann og avløpsvann eller hovedanlegg for oppsamling, avledning og eventuelt behandling av lokalt overvann, kan kreve sine utlegg refundert. Private refusjonskrav er betinget av at tiltaket kan pålegges i medhold av § 18-1. Med veg menes anlegg som nevnt i § 18-1.\n\nVidere kan refusjon kreves av den som i medhold av reguleringsplan vil legge ut grunn til eller opparbeide felles avkjørsel, felles gårdsplass, felles anlegg for disponering og avledning av overvann, annet fellesareal for flere eiendommer eller parkbelte langs industristrøk. Private refusjonskrav er betinget av at tiltaket kan pålegges i medhold av § 18-2. Endelig kan den som vil legge, omlegge eller utvide privat anlegg for transport av vann eller avløpsvann i område som inngår i arealplan, kreve refusjon.",
       "detected_themes": [
+        "infrastruktur-tilknytning",
         "reguleringsplan"
       ],
       "detected_concepts": [
@@ -15252,7 +15277,10 @@
       "title": "Fastsettelse av refusjonsbeløpet",
       "chapter": "kap:pbl-18",
       "has_documents": false,
-      "full_text": "Utgiftene som refererer seg til en strekning hvor en sammenhengende opparbeidelse, omlegging eller utvidelse av tiltak som nevnt i § 18-1 første ledd finner sted, skal samlet fordeles på de arealer som ifølge § 18-6 er refusjonspliktig til enheten. Dersom terrengforholdene eller skifte av strøkets karakter langs strekningen eller andre særlige omstendigheter tilsier det, kan kommunen treffe vedtak om at fordelingen skal skje etter en annen enhet når det finnes påkrevet for å hindre en klart urimelig fordeling av utgiftene mellom de eiendommer som berøres av tiltaket.\n\nFor tiltak som nevnt i § 18-3 andre ledd første punktum er tiltaket slik det framgår av planen, en enhet."
+      "full_text": "Utgiftene som refererer seg til en strekning hvor en sammenhengende opparbeidelse, omlegging eller utvidelse av tiltak som nevnt i § 18-1 første ledd finner sted, skal samlet fordeles på de arealer som ifølge § 18-6 er refusjonspliktig til enheten. Dersom terrengforholdene eller skifte av strøkets karakter langs strekningen eller andre særlige omstendigheter tilsier det, kan kommunen treffe vedtak om at fordelingen skal skje etter en annen enhet når det finnes påkrevet for å hindre en klart urimelig fordeling av utgiftene mellom de eiendommer som berøres av tiltaket.\n\nFor tiltak som nevnt i § 18-3 andre ledd første punktum er tiltaket slik det framgår av planen, en enhet.",
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
     },
     {
       "id": "lov:pbl§18-5",
@@ -15266,6 +15294,9 @@
       "full_text": "Den refusjonsberettigede kan kreve tilbake samtlige utgifter som har vært nødvendige for å oppfylle de krav som er fastlagt i §§ 18-1 og 18-2.\n\nDersom veggrunnen erverves eller utføring skjer i større bredde, eller det legges ledninger med større diameter enn bestemt i § 18-1 første ledd bokstav a til c, refunderes utgifter for det omfanget det kan kreves refusjon for. Det samme gjelder ved opparbeiding av større hovedanlegg enn bestemt i § 18-1 første ledd bokstav d. Blir det som følge av den større bredde nødvendig å fjerne bygning eller anlegg, er erstatningsbeløpet samt rivings- og ryddingsutgifter ikke refusjonsberettiget.\n\nFor tiltak nevnt i § 18-3 andre ledd tredje punktum kan den refusjonsberettigede kreve tilbake samtlige utgifter som har vært nødvendige.",
       "detected_concepts": [
         "begrep:refusjon"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15280,6 +15311,7 @@
       "full_text": "Refusjon for tiltak som nevnt i § 18-3 første ledd belastes ubebygd areal som blir byggeklart etter §§ 18-1 og 18-2, enten tilknytningen til anlegget skjer direkte eller gjennom privat veg eller stikkledning. Som ubebygd areal regnes også ubebygd del av bebygd eiendom når den ubebygde del kan bebygges selvstendig. Det samme gjelder del av bebygd eiendom som ikke kan bebygges selvstendig, dersom eksisterende bebyggelse utgjør mindre enn 2/3 av tillatt utnytting.\n\nAreal med bebyggelse som etter kommunens skjønn er saneringsmoden eller som av andre grunner har en klart lavere verdi enn verdien av den tomt den beslaglegger, regnes også som ubebygd.\n\nRefusjon belastes også bebygd areal som har fått midlertidig utsettelse med å oppfylle forpliktelsene etter § 18-1, dersom forpliktelsene blir oppfylt gjennom tiltaket.\n\nRefusjon for tiltak som nevnt i § 18-3 andre ledd første punktum belastes de areal som de etter reguleringsplan skal tjene. For areal som er helt eller delvis bebygd, gjelder de samme regler som under første ledd.",
       "detected_themes": [
         "eksisterende-byggverk",
+        "infrastruktur-tilknytning",
         "reguleringsplan"
       ],
       "detected_concepts": [
@@ -15299,6 +15331,9 @@
       "full_text": "De utgifter som kan kreves refundert, fordeles mellom de refusjonspliktige areal med en halvpart på hver av faktorene tomteareal og tillatt utnytting. Hvor utnyttingen ikke er fastlagt i godkjent plan, avgjør kommunen antatt tillatt utnytting. Kommunestyret kan for hele eller del av kommunen fastsette et annet forhold mellom faktorene og at andre faktorer skal anvendes.\n\nRefusjonsbeløp som kan pålegges den enkelte eiendom, skal være begrenset til den verdiøkning som tiltaket antas å føre med seg for eiendommen. Dersom bestemmelsen i første punktum fører til at ikke alle utgifter ifølge § 18-5 blir dekket for en eller flere av eiendommene, kan refusjonskreditor kreve at udekkede beløp blir fordelt på de andre eiendommene i samsvar med reglene i første ledd. Det er et vilkår at hver av de eiendommer som blir pålagt tilleggsrefusjon, må antas å ha en verdiøkning som er minst like stor som summen av refusjonsbeløpene for eiendommen.",
       "detected_concepts": [
         "begrep:klage"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15313,6 +15348,9 @@
       "full_text": "Før tiltaket påbegynnes, skal tiltakshaver ha utarbeidet planer på kart og med kostnadsoverslag. Tiltakshaver skal angi hvilke eiendommer som kan få nytte av anlegget, hvilket areal de utgjør og sannsynlig utnyttelse på den enkelte eiendommen. Tiltakshaver skal utarbeide et forslag til fordeling av utgiftene i samsvar med § 18-7. Planer, overslag og forslag til fordeling oversendes berørte grunneiere og festere til uttalelse. De berørte avgir uttalelse til tiltakshaver innen 3 uker fra mottakelsen av materialet. Etter at uttalelsesfristen er utløpt, oversender tiltakshaver materialet til kommunen for avgjørelse.\n\nKommunen skal godkjenne planen for utførelsen, kostnadsoverslag og forslag til fordeling. Kommunen kan kreve innsendt bindende pristilbud for utføringen av tiltaket, eventuelt innhentet i anbudskonkurranse. Finner kommunen, når dette er påberopt av en berørt grunneier eller fester, at den ilagte andel av refusjonen overstiger verdiøkningen for eiendommen etter § 18-7 andre ledd, kan den foreta en skjønnsmessig reduksjon av refusjonskravet, eller la det bortfalle i sin helhet. Det reduserte beløp fordeles etter § 18-7 andre ledd andre punktum.\n\nRetten til å kreve refusjon faller bort dersom tiltaket påbegynnes før materialet etter første ledd er godkjent av kommunen, med mindre annet på forhånd blir bestemt av kommunen i det enkelte tilfelle av hensyn til tiltakets karakter og betydningen av framdrift.\n\nDepartementet kan gi forskrifter til utfylling av denne bestemmelsen, herunder nærmere krav til planer, kostnadsoverslag og pristilbud.",
       "detected_concepts": [
         "begrep:refusjon"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15327,6 +15365,9 @@
       "full_text": "Når tiltaket er fullført, skal tiltakshaver sette opp regnskap med nødvendige legitimasjoner. Private refusjonskreditorer sender regnskapet med legitimasjoner til kommunen for kontroll.\n\nKommunen skal foreta en foreløpig fastsettelse av det beløp som kan kreves refundert, og en fordeling på det refusjonspliktige areal. Ved fastsettelse skal godkjent bindende tilbud for utførelsen etter § 18-8 legges til grunn. Er det i stedet godkjent kostnadsoverslag for utførelsen, skal kostnadene ikke overstige det oppgitte beløp vesentlig, og i alle fall ikke med mer enn 15 prosent. Utkastet sendes de refusjonspliktige til uttalelse. Deretter treffes refusjonsvedtaket av kommunen. Vedtaket meddeles de berørte med opplysninger om søksmålsfristen etter § 18-12.",
       "detected_concepts": [
         "begrep:refusjon"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -15461,7 +15502,8 @@
       "has_documents": true,
       "full_text": "Følgende tiltak omfattes av byggesaksbestemmelsene i denne lov:oppføring, tilbygging, påbygging, underbygging eller plassering av bygning, konstruksjon eller anleggvesentlig endring eller vesentlig reparasjon av tiltak som nevnt under bokstav afasadeendringvarig eller tidsbestemt bruksendring, vesentlig utvidelse eller vesentlig endring av tidligere drift av tiltak som nevnt under bokstav ariving av tiltak som nevnt i bokstav aoppføring, endring eller reparasjon av bygningstekniske installasjoneroppdeling eller sammenføyning av bruksenheter i boligeroppføring av innhegning mot vegplassering av skilt- og reklameinnretningerplassering av midlertidige bygninger, konstruksjoner eller anleggvesentlig terrenginngrepanlegg av veg, parkeringsplass og landingsplassopprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, eller opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn ti år, eller matrikkelomforming, arealoverføring, endring av festegrunn eller andre endringer av grenser for matrikkelenheter, jf. matrikkellova, unntatt endringer som bare omfatter eierseksjonerhovedombygging.\n\nDepartementet kan gi forskrifter om hvilke tiltak som omfattes av bestemmelsen.",
       "detected_themes": [
-        "bruksendring"
+        "bruksendring",
+        "soknadsplikt"
       ],
       "detected_concepts": [
         "begrep:paabygg",
@@ -15518,7 +15560,8 @@
       "has_documents": true,
       "full_text": "Søknad, prosjektering og utførelse av tiltak som nevnt i § 20-1, skal forestås av foretak med ansvarsrett etter kapittel 23, med mindre unntak følger av §§ 20-4 til 20-8.\n\nDepartementet kan gi forskrifter om hvilke tiltak som omfattes av bestemmelsen.",
       "detected_themes": [
-        "ansvarsrett"
+        "ansvarsrett",
+        "soknadsplikt"
       ]
     },
     {
@@ -15578,7 +15621,10 @@
       "title": "Forholdet til Forsvaret",
       "chapter": "kap:pbl-20",
       "has_documents": false,
-      "full_text": "Dersom et tiltak krever bruk av skjermingsverdig informasjon etter sikkerhetsloven § 5-2 og § 5-3, eller tiltaket berører et objekt som Forsvarsdepartementet har utpekt som skjermingsverdig i medhold av sikkerhetsloven § 7-1, er tiltaket unntatt fra kapittel 20 til 25 i loven her. Det påhviler Forsvaret å se til at øvrige bestemmelser som er gitt i eller i medhold av denne lov, blir overholdt.\n\nDepartementet fastsetter i forskrift nærmere bestemmelser om adgangen til å gi ytterligere unntak fra krav i denne lov."
+      "full_text": "Dersom et tiltak krever bruk av skjermingsverdig informasjon etter sikkerhetsloven § 5-2 og § 5-3, eller tiltaket berører et objekt som Forsvarsdepartementet har utpekt som skjermingsverdig i medhold av sikkerhetsloven § 7-1, er tiltaket unntatt fra kapittel 20 til 25 i loven her. Det påhviler Forsvaret å se til at øvrige bestemmelser som er gitt i eller i medhold av denne lov, blir overholdt.\n\nDepartementet fastsetter i forskrift nærmere bestemmelser om adgangen til å gi ytterligere unntak fra krav i denne lov.",
+      "detected_themes": [
+        "soknadsplikt"
+      ]
     },
     {
       "id": "lov:pbl§20-8",
@@ -15592,6 +15638,9 @@
       "full_text": "Dersom tvingende sikkerhetshensyn gjør det nødvendig, kan hvert departement innen sitt myndighetsområde beslutte at et tiltak som skal utføres i tilknytning til et byggverk eller objekt som er utpekt som skjermingsverdig i henhold til sikkerhetsloven § 7-1, helt eller delvis skal være unntatt fra bestemmelser gitt i eller i medhold av denne lov.\n\nDersom det ansvarlige departement vurderer det som nødvendig å fatte beslutning som nevnt i første ledd, og kommunen ikke er involvert i arbeidet med tiltaket, skal departementet informere kommunen om at unntakshjemmelen i første ledd vil bli benyttet. Departementet plikter å gi kommunen utfyllende informasjon om selve tiltaket så langt det vil være sikkerhetsmessig forsvarlig. Kommunen plikter å gi departementet nødvendig bistand for å gjennomføre tiltaket.\n\nDersom det ansvarlige departement anvender unntaket i første ledd, skal det informere naboer og gjenboere om beslutningen og de rettslige konsekvensene av den. Departementet plikter å gi naboer og gjenboere informasjon om tiltaket så langt det vil være sikkerhetsmessig forsvarlig.\n\nDet ansvarlige departements beslutning etter første ledd kan ikke påklages. Det samme gjelder vedtak om avvisning av klage. Det kan ikke gis midlertidig forføyning mot tiltak som iverksettes i medhold av første ledd.",
       "detected_concepts": [
         "begrep:klage"
+      ],
+      "detected_themes": [
+        "soknadsplikt"
       ]
     },
     {
@@ -15624,6 +15673,9 @@
       "full_text": "For nærmere avklaring av rammer og innhold i tiltaket kan det holdes forhåndskonferanse mellom tiltakshaver, kommunen og andre berørte fagmyndigheter. Andre berørte kan også innkalles. Forhåndskonferanse kan kreves av tiltakshaver eller plan- og bygningsmyndighetene.\n\nDepartementet kan gi forskrifter om forberedelse, gjennomføring og referat fra forhåndskonferansen.",
       "detected_concepts": [
         "begrep:forhandskonferanse"
+      ],
+      "detected_themes": [
+        "saksbehandling"
       ]
     },
     {
@@ -15639,6 +15691,7 @@
       "detected_themes": [
         "ferdigattest",
         "midlertidig-brukstillatelse",
+        "saksbehandling",
         "soknadsplikt"
       ],
       "detected_concepts": [
@@ -15660,7 +15713,8 @@
       "detected_themes": [
         "dispensasjon",
         "igangsettingstillatelse",
-        "rammetillatelse"
+        "rammetillatelse",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:kontroll",
@@ -15679,7 +15733,8 @@
       "full_text": "Før søknad sendes inn, skal naboer og gjenboere varsles av søker hvis ikke disse skriftlig har meddelt at de ikke har merknader til søknaden. I varselet skal det gis melding om at mulige merknader må være kommet til søker innen en frist på minst 2 uker etter at varselet er sendt og grunnlagsmaterialet for søknaden er gjort tilgjengelig. Dersom grunneiers adresse ikke er kjent eller ikke finnes i matrikkelen, kan varsling unnlates.\n\nVarsel etter første ledd kan unnlates når arbeidet ikke, eller i liten grad, berører interessene til naboer og gjenboere. Kommunen kan likevel kreve varsling av naboer og gjenboere som ikke er varslet, dersom den finner at vilkårene for unnlatt varsling ikke er oppfylt. Kommunen kan også kreve at andre eiere eller festere enn de som er nevnt i første ledd, skal varsles.\n\nVed riving skal søkeren også varsle dem som har pengeheftelser i eiendommen.\n\nVed delt søknad skal det bare sendes nabovarsel for søknad om rammetillatelse og søknad om tiltak som nevnt i § 20-1 første ledd bokstav m som ikke er avklart i rammetillatelsen, eller endringssøknad om det samme.\n\nDet kreves ikke nabovarsel som nevnt i første ledd når tiltaket er i samsvar med reguleringsplan som er så detaljert at naboer og gjenboere kunne vurdere konsekvensene av tiltaket opp mot sine interesser ved planbehandlingen, og naboer og gjenboere ble varslet i samsvar med § 12-10 tredje ledd. Er det mer enn 5 år siden naboer og gjenboere fikk slikt varsel, gjelder ikke unntaket fra nabovarsling.\n\nDepartementet kan gi forskrifter med nærmere bestemmelser om nabovarsling.",
       "detected_themes": [
         "rammetillatelse",
-        "reguleringsplan"
+        "reguleringsplan",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:riving"
@@ -15700,6 +15755,7 @@
         "igangsettingstillatelse",
         "midlertidige-tiltak",
         "rammetillatelse",
+        "saksbehandling",
         "tiltaksklasse"
       ],
       "detected_concepts": [
@@ -15720,7 +15776,8 @@
       "full_text": "Når tiltaket er betinget av tillatelse eller samtykke fra annen myndighet, eller når planer for tiltaket skal legges fram for slik myndighet, kan kommunen vente med å avgjøre saken inntil det foreligger avgjørelse eller samtykke som nevnt. Kommunen kan også gi rammetillatelse innenfor sitt myndighetsområde, med forbehold om at igangsettingstillatelse ikke vil bli gitt før forholdet til andre myndigheter er brakt i orden, jf. § 21-4 tredje ledd. Kommunen skal i tilfeller som nevnt forelegge saken for de myndigheter som følger av forskrift, hvis ikke avgjørelse eller uttalelse er innhentet på forhånd.\n\nDepartementet fastsetter i forskrift hvilke myndigheter samordningsplikten omfatter.\n\nAndre myndigheter må innen 4 uker fra oversendelse fatte avgjørelse eller avgi uttalelse. I særlige tilfeller kan kommunen forlenge fristen før denne er utløpt. Når tiltaket ikke er betinget av tillatelse eller samtykke fra andre myndigheter, kan saken avgjøres når fristen er ute.\n\nDepartementet kan gi forskrifter om plikt for kommunen til å rapportere til andre myndigheter.",
       "detected_themes": [
         "igangsettingstillatelse",
-        "rammetillatelse"
+        "rammetillatelse",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:samordningsplikt",
@@ -15743,6 +15800,9 @@
         "begrep:omgjoering",
         "begrep:privatrettslig",
         "begrep:tillatelse"
+      ],
+      "detected_themes": [
+        "saksbehandling"
       ]
     },
     {
@@ -15761,6 +15821,7 @@
         "igangsettingstillatelse",
         "midlertidig-forbud",
         "rammetillatelse",
+        "saksbehandling",
         "statlig-planlegging"
       ],
       "detected_concepts": [
@@ -15778,7 +15839,8 @@
       "has_documents": true,
       "full_text": "Departementet kan gi forskrifter om frister for avholdelse av forhåndskonferanse, behandling av søknad om midlertidig brukstillatelse, kommunens vedtak i refusjonssaker, kommunens forberedende klagesaksbehandling og klageinstansens behandling av klager i plan- og byggesaker.\n\nDet kan i den enkelte sak avtales lengre frist enn angitt i forskriften.\n\nDepartementet gir forskrift om beregning av frister etter §§ 21-7 og 21-8, adgang til fristforlengelse og konsekvenser av fristoverskridelse.",
       "detected_themes": [
-        "midlertidig-brukstillatelse"
+        "midlertidig-brukstillatelse",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:forhandskonferanse",
@@ -15797,7 +15859,8 @@
       "full_text": "Er tiltaket ikke satt i gang senest 3 år etter at tillatelse er gitt, faller tillatelsen bort. Det samme gjelder hvis tiltaket innstilles i mer enn 2 år. Disse bestemmelser gjelder tilsvarende for dispensasjon. Fristene kan ikke forlenges.\n\nInnstilles et tiltak i mer enn 3 måneder, kan kommunen kreve at stillas og innhegning mot gate som er åpen for offentlig trafikk blir fjernet, og at gate og fortau settes i stand.\n\nInnstilles et tiltak i mer enn 1 år, skal stillasene fjernes og anlegg bringes i slik stand at det virker minst mulig skjemmende. Varer dette mer enn 2 år, kan kommunen forlange at tiltaket helt skal fjernes og grunnen ryddes. Avbrytes et endringstiltak, bestemmer kommunen i hvilken utstrekning byggverket skal bringes tilbake til sin opprinnelige stand.\n\nTillatelse til tiltak som nevnt i § 20-1 første ledd bokstav m, faller bort dersom det ikke er rekvirert oppmålingsforretning etter matrikkellova innen 3 år etter at tillatelsen ble gitt, eller dersom matrikkelføring vil være i strid med matrikkellova.",
       "detected_themes": [
         "bortfall-av-tillatelse",
-        "dispensasjon"
+        "dispensasjon",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:bortfall-tillatelse",
@@ -16164,7 +16227,10 @@
       "title": "Opprettelse og endring av eiendom",
       "chapter": "kap:pbl-26",
       "has_documents": true,
-      "full_text": "Opprettelse av ny grunneiendom og andre tiltak som nevnt i § 20-1 første ledd bokstav m må ikke gjøres på en slik måte at det oppstår forhold som strider mot denne lov, forskrift eller plan, eller på en måte som ikke kan matrikkelføres etter matrikkellova. Opprettelse eller endring som nevnt i første punktum, må heller ikke gjøres slik at det dannes tomter som er uegnet til bebyggelse på grunn av sin størrelse, form eller plassering etter reglene i denne lov."
+      "full_text": "Opprettelse av ny grunneiendom og andre tiltak som nevnt i § 20-1 første ledd bokstav m må ikke gjøres på en slik måte at det oppstår forhold som strider mot denne lov, forskrift eller plan, eller på en måte som ikke kan matrikkelføres etter matrikkellova. Opprettelse eller endring som nevnt i første punktum, må heller ikke gjøres slik at det dannes tomter som er uegnet til bebyggelse på grunn av sin størrelse, form eller plassering etter reglene i denne lov.",
+      "detected_themes": [
+        "fradeling"
+      ]
     },
     {
       "id": "lov:pbl§27-1",
@@ -16177,7 +16243,8 @@
       "has_documents": true,
       "full_text": "Bygning må ikke føres opp eller tas i bruk til opphold for mennesker eller dyr med mindre det er forsvarlig adgang til hygienisk betryggende og tilstrekkelig drikkevann, samt slokkevann. Det samme gjelder opprettelse eller endring av eiendom for slik bebyggelse. Rettighet til å føre vannledning over annens grunn, alternativt til å knytte seg til felles ledningsnett, skal være sikret ved tinglyst dokument eller på annen måte som kommunen godtar som tilfredsstillende.\n\nNår offentlig vannledning går over eiendommen eller i veg som støter til den, eller over nærliggende areal, skal bygning som ligger på eiendommen knyttes til vannledningen. Vil dette etter kommunens skjønn være forbundet med uforholdsmessig stor kostnad, eller særlige hensyn tilsier det, kan kommunen godkjenne en annen ordning.\n\nKommunen kan i andre tilfeller enn nevnt i andre ledd, kreve at bygningen skal knyttes til offentlig vannledning når særlige hensyn tilsier det.\n\nReglene i andre og tredje ledd gjelder også for eksisterende byggverk.",
       "detected_themes": [
-        "eksisterende-byggverk"
+        "eksisterende-byggverk",
+        "infrastruktur-tilknytning"
       ],
       "detected_concepts": [
         "begrep:vannforsyning"
@@ -16194,7 +16261,8 @@
       "has_documents": true,
       "full_text": "Før opprettelse eller endring av eiendom til bebyggelse eller oppføring av bygning blir godkjent, skal bortleding av avløpsvann være sikret og i samsvar med forurensningsloven. Rettighet til å føre avløpsledning over annens grunn, alternativt til å knytte seg til felles ledningsnett, skal være sikret ved tinglyst dokument eller på annen måte som kommunen godtar som tilfredsstillende.\n\nNår offentlig avløpsledning går over eiendommen eller i veg som støter til den, eller over nærliggende areal, skal bygning som ligger på eiendommen, knyttes til avløpsledningen. Vil dette etter kommunenes skjønn være forbundet med uforholdsmessig stor kostnad eller særlige hensyn tilsier det, kan kommunen godkjenne en annen ordning.\n\nKommunen kan i andre tilfeller enn nevnt i andre ledd, kreve at bygningen skal knyttes til avløpsledning når særlige hensyn tilsier det.\n\nReglene i andre og tredje ledd gjelder også for eksisterende byggverk.\n\nFør oppføring av bygning blir godkjent, skal avledning av grunn- og drensvann være sikret. Tilsvarende gjelder ved vedlikehold av drenering for eksisterende byggverk.",
       "detected_themes": [
-        "eksisterende-byggverk"
+        "eksisterende-byggverk",
+        "infrastruktur-tilknytning"
       ],
       "detected_concepts": [
         "begrep:avlop",
@@ -16233,6 +16301,9 @@
       "detected_concepts": [
         "begrep:atkomst",
         "begrep:avkjoersel"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -16247,6 +16318,9 @@
       "full_text": "Hvis et byggverk skal oppføres innenfor et konsesjonsområde for fjernvarme, og tilknytningsplikt for tiltaket er bestemt i plan, skal byggverket knyttes til fjernvarmeanlegget.\n\nKommunen kan gjøre helt eller delvis unntak fra tilknytningsplikten der det dokumenteres at bruk av alternative løsninger for tiltaket vil være miljømessig bedre enn tilknytning.",
       "detected_concepts": [
         "begrep:fjernvarme"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -16261,6 +16335,9 @@
       "full_text": "Departementet kan gi forskrifter til §§ 27-1 til 27-5, herunder om tiltak som kan kreves tilknyttet til fjernvarmeanlegg og tilrettelegging for bruk av fjernvarme.",
       "detected_concepts": [
         "begrep:fjernvarme"
+      ],
+      "detected_themes": [
+        "infrastruktur-tilknytning"
       ]
     },
     {
@@ -16272,7 +16349,10 @@
       "title": "Byggegrunn, miljøforhold mv.",
       "chapter": "kap:pbl-28",
       "has_documents": true,
-      "full_text": "Grunn kan bare bebygges, eller eiendom opprettes eller endres, dersom det er tilstrekkelig sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold. Det samme gjelder for grunn som utsettes for fare eller vesentlig ulempe som følge av tiltak.\n\nFor grunn som ikke er tilstrekkelig sikker, skal kommunen om nødvendig nedlegge forbud mot opprettelse eller endring av eiendom eller oppføring av byggverk, eller stille særlige krav til byggegrunn, bebyggelse og uteareal.\n\nDepartementet kan gi nærmere forskrifter om sikkerhetsnivå og krav til undersøkelser, sikringstiltak for person eller eiendom, dokumentasjon av tiltaket og særskilte sikringstiltak."
+      "full_text": "Grunn kan bare bebygges, eller eiendom opprettes eller endres, dersom det er tilstrekkelig sikkerhet mot fare eller vesentlig ulempe som følge av natur- eller miljøforhold. Det samme gjelder for grunn som utsettes for fare eller vesentlig ulempe som følge av tiltak.\n\nFor grunn som ikke er tilstrekkelig sikker, skal kommunen om nødvendig nedlegge forbud mot opprettelse eller endring av eiendom eller oppføring av byggverk, eller stille særlige krav til byggegrunn, bebyggelse og uteareal.\n\nDepartementet kan gi nærmere forskrifter om sikkerhetsnivå og krav til undersøkelser, sikringstiltak for person eller eiendom, dokumentasjon av tiltaket og særskilte sikringstiltak.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:pbl§28-10",
@@ -16286,6 +16366,9 @@
       "full_text": "Tiltakshaver skal gjennomføre tiltak slik at overvann i størst mulig grad infiltreres eller fordrøyes på eiendommen. Forsvarlig avledning skal sikres og opparbeides så langt det er nødvendig. Første og andre punktum gjelder så langt ikke annet er bestemt i arealplan.\n\nKommunen kan avslå tiltak som ikke oppfyller kravene i første ledd.\n\nDepartementet kan gi forskrift om hva som omfattes av kravene i første ledd, blant annet om hvilke overvannsmengder som skal håndteres.",
       "detected_concepts": [
         "begrep:overvann"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -16297,7 +16380,10 @@
       "title": "Sikringstiltak ved bygge- og gravearbeid",
       "chapter": "kap:pbl-28",
       "has_documents": true,
-      "full_text": "Bygge- eller rivingsarbeid, graving, sprenging eller fylling kan ikke igangsettes uten at de ansvarlige på forhånd har truffet nødvendige tiltak for å sikre mot at skade kan oppstå på person eller eiendom, og for å opprettholde den offentlige trafikk.\n\nMaskiner, stillaser og alt utstyr for byggearbeid skal være forsvarlig innrettet og vedlikeholdt, og driften skal være ordnet slik at fare for liv og helse ikke oppstår. Kommunen kan gi de pålegg den finner påkrevd for at disse bestemmelser blir holdt, herunder om grunnundersøkelser."
+      "full_text": "Bygge- eller rivingsarbeid, graving, sprenging eller fylling kan ikke igangsettes uten at de ansvarlige på forhånd har truffet nødvendige tiltak for å sikre mot at skade kan oppstå på person eller eiendom, og for å opprettholde den offentlige trafikk.\n\nMaskiner, stillaser og alt utstyr for byggearbeid skal være forsvarlig innrettet og vedlikeholdt, og driften skal være ordnet slik at fare for liv og helse ikke oppstår. Kommunen kan gi de pålegg den finner påkrevd for at disse bestemmelser blir holdt, herunder om grunnundersøkelser.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:pbl§28-3",
@@ -16315,6 +16401,9 @@
         "begrep:ras",
         "begrep:tillatelse",
         "begrep:vedlikehold"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -16328,7 +16417,8 @@
       "has_documents": false,
       "full_text": "I tettbebygd strøk og i områder hvor det er bestemt i plan, skal tomt være forsynt med gjerde mot veg, når den ikke er fullt utbygd til veglinje. Utenfor tettbebygd strøk kan kommunen påby at tomt skal ha gjerde mot veg.\n\nKommunen kan frita for plikt til gjerde med mindre vegmyndighet finner at det bør være gjerde i medhold av veglova § 44.\n\nBestemmelsen gjelder tilsvarende for eksisterende byggverk.",
       "detected_themes": [
-        "eksisterende-byggverk"
+        "eksisterende-byggverk",
+        "naturfare"
       ]
     },
     {
@@ -16343,6 +16433,9 @@
       "full_text": "Ubebygd areal i bebygde områder skal holdes i ryddig og ordentlig stand. Kommunen kan forby lagring eller annen bruk av ubebygd areal, når det etter kommunens skjønn vil gjøre opphold eller ferdsel farlig, virke sterkt skjemmende eller være til vesentlig ulempe. Der forhold ved lagring og annen bruk eller terreng i nærheten av byggverk kan gjøre opphold og ferdsel farlig, kan kommunen pålegge eier å gjennomføre sikringstiltak.",
       "detected_concepts": [
         "begrep:bya"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -16358,6 +16451,9 @@
       "detected_concepts": [
         "begrep:overvann",
         "begrep:vannforsyning"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -16372,7 +16468,8 @@
       "full_text": "Uteareal skal innenfor sin funksjon være universelt utformet i samsvar med forskrifter gitt av departementet. Uteareal for arbeidsbygg skal være universielt utformet i samsvar med forskrift gitt av departementet.\n\nUteareal på tomta skal gjennom størrelse, utforming og beliggenhet mv. sikre forsvarlig oppholdssted i det fri for beboerne og i nødvendig utstrekning muliggjøre lek, rekreasjon, avkjørsel og parkering av biler, motorsykler, sykler o.l. Opparbeidet uteareal på tomta skal kunne brukes av alle innenfor tillatelsens formål. Kommunen kan godta at fellesareal avsettes for flere eiendommer.\n\nDet kan bestemmes i kommuneplanen at kommunen kan samtykke i at det i stedet for parkeringsplass på egen grunn eller på fellesareal blir innbetalt et beløp for hver manglende plass til kommunen for bygging av parkeringsanlegg. Kommunestyret bestemmer hvilke satser som til enhver tid skal gjelde. Innbetalte beløp kan bare benyttes til opparbeiding av offentlige parkeringsanlegg.\n\nBestemmelsen i første til tredje ledd gjelder tilsvarende ved bruksendring.\n\nDepartementet kan gi forskrifter om rammene for anvendelse av denne bestemmelsen, herunder bruk av midler innbetalt etter tredje ledd.",
       "detected_themes": [
         "bruksendring",
-        "kommuneplan"
+        "kommuneplan",
+        "naturfare"
       ],
       "detected_concepts": [
         "begrep:avkjoersel",
@@ -16388,7 +16485,10 @@
       "title": "Forskrifter om ivaretakelse av miljø",
       "chapter": "kap:pbl-28",
       "has_documents": true,
-      "full_text": "Departementet gir forskrifter for ivaretakelse av miljø, herunder naturmangfold, i forhold som omfattes av dette kapittelet."
+      "full_text": "Departementet gir forskrifter for ivaretakelse av miljø, herunder naturmangfold, i forhold som omfattes av dette kapittelet.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:pbl§28-9",
@@ -16399,7 +16499,10 @@
       "title": "Forskrift om inndeling av campingplasser i parseller og etablering av branngater",
       "chapter": "kap:pbl-28",
       "has_documents": false,
-      "full_text": "Departementet kan gi forskrift om inndeling av campingplasser i parseller, etablering av branngater på campingplasser og bredden på branngatene."
+      "full_text": "Departementet kan gi forskrift om inndeling av campingplasser i parseller, etablering av branngater på campingplasser og bredden på branngatene.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:pbl§29-1",
@@ -16663,7 +16766,8 @@
       "has_documents": true,
       "full_text": "Innenfor rammen av § 1-1 skal planer etter denne lov:sette mål for den fysiske, miljømessige, økonomiske, sosiale og kulturelle utviklingen i kommuner og regioner, avklare samfunnsmessige behov og oppgaver, og angi hvordan oppgavene kan løsessikre jordressursene, kvaliteter i landskapet og vern av verdifulle landskap og kulturmiljøersikre naturgrunnlaget for samisk kultur, næringsutøvelse og samfunnslivlegge til rette for verdiskaping, næringsutvikling og tilstrekkelig boligbygginglegge til rette for god forming av bygde omgivelser, gode bomiljøer og gode oppvekst- og levekår i alle deler av landetfremme befolkningens helse og motvirke sosiale helseforskjeller, samt bidra til å forebygge kriminalitetta klimahensyn gjennom reduksjon av klimagassutslipp og tilpasning til forventede klimaendringer, herunder gjennom løsninger for energiforsyning, areal og transportfremme samfunnssikkerhet ved å forebygge risiko for tap av liv, skade på helse, miljø og viktig infrastruktur, materielle verdier mv.legge til rette for helhetlig forvaltning av vannets kretsløp, med nødvendig infrastruktur.\n\nPlanleggingen skal fremme helhet ved at sektorer, oppgaver og interesser i et område ses i sammenheng gjennom samordning og samarbeid om oppgaveløsning mellom sektormyndigheter og mellom statlige, regionale og kommunale organer, private organisasjoner og institusjoner, og allmennheten.\n\nPlanleggingen skal bygge på økonomiske og andre ressursmessige forutsetninger for gjennomføring og ikke være mer omfattende enn nødvendig.\n\nPlaner skal bidra til å gjennomføre internasjonale konvensjoner og avtaler innenfor lovens virkeområde.\n\nVedtatte planer skal være et felles grunnlag for kommunal, regional, statlig og privat virksomhet i planområdet.",
       "detected_themes": [
-        "infrastruktur-tilknytning"
+        "infrastruktur-tilknytning",
+        "statlig-planlegging"
       ]
     },
     {
@@ -16675,7 +16779,10 @@
       "title": "Ansvar og bistand i planleggingen",
       "chapter": "kap:pbl-3",
       "has_documents": true,
-      "full_text": "Ansvaret for planlegging etter loven ligger til kommunestyrene, regionale planmyndigheter og Kongen, jf. §§ 3-3 til 3-7.\n\nOffentlige organer og private har rett til å fremme planforslag etter reglene i §§ 3-7 og 12-3, jf. § 12-11.\n\nAlle offentlige organer har rett og plikt til å delta i planleggingen når den berører deres saksfelt eller deres egne planer og vedtak og skal gi planleggingsmyndighetene informasjon som kan ha betydning for planleggingen. Dette gjelder også for Sametinget.\n\nStatsforvalteren skal påse at kommunene oppfyller plikten til planlegging etter loven. Regional planmyndighet skal veilede og bistå kommunene i deres planleggingsoppgaver."
+      "full_text": "Ansvaret for planlegging etter loven ligger til kommunestyrene, regionale planmyndigheter og Kongen, jf. §§ 3-3 til 3-7.\n\nOffentlige organer og private har rett til å fremme planforslag etter reglene i §§ 3-7 og 12-3, jf. § 12-11.\n\nAlle offentlige organer har rett og plikt til å delta i planleggingen når den berører deres saksfelt eller deres egne planer og vedtak og skal gi planleggingsmyndighetene informasjon som kan ha betydning for planleggingen. Dette gjelder også for Sametinget.\n\nStatsforvalteren skal påse at kommunene oppfyller plikten til planlegging etter loven. Regional planmyndighet skal veilede og bistå kommunene i deres planleggingsoppgaver.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§3-3",
@@ -16689,7 +16796,8 @@
       "full_text": "Kommunal planlegging har til formål å legge til rette for utvikling og samordnet oppgaveløsning i kommunen gjennom forvaltning av arealene og naturressursene i kommunen, og ved å gi grunnlag for gjennomføring av kommunal, regional, statlig og privat virksomhet.\n\nKommunestyret selv har ledelsen av den kommunale planleggingen og skal sørge for at plan- og bygningslovgivningen følges i kommunen. Kommunestyret skal vedta kommunal planstrategi, kommuneplan og reguleringsplan. Kommunen organiserer arbeidet med den kommunale planleggingen etter kapittel 10 til 12 og oppretter de utvalg og treffer de tiltak som finnes nødvendig for gjennomføring av planleggingen.\n\nKommunestyret skal sørge for å etablere en særskilt ordning for å ivareta barn og unges interesser i planleggingen.\n\nKommunestyret skal sikre at kommunen har tilgang til nødvendig planfaglig kompetanse.",
       "detected_themes": [
         "kommuneplan",
-        "reguleringsplan"
+        "reguleringsplan",
+        "statlig-planlegging"
       ]
     },
     {
@@ -16701,7 +16809,10 @@
       "title": "Regionens planoppgaver og planleggingsmyndighet",
       "chapter": "kap:pbl-3",
       "has_documents": true,
-      "full_text": "Regional planlegging har til formål å stimulere den fysiske, miljømessige, helsemessige, økonomiske, sosiale og kulturelle utviklingen i en region.\n\nRegional planmyndighet har ansvaret for og ledelsen av arbeidet med regional planstrategi, regionale planer og regional planbestemmelse etter reglene i kapittel 7 og 8. Regional planmyndighets kompetanse til å vedta regional plan kan ikke overføres eller delegeres til annet organ.\n\nRegional planmyndighet skal sørge for å ha tilgang til nødvendig planfaglig kompetanse for utarbeiding og behandling av planer og planfaglig veiledningsvirksomhet etter loven.\n\nFylkestinget er regional planmyndighet."
+      "full_text": "Regional planlegging har til formål å stimulere den fysiske, miljømessige, helsemessige, økonomiske, sosiale og kulturelle utviklingen i en region.\n\nRegional planmyndighet har ansvaret for og ledelsen av arbeidet med regional planstrategi, regionale planer og regional planbestemmelse etter reglene i kapittel 7 og 8. Regional planmyndighets kompetanse til å vedta regional plan kan ikke overføres eller delegeres til annet organ.\n\nRegional planmyndighet skal sørge for å ha tilgang til nødvendig planfaglig kompetanse for utarbeiding og behandling av planer og planfaglig veiledningsvirksomhet etter loven.\n\nFylkestinget er regional planmyndighet.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§3-5",
@@ -16727,7 +16838,10 @@
       "title": "Felles planleggingsoppgaver",
       "chapter": "kap:pbl-3",
       "has_documents": false,
-      "full_text": "Statlig og regional myndighet kan starte arbeid med planer etter denne lov på områder der staten, regional planmyndighet og kommunene sammen har ansvar for å løse planoppgaver av regional eller nasjonal betydning, herunder samordnet areal- og transportplanlegging, planlegging av større sammenhengende natur- og friluftsområder omkring byer og tettsteder, samordnet vannplanlegging og kystsoneplanlegging.\n\nKongen kan ved forskrift fastsette nærmere hvilke oppgaver, områder og myndigheter dette gjelder, herunder at det til planer for større sammenhengende natur- og friluftsområder omkring byer og tettsteder kan fastsettes felles planbestemmelser om utøvelse av næringsvirksomhet og om ferdsel."
+      "full_text": "Statlig og regional myndighet kan starte arbeid med planer etter denne lov på områder der staten, regional planmyndighet og kommunene sammen har ansvar for å løse planoppgaver av regional eller nasjonal betydning, herunder samordnet areal- og transportplanlegging, planlegging av større sammenhengende natur- og friluftsområder omkring byer og tettsteder, samordnet vannplanlegging og kystsoneplanlegging.\n\nKongen kan ved forskrift fastsette nærmere hvilke oppgaver, områder og myndigheter dette gjelder, herunder at det til planer for større sammenhengende natur- og friluftsområder omkring byer og tettsteder kan fastsettes felles planbestemmelser om utøvelse av næringsvirksomhet og om ferdsel.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§3-7",
@@ -16741,7 +16855,8 @@
       "full_text": "Etter nærmere avtale mellom partene kan statlig eller regional myndighet helt eller delvis overta de oppgavene planadministrasjonen i kommunen og regional planmyndighet har med å organisere planarbeidet og utarbeide planforslag.\n\nOppnås ikke enighet mellom vedkommende myndighet og kommunen eller regional planmyndighet om organisering av planarbeidet, treffer departementet avgjørelsen.\n\nMyndigheter med ansvar for større samferdselsanlegg og teknisk infrastruktur kan etter samråd med planmyndigheten utarbeide og fremme forslag til arealplan for slike tiltak og beslutte å legge slike planer ut til offentlig ettersyn etter bestemmelsene for vedkommende plantype. Tilsvarende kan departementet i forskrift legge slik myndighet til et statlig utbyggingsselskap for veg. Gjeldende kommunale eller regionale planstrategier skal vurderes i forbindelse med planarbeidet.\n\nEtter samtykke fra kommunen kan konsesjonsmyndigheten etter energiloven sende et forslag til områderegulering for vindkraftanlegg på høring og legge forslaget ut til offentlig ettersyn etter bestemmelsene i § 12-10 for reguleringsplaner.\n\nFor planleggingen gjelder for øvrig de vanlige regler om behandling og rettsvirkning av vedkommende plantype.",
       "detected_themes": [
         "infrastruktur-tilknytning",
-        "reguleringsplan"
+        "reguleringsplan",
+        "statlig-planlegging"
       ]
     },
     {
@@ -16753,7 +16868,10 @@
       "title": "Driftsbygninger i landbruket",
       "chapter": "kap:pbl-30",
       "has_documents": true,
-      "full_text": "Bestemmelsene i § 27-1 andre til fjerde ledd, § 27-2 andre til femte ledd og § 27-4 gjelder ikke for oppføring av driftsbygning i landbruket eller for endring og reparasjon av bestående driftsbygning.\n\nDepartementet kan gi forskrift om at også andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde, og om det saklige virkeområdet for denne bestemmelsen.\n\nBestemmelsen gjelder tilsvarende for husvære for seterbruk, reindrift eller skogsdrift."
+      "full_text": "Bestemmelsene i § 27-1 andre til fjerde ledd, § 27-2 andre til femte ledd og § 27-4 gjelder ikke for oppføring av driftsbygning i landbruket eller for endring og reparasjon av bestående driftsbygning.\n\nDepartementet kan gi forskrift om at også andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde, og om det saklige virkeområdet for denne bestemmelsen.\n\nBestemmelsen gjelder tilsvarende for husvære for seterbruk, reindrift eller skogsdrift.",
+      "detected_themes": [
+        "soknadsplikt"
+      ]
     },
     {
       "id": "lov:pbl§30-2",
@@ -16766,7 +16884,8 @@
       "has_documents": true,
       "full_text": "I og i tilknytning til boligstrøk kan kommunen forby eller stille særskilte krav til byggverk eller virksomhet som kan medføre fare eller særlig ulempe.\n\nBestemmelsen gjelder tilsvarende for eksisterende byggverk og virksomhet.\n\nDepartementet kan i forskrift gi nærmere regler om plassering av byggverk og virksomhet som kan medføre fare eller særlig ulempe.",
       "detected_themes": [
-        "eksisterende-byggverk"
+        "eksisterende-byggverk",
+        "soknadsplikt"
       ]
     },
     {
@@ -16781,6 +16900,9 @@
       "full_text": "Skilt- og reklameinnretninger må ikke virke skjemmende eller sjenerende i seg selv, i forhold til omgivelsene eller for trafikken, eller i strid med ønsket utvikling i kommunen.\n\nTillatelse til skilt- og reklameinnretning kan gis permanent, for et bestemt tidsrom eller inntil videre. Dersom tillatelsen er gitt inntil videre, kan kommunen gi pålegg om å fjerne eller endre enhver skilt- og reklameinnretning som etter kommunens skjønn strider mot kravene i første ledd. Innretning som antas å medføre fare kan i alle tilfelle kreves fjernet ved pålegg fra kommunen.\n\nDepartementet kan i forskrift gi nærmere bestemmelser om materielle krav til skilt- og reklameinnretninger.",
       "detected_concepts": [
         "begrep:tillatelse"
+      ],
+      "detected_themes": [
+        "soknadsplikt"
       ]
     },
     {
@@ -16796,6 +16918,9 @@
       "detected_concepts": [
         "begrep:parkering",
         "begrep:terrenginngrep"
+      ],
+      "detected_themes": [
+        "soknadsplikt"
       ]
     },
     {
@@ -16807,7 +16932,10 @@
       "title": "Midlertidige bygninger, konstruksjoner eller anlegg",
       "chapter": "kap:pbl-30",
       "has_documents": true,
-      "full_text": "Midlertidige bygninger, konstruksjoner eller anlegg, jf. § 20-1 første ledd bokstav j, må ikke plasseres slik at de hindrer allmenn ferdsel eller friluftsliv, eller på annen måte fører til vesentlig ulempe for omgivelsene. For ovennevnte tiltak gjelder bestemmelser gitt i eller i medhold av loven så langt de passer. Departementet kan gi forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg. Departementet kan videre gi forskrifter om hvilke krav som gjelder for anleggsbrakker som skal stå lenger enn to år i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår."
+      "full_text": "Midlertidige bygninger, konstruksjoner eller anlegg, jf. § 20-1 første ledd bokstav j, må ikke plasseres slik at de hindrer allmenn ferdsel eller friluftsliv, eller på annen måte fører til vesentlig ulempe for omgivelsene. For ovennevnte tiltak gjelder bestemmelser gitt i eller i medhold av loven så langt de passer. Departementet kan gi forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg. Departementet kan videre gi forskrifter om hvilke krav som gjelder for anleggsbrakker som skal stå lenger enn to år i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår.",
+      "detected_themes": [
+        "soknadsplikt"
+      ]
     },
     {
       "id": "lov:pbl§30-6",
@@ -16818,7 +16946,10 @@
       "title": "Forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg",
       "chapter": "kap:pbl-30",
       "has_documents": true,
-      "full_text": "Lovens bestemmelser i § 27-1 andre til fjerde ledd og § 27-2 andre til fjerde ledd gjelder for fritidsbebyggelse bare når dette er bestemt i plan. Departementet kan gi forskrift om at andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde for fritidsbebyggelse."
+      "full_text": "Lovens bestemmelser i § 27-1 andre til fjerde ledd og § 27-2 andre til fjerde ledd gjelder for fritidsbebyggelse bare når dette er bestemt i plan. Departementet kan gi forskrift om at andre bestemmelser gitt i eller i medhold av denne loven ikke skal gjelde for fritidsbebyggelse.",
+      "detected_themes": [
+        "soknadsplikt"
+      ]
     },
     {
       "id": "lov:pbl§31-1",
@@ -16829,7 +16960,10 @@
       "title": "Plikt til å holde byggverk og installasjoner i forsvarlig stand",
       "chapter": "kap:pbl-31",
       "has_documents": true,
-      "full_text": "Eieren eller den ansvarlige skal holde byggverk og installasjoner som reguleres av denne loven, i forsvarlig stand, slik at det ikke oppstår vesentlig ulempe for eller fare for skade på personer, eiendom eller miljø."
+      "full_text": "Eieren eller den ansvarlige skal holde byggverk og installasjoner som reguleres av denne loven, i forsvarlig stand, slik at det ikke oppstår vesentlig ulempe for eller fare for skade på personer, eiendom eller miljø.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:pbl§31-10",
@@ -16842,6 +16976,7 @@
       "has_documents": false,
       "full_text": "Plan- og bygningsmyndighetene kan gi eieren eller den ansvarlige pålegg om å rive og fjerne byggverk eller installasjoner som er i en slik stand at det er fare for skade på eller vesentlig ulempe for personer, eiendom eller miljø, og tilstanden på byggverket krever hovedombygging eller tilstanden på installasjonen krever utskifting.\n\nEieren eller den ansvarlige skal varsles etter reglene i § 32-2 før pålegg gis. I varselet skal det gis en nærmere angitt frist til å sette byggverket eller installasjonen i en slik stand at det ikke lenger er fare for skade eller vesentlig ulempe.\n\nDet kan i pålegg etter første ledd gis tillatelse til riving. Plan- og bygningsmyndighetene skal da sikre at hensynene som begrunner søknadsplikten for riving, blir ivaretatt.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "hovedombygging",
         "soknadsplikt"
       ],
@@ -16862,6 +16997,9 @@
       "full_text": "Dersom et byggverk eller en installasjon oppfyller vilkårene i § 31-10 første ledd, og det ikke kan påvises noen eier eller ansvarlig, kan plan- og bygningsmyndighetene sørge for riving og fjerning av byggverket eller installasjonen.\n\nVarsel etter § 21-3 tredje ledd skal bare sendes til de som har tinglyste pengeheftelser i eiendommen. Dersom deres adresser ikke er kjent eller ikke finnes i matrikkelen, kan varslingen unnlates.",
       "detected_concepts": [
         "begrep:riving"
+      ],
+      "detected_themes": [
+        "eksisterende-byggverk"
       ]
     },
     {
@@ -16890,6 +17028,7 @@
       "has_documents": false,
       "full_text": "Kongen kan gi forskrift om at bestemte typer tiltak eller bestemte typer eksisterende bygninger, anlegg eller uteområder skal oppfylle kravene til universell utforming innen en gitt frist.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "universell-utforming"
       ]
     },
@@ -16905,6 +17044,9 @@
       "full_text": "Der det er nødvendig for å avverge fare for skade eller vesentlig ulempe på person, eiendom eller miljø, kan kommunen pålegge en eier eller fester av bebygd eiendom å sørge for forsvarlig håndtering av overvann på egen eiendom, forsvarlig avledning av overvann fra eiendommen, eller å gjennomføre en kombinasjon av håndtering og avledning av overvann. Pålegget skal kunne gjennomføres uten uforholdsmessig stor kostnad.\n\nEieren eller festeren skal varsles etter § 32-2 før det gis pålegg etter første ledd. Kommunen skal ved utferdigelse av pålegget fastsette en frist for oppfyllelse.",
       "detected_concepts": [
         "begrep:overvann"
+      ],
+      "detected_themes": [
+        "eksisterende-byggverk"
       ]
     },
     {
@@ -16976,6 +17118,7 @@
       "has_documents": true,
       "full_text": "Kommunen kan avslå en søknad om riving inntil det foreligger igangsettingstillatelse for nytt tiltak på tomta. Dette gjelder ikke dersom reguleringsplanen forutsetter at byggverket rives.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "igangsettingstillatelse",
         "reguleringsplan"
       ],
@@ -16995,6 +17138,9 @@
       "full_text": "Eieren eller den ansvarlige skal koble vann- og avløpsledninger fra et felles privat eller offentlig ledningsanlegg hvis ledningen tas ut av bruk permanent eller for et lengre tidsrom og hensynet til forsvarlig helse, miljø eller sikkerhet krever det.\n\nBlir frakoblingsplikten ikke overholdt, kan kommunen pålegge frakobling. Eieren eller den ansvarlige skal varsles etter reglene i § 32-2 før pålegg gis.",
       "detected_concepts": [
         "begrep:va-anlegg"
+      ],
+      "detected_themes": [
+        "eksisterende-byggverk"
       ]
     },
     {
@@ -17006,7 +17152,10 @@
       "title": "Pålegg om tiltak for å avverge fare for skade eller vesentlig ulempe",
       "chapter": "kap:pbl-31",
       "has_documents": true,
-      "full_text": "Hvis eieren eller den ansvarlige ikke overholder plikten etter § 31-1, kan plan- og bygningsmyndighetene gi pålegg om tiltak som avverger fare for skade på eller vesentlig ulempe for personer, eiendom eller miljø. Eieren eller den ansvarlige skal varsles etter reglene i § 32-2 før pålegg gis."
+      "full_text": "Hvis eieren eller den ansvarlige ikke overholder plikten etter § 31-1, kan plan- og bygningsmyndighetene gi pålegg om tiltak som avverger fare for skade på eller vesentlig ulempe for personer, eiendom eller miljø. Eieren eller den ansvarlige skal varsles etter reglene i § 32-2 før pålegg gis.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:pbl§31-8",
@@ -17017,7 +17166,10 @@
       "title": "Øyeblikkelig sikring",
       "chapter": "kap:pbl-31",
       "has_documents": false,
-      "full_text": "Hvis et byggverk eller en installasjon utgjør en umiddelbar fare for skade på personer, eiendom eller miljø, kan plan- og bygningsmyndighetene gi eieren eller den ansvarlige pålegg om øyeblikkelig sikring. Slikt pålegg kan gis uten forhåndsvarsel etter § 32-2. Eieren eller den ansvarlige skal gis en kort frist for selv å gjennomføre sikringen."
+      "full_text": "Hvis et byggverk eller en installasjon utgjør en umiddelbar fare for skade på personer, eiendom eller miljø, kan plan- og bygningsmyndighetene gi eieren eller den ansvarlige pålegg om øyeblikkelig sikring. Slikt pålegg kan gis uten forhåndsvarsel etter § 32-2. Eieren eller den ansvarlige skal gis en kort frist for selv å gjennomføre sikringen.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:pbl§31-9",
@@ -17028,7 +17180,10 @@
       "title": "Plan- og bygningsmyndighetenes gjennomføring av sikring",
       "chapter": "kap:pbl-31",
       "has_documents": false,
-      "full_text": "Hvis eieren eller den ansvarlige ikke etterkommer pålegget etter § 31-8, kan plan- og bygningsmyndighetene selv sørge for at pålegget gjennomføres.\n\nDersom det ikke kan påvises noen eier eller ansvarlig, kan plan- og bygningsmyndighetene sørge for øyeblikkelig sikring uten forhåndsvarsel og pålegg.\n\nDersom det kan påvises en eier eller ansvarlig, kan plan- og bygningsmyndighetene kreve at eieren eller den ansvarlige dekker utgiftene til øyeblikkelig sikring. Kravet er tvangsgrunnlag for utlegg."
+      "full_text": "Hvis eieren eller den ansvarlige ikke etterkommer pålegget etter § 31-8, kan plan- og bygningsmyndighetene selv sørge for at pålegget gjennomføres.\n\nDersom det ikke kan påvises noen eier eller ansvarlig, kan plan- og bygningsmyndighetene sørge for øyeblikkelig sikring uten forhåndsvarsel og pålegg.\n\nDersom det kan påvises en eier eller ansvarlig, kan plan- og bygningsmyndighetene kreve at eieren eller den ansvarlige dekker utgiftene til øyeblikkelig sikring. Kravet er tvangsgrunnlag for utlegg.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:pbl§32-1",
@@ -17263,7 +17418,10 @@
       "title": "Ikrafttreden av plandelen",
       "chapter": "kap:pbl-34",
       "has_documents": true,
-      "full_text": "Loven trer i kraft fra den tid1 Kongen bestemmer.\n\nFra samme tidspunkt oppheves plan- og bygningsloven av 14. juni 1985 nr. 77 kapittel I til VII-a.2"
+      "full_text": "Loven trer i kraft fra den tid1 Kongen bestemmer.\n\nFra samme tidspunkt oppheves plan- og bygningsloven av 14. juni 1985 nr. 77 kapittel I til VII-a.2",
+      "detected_themes": [
+        "overgangsbestemmelser"
+      ]
     },
     {
       "id": "lov:pbl§34-2",
@@ -17295,7 +17453,10 @@
       "title": "Ikrafttreden av byggesaksdelen",
       "chapter": "kap:pbl-34",
       "has_documents": false,
-      "full_text": "Loven trer i kraft fra den tid Kongen bestemmer.1 Fra samme tidspunkt oppheves plan- og bygningsloven 14. juni 1985 nr. 77 kapittel VIII til XXI.\n\nKongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Det kan fastsettes en særskilt ikraftsetting av reglene om godkjenning, herunder krav om obligatorisk godkjenning av ansvarlig kontrollerende."
+      "full_text": "Loven trer i kraft fra den tid Kongen bestemmer.1 Fra samme tidspunkt oppheves plan- og bygningsloven 14. juni 1985 nr. 77 kapittel VIII til XXI.\n\nKongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Det kan fastsettes en særskilt ikraftsetting av reglene om godkjenning, herunder krav om obligatorisk godkjenning av ansvarlig kontrollerende.",
+      "detected_themes": [
+        "overgangsbestemmelser"
+      ]
     },
     {
       "id": "lov:pbl§34-4",
@@ -17323,7 +17484,11 @@
       "label": "pbl. § 35-1",
       "title": "Endringer i andre lover (plandelen)",
       "chapter": "kap:pbl-35",
-      "has_documents": false
+      "has_documents": false,
+      "full_text": "Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover: – – –",
+      "detected_themes": [
+        "overgangsbestemmelser"
+      ]
     },
     {
       "id": "lov:pbl§35-2",
@@ -17334,7 +17499,10 @@
       "title": "Endringer i andre lover (byggesaksdelen)",
       "chapter": "kap:pbl-35",
       "has_documents": false,
-      "full_text": "Fra den tid loven trer i kraft, endres følgende lover: – – –"
+      "full_text": "Fra den tid loven trer i kraft, endres følgende lover: – – –",
+      "detected_themes": [
+        "overgangsbestemmelser"
+      ]
     },
     {
       "id": "lov:pbl§4-1",
@@ -17490,7 +17658,10 @@
       "title": "Statlige planretningslinjer",
       "chapter": "kap:pbl-6",
       "has_documents": true,
-      "full_text": "For å fremme en bærekraftig utvikling skal Kongen hvert fjerde år utarbeide et dokument med nasjonale forventninger til regional og kommunal planlegging. Dette skal følges opp i planleggingen etter denne lov og legges til grunn for statens deltaking."
+      "full_text": "For å fremme en bærekraftig utvikling skal Kongen hvert fjerde år utarbeide et dokument med nasjonale forventninger til regional og kommunal planlegging. Dette skal følges opp i planleggingen etter denne lov og legges til grunn for statens deltaking.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§6-2",
@@ -17504,6 +17675,9 @@
       "full_text": "Kongen kan gi statlige planretningslinjer for landet som helhet eller for et geografisk avgrenset område.\n\nStatlige planretningslinjer skal legges til grunn ved:statlig, regional og kommunal planlegging etter loven her,enkeltvedtak som statlige, regionale og kommunale organer treffer etter loven her eller annen lovgivning.\n\nForslag til statlige planretningslinjer skal sendes på høring med seks ukers frist for uttalelse før de vedtas.\n\nDepartementet skal gjøre statlige planretningslinjer kjent for alle berørte offentlige organer, interesserte organisasjoner og institusjoner, og allmennheten.",
       "detected_concepts": [
         "begrep:enkeltvedtak"
+      ],
+      "detected_themes": [
+        "statlig-planlegging"
       ]
     },
     {
@@ -17549,7 +17723,8 @@
       "has_documents": true,
       "full_text": "Regional planmyndighet skal minst én gang i hver valgperiode, og senest innen ett år etter konstituering, utarbeide en regional planstrategi i samarbeid med kommuner, statlige organer, organisasjoner og institusjoner som blir berørt av planarbeidet.\n\nPlanstrategien skal redegjøre for viktige regionale utviklingstrekk og utfordringer, vurdere langsiktige utviklingsmuligheter og ta stilling til langsiktige utviklingsmål og hvilke spørsmål som skal tas opp gjennom videre regional planlegging.\n\nDen regionale planstrategien skal inneholde en oversikt over hvordan de prioriterte planoppgavene skal følges opp og opplegget for medvirkning i planarbeidet.\n\nKongen kan gi forskrift om innholdet i og opplegget for de enkelte delene av den regionale planleggingen.",
       "detected_themes": [
-        "medvirkning"
+        "medvirkning",
+        "statlig-planlegging"
       ]
     },
     {
@@ -17561,7 +17736,10 @@
       "title": "Behandling av regional planstrategi",
       "chapter": "kap:pbl-7",
       "has_documents": true,
-      "full_text": "Forslag til regional planstrategi sendes på høring og legges ut til offentlig ettersyn. Fristen for å komme med uttalelse skal være minst seks uker. Planstrategien vedtas av regional planmyndighet.\n\nStatlige og regionale organer og kommunene skal legge den regionale planstrategien til grunn for det videre planarbeidet i regionen."
+      "full_text": "Forslag til regional planstrategi sendes på høring og legges ut til offentlig ettersyn. Fristen for å komme med uttalelse skal være minst seks uker. Planstrategien vedtas av regional planmyndighet.\n\nStatlige og regionale organer og kommunene skal legge den regionale planstrategien til grunn for det videre planarbeidet i regionen.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§8-1",
@@ -17572,7 +17750,10 @@
       "title": "Regional plan",
       "chapter": "kap:pbl-8",
       "has_documents": false,
-      "full_text": "Regional planmyndighet skal utarbeide regionale planer for de spørsmål som er fastsatt i den regionale planstrategien.\n\nKongen kan gi pålegg om å utarbeide regional plan for bestemte virksomhetsfelt, tema eller geografiske områder og gjennom forskrift fastsette nærmere bestemmelser om innhold, organisering og om planen skal godkjennes av Kongen.\n\nDepartementet kan gi forskrift om tekniske kvalitetskrav til regionale planer og om inndelingen av arealsoner.\n\nSom del av regional plan skal det samtidig utarbeides et handlingsprogram for gjennomføring av planen.\n\nHandlingsprogrammet skal vedtas av regional planmyndighet. Behovet for rullering skal vurderes årlig."
+      "full_text": "Regional planmyndighet skal utarbeide regionale planer for de spørsmål som er fastsatt i den regionale planstrategien.\n\nKongen kan gi pålegg om å utarbeide regional plan for bestemte virksomhetsfelt, tema eller geografiske områder og gjennom forskrift fastsette nærmere bestemmelser om innhold, organisering og om planen skal godkjennes av Kongen.\n\nDepartementet kan gi forskrift om tekniske kvalitetskrav til regionale planer og om inndelingen av arealsoner.\n\nSom del av regional plan skal det samtidig utarbeides et handlingsprogram for gjennomføring av planen.\n\nHandlingsprogrammet skal vedtas av regional planmyndighet. Behovet for rullering skal vurderes årlig.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§8-2",
@@ -17583,7 +17764,10 @@
       "title": "Virkning av regional plan",
       "chapter": "kap:pbl-8",
       "has_documents": true,
-      "full_text": "Regional plan skal legges til grunn for regionale organers virksomhet og for kommunal og statlig planlegging og virksomhet i regionen."
+      "full_text": "Regional plan skal legges til grunn for regionale organers virksomhet og for kommunal og statlig planlegging og virksomhet i regionen.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§8-3",
@@ -17594,7 +17778,10 @@
       "title": "Utarbeiding av regional plan",
       "chapter": "kap:pbl-8",
       "has_documents": true,
-      "full_text": "Ved utarbeiding av regional plan skal regional planmyndighet samarbeide med berørte offentlige myndigheter og organisasjoner. Statlige organer og kommuner har rett og plikt til å delta i planleggingen når den berører deres virkeområde eller egne planer og vedtak.\n\nRegional planmyndighet utarbeider forslag til planprogram i samarbeid med berørte kommuner og statlige myndigheter, jf. § 4-1. Forslag til planprogram sendes på høring og legges ut til offentlig ettersyn med minst seks ukers frist. Planprogrammet fastsettes av regional planmyndighet.\n\nForslag til regional plan sendes på høring og legges ut til offentlig ettersyn med minst seks ukers frist. Regionale planer med retningslinjer eller rammer for framtidig utbygging skal inneholde en særskilt vurdering og beskrivelse av planens virkninger for miljø og samfunn, jf. § 4-2 andre ledd."
+      "full_text": "Ved utarbeiding av regional plan skal regional planmyndighet samarbeide med berørte offentlige myndigheter og organisasjoner. Statlige organer og kommuner har rett og plikt til å delta i planleggingen når den berører deres virkeområde eller egne planer og vedtak.\n\nRegional planmyndighet utarbeider forslag til planprogram i samarbeid med berørte kommuner og statlige myndigheter, jf. § 4-1. Forslag til planprogram sendes på høring og legges ut til offentlig ettersyn med minst seks ukers frist. Planprogrammet fastsettes av regional planmyndighet.\n\nForslag til regional plan sendes på høring og legges ut til offentlig ettersyn med minst seks ukers frist. Regionale planer med retningslinjer eller rammer for framtidig utbygging skal inneholde en særskilt vurdering og beskrivelse av planens virkninger for miljø og samfunn, jf. § 4-2 andre ledd.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§8-4",
@@ -17605,7 +17792,10 @@
       "title": "Vedtak av regional plan",
       "chapter": "kap:pbl-8",
       "has_documents": false,
-      "full_text": "Regional plan vedtas med endelig virkning av regional planmyndighet dersom saken ikke bringes inn for departementet etter bestemmelsen i andre ledd, eller annet følger av forskrift til § 8-1 andre ledd. Kommunene, statsforvalteren og berørte statlige organer skal underrettes om vedtaket. Et eksemplar av planen sendes til departementene til orientering.\n\nDersom statlig organ av hensyn til nasjonale eller statlige interesser på vedkommendes ansvarsområde, eller kommune som blir direkte berørt av planen, har vesentlige innvendinger mot planens mål eller retningslinjer, kan de kreve at saken bringes inn for departementet, som kan gjøre de endringer som finnes påkrevd. Tilsvarende gjelder ved vedtak av regional planbestemmelse etter § 8-5. Etter at planen er vedtatt, har fylkeskommunen ansvar for å avklare om innvendinger står ved lag og eventuelt sende planen videre til departementet.\n\nSelv om saken ikke bringes inn for departementet etter foregående ledd, kan departementet, etter at regional planmyndighet er gitt høve til å uttale seg, foreta endringer i planen ut fra nasjonale interesser. Regional planmyndighet må være underrettet om at planen vil bli endret innen tre måneder etter at departementet har mottatt den."
+      "full_text": "Regional plan vedtas med endelig virkning av regional planmyndighet dersom saken ikke bringes inn for departementet etter bestemmelsen i andre ledd, eller annet følger av forskrift til § 8-1 andre ledd. Kommunene, statsforvalteren og berørte statlige organer skal underrettes om vedtaket. Et eksemplar av planen sendes til departementene til orientering.\n\nDersom statlig organ av hensyn til nasjonale eller statlige interesser på vedkommendes ansvarsområde, eller kommune som blir direkte berørt av planen, har vesentlige innvendinger mot planens mål eller retningslinjer, kan de kreve at saken bringes inn for departementet, som kan gjøre de endringer som finnes påkrevd. Tilsvarende gjelder ved vedtak av regional planbestemmelse etter § 8-5. Etter at planen er vedtatt, har fylkeskommunen ansvar for å avklare om innvendinger står ved lag og eventuelt sende planen videre til departementet.\n\nSelv om saken ikke bringes inn for departementet etter foregående ledd, kan departementet, etter at regional planmyndighet er gitt høve til å uttale seg, foreta endringer i planen ut fra nasjonale interesser. Regional planmyndighet må være underrettet om at planen vil bli endret innen tre måneder etter at departementet har mottatt den.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§8-5",
@@ -17616,7 +17806,10 @@
       "title": "Regional planbestemmelse",
       "chapter": "kap:pbl-8",
       "has_documents": true,
-      "full_text": "Regional planmyndighet kan fastsette regional planbestemmelse knyttet til retningslinjer for arealbruk i en regional plan som skal ivareta nasjonale eller regionale hensyn og interesser. Bestemmelsen kan fastsette at det for et tidsrom av inntil ti år nedlegges forbud mot at det blir iverksatt særskilt angitte bygge- eller anleggstiltak uten samtykke innenfor nærmere avgrensede geografiske områder, eller bestemme at slike tiltak uten slikt samtykke bare kan iverksettes i samsvar med godkjent arealplan etter denne lov.\n\nForslag om regional planbestemmelse skal utarbeides og behandles i samsvar med reglene i §§ 8-3 og 8-4, og kan fremmes i forbindelse med utarbeiding av en regional plan.\n\nRegional planmyndighet kan, etter samråd med statsforvalteren og berørte kommuner, forlenge forbudet med fem år av gangen.\n\nSamtykke til å iverksette tiltak som omfattes av regional planbestemmelse kan gis av regional planmyndighet etter samråd med statsforvalteren og berørte kommuner.\n\nRegional planbestemmelse skal kunngjøres i Norsk Lovtidend og gjøres tilgjengelig på internett. Et eksemplar av planbestemmelsen skal sendes til departementet, statsforvalteren og berørte kommuner og statlige myndigheter."
+      "full_text": "Regional planmyndighet kan fastsette regional planbestemmelse knyttet til retningslinjer for arealbruk i en regional plan som skal ivareta nasjonale eller regionale hensyn og interesser. Bestemmelsen kan fastsette at det for et tidsrom av inntil ti år nedlegges forbud mot at det blir iverksatt særskilt angitte bygge- eller anleggstiltak uten samtykke innenfor nærmere avgrensede geografiske områder, eller bestemme at slike tiltak uten slikt samtykke bare kan iverksettes i samsvar med godkjent arealplan etter denne lov.\n\nForslag om regional planbestemmelse skal utarbeides og behandles i samsvar med reglene i §§ 8-3 og 8-4, og kan fremmes i forbindelse med utarbeiding av en regional plan.\n\nRegional planmyndighet kan, etter samråd med statsforvalteren og berørte kommuner, forlenge forbudet med fem år av gangen.\n\nSamtykke til å iverksette tiltak som omfattes av regional planbestemmelse kan gis av regional planmyndighet etter samråd med statsforvalteren og berørte kommuner.\n\nRegional planbestemmelse skal kunngjøres i Norsk Lovtidend og gjøres tilgjengelig på internett. Et eksemplar av planbestemmelsen skal sendes til departementet, statsforvalteren og berørte kommuner og statlige myndigheter.",
+      "detected_themes": [
+        "statlig-planlegging"
+      ]
     },
     {
       "id": "lov:pbl§9-1",
@@ -17627,7 +17820,10 @@
       "title": "Interkommunalt plansamarbeid",
       "chapter": "kap:pbl-9",
       "has_documents": true,
-      "full_text": "To eller flere kommuner bør samarbeide om planlegging etter denne lov når det er hensiktsmessig å samordne planleggingen over kommunegrenser. Samarbeidet kan omfatte alle kommunale plantyper.\n\nInterkommunalt plansamarbeid kan igangsettes som gjennomføring av regional planstrategi. Regional planmyndighet eller statlige myndigheter kan anmode kommunene om å innlede et slikt samarbeid når det anses nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune.\n\nNår det anses nødvendig for å ivareta og løse nasjonale og viktige regionale hensyn og oppgaver, kan departementet pålegge kommuner å inngå i et slikt plansamarbeid. Herunder kan det bestemme organisering av plansamarbeidet, om hvilke oppgaver samarbeidet skal gjelde og om hvilket geografisk område det skal omfatte. Før slike bestemmelser gis, skal vedkommende kommuner ha hatt anledning til å uttale seg."
+      "full_text": "To eller flere kommuner bør samarbeide om planlegging etter denne lov når det er hensiktsmessig å samordne planleggingen over kommunegrenser. Samarbeidet kan omfatte alle kommunale plantyper.\n\nInterkommunalt plansamarbeid kan igangsettes som gjennomføring av regional planstrategi. Regional planmyndighet eller statlige myndigheter kan anmode kommunene om å innlede et slikt samarbeid når det anses nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune.\n\nNår det anses nødvendig for å ivareta og løse nasjonale og viktige regionale hensyn og oppgaver, kan departementet pålegge kommuner å inngå i et slikt plansamarbeid. Herunder kan det bestemme organisering av plansamarbeidet, om hvilke oppgaver samarbeidet skal gjelde og om hvilket geografisk område det skal omfatte. Før slike bestemmelser gis, skal vedkommende kommuner ha hatt anledning til å uttale seg.",
+      "detected_themes": [
+        "kommuneplan"
+      ]
     },
     {
       "id": "lov:pbl§9-2",
@@ -17638,7 +17834,10 @@
       "title": "Organisering",
       "chapter": "kap:pbl-9",
       "has_documents": false,
-      "full_text": "Planarbeidet ledes av et styre med samme antall representanter fra hver kommune, med mindre kommunene er enige om noe annet. Med mindre annet er vedtatt av kommunene, fastsetter styret selv regler for sitt arbeid og organiserer planarbeidet slik det finner det hensiktsmessig.\n\nKongen kan i forskrift gi bestemmelser om organisering av interkommunalt plansamarbeid."
+      "full_text": "Planarbeidet ledes av et styre med samme antall representanter fra hver kommune, med mindre kommunene er enige om noe annet. Med mindre annet er vedtatt av kommunene, fastsetter styret selv regler for sitt arbeid og organiserer planarbeidet slik det finner det hensiktsmessig.\n\nKongen kan i forskrift gi bestemmelser om organisering av interkommunalt plansamarbeid.",
+      "detected_themes": [
+        "kommuneplan"
+      ]
     },
     {
       "id": "lov:pbl§9-3",
@@ -17649,7 +17848,10 @@
       "title": "Planprosessen",
       "chapter": "kap:pbl-9",
       "has_documents": true,
-      "full_text": "For planprosess og innhold i planene gjelder reglene for vedkommende plantype, jf. kapittel 11 og 12. Hver kommune har ansvar for at saksbehandlingsreglene følges innenfor sitt område.\n\nDe deltakende kommuner kan overføre til styret den myndighet til å treffe vedtak om planprosessen som etter loven er lagt til kommunen.\n\nHvert kommunestyre treffer endelig planvedtak for sitt område."
+      "full_text": "For planprosess og innhold i planene gjelder reglene for vedkommende plantype, jf. kapittel 11 og 12. Hver kommune har ansvar for at saksbehandlingsreglene følges innenfor sitt område.\n\nDe deltakende kommuner kan overføre til styret den myndighet til å treffe vedtak om planprosessen som etter loven er lagt til kommunen.\n\nHvert kommunestyre treffer endelig planvedtak for sitt område.",
+      "detected_themes": [
+        "kommuneplan"
+      ]
     },
     {
       "id": "lov:pbl§9-4",
@@ -17663,6 +17865,9 @@
       "full_text": "Et flertall av kommunene kan til enhver tid anmode regional planmyndighet om å ta over planarbeidet som regional plan, på grunnlag av det planarbeidet som er utført.\n\nRegional planmyndighet og statlig myndighet kan anmode kommunene om at arbeidet føres videre som regional plan når det anses nødvendig for å ivareta hensyn og løse oppgaver som går ut over den enkelte kommune. Et flertall av kommunene kan samtykke i dette.\n\nDepartementet kan bestemme at planarbeidet skal føres videre som regional plan. Før slikt vedtak treffes, skal kommunene ha fått anledning til å uttale seg.",
       "detected_concepts": [
         "begrep:klage"
+      ],
+      "detected_themes": [
+        "kommuneplan"
       ]
     },
     {
@@ -17674,7 +17879,10 @@
       "title": "Gjennomføring",
       "chapter": "kap:pbl-9",
       "has_documents": true,
-      "full_text": "Er kommunene uenige om innholdet i et samlet planforslag, kan styret eller den enkelte kommune anmode statsforvalteren eller regional planmyndighet om å mekle.\n\nEn kommune kan med tre måneders skriftlig varsel tre ut av plansamarbeidet. De øvrige kommunene kan fortsette plansamarbeidet for det området de dekker.\n\nDepartementet kan pålegge den enkelte kommune fortsatt å delta i samarbeidet."
+      "full_text": "Er kommunene uenige om innholdet i et samlet planforslag, kan styret eller den enkelte kommune anmode statsforvalteren eller regional planmyndighet om å mekle.\n\nEn kommune kan med tre måneders skriftlig varsel tre ut av plansamarbeidet. De øvrige kommunene kan fortsette plansamarbeidet for det området de dekker.\n\nDepartementet kan pålegge den enkelte kommune fortsatt å delta i samarbeidet.",
+      "detected_themes": [
+        "kommuneplan"
+      ]
     },
     {
       "id": "lov:pbl§9-6",
@@ -17685,7 +17893,10 @@
       "title": "Departementets myndighet",
       "chapter": "kap:pbl-9",
       "has_documents": true,
-      "full_text": "Partene i et interkommunalt plansamarbeid bør inngå avtale om gjennomføring av planer som er vedtatt på grunnlag av slikt samarbeid, når det er behov for samordning av bruk av virkemidler for gjennomføring.\n\nDersom en kommune eller regional planmyndighet ensidig ønsker å endre en plan etter kapitlet her, skal de øvrige deltakende og berørte parter få skriftlig varsel om dette før planarbeidet starter."
+      "full_text": "Partene i et interkommunalt plansamarbeid bør inngå avtale om gjennomføring av planer som er vedtatt på grunnlag av slikt samarbeid, når det er behov for samordning av bruk av virkemidler for gjennomføring.\n\nDersom en kommune eller regional planmyndighet ensidig ønsker å endre en plan etter kapitlet her, skal de øvrige deltakende og berørte parter få skriftlig varsel om dette før planarbeidet starter.",
+      "detected_themes": [
+        "kommuneplan"
+      ]
     },
     {
       "id": "lov:pbl§9-7",
@@ -17698,6 +17909,7 @@
       "has_documents": true,
       "full_text": "Reglene i dette kapittel gjelder tilsvarende for plansamarbeid mellom en eller flere regioner og en eller flere kommuner.\n\nDepartementet kan pålegge slikt plansamarbeid når det er nødvendig for å løse planleggingsoppgaver for større områder under ett. Herunder kan departementet gi bestemmelser om formålet med samarbeidet, hvilke oppgaver samarbeidet skal gjelde, hvilket geografisk område det skal omfatte, organisering av nødvendige samarbeidsorganer, og statens medvirkning. Før slike bestemmelser gis, skal vedkommende regioner og kommuner ha hatt anledning til å uttale seg.",
       "detected_themes": [
+        "kommuneplan",
         "medvirkning"
       ]
     },
@@ -18240,6 +18452,7 @@
       "title": "(Opphevet)",
       "chapter": "kap:sak10-14",
       "has_documents": false,
+      "full_text": "(Opphevet)",
       "detected_themes": [
         "tilsyn"
       ]
@@ -18387,6 +18600,7 @@
       "title": "(Opphevet)",
       "chapter": "kap:sak10-14",
       "has_documents": false,
+      "full_text": "(Opphevet)",
       "detected_themes": [
         "tilsyn"
       ]
@@ -18453,7 +18667,8 @@
         "kommuneplan",
         "midlertidig-brukstillatelse",
         "plankrav",
-        "reguleringsplan"
+        "reguleringsplan",
+        "ulovlighetsoppfoelging"
       ],
       "detected_concepts": [
         "begrep:kontroll",
@@ -18474,6 +18689,9 @@
       "full_text": "Ved vurdering av overtredelsesgebyrets størrelse kan det legges vekt på hvor alvorlig overtredelsen er.\n\nVed vurdering av overtredelsesgebyrets størrelse etter § 16-1 første ledd bokstav a til e kan det legges vekt på om eventuelt pålegg som nevnt i plan- og bygningsloven § 32-8 bokstav g til l er fulgt.\n\nVed vurdering av overtredelsesgebyrets størrelse etter § 16-1 første ledd bokstav a til e, g og h kan det legges vekt på om overtrederen åpenbart kjente til at handlingen var i strid med krav gitt i eller med hjemmel i plan- og bygningsloven.\n\nVed vurdering av overtredelsesgebyrets størrelse kan det legges vekt på om overtrederen ved gjentatte anledninger har vært ansvarlig for forhold som kan medføre overtredelsesgebyr.\n\nVed vurdering av overtredelsesgebyrets størrelse kan det legges vekt på om overtredelsen bidrar til økonomisk gevinst, herunder om overtredelsen medfører at tiltaket eller eiendommen får en markert høyere økonomisk verdi.\n\nVed vurdering av overtredelsesgebyrets størrelse kan det legges vekt på om overtredelsen er gjort i vinnings hensikt. Ved vurderingen vektlegges om overtredelsen er gjort av profesjonelle aktører.\n\nDet kan legges vekt på om overtredelsesgebyret vil virke urimelig ut fra overtrederens økonomiske situasjon.",
       "detected_concepts": [
         "begrep:overtredelsesgebyr"
+      ],
+      "detected_themes": [
+        "ulovlighetsoppfoelging"
       ]
     },
     {
@@ -18485,7 +18703,10 @@
       "title": "Kommunens varslingsplikt til påtalemyndigheten",
       "chapter": "kap:sak10-16",
       "has_documents": false,
-      "full_text": "Kommunen skal varsle påtalemyndigheten dersom kommunen har grunn til å tro at det foreligger straffbare forhold etter plan- og bygningsloven § 32-9 eller annet regelverk. Varsling bør skje så tidlig som mulig."
+      "full_text": "Kommunen skal varsle påtalemyndigheten dersom kommunen har grunn til å tro at det foreligger straffbare forhold etter plan- og bygningsloven § 32-9 eller annet regelverk. Varsling bør skje så tidlig som mulig.",
+      "detected_themes": [
+        "ulovlighetsoppfoelging"
+      ]
     },
     {
       "id": "lov:sak10§16-4",
@@ -18499,6 +18720,9 @@
       "full_text": "I varsel etter plan- og bygningsloven § 32-8 tredje ledd skal det opplyses om at det foreligger en rett for parten til å avstå fra å uttale seg i saken.",
       "detected_concepts": [
         "begrep:overtredelsesgebyr"
+      ],
+      "detected_themes": [
+        "ulovlighetsoppfoelging"
       ]
     },
     {
@@ -18669,6 +18893,7 @@
       "title": "(Opphevet)",
       "chapter": "kap:sak10-18",
       "has_documents": false,
+      "full_text": "(Opphevet)",
       "detected_themes": [
         "rekkefolgekrav"
       ]
@@ -18682,11 +18907,13 @@
       "title": "Unntak fra krav til saksbehandling og offentlighet for utbyggingsavtaler etter plan- og bygningsloven § 17-2 og § 17-4",
       "chapter": "kap:sak10-18",
       "has_documents": false,
+      "full_text": "For utbyggingsavtaler etter plan- og bygningsloven § 17-2 gjelder ikke forvaltningslovens krav om forhåndsvarsling, utredning, begrunnelse eller klage. For beslutning om utbyggingsavtale etter plan- og bygningsloven § 17-4 tredje ledd, gjelder ikke forvaltningslovens krav om begrunnelse eller klage.",
       "detected_themes": [
         "rekkefolgekrav",
         "saksbehandling"
       ],
       "detected_concepts": [
+        "begrep:klage",
         "begrep:utbyggingsavtale"
       ]
     },
@@ -18699,7 +18926,10 @@
       "title": "Formål",
       "chapter": "kap:sak10-19",
       "has_documents": false,
-      "full_text": "Bygninger med høy bevaringsverdi skal ikke gå tapt på grunn av unnlatt sikring eller istandsetting. De verdier slike bygninger representerer skal ivaretas innenfor en økonomisk forsvarlig ramme."
+      "full_text": "Bygninger med høy bevaringsverdi skal ikke gå tapt på grunn av unnlatt sikring eller istandsetting. De verdier slike bygninger representerer skal ivaretas innenfor en økonomisk forsvarlig ramme.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:sak10§19-2",
@@ -18712,6 +18942,7 @@
       "has_documents": false,
       "full_text": "Der det er påviselig at tilstanden til en bevaringsverdig bygning er slik at det kan være aktuelt med pålegg etter denne forskrift, kan kommunen kreve de opplysninger av bygningens eier som er nødvendig for å vurdere grunnlaget for pålegg, og hva pålegget skal gå ut på.\n\nKommunen skal tilby forhåndskonferanse. Plan- og bygningsloven § 21-1 og forskriften § 6-1 om forhåndskonferanse gis tilsvarende anvendelse.\n\nDokumentasjonen skal vise bygningens tilstand og angi hvilke tiltak som kan iverksettes for å bringe bygningen til en tilstand som i tilstrekkelig grad ivaretar bevaringsverdiene. Eier eller den ansvarlige skal gis anledning til å fremme alternative forslag til bruk og utbedring, eventuelt riving, og skal fremlegge fremdriftsplan for gjennomføringen. Tiltakene kan omfatte bygningens eksteriør, samt fundament, bærende konstruksjoner, og andre bygnings- og vedlikeholdsmessige forhold med betydning for bevaring av bygningen.\n\nVed utferdigelse av pålegg om dokumentasjon skal det settes rimelig frist for utarbeidelse av dokumentasjonen.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "tilsyn"
       ],
       "detected_concepts": [
@@ -18731,6 +18962,7 @@
       "has_documents": true,
       "full_text": "Følgende bygninger som etter plan- og bygningsloven er gitt bevaringsstatus, er å anse som bevaringsverdige etter denne forskrift:bygninger i område regulert til spesialområde for bevaring etter plan- og bygningsloven (1985) § 25 første ledd nr. 6,bygninger som etter plan- og bygningsloven § 11-8 annet ledd bokstav c eller § 12-6, ligger innenfor hensynssone for bevaring av kulturmiljø,bygninger etter plan- og bygningsloven § 11-9 nr. 7 eller § 12-7 nr. 6 som omfattes av bestemmelser til kommuneplanens arealdel eller bestemmelser i reguleringsplan, og som sikrer verneverdiene, ogbygninger etter plan- og bygningsloven § 12-5 annet ledd nr. 5 som innenfor landbruks-, natur-, frilufts- og reindriftsområder (LNFR) er vist med underformål vern av kulturmiljø eller kulturminne.\n\nVed vurderingen av om andre bygninger enn de som omfattes av første ledd er bevaringsverdige etter denne forskrift skal det legges vekt på bygningensrepresentativitetautentisitetarkitektoniske verdiidentitetsverdisammenheng med kultur- eller naturmiljø.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "hensynssone",
         "kommuneplan",
         "reguleringsplan"
@@ -18745,7 +18977,10 @@
       "title": "Varsel om pålegg om sikring eller utbedring",
       "chapter": "kap:sak10-19",
       "has_documents": false,
-      "full_text": "Før pålegg etter § 19-5 gis, skal eier eller den ansvarlige gis varsel på minst 3 uker til å uttale seg. I varselet skal det fremgå hvilke forhold pålegget vil inneholde og hvordan pålegget skal etterkommes."
+      "full_text": "Før pålegg etter § 19-5 gis, skal eier eller den ansvarlige gis varsel på minst 3 uker til å uttale seg. I varselet skal det fremgå hvilke forhold pålegget vil inneholde og hvordan pålegget skal etterkommes.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:sak10§19-5",
@@ -18758,6 +18993,7 @@
       "has_documents": false,
       "full_text": "Kommunen kan rette pålegg om utbedring mot eier eller den ansvarlige når forfall eller skader vil føre til at bygning med høy bevaringsverdi eller deler av den forfaller dersom det ikke skjer nødvendig utbedring.\n\nPålegget kan omfatte nødvendig utbedring for å bringe hele eller deler av bygningen til en tilstand som ivaretar den høye bevaringsverdien, herunder istandsetting av fundament, bærende konstruksjoner, og andre bygnings- og vedlikeholdsmessige forhold som er nødvendige for at bygningen ikke skal gå tapt.\n\nKostnadene ved gjennomføring av pålegget skal ikke være vesentlig høyere enn det forsvarlige vedlikehold ellers ville ha kostet, og skal stå i rimelig forhold til den bevaringsverdi som kan gå tapt. Pålegg kan ikke gis når fremtidige bruksmuligheter, eiendommens økonomiske bæreevne eller den ansvarliges situasjon etter en samlet vurdering taler mot det.\n\nEr mer omfattende utbedring planlagt i nær fremtid, kan midlertidige tiltak være tilstrekkelig. Det kan settes vilkår for å tillate midlertidige tiltak. Hvor konsekvensene av et pålegg om utbedring uansett vil virke urimelig tyngende, kan kommunen gi pålegg om sikring av bygningen, for å stanse påbegynt forfall.\n\nVed utferdigelse av pålegg skal det settes rimelig frist for oppfyllelse. Kommunen kan forlenge fristen i påvente av økonomiske tilskudd, utredninger om alternativ bruk, omregulering mv. Eier eller den ansvarlige skal gi melding til kommunen om fremdrift og gjennomføring av pålegget.",
       "detected_themes": [
+        "eksisterende-byggverk",
         "midlertidige-tiltak"
       ],
       "detected_concepts": [
@@ -18774,7 +19010,10 @@
       "title": "Pålegg om sikring",
       "chapter": "kap:sak10-19",
       "has_documents": false,
-      "full_text": "Hvis det er fare for at bygning som nevnt i § 19-1 kan bli skadet ved brann, hærverk eller lignende, eller forfallet av slike eller andre grunner er kommet så langt at bygningen ikke kan reddes dersom det ikke gripes inn umiddelbart, kan kommunen gi eier eller den ansvarlige pålegg om umiddelbare sikringstiltak for å avverge skade eller ytterligere forfall. Slikt pålegg kan gis uten forhåndsvarsel."
+      "full_text": "Hvis det er fare for at bygning som nevnt i § 19-1 kan bli skadet ved brann, hærverk eller lignende, eller forfallet av slike eller andre grunner er kommet så langt at bygningen ikke kan reddes dersom det ikke gripes inn umiddelbart, kan kommunen gi eier eller den ansvarlige pålegg om umiddelbare sikringstiltak for å avverge skade eller ytterligere forfall. Slikt pålegg kan gis uten forhåndsvarsel.",
+      "detected_themes": [
+        "eksisterende-byggverk"
+      ]
     },
     {
       "id": "lov:sak10§2-1",
@@ -18827,6 +19066,7 @@
       "full_text": "Med unntak av § 14-2, § 14-4, § 14-5, § 14-6 og § 14-7 trer denne forskrift i kraft 1. juli 2010.\n\n§ 14-2, § 14-4, § 14-5, § 14-6 og § 14-7 trer i kraft 1. januar 2013.\n\nFra samme tidspunkt som første ledd oppheves følgende forskrifter:Forskrift 24. juni 2003 nr. 749 om saksbehandling og kontroll i byggesaker (SAK).Forskrift 22. januar 1997 nr. 35 om godkjenning av foretak for ansvarsrett (GOF).",
       "detected_themes": [
         "ansvarsrett",
+        "overgangsbestemmelser",
         "saksbehandling"
       ]
     },
@@ -18872,7 +19112,10 @@
       "title": "Overgangsregel ved Storbritannias uttreden fra Den Europeiske Union",
       "chapter": "kap:sak10-20",
       "has_documents": false,
-      "full_text": "Denne bestemmelsen kommer til anvendelse dersom Det forente kongerike Storbritannia og Nord-Irland (Storbritannia) trer ut av Den europeiske union (EU) uten en utmeldingsavtale som inneholder en overgangsperiode.\n\nFor norske og andre EØS-borgere som har tatt bygg- eller anleggsfaglig utdannelse i Storbritannia forut for Storbritannias uttreden fra EU, skal denne aksepteres på lik linje som norsk, jf. § 11-2 og § 11-5 andre ledd. Tilsvarende gjelder for norske og andre EØS-borgere som har startet eller er under utdanning i Storbritannia ved Storbritannias uttreden fra EU."
+      "full_text": "Denne bestemmelsen kommer til anvendelse dersom Det forente kongerike Storbritannia og Nord-Irland (Storbritannia) trer ut av Den europeiske union (EU) uten en utmeldingsavtale som inneholder en overgangsperiode.\n\nFor norske og andre EØS-borgere som har tatt bygg- eller anleggsfaglig utdannelse i Storbritannia forut for Storbritannias uttreden fra EU, skal denne aksepteres på lik linje som norsk, jf. § 11-2 og § 11-5 andre ledd. Tilsvarende gjelder for norske og andre EØS-borgere som har startet eller er under utdanning i Storbritannia ved Storbritannias uttreden fra EU.",
+      "detected_themes": [
+        "overgangsbestemmelser"
+      ]
     },
     {
       "id": "lov:sak10§3-1",
@@ -19143,6 +19386,9 @@
       "full_text": "Kommunens samordningsplikt etter plan- og bygningsloven § 21-5 omfatter følgende myndigheter:helsemyndighetbrannvernmyndighetarbeidsmiljømyndighetvegmyndighethavnemyndighetforurensningsmyndighetSivilforsvaretjordlovmyndighetfriluftsmyndighetkulturminnemyndighetreindriftsmyndighetkirkelig myndighetluftfartsmyndighetbergverksmyndighetjernbanemyndighet.\n\nSøker kan selv forelegge saken for berørte myndigheter.",
       "detected_concepts": [
         "begrep:samordningsplikt"
+      ],
+      "detected_themes": [
+        "saksbehandling"
       ]
     },
     {
@@ -19154,7 +19400,10 @@
       "title": "Plassering av tiltak",
       "chapter": "kap:sak10-6",
       "has_documents": true,
-      "full_text": "Kommunen skal godkjenne tiltakets plassering, jf. plan- og bygningsloven § 29-4, og i den utstrekning det er nødvendigfremskaffe oppdatert situasjonskart for eiendommer berørt av det planlagte tiltaketoppgi toleransegrensene som gjelder for plasseringen av tiltaket i situasjonsplanen og i marken (utstikkingen)."
+      "full_text": "Kommunen skal godkjenne tiltakets plassering, jf. plan- og bygningsloven § 29-4, og i den utstrekning det er nødvendigfremskaffe oppdatert situasjonskart for eiendommer berørt av det planlagte tiltaketoppgi toleransegrensene som gjelder for plasseringen av tiltaket i situasjonsplanen og i marken (utstikkingen).",
+      "detected_themes": [
+        "saksbehandling"
+      ]
     },
     {
       "id": "lov:sak10§6-4",
@@ -19167,7 +19416,8 @@
       "has_documents": true,
       "full_text": "Så langt det er relevant for tiltaket skal rammetillatelse omfattetiltakets art og formålstørrelse, antall bruksenheter og grad av utnyttingavklaring i forhold til plangrunnlagetform, plassering, parkeringsløsninger, uteoppholdsareal, visuell utformingsikkerhet mot fareforholdet til utvalgte naturtypersikkerhet for godkjent veg-, vann-, overvanns- og avløpsløsningbehovet for, og eventuelt søknad om, dispensasjonavklaring av forholdet til naboene.\n\nRammetillatelse kan i tillegg omfatte andre forhold.",
       "detected_themes": [
-        "rammetillatelse"
+        "rammetillatelse",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:uteoppholdsareal"
@@ -19181,7 +19431,11 @@
       "label": "SAK10 § 6-5",
       "title": "(Opphevet)",
       "chapter": "kap:sak10-6",
-      "has_documents": false
+      "has_documents": false,
+      "full_text": "(Opphevet)",
+      "detected_themes": [
+        "saksbehandling"
+      ]
     },
     {
       "id": "lov:sak10§6-6",
@@ -19192,7 +19446,10 @@
       "title": "Rapportering til andre myndigheter",
       "chapter": "kap:sak10-6",
       "has_documents": true,
-      "full_text": "Kommunen skal foreta nødvendig rapportering til andre myndigheter der dette fremgår av annet regelverk, jf. forskrift 15. juli 2014 nr. 980 om rapportering, registrering og merking av luftfartshinder og forskrift 26. juni 2009 nr. 864 om eiendomsregistrering (matrikkelforskriften)."
+      "full_text": "Kommunen skal foreta nødvendig rapportering til andre myndigheter der dette fremgår av annet regelverk, jf. forskrift 15. juli 2014 nr. 980 om rapportering, registrering og merking av luftfartshinder og forskrift 26. juni 2009 nr. 864 om eiendomsregistrering (matrikkelforskriften).",
+      "detected_themes": [
+        "saksbehandling"
+      ]
     },
     {
       "id": "lov:sak10§6-7",
@@ -19205,7 +19462,8 @@
       "has_documents": true,
       "full_text": "Tiltakshaver kan kreve at tiltak som faller inn under plan- og bygningsloven § 20-4 skal forestås av foretak med ansvarsrett i samsvar med plan- og bygningsloven kapittel 23.",
       "detected_themes": [
-        "ansvarsrett"
+        "ansvarsrett",
+        "saksbehandling"
       ]
     },
     {
@@ -19220,6 +19478,7 @@
       "full_text": "Kommunen kan godkjenne person for ansvarsrett som selvbygger av egen bolig eller fritidsbolig, uten hensyn til kravene til ansvarlige i kapitlene 9, 10 og 11, dersom personen sannsynliggjør at arbeidet godkjenningen gjelder vil bli utført i samsvar med bestemmelser gitt i eller med hjemmel i plan- og bygningsloven.\n\nAnsvarsrett kan gis for funksjonene søker, prosjekterende og utførende for fagområder i tiltaksklasse 1.",
       "detected_themes": [
         "ansvarsrett",
+        "saksbehandling",
         "tiltaksklasse"
       ],
       "detected_concepts": [
@@ -19237,7 +19496,8 @@
       "has_documents": true,
       "full_text": "Kommunen skal frata ansvarlig foretak ansvarsrett når foretaket:i vesentlig grad har unnlatt å ivareta krav gitt i eller med hjemmel i plan- og bygningsloven som stilles til funksjonen som ansvarlig søker, prosjekterende, utførende eller kontrollerende,har unnlatt å etterkomme pålegg fra kommunen ellerikke er kvalifisert for oppgaven.\n\nVarsel om å frata ansvarsrett skal sendes skriftlig til foretaket. Foretaket skal gis en frist til å uttale seg som ikke skal være kortere enn 2 uker fra varselet er sendt. Kopi av varsel og vedtak om å frata ansvarsretten skal sendes tiltakshaver og ansvarlig søker.\n\nKommunen kan midlertidig sette ansvarsretten ut av kraft med øyeblikkelig virkning og uten krav om varsel etter andre ledd, jf. plan- og bygningsloven § 23-3 tredje ledd, dersom det avdekkes forhold ved det ansvarlige foretakets gjennomføring som kan medføre betydelig fare for helse, miljø eller sikkerhet.\n\nForetak som har fått fratatt ansvarsretten, kan ikke erklære ny ansvarsrett i tiltaket før følgende er dokumentert overfor kommunen:avvik som lå til grunn for fratakelse av ansvarsrett er rettetforhold ved foretaket som forårsaket fratakelse av ansvarsrett, er rettetvilkårene for ansvarsrett for øvrig er til stede.\n\nBestemmelsen gjelder tilsvarende for personlig ansvarsrett for selvbygger.",
       "detected_themes": [
-        "ansvarsrett"
+        "ansvarsrett",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:selvbygger"
@@ -19278,7 +19538,8 @@
       "full_text": "Frister som følger av § 7-1 og plan- og bygningsloven § 21-7 kan forlenges med den tid som medgår til feilretting eller supplering av opplysninger.\n\nFor avholdelse av forhåndskonferanse gjelder tidsfristen fra anmodning med tilstrekkelige opplysninger er mottatt, og til forhåndskonferanse er avholdt.\n\nFor søknader, herunder søknad om midlertidig brukstillatelse eller ferdigattest, gjelder tidsfristen fra søknad er mottatt og til vedtak er sendt. I de tilfeller kommunen etter plan- og bygningsloven § 21-4 sjette ledd første punktum har satt som vilkår for å gi tillatelse at gebyr er innbetalt, avbrytes tidsfristen ved at kommunen krever innbetaling av gebyr.\n\nFor kommunens behandling av klage i byggesak gjelder tidsfristen fra klagefristen er utløpt og til saken er oversendt klageinstansen eller nytt vedtak er sendt.\n\nFor avgjørelse i klagesaker gjelder tidsfristen fra klagen er mottatt fra underinstansen og til vedtak i klagesaken er sendt.\n\nFor kommunens godkjenning av planer og foreløpig beregning av refusjon etter plan- og bygningsloven § 18-8, gjelder tidsfristen fra det tidspunkt nødvendig materiale er mottatt og til vedtak er sendt.\n\nTidsfristen for å treffe vedtak etter plan- og bygningsloven § 18-9 om fastsetting av refusjon gjelder fra det tidspunkt de refusjonspliktiges frist for uttalelse har utløpt og til vedtak er sendt.",
       "detected_themes": [
         "ferdigattest",
-        "midlertidig-brukstillatelse"
+        "midlertidig-brukstillatelse",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:forhandskonferanse",
@@ -19299,6 +19560,9 @@
       "full_text": "For søknad som omfattes av tidsfristen i plan- og bygningsloven § 21-7 første og fjerde ledd, kan kommunen i behandlingen av søknaden forlenge fristen dersom saken er særlig komplisert, krever ekstra politisk avklaring, eller krever tillatelse eller samtykke fra andre myndigheter etter plan- og bygningsloven § 21-5. Ny frist skal meddeles tiltakshaver og ansvarlig søker så snart det er klart at fristen vil bli overskredet.\n\nFor søknad som omfattes av tidsfristen i enten plan- og bygningsloven § 21-7 andre eller tredje ledd, kan kommunen i særlige tilfeller forlenge fristen. Underretning om ny frist må være sendt søker før utløpet av 3-ukersfristen.\n\nI klagesaker kan klageinstansen forlenge fristen i særlige tilfeller. Fristen kan forlenges i inntil 4 uker av gangen. I saker som krever undersøkelse på barmark kan klageinstansen forlenge fristen slik at befaring kan gjennomføres. Ny frist skal meddeles klagesakens parter så snart det er klart at fristen vil bli overskredet.",
       "detected_concepts": [
         "begrep:tillatelse"
+      ],
+      "detected_themes": [
+        "saksbehandling"
       ]
     },
     {
@@ -19312,7 +19576,8 @@
       "has_documents": true,
       "full_text": "Følgende tidsfrister gjelder for behandling av søknad som kun gjelder dispensasjon etter plan- og bygningsloven kapittel 19:søknad om dispensasjon etter plan- og bygningsloven § 19-2 skal avgjøres innen 12 uker. Fristen gjelder fra søknad er mottatt og til vedtak er sendt. Fristen kan forlenges med den tid som medgår til feilretting eller supplering av opplysninger. Fristen løper ikke i den tiden søknaden ligger til uttalelse hos statlige og regionale myndigheter, jf. plan- og bygningsloven § 19-1.Kommunen kan forlenge fristen dersom saken er særlig komplisert, krever ekstra politisk avklaring eller der undersøkelse på barmark er nødvendig.underretning om ny frist må være sendt søker før utløpet av tidligere fastsatt frist.klagesaken skal forberedes av kommunen og oversendes klageinstansen så snart saken er tilrettelagt, og senest innen 8 uker. Samme frist gjelder der kommunen tar klagen helt til følge og fatter et nytt vedtak.klagesak skal avgjøres av klageinstansen innen 12 uker. Klageinstansen kan forlenge fristen i særlige tilfeller. Fristen kan forlenges i inntil 4 uker av gangen. I saker som krever undersøkelse på barmark kan klageinstansen forlenge fristen slik at befaring kan gjennomføres. Ny frist skal meddeles klagesakens parter så snart det er klart at fristen vil bli overskredet.i klagesak der det er gitt utsatt iverksetting med hjemmel i forvaltningsloven § 42, skal klagen behandles av klageinstansen innen 6 uker.",
       "detected_themes": [
-        "dispensasjon"
+        "dispensasjon",
+        "saksbehandling"
       ],
       "detected_concepts": [
         "begrep:forvaltningsrett",
@@ -19343,7 +19608,10 @@
       "title": "Gebyrbortfall ved kommunens fristoverskridelse",
       "chapter": "kap:sak10-7",
       "has_documents": true,
-      "full_text": "Ved overskridelse av tidsfristene i § 7-4 bokstav a og plan- og bygningsloven § 21-7 første og fjerde ledd skal kommunen tilbakebetale tiltakshaver 25 % av det totale gebyret for hver påbegynt uke tidsfristen overskrides. Bestemmelsen gjelder ikke dersom det er avtalt særskilte frister eller kommunen har forlenget fristen etter § 7-3. I slike tilfeller inntrer virkninger av fristoverskridelse fra det tidspunkt den avtalte eller forlengede frist overskrides."
+      "full_text": "Ved overskridelse av tidsfristene i § 7-4 bokstav a og plan- og bygningsloven § 21-7 første og fjerde ledd skal kommunen tilbakebetale tiltakshaver 25 % av det totale gebyret for hver påbegynt uke tidsfristen overskrides. Bestemmelsen gjelder ikke dersom det er avtalt særskilte frister eller kommunen har forlenget fristen etter § 7-3. I slike tilfeller inntrer virkninger av fristoverskridelse fra det tidspunkt den avtalte eller forlengede frist overskrides.",
+      "detected_themes": [
+        "saksbehandling"
+      ]
     },
     {
       "id": "lov:sak10§8-1",
@@ -19518,7 +19786,10 @@
       "title": "Personlig og materiell sikkerhet",
       "chapter": "kap:tek17-10",
       "has_documents": false,
-      "full_text": "Byggverket skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet for personer og husdyr, og slik at det ikke oppstår sammenbrudd eller ulykke som fører til uakseptabelt store materielle eller samfunnsmessige skader."
+      "full_text": "Byggverket skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet for personer og husdyr, og slik at det ikke oppstår sammenbrudd eller ulykke som fører til uakseptabelt store materielle eller samfunnsmessige skader.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:tek17§10-2",
@@ -19529,7 +19800,10 @@
       "title": "Konstruksjonssikkerhet",
       "chapter": "kap:tek17-10",
       "has_documents": true,
-      "full_text": "(1) Materialer og produkter i byggverket skal ha slike egenskaper at grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet blir tilfredsstilt.\n\n(2) Byggverket skal prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot brudd og tilstrekkelig stivhet og stabilitet for laster som kan oppstå under forutsatt bruk. Kravet gjelder byggverk under utførelse og i endelig tilstand.\n\n(3) Grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet, herunder grunnforhold og sikringstiltak under utførelse og i endelig tilstand, kan oppfylles ved prosjektering av konstruksjoner etter Norsk Standard NS-EN 1990 Eurokode: Grunnlag for prosjektering av konstruksjoner og underliggende standarder i serien NS-EN 1991 til NS-EN 1999, med tilhørende nasjonale tillegg."
+      "full_text": "(1) Materialer og produkter i byggverket skal ha slike egenskaper at grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet blir tilfredsstilt.\n\n(2) Byggverket skal prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot brudd og tilstrekkelig stivhet og stabilitet for laster som kan oppstå under forutsatt bruk. Kravet gjelder byggverk under utførelse og i endelig tilstand.\n\n(3) Grunnleggende krav til byggverkets mekaniske motstandsevne og stabilitet, herunder grunnforhold og sikringstiltak under utførelse og i endelig tilstand, kan oppfylles ved prosjektering av konstruksjoner etter Norsk Standard NS-EN 1990 Eurokode: Grunnlag for prosjektering av konstruksjoner og underliggende standarder i serien NS-EN 1991 til NS-EN 1999, med tilhørende nasjonale tillegg.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:tek17§10-3",
@@ -19540,7 +19814,10 @@
       "title": "Nedfall fra og sammenstøt med byggverk",
       "chapter": "kap:tek17-10",
       "has_documents": false,
-      "full_text": "(1) Tak- og fasadematerialer med påmontert utstyr og innretninger skal utføres og festes slik at de ikke faller ned under forutsatte klimatiske forhold og dimensjonerende laster.\n\n(2) Byggverket skal sikres slik at is og snø ikke kan falle ned på steder hvor personer og husdyr kan oppholde seg.\n\n(3) Avstanden fra underliggende terreng til takutspring og andre overliggende faste eller bevegelige deler av byggverket skal være tilfredsstillende slik at sammenstøt unngås."
+      "full_text": "(1) Tak- og fasadematerialer med påmontert utstyr og innretninger skal utføres og festes slik at de ikke faller ned under forutsatte klimatiske forhold og dimensjonerende laster.\n\n(2) Byggverket skal sikres slik at is og snø ikke kan falle ned på steder hvor personer og husdyr kan oppholde seg.\n\n(3) Avstanden fra underliggende terreng til takutspring og andre overliggende faste eller bevegelige deler av byggverket skal være tilfredsstillende slik at sammenstøt unngås.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:tek17§11-1",
@@ -20739,6 +21016,9 @@
       "full_text": "(1) Forskriften trer i kraft 1. juli 2017.\n\n(2) Fra samme tidspunkt oppheves forskrift 26. mars 2010 nr. 489 om tekniske krav til byggverk.\n\n(3) Fra 1. juli 2021 oppheves § 8-10 Plassering av byggverk.",
       "detected_concepts": [
         "begrep:tekniske-krav"
+      ],
+      "detected_themes": [
+        "overgangsbestemmelser"
       ]
     },
     {
@@ -20880,6 +21160,9 @@
       "full_text": "Bebygd areal beregnes etter Norsk Standard NS 3940:2012 Areal- og volumberegninger av bygninger, men slik at parkeringsarealet inngår i beregningsgrunnlaget etter § 5-7. Bebygd areal på en tomt skrives m2-BYA og angis i hele tall.",
       "detected_concepts": [
         "begrep:bya"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -20894,6 +21177,9 @@
       "full_text": "Prosent bebygd areal angir forholdet mellom bebygd areal etter § 5-2 og tomtearealet. Prosent bebygd areal skrives %-BYA og angis i hele tall.",
       "detected_concepts": [
         "begrep:bya"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -20925,6 +21211,9 @@
       "full_text": "Prosent bruksareal angir forholdet mellom bruksareal etter § 5-4 og tomtearealet. Prosent bruksareal skrives %-BRA og angis i hele tall.",
       "detected_concepts": [
         "begrep:bra"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -20940,6 +21229,9 @@
       "detected_concepts": [
         "begrep:parkering",
         "begrep:uteoppholdsareal"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -20988,6 +21280,9 @@
       "full_text": "Gesims- og mønehøyde skal måles etter § 6-2 og skal angis med kotetall eller i meter fra planert terreng. Avvik fra høydebestemmelsene i plan- og bygningsloven § 29-4 første ledd skal fastsettes i den enkelte planen. Kommunen kan i bestemmelsene til en plan, fastsette høyder for ulike deler av en bygning.",
       "detected_concepts": [
         "begrep:moenehoyde"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -21004,6 +21299,9 @@
         "begrep:bra",
         "begrep:hoveddel",
         "begrep:tilleggsdel"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -21019,6 +21317,9 @@
       "detected_concepts": [
         "begrep:gesimshojde",
         "begrep:moenehoyde"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -21032,7 +21333,8 @@
       "has_documents": true,
       "full_text": "Avstanden måles som korteste avstand horisontalt mellom byggverkets fasadeliv og nabobyggverkets fasadeliv eller nabogrense. Dersom byggverket har utstikkende bygningsdeler økes avstanden tilsvarende det bygningsdelen stikker mer enn 1,0 m ut fra fasadelivet.",
       "detected_themes": [
-        "avstand-hovedregel"
+        "avstand-hovedregel",
+        "grad-av-utnytting"
       ]
     },
     {
@@ -21048,6 +21350,9 @@
       "detected_concepts": [
         "begrep:bra",
         "begrep:bya"
+      ],
+      "detected_themes": [
+        "grad-av-utnytting"
       ]
     },
     {
@@ -21059,7 +21364,10 @@
       "title": "Frittliggende bygning",
       "chapter": "kap:tek17-6",
       "has_documents": true,
-      "full_text": "En frittliggende bygning etter plan- og bygningsloven § 29-4 tredje ledd bokstav b skal plasseres minst 1,0 m fra andre bygninger på eiendommen. Avstanden måles fra bygningens fasadeliv."
+      "full_text": "En frittliggende bygning etter plan- og bygningsloven § 29-4 tredje ledd bokstav b skal plasseres minst 1,0 m fra andre bygninger på eiendommen. Avstanden måles fra bygningens fasadeliv.",
+      "detected_themes": [
+        "grad-av-utnytting"
+      ]
     },
     {
       "id": "lov:tek17§7-1",
@@ -21070,7 +21378,10 @@
       "title": "Generelle krav om sikkerhet mot naturpåkjenninger",
       "chapter": "kap:tek17-7",
       "has_documents": false,
-      "full_text": "(1) Byggverk skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot skade eller vesentlig ulempe fra naturpåkjenninger.\n\n(2) Tiltak skal prosjekteres og utføres slik at byggverk, byggegrunn og tilstøtende terreng ikke utsettes for fare for skade eller vesentlig ulempe som følge av tiltaket."
+      "full_text": "(1) Byggverk skal plasseres, prosjekteres og utføres slik at det oppnås tilfredsstillende sikkerhet mot skade eller vesentlig ulempe fra naturpåkjenninger.\n\n(2) Tiltak skal prosjekteres og utføres slik at byggverk, byggegrunn og tilstøtende terreng ikke utsettes for fare for skade eller vesentlig ulempe som følge av tiltaket.",
+      "detected_themes": [
+        "naturfare"
+      ]
     },
     {
       "id": "lov:tek17§7-2",
@@ -21088,6 +21399,9 @@
         "begrep:paabygg",
         "begrep:ras",
         "begrep:stormflo"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -21104,6 +21418,9 @@
         "begrep:bra",
         "begrep:paabygg",
         "begrep:ras"
+      ],
+      "detected_themes": [
+        "naturfare"
       ]
     },
     {
@@ -21118,6 +21435,7 @@
       "full_text": "(1) Med unntak av bygninger som omfattes av § 7-3 første ledd, kan det tillates utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred, dersom følgende vilkår er oppfylt:Utbygging i fareområdet er avklart i arealplan. Gjennom planprosessen skal det være utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbygging er av avgjørende samfunnsmessig betydning. Gjennom planprosessen skal også mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres.Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem. Denne skal være basert på periodisk eller sanntids overvåking, varsling og evakuering. Varslingstiden skal ikke være kortere enn 72 timer og evakueringstiden skal være på maksimum 12 timer. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere.\n\n(2) Der utbygging er i samsvar med arealplan og kartlegging gjennomført etter at reguleringsplan er vedtatt, viser at sannsynligheten for fjellskred eller flodbølge som følge av fjellskred er 1/1000 eller mindre, kan utbygging tillates dersom følgende vilkår er oppfylt:Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem, basert på periodisk eller sanntids overvåking, varsling og evakuering,Faren for fjellskred eller flodbølge som følge av fjellskred er synliggjort i reguleringsplan gjennom forenklet planendring, jf. plan- og bygningsloven § 12-14 andre og tredje ledd,I planprosessen skal mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres,Det må utarbeides risiko- og sårbarhetsanalyse, jf. plan- og bygningsloven § 4-3, hvor det er utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbyggingen er av avgjørende samfunnsmessig betydning, ogDet er utarbeidet beredskapsplaner i det aktuelle området som ivaretar personsikkerheten og kommunens funksjoner- og tjenesteområder av betydning for liv og helse. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere.Berørte regionale og statlige myndigheter, skal få mulighet til å uttale seg.\n\n(4) Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon.",
       "detected_themes": [
         "dispensasjon",
+        "naturfare",
         "reguleringsplan"
       ],
       "detected_concepts": [
@@ -21133,7 +21451,10 @@
       "title": "Opparbeidet uteareal",
       "chapter": "kap:tek17-8",
       "has_documents": false,
-      "full_text": "Opparbeidet uteareal skal utformes slik at det er tilstrekkelig egnet til sin funksjon."
+      "full_text": "Opparbeidet uteareal skal utformes slik at det er tilstrekkelig egnet til sin funksjon.",
+      "detected_themes": [
+        "universell-utforming"
+      ]
     },
     {
       "id": "lov:tek17§8-10",
@@ -21143,7 +21464,11 @@
       "label": "TEK17 § 8-10",
       "title": "Plassering av byggverk (opphevet)",
       "chapter": "kap:tek17-8",
-      "has_documents": false
+      "has_documents": false,
+      "full_text": "(Opphevet 1. juli 2021 ved forskrift 9. juni 2021 nr. 1852)",
+      "detected_themes": [
+        "universell-utforming"
+      ]
     },
     {
       "id": "lov:tek17§8-2",
@@ -21185,7 +21510,10 @@
       "title": "Generelle krav til gangatkomst og ganglinjer",
       "chapter": "kap:tek17-8",
       "has_documents": false,
-      "full_text": "(1) Gangatkomster skal være sikre og dimensjonert for forventet ferdsel og transport.\n\n(2) Sentrale ganglinjer som går over åpne arealer på større plasser og torg som skal være universelt utformet, skal ha tydelig avgrenset gangsone eller ledelinje. Mønstre i gategrunnen skal ikke gi villedende retningsinformasjon."
+      "full_text": "(1) Gangatkomster skal være sikre og dimensjonert for forventet ferdsel og transport.\n\n(2) Sentrale ganglinjer som går over åpne arealer på større plasser og torg som skal være universelt utformet, skal ha tydelig avgrenset gangsone eller ledelinje. Mønstre i gategrunnen skal ikke gi villedende retningsinformasjon.",
+      "detected_themes": [
+        "universell-utforming"
+      ]
     },
     {
       "id": "lov:tek17§8-5",
@@ -21199,6 +21527,9 @@
       "full_text": "(1) Gangatkomster til bygning med boenhet skalvære trinnfrieha stigning som ikke er brattere enn 1:15, unntatt for strekninger inntil 5,0 m som kan ha stigning som ikke er brattere enn 1:12ha hvileplan med lengde minimum 1,5 m for hver 1,0 m høydeforskjell.\n\n(2) Er terrenget for bratt til at det er mulig å oppfylle kravet til stigningsforhold, gjelder ikke første ledd for bygning med boenhet uten krav om heis.\n\n(3) Gangatkomster til bygning med krav om tilgjengelig boenhet skal ha fri bredde på minimum 1,6 m. Fri bredde kan være minimum 1,4 m på strekninger inntil 5,0 m.\n\n(4) Gangatkomster til bygning med boenhet med krav om heis skal i tillegg hafri bredde minimum 1,8 m, unntatt for strekninger inntil 5,0 m som kan ha fri bredde minimum 1,4 mtverrfall på maksimum 1:50fast og sklisikkert dekkevisuell og taktil avgrensingnødvendig belysning.",
       "detected_concepts": [
         "begrep:boenhet"
+      ],
+      "detected_themes": [
+        "universell-utforming"
       ]
     },
     {
@@ -23473,7 +23804,10 @@
         "tema:soknadsplikt",
         "tema:unntak-soknadsplikt"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:garasje",
+        "begrep:tillatelse"
+      ]
     },
     {
       "id": "he:kdd:kdd-2016-16-2522-2",
@@ -28180,7 +28514,9 @@
       "themes": [
         "tema:soknadsplikt"
       ],
-      "concepts": [],
+      "concepts": [
+        "begrep:tiltaksbegrep"
+      ],
       "cross_references": [
         "dok:data:kdd-2014-14-5428-2"
       ]
@@ -30696,7 +31032,9 @@
         "tema:kommuneplan",
         "tema:overgangsbestemmelser"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:enkeltvedtak"
+      ]
     },
     {
       "id": "he:kdd:kdd-2021-21-2929-3",
@@ -31333,7 +31671,9 @@
         "tema:soknadsplikt",
         "tema:unntak-soknadsplikt"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:tekniske-krav"
+      ]
     },
     {
       "id": "he:kdd:kdd-2022-22-1354-2",
@@ -31415,7 +31755,9 @@
       "themes": [
         "tema:saksbehandling"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:tillatelse"
+      ]
     },
     {
       "id": "he:kdd:kdd-2022-22-1813-9",
@@ -31678,7 +32020,10 @@
         "tema:soknadsplikt",
         "tema:arealformaal"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:tiltaksbegrep"
+      ]
     },
     {
       "id": "he:kdd:kdd-2022-22-3414-2",
@@ -35139,7 +35484,9 @@
         "tema:medvirkning",
         "tema:reguleringsplan"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:fordel-ulempe-vurdering"
+      ]
     },
     {
       "id": "he:kdd:kdd-2024-24-797",
@@ -35401,7 +35748,10 @@
         "tema:plankrav",
         "tema:reguleringsplan"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:enkeltvedtak",
+        "begrep:fordel-ulempe-vurdering"
+      ]
     },
     {
       "id": "he:kdd:kdd-2025-dispensasjon-samlet-enkeltvis",
@@ -41712,7 +42062,10 @@
         "tema:soknadsplikt",
         "tema:arealformaal"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:tiltaksbegrep"
+      ]
     },
     {
       "id": "he:kdd:kdd-2023-23_1069",
@@ -43044,7 +43397,9 @@
         "tema:dispensasjon",
         "tema:tiltaksklasse"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:forvaltningsrett"
+      ]
     },
     {
       "id": "he:kdd:sak10-id2668778",
@@ -43745,7 +44100,10 @@
         "tema:reguleringsplan",
         "tema:unntak-soknadsplikt"
       ],
-      "concepts": [],
+      "concepts": [
+        "begrep:grensejustering",
+        "begrep:tiltaksbegrep"
+      ],
       "cross_references": [
         "dok:data:kdd-2022-22-1813-9"
       ]
@@ -44353,7 +44711,9 @@
         "tema:unntak-soknadsplikt",
         "tema:soknadsplikt"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:tillatelse"
+      ]
     },
     {
       "id": "he:kdd:sak10-id2959512",
@@ -49829,7 +50189,10 @@
         "tema:dispensasjon",
         "tema:reguleringsplan"
       ],
-      "concepts": []
+      "concepts": [
+        "begrep:grensejustering",
+        "begrep:privatrettslig"
+      ]
     },
     {
       "id": "he:sivilombudet:somb-2010-2823",

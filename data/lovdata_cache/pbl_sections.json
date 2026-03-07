@@ -1,7 +1,7 @@
 {
   "law_id": "pbl",
   "label": "Plan- og bygningsloven",
-  "section_count": 247,
+  "section_count": 249,
   "sections": [
     {
       "number": "1-1",
@@ -979,6 +979,22 @@
         "Krav om erstatning må være satt fram senest tre måneder etter at byggetillatelse er gitt. Eier eller fester av eiendom som gis bedre utnytting, kan kreve forhåndsskjønn til avgjørelse av erstatningsspørsmålet når endelig reguleringsplan foreligger. Erstatningsbeløpet forfaller til betaling når byggearbeider er satt i gang, men tidligst tre måneder etter at beløpet er endelig fastsatt."
       ],
       "full_text": "Medfører en reguleringsplan ved bestemmelser om byggegrense innenfor veglinjen eller av andre særlige grunner at en eiendom blir ødelagt som byggetomt, og den heller ikke kan nyttes på annen regningssvarende måte, skal kommunen betale erstatning etter skjønn med mindre den erverver eiendommen i medhold av § 16-9. Det samme gjelder hvis reguleringsplan medfører at eiendom som bare kan nyttes til landbruksformål ikke lenger kan drives regningssvarende. Ved regulering av naturvernområder etter loven her skal kommunen betale erstatning etter skjønn i samsvar med naturmangfoldloven §§ 50 og 51.\n\nKrav om erstatning må være satt fram senest tre år etter at vedtak er gjort kjent etter § 12-12 fjerde ledd, eller at reguleringsplanen er kunngjort etter § 12-12 femte ledd.\n\nEr grunnen bebygd, har eieren eller festeren det samme krav når bebyggelsen er fjernet. Kravet må i så fall være satt fram senest tre år etter dette tidspunkt.\n\nErstatning for tap ved reguleringsplan som blir utarbeidet og vedtatt av departementet eller av kommunen i medhold av § 6-4, skal betales av staten når ikke annet er bestemt.\n\nNår en eiendom bebygges i henhold til reguleringsplan som gir den en vesentlig bedre utnytting enn andre eiendommer i området, og verdien av disse som følge av dette er blitt betydelig forringet, kan deres eiere eller festere ved skjønn tilkjennes erstatning hos eieren av den førstnevnte eiendom. Erstatningsbeløpet kan ikke settes høyere enn den verdiøkning som den bedre utnytting medfører for vedkommende eiendom, etter fradrag for de refusjonsbeløp som eieren eller festeren i tilfelle er blitt tilpliktet å betale i medhold av bestemmelsene i lovens kapittel 18 som følge av eiendommens utnytting.\n\nKrav om erstatning må være satt fram senest tre måneder etter at byggetillatelse er gitt. Eier eller fester av eiendom som gis bedre utnytting, kan kreve forhåndsskjønn til avgjørelse av erstatningsspørsmålet når endelig reguleringsplan foreligger. Erstatningsbeløpet forfaller til betaling når byggearbeider er satt i gang, men tidligst tre måneder etter at beløpet er endelig fastsatt."
+    },
+    {
+      "number": "15-4",
+      "title": "Erstatning",
+      "paragraphs": [
+        "Reglene om erstatning i lov 6. april 1984 nr. 17 (vederlagsloven) gjelder tilsvarende så langt de passer."
+      ],
+      "full_text": "Reglene om erstatning i lov 6. april 1984 nr. 17 (vederlagsloven) gjelder tilsvarende så langt de passer."
+    },
+    {
+      "number": "15-6",
+      "title": "Fredete eiendommer",
+      "paragraphs": [
+        "Kongen kan frita eiendommer av staten for innløsning og ekspropriasjon etter denne del av loven."
+      ],
+      "full_text": "Kongen kan frita eiendommer av staten for innløsning og ekspropriasjon etter denne del av loven."
     },
     {
       "number": "16-1",
@@ -2431,9 +2447,11 @@
     },
     {
       "number": "35-1",
-      "title": "Endringer i andre lover – del I",
-      "paragraphs": [],
-      "full_text": ""
+      "title": "Endringer i andre lover (plandelen)",
+      "paragraphs": [
+        "Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover: – – –"
+      ],
+      "full_text": "Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover: – – –"
     },
     {
       "number": "35-2",
