@@ -64,6 +64,10 @@ class HypergraphQuery:
         # Paragraph index (section id -> list of document ids)
         self._paragraph_index: dict[str, list[str]] = data.get("paragraph_index", {})
 
+        # Lazy full-text search index (doc_id → full clean text).
+        # Built on first keyword search to avoid startup cost.
+        self._search_text_cache: dict[str, str] | None = None
+
         # Reverse index: reference string → document node ID.
         # Enables lookup of legacy PBL IDs (e.g. "08_2303-11") that now
         # live as KDD docs (e.g. "dok:data:kdd-2008-08-2303-11").
@@ -413,6 +417,88 @@ class HypergraphQuery:
         """
         return self._nodes_by_type.get(node_type, [])
 
+    # ---- Search text index ----
+
+    def _build_search_text_cache(self) -> dict[str, str]:
+        """Build a full-text search index by reading all content files.
+
+        Reads each document's source file via content_path and stores the
+        cleaned full text for keyword matching.  Called lazily on first
+        keyword search (~0.3 s for 627 files).
+        """
+        base = Path(__file__).resolve().parent.parent
+        cache: dict[str, str] = {}
+        for node in self._nodes_by_type.get("document", []):
+            content_path = node.get("content_path")
+            if not content_path:
+                continue
+            fp = base / content_path
+            if not fp.exists():
+                continue
+            raw = fp.read_text(encoding="utf-8")
+            clean = re.sub(r'[#*_\[\]()>`]', '', raw)
+            clean = re.sub(r'\s+', ' ', clean).strip()
+            cache[node["id"]] = clean
+        return cache
+
+    def _get_search_text(self, node: dict) -> str:
+        """Return the full searchable text for a document node.
+
+        Uses cached full content when available, falls back to
+        text_snippet for nodes without content_path.
+        """
+        if self._search_text_cache is None:
+            self._search_text_cache = self._build_search_text_cache()
+        return self._search_text_cache.get(node["id"], node.get("text_snippet", ""))
+
+    # ---- Full content reading ----
+
+    def read_full_content(self, doc_id: str) -> str | None:
+        """Read the full markdown content for a document node.
+
+        Uses the content_path field (relative to repo root) to locate and
+        read the source file. Returns None if the document has no
+        content_path or the file does not exist.
+        """
+        doc_id = self._resolve_doc_id(doc_id) or doc_id
+        node = self._nodes_by_id.get(doc_id)
+        if not node:
+            return None
+
+        content_path = node.get("content_path")
+        if not content_path:
+            return None
+
+        full_path = Path(__file__).resolve().parent.parent / content_path
+        if not full_path.exists():
+            return None
+
+        return full_path.read_text(encoding="utf-8")
+
+    def enrich_with_full_content(
+        self,
+        results: list[dict],
+        top_n: int = 3,
+    ) -> list[dict]:
+        """Read full file content for the top N results.
+
+        Replaces the truncated text_snippet with the complete document
+        text for the highest-ranked results. This captures conclusions
+        and analysis that truncation would otherwise cut off.
+
+        Args:
+            results: Ranked document dicts (must have 'id' field).
+            top_n: Number of top results to enrich (default 3).
+
+        Returns:
+            The same list, with top_n entries enriched in-place.
+        """
+        for result in results[:top_n]:
+            full_text = self.read_full_content(result["id"])
+            if full_text:
+                result["full_content"] = full_text
+        return results
+
     # ---- Search ----
 
     def search(
@@ -467,12 +553,12 @@ class HypergraphQuery:
         if year_to:
             candidates = {k: v for k, v in candidates.items() if (v.get("year") or "") <= year_to}
 
-        # Filter by text in title/label and text_snippet (full-text search)
+        # Filter by text in title/label and full content (full-text search)
         if text:
             pattern = re.compile(re.escape(text), re.IGNORECASE)
             candidates = {k: v for k, v in candidates.items()
                           if pattern.search(v.get("label", "") + " " +
-                                            v.get("text_snippet", ""))}
+                                            self._get_search_text(v))}
 
         return sorted(candidates.values(), key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
 
@@ -636,7 +722,7 @@ class HypergraphQuery:
                         if r["id"] == doc_id:
                             searchable = (
                                 doc_node.get("label", "") + " " +
-                                doc_node.get("text_snippet", "")
+                                self._get_search_text(doc_node)
                             )
                             kw_hits = sum(
                                 1 for p in keyword_patterns if p.search(searchable)
@@ -649,7 +735,7 @@ class HypergraphQuery:
 
                 searchable = (
                     doc_node.get("label", "") + " " +
-                    doc_node.get("text_snippet", "")
+                    self._get_search_text(doc_node)
                 )
                 kw_hits = sum(
                     1 for p in keyword_patterns if p.search(searchable)
@@ -723,6 +809,7 @@ class HypergraphQuery:
         limit: int = 15,
         score_threshold: int = 5,
         min_structural: int = 3,
+        top_n_full_content: int = 3,
     ) -> list[dict]:
         """Resolve sections + themes to ranked documents with automatic feedback loop.
 
@@ -747,10 +834,13 @@ class HypergraphQuery:
             limit: Max documents to return (default 15)
             score_threshold: Minimum top score to consider "good" (default 5)
             min_structural: Minimum non-keyword-only results needed (default 3)
+            top_n_full_content: Read full file content for top N results (default 3).
+                Set to 0 to disable.
 
         Returns:
             List of document dicts with 'relevance_score', 'matched_sections',
-            and 'feedback_expanded' flag if retry was triggered.
+            'full_content' (for top N), and 'feedback_expanded' flag if retry
+            was triggered.
         """
         import logging
         logger = logging.getLogger(__name__)
@@ -788,6 +878,8 @@ class HypergraphQuery:
             logger.info(
                 "Feedback-loop: resultatene er gode nok, ingen utvidelse nødvendig"
             )
+            if top_n_full_content > 0:
+                self.enrich_with_full_content(initial, top_n_full_content)
             return initial
 
         # ── Step 3: Expand search ──
@@ -834,6 +926,8 @@ class HypergraphQuery:
         merged.sort(key=lambda d: d.get("relevance_score", 0), reverse=True)
 
         top = merged[:limit]
+        if top_n_full_content > 0:
+            self.enrich_with_full_content(top, top_n_full_content)
         logger.info(
             "Feedback-loop ferdig: %d → %d dokumenter "
             "(initiell: %d, utvidet: %d, tekst-søk: %d). "

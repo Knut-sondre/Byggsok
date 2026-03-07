@@ -341,6 +341,28 @@ MONTH_MAP = {
 }
 
 
+SNIPPET_MAX = 3000
+SNIPPET_HEAD = 1500
+SNIPPET_TAIL = 1500
+SNIPPET_SEP = " [...] "
+
+
+def smart_snippet(clean_text: str, max_len: int = SNIPPET_MAX) -> str:
+    """Build a snippet that captures both introduction and conclusion.
+
+    Short texts (≤ max_len) are returned as-is.  For longer texts the
+    snippet is composed of the first SNIPPET_HEAD characters and the last
+    SNIPPET_TAIL characters, joined by a separator.  This ensures the
+    legal conclusion (typically at the end) is included.
+    """
+    if len(clean_text) <= max_len:
+        return clean_text
+
+    head = clean_text[:SNIPPET_HEAD].rstrip()
+    tail = clean_text[-(max_len - SNIPPET_HEAD - len(SNIPPET_SEP)):].lstrip()
+    return head + SNIPPET_SEP + tail
+
+
 def parse_date(text: str) -> str | None:
     """Try to extract the first date from text."""
     m = RE_DATE_LONG.search(text)
@@ -567,10 +589,11 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         # Build a clean text snippet for full-text search
         clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        text_snippet = smart_snippet(clean_text)
 
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
+        content_path = str(md_path.relative_to(BASE_DIR))
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
@@ -582,6 +605,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "year": year,
             "date": doc_date,
             "text_snippet": text_snippet,
+            "content_path": content_path,
         }
 
         # Create law section nodes (if not already present)
@@ -859,6 +883,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             docs_data[file_id] = {
                 "fm": fm,
                 "body": body,
+                "md_path": md_path,
                 "all_topics": set(fm.get("topics", []) or []),
                 "all_law_sections": set(fm.get("law_sections", []) or []),
             }
@@ -887,7 +912,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
         # Build text snippet
         clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        text_snippet = smart_snippet(clean_text)
 
         # Map law_sections from frontmatter to node IDs (merged across all copies)
         section_ids = []
@@ -976,6 +1001,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             }
 
         # Create document node
+        content_path = str(data["md_path"].relative_to(BASE_DIR))
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
@@ -987,6 +1013,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             "year": year,
             "date": date_str,
             "text_snippet": text_snippet,
+            "content_path": content_path,
         }
 
         # Build hyperedge
@@ -1087,7 +1114,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             body = text[fm_end.end():] if fm_end else text
             clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
             clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-            text_snippet = clean_text[:3000]
+            text_snippet = smart_snippet(clean_text)
 
             # Resolve related references to section/chapter IDs
             related_refs = fm.get("related", [])
@@ -1108,6 +1135,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 relation = "relatert"
 
             # Create the node
+            content_path = str(md_path.relative_to(BASE_DIR))
             nodes[doc_id] = {
                 "id": doc_id,
                 "type": node_type,
@@ -1118,6 +1146,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 "date": date_str,
                 "status": fm.get("status", ""),
                 "text_snippet": text_snippet,
+                "content_path": content_path,
             }
 
             # Add type-specific fields
@@ -1888,16 +1917,44 @@ def propagate_chapter_themes(nodes: dict) -> int:
         "utbyggingsavtale": ["rekkefolgekrav"],
         "refusjon": ["infrastruktur-tilknytning"],
         "medvirkning": ["medvirkning"],
+        "opparbeidelsesplikt": ["infrastruktur-tilknytning"],
+        "fordeling av utgifter": ["infrastruktur-tilknytning"],
+        "tilknytning til infrastruktur": ["infrastruktur-tilknytning"],
+        "krav til byggetomta": ["naturfare"],
+        "eksisterende byggverk": ["eksisterende-byggverk"],
+        "bebygde eiendommer": ["eksisterende-byggverk"],
+        "ikrafttreden": ["overgangsbestemmelser"],
+        "overgangsbestemmelser": ["overgangsbestemmelser"],
+        "endringer i annet lovverk": ["overgangsbestemmelser"],
+        "statlige planretningslinjer": ["statlig-planlegging"],
+        "regional plan": ["statlig-planlegging"],
+        "interkommunalt plansamarbeid": ["kommuneplan"],
+        "regional planstrategi": ["statlig-planlegging"],
+        "oppgaver og myndighet i planleggingen": ["statlig-planlegging"],
+        "krav til særskilte tiltak": ["soknadsplikt"],
+        "søknadsplikt": ["soknadsplikt"],
+        "innhold og behandling av søknader": ["saksbehandling"],
+        "opprettelse og endring av eiendom": ["fradeling"],
         # TEK17 chapters
         "sikkerhet ved brann": ["naturfare"],
         "planløsning": ["universell-utforming"],
         "miljø og helse": ["naturfare"],
+        "grad av utnytting": ["grad-av-utnytting"],
+        "beregnings- og måleregler": ["grad-av-utnytting"],
+        "sikkerhet mot naturpåkjenninger": ["naturfare"],
+        "konstruksjonssikkerhet": ["naturfare"],
+        "opparbeidet uteareal": ["universell-utforming"],
         # SAK10 chapters
         "tilsyn": ["tilsyn"],
         "godkjenning av foretak": ["ansvarsrett"],
         "kontroll": ["tilsyn"],
         "tiltaksklasser": ["soknadsplikt"],
         "ferdigattest": ["ferdigattest"],
+        "overtredelsesgebyr": ["ulovlighetsoppfoelging"],
+        "kommunenes adgang til å gi pålegg": ["eksisterende-byggverk"],
+        "bevaringsverdige bygninger": ["eksisterende-byggverk"],
+        "kommunens saksbehandling": ["saksbehandling"],
+        "tidsfrister for saksbehandling": ["saksbehandling"],
     }
 
     count = 0
@@ -2122,6 +2179,79 @@ def enrich_cross_law_refs_pbl_tek17(hyperedges: list, nodes: dict) -> int:
     return added
 
 
+# Manual concept patches for documents where regex detection misses concepts.
+# Maps document node IDs to lists of concept IDs (without begrep: prefix).
+# Only concepts in KNOWN_CONCEPTS and NOT in ABSORBED_CONCEPTS are valid.
+_MANUAL_CONCEPT_PATCHES = {
+    "dok:data:kdd-2015-15-3336-2": ["garasje", "tillatelse"],
+    "dok:data:kdd-2015-15-3516-2": ["tiltaksbegrep"],
+    "dok:data:kdd-2021-21-2860-2": ["enkeltvedtak"],
+    "dok:data:kdd-2022-22-1044-2": ["tekniske-krav"],
+    "dok:data:kdd-2022-22-1459-4": ["tillatelse"],
+    "dok:data:kdd-2022-22-3006": ["tiltaksbegrep", "byggegrense"],
+    "dok:data:kdd-2022-22-675-2": [],  # nabovarsling is absorbed into theme
+    "dok:data:kdd-2023-dispensasjon-vindkraft": ["fordel-ulempe-vurdering"],
+    "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan": ["enkeltvedtak", "fordel-ulempe-vurdering"],
+    "dok:data:kdd-2022-22_3006": ["tiltaksbegrep", "byggegrense"],
+    "dok:data:sak10-id2609622": ["forvaltningsrett"],
+    "dok:data:sak10-id2971041": ["tiltaksbegrep", "grensejustering"],
+    "dok:data:sak10-id2959989": ["tillatelse"],
+    "dok:data:somb-2010-2416": ["grensejustering", "privatrettslig"],
+}
+
+
+def patch_missing_concepts(hyperedges: list, nodes: dict) -> int:
+    """Add manually curated concepts to documents that lack regex-detectable concepts.
+
+    Returns the number of concept tags added.
+    """
+    added = 0
+
+    # Build lookup: document ID → hyperedge
+    doc_to_edge = {}
+    for edge in hyperedges:
+        doc_id = edge.get("document")
+        if doc_id:
+            doc_to_edge[doc_id] = edge
+
+    for doc_id, concept_ids in _MANUAL_CONCEPT_PATCHES.items():
+        if not concept_ids:
+            continue
+
+        edge = doc_to_edge.get(doc_id)
+        if edge is None:
+            print(f"  WARNING: patch_missing_concepts: no edge for {doc_id}")
+            continue
+
+        existing = set(edge.get("concepts", []))
+        for cid in concept_ids:
+            # Validate concept exists and is not absorbed/removed
+            if cid not in KNOWN_CONCEPTS:
+                print(f"  WARNING: patch_missing_concepts: unknown concept '{cid}'")
+                continue
+            full_id = f"begrep:{cid}"
+            if full_id in ABSORBED_CONCEPTS or full_id in REMOVED_CONCEPTS:
+                continue
+            if full_id in existing:
+                continue
+
+            # Ensure concept node exists
+            if full_id not in nodes:
+                label = cid.replace("-", " ").title()
+                nodes[full_id] = {
+                    "id": full_id,
+                    "type": "concept",
+                    "label": label,
+                }
+
+            existing.add(full_id)
+            added += 1
+
+        edge["concepts"] = sorted(existing)
+
+    return added
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -2196,6 +2326,10 @@ def build_hypergraph():
     # --- PBL ↔ TEK17 cross-law enrichment ---
     pbl_tek17_added = enrich_cross_law_refs_pbl_tek17(hyperedges, nodes)
     print(f"  PBL↔TEK17 enrichment: {pbl_tek17_added} new connections added")
+
+    # --- Manual concept patches for documents missing regex-detectable concepts ---
+    patched = patch_missing_concepts(hyperedges, nodes)
+    print(f"  Manual concept patches: {patched} concept tags added")
 
     # --- Remove phantom law_section nodes not in any law structure ---
     # Nodes created by regex extraction from body text may reference
