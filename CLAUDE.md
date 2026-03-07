@@ -138,6 +138,39 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    bruk `hg.search(text=...)` som reserve. Feedback-loopen i
    `resolve_question_with_feedback()` håndterer dette automatisk.
 
+7. **Oppgi ALLTID referanser sammen med svaret.**
+   Etter at du har gitt svaret på brukerens spørsmål, legg til en
+   strukturert referanseseksjon med:
+
+   **a) De 8 mest relevante dokumentene** (sortert etter score), med:
+   - Dokument-ID og tittel/label
+   - Relevans-score
+   - Direkte lenke (URL fra dokumentets metadata)
+   - Kort beskrivelse av hva dokumentet omhandler
+
+   **b) Relevante lovbestemmelser** som er brukt i vurderingen:
+   - Paragrafnummer og tittel
+   - Kort forklaring av bestemmelsens relevans for spørsmålet
+
+   Formater slik:
+
+   ```
+   ### Referanser
+
+   #### Dokumenter
+   1. **[score=45]** KDD 22/4570-2 — *Om bruksendring i boenhet*
+      [regjeringen.no](https://www.regjeringen.no/...)
+   2. ...
+   (opptil 8 dokumenter)
+
+   #### Lovbestemmelser
+   - **PBL § 20-1** — Søknadspliktige tiltak (relevans: ...)
+   - **TEK17 § 1-3** — Definisjon av boenhet (relevans: ...)
+   ```
+
+   **VIKTIG:** Aldri utelat referansene. Brukeren trenger disse for å
+   verifisere og gå videre med kildene selv.
+
 ## Repositorystruktur
 
 ```
