@@ -94,33 +94,47 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
 
 2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
-   `matched_sections`. Les de 3-5 høyest rangerte for å svare.
+   `matched_sections`. Baser svaret på de 3-5 høyest rangerte.
 
-3. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
-   `resolve_question_with_feedback()` inneholder full dokumenttekst
-   (~10-20k tokens totalt) som er for stort for subagent-output.
-   Kjør oppslaget direkte med Bash i hovedkonteksten:
+3. **Print ALT innhold fra resolve_question_with_feedback().**
+   Funksjonen returnerer tier-inndelte resultater (~5-14k tokens totalt):
+   - Tier 1 (topp 5): full_content (maks 8k tegn/doc)
+   - Tier 2 (neste 5): text_snippet (~3k tegn/doc)
+   - Tier 3 (siste 5): bare metadata
+
+   Print alt i én operasjon — **ikke kast innhold**:
 
    ```bash
    python3 -c "
    from byggsok.hypergraph_query import HypergraphQuery
    hq = HypergraphQuery()
    results = hq.resolve_question_with_feedback(...)
-   # Print bare metadata for oversikt
-   for i, r in enumerate(results[:10]):
-       print(f'{i+1}. [{r.get(\"relevance_score\",0)}] {r[\"id\"]} — {r.get(\"label\",\"\")[:80]}')
+   for i, r in enumerate(results):
+       print(f'\n--- {i+1}. [score={r.get(\"relevance_score\",0)}] {r[\"id\"]} ---')
+       print(r.get('label',''))
+       content = r.get('full_content') or r.get('text_snippet') or ''
+       if content:
+           print(content)
    "
    ```
 
-   Les deretter enkeltdokumenter med `hq.read_full_content(doc_id)` eller
-   `hq.lookup_document(doc_id)` (NB: ikke `get_document()`).
+   Dette koster ~5-14k tokens — uproblematisk for hovedkonteksten.
+   Tier 2-snippets inneholder ofte nøkkelinformasjon som går tapt
+   om man bare printer metadata.
 
-4. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
+4. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
+   `resolve_question_with_feedback()` er for store for subagent-output
+   (~25k token-grense). Kjør alltid oppslaget direkte med Bash i
+   hovedkonteksten. Hvis du likevel må bruke en subagent, print bare
+   metadata (ID + score + label) og les enkeltdokumenter etterpå med
+   `hq.read_full_content(doc_id)` eller `hq.lookup_document(doc_id)`.
+
+5. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
    gir for bred treffmengde og mangler juridisk forståelse. Klassifiseringen
    forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
    pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
 
-5. **Fallback.** Hvis klassifiseringen returnerer tom liste,
+6. **Fallback.** Hvis klassifiseringen returnerer tom liste,
    bruk `hg.search(text=...)` som reserve. Feedback-loopen i
    `resolve_question_with_feedback()` håndterer dette automatisk.
 
