@@ -478,25 +478,37 @@ class HypergraphQuery:
     def enrich_with_full_content(
         self,
         results: list[dict],
-        top_n: int = 3,
+        top_n: int = 8,
+        mid_n: int = 6,
+        mid_limit: int = 6000,
     ) -> list[dict]:
-        """Read full file content for the top N results.
+        """Read full or extended content for top results in tiers.
 
-        Replaces the truncated text_snippet with the complete document
-        text for the highest-ranked results. This captures conclusions
-        and analysis that truncation would otherwise cut off.
+        Tier 1 (top_n): Full file content for the highest-ranked results.
+        Tier 2 (mid_n): Extended snippet (mid_limit chars) for the next batch.
+        Remaining results keep their original text_snippet (~3000 chars).
 
         Args:
             results: Ranked document dicts (must have 'id' field).
-            top_n: Number of top results to enrich (default 3).
+            top_n: Number of top results to get full content (default 8).
+            mid_n: Number of mid-tier results to get extended snippet (default 6).
+            mid_limit: Max chars for mid-tier snippets (default 6000).
 
         Returns:
-            The same list, with top_n entries enriched in-place.
+            The same list, with entries enriched in-place.
         """
-        for result in results[:top_n]:
-            full_text = self.read_full_content(result["id"])
-            if full_text:
-                result["full_content"] = full_text
+        for i, result in enumerate(results):
+            if i < top_n:
+                full_text = self.read_full_content(result["id"])
+                if full_text:
+                    result["full_content"] = full_text
+            elif i < top_n + mid_n:
+                full_text = self.read_full_content(result["id"])
+                if full_text:
+                    if len(full_text) <= mid_limit:
+                        result["full_content"] = full_text
+                    else:
+                        result["extended_snippet"] = full_text[:mid_limit]
         return results
 
     # ---- Search ----
@@ -806,10 +818,12 @@ class HypergraphQuery:
         theme_ids: list[str] | None = None,
         *,
         keywords: list[str] | None = None,
-        limit: int = 15,
+        limit: int = 23,
         score_threshold: int = 5,
         min_structural: int = 3,
-        top_n_full_content: int = 3,
+        top_n_full_content: int = 8,
+        mid_n_extended: int = 6,
+        mid_snippet_limit: int = 6000,
     ) -> list[dict]:
         """Resolve sections + themes to ranked documents with automatic feedback loop.
 
@@ -831,16 +845,18 @@ class HypergraphQuery:
             section_ids: Classified section IDs
             theme_ids: Optional classified theme IDs
             keywords: Optional search terms from the question
-            limit: Max documents to return (default 15)
+            limit: Max documents to return (default 23)
             score_threshold: Minimum top score to consider "good" (default 5)
             min_structural: Minimum non-keyword-only results needed (default 3)
-            top_n_full_content: Read full file content for top N results (default 3).
-                Set to 0 to disable.
+            top_n_full_content: Full file content for top N results (default 8).
+                Set to 0 to disable all enrichment.
+            mid_n_extended: Extended snippets for next N results (default 6).
+            mid_snippet_limit: Max chars for extended snippets (default 6000).
 
         Returns:
             List of document dicts with 'relevance_score', 'matched_sections',
-            'full_content' (for top N), and 'feedback_expanded' flag if retry
-            was triggered.
+            'full_content' (for top 8), 'extended_snippet' (for next 6),
+            and 'feedback_expanded' flag if retry was triggered.
         """
         import logging
         logger = logging.getLogger(__name__)
@@ -879,7 +895,9 @@ class HypergraphQuery:
                 "Feedback-loop: resultatene er gode nok, ingen utvidelse nødvendig"
             )
             if top_n_full_content > 0:
-                self.enrich_with_full_content(initial, top_n_full_content)
+                self.enrich_with_full_content(
+                    initial, top_n_full_content, mid_n_extended, mid_snippet_limit,
+                )
             return initial
 
         # ── Step 3: Expand search ──
@@ -927,7 +945,9 @@ class HypergraphQuery:
 
         top = merged[:limit]
         if top_n_full_content > 0:
-            self.enrich_with_full_content(top, top_n_full_content)
+            self.enrich_with_full_content(
+                top, top_n_full_content, mid_n_extended, mid_snippet_limit,
+            )
         logger.info(
             "Feedback-loop ferdig: %d → %d dokumenter "
             "(initiell: %d, utvidet: %d, tekst-søk: %d). "
@@ -942,7 +962,7 @@ class HypergraphQuery:
         self,
         question: str,
         *,
-        model: str = "claude-haiku-4-5-20251001",
+        model: str = "claude-sonnet-4-6-20250514",
         api_key: str | None = None,
     ) -> list[dict]:
         """Resolve a natural-language question to enriched section results.

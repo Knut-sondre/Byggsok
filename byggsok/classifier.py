@@ -227,7 +227,7 @@ def parse_classification(text: str) -> list[str]:
 def classify(
     question: str,
     *,
-    model: str = "claude-haiku-4-5-20251001",
+    model: str = "claude-sonnet-4-6-20250514",
     api_key: str | None = None,
 ) -> list[str]:
     """Classify a question to 1-5 relevant section IDs via Anthropic API.
