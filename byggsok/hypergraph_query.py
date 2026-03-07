@@ -712,30 +712,41 @@ class HypergraphQuery:
             "forarbeid-til": 1,
         }
 
-        # Collect candidate documents from all classified sections
+        # Collect candidate documents from all classified sections.
+        # Track processed edges per document to avoid double-counting when
+        # the same edge is reached via multiple target_sections.
         scored: dict[str, dict] = {}
+        seen_edges: dict[str, set] = {}  # doc_id -> set of edge IDs already processed
         for sec_id in target_sections:
             for edge in self._edges_by_section.get(sec_id, []):
                 doc_id = edge["document"]
+                edge_id = edge.get("id", id(edge))
+
                 if doc_id not in scored:
                     scored[doc_id] = {
                         "overlap": 0,
                         "relation_score": 0,
                         "theme_score": 0,
-                        "matched_sections": [],
+                        "matched_sections": set(),
                         "edge": edge,
                     }
+                    seen_edges[doc_id] = set()
+
+                # Skip if this edge was already processed for this document
+                if edge_id in seen_edges[doc_id]:
+                    continue
+                seen_edges[doc_id].add(edge_id)
 
                 entry = scored[doc_id]
 
-                # 1. Section overlap
+                # 1. Section overlap (accumulate across edges)
                 edge_sections = {
                     s["id"] if isinstance(s, dict) else s
                     for s in edge.get("sections", [])
                 }
                 overlap = target_sections & edge_sections
-                entry["overlap"] = len(overlap)
-                entry["matched_sections"] = sorted(overlap)
+                entry["matched_sections"].update(overlap)
+                entry["overlap"] = len(entry["matched_sections"])
 
                 # 2. Relation type score (sum of weights for matched sections)
                 rel_sum = 0
@@ -744,13 +755,14 @@ class HypergraphQuery:
                     if s_id in target_sections:
                         rel = s.get("relation", "refererer") if isinstance(s, dict) else "refererer"
                         rel_sum += RELATION_WEIGHT.get(rel, 0)
-                entry["relation_score"] = rel_sum
+                entry["relation_score"] += rel_sum
 
-                # 3. Theme match
+                # 3. Theme match (max across edges)
                 if target_themes:
                     edge_themes = set(edge.get("themes", []))
                     theme_overlap = len(target_themes & edge_themes)
-                    entry["theme_score"] = theme_overlap
+                    if theme_overlap > entry["theme_score"]:
+                        entry["theme_score"] = theme_overlap
 
         if not scored:
             logger.info("Ingen dokumenter funnet for %s, faller tilbake til resolve_sections", section_ids)
@@ -771,7 +783,7 @@ class HypergraphQuery:
 
             result = dict(doc_node)
             result["relevance_score"] = score
-            result["matched_sections"] = entry["matched_sections"]
+            result["matched_sections"] = sorted(entry["matched_sections"])
 
             # Deduplicate: keep the variant with the highest score
             dk = self._dedup_key(doc_id)
