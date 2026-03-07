@@ -502,6 +502,7 @@ class HypergraphQuery:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
                     result["full_content"] = full_text
+                    result.pop("text_snippet", None)
             elif i < top_n + mid_n:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
@@ -509,6 +510,7 @@ class HypergraphQuery:
                         result["full_content"] = full_text
                     else:
                         result["extended_snippet"] = full_text[:mid_limit]
+                    result.pop("text_snippet", None)
         return results
 
     # ---- Search ----
