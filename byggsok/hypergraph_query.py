@@ -64,6 +64,10 @@ class HypergraphQuery:
         # Paragraph index (section id -> list of document ids)
         self._paragraph_index: dict[str, list[str]] = data.get("paragraph_index", {})
 
+        # Lazy full-text search index (doc_id → full clean text).
+        # Built on first keyword search to avoid startup cost.
+        self._search_text_cache: dict[str, str] | None = None
+
         # Reverse index: reference string → document node ID.
         # Enables lookup of legacy PBL IDs (e.g. "08_2303-11") that now
         # live as KDD docs (e.g. "dok:data:kdd-2008-08-2303-11").
@@ -413,6 +417,40 @@ class HypergraphQuery:
         """
         return self._nodes_by_type.get(node_type, [])
 
+    # ---- Search text index ----
+
+    def _build_search_text_cache(self) -> dict[str, str]:
+        """Build a full-text search index by reading all content files.
+
+        Reads each document's source file via content_path and stores the
+        cleaned full text for keyword matching.  Called lazily on first
+        keyword search (~0.3 s for 627 files).
+        """
+        base = Path(__file__).resolve().parent.parent
+        cache: dict[str, str] = {}
+        for node in self._nodes_by_type.get("document", []):
+            content_path = node.get("content_path")
+            if not content_path:
+                continue
+            fp = base / content_path
+            if not fp.exists():
+                continue
+            raw = fp.read_text(encoding="utf-8")
+            clean = re.sub(r'[#*_\[\]()>`]', '', raw)
+            clean = re.sub(r'\s+', ' ', clean).strip()
+            cache[node["id"]] = clean
+        return cache
+
+    def _get_search_text(self, node: dict) -> str:
+        """Return the full searchable text for a document node.
+
+        Uses cached full content when available, falls back to
+        text_snippet for nodes without content_path.
+        """
+        if self._search_text_cache is None:
+            self._search_text_cache = self._build_search_text_cache()
+        return self._search_text_cache.get(node["id"], node.get("text_snippet", ""))
+
     # ---- Full content reading ----
 
     def read_full_content(self, doc_id: str) -> str | None:
@@ -515,12 +553,12 @@ class HypergraphQuery:
         if year_to:
             candidates = {k: v for k, v in candidates.items() if (v.get("year") or "") <= year_to}
 
-        # Filter by text in title/label and text_snippet (full-text search)
+        # Filter by text in title/label and full content (full-text search)
         if text:
             pattern = re.compile(re.escape(text), re.IGNORECASE)
             candidates = {k: v for k, v in candidates.items()
                           if pattern.search(v.get("label", "") + " " +
-                                            v.get("text_snippet", ""))}
+                                            self._get_search_text(v))}
 
         return sorted(candidates.values(), key=lambda d: d.get("date") or d.get("year") or "", reverse=True)
 
@@ -684,7 +722,7 @@ class HypergraphQuery:
                         if r["id"] == doc_id:
                             searchable = (
                                 doc_node.get("label", "") + " " +
-                                doc_node.get("text_snippet", "")
+                                self._get_search_text(doc_node)
                             )
                             kw_hits = sum(
                                 1 for p in keyword_patterns if p.search(searchable)
@@ -697,7 +735,7 @@ class HypergraphQuery:
 
                 searchable = (
                     doc_node.get("label", "") + " " +
-                    doc_node.get("text_snippet", "")
+                    self._get_search_text(doc_node)
                 )
                 kw_hits = sum(
                     1 for p in keyword_patterns if p.search(searchable)
