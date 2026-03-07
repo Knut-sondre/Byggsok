@@ -688,6 +688,162 @@ class HypergraphQuery:
         )
         return top
 
+    def _neighbor_sections(self, section_ids: list[str]) -> list[str]:
+        """Find sections in the same chapters as the given sections.
+
+        Returns section IDs from the same chapter(s) that are NOT already
+        in the input list. Useful for expanding a search when initial
+        classification may have been too narrow.
+        """
+        input_set = set(section_ids)
+        neighbor_ids: list[str] = []
+
+        for sec_id in section_ids:
+            node = self._nodes_by_id.get(sec_id)
+            if not node or node["type"] != "law_section":
+                continue
+            chapter_id = node.get("chapter")
+            if not chapter_id:
+                continue
+            chapter_node = self._nodes_by_id.get(chapter_id)
+            if not chapter_node:
+                continue
+            for sibling_id in chapter_node.get("sections", []):
+                if sibling_id not in input_set and sibling_id not in neighbor_ids:
+                    neighbor_ids.append(sibling_id)
+
+        return neighbor_ids
+
+    def resolve_question_with_feedback(
+        self,
+        section_ids: list[str],
+        theme_ids: list[str] | None = None,
+        *,
+        keywords: list[str] | None = None,
+        limit: int = 15,
+        score_threshold: int = 5,
+        min_structural: int = 3,
+    ) -> list[dict]:
+        """Resolve sections + themes to ranked documents with automatic feedback loop.
+
+        First runs resolve_question_ranked(). If results are deemed insufficient
+        (low scores, too few structural matches), automatically expands the search
+        with neighbor sections and broader keyword matching.
+
+        Feedback triggers (any one is sufficient):
+        1. Top result score <= score_threshold
+        2. Fewer than min_structural non-keyword-only docs in top results
+        3. Total results < 3
+
+        Expansion strategies:
+        1. Add neighbor sections from the same chapter(s)
+        2. Broader keyword search via search(text=...)
+        3. Re-run ranked query with expanded sections
+
+        Args:
+            section_ids: Classified section IDs
+            theme_ids: Optional classified theme IDs
+            keywords: Optional search terms from the question
+            limit: Max documents to return (default 15)
+            score_threshold: Minimum top score to consider "good" (default 5)
+            min_structural: Minimum non-keyword-only results needed (default 3)
+
+        Returns:
+            List of document dicts with 'relevance_score', 'matched_sections',
+            and 'feedback_expanded' flag if retry was triggered.
+        """
+        import logging
+        logger = logging.getLogger(__name__)
+
+        # ── Step 1: Initial ranked lookup ──
+        initial = self.resolve_question_ranked(
+            section_ids, theme_ids, keywords=keywords, limit=limit,
+        )
+
+        # ── Step 2: Evaluate quality ──
+        if not initial:
+            needs_expansion = True
+            reason = "ingen resultater"
+        else:
+            top_score = initial[0].get("relevance_score", 0)
+            structural_count = sum(
+                1 for r in initial[:limit] if not r.get("keyword_only")
+            )
+            total = len(initial)
+
+            needs_expansion = False
+            reason = ""
+
+            if top_score <= score_threshold:
+                needs_expansion = True
+                reason = f"lav toppscore ({top_score})"
+            elif structural_count < min_structural:
+                needs_expansion = True
+                reason = f"for få strukturelle treff ({structural_count})"
+            elif total < 3:
+                needs_expansion = True
+                reason = f"for få resultater totalt ({total})"
+
+        if not needs_expansion:
+            logger.info(
+                "Feedback-loop: resultatene er gode nok, ingen utvidelse nødvendig"
+            )
+            return initial
+
+        # ── Step 3: Expand search ──
+        logger.info("Feedback-loop trigget: %s. Utvider søket.", reason)
+
+        # Strategy A: Add neighbor sections from same chapter(s)
+        neighbor_ids = self._neighbor_sections(section_ids)
+        expanded_sections = list(section_ids) + neighbor_ids[:10]  # cap neighbors
+
+        # Strategy B: Re-run ranked query with expanded sections
+        expanded = self.resolve_question_ranked(
+            expanded_sections, theme_ids, keywords=keywords, limit=limit * 2,
+        )
+
+        # Strategy C: Broader text search with keywords
+        keyword_docs: list[dict] = []
+        if keywords:
+            seen_ids = {r["id"] for r in expanded}
+            for kw in keywords:
+                for doc in self.search(text=kw):
+                    if doc["id"] not in seen_ids:
+                        seen_ids.add(doc["id"])
+                        entry = dict(doc)
+                        entry["relevance_score"] = 1
+                        entry["matched_sections"] = []
+                        entry["keyword_only"] = True
+                        entry["feedback_text_search"] = True
+                        keyword_docs.append(entry)
+
+        # ── Step 4: Merge results ──
+        # Prefer initial results (they have the original scoring),
+        # then expanded, then keyword text-search
+        merged_ids: set[str] = set()
+        merged: list[dict] = []
+
+        for source in [initial, expanded, keyword_docs]:
+            for doc in source:
+                if doc["id"] not in merged_ids:
+                    merged_ids.add(doc["id"])
+                    doc["feedback_expanded"] = True
+                    merged.append(doc)
+
+        # Re-sort by score
+        merged.sort(key=lambda d: d.get("relevance_score", 0), reverse=True)
+
+        top = merged[:limit]
+        logger.info(
+            "Feedback-loop ferdig: %d → %d dokumenter "
+            "(initiell: %d, utvidet: %d, tekst-søk: %d). "
+            "Årsak: %s",
+            len(initial), len(top),
+            len(initial), len(expanded), len(keyword_docs),
+            reason,
+        )
+        return top
+
     def resolve_question(
         self,
         question: str,
