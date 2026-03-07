@@ -305,6 +305,15 @@ class HypergraphQuery:
 
         return result
 
+    @staticmethod
+    def _dedup_key(doc_id: str) -> str:
+        """Normalise a document ID for deduplication.
+
+        Maps variant IDs that differ only by '-' vs '_' separators
+        to the same canonical key (all underscores replaced with hyphens).
+        """
+        return doc_id.replace("_", "-")
+
     # ---- Cross-reference traversal ----
 
     def _resolve_doc_id(self, doc_id: str) -> str | None:
@@ -701,8 +710,8 @@ class HypergraphQuery:
             logger.info("Ingen dokumenter funnet for %s, faller tilbake til resolve_sections", section_ids)
             return self.resolve_sections(section_ids)
 
-        # Compute final score
-        results = []
+        # Compute final score and deduplicate _ vs - ID variants
+        results_by_dedup: dict[str, dict] = {}
         for doc_id, entry in scored.items():
             doc_node = self._nodes_by_id.get(doc_id)
             if not doc_node:
@@ -717,20 +726,27 @@ class HypergraphQuery:
             result = dict(doc_node)
             result["relevance_score"] = score
             result["matched_sections"] = entry["matched_sections"]
-            results.append(result)
+
+            # Deduplicate: keep the variant with the highest score
+            dk = self._dedup_key(doc_id)
+            existing = results_by_dedup.get(dk)
+            if existing is None or score > existing["relevance_score"]:
+                results_by_dedup[dk] = result
+
+        results = list(results_by_dedup.values())
 
         # ── Keyword supplement ──
         # Search text_snippet + label for keyword matches to catch documents
         # that classification missed (e.g. documents not linked to the
         # classified sections in the hypergraph but containing relevant terms).
         if keywords:
-            seen_doc_ids = {r["id"] for r in results}
+            seen_doc_ids = {self._dedup_key(r["id"]) for r in results}
             keyword_patterns = [
                 re.compile(re.escape(kw), re.IGNORECASE) for kw in keywords
             ]
             for doc_node in self._nodes_by_type.get("document", []):
                 doc_id = doc_node["id"]
-                if doc_id in seen_doc_ids:
+                if self._dedup_key(doc_id) in seen_doc_ids:
                     # Already scored via classification — add keyword bonus
                     for r in results:
                         if r["id"] == doc_id:
@@ -917,11 +933,11 @@ class HypergraphQuery:
         # Strategy C: Broader text search with keywords
         keyword_docs: list[dict] = []
         if keywords:
-            seen_ids = {r["id"] for r in expanded}
+            seen_ids = {self._dedup_key(r["id"]) for r in expanded}
             for kw in keywords:
                 for doc in self.search(text=kw):
-                    if doc["id"] not in seen_ids:
-                        seen_ids.add(doc["id"])
+                    if self._dedup_key(doc["id"]) not in seen_ids:
+                        seen_ids.add(self._dedup_key(doc["id"]))
                         entry = dict(doc)
                         entry["relevance_score"] = 1
                         entry["matched_sections"] = []
@@ -932,13 +948,14 @@ class HypergraphQuery:
         # ── Step 4: Merge results ──
         # Prefer initial results (they have the original scoring),
         # then expanded, then keyword text-search
-        merged_ids: set[str] = set()
+        merged_keys: set[str] = set()
         merged: list[dict] = []
 
         for source in [initial, expanded, keyword_docs]:
             for doc in source:
-                if doc["id"] not in merged_ids:
-                    merged_ids.add(doc["id"])
+                dk = self._dedup_key(doc["id"])
+                if dk not in merged_keys:
+                    merged_keys.add(dk)
                     doc["feedback_expanded"] = True
                     merged.append(doc)
 
