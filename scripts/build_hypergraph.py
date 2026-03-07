@@ -571,6 +571,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
 
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
+        content_path = str(md_path.relative_to(BASE_DIR))
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
@@ -582,6 +583,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
             "year": year,
             "date": doc_date,
             "text_snippet": text_snippet,
+            "content_path": content_path,
         }
 
         # Create law section nodes (if not already present)
@@ -859,6 +861,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             docs_data[file_id] = {
                 "fm": fm,
                 "body": body,
+                "md_path": md_path,
                 "all_topics": set(fm.get("topics", []) or []),
                 "all_law_sections": set(fm.get("law_sections", []) or []),
             }
@@ -976,6 +979,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             }
 
         # Create document node
+        content_path = str(data["md_path"].relative_to(BASE_DIR))
         nodes[doc_id] = {
             "id": doc_id,
             "type": "document",
@@ -987,6 +991,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             "year": year,
             "date": date_str,
             "text_snippet": text_snippet,
+            "content_path": content_path,
         }
 
         # Build hyperedge
@@ -1108,6 +1113,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 relation = "relatert"
 
             # Create the node
+            content_path = str(md_path.relative_to(BASE_DIR))
             nodes[doc_id] = {
                 "id": doc_id,
                 "type": node_type,
@@ -1118,6 +1124,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 "date": date_str,
                 "status": fm.get("status", ""),
                 "text_snippet": text_snippet,
+                "content_path": content_path,
             }
 
             # Add type-specific fields
