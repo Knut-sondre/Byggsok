@@ -88,12 +88,31 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
    `matched_sections`. Les de 3-5 høyest rangerte for å svare.
 
-3. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
+3. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
+   `resolve_question_with_feedback()` inneholder full dokumenttekst
+   (~35-45k tokens totalt) som er for stort for subagent-output.
+   Kjør oppslaget direkte med Bash i hovedkonteksten:
+
+   ```bash
+   python3 -c "
+   from byggsok.hypergraph_query import HypergraphQuery
+   hq = HypergraphQuery()
+   results = hq.resolve_question_with_feedback(...)
+   # Print bare metadata for oversikt
+   for i, r in enumerate(results[:10]):
+       print(f'{i+1}. [{r.get(\"relevance_score\",0)}] {r[\"id\"]} — {r.get(\"label\",\"\")[:80]}')
+   "
+   ```
+
+   Les deretter enkeltdokumenter med `hq.read_full_content(doc_id)` eller
+   `hq.lookup_document(doc_id)` (NB: ikke `get_document()`).
+
+4. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
    gir for bred treffmengde og mangler juridisk forståelse. Klassifiseringen
    forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
    pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
 
-4. **Fallback.** Hvis klassifiseringen returnerer tom liste,
+5. **Fallback.** Hvis klassifiseringen returnerer tom liste,
    bruk `hg.search(text=...)` som reserve. Feedback-loopen i
    `resolve_question_with_feedback()` håndterer dette automatisk.
 
