@@ -341,6 +341,28 @@ MONTH_MAP = {
 }
 
 
+SNIPPET_MAX = 3000
+SNIPPET_HEAD = 1500
+SNIPPET_TAIL = 1500
+SNIPPET_SEP = " [...] "
+
+
+def smart_snippet(clean_text: str, max_len: int = SNIPPET_MAX) -> str:
+    """Build a snippet that captures both introduction and conclusion.
+
+    Short texts (≤ max_len) are returned as-is.  For longer texts the
+    snippet is composed of the first SNIPPET_HEAD characters and the last
+    SNIPPET_TAIL characters, joined by a separator.  This ensures the
+    legal conclusion (typically at the end) is included.
+    """
+    if len(clean_text) <= max_len:
+        return clean_text
+
+    head = clean_text[:SNIPPET_HEAD].rstrip()
+    tail = clean_text[-(max_len - SNIPPET_HEAD - len(SNIPPET_SEP)):].lstrip()
+    return head + SNIPPET_SEP + tail
+
+
 def parse_date(text: str) -> str | None:
     """Try to extract the first date from text."""
     m = RE_DATE_LONG.search(text)
@@ -567,7 +589,7 @@ def process_source(source_config: dict, nodes: dict, hyperedges: list,
         # Build a clean text snippet for full-text search
         clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        text_snippet = smart_snippet(clean_text)
 
         # Create document node with law_source tag
         doc_id = f"dok:{file_id_str}"
@@ -890,7 +912,7 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
         # Build text snippet
         clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
         clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = clean_text[:3000]
+        text_snippet = smart_snippet(clean_text)
 
         # Map law_sections from frontmatter to node IDs (merged across all copies)
         section_ids = []
@@ -1092,7 +1114,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             body = text[fm_end.end():] if fm_end else text
             clean_text = re.sub(r'[#*_\[\]()>`]', '', body)
             clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-            text_snippet = clean_text[:3000]
+            text_snippet = smart_snippet(clean_text)
 
             # Resolve related references to section/chapter IDs
             related_refs = fm.get("related", [])
