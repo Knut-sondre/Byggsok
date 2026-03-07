@@ -58,11 +58,14 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    #   a) 1-5 relevante paragrafer: ["lov:pbl§20-5", "lov:sak10§4-1"]
    #   b) 1-3 relevante temaer: ["strandsone", "soknadsplikt"]
 
-   # Steg 3: Valider og slå opp med rangering
+   # Steg 3: Valider og slå opp med feedback-loop
    section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
    theme_ids = parse_themes('["strandsone", "soknadsplikt"]')
    hg = HypergraphQuery()
-   results = hg.resolve_question_ranked(section_ids, theme_ids)
+   results = hg.resolve_question_with_feedback(
+       section_ids, theme_ids,
+       keywords=["nøkkelord", "fra", "spørsmålet"],
+   )
    ```
 
    Rangeringen scorer dokumenter på tre dimensjoner:
@@ -70,6 +73,12 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    - **Relasjonstype** — dokumenter som *tolker* en § scorer høyere enn de
      som bare *refererer* til den
    - **Tema-match** — dokumenter tagget med klassifisert tema scorer høyere
+
+   **Automatisk feedback-loop:** Hvis resultatene er svake (lav score, få
+   strukturelle treff, eller få resultater totalt), utvides søket automatisk:
+   - Naboparafer fra samme kapittel legges til
+   - Bredere keyword-søk via `search(text=...)`
+   - Resultater merges og re-rangeres
 
    Faller automatisk tilbake til fullt søk hvis rangeringen gir tomme resultater.
 
@@ -85,7 +94,8 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
 
 4. **Fallback.** Hvis klassifiseringen returnerer tom liste,
-   bruk `hg.search(text=...)` som reserve.
+   bruk `hg.search(text=...)` som reserve. Feedback-loopen i
+   `resolve_question_with_feedback()` håndterer dette automatisk.
 
 ## Repositorystruktur
 
