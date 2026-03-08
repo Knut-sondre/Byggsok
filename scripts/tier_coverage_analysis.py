@@ -72,9 +72,46 @@ def smart_snippet(text: str) -> str:
     return head + SNIPPET_SEP + tail
 
 
-def tier1_content(text: str) -> str:
-    """Simulate Tier 1: full content capped at TIER1_MAX."""
+def tier1_content_old(text: str) -> str:
+    """OLD Tier 1: simple head truncation."""
     return text[:TIER1_MAX]
+
+
+# New smart Tier 1: head + conclusion
+_CONCLUSION_MARKERS = re.compile(
+    r"^#{1,4}\s*(?:konklusjon|oppsummering|departementets\s+vurdering"
+    r"|ombudets\s+uttalelse|sammenfattende\s+vurdering|sammenfatning"
+    r"|resultat|avslutning|vedtak)\b",
+    re.IGNORECASE | re.MULTILINE,
+)
+_TIER1_HEAD_RATIO = 0.6
+_TIER1_SEP = "\n\n[...]\n\n"
+
+
+def tier1_content_new(text: str) -> str:
+    """NEW Tier 1: head + conclusion-aware tail."""
+    if len(text) <= TIER1_MAX:
+        return text
+
+    sep = _TIER1_SEP
+    usable = TIER1_MAX - len(sep)
+
+    matches = list(_CONCLUSION_MARKERS.finditer(text))
+    if matches:
+        conclusion_start = matches[-1].start()
+        tail_text = text[conclusion_start:]
+        max_tail = int(usable * (1 - _TIER1_HEAD_RATIO))
+        if len(tail_text) > max_tail:
+            tail_text = tail_text[:max_tail]
+        head_budget = usable - len(tail_text)
+        head_text = text[:head_budget].rstrip()
+        return head_text + sep + tail_text
+    else:
+        head_budget = int(usable * _TIER1_HEAD_RATIO)
+        tail_budget = usable - head_budget
+        head_text = text[:head_budget].rstrip()
+        tail_text = text[-tail_budget:].lstrip()
+        return head_text + sep + tail_text
 
 
 def tier2_content(text: str) -> str:
@@ -212,9 +249,10 @@ def main():
     print(f"Documents with readable content_path: {len(docs_with_content)}")
     print()
 
-    # Per-tier aggregate collectors
-    tier_metrics = {"tier1": [], "tier2": [], "tier3": []}
-    type_breakdown = defaultdict(lambda: {"tier1": [], "tier2": [], "tier3": []})
+    # Per-tier aggregate collectors — compare old and new Tier 1
+    tiers = ["tier1_old", "tier1_new", "tier2", "tier3"]
+    tier_metrics = {t: [] for t in tiers}
+    type_breakdown = defaultdict(lambda: {t: [] for t in tiers})
 
     # Size distribution
     size_buckets = {
@@ -224,13 +262,9 @@ def main():
         "very_large (>15k)": (15001, float("inf")),
     }
     bucket_metrics = {
-        b: {"tier1": [], "tier2": [], "tier3": []}
+        b: {t: [] for t in tiers}
         for b in size_buckets
     }
-
-    # Documents where tiers lose the most
-    worst_tier1_conclusion = []
-    worst_tier2_conclusion = []
 
     for node, full_path in docs_with_content:
         full_text = full_path.read_text(encoding="utf-8")
@@ -240,11 +274,14 @@ def main():
         doc_type = node.get("type", "unknown")
         doc_id = node.get("id", "unknown")
 
-        t1 = tier1_content(full_text)
-        t2 = tier2_content(full_text)
-        t3 = tier3_content(full_text)
+        tier_outputs = {
+            "tier1_old": tier1_content_old(full_text),
+            "tier1_new": tier1_content_new(full_text),
+            "tier2": tier2_content(full_text),
+            "tier3": tier3_content(full_text),
+        }
 
-        for tier_name, tier_text in [("tier1", t1), ("tier2", t2), ("tier3", t3)]:
+        for tier_name, tier_text in tier_outputs.items():
             m = measure_coverage(full_text, tier_text)
             if m:
                 m["doc_id"] = doc_id
@@ -252,17 +289,10 @@ def main():
                 tier_metrics[tier_name].append(m)
                 type_breakdown[doc_type][tier_name].append(m)
 
-                # Bucket by size
                 for bname, (lo, hi) in size_buckets.items():
                     if lo <= m["full_chars"] <= hi:
                         bucket_metrics[bname][tier_name].append(m)
                         break
-
-                # Track worst conclusion capture
-                if tier_name == "tier1" and m["conclusion_coverage"] < 0.5:
-                    worst_tier1_conclusion.append(m)
-                if tier_name == "tier2" and m["conclusion_coverage"] < 0.3:
-                    worst_tier2_conclusion.append(m)
 
     # ---------------------------------------------------------------------------
     # Print results
@@ -286,134 +316,74 @@ def main():
             p90 = sorted(vals)[min(n - 1, int(n * 0.9))]
             print(f"    {f:25s}  avg={avg:.1%}  med={med:.1%}  p10={p10:.1%}  p90={p90:.1%}")
 
+    # =========================================================================
+    # COMPARISON: OLD TIER 1 vs NEW TIER 1
+    # =========================================================================
     print("=" * 80)
-    print("AGGREGATE RESULTS — ALL DOCUMENTS")
+    print("OLD vs NEW TIER 1 — AGGREGATE (ALL DOCUMENTS)")
     print("=" * 80)
-    for tier in ["tier1", "tier2", "tier3"]:
+    for tier in ["tier1_old", "tier1_new", "tier2", "tier3"]:
         print()
         summarize(tier_metrics[tier], tier.upper())
 
-    # Document size distribution
+    # Focus on truncated documents (where the change matters)
     print()
     print("=" * 80)
-    print("DOCUMENT SIZE DISTRIBUTION")
+    print("OLD vs NEW TIER 1 — ONLY TRUNCATED DOCS (>8k chars)")
     print("=" * 80)
-    for bname, (lo, hi) in size_buckets.items():
-        count = len(bucket_metrics[bname]["tier1"])
-        if count:
-            avg_size = statistics.mean(
-                m["full_chars"] for m in bucket_metrics[bname]["tier1"]
-            )
-            print(f"\n  {bname}: {count} docs (avg {avg_size:.0f} chars)")
+    for tier in ["tier1_old", "tier1_new"]:
+        truncated = [m for m in tier_metrics[tier] if m["full_chars"] > TIER1_MAX]
+        if truncated:
+            print()
+            summarize(truncated, f"{tier.upper()} (n={len(truncated)} truncated)")
 
-    # Coverage by size bucket
+    # By size bucket — only show Tier 1 old vs new for large docs
     print()
     print("=" * 80)
-    print("COVERAGE BY DOCUMENT SIZE")
+    print("OLD vs NEW TIER 1 — BY DOCUMENT SIZE")
     print("=" * 80)
-    for bname in size_buckets:
-        if not bucket_metrics[bname]["tier1"]:
+    for bname in ["large (8k–15k)", "very_large (>15k)"]:
+        if not bucket_metrics[bname]["tier1_old"]:
             continue
         print(f"\n--- {bname} ---")
-        for tier in ["tier1", "tier2", "tier3"]:
+        for tier in ["tier1_old", "tier1_new"]:
             summarize(bucket_metrics[bname][tier], tier.upper())
 
-    # Coverage by document type
+    # Conclusion marker detection rate
     print()
     print("=" * 80)
-    print("COVERAGE BY DOCUMENT TYPE")
+    print("CONCLUSION MARKER DETECTION")
     print("=" * 80)
-    for dtype in sorted(type_breakdown.keys()):
-        print(f"\n--- {dtype} ---")
-        for tier in ["tier1", "tier2"]:
-            summarize(type_breakdown[dtype][tier], tier.upper())
+    marker_found = 0
+    marker_total = 0
+    for node, full_path in docs_with_content:
+        full_text = full_path.read_text(encoding="utf-8")
+        if len(full_text) > TIER1_MAX:
+            marker_total += 1
+            if _CONCLUSION_MARKERS.search(full_text):
+                marker_found += 1
+    print(f"  Truncated docs with conclusion markers: {marker_found}/{marker_total}"
+          f" ({marker_found/max(marker_total,1):.1%})")
+    print(f"  Docs using fixed head/tail fallback: {marker_total - marker_found}")
 
-    # Worst performers for conclusion capture
+    # Per-document delta: biggest improvements
     print()
     print("=" * 80)
-    print("DOCUMENTS WHERE TIER 1 MISSES CONCLUSION (coverage < 50%)")
+    print("BIGGEST CONCLUSION IMPROVEMENTS (old → new Tier 1)")
     print("=" * 80)
-    worst_tier1_conclusion.sort(key=lambda m: m["conclusion_coverage"])
-    for m in worst_tier1_conclusion[:15]:
-        print(
-            f"  {m['doc_id']:50s}  concl={m['conclusion_coverage']:.0%}"
-            f"  full={m['full_chars']:>6d} chars  type={m['doc_type']}"
-        )
-
-    print()
-    print("=" * 80)
-    print("DOCUMENTS WHERE TIER 2 MISSES CONCLUSION (coverage < 30%)")
-    print("=" * 80)
-    worst_tier2_conclusion.sort(key=lambda m: m["conclusion_coverage"])
-    for m in worst_tier2_conclusion[:15]:
-        print(
-            f"  {m['doc_id']:50s}  concl={m['conclusion_coverage']:.0%}"
-            f"  full={m['full_chars']:>6d} chars  type={m['doc_type']}"
-        )
-
-    # Key insight: how many documents are fully captured by each tier
-    print()
-    print("=" * 80)
-    print("FULL CAPTURE RATES (100% character coverage)")
-    print("=" * 80)
-    for tier in ["tier1", "tier2"]:
-        full_capture = sum(
-            1 for m in tier_metrics[tier] if m["char_coverage"] >= 1.0
-        )
-        total = len(tier_metrics[tier])
-        print(f"  {tier.upper()}: {full_capture}/{total} ({full_capture/total:.1%}) documents fully captured")
-
-    # Truncation impact on Tier 1
-    print()
-    print("=" * 80)
-    print("TIER 1 TRUNCATION IMPACT (docs > 8000 chars)")
-    print("=" * 80)
-    truncated = [m for m in tier_metrics["tier1"] if m["full_chars"] > TIER1_MAX]
-    if truncated:
-        avg_lost = statistics.mean(1 - m["char_coverage"] for m in truncated)
-        avg_conc = statistics.mean(m["conclusion_coverage"] for m in truncated)
-        avg_ref = statistics.mean(m["ref_coverage"] for m in truncated)
-        avg_term = statistics.mean(m["term_coverage"] for m in truncated)
-        print(f"  Truncated documents: {len(truncated)}")
-        print(f"  Average content lost: {avg_lost:.1%}")
-        print(f"  Average conclusion coverage: {avg_conc:.1%}")
-        print(f"  Average § reference coverage: {avg_ref:.1%}")
-        print(f"  Average legal term coverage: {avg_term:.1%}")
-    else:
-        print("  No documents exceed Tier 1 limit")
-
-    # Smart snippet effectiveness (Tier 2 on large docs)
-    print()
-    print("=" * 80)
-    print("TIER 2 SMART SNIPPET EFFECTIVENESS (docs > 3000 chars)")
-    print("=" * 80)
-    long_docs_t2 = [m for m in tier_metrics["tier2"] if m["full_chars"] > SNIPPET_MAX]
-    if long_docs_t2:
-        avg_conc = statistics.mean(m["conclusion_coverage"] for m in long_docs_t2)
-        avg_ref = statistics.mean(m["ref_coverage"] for m in long_docs_t2)
-        avg_term = statistics.mean(m["term_coverage"] for m in long_docs_t2)
-        avg_sent = statistics.mean(m["sentence_coverage"] for m in long_docs_t2)
-        print(f"  Documents where snippet < full text: {len(long_docs_t2)}")
-        print(f"  Average conclusion coverage: {avg_conc:.1%}")
-        print(f"  Average § reference coverage: {avg_ref:.1%}")
-        print(f"  Average legal term coverage: {avg_term:.1%}")
-        print(f"  Average sentence coverage: {avg_sent:.1%}")
-
-        # Compare: what if we only used first 3000 chars (no tail)?
-        print()
-        print("  --- Comparison: head-only snippet (no tail) on same docs ---")
-        head_only_conc = []
-        for node, full_path in docs_with_content:
-            full_text = full_path.read_text(encoding="utf-8")
-            if len(full_text) > SNIPPET_MAX:
-                head_text = full_text[:SNIPPET_MAX]
-                m = measure_coverage(full_text, head_text)
-                if m:
-                    head_only_conc.append(m["conclusion_coverage"])
-        if head_only_conc:
-            print(f"  Head-only avg conclusion coverage: {statistics.mean(head_only_conc):.1%}")
-            print(f"  Smart snippet avg conclusion coverage: {avg_conc:.1%}")
-            print(f"  Improvement from smart snippet: +{avg_conc - statistics.mean(head_only_conc):.1%}")
+    old_by_id = {m["doc_id"]: m for m in tier_metrics["tier1_old"]}
+    new_by_id = {m["doc_id"]: m for m in tier_metrics["tier1_new"]}
+    deltas = []
+    for doc_id in old_by_id:
+        if doc_id in new_by_id:
+            old_c = old_by_id[doc_id]["conclusion_coverage"]
+            new_c = new_by_id[doc_id]["conclusion_coverage"]
+            if new_c > old_c:
+                deltas.append((doc_id, old_c, new_c, new_c - old_c,
+                               old_by_id[doc_id]["full_chars"]))
+    deltas.sort(key=lambda x: -x[3])
+    for doc_id, old_c, new_c, delta, size in deltas[:20]:
+        print(f"  {doc_id:50s}  {old_c:.0%} → {new_c:.0%}  (+{delta:.0%})  {size:>6d} chars")
 
 
 if __name__ == "__main__":

@@ -22,6 +22,17 @@ from typing import Any
 
 DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
 
+# Tier 1 content extraction: head+conclusion for long documents.
+# Section markers that typically introduce the legal conclusion or decision.
+_CONCLUSION_MARKERS = re.compile(
+    r"^#{1,4}\s*(?:konklusjon|oppsummering|departementets\s+vurdering"
+    r"|ombudets\s+uttalelse|sammenfattende\s+vurdering|sammenfatning"
+    r"|resultat|avslutning|vedtak)\b",
+    re.IGNORECASE | re.MULTILINE,
+)
+_TIER1_HEAD_RATIO = 0.6  # 60% head, up to 40% conclusion/tail
+_TIER1_SEP = "\n\n[...]\n\n"
+
 # Synonym table for common legal terms in Norwegian building law.
 # Improves keyword recall when questions use different words than documents.
 LEGAL_SYNONYMS: dict[str, list[str]] = {
@@ -528,25 +539,156 @@ class HypergraphQuery:
 
         return full_path.read_text(encoding="utf-8")
 
+    @staticmethod
+    def _smart_tier1(text: str, max_chars: int) -> str:
+        """Extract head + conclusion/tail from a long document.
+
+        Strategy:
+        1. Look for a conclusion section header (e.g. "## Konklusjon",
+           "## Departementets vurdering").  If found, include everything
+           from that header to the end as the tail.
+        2. If no marker is found, fall back to taking the last 40% of
+           the budget from the end of the document.
+        3. Head gets 60% of the budget (or whatever remains after the
+           conclusion portion).
+
+        This ensures both the legal context (beginning) and the decision
+        (end) are always captured.
+        """
+        if len(text) <= max_chars:
+            return text
+
+        sep = _TIER1_SEP
+        sep_len = len(sep)
+        usable = max_chars - sep_len
+
+        # Try to find the last conclusion marker
+        matches = list(_CONCLUSION_MARKERS.finditer(text))
+        if matches:
+            # Use the last match — closest to the actual conclusion
+            conclusion_start = matches[-1].start()
+            tail_text = text[conclusion_start:]
+
+            # Cap tail at 40% of budget to leave room for head
+            max_tail = int(usable * (1 - _TIER1_HEAD_RATIO))
+            if len(tail_text) > max_tail:
+                tail_text = tail_text[:max_tail]
+
+            head_budget = usable - len(tail_text)
+            head_text = text[:head_budget].rstrip()
+            return head_text + sep + tail_text
+        else:
+            # No marker — use fixed head/tail split
+            head_budget = int(usable * _TIER1_HEAD_RATIO)
+            tail_budget = usable - head_budget
+            head_text = text[:head_budget].rstrip()
+            tail_text = text[-tail_budget:].lstrip()
+            return head_text + sep + tail_text
+
+    @staticmethod
+    def _extract_section_passages(
+        text: str,
+        section_ids: list[str],
+        max_chars: int = 1500,
+        context_chars: int = 200,
+    ) -> str | None:
+        """Extract short passages around § references that match target sections.
+
+        For each matched §, extracts ~context_chars before and after the
+        mention.  Deduplicates overlapping passages and joins them with
+        separators.  Returns None if no relevant passages are found.
+
+        This enables Tier 3 to show *why* a document is relevant instead
+        of just metadata.
+        """
+        if not section_ids or not text:
+            return None
+
+        # Build patterns for target sections: "§ 29-4", "§29-4", "§ 29–4"
+        patterns = []
+        for sid in section_ids:
+            # Extract the paragraph number from IDs like "lov:pbl§29-4"
+            m = re.search(r"§(.+)$", sid)
+            if m:
+                num = m.group(1)
+                # Match "§ 29-4" or "§29-4" (with regular or en-dash)
+                escaped = re.escape(num).replace(r"\-", r"[\-–]")
+                patterns.append(re.compile(r"§\s*" + escaped, re.IGNORECASE))
+
+        if not patterns:
+            return None
+
+        # Find all match positions
+        match_positions: list[tuple[int, int]] = []
+        for pat in patterns:
+            for m in pat.finditer(text):
+                start = max(0, m.start() - context_chars)
+                end = min(len(text), m.end() + context_chars)
+                match_positions.append((start, end))
+
+        if not match_positions:
+            return None
+
+        # Merge overlapping ranges
+        match_positions.sort()
+        merged: list[tuple[int, int]] = [match_positions[0]]
+        for start, end in match_positions[1:]:
+            if start <= merged[-1][1]:
+                merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+            else:
+                merged.append((start, end))
+
+        # Extract and join passages
+        passages = []
+        total = 0
+        for start, end in merged:
+            passage = text[start:end].strip()
+            if total + len(passage) > max_chars:
+                # Take what fits
+                remaining = max_chars - total
+                if remaining > 50:  # Only add if meaningful
+                    passages.append(passage[:remaining] + "…")
+                break
+            passages.append(passage)
+            total += len(passage)
+
+        if not passages:
+            return None
+
+        result = " [...] ".join(passages)
+        # Add ellipsis markers if we're extracting from the middle
+        if merged[0][0] > 0:
+            result = "…" + result
+        if merged[-1][1] < len(text):
+            result = result + "…"
+        return result
+
     def enrich_with_full_content(
         self,
         results: list[dict],
         top_n: int = 5,
         mid_n: int = 5,
         max_content_chars: int = 8000,
+        query_section_ids: list[str] | None = None,
     ) -> list[dict]:
         """Read full or extended content for top results in tiers.
 
         Tier 1 (top_n): Full file content for the highest-ranked results,
-            capped at max_content_chars per document.
+            capped at max_content_chars per document.  For documents that
+            exceed the cap, uses smart head+conclusion extraction to
+            preserve both context and the legal decision.
         Tier 2 (mid_n): Keeps text_snippet (already in hypergraph, ~2700 chars).
-        Tier 3 (remaining): Label + metadata only (text_snippet removed).
+        Tier 3 (remaining): Query-aware passage extraction — short excerpts
+            around the §§ that match the question.  Falls back to label +
+            metadata if no passages match or no query context is provided.
 
         Args:
             results: Ranked document dicts (must have 'id' field).
             top_n: Number of top results to get full content (default 5).
             mid_n: Number of mid-tier results to keep text_snippet (default 5).
             max_content_chars: Max chars for Tier 1 full content (default 8000).
+            query_section_ids: Section IDs from the classified question, used
+                for query-aware Tier 3 passage extraction.
 
         Returns:
             The same list, with entries enriched in-place.
@@ -555,17 +697,26 @@ class HypergraphQuery:
             if i < top_n:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
-                    if len(full_text) <= max_content_chars:
-                        result["full_content"] = full_text
-                    else:
-                        result["full_content"] = full_text[:max_content_chars]
+                    result["full_content"] = self._smart_tier1(
+                        full_text, max_content_chars,
+                    )
                     result.pop("text_snippet", None)
             elif i < top_n + mid_n:
                 # Tier 2: keep text_snippet as-is (already in hypergraph)
                 pass
             else:
-                # Tier 3: label + metadata only
+                # Tier 3: query-aware passage extraction
                 result.pop("text_snippet", None)
+                if query_section_ids:
+                    full_text = self.read_full_content(result["id"])
+                    if full_text:
+                        passages = self._extract_section_passages(
+                            full_text,
+                            query_section_ids,
+                            max_chars=1500,
+                        )
+                        if passages:
+                            result["relevant_passages"] = passages
         return results
 
     # ---- Search ----
@@ -1010,6 +1161,7 @@ class HypergraphQuery:
             if top_n_full_content > 0:
                 self.enrich_with_full_content(
                     initial, top_n_full_content, mid_n_snippets, max_content_chars,
+                    query_section_ids=section_ids,
                 )
             return initial
 
@@ -1062,6 +1214,7 @@ class HypergraphQuery:
         if top_n_full_content > 0:
             self.enrich_with_full_content(
                 top, top_n_full_content, mid_n_snippets, max_content_chars,
+                query_section_ids=section_ids,
             )
         logger.info(
             "Feedback-loop ferdig: %d → %d dokumenter "
