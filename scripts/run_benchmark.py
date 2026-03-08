@@ -35,13 +35,15 @@ ROUNDS = {
     2: ["kwic_t2_current_t3", "current_t2_subagent_t3",
         "subagent_t2_current_t3", "kwic_t2_subagent_t3"],
     3: ["current_t2_4k", "current_t2_5k", "kwic_ctx0", "kwic_ctx2"],
+    4: ["current_t3_conclusion", "current_5k_t3_conclusion",
+        "current_5k_t3_kwic2", "current_5k_t3_2k"],
 }
 
 
 def main():
     parser = argparse.ArgumentParser(description="Run content extraction benchmarks")
     parser.add_argument("strategy", nargs="?", help="Strategy name to run")
-    parser.add_argument("--round", type=int, choices=[1, 2, 3],
+    parser.add_argument("--round", type=int, choices=[1, 2, 3, 4],
                         help="Run all strategies for a given round")
     parser.add_argument("--list", action="store_true", help="List available strategies")
     parser.add_argument("--output-dir", type=str, default=None,
