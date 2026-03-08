@@ -249,6 +249,175 @@ def extract_conclusion_tier3(
     return HypergraphQuery._smart_tier2(text, budget)
 
 
+def extract_hybrid_fallback_t3(
+    text: str,
+    section_ids: list[str] | None = None,
+    keywords: list[str] | None = None,
+    budget: int = 2000,
+    **kwargs,
+) -> str:
+    """Hybrid T3: conclusion-aware if markers found, else KWIC fallback.
+
+    Round 5 hypothesis: 30% of T3 docs get CC=0 because _smart_tier2
+    falls back to blind head/tail when no conclusion marker is found.
+    For these docs, KWIC (keyword-in-context) captures more relevant
+    content around § references and legal terms.
+    """
+    if not text:
+        return ""
+
+    # Check if document has conclusion markers
+    has_conclusion = bool(_CONCLUSION_MARKERS.search(text))
+
+    if has_conclusion:
+        # Use conclusion-aware extraction (proven best for docs with markers)
+        return HypergraphQuery._smart_tier2(text, budget)
+    else:
+        # Fallback to KWIC for docs without clear conclusion sections
+        return extract_kwic(
+            text,
+            section_ids=section_ids,
+            keywords=keywords,
+            budget=budget,
+            context_sentences=2,
+        )
+
+
+def extract_merged_t3(
+    text: str,
+    section_ids: list[str] | None = None,
+    keywords: list[str] | None = None,
+    budget: int = 2000,
+    **kwargs,
+) -> str:
+    """Merged T3: conclusion tail + relevant passages in one extract.
+
+    Round 5 hypothesis: conclusion-aware T3 captures conclusions but
+    misses §-specific passages; passage extraction captures § context
+    but misses conclusions. This strategy merges both: conclusion tail
+    (40% budget) + best passage hits (60% budget).
+    """
+    if not text:
+        return ""
+
+    if len(text) <= budget:
+        return text
+
+    sep = _TIER1_SEP
+
+    # 1. Extract conclusion tail (40% of budget)
+    tail_budget = int(budget * 0.4)
+    tail_text = ""
+    matches = list(_CONCLUSION_MARKERS.finditer(text))
+    if matches:
+        conclusion_start = matches[-1].start()
+        tail_text = text[conclusion_start:]
+        if len(tail_text) > tail_budget:
+            tail_text = tail_text[:tail_budget]
+
+    # 2. Use remaining budget for passage extraction
+    passage_budget = budget - len(tail_text) - len(sep) if tail_text else budget
+    passages = HypergraphQuery._extract_relevant_passages(
+        text, section_ids=section_ids, keywords=keywords,
+        max_chars=passage_budget,
+    )
+
+    if tail_text and passages:
+        return passages.rstrip() + sep + tail_text
+    elif tail_text:
+        # No passages found — use head + conclusion
+        head_budget = passage_budget
+        return text[:head_budget].rstrip() + sep + tail_text
+    elif passages:
+        return passages
+    else:
+        # Neither found — plain head
+        return text[:budget]
+
+
+def extract_subagent_conclusion_t3(
+    text: str,
+    question: str = "",
+    section_ids: list[str] | None = None,
+    keywords: list[str] | None = None,
+    budget: int = 2000,
+    **kwargs,
+) -> str:
+    """Paragraph scoring with strong conclusion bonus for T3.
+
+    Like subagent_sim but with a much stronger conclusion bonus (8x vs 3x)
+    and position-aware scoring (later paragraphs score higher since
+    conclusions tend to be at the end).
+    """
+    if not text:
+        return ""
+
+    paragraphs = [p.strip() for p in _PARA_SPLIT.split(text) if p.strip()]
+    if not paragraphs:
+        return text[:budget]
+
+    question_words = set(re.findall(r"\b\w{3,}\b", question.lower())) if question else set()
+    expanded_kw = _expand_keywords(keywords) if keywords else []
+    kw_set = {kw.lower() for kw in expanded_kw}
+
+    section_patterns = []
+    if section_ids:
+        for sid in section_ids:
+            m = re.search(r"§(.+)$", sid)
+            if m:
+                num = m.group(1)
+                escaped = re.escape(num).replace(r"\-", r"[\-–]")
+                section_patterns.append(re.compile(r"§\s*" + escaped, re.IGNORECASE))
+
+    n_paras = len(paragraphs)
+    scored = []
+    for i, para in enumerate(paragraphs):
+        para_lower = para.lower()
+        para_words = set(re.findall(r"\b\w{3,}\b", para_lower))
+
+        q_overlap = len(question_words & para_words) / max(len(question_words), 1) if question_words else 0
+        kw_hits = sum(1 for kw in kw_set if kw in para_lower)
+        kw_density = kw_hits / max(len(kw_set), 1)
+        section_hits = sum(1 for p in section_patterns if p.search(para))
+        conclusion_bonus = 1.0 if _CONCLUSION_MARKERS.search(para) else 0.0
+        # Position bonus: paragraphs in last 30% of document score higher
+        position_bonus = 1.0 if i >= n_paras * 0.7 else 0.0
+
+        score = (q_overlap * 3.0 + kw_density * 5.0 + section_hits * 4.0
+                 + conclusion_bonus * 8.0 + position_bonus * 2.0)
+        scored.append((score, i, para))
+
+    scored.sort(key=lambda x: (-x[0], x[1]))
+
+    selected_indices: list[tuple[int, str | None]] = []
+    total_chars = 0
+    for score, idx, para in scored:
+        if score <= 0:
+            break
+        if total_chars + len(para) > budget:
+            remaining = budget - total_chars
+            if remaining > 100:
+                selected_indices.append((idx, para[:remaining] + "…"))
+                total_chars += remaining
+            break
+        selected_indices.append((idx, None))
+        total_chars += len(para)
+
+    if not selected_indices:
+        return text[:budget]
+
+    result_parts = []
+    sorted_sel = sorted(selected_indices, key=lambda x: x[0])
+    prev_idx = -2
+    for idx, partial in sorted_sel:
+        if idx > prev_idx + 1 and result_parts:
+            result_parts.append("[...]")
+        result_parts.append(partial if partial else paragraphs[idx])
+        prev_idx = idx
+
+    return "\n\n".join(result_parts)
+
+
 # ── Function registry ────────────────────────────────────────────────────
 
 EXTRACT_FUNCTIONS = {
@@ -257,6 +426,9 @@ EXTRACT_FUNCTIONS = {
     "kwic": extract_kwic,
     "subagent_sim": extract_subagent_sim,
     "conclusion_tier3": extract_conclusion_tier3,
+    "hybrid_fallback_t3": extract_hybrid_fallback_t3,
+    "merged_t3": extract_merged_t3,
+    "subagent_conclusion_t3": extract_subagent_conclusion_t3,
 }
 
 
@@ -392,5 +564,39 @@ STRATEGIES: dict[str, Strategy] = {
         tier2_budget=5000,
         tier3_budget=2000,
         description="Current T2 (5k), current T3 with 2k budget",
+    ),
+
+    # Round 5: Error-analysis-driven strategies (addressing 30% T3 zero-CC)
+    "hybrid_fallback_5k": Strategy(
+        name="hybrid_fallback_5k",
+        tier2_fn="current_tier2",
+        tier3_fn="hybrid_fallback_t3",
+        tier2_budget=5000,
+        tier3_budget=2000,
+        description="T2 5k, T3 conclusion-aware with KWIC fallback (2k)",
+    ),
+    "merged_5k": Strategy(
+        name="merged_5k",
+        tier2_fn="current_tier2",
+        tier3_fn="merged_t3",
+        tier2_budget=5000,
+        tier3_budget=2000,
+        description="T2 5k, T3 merged conclusion+passages (2k)",
+    ),
+    "conclusion_5k_t3_3k": Strategy(
+        name="conclusion_5k_t3_3k",
+        tier2_fn="current_tier2",
+        tier3_fn="conclusion_tier3",
+        tier2_budget=5000,
+        tier3_budget=3000,
+        description="T2 5k, conclusion-aware T3 with 3k budget",
+    ),
+    "subagent_concl_5k": Strategy(
+        name="subagent_concl_5k",
+        tier2_fn="current_tier2",
+        tier3_fn="subagent_conclusion_t3",
+        tier2_budget=5000,
+        tier3_budget=2000,
+        description="T2 5k, paragraph scoring with conclusion bonus T3 (2k)",
     ),
 }
