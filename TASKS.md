@@ -319,7 +319,7 @@ Veiledningstekster under `data/forskrift/sak10/` dekker kun **1 av 20 kapitler**
 #### C. Datakvalitet — fiks
 
 - [x] **Fjern anomal node `lov:sak10§13-10`** — Fjernet fra KDD-filer og lagt til phantom-cleanup i build_hypergraph.py som validerer mot struktur-YAML.
-- [ ] **`_index.yaml` mangler kapitler** — Bare kap. 1-5, 11-13 er listet. Kap. 6-10, 14-20 mangler helt.
+- [x] **`_index.yaml` mangler kapitler** — Alle 20 kapitler er nå listet i `data/forskrift/sak10/_index.yaml`.
 
 #### Oppgaveliste
 

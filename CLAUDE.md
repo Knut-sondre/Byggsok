@@ -234,8 +234,11 @@ python -m byggsok.cli theme dispensasjon
 # Søk med filtre
 python -m byggsok.cli search --section 29-4 --theme avstand-hovedregel
 
-# Vis dokument
+# Vis dokument (med utdrag)
 python -m byggsok.cli doc 24_797
+
+# Vis dokument (fullt innhold)
+python -m byggsok.cli doc 24_797 --full
 
 # Vis kapittel
 python -m byggsok.cli chapter pbl-20

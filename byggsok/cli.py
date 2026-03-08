@@ -144,6 +144,22 @@ def cmd_doc(hg: HypergraphQuery, args: argparse.Namespace) -> None:
         print(f"\n  Kryssreferanser ({len(xrefs)}):")
         for x in xrefs:
             print(f"    → {_trunc(x.get('label', x['id']), 70)}")
+
+    # Show document content
+    if getattr(args, "full", False):
+        content = hg.read_full_content(args.doc_id)
+        if content:
+            print(f"\n  {'─' * 70}")
+            print(content)
+        else:
+            print("\n  (Ingen fullstendig innholdsfil tilgjengelig)")
+    else:
+        snippet = result.get("text_snippet", "")
+        if snippet:
+            print(f"\n  Utdrag:")
+            for line in textwrap.wrap(snippet, width=76):
+                print(f"    {line}")
+            print(f"\n  (Bruk --full for å vise hele dokumentet)")
     print()
 
 
@@ -267,6 +283,8 @@ def main() -> None:
     # doc
     p = sub.add_parser("doc", aliases=["d"], help="Vis dokument")
     p.add_argument("doc_id", help="Dokument-ID, f.eks. 24_797")
+    p.add_argument("--full", "-f", action="store_true",
+                   help="Vis hele dokumentet (ikke bare utdrag)")
 
     # chapter
     p = sub.add_parser("chapter", aliases=["kap"], help="Vis kapittel")
