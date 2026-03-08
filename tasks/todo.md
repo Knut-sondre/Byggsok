@@ -99,3 +99,110 @@ deteksjon ved query-time. Faller tilbake til pre-bygd snippet.
 - [ ] Build-time konklusjonsekstraksjon — lagre `conclusion`-felt per node
 - [ ] Dynamisk tier-allokering basert på score-gap
 - [ ] Per-§ annotering ved build-time
+
+---
+
+# Systematisk evalueringsrammeverk for innholdsekstraksjon
+
+> Oppgave: Sammenligne strategier for tier 2/3 innhold med objektive metrikker
+> Branch: `claude/implement-todo-item-Pp54b`
+> Dato: 2026-03-08
+
+## Arkitektur
+
+```
+scripts/eval/          # Evalueringsrammeverk
+  metrics.py           # 7 metrikker, conclusion_capture som primær
+  question_bank.py     # 25 spørsmål, dekker alle 36 temaer
+  strategies.py        # 11 strategier (3 rene + 4 hybrider + 4 param)
+  harness.py           # Benchmark-motor
+  dashboard.py         # Verktøy for resultatanalyse
+scripts/run_benchmark.py   # CLI: python scripts/run_benchmark.py --round 1
+scripts/compare_rounds.py  # CLI: python scripts/compare_rounds.py results/round1/
+```
+
+## Implementeringsplan
+
+- [x] Metrikk-suite med conclusion_capture (sjekker YAML conclusion_summary)
+- [x] Spørsmålsbank: 25 spørsmål (10 originale + 15 nye temaer)
+- [x] Strategiregister: current, kwic, subagent_sim + hybrider + parametervariasjoner
+- [x] Benchmark-motor med per-tier/type/difficulty aggregering
+- [x] CLI runner + sammenlignnings-dashboard
+- [x] Runde 1: 3 basisstrategier × 25 spørsmål
+- [x] Runde 2: 4 hybrid-strategier × 25 spørsmål
+- [x] Runde 3: Parameteroptimering (budget-sweep)
+- [ ] Runde 4: Feilanalyse + iterasjon
+
+## Resultater
+
+### Runde 1: Baseline (3 strategier × 25 spørsmål)
+
+| Strategi | Conclusion Capture | Topic Coverage | Info Density | H2H Wins |
+|----------|-------------------|---------------|-------------|----------|
+| **current** | **40.0%** | 45.8% | 6.19 | **76%** |
+| kwic | 31.9% | 48.8% | **7.44** | 22% |
+| subagent_sim | 17.0% | **49.8%** | 6.78 | 2% |
+
+### Runde 2: Hybrider (4 strategier × 25 spørsmål)
+
+| Strategi | Conclusion Capture | Topic Coverage | Info Density |
+|----------|-------------------|---------------|-------------|
+| **current_t2_subagent_t3** | **40.7%** | 46.1% | 6.28 |
+| kwic_t2_subagent_t3 | 27.2% | 50.9% | 7.69 |
+| kwic_t2_current_t3 | 27.1% | **51.5%** | **7.75** |
+| subagent_t2_current_t3 | 17.6% | 50.8% | 6.96 |
+
+### Per Tier (beste strategi per metrikk)
+
+| Tier | Conclusion Capture | Topic Coverage |
+|------|-------------------|---------------|
+| Tier 2 | current_t2_subagent_t3 **64.2%** | kwic **59.9%** |
+| Tier 3 | kwic **25.6%** | kwic_t2_current_t3 **43.6%** |
+
+### Nøkkelfunn
+
+1. **Current dominerer conclusion_capture** (primærmetrikk) — head+tail fanger
+   conclusion_summary fordi den typisk er i dokumentets hale
+2. **KWIC vinner informasjonstetthet** — 7.44 vs 6.19 treff/1000 tegn
+3. **SubagentSim vinner topic coverage** (49.8%) men taper konklusjonsfangst
+4. **Hybrid current_t2_subagent_t3 er marginalt best** (40.7% CC) — current T2 for
+   konklusjoner + subagent T3 for relevante avsnitt
+5. **Verste spørsmål** (alle strategier): q12_utnytting, q24_hensynssone — temaer
+   med få dokumenter i korpuset
+
+### Runde 3: Parameteroptimering (4 strategier × 25 spørsmål)
+
+| Strategi | Conclusion Capture | Topic Coverage | Info Density | §-ref Coverage |
+|----------|-------------------|---------------|-------------|----------------|
+| **current_t2_4k** | **41.7%** | 48.3% | 6.27 | 50.5% |
+| **current_t2_5k** | **41.7%** | 50.3% | 6.25 | **55.4%** |
+| kwic_ctx0 | 24.2% | **51.7%** | **10.31** | 47.2% |
+| kwic_ctx2 | 34.0% | 47.7% | 6.84 | 47.3% |
+
+### Samlet oppsummering (11 strategier, 3 runder)
+
+**Topp 3 strategier etter primærmetrikk (conclusion_capture):**
+
+| Rang | Strategi | CC | TC | ID | H2H Wins |
+|------|----------|-----|-----|-----|----------|
+| 1 | current_t2_4k / current_t2_5k | 41.7% | 48-50% | 6.26 | 20% |
+| 2 | current_t2_subagent_t3 | 40.7% | 46.1% | 6.28 | 25% |
+| 3 | current | 40.0% | 45.8% | 6.19 | 15% |
+
+**Per-tier vinnere (alle 11 strategier):**
+
+| Tier | Conclusion Capture | Topic Coverage |
+|------|-------------------|---------------|
+| Tier 2 | current_t2_4k/5k **66.5%** | kwic_ctx0 **62.1%** |
+| Tier 3 | kwic_ctx2 **27.0%** | kwic_t2_current_t3 **43.6%** |
+
+**Nøkkelfunn Runde 3:**
+
+6. **Økt T2-budsjett gir marginal gevinst** — 4k og 5k gir CC 41.7% vs 40.0% (3k),
+   men 5k gir bedre topic coverage (50.3%) og §-ref (55.4%)
+7. **KWIC ctx0 har høyest informasjonstetthet** — 10.31 treff/1000 tegn (vs 6.19 current),
+   men lav CC (24.2%) fordi bare matchende setninger uten kontekst
+8. **KWIC ctx2 vinner Tier 3 CC** — 27.0% vs 25.6% (kwic ctx1), mer kontekst hjelper
+9. **Diminishing returns** — 4k→5k T2 gir identisk CC (41.7%), bare mer §-refs
+10. **Anbefalt konfigurasjon**: current_t2_5k for T2 (beste CC+TC+§ref),
+    kwic_ctx2 eller current_t3 for T3 avhengig av brukscase
