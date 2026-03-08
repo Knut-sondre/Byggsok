@@ -39,24 +39,25 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
-1. **Klassifiser ALLTID først — du gjør det selv.**
+1. **Klassifiser ALLTID først — bruk totrinns-klassifisering.**
    Du (Claude Code) er allerede en LLM og kan klassifisere direkte.
-   Ingen API-nøkkel trengs. Bruk dette workflowet:
+   Ingen API-nøkkel trengs. Bruk totrinns-workflowen for bedre presisjon:
 
    ```python
    from byggsok.classifier import (
-       classification_context, parse_classification,
-       theme_context, parse_themes,
+       build_chapter_context, build_section_fulltext_context,
+       parse_classification, parse_themes, theme_context,
    )
    from byggsok.hypergraph_query import HypergraphQuery
 
-   # Steg 1: Hent paragraf- og tema-kontekst
-   section_context, valid_ids = classification_context()
+   # Steg 1: Hent kapittelliste (~2.7k tokens) og identifiser 1-5 kapitler
+   chapter_ctx = build_chapter_context()
    themes = theme_context()
+   # Les chapter_ctx og velg kapitler: ["pbl-20", "sak10-4", "pbl-29"]
 
-   # Steg 2: Les section_context og identifiser:
-   #   a) 1-5 relevante paragrafer: ["lov:pbl§20-5", "lov:sak10§4-1"]
-   #   b) 1-3 relevante temaer: ["strandsone", "soknadsplikt"]
+   # Steg 2: Hent full lovtekst for valgte kapitler (~3-10k tokens)
+   section_ctx = build_section_fulltext_context(["pbl-20", "sak10-4"])
+   # Les section_ctx med full lovtekst og velg 1-5 paragrafer
 
    # Steg 3: Valider og slå opp med feedback-loop
    section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
@@ -67,6 +68,10 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
        keywords=["nøkkelord", "fra", "spørsmålet"],
    )
    ```
+
+   **Hvorfor totrinns?** Steg 2 gir LLM-en tilgang til full lovtekst
+   (~3-10k tokens) i stedet for bare paragraftitler. Dette fanger opp
+   implisitte koblinger som titler alene ikke avslører.
 
    Rangeringen scorer dokumenter på fire dimensjoner:
    - **Paragraf-overlapp** — treff på flere klassifiserte §§ scorer høyere

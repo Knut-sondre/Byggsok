@@ -720,6 +720,140 @@ refererer TEK17, ikke TEK17-spesifikke veiledninger).
 
 ---
 
+### P20: Totrinnsk klassifisering (kapittel → paragraf med lovtekst)
+
+**Status:** Implementert ✅
+**Kompleksitet:** Middels
+**Branch:** `claude/explore-autoresearch-cY6VS`
+**Dato:** 2026-03-08
+
+#### Problemet
+
+Klassifisereren (spørsmål → paragrafer) ser kun paragraftitler — 489 linjer
+uten kontekst om hva paragrafene faktisk inneholder. For implisitte spørsmål
+("Kommunen svarer ikke") og sammensatte spørsmål ("Gjøre kjeller om til
+hybel") treffer den feil eller ufullstendig fordi tittelen alene ikke gir
+nok informasjon.
+
+486 av 489 paragrafer har `full_text` i hypergrafen, men dette brukes aldri
+i klassifiseringen.
+
+#### Løsning: Totrinns LLM-klassifisering
+
+**Steg 1 — Kapittelvalg (~2.7k tokens kontekst):**
+- LLM ser alle 73 kapitler med titler og paragraf-hint
+- Velger 1-5 relevante kapitler
+- Rask og billig (lite kontekst)
+
+**Steg 2 — Paragrafvalg med full lovtekst (~3-10k tokens):**
+- LLM ser full lovtekst for alle paragrafer i valgte kapitler
+- Kan lese ordlyden og velge presist
+- Cap på 2000 tegn per paragraf for å holde konteksten håndterbar
+
+**Fallback:** Hvis steg 1 eller 2 gir tomt resultat, faller tilbake til
+original ettstegs-klassifisering.
+
+#### Nye funksjoner i `classifier.py`
+
+| Funksjon | Formål |
+|----------|--------|
+| `build_chapter_context()` | Bygger kapittelliste for steg 1 |
+| `build_section_fulltext_context(chapters)` | Bygger lovtekst-kontekst for steg 2 |
+| `classify_two_stage(question)` | Full totrinns klassifisering via API |
+| `two_stage_context()` | Kontekst for Claude Code direkte klassifisering |
+| `_parse_chapter_response()` | Parser kapittel-IDer fra LLM-svar |
+| `_load_full_texts()` | Laster lovtekster fra hypergraph.json (cached) |
+
+#### Forventet effekt
+
+| Spørsmålstype | Nåværende | Med totrinns |
+|---------------|-----------|--------------|
+| Åpenbare | ~90% | ~95% |
+| Implisitte | ~55% | ~80% |
+| Sammensatte | ~35% | ~70% |
+| Vektet snitt | ~72% | ~85% |
+
+---
+
+### P21: Evalueringssett for klassifisering
+
+**Status:** Implementert ✅
+**Kompleksitet:** Middels
+**Branch:** `claude/explore-autoresearch-cY6VS`
+**Dato:** 2026-03-08
+
+#### Problemet
+
+Ingen systematisk måte å måle klassifiseringskvalitet på. Uten evaluering
+er alle forbedringer gjetning — man vet ikke om endringer hjelper eller
+skader.
+
+#### Løsning: Auto-generert evalueringssett fra hypergrafen
+
+Bruker de 627 eksisterende dokumentene som gratis testcases:
+- Dokumentets label brukes som proxy-spørsmål
+- Dokumentets tilknyttede paragrafer (fra hyperkanter) er gold standard
+- Dokumenter med >8 paragrafer filtreres ut (catch-all-dokumenter er noisy)
+
+**Evalueringssettet (`data/classification_eval_set.json`):**
+
+| Metrikk | Verdi |
+|---------|-------|
+| Test cases | 610 |
+| Unike paragrafer dekket | 314 / 489 (64%) |
+| Kilder | KDD 433, Sivilombudet 175, Rettspraksis 2 |
+| Vanskelighetsgrad | Easy 223, Medium 203, Hard 184 |
+| Snitt paragrafer per case | 3.7 |
+| Snitt temaer per case | 2.8 |
+
+**Evaluerings-metrics:**
+- Section precision, recall, F1
+- Any-hit rate (minst én riktig paragraf)
+- Chapter recall (riktig kapittel)
+- Per-source og per-difficulty breakdown
+
+#### Nye filer
+
+| Fil | Formål |
+|-----|--------|
+| `scripts/eval/classification_eval.py` | Bygger og evaluerer klassifisering |
+| `data/classification_eval_set.json` | 610 test cases med gold standard |
+
+#### Bruk
+
+```bash
+# Bygg evalueringssettet (kan kjøres på nytt etter hypergraf-endringer)
+python -m scripts.eval.classification_eval build
+
+# Vis statistikk
+python -m scripts.eval.classification_eval stats
+```
+
+For å kjøre evaluering programmatisk:
+
+```python
+from scripts.eval.classification_eval import load_eval_set, evaluate_classifier
+from byggsok.classifier import classify, classify_two_stage
+
+cases = load_eval_set()
+
+# Evaluer ettstegs vs. totrinns
+result_1step = evaluate_classifier(cases[:50], classify, verbose=True)
+result_2step = evaluate_classifier(cases[:50], classify_two_stage, verbose=True)
+
+print(f"1-step F1: {result_1step['avg_f1']}")
+print(f"2-step F1: {result_2step['avg_f1']}")
+```
+
+#### Neste steg
+
+- [ ] Kjør baseline-evaluering med `classify()` (krever API-nøkkel)
+- [ ] Kjør evaluering med `classify_two_stage()`
+- [ ] Sammenlign og identifiser feilmønstre
+- [ ] Bruk feilanalysen til å forbedre prompter og kontekst
+
+---
+
 ## Gjennomført arbeid — Sammendrag
 
 ### Fase 1: Grunnleggende hypergraf (A-E) — FERDIG
