@@ -1,0 +1,1018 @@
+{
+  "question_analysis": {
+    "consistently_bad": [],
+    "high_variance": [
+      {
+        "id": "q14_tilsyn",
+        "avg_cc": 0.882,
+        "best_cc": 1.0,
+        "worst_cc": 0.0,
+        "stdev": 0.316,
+        "best_strategy": "current",
+        "text": "Hva skjer under kommunens tilsyn av byggeprosjektet?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q24_hensynssone",
+        "avg_cc": 0.474,
+        "best_cc": 0.694,
+        "worst_cc": 0.0,
+        "stdev": 0.311,
+        "best_strategy": "current",
+        "text": "Hvilke begrensninger gjelder i hensynssone for kulturminner?",
+        "type": "rule_lookup",
+        "difficulty": "hard"
+      },
+      {
+        "id": "q10_universell",
+        "avg_cc": 0.587,
+        "best_cc": 1.0,
+        "worst_cc": 0.143,
+        "stdev": 0.278,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Hva er kravene til universell utforming i nye bygg?",
+        "type": "rule_lookup",
+        "difficulty": "hard"
+      },
+      {
+        "id": "q08_bruksendring",
+        "avg_cc": 0.489,
+        "best_cc": 0.821,
+        "worst_cc": 0.071,
+        "stdev": 0.244,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva er kravene til bruksendring fra kontor til bolig?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q16_naturfare",
+        "avg_cc": 0.285,
+        "best_cc": 0.896,
+        "worst_cc": 0.042,
+        "stdev": 0.233,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan kommunen nekte meg å bygge fordi det er flomfare i området?",
+        "type": "compliance",
+        "difficulty": "hard"
+      },
+      {
+        "id": "q12_utnytting",
+        "avg_cc": 0.241,
+        "best_cc": 0.643,
+        "worst_cc": 0.0,
+        "stdev": 0.212,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Hvor mye av tomten kan jeg bebygge?",
+        "type": "rule_lookup",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q21_tiltaksklasse",
+        "avg_cc": 0.724,
+        "best_cc": 0.875,
+        "worst_cc": 0.25,
+        "stdev": 0.211,
+        "best_strategy": "current",
+        "text": "Hvilken tiltaksklasse er et kontorbygg på 500 kvm?",
+        "type": "rule_lookup",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q22_rammetillatelse",
+        "avg_cc": 0.398,
+        "best_cc": 0.75,
+        "worst_cc": 0.062,
+        "stdev": 0.201,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva dekker rammetillatelsen og hva trenger egen igangsettingstillatelse?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q20_hovedombygging",
+        "avg_cc": 0.5,
+        "best_cc": 0.9,
+        "worst_cc": 0.3,
+        "stdev": 0.197,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Når utløser oppussing av et gammelt hus krav om oppgradering til nye standarder?",
+        "type": "compliance",
+        "difficulty": "hard"
+      },
+      {
+        "id": "q09_brukstillatelse",
+        "avg_cc": 0.493,
+        "best_cc": 0.75,
+        "worst_cc": 0.062,
+        "stdev": 0.193,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Når kan kommunen gi midlertidig brukstillatelse?",
+        "type": "procedural",
+        "difficulty": "easy"
+      },
+      {
+        "id": "q11_bortfall",
+        "avg_cc": 0.294,
+        "best_cc": 0.667,
+        "worst_cc": 0.0,
+        "stdev": 0.185,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Byggetillatelsen er 3 år gammel og vi har ikke begynt. Er den fortsatt gyldig?",
+        "type": "compliance",
+        "difficulty": "easy"
+      },
+      {
+        "id": "q13_eksisterende",
+        "avg_cc": 0.724,
+        "best_cc": 0.917,
+        "worst_cc": 0.417,
+        "stdev": 0.174,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Gjelder nye tekniske krav for min gamle bygning fra 1960?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q18_va_tilknytning",
+        "avg_cc": 0.395,
+        "best_cc": 0.812,
+        "worst_cc": 0.042,
+        "stdev": 0.169,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Naboen nekter meg å koble meg på vann- og avløpsledningen hans. Kan kommunen tvinge ham?",
+        "type": "enforcement",
+        "difficulty": "hard"
+      },
+      {
+        "id": "q19_fradeling",
+        "avg_cc": 0.394,
+        "best_cc": 0.75,
+        "worst_cc": 0.229,
+        "stdev": 0.166,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan jeg dele tomten og selge halvparten?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q05_ulovlig_riving",
+        "avg_cc": 0.47,
+        "best_cc": 0.646,
+        "worst_cc": 0.042,
+        "stdev": 0.161,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan kommunen kreve riving av ulovlig tilbygg?",
+        "type": "enforcement",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q04_ferdigattest",
+        "avg_cc": 0.424,
+        "best_cc": 0.875,
+        "worst_cc": 0.125,
+        "stdev": 0.158,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Når trenger jeg ferdigattest og hva skjer om jeg ikke får det?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q17_rekkefolge",
+        "avg_cc": 0.387,
+        "best_cc": 0.583,
+        "worst_cc": 0.083,
+        "stdev": 0.156,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Må veien og vannledningen bygges før boligene?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      {
+        "id": "q07_ansvarlig_soker",
+        "avg_cc": 0.287,
+        "best_cc": 0.643,
+        "worst_cc": 0.031,
+        "stdev": 0.155,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Trenger jeg ansvarlig søker for å bygge en bod?",
+        "type": "procedural",
+        "difficulty": "medium"
+      }
+    ],
+    "consistently_good": [],
+    "all_questions": {
+      "q01_garasje": {
+        "avg_cc": 0.586,
+        "best_cc": 0.8,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan jeg bygge garasje uten å søke?",
+        "type": "rule_lookup",
+        "difficulty": "easy"
+      },
+      "q02_avstand": {
+        "avg_cc": 0.282,
+        "best_cc": 0.625,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva er avstandskravene til nabogrense for en bygning?",
+        "type": "rule_lookup",
+        "difficulty": "easy"
+      },
+      "q03_dispensasjon": {
+        "avg_cc": 0.246,
+        "best_cc": 0.308,
+        "best_strategy": "kwic",
+        "text": "Hvordan søke om dispensasjon fra reguleringsplan?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q04_ferdigattest": {
+        "avg_cc": 0.424,
+        "best_cc": 0.875,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Når trenger jeg ferdigattest og hva skjer om jeg ikke får det?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      "q05_ulovlig_riving": {
+        "avg_cc": 0.47,
+        "best_cc": 0.646,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan kommunen kreve riving av ulovlig tilbygg?",
+        "type": "enforcement",
+        "difficulty": "medium"
+      },
+      "q06_strandsone": {
+        "avg_cc": 0.206,
+        "best_cc": 0.27,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Hva er reglene for bygging i strandsonen?",
+        "type": "rule_lookup",
+        "difficulty": "easy"
+      },
+      "q07_ansvarlig_soker": {
+        "avg_cc": 0.287,
+        "best_cc": 0.643,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Trenger jeg ansvarlig søker for å bygge en bod?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q08_bruksendring": {
+        "avg_cc": 0.489,
+        "best_cc": 0.821,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva er kravene til bruksendring fra kontor til bolig?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      "q09_brukstillatelse": {
+        "avg_cc": 0.493,
+        "best_cc": 0.75,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Når kan kommunen gi midlertidig brukstillatelse?",
+        "type": "procedural",
+        "difficulty": "easy"
+      },
+      "q10_universell": {
+        "avg_cc": 0.587,
+        "best_cc": 1.0,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Hva er kravene til universell utforming i nye bygg?",
+        "type": "rule_lookup",
+        "difficulty": "hard"
+      },
+      "q11_bortfall": {
+        "avg_cc": 0.294,
+        "best_cc": 0.667,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Byggetillatelsen er 3 år gammel og vi har ikke begynt. Er den fortsatt gyldig?",
+        "type": "compliance",
+        "difficulty": "easy"
+      },
+      "q12_utnytting": {
+        "avg_cc": 0.241,
+        "best_cc": 0.643,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Hvor mye av tomten kan jeg bebygge?",
+        "type": "rule_lookup",
+        "difficulty": "medium"
+      },
+      "q13_eksisterende": {
+        "avg_cc": 0.724,
+        "best_cc": 0.917,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Gjelder nye tekniske krav for min gamle bygning fra 1960?",
+        "type": "compliance",
+        "difficulty": "medium"
+      },
+      "q14_tilsyn": {
+        "avg_cc": 0.882,
+        "best_cc": 1.0,
+        "best_strategy": "current",
+        "text": "Hva skjer under kommunens tilsyn av byggeprosjektet?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q15_plankrav": {
+        "avg_cc": 0.432,
+        "best_cc": 0.55,
+        "best_strategy": "kwic_ctx2",
+        "text": "Må det lages reguleringsplan før jeg kan bygge?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q16_naturfare": {
+        "avg_cc": 0.285,
+        "best_cc": 0.896,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan kommunen nekte meg å bygge fordi det er flomfare i området?",
+        "type": "compliance",
+        "difficulty": "hard"
+      },
+      "q17_rekkefolge": {
+        "avg_cc": 0.387,
+        "best_cc": 0.583,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Må veien og vannledningen bygges før boligene?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q18_va_tilknytning": {
+        "avg_cc": 0.395,
+        "best_cc": 0.812,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Naboen nekter meg å koble meg på vann- og avløpsledningen hans. Kan kommunen tvinge ham?",
+        "type": "enforcement",
+        "difficulty": "hard"
+      },
+      "q19_fradeling": {
+        "avg_cc": 0.394,
+        "best_cc": 0.75,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Kan jeg dele tomten og selge halvparten?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q20_hovedombygging": {
+        "avg_cc": 0.5,
+        "best_cc": 0.9,
+        "best_strategy": "current_5k_t3_conclusion",
+        "text": "Når utløser oppussing av et gammelt hus krav om oppgradering til nye standarder?",
+        "type": "compliance",
+        "difficulty": "hard"
+      },
+      "q21_tiltaksklasse": {
+        "avg_cc": 0.724,
+        "best_cc": 0.875,
+        "best_strategy": "current",
+        "text": "Hvilken tiltaksklasse er et kontorbygg på 500 kvm?",
+        "type": "rule_lookup",
+        "difficulty": "medium"
+      },
+      "q22_rammetillatelse": {
+        "avg_cc": 0.398,
+        "best_cc": 0.75,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva dekker rammetillatelsen og hva trenger egen igangsettingstillatelse?",
+        "type": "procedural",
+        "difficulty": "medium"
+      },
+      "q23_lnf": {
+        "avg_cc": 0.439,
+        "best_cc": 0.637,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Hva kan bygges i LNF-område?",
+        "type": "rule_lookup",
+        "difficulty": "hard"
+      },
+      "q24_hensynssone": {
+        "avg_cc": 0.474,
+        "best_cc": 0.694,
+        "best_strategy": "current",
+        "text": "Hvilke begrensninger gjelder i hensynssone for kulturminner?",
+        "type": "rule_lookup",
+        "difficulty": "hard"
+      },
+      "q25_nabovarsling": {
+        "avg_cc": 0.31,
+        "best_cc": 0.5,
+        "best_strategy": "conclusion_5k_t3_3k",
+        "text": "Har naboer rett til å uttale seg om byggesaken min?",
+        "type": "procedural",
+        "difficulty": "easy"
+      }
+    }
+  },
+  "tier_analysis": {
+    "tier2": {
+      "conclusion_5k_t3_3k": {
+        "avg_cc": 0.678,
+        "n_with_gt": 86,
+        "n_without_gt": 32,
+        "pct_zero": 0.198
+      },
+      "current": {
+        "avg_cc": 0.636,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.23
+      },
+      "current_5k_t3_2k": {
+        "avg_cc": 0.671,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.207
+      },
+      "current_5k_t3_conclusion": {
+        "avg_cc": 0.671,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.207
+      },
+      "current_5k_t3_kwic2": {
+        "avg_cc": 0.671,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.207
+      },
+      "current_t2_4k": {
+        "avg_cc": 0.665,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.207
+      },
+      "current_t2_5k": {
+        "avg_cc": 0.665,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.207
+      },
+      "current_t2_subagent_t3": {
+        "avg_cc": 0.642,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.23
+      },
+      "current_t3_conclusion": {
+        "avg_cc": 0.653,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.218
+      },
+      "hybrid_fallback_5k": {
+        "avg_cc": 0.678,
+        "n_with_gt": 86,
+        "n_without_gt": 32,
+        "pct_zero": 0.198
+      },
+      "kwic": {
+        "avg_cc": 0.38,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.483
+      },
+      "kwic_ctx0": {
+        "avg_cc": 0.272,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.586
+      },
+      "kwic_ctx2": {
+        "avg_cc": 0.406,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.46
+      },
+      "kwic_t2_current_t3": {
+        "avg_cc": 0.38,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.483
+      },
+      "kwic_t2_subagent_t3": {
+        "avg_cc": 0.38,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.483
+      },
+      "merged_5k": {
+        "avg_cc": 0.678,
+        "n_with_gt": 86,
+        "n_without_gt": 32,
+        "pct_zero": 0.198
+      },
+      "subagent_concl_5k": {
+        "avg_cc": 0.678,
+        "n_with_gt": 86,
+        "n_without_gt": 32,
+        "pct_zero": 0.198
+      },
+      "subagent_sim": {
+        "avg_cc": 0.182,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.759
+      },
+      "subagent_t2_current_t3": {
+        "avg_cc": 0.193,
+        "n_with_gt": 87,
+        "n_without_gt": 31,
+        "pct_zero": 0.747
+      }
+    },
+    "tier3": {
+      "conclusion_5k_t3_3k": {
+        "avg_cc": 0.691,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.22
+      },
+      "current": {
+        "avg_cc": 0.155,
+        "n_with_gt": 84,
+        "n_without_gt": 26,
+        "pct_zero": 0.75
+      },
+      "current_5k_t3_2k": {
+        "avg_cc": 0.173,
+        "n_with_gt": 84,
+        "n_without_gt": 26,
+        "pct_zero": 0.738
+      },
+      "current_5k_t3_conclusion": {
+        "avg_cc": 0.61,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.301
+      },
+      "current_5k_t3_kwic2": {
+        "avg_cc": 0.26,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.627
+      },
+      "current_t2_4k": {
+        "avg_cc": 0.157,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.747
+      },
+      "current_t2_5k": {
+        "avg_cc": 0.157,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.747
+      },
+      "current_t2_subagent_t3": {
+        "avg_cc": 0.159,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.805
+      },
+      "current_t3_conclusion": {
+        "avg_cc": 0.461,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.434
+      },
+      "hybrid_fallback_5k": {
+        "avg_cc": 0.28,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.61
+      },
+      "kwic": {
+        "avg_cc": 0.256,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.639
+      },
+      "kwic_ctx0": {
+        "avg_cc": 0.211,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.695
+      },
+      "kwic_ctx2": {
+        "avg_cc": 0.27,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.61
+      },
+      "kwic_t2_current_t3": {
+        "avg_cc": 0.157,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.747
+      },
+      "kwic_t2_subagent_t3": {
+        "avg_cc": 0.159,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.805
+      },
+      "merged_5k": {
+        "avg_cc": 0.22,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.683
+      },
+      "subagent_concl_5k": {
+        "avg_cc": 0.223,
+        "n_with_gt": 82,
+        "n_without_gt": 28,
+        "pct_zero": 0.744
+      },
+      "subagent_sim": {
+        "avg_cc": 0.157,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.807
+      },
+      "subagent_t2_current_t3": {
+        "avg_cc": 0.157,
+        "n_with_gt": 83,
+        "n_without_gt": 27,
+        "pct_zero": 0.747
+      }
+    }
+  },
+  "category_analysis": {
+    "by_type": {
+      "rule_lookup": {
+        "conclusion_5k_t3_3k": 0.693,
+        "current": 0.449,
+        "current_5k_t3_2k": 0.458,
+        "current_5k_t3_conclusion": 0.672,
+        "current_5k_t3_kwic2": 0.558,
+        "current_t2_4k": 0.456,
+        "current_t2_5k": 0.456,
+        "current_t2_subagent_t3": 0.479,
+        "current_t3_conclusion": 0.604,
+        "hybrid_fallback_5k": 0.572,
+        "kwic": 0.331,
+        "kwic_ctx0": 0.274,
+        "kwic_ctx2": 0.36,
+        "kwic_t2_current_t3": 0.24,
+        "kwic_t2_subagent_t3": 0.251,
+        "merged_5k": 0.533,
+        "subagent_concl_5k": 0.498,
+        "subagent_sim": 0.257,
+        "subagent_t2_current_t3": 0.262,
+        "_best": [
+          "conclusion_5k_t3_3k",
+          0.693
+        ]
+      },
+      "procedural": {
+        "conclusion_5k_t3_3k": 0.648,
+        "current": 0.44,
+        "current_5k_t3_2k": 0.465,
+        "current_5k_t3_conclusion": 0.626,
+        "current_5k_t3_kwic2": 0.5,
+        "current_t2_4k": 0.465,
+        "current_t2_5k": 0.465,
+        "current_t2_subagent_t3": 0.441,
+        "current_t3_conclusion": 0.578,
+        "hybrid_fallback_5k": 0.505,
+        "kwic": 0.357,
+        "kwic_ctx0": 0.27,
+        "kwic_ctx2": 0.384,
+        "kwic_t2_current_t3": 0.338,
+        "kwic_t2_subagent_t3": 0.34,
+        "merged_5k": 0.469,
+        "subagent_concl_5k": 0.52,
+        "subagent_sim": 0.138,
+        "subagent_t2_current_t3": 0.136,
+        "_best": [
+          "conclusion_5k_t3_3k",
+          0.648
+        ]
+      },
+      "compliance": {
+        "conclusion_5k_t3_3k": 0.846,
+        "current": 0.465,
+        "current_5k_t3_2k": 0.491,
+        "current_5k_t3_conclusion": 0.792,
+        "current_5k_t3_kwic2": 0.518,
+        "current_t2_4k": 0.477,
+        "current_t2_5k": 0.477,
+        "current_t2_subagent_t3": 0.451,
+        "current_t3_conclusion": 0.683,
+        "hybrid_fallback_5k": 0.529,
+        "kwic": 0.335,
+        "kwic_ctx0": 0.233,
+        "kwic_ctx2": 0.335,
+        "kwic_t2_current_t3": 0.284,
+        "kwic_t2_subagent_t3": 0.27,
+        "merged_5k": 0.501,
+        "subagent_concl_5k": 0.491,
+        "subagent_sim": 0.204,
+        "subagent_t2_current_t3": 0.217,
+        "_best": [
+          "conclusion_5k_t3_3k",
+          0.846
+        ]
+      },
+      "enforcement": {
+        "conclusion_5k_t3_3k": 0.729,
+        "current": 0.458,
+        "current_5k_t3_2k": 0.521,
+        "current_5k_t3_conclusion": 0.604,
+        "current_5k_t3_kwic2": 0.458,
+        "current_t2_4k": 0.458,
+        "current_t2_5k": 0.458,
+        "current_t2_subagent_t3": 0.5,
+        "current_t3_conclusion": 0.542,
+        "hybrid_fallback_5k": 0.479,
+        "kwic": 0.365,
+        "kwic_ctx0": 0.281,
+        "kwic_ctx2": 0.365,
+        "kwic_t2_current_t3": 0.365,
+        "kwic_t2_subagent_t3": 0.406,
+        "merged_5k": 0.521,
+        "subagent_concl_5k": 0.5,
+        "subagent_sim": 0.125,
+        "subagent_t2_current_t3": 0.083,
+        "_best": [
+          "conclusion_5k_t3_3k",
+          0.729
+        ]
+      }
+    },
+    "by_difficulty": {
+      "easy": {
+        "conclusion_5k_t3_3k": 0.602,
+        "current": 0.382,
+        "current_5k_t3_2k": 0.382,
+        "current_5k_t3_conclusion": 0.567,
+        "current_5k_t3_kwic2": 0.445,
+        "current_t2_4k": 0.382,
+        "current_t2_5k": 0.382,
+        "current_t2_subagent_t3": 0.346,
+        "current_t3_conclusion": 0.482,
+        "hybrid_fallback_5k": 0.454,
+        "kwic": 0.295,
+        "kwic_ctx0": 0.222,
+        "kwic_ctx2": 0.304,
+        "kwic_t2_current_t3": 0.241,
+        "kwic_t2_subagent_t3": 0.205,
+        "merged_5k": 0.382,
+        "subagent_concl_5k": 0.459,
+        "subagent_sim": 0.153,
+        "subagent_t2_current_t3": 0.189
+      },
+      "medium": {
+        "conclusion_5k_t3_3k": 0.72,
+        "current": 0.492,
+        "current_5k_t3_2k": 0.527,
+        "current_5k_t3_conclusion": 0.684,
+        "current_5k_t3_kwic2": 0.555,
+        "current_t2_4k": 0.515,
+        "current_t2_5k": 0.515,
+        "current_t2_subagent_t3": 0.493,
+        "current_t3_conclusion": 0.646,
+        "hybrid_fallback_5k": 0.566,
+        "kwic": 0.385,
+        "kwic_ctx0": 0.284,
+        "kwic_ctx2": 0.411,
+        "kwic_t2_current_t3": 0.353,
+        "kwic_t2_subagent_t3": 0.348,
+        "merged_5k": 0.535,
+        "subagent_concl_5k": 0.551,
+        "subagent_sim": 0.158,
+        "subagent_t2_current_t3": 0.173
+      },
+      "hard": {
+        "conclusion_5k_t3_3k": 0.823,
+        "current": 0.427,
+        "current_5k_t3_2k": 0.448,
+        "current_5k_t3_conclusion": 0.779,
+        "current_5k_t3_kwic2": 0.518,
+        "current_t2_4k": 0.436,
+        "current_t2_5k": 0.436,
+        "current_t2_subagent_t3": 0.505,
+        "current_t3_conclusion": 0.656,
+        "hybrid_fallback_5k": 0.528,
+        "kwic": 0.304,
+        "kwic_ctx0": 0.26,
+        "kwic_ctx2": 0.319,
+        "kwic_t2_current_t3": 0.225,
+        "kwic_t2_subagent_t3": 0.29,
+        "merged_5k": 0.548,
+        "subagent_concl_5k": 0.449,
+        "subagent_sim": 0.3,
+        "subagent_t2_current_t3": 0.234
+      }
+    }
+  },
+  "ground_truth_gaps": {
+    "no_ground_truth": [],
+    "partial_ground_truth": []
+  },
+  "document_failures": {
+    "consistently_failing_docs": [
+      {
+        "doc_id": "dok:data:kdd-2024-24-1648",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2014-334",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2011-3124",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2015-3269",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2023-5332",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2013-2528",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2015-1365",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:kdd-2010-",
+        "avg_cc": 0.0,
+        "n_evaluations": 76
+      },
+      {
+        "doc_id": "dok:data:kdd-2022-22-2641-4",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2018-4012",
+        "avg_cc": 0.0,
+        "n_evaluations": 38
+      },
+      {
+        "doc_id": "dok:data:somb-2024-5496",
+        "avg_cc": 0.0,
+        "n_evaluations": 38
+      },
+      {
+        "doc_id": "dok:data:somb-2011-2256",
+        "avg_cc": 0.0,
+        "n_evaluations": 38
+      },
+      {
+        "doc_id": "dok:data:somb-2014-3266",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2022-1042",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:kdd-2023-23-1820",
+        "avg_cc": 0.0,
+        "n_evaluations": 15
+      },
+      {
+        "doc_id": "dok:data:sak10-id2917905",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:sak10-id2989935",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:kdd-2022-22-1943-2",
+        "avg_cc": 0.0,
+        "n_evaluations": 6
+      },
+      {
+        "doc_id": "dok:data:somb-2020-5073",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      },
+      {
+        "doc_id": "dok:data:somb-2011-595",
+        "avg_cc": 0.0,
+        "n_evaluations": 19
+      }
+    ]
+  },
+  "strategy_strengths": {
+    "per_question_best": {
+      "q01_garasje": "current_5k_t3_conclusion",
+      "q02_avstand": "conclusion_5k_t3_3k",
+      "q03_dispensasjon": "kwic",
+      "q04_ferdigattest": "conclusion_5k_t3_3k",
+      "q05_ulovlig_riving": "current_5k_t3_conclusion",
+      "q06_strandsone": "current_5k_t3_conclusion",
+      "q07_ansvarlig_soker": "conclusion_5k_t3_3k",
+      "q08_bruksendring": "conclusion_5k_t3_3k",
+      "q09_brukstillatelse": "current_5k_t3_conclusion",
+      "q10_universell": "current_5k_t3_conclusion",
+      "q11_bortfall": "current_5k_t3_conclusion",
+      "q12_utnytting": "current_5k_t3_conclusion",
+      "q13_eksisterende": "current_5k_t3_conclusion",
+      "q14_tilsyn": "current",
+      "q15_plankrav": "kwic_ctx2",
+      "q16_naturfare": "current_5k_t3_conclusion",
+      "q17_rekkefolge": "current_5k_t3_conclusion",
+      "q18_va_tilknytning": "conclusion_5k_t3_3k",
+      "q19_fradeling": "current_5k_t3_conclusion",
+      "q20_hovedombygging": "current_5k_t3_conclusion",
+      "q21_tiltaksklasse": "current",
+      "q22_rammetillatelse": "conclusion_5k_t3_3k",
+      "q23_lnf": "conclusion_5k_t3_3k",
+      "q24_hensynssone": "current",
+      "q25_nabovarsling": "conclusion_5k_t3_3k"
+    },
+    "strategy_win_counts": {
+      "current_5k_t3_conclusion": 12,
+      "conclusion_5k_t3_3k": 8,
+      "current": 3,
+      "kwic": 1,
+      "kwic_ctx2": 1
+    },
+    "strategy_wins": {
+      "current_5k_t3_conclusion": [
+        "q01_garasje",
+        "q05_ulovlig_riving",
+        "q06_strandsone",
+        "q09_brukstillatelse",
+        "q10_universell",
+        "q11_bortfall",
+        "q12_utnytting",
+        "q13_eksisterende",
+        "q16_naturfare",
+        "q17_rekkefolge",
+        "q19_fradeling",
+        "q20_hovedombygging"
+      ],
+      "conclusion_5k_t3_3k": [
+        "q02_avstand",
+        "q04_ferdigattest",
+        "q07_ansvarlig_soker",
+        "q08_bruksendring",
+        "q18_va_tilknytning",
+        "q22_rammetillatelse",
+        "q23_lnf",
+        "q25_nabovarsling"
+      ],
+      "kwic": [
+        "q03_dispensasjon"
+      ],
+      "current": [
+        "q14_tilsyn",
+        "q21_tiltaksklasse",
+        "q24_hensynssone"
+      ],
+      "kwic_ctx2": [
+        "q15_plankrav"
+      ]
+    }
+  },
+  "recommendations": [
+    {
+      "priority": "medium",
+      "category": "adaptive_strategy",
+      "finding": "18 questions have high variance across strategies (>15% stdev)",
+      "details": [
+        "q14_tilsyn: best=100% (current), worst=0%",
+        "q24_hensynssone: best=69% (current), worst=0%",
+        "q10_universell: best=100% (current_5k_t3_conclusion), worst=14%",
+        "q08_bruksendring: best=82% (conclusion_5k_t3_3k), worst=7%",
+        "q16_naturfare: best=90% (current_5k_t3_conclusion), worst=4%"
+      ],
+      "action": "Build adaptive strategy that selects extraction per question type"
+    },
+    {
+      "priority": "medium",
+      "category": "strategy_mix",
+      "finding": "Multiple strategies have non-overlapping strengths",
+      "details": [
+        "current_5k_t3_conclusion: wins on 12 questions",
+        "conclusion_5k_t3_3k: wins on 8 questions",
+        "current: wins on 3 questions"
+      ],
+      "action": "Consider ensemble/voting approach or question-type routing"
+    }
+  ]
+}

@@ -336,7 +336,7 @@ def generate_recommendations(
 def print_report(results: list[dict]):
     """Print comprehensive error analysis report."""
     print("=" * 80)
-    print("ROUND 4: FEILANALYSE (Error Analysis)")
+    print("FEILANALYSE (Error Analysis)")
     print(f"Analyzing {len(results)} strategies across {results[0]['n_questions']} questions")
     print("=" * 80)
 
@@ -470,7 +470,7 @@ if __name__ == "__main__":
     else:
         report = print_report(results)
         # Save report
-        out = RESULTS_DIR / "round4_error_analysis.json"
+        out = RESULTS_DIR / "error_analysis.json"
         with open(out, "w") as f:
             json.dump(report, f, indent=2, ensure_ascii=False, default=str)
         print(f"\nSaved report to {out}")
