@@ -586,67 +586,142 @@ class HypergraphQuery:
             return head_text + sep + tail_text
 
     @staticmethod
-    def _extract_section_passages(
+    def _smart_tier2(text: str, max_chars: int = 3000) -> str:
+        """Extract head + conclusion-aware tail for Tier 2 snippets.
+
+        Same algorithm as _smart_tier1 but with a smaller budget (~3k).
+        Uses conclusion markers when available, falls back to fixed
+        head/tail split.
+        """
+        if len(text) <= max_chars:
+            return text
+
+        sep = _TIER1_SEP
+        usable = max_chars - len(sep)
+
+        matches = list(_CONCLUSION_MARKERS.finditer(text))
+        if matches:
+            conclusion_start = matches[-1].start()
+            tail_text = text[conclusion_start:]
+            max_tail = int(usable * (1 - _TIER1_HEAD_RATIO))
+            if len(tail_text) > max_tail:
+                tail_text = tail_text[:max_tail]
+            head_budget = usable - len(tail_text)
+            return text[:head_budget].rstrip() + sep + tail_text
+        else:
+            head_budget = int(usable * _TIER1_HEAD_RATIO)
+            tail_budget = usable - head_budget
+            return text[:head_budget].rstrip() + sep + text[-tail_budget:].lstrip()
+
+    @staticmethod
+    def _extract_relevant_passages(
         text: str,
-        section_ids: list[str],
+        section_ids: list[str] | None = None,
+        keywords: list[str] | None = None,
         max_chars: int = 1500,
         context_chars: int = 200,
     ) -> str | None:
-        """Extract short passages around § references that match target sections.
+        """Extract passages around § references and/or keyword matches.
 
-        For each matched §, extracts ~context_chars before and after the
-        mention.  Deduplicates overlapping passages and joins them with
-        separators.  Returns None if no relevant passages are found.
+        Two-phase extraction with § passages taking priority:
+        1. Find passages around literal § references (e.g. "§ 29-4")
+        2. Fill remaining budget with passages around keyword matches
 
-        This enables Tier 3 to show *why* a document is relevant instead
-        of just metadata.
+        This enables Tier 3 to show *why* a document is relevant
+        instead of just metadata.  The keyword fallback ensures
+        documents that discuss legal concepts without citing §§
+        directly (common in TEK17 documents) still get passages.
+
+        Returns None if neither § nor keyword extraction finds anything.
         """
-        if not section_ids or not text:
+        if not text or (not section_ids and not keywords):
             return None
 
-        # Build patterns for target sections: "§ 29-4", "§29-4", "§ 29–4"
-        patterns = []
-        for sid in section_ids:
-            # Extract the paragraph number from IDs like "lov:pbl§29-4"
-            m = re.search(r"§(.+)$", sid)
-            if m:
-                num = m.group(1)
-                # Match "§ 29-4" or "§29-4" (with regular or en-dash)
-                escaped = re.escape(num).replace(r"\-", r"[\-–]")
-                patterns.append(re.compile(r"§\s*" + escaped, re.IGNORECASE))
+        # ── Phase 1: § pattern matching (highest signal) ──
+        section_positions: list[tuple[int, int]] = []
+        if section_ids:
+            patterns = []
+            for sid in section_ids:
+                m = re.search(r"§(.+)$", sid)
+                if m:
+                    num = m.group(1)
+                    escaped = re.escape(num).replace(r"\-", r"[\-–]")
+                    patterns.append(re.compile(r"§\s*" + escaped, re.IGNORECASE))
 
-        if not patterns:
+            for pat in patterns:
+                for m in pat.finditer(text):
+                    start = max(0, m.start() - context_chars)
+                    end = min(len(text), m.end() + context_chars)
+                    section_positions.append((start, end))
+
+        # ── Phase 2: Keyword matching (fills remaining budget) ──
+        keyword_positions: list[tuple[int, int]] = []
+        if keywords:
+            expanded = _expand_keywords(keywords)
+            kw_patterns = [
+                re.compile(re.escape(kw), re.IGNORECASE)
+                for kw in expanded
+            ]
+            for pat in kw_patterns:
+                for m in pat.finditer(text):
+                    start = max(0, m.start() - context_chars)
+                    end = min(len(text), m.end() + context_chars)
+                    keyword_positions.append((start, end))
+
+        # ── Merge: § positions first, then non-overlapping keyword positions ──
+        if not section_positions and not keyword_positions:
             return None
 
-        # Find all match positions
-        match_positions: list[tuple[int, int]] = []
-        for pat in patterns:
-            for m in pat.finditer(text):
-                start = max(0, m.start() - context_chars)
-                end = min(len(text), m.end() + context_chars)
-                match_positions.append((start, end))
+        # Helper to merge overlapping ranges
+        def _merge_ranges(positions: list[tuple[int, int]]) -> list[tuple[int, int]]:
+            if not positions:
+                return []
+            positions.sort()
+            merged = [positions[0]]
+            for start, end in positions[1:]:
+                if start <= merged[-1][1]:
+                    merged[-1] = (merged[-1][0], max(merged[-1][1], end))
+                else:
+                    merged.append((start, end))
+            return merged
 
-        if not match_positions:
+        # Start with § passages
+        merged_sections = _merge_ranges(section_positions)
+
+        # Calculate budget used by § passages
+        section_chars = sum(end - start for start, end in merged_sections)
+
+        # Add keyword passages that don't overlap with § passages
+        if keyword_positions and section_chars < max_chars:
+            merged_kw = _merge_ranges(keyword_positions)
+            # Filter out keyword ranges that overlap with section ranges
+            filtered_kw = []
+            for kw_start, kw_end in merged_kw:
+                overlaps = any(
+                    kw_start < s_end and kw_end > s_start
+                    for s_start, s_end in merged_sections
+                )
+                if not overlaps:
+                    filtered_kw.append((kw_start, kw_end))
+
+            # Combine and re-merge
+            all_positions = merged_sections + filtered_kw
+        else:
+            all_positions = merged_sections
+
+        if not all_positions:
             return None
 
-        # Merge overlapping ranges
-        match_positions.sort()
-        merged: list[tuple[int, int]] = [match_positions[0]]
-        for start, end in match_positions[1:]:
-            if start <= merged[-1][1]:
-                merged[-1] = (merged[-1][0], max(merged[-1][1], end))
-            else:
-                merged.append((start, end))
+        all_merged = _merge_ranges(all_positions)
 
-        # Extract and join passages
+        # ── Extract and join passages within budget ──
         passages = []
         total = 0
-        for start, end in merged:
+        for start, end in all_merged:
             passage = text[start:end].strip()
             if total + len(passage) > max_chars:
-                # Take what fits
                 remaining = max_chars - total
-                if remaining > 50:  # Only add if meaningful
+                if remaining > 50:
                     passages.append(passage[:remaining] + "…")
                 break
             passages.append(passage)
@@ -656,10 +731,9 @@ class HypergraphQuery:
             return None
 
         result = " [...] ".join(passages)
-        # Add ellipsis markers if we're extracting from the middle
-        if merged[0][0] > 0:
+        if all_merged[0][0] > 0:
             result = "…" + result
-        if merged[-1][1] < len(text):
+        if all_merged[-1][1] < len(text):
             result = result + "…"
         return result
 
@@ -670,25 +744,24 @@ class HypergraphQuery:
         mid_n: int = 5,
         max_content_chars: int = 8000,
         query_section_ids: list[str] | None = None,
+        query_keywords: list[str] | None = None,
     ) -> list[dict]:
         """Read full or extended content for top results in tiers.
 
-        Tier 1 (top_n): Full file content for the highest-ranked results,
-            capped at max_content_chars per document.  For documents that
-            exceed the cap, uses smart head+conclusion extraction to
-            preserve both context and the legal decision.
-        Tier 2 (mid_n): Keeps text_snippet (already in hypergraph, ~2700 chars).
+        Tier 1 (top_n): Full file content, capped at max_content_chars.
+            Uses smart head+conclusion extraction for long documents.
+        Tier 2 (mid_n): Conclusion-aware snippet (~3k chars) at query time.
+            Falls back to pre-built text_snippet if full content unavailable.
         Tier 3 (remaining): Query-aware passage extraction — short excerpts
-            around the §§ that match the question.  Falls back to label +
-            metadata if no passages match or no query context is provided.
+            around §§ and/or keywords that match the question.
 
         Args:
             results: Ranked document dicts (must have 'id' field).
             top_n: Number of top results to get full content (default 5).
-            mid_n: Number of mid-tier results to keep text_snippet (default 5).
+            mid_n: Number of mid-tier results for smart snippets (default 5).
             max_content_chars: Max chars for Tier 1 full content (default 8000).
-            query_section_ids: Section IDs from the classified question, used
-                for query-aware Tier 3 passage extraction.
+            query_section_ids: Section IDs from the classified question.
+            query_keywords: Keywords from the question for passage extraction.
 
         Returns:
             The same list, with entries enriched in-place.
@@ -702,17 +775,21 @@ class HypergraphQuery:
                     )
                     result.pop("text_snippet", None)
             elif i < top_n + mid_n:
-                # Tier 2: keep text_snippet as-is (already in hypergraph)
-                pass
+                # Tier 2: conclusion-aware extraction at query time
+                full_text = self.read_full_content(result["id"])
+                if full_text:
+                    result["text_snippet"] = self._smart_tier2(full_text)
+                # else: keep existing text_snippet from hypergraph
             else:
-                # Tier 3: query-aware passage extraction
+                # Tier 3: query-aware passage extraction (§ + keywords)
                 result.pop("text_snippet", None)
-                if query_section_ids:
+                if query_section_ids or query_keywords:
                     full_text = self.read_full_content(result["id"])
                     if full_text:
-                        passages = self._extract_section_passages(
+                        passages = self._extract_relevant_passages(
                             full_text,
-                            query_section_ids,
+                            section_ids=query_section_ids,
+                            keywords=query_keywords,
                             max_chars=1500,
                         )
                         if passages:
@@ -1162,6 +1239,7 @@ class HypergraphQuery:
                 self.enrich_with_full_content(
                     initial, top_n_full_content, mid_n_snippets, max_content_chars,
                     query_section_ids=section_ids,
+                    query_keywords=keywords,
                 )
             return initial
 
@@ -1215,6 +1293,7 @@ class HypergraphQuery:
             self.enrich_with_full_content(
                 top, top_n_full_content, mid_n_snippets, max_content_chars,
                 query_section_ids=section_ids,
+                query_keywords=keywords,
             )
         logger.info(
             "Feedback-loop ferdig: %d → %d dokumenter "
