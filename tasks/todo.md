@@ -131,7 +131,7 @@ scripts/compare_rounds.py  # CLI: python scripts/compare_rounds.py results/round
 - [x] Runde 1: 3 basisstrategier × 25 spørsmål
 - [x] Runde 2: 4 hybrid-strategier × 25 spørsmål
 - [x] Runde 3: Parameteroptimering (budget-sweep)
-- [ ] Runde 4: Feilanalyse + iterasjon
+- [x] Runde 4: Feilanalyse + iterasjon
 
 ## Resultater
 
@@ -206,3 +206,78 @@ scripts/compare_rounds.py  # CLI: python scripts/compare_rounds.py results/round
 9. **Diminishing returns** — 4k→5k T2 gir identisk CC (41.7%), bare mer §-refs
 10. **Anbefalt konfigurasjon**: current_t2_5k for T2 (beste CC+TC+§ref),
     kwic_ctx2 eller current_t3 for T3 avhengig av brukscase
+
+### Runde 4: Feilanalyse + iterasjon (4 strategier × 25 spørsmål)
+
+#### Feilanalyse (11 strategier, runde 1–3)
+
+Systematisk analyse av alle 11 strategier avdekket:
+
+**Konsistent svake spørsmål:**
+- q12_utnytting (avg CC 11%) — eneste spørsmål med CC <15% på tvers av alle strategier
+- q06_strandsone og q03_dispensasjon konsistent blant verste 5
+
+**Rotårsak: Tier 3 er flaskehalsen:**
+- Beste Tier 3 CC var bare **27.0%** (kwic_ctx2) vs **66.5%** for Tier 2
+- `current_tier3` (§+keyword-passasjer) fanger aldri konklusjoner — CC 15.5%
+- 75% av T3-dokumenter med ground truth fikk CC=0.0
+
+**Strategispesialisering:**
+- `current` vinner på 14/25 spørsmål — head+tail er overlegen for CC
+- `current_t2_subagent_t3` vinner 4 spørsmål med enforcement/compliance
+- `kwic` vinner 3 spørsmål (avstand, dispensasjon, universell)
+
+**Hypotese:** Bruk konklusjonsbevisst ekstraksjon (head+tail) for Tier 3,
+ikke bare §-passasjer, for å fange conclusion_summary i halen av dokumentet.
+
+#### Nye strategier
+
+| Strategi | Conclusion Capture | Topic Coverage | Info Density | §-ref Coverage |
+|----------|-------------------|---------------|-------------|----------------|
+| **current_5k_t3_conclusion** | **64.1%** | 46.2% | 5.09 | **58.2%** |
+| current_t3_conclusion | 56.0% | 41.0% | 5.15 | 46.6% |
+| current_5k_t3_kwic2 | 47.0% | 47.2% | 5.75 | 55.7% |
+| current_5k_t3_2k | 42.6% | **51.6%** | **6.32** | 58.8% |
+
+#### Per Tier (runde 4)
+
+| Tier | Conclusion Capture | Topic Coverage |
+|------|-------------------|---------------|
+| Tier 2 | current_5k_t3_* **67.1%** | current_5k_t3_* **57.4%** |
+| Tier 3 | current_5k_t3_conclusion **61.0%** | current_5k_t3_2k **45.3%** |
+
+#### Per vanskelighetsgrad (current_5k_t3_conclusion)
+
+| Vanskelighetsgrad | CC |
+|-------------------|-----|
+| Easy | 56.7% |
+| Medium | 68.4% |
+| Hard | **77.9%** |
+
+### Samlet oppsummering (15 strategier, 4 runder)
+
+**Topp 3 strategier etter primærmetrikk (conclusion_capture):**
+
+| Rang | Strategi | CC | TC | ID | Forbedring vs R1 |
+|------|----------|-----|-----|-----|-------------------|
+| 1 | **current_5k_t3_conclusion** | **64.1%** | 46.2% | 5.09 | **+60.2%** |
+| 2 | current_t3_conclusion | 56.0% | 41.0% | 5.15 | +40.0% |
+| 3 | current_5k_t3_kwic2 | 47.0% | 47.2% | 5.75 | +17.5% |
+
+**Per-tier vinnere (alle 15 strategier):**
+
+| Tier | Conclusion Capture | Topic Coverage |
+|------|-------------------|---------------|
+| Tier 2 | current_5k_t3_* **67.1%** | kwic_ctx0 **62.1%** |
+| Tier 3 | current_5k_t3_conclusion **61.0%** | current_5k_t3_2k **45.3%** |
+
+**Nøkkelfunn Runde 4:**
+
+11. **Konklusjonsbevisst T3 er gjennombruddet** — CC på Tier 3 gikk fra 27.0%
+    (kwic_ctx2, beste i R1-3) til **61.0%** (+126% relativ forbedring)
+12. **Total CC +60%** — current_5k_t3_conclusion (64.1%) vs current (40.0%)
+13. **Harde spørsmål forbedres mest** — CC 77.9% vs 42.7% (+82%)
+14. **Trade-off**: Konklusjonsbevisst T3 gir lavere topic_coverage (34.2% vs 45.3%)
+    fordi head+tail fanger konklusjoner men mister §-spesifikke passasjer
+15. **Anbefalt produksjonskonfigurasjon**: `current_5k_t3_conclusion` for T2+T3
+    — dominerer på primærmetrikken og vinner 68% av head-to-head-sammenligninger

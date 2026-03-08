@@ -231,6 +231,24 @@ def extract_subagent_sim(
     return "\n\n".join(result_parts)
 
 
+def extract_conclusion_tier3(
+    text: str,
+    section_ids: list[str] | None = None,
+    keywords: list[str] | None = None,
+    budget: int = 1500,
+    **kwargs,
+) -> str:
+    """Conclusion-aware extraction for Tier 3.
+
+    Uses smart head+tail (like Tier 2) but with Tier 3's smaller budget.
+    This addresses the key Round 4 finding: Tier 3 CC is only 27% because
+    current_tier3 (passage extraction) misses conclusion sections entirely.
+    """
+    if not text:
+        return ""
+    return HypergraphQuery._smart_tier2(text, budget)
+
+
 # ── Function registry ────────────────────────────────────────────────────
 
 EXTRACT_FUNCTIONS = {
@@ -238,6 +256,7 @@ EXTRACT_FUNCTIONS = {
     "current_tier3": extract_current_tier3,
     "kwic": extract_kwic,
     "subagent_sim": extract_subagent_sim,
+    "conclusion_tier3": extract_conclusion_tier3,
 }
 
 
@@ -341,5 +360,37 @@ STRATEGIES: dict[str, Strategy] = {
         tier3_fn="kwic",
         context_sentences=2,
         description="KWIC with 2 context sentences",
+    ),
+
+    # Round 4: Error-analysis-driven strategies
+    "current_t3_conclusion": Strategy(
+        name="current_t3_conclusion",
+        tier2_fn="current_tier2",
+        tier3_fn="conclusion_tier3",
+        description="Current T2 (3k), conclusion-aware T3 (1.5k)",
+    ),
+    "current_5k_t3_conclusion": Strategy(
+        name="current_5k_t3_conclusion",
+        tier2_fn="current_tier2",
+        tier3_fn="conclusion_tier3",
+        tier2_budget=5000,
+        tier3_budget=2000,
+        description="Current T2 (5k), conclusion-aware T3 (2k)",
+    ),
+    "current_5k_t3_kwic2": Strategy(
+        name="current_5k_t3_kwic2",
+        tier2_fn="current_tier2",
+        tier3_fn="kwic",
+        tier2_budget=5000,
+        context_sentences=2,
+        description="Current T2 (5k), KWIC ctx2 T3 (1.5k)",
+    ),
+    "current_5k_t3_2k": Strategy(
+        name="current_5k_t3_2k",
+        tier2_fn="current_tier2",
+        tier3_fn="current_tier3",
+        tier2_budget=5000,
+        tier3_budget=2000,
+        description="Current T2 (5k), current T3 with 2k budget",
     ),
 }
