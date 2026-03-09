@@ -128,7 +128,7 @@ def run_benchmark(
 
     for q in questions:
         # Get ranked results (shared across all strategies)
-        ranked = hq.resolve_question_with_feedback(
+        ranked = hq.resolve_question_broad(
             q.sections,
             q.themes or None,
             keywords=q.keywords,

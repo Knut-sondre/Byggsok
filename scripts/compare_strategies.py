@@ -388,7 +388,7 @@ def main():
         print(f"Q{qi+1}: {q['question']}")
 
         # Get ranked results (without enrichment — we'll apply our own)
-        results = hq.resolve_question_with_feedback(
+        results = hq.resolve_question_broad(
             q["sections"], q["themes"], keywords=q["keywords"],
             top_n_full_content=5, mid_n_snippets=5,
         )
@@ -558,7 +558,7 @@ def main():
     print("=" * 100)
 
     q = TEST_QUESTIONS[2]  # dispensasjon
-    results = hq.resolve_question_with_feedback(
+    results = hq.resolve_question_broad(
         q["sections"], q["themes"], keywords=q["keywords"],
     )
 
