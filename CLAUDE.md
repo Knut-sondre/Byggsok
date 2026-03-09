@@ -58,37 +58,33 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    #   a) 1-5 relevante paragrafer: ["lov:pbl§20-5", "lov:sak10§4-1"]
    #   b) 1-3 relevante temaer: ["strandsone", "soknadsplikt"]
 
-   # Steg 3: Valider og slå opp med feedback-loop
+   # Steg 3: Valider og slå opp bredt
    section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
    theme_ids = parse_themes('["strandsone", "soknadsplikt"]')
    hg = HypergraphQuery()
-   results = hg.resolve_question_with_feedback(
+   results = hg.resolve_question_broad(
        section_ids, theme_ids,
        keywords=["nøkkelord", "fra", "spørsmålet"],
    )
    ```
 
-   Rangeringen scorer dokumenter på fire dimensjoner:
-   - **Paragraf-overlapp** — treff på flere klassifiserte §§ scorer høyere
-   - **Relasjonstype** — dokumenter som *tolker* en § scorer høyere enn de
-     som bare *refererer* til den
-   - **Tema-match** — dokumenter tagget med klassifisert tema scorer høyere
-   - **Keyword-relevans** — label-treff ×5, snippet-treff ×1, med
-     synonym-ekspansjon for juridiske begreper
+   `resolve_question_broad()` bruker tre parallelle oppdagelseskanaler:
+
+   1. **Graf-traversering** — følger hyperkanter fra klassifiserte §§,
+      scorer på paragraf-overlapp, relasjonstype og tema-match
+   2. **Paragraf-referansesøk** — finner dokumenter som *nevner*
+      klassifiserte paragrafer i teksten (f.eks. «§ 30-5»), selv om de
+      ikke er lenket via hyperkant
+   3. **Keyword-tekstsøk** — søker med synonym-ekspansjon i label (×5),
+      snippet (×1) og fulltekst (×2)
+
+   Scorer er additive: dokumenter funnet av flere kanaler rangeres høyest.
 
    **Adaptiv resultatstørrelse:** Gap-basert cutoff finner naturlige
    score-dropp og returnerer 5-15 dokumenter. Tre tiers:
    - Tier 1 (topp 5): Full innhold (maks 8k tegn/doc)
-   - Tier 2 (neste 5): text_snippet (~2.7k tegn)
-   - Tier 3 (neste 5): Bare label + metadata
-
-   **Automatisk feedback-loop:** Hvis resultatene er svake (lav score, få
-   strukturelle treff, eller få resultater totalt), utvides søket automatisk:
-   - Naboparafer fra samme kapittel legges til
-   - Bredere keyword-søk via `search(text=...)`
-   - Resultater merges og re-rangeres
-
-   Faller automatisk tilbake til fullt søk hvis rangeringen gir tomme resultater.
+   - Tier 2 (neste 5): text_snippet (~3k tegn)
+   - Tier 3 (neste 5): text_snippet (~3k tegn)
 
    **Alternativt (med API-nøkkel):** `hg.resolve_question(question)` kaller
    Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
@@ -96,7 +92,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
    `matched_sections`. Baser svaret på de 3-5 høyest rangerte.
 
-3. **Print ALT innhold fra resolve_question_with_feedback().**
+3. **Print ALT innhold fra resolve_question_broad().**
    Funksjonen returnerer tier-inndelte resultater (~5-14k tokens totalt):
    - Tier 1 (topp 5): full_content (maks 8k tegn/doc)
    - Tier 2 (neste 5): text_snippet (~3k tegn/doc)
@@ -108,7 +104,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    python3 -c "
    from byggsok.hypergraph_query import HypergraphQuery
    hq = HypergraphQuery()
-   results = hq.resolve_question_with_feedback(...)
+   results = hq.resolve_question_broad(...)
    for i, r in enumerate(results):
        print(f'\n--- {i+1}. [score={r.get(\"relevance_score\",0)}] {r[\"id\"]} ---')
        print(r.get('label',''))
@@ -123,7 +119,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    om man bare printer metadata.
 
 4. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
-   `resolve_question_with_feedback()` er for store for subagent-output
+   `resolve_question_broad()` er for store for subagent-output
    (~25k token-grense). Kjør alltid oppslaget direkte med Bash i
    hovedkonteksten. Hvis du likevel må bruke en subagent, print bare
    metadata (ID + score + label) og les enkeltdokumenter etterpå med
@@ -135,8 +131,8 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
 
 6. **Fallback.** Hvis klassifiseringen returnerer tom liste,
-   bruk `hg.search(text=...)` som reserve. Feedback-loopen i
-   `resolve_question_with_feedback()` håndterer dette automatisk.
+   bruk `hg.search(text=...)` som reserve. `resolve_question_broad()`
+   inkluderer alltid bred tekstsøk og faller tilbake automatisk.
 
 7. **Oppgi ALLTID referanser sammen med svaret.**
    Etter at du har gitt svaret på brukerens spørsmål, legg til en

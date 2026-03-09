@@ -369,6 +369,26 @@ class HypergraphQuery:
         """
         return doc_id.replace("_", "-")
 
+    @staticmethod
+    def _section_patterns(section_ids: list[str]) -> list[re.Pattern]:
+        """Extract paragraph-number regex patterns from section IDs.
+
+        Used by resolve_question_broad() to find documents that *mention*
+        classified paragraphs in their text body, even if they are not
+        linked via hyperedges.
+
+        'lov:pbl§30-5' → matches '§ 30-5', '§30-5' in document text.
+        """
+        patterns = []
+        for sid in section_ids:
+            m = re.match(r"lov:(?:pbl|sak10|tek17)§(.+)", sid)
+            if m:
+                para_num = m.group(1)
+                patterns.append(
+                    re.compile(r"§\s*" + re.escape(para_num) + r"\b", re.IGNORECASE)
+                )
+        return patterns
+
     # ---- Cross-reference traversal ----
 
     def _resolve_doc_id(self, doc_id: str) -> str | None:
@@ -1146,6 +1166,8 @@ class HypergraphQuery:
 
         return min(best_gap_idx, max_results)
 
+    # Deprecated: use resolve_question_broad() instead.
+    # Kept for backwards compatibility.
     def resolve_question_with_feedback(
         self,
         section_ids: list[str],
@@ -1302,6 +1324,142 @@ class HypergraphQuery:
             len(initial), len(top),
             len(initial), len(expanded), len(keyword_docs),
             reason,
+        )
+        return top
+
+    def resolve_question_broad(
+        self,
+        section_ids: list[str],
+        theme_ids: list[str] | None = None,
+        *,
+        keywords: list[str] | None = None,
+        limit: int = 15,
+        top_n_full_content: int = 5,
+        mid_n_snippets: int = 5,
+        max_content_chars: int = 8000,
+    ) -> list[dict]:
+        """Broad search: combines graph traversal with full-text search.
+
+        Unlike resolve_question_with_feedback(), this method ALWAYS searches
+        broadly from the start using three parallel discovery channels:
+
+        1. Graph traversal — finds docs linked to classified sections via
+           hyperedges (reuses resolve_question_ranked).
+        2. Paragraph-reference text search — finds docs that MENTION the
+           classified paragraphs in their text body, even without hyperedge
+           links.
+        3. Keyword text search — finds docs matching keywords (with synonym
+           expansion) in label, snippet, and full text with differentiated
+           scoring.
+
+        Scores are additive across channels, so documents found by multiple
+        channels rank highest.  Gap-based cutoff and tier enrichment are
+        applied identically to resolve_question_with_feedback().
+
+        Args:
+            section_ids: Classified section IDs, e.g. ["lov:pbl§30-5", ...]
+            theme_ids: Optional classified theme IDs
+            keywords: Optional search terms from the question
+            limit: Max documents to return (default 15)
+            top_n_full_content: Full content for top N results (default 5)
+            mid_n_snippets: Mid-tier results keeping text_snippet (default 5)
+            max_content_chars: Max chars for Tier 1 full content (default 8000)
+
+        Returns:
+            List of document dicts with 'relevance_score', 'graph_score',
+            'text_score', 'matched_sections', and enriched content fields.
+        """
+        import logging
+        logger = logging.getLogger(__name__)
+
+        # ── Channel 1: Graph-only (no keywords — we handle those ourselves) ──
+        graph_results = self.resolve_question_ranked(
+            section_ids, theme_ids, keywords=None, limit=999,
+        )
+
+        scored: dict[str, dict] = {}
+        for r in graph_results:
+            dk = self._dedup_key(r["id"])
+            scored[dk] = {
+                "doc": r,
+                "graph_score": r.get("relevance_score", 0),
+                "text_score": 0,
+            }
+
+        # ── Channels 2+3: Single-pass text scan ──
+        para_patterns = self._section_patterns(section_ids)
+        kw_patterns = [
+            re.compile(re.escape(kw), re.IGNORECASE)
+            for kw in _expand_keywords(keywords or [])
+        ]
+
+        if para_patterns or kw_patterns:
+            for doc_node in self._nodes_by_type.get("document", []):
+                dk = self._dedup_key(doc_node["id"])
+                label = doc_node.get("label", "")
+                snippet = doc_node.get("text_snippet", "")
+                full_text = self._get_search_text(doc_node)
+
+                # Channel 2: Paragraph reference hits
+                para_hits = sum(1 for p in para_patterns if p.search(full_text))
+
+                # Channel 3: Keyword hits (differentiated by field)
+                kw_label = sum(1 for p in kw_patterns if p.search(label))
+                kw_snippet = sum(1 for p in kw_patterns if p.search(snippet))
+                kw_full = sum(
+                    1 for p in kw_patterns
+                    if p.search(full_text)
+                    and not p.search(label + " " + snippet)
+                )
+
+                text_score = (
+                    para_hits * 4
+                    + kw_label * 5
+                    + kw_snippet * 1
+                    + kw_full * 2
+                )
+
+                if text_score > 0:
+                    if dk in scored:
+                        scored[dk]["text_score"] = text_score
+                    else:
+                        scored[dk] = {
+                            "doc": dict(doc_node),
+                            "graph_score": 0,
+                            "text_score": text_score,
+                        }
+
+        # ── Combine, sort, cutoff, enrich ──
+        results: list[dict] = []
+        for entry in scored.values():
+            doc = entry["doc"]
+            doc["relevance_score"] = entry["graph_score"] + entry["text_score"]
+            doc["graph_score"] = entry["graph_score"]
+            doc["text_score"] = entry["text_score"]
+            doc.setdefault("matched_sections", [])
+            results.append(doc)
+
+        if not results:
+            logger.info("Broad: ingen resultater, faller tilbake til resolve_sections")
+            return self.resolve_sections(section_ids)
+
+        results.sort(key=lambda d: d["relevance_score"], reverse=True)
+        cutoff = self._find_gap_cutoff(results, min_results=5, max_results=limit)
+        top = results[:cutoff]
+
+        if top_n_full_content > 0:
+            self.enrich_with_full_content(
+                top, top_n_full_content, mid_n_snippets, max_content_chars,
+                query_section_ids=section_ids,
+                query_keywords=keywords,
+            )
+
+        logger.info(
+            "Broad: %d graf-kandidater + tekstsøk → %d unike → %d etter cutoff "
+            "(score %d-%d)",
+            len(graph_results), len(scored), len(top),
+            top[0]["relevance_score"] if top else 0,
+            top[-1]["relevance_score"] if top else 0,
         )
         return top
 

@@ -4,7 +4,7 @@ End-to-end test: realistic legal questions → classification → tier extractio
 
 Measures how much relevant content each tier captures when real users ask
 natural language questions (not § lookups). Tests the full pipeline:
-  question → manual classification → resolve_question_with_feedback → tier analysis
+  question → manual classification → resolve_question_broad → tier analysis
 
 Since we don't have an API key, classifications are pre-specified based on
 domain knowledge of Norwegian building law.
@@ -130,7 +130,7 @@ def main():
         print(f"   Themes: {q['themes']}")
         print(f"   Keywords: {q['keywords']}")
 
-        results = hq.resolve_question_with_feedback(
+        results = hq.resolve_question_broad(
             q["sections"],
             q["themes"],
             keywords=q["keywords"],
