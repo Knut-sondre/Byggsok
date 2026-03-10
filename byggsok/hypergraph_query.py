@@ -750,10 +750,10 @@ class HypergraphQuery:
 
         Tier 1 (top_n): Full file content, capped at max_content_chars.
             Uses smart head+conclusion extraction for long documents.
-        Tier 2 (mid_n): Conclusion-aware snippet (~3k chars) at query time.
+        Tier 2 (mid_n): Conclusion-aware snippet (~5k chars) at query time.
             Falls back to pre-built text_snippet if full content unavailable.
-        Tier 3 (remaining): Query-aware passage extraction — short excerpts
-            around §§ and/or keywords that match the question.
+        Tier 3 (remaining): Conclusion-aware head+tail (~3k chars).
+            Same algorithm as Tier 2 but with smaller budget.
 
         Args:
             results: Ranked document dicts (must have 'id' field).
@@ -778,22 +778,14 @@ class HypergraphQuery:
                 # Tier 2: conclusion-aware extraction at query time
                 full_text = self.read_full_content(result["id"])
                 if full_text:
-                    result["text_snippet"] = self._smart_tier2(full_text)
+                    result["text_snippet"] = self._smart_tier2(full_text, 5000)
                 # else: keep existing text_snippet from hypergraph
             else:
-                # Tier 3: query-aware passage extraction (§ + keywords)
+                # Tier 3: conclusion-aware head+tail (3k budget)
                 result.pop("text_snippet", None)
-                if query_section_ids or query_keywords:
-                    full_text = self.read_full_content(result["id"])
-                    if full_text:
-                        passages = self._extract_relevant_passages(
-                            full_text,
-                            section_ids=query_section_ids,
-                            keywords=query_keywords,
-                            max_chars=1500,
-                        )
-                        if passages:
-                            result["relevant_passages"] = passages
+                full_text = self.read_full_content(result["id"])
+                if full_text:
+                    result["text_snippet"] = self._smart_tier2(full_text, 3000)
         return results
 
     # ---- Search ----
