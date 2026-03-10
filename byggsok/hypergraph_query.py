@@ -1404,7 +1404,12 @@ class HypergraphQuery:
                 para_hits = sum(1 for p in para_patterns if p.search(full_text))
 
                 # Channel 3: Keyword hits (differentiated by field)
-                kw_label = sum(1 for p in kw_patterns if p.search(label))
+                # Cap kw_label to prevent synonym-stacking dominance:
+                # e.g. "ulovlig"→"ulovlighet"→"ulovlighetsoppfølging" all
+                # matching the same label would otherwise give 3×5=15 points.
+                kw_label = min(
+                    sum(1 for p in kw_patterns if p.search(label)), 2
+                )
                 kw_snippet = sum(1 for p in kw_patterns if p.search(snippet))
                 kw_full = sum(
                     1 for p in kw_patterns
@@ -1414,7 +1419,7 @@ class HypergraphQuery:
 
                 text_score = (
                     para_hits * 4
-                    + kw_label * 5
+                    + kw_label * 3
                     + kw_snippet * 1
                     + kw_full * 2
                 )
@@ -1446,6 +1451,47 @@ class HypergraphQuery:
         results.sort(key=lambda d: d["relevance_score"], reverse=True)
         cutoff = self._find_gap_cutoff(results, min_results=5, max_results=limit)
         top = results[:cutoff]
+
+        # ── Section-balanced injection ──
+        # When multiple sections are classified, ensure each section has
+        # minimum representation in the output.  Without this, a section
+        # with many linked documents (e.g. §32-1 with 45 docs) can
+        # completely drown out a section with fewer docs (e.g. §21-3
+        # with 14 docs).  Injected docs replace the lowest-scoring docs
+        # to keep the total within limit.
+        _MIN_PER_SECTION = 3
+        if len(section_ids) > 1:
+            top_ids = {self._dedup_key(r["id"]) for r in top}
+            injected: list[dict] = []
+            for sec in section_ids:
+                already = sum(
+                    1 for r in top
+                    if sec in set(r.get("matched_sections", []))
+                )
+                if already >= _MIN_PER_SECTION:
+                    continue
+                need = _MIN_PER_SECTION - already
+                candidates = [
+                    r for r in results
+                    if sec in set(r.get("matched_sections", []))
+                    and self._dedup_key(r["id"]) not in top_ids
+                ]
+                for r in candidates[:need]:
+                    injected.append(r)
+                    top_ids.add(self._dedup_key(r["id"]))
+            if injected:
+                injected_ids = {self._dedup_key(r["id"]) for r in injected}
+                # Remove lowest-scoring non-injected docs to make room
+                while len(top) + len(injected) > limit:
+                    # Pop lowest-scoring non-injected doc
+                    for idx in range(len(top) - 1, -1, -1):
+                        if self._dedup_key(top[idx]["id"]) not in injected_ids:
+                            top.pop(idx)
+                            break
+                    else:
+                        break
+                top = top + injected
+                top.sort(key=lambda d: d["relevance_score"], reverse=True)
 
         if top_n_full_content > 0:
             self.enrich_with_full_content(
