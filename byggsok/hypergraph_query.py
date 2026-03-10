@@ -15,6 +15,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import math
 import re
 from pathlib import Path
 from typing import Any
@@ -133,6 +134,34 @@ class HypergraphQuery:
                 self._ref_to_doc_id[ref] = node["id"]
                 # Also index normalized forms: 08/2303-11 → 08_2303-11
                 self._ref_to_doc_id[ref.replace("/", "_")] = node["id"]
+
+    # ---- IDF computation ----
+
+    def _compute_keyword_idf(self, keywords: list[str]) -> dict[str, float]:
+        """Compute IDF weight for each keyword against the document corpus.
+
+        IDF = log(N / (1 + df)) where df = number of documents containing the
+        keyword in label or text_snippet.  Returns a dict mapping each keyword
+        pattern string to its IDF weight (minimum 0.5, maximum 3.0).
+        """
+        docs = self._nodes_by_type.get("document", [])
+        n = len(docs)
+        if n == 0:
+            return {kw: 1.0 for kw in keywords}
+
+        idf: dict[str, float] = {}
+        for kw in keywords:
+            pattern = re.compile(re.escape(kw), re.IGNORECASE)
+            df = sum(
+                1 for d in docs
+                if pattern.search(d.get("label", ""))
+                or pattern.search(d.get("text_snippet", ""))
+            )
+            raw_idf = math.log(n / (1 + df))
+            # Clamp to [1.0, 3.0] — common words keep baseline contribution
+            # (never penalized), rare words get up to 3× boost.
+            idf[kw] = max(1.0, min(3.0, raw_idf))
+        return idf
 
     # ---- Node access ----
 
@@ -913,6 +942,7 @@ class HypergraphQuery:
         *,
         keywords: list[str] | None = None,
         limit: int = 15,
+        coupling_weight: int = 2,
     ) -> list[dict]:
         """Resolve pre-classified sections + themes to ranked documents.
 
@@ -1023,10 +1053,17 @@ class HypergraphQuery:
             if not doc_node:
                 continue
 
+            # Theme-section coupling: bonus when a doc matches BOTH
+            # classified themes AND classified sections.  A doc matching
+            # themes alone (via broad theme search) or sections alone
+            # gets no coupling bonus.
+            coupling = min(entry["theme_score"], entry["overlap"])
+
             score = (
                 entry["overlap"] * 3
                 + entry["relation_score"] * 2
                 + entry["theme_score"] * 5
+                + coupling * coupling_weight
             )
 
             result = dict(doc_node)
@@ -1045,6 +1082,9 @@ class HypergraphQuery:
         # Uses label (×5) and text_snippet (×1) for differentiated scoring.
         # Label hits are high-signal (~104 chars avg), snippet hits are weaker
         # (~2700 chars avg). Synonym expansion improves recall for legal terms.
+        # Note: IDF is NOT used here — it's applied in resolve_question_broad's
+        # text channel instead. Keeping integer scores here preserves stable
+        # gap-based cutoff behavior for Feedback.
         if keywords:
             expanded_keywords = _expand_keywords(keywords)
             seen_doc_ids = {self._dedup_key(r["id"]) for r in results}
@@ -1337,6 +1377,8 @@ class HypergraphQuery:
         top_n_full_content: int = 5,
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
+        coupling_weight: int = 2,
+        use_idf: bool = True,
     ) -> list[dict]:
         """Broad search: combines graph traversal with full-text search.
 
@@ -1375,6 +1417,7 @@ class HypergraphQuery:
         # ── Channel 1: Graph-only (no keywords — we handle those ourselves) ──
         graph_results = self.resolve_question_ranked(
             section_ids, theme_ids, keywords=None, limit=999,
+            coupling_weight=coupling_weight,
         )
 
         scored: dict[str, dict] = {}
@@ -1388,10 +1431,25 @@ class HypergraphQuery:
 
         # ── Channels 2+3: Single-pass text scan ──
         para_patterns = self._section_patterns(section_ids)
+        expanded_kws = _expand_keywords(keywords or [])
         kw_patterns = [
             re.compile(re.escape(kw), re.IGNORECASE)
-            for kw in _expand_keywords(keywords or [])
+            for kw in expanded_kws
         ]
+
+        # IDF weights: rare keywords score higher than common ones.
+        # Only apply IDF to *original* keywords, not synonym-expanded ones.
+        # Synonyms get weight 1.0 to avoid boosting rare technical variants
+        # (e.g. "gesimshøyde" from "høyde") that add noise.
+        original_kws = set(keywords or [])
+        if use_idf and expanded_kws:
+            idf_all = self._compute_keyword_idf(expanded_kws)
+            kw_idf = {
+                kw: idf_all[kw] if kw in original_kws else 1.0
+                for kw in expanded_kws
+            }
+        else:
+            kw_idf = {kw: 1.0 for kw in expanded_kws}
 
         if para_patterns or kw_patterns:
             for doc_node in self._nodes_by_type.get("document", []):
@@ -1403,25 +1461,34 @@ class HypergraphQuery:
                 # Channel 2: Paragraph reference hits
                 para_hits = sum(1 for p in para_patterns if p.search(full_text))
 
-                # Channel 3: Keyword hits (differentiated by field)
-                # Cap kw_label to prevent synonym-stacking dominance:
-                # e.g. "ulovlig"→"ulovlighet"→"ulovlighetsoppfølging" all
-                # matching the same label would otherwise give 3×5=15 points.
-                kw_label = min(
-                    sum(1 for p in kw_patterns if p.search(label)), 2
-                )
-                kw_snippet = sum(1 for p in kw_patterns if p.search(snippet))
-                kw_full = sum(
-                    1 for p in kw_patterns
-                    if p.search(full_text)
-                    and not p.search(label + " " + snippet)
-                )
+                # Channel 3: Keyword hits with IDF weighting.
+                # Each keyword hit is weighted by its IDF score — rare terms
+                # contribute more, common terms ("søknad", "bygge") less.
+                # Cap label contribution to prevent synonym-stacking.
+                kw_label_raw = 0.0
+                kw_snippet_score = 0.0
+                kw_full_score = 0.0
+                label_count = 0
+
+                for kw, pat in zip(expanded_kws, kw_patterns):
+                    w = kw_idf.get(kw, 1.0)
+                    in_label = pat.search(label)
+                    in_snippet = pat.search(snippet)
+                    in_full = pat.search(full_text)
+
+                    if in_label and label_count < 2:
+                        kw_label_raw += w
+                        label_count += 1
+                    if in_snippet:
+                        kw_snippet_score += w
+                    if in_full and not (in_label or in_snippet):
+                        kw_full_score += w
 
                 text_score = (
                     para_hits * 4
-                    + kw_label * 3
-                    + kw_snippet * 1
-                    + kw_full * 2
+                    + kw_label_raw * 3
+                    + kw_snippet_score * 1
+                    + kw_full_score * 2
                 )
 
                 if text_score > 0:
