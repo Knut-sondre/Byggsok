@@ -15,6 +15,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import logging
 import re
 from pathlib import Path
 from typing import Any
@@ -122,6 +123,15 @@ class HypergraphQuery:
         # Lazy full-text search index (doc_id → full clean text).
         # Built on first keyword search to avoid startup cost.
         self._search_text_cache: dict[str, str] | None = None
+
+        # Lazy BM25 index with Norwegian stemming.
+        # Built on first bm25_search() call.
+        self._bm25_index: Any = None
+        self._tokenizer: Any = None
+
+        # Lazy embedding index for semantic search.
+        # Loaded from cache on first embedding_search() call.
+        self._embedding_index: Any = None
 
         # Reverse index: reference string → document node ID.
         # Enables lookup of legacy PBL IDs (e.g. "08_2303-11") that now
@@ -534,6 +544,114 @@ class HypergraphQuery:
         if self._search_text_cache is None:
             self._search_text_cache = self._build_search_text_cache()
         return self._search_text_cache.get(node["id"], node.get("text_snippet", ""))
+
+    # ---- BM25 search index ----
+
+    def _ensure_bm25_index(self) -> None:
+        """Build the BM25 index lazily on first use (~0.5s for 627 docs)."""
+        if self._bm25_index is not None:
+            return
+
+        from byggsok.search import BM25Index, NorwegianTokenizer
+
+        logger = logging.getLogger(__name__)
+        self._tokenizer = NorwegianTokenizer()
+        self._bm25_index = BM25Index(self._tokenizer)
+
+        # Build corpus: label repeated 3× for boosting + snippet + full text
+        docs: list[tuple[str, str]] = []
+        for node in self._nodes_by_type.get("document", []):
+            label = node.get("label", "")
+            snippet = node.get("text_snippet", "")
+            full_text = self._get_search_text(node)
+            # Label repetition gives BM25 a natural term-frequency boost
+            # for label terms without manual field weights.
+            text = f"{label} {label} {label} {snippet} {full_text}"
+            docs.append((node["id"], text))
+        self._bm25_index.build(docs)
+        logger.info("BM25-indeks bygget: %d dokumenter", self._bm25_index.size)
+
+    def bm25_search(
+        self, query: str, top_k: int = 50
+    ) -> list[tuple[str, float]]:
+        """Search documents using BM25 with Norwegian stemming.
+
+        Args:
+            query: Natural language search query.
+            top_k: Max results to return.
+
+        Returns:
+            List of (doc_id, bm25_score) pairs sorted by score descending.
+        """
+        self._ensure_bm25_index()
+        assert self._bm25_index is not None
+        return self._bm25_index.search(query, top_k=top_k)
+
+    # ---- Embedding (semantic) search index ----
+
+    def _ensure_embedding_index(self) -> bool:
+        """Load embedding index from cache.  Returns True if available."""
+        if self._embedding_index is not None:
+            return self._embedding_index.is_loaded
+
+        from byggsok.embeddings import EmbeddingIndex
+
+        self._embedding_index = EmbeddingIndex()
+        loaded = self._embedding_index.load_cache()
+        if not loaded:
+            logging.getLogger(__name__).info(
+                "Embedding-cache ikke funnet. Kjør 'python -m byggsok.cli build-embeddings' "
+                "for å generere."
+            )
+        return loaded
+
+    def build_embedding_index(self) -> None:
+        """Build and cache the embedding index for all documents.
+
+        Call this once after adding/changing documents.  Subsequent
+        queries use the cached embeddings (~50ms load time).
+        """
+        from byggsok.embeddings import EmbeddingIndex
+
+        idx = EmbeddingIndex()
+        docs: list[tuple[str, str]] = []
+        for node in self._nodes_by_type.get("document", []):
+            label = node.get("label", "")
+            snippet = node.get("text_snippet", "")
+            # Use label + snippet for embedding (captures title + key content)
+            text = f"{label}. {snippet[:1000]}"
+            docs.append((node["id"], text))
+
+        # Also embed law sections (full_text)
+        for node in self._nodes_by_type.get("law_section", []):
+            full_text = node.get("full_text", "")
+            if full_text:
+                title = node.get("title", "")
+                label = node.get("label", "")
+                text = f"{label} {title}. {full_text[:1000]}"
+                docs.append((node["id"], text))
+
+        idx.build(docs, save=True)
+        self._embedding_index = idx
+
+    def embedding_search(
+        self, query: str, top_k: int = 50
+    ) -> list[tuple[str, float]]:
+        """Semantic search using pre-computed embeddings.
+
+        Returns empty list if embeddings are not cached. Use
+        build_embedding_index() to generate the cache first.
+
+        Args:
+            query: Natural language query.
+            top_k: Max results to return.
+
+        Returns:
+            List of (doc_id, cosine_similarity) pairs sorted descending.
+        """
+        if not self._ensure_embedding_index():
+            return []
+        return self._embedding_index.search(query, top_k=top_k)
 
     # ---- Full content reading ----
 
@@ -1338,23 +1456,25 @@ class HypergraphQuery:
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
     ) -> list[dict]:
-        """Broad search: combines graph traversal with full-text search.
+        """Broad search: combines graph traversal, paragraph regex, and BM25.
 
-        Unlike resolve_question_with_feedback(), this method ALWAYS searches
-        broadly from the start using three parallel discovery channels:
+        Uses four parallel discovery channels fused with Reciprocal Rank
+        Fusion (RRF) for robust ranking without manual score calibration:
 
-        1. Graph traversal — finds docs linked to classified sections via
-           hyperedges (reuses resolve_question_ranked).
-        2. Paragraph-reference text search — finds docs that MENTION the
-           classified paragraphs in their text body, even without hyperedge
-           links.
-        3. Keyword text search — finds docs matching keywords (with synonym
-           expansion) in label, snippet, and full text with differentiated
-           scoring.
+        1. **Graph traversal** — finds docs linked to classified sections
+           via hyperedges (reuses resolve_question_ranked).
+        2. **Paragraph-reference text search** — finds docs that MENTION
+           the classified paragraphs in their text body, even without
+           hyperedge links.
+        3. **Keyword text search** — boolean keyword matching with synonym
+           expansion (legacy channel, provides exact-match recall).
+        4. **BM25 search** — full-text BM25Okapi ranking with Norwegian
+           Snowball stemming.  Handles morphological variation (bygge/
+           bygget/bygning) and provides TF-IDF-weighted scoring.
 
-        Scores are additive across channels, so documents found by multiple
-        channels rank highest.  Gap-based cutoff and tier enrichment are
-        applied identically to resolve_question_with_feedback().
+        Channels are fused using RRF (k=60), so documents found by
+        multiple channels naturally rank highest without requiring
+        manually calibrated score weights.
 
         Args:
             section_ids: Classified section IDs, e.g. ["lov:pbl§30-5", ...]
@@ -1367,33 +1487,47 @@ class HypergraphQuery:
 
         Returns:
             List of document dicts with 'relevance_score', 'graph_score',
-            'text_score', 'matched_sections', and enriched content fields.
+            'text_score', 'bm25_score', 'matched_sections', and enriched
+            content fields.
         """
-        import logging
         logger = logging.getLogger(__name__)
 
-        # ── Channel 1: Graph-only (no keywords — we handle those ourselves) ──
+        from byggsok.search import rrf_fuse
+
+        # ── Channel 1: Graph traversal ──
         graph_results = self.resolve_question_ranked(
             section_ids, theme_ids, keywords=None, limit=999,
         )
 
-        scored: dict[str, dict] = {}
+        # Collect all doc metadata keyed by dedup key
+        doc_meta: dict[str, dict] = {}
         for r in graph_results:
             dk = self._dedup_key(r["id"])
-            scored[dk] = {
+            doc_meta[dk] = {
                 "doc": r,
                 "graph_score": r.get("relevance_score", 0),
                 "text_score": 0,
+                "bm25_score": 0.0,
+                "matched_sections": r.get("matched_sections", []),
             }
 
-        # ── Channels 2+3: Single-pass text scan ──
+        # Build graph rank list for RRF
+        graph_ranked: list[tuple[str, float]] = [
+            (self._dedup_key(r["id"]), float(r.get("relevance_score", 0)))
+            for r in graph_results
+            if r.get("relevance_score", 0) > 0
+        ]
+
+        # ── Channels 2+3: Paragraph refs + keyword (legacy boolean) ──
         para_patterns = self._section_patterns(section_ids)
         kw_patterns = [
             re.compile(re.escape(kw), re.IGNORECASE)
             for kw in _expand_keywords(keywords or [])
         ]
 
+        text_ranked: list[tuple[str, float]] = []
         if para_patterns or kw_patterns:
+            text_scores: list[tuple[str, float]] = []
             for doc_node in self._nodes_by_type.get("document", []):
                 dk = self._dedup_key(doc_node["id"])
                 label = doc_node.get("label", "")
@@ -1404,9 +1538,6 @@ class HypergraphQuery:
                 para_hits = sum(1 for p in para_patterns if p.search(full_text))
 
                 # Channel 3: Keyword hits (differentiated by field)
-                # Cap kw_label to prevent synonym-stacking dominance:
-                # e.g. "ulovlig"→"ulovlighet"→"ulovlighetsoppfølging" all
-                # matching the same label would otherwise give 3×5=15 points.
                 kw_label = min(
                     sum(1 for p in kw_patterns if p.search(label)), 2
                 )
@@ -1425,40 +1556,105 @@ class HypergraphQuery:
                 )
 
                 if text_score > 0:
-                    if dk in scored:
-                        scored[dk]["text_score"] = text_score
-                    else:
-                        scored[dk] = {
+                    text_scores.append((dk, float(text_score)))
+                    # Ensure doc metadata exists
+                    if dk not in doc_meta:
+                        doc_meta[dk] = {
                             "doc": dict(doc_node),
                             "graph_score": 0,
-                            "text_score": text_score,
+                            "text_score": 0,
+                            "bm25_score": 0.0,
+                            "matched_sections": [],
                         }
+                    doc_meta[dk]["text_score"] = text_score
 
-        # ── Combine, sort, cutoff, enrich ──
-        results: list[dict] = []
-        for entry in scored.values():
-            doc = entry["doc"]
-            doc["relevance_score"] = entry["graph_score"] + entry["text_score"]
-            doc["graph_score"] = entry["graph_score"]
-            doc["text_score"] = entry["text_score"]
-            doc.setdefault("matched_sections", [])
-            results.append(doc)
+            text_scores.sort(key=lambda x: x[1], reverse=True)
+            text_ranked = text_scores
 
-        if not results:
+        # ── Channel 4: BM25 with Norwegian stemming ──
+        bm25_ranked: list[tuple[str, float]] = []
+        if keywords:
+            query_str = " ".join(keywords)
+            raw_bm25 = self.bm25_search(query_str, top_k=80)
+            for doc_id, bm25_score in raw_bm25:
+                dk = self._dedup_key(doc_id)
+                bm25_ranked.append((dk, bm25_score))
+                if dk not in doc_meta:
+                    node = self._nodes_by_id.get(doc_id)
+                    if node:
+                        doc_meta[dk] = {
+                            "doc": dict(node),
+                            "graph_score": 0,
+                            "text_score": 0,
+                            "bm25_score": bm25_score,
+                            "matched_sections": [],
+                        }
+                else:
+                    doc_meta[dk]["bm25_score"] = bm25_score
+            logger.info(
+                "BM25-kanal: %d treff for «%s»", len(bm25_ranked), query_str
+            )
+
+        # ── Channel 5: Semantic embedding search (if cache available) ──
+        embedding_ranked: list[tuple[str, float]] = []
+        if keywords:
+            query_str = " ".join(keywords)
+            raw_emb = self.embedding_search(query_str, top_k=50)
+            # Filter to document nodes only (skip law_section embeddings)
+            for doc_id, sim in raw_emb:
+                dk = self._dedup_key(doc_id)
+                node = self._nodes_by_id.get(doc_id)
+                if not node or node.get("type") != "document":
+                    continue
+                embedding_ranked.append((dk, sim))
+                if dk not in doc_meta:
+                    doc_meta[dk] = {
+                        "doc": dict(node),
+                        "graph_score": 0,
+                        "text_score": 0,
+                        "bm25_score": 0.0,
+                        "matched_sections": [],
+                    }
+            if embedding_ranked:
+                logger.info(
+                    "Embedding-kanal: %d treff for «%s»",
+                    len(embedding_ranked), query_str,
+                )
+
+        # ── RRF Fusion ──
+        # Collect non-empty rank lists for fusion
+        rank_lists = [
+            rl for rl in
+            [graph_ranked, text_ranked, bm25_ranked, embedding_ranked]
+            if rl
+        ]
+
+        if not rank_lists:
             logger.info("Broad: ingen resultater, faller tilbake til resolve_sections")
             return self.resolve_sections(section_ids)
+
+        fused_scores = rrf_fuse(*rank_lists, k=60)
+
+        # ── Build results ──
+        results: list[dict] = []
+        for dk, rrf_score in fused_scores.items():
+            if dk not in doc_meta:
+                continue
+            meta = doc_meta[dk]
+            doc = meta["doc"]
+            doc["relevance_score"] = round(rrf_score * 1000)  # scale for readability
+            doc["rrf_score"] = rrf_score
+            doc["graph_score"] = meta["graph_score"]
+            doc["text_score"] = meta["text_score"]
+            doc["bm25_score"] = meta["bm25_score"]
+            doc.setdefault("matched_sections", meta.get("matched_sections", []))
+            results.append(doc)
 
         results.sort(key=lambda d: d["relevance_score"], reverse=True)
         cutoff = self._find_gap_cutoff(results, min_results=5, max_results=limit)
         top = results[:cutoff]
 
         # ── Section-balanced injection ──
-        # When multiple sections are classified, ensure each section has
-        # minimum representation in the output.  Without this, a section
-        # with many linked documents (e.g. §32-1 with 45 docs) can
-        # completely drown out a section with fewer docs (e.g. §21-3
-        # with 14 docs).  Injected docs replace the lowest-scoring docs
-        # to keep the total within limit.
         _MIN_PER_SECTION = 3
         if len(section_ids) > 1:
             top_ids = {self._dedup_key(r["id"]) for r in top}
@@ -1481,9 +1677,7 @@ class HypergraphQuery:
                     top_ids.add(self._dedup_key(r["id"]))
             if injected:
                 injected_ids = {self._dedup_key(r["id"]) for r in injected}
-                # Remove lowest-scoring non-injected docs to make room
                 while len(top) + len(injected) > limit:
-                    # Pop lowest-scoring non-injected doc
                     for idx in range(len(top) - 1, -1, -1):
                         if self._dedup_key(top[idx]["id"]) not in injected_ids:
                             top.pop(idx)
@@ -1501,9 +1695,10 @@ class HypergraphQuery:
             )
 
         logger.info(
-            "Broad: %d graf-kandidater + tekstsøk → %d unike → %d etter cutoff "
-            "(score %d-%d)",
-            len(graph_results), len(scored), len(top),
+            "Broad: %d graf + %d tekst + %d bm25 → %d unike → %d etter cutoff "
+            "(score %d–%d)",
+            len(graph_ranked), len(text_ranked), len(bm25_ranked),
+            len(doc_meta), len(top),
             top[0]["relevance_score"] if top else 0,
             top[-1]["relevance_score"] if top else 0,
         )
