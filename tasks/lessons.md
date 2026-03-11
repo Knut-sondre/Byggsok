@@ -41,3 +41,23 @@ tokens — uproblematisk for hovedkonteksten.
 **Regel:** Ikke kast innhold som allerede er tier-inndelt og beriket.
 `resolve_question_with_feedback()` har innebygd begrensning (8k per doc,
 max 15 docs, gap-basert cutoff). Bruk innholdet direkte.
+
+## 2026-03-11: Manglende § 31-2 i klassifisering av spørsmål om eksisterende byggverk
+
+**Problem:** Ved spørsmål om solcellepanel på eksisterende tak og grensen
+for relevante krav i konstruksjonssikkerhet, ble PBL § 31-2 ikke inkludert
+i klassifiseringen. Tolkningsuttalelsene 22/4185-2 og 22/6880-2 — som
+inneholder nøkkelprinsippet «oppfyllelsen av de aktuelle kravene må ha en
+påviselig effekt i forhold til formålet med kravet» — ble ikke funnet i
+første runde.
+
+**Årsak:** Klassifiseringen fokuserte på TEK17-paragrafer (§ 10-1, § 10-2)
+og søknadsplikt (§ 20-1, § 20-5, SAK10 § 4-1), men overså § 31-2 som er
+bestemmelsen som regulerer *hvilke krav som gjelder* ved tiltak på
+eksisterende byggverk.
+
+**Regel:** Når spørsmålet gjelder tiltak på **eksisterende byggverk**,
+skal PBL § 31-2 ALLTID inkluderes i klassifiseringen. Nøkkelord som
+utløser dette: «eksisterende», «takkonstruksjon», «relevante krav»,
+«grensen for krav», «hvilke krav gjelder». § 31-2 er portbestemmelsen
+som avgjør rekkevidden av tekniske krav ved arbeid på eksisterende bygg.
