@@ -2252,6 +2252,98 @@ def patch_missing_concepts(hyperedges: list, nodes: dict) -> int:
     return added
 
 
+def inject_hierarchy_edges(nodes: dict, hyperedges: list, paragraph_index: dict) -> int:
+    """Add implementerer/implementert-av edges from regulation_hierarchy.yaml.
+
+    For each section_implements mapping in the hierarchy file, ensures that
+    hyperedges referencing either the PBL section or the implementing
+    regulation section also include the counterpart with the appropriate
+    directional relation type:
+
+    - PBL → regulation: 'implementert-av' (the PBL section IS implemented BY the reg section)
+    - regulation → PBL: 'implementerer' (the reg section IMPLEMENTS the PBL section)
+
+    This is more precise than the existing 'utfyller' edges from
+    enrich_cross_law_refs_pbl_sak10/tek17, which are bidirectional.
+
+    Also updates the paragraph_index for any new section↔document connections.
+
+    Returns:
+        Number of new section entries added to hyperedges.
+    """
+    hierarchy_path = DATA_DIR / "regulation_hierarchy.yaml"
+    if not hierarchy_path.exists():
+        print("  WARN: regulation_hierarchy.yaml not found, skipping hierarchy edges",
+              file=sys.stderr)
+        return 0
+
+    with open(hierarchy_path, "r", encoding="utf-8") as f:
+        hierarchy = yaml.safe_load(f)
+
+    added = 0
+
+    for reg_id, reg in hierarchy.get("regulations", {}).items():
+        for reg_sec, mapping in reg.get("section_implements", {}).items():
+            reg_node_id = f"lov:{reg_id}§{reg_sec}"
+            pbl_secs = [f"lov:pbl§{s}" for s in mapping.get("pbl", [])]
+
+            # Ensure regulation section node exists
+            if reg_node_id not in nodes:
+                nodes[reg_node_id] = {
+                    "id": reg_node_id,
+                    "type": "law_section",
+                    "law": reg_id,
+                    "section": reg_sec,
+                    "label": _section_label(reg_id, reg_sec),
+                }
+
+            for pbl_node_id in pbl_secs:
+                pbl_sec = pbl_node_id.replace("lov:pbl§", "")
+
+                # Ensure PBL section node exists
+                if pbl_node_id not in nodes:
+                    nodes[pbl_node_id] = {
+                        "id": pbl_node_id,
+                        "type": "law_section",
+                        "law": "pbl",
+                        "section": pbl_sec,
+                        "label": _section_label("pbl", pbl_sec),
+                    }
+
+                # For each hyperedge referencing the PBL section,
+                # add the regulation section with 'implementert-av'
+                for edge in hyperedges:
+                    existing_ids = {s["id"] for s in edge.get("sections", [])}
+
+                    if pbl_node_id in existing_ids and reg_node_id not in existing_ids:
+                        edge["sections"].append({
+                            "id": reg_node_id,
+                            "relation": "implementert-av",
+                        })
+                        # Update paragraph index
+                        paragraph_index.setdefault(reg_node_id, [])
+                        doc_id = edge.get("document")
+                        if doc_id and doc_id not in paragraph_index[reg_node_id]:
+                            paragraph_index[reg_node_id].append(doc_id)
+                        added += 1
+
+                    # For each hyperedge referencing the regulation section,
+                    # add the PBL section with 'implementerer'
+                    if reg_node_id in existing_ids and pbl_node_id not in existing_ids:
+                        edge["sections"].append({
+                            "id": pbl_node_id,
+                            "relation": "implementerer",
+                        })
+                        # Update paragraph index
+                        paragraph_index.setdefault(pbl_node_id, [])
+                        doc_id = edge.get("document")
+                        if doc_id and doc_id not in paragraph_index[pbl_node_id]:
+                            paragraph_index[pbl_node_id].append(doc_id)
+                        added += 1
+
+    return added
+
+
 def build_hypergraph():
     """Main builder function — processes all law sources."""
     nodes = {}
@@ -2326,6 +2418,10 @@ def build_hypergraph():
     # --- PBL ↔ TEK17 cross-law enrichment ---
     pbl_tek17_added = enrich_cross_law_refs_pbl_tek17(hyperedges, nodes)
     print(f"  PBL↔TEK17 enrichment: {pbl_tek17_added} new connections added")
+
+    # --- Hierarchy edges (implementerer/implementert-av from regulation_hierarchy.yaml) ---
+    hierarchy_added = inject_hierarchy_edges(nodes, hyperedges, paragraph_index)
+    print(f"  Hierarchy edges: {hierarchy_added} implementerer/implementert-av edges added")
 
     # --- Manual concept patches for documents missing regex-detectable concepts ---
     patched = patch_missing_concepts(hyperedges, nodes)
