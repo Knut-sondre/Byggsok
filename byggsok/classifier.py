@@ -66,6 +66,8 @@ STRUCTURE_FILES = {
     "tek17": DATA_DIR / "tek17_struktur.yaml",
 }
 
+HIERARCHY_FILE = DATA_DIR / "regulation_hierarchy.yaml"
+
 LAW_LABELS = {
     "pbl": "Plan- og bygningsloven (PBL)",
     "sak10": "Byggesaksforskriften (SAK10)",
@@ -377,11 +379,19 @@ skal du identifisere hvilke lovparagrafer som er mest relevante.
 Nedenfor er en komplett liste over alle paragrafer i Plan- og bygningsloven (PBL),
 Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
+VIKTIG OM RETTSKILDEHIERARKIET:
+PBL er hovedloven med generelle bestemmelser. SAK10 og TEK17 er forskrifter
+som inneholder de operative detaljreglene. For spørsmål om praktiske regler
+(unntak, krav, prosedyrer) ligger svaret oftest i forskriften, ikke i PBL.
+Marker-linjene (→) i listen viser hvilke forskriftskapitler som utdyper
+hvilke PBL-kapitler. Foretrekk den mest spesifikke forskriftsparagrafen.
+
 {section_list}
 
 INSTRUKSJONER:
 - Returner 1-5 paragrafer som er mest relevante for brukerens spørsmål.
 - Ranger dem med den viktigste først.
+- For operative spørsmål: foretrekk SAK10/TEK17-paragrafer over generelle PBL-paragrafer.
 - Bruk formatet: ["lov:pbl§20-5", "lov:sak10§4-1"]
 - Returner KUN en JSON-array med strenger. Ingen annen tekst.
 - Hvis spørsmålet ikke handler om byggesak, returner en tom array: []
@@ -397,23 +407,148 @@ def _load_structure(law_id: str) -> dict:
         return yaml.safe_load(f)
 
 
+def _load_hierarchy() -> dict | None:
+    """Load the regulation hierarchy file, or return None if unavailable."""
+    if yaml is None or not HIERARCHY_FILE.exists():
+        return None
+    try:
+        with open(HIERARCHY_FILE, "r", encoding="utf-8") as f:
+            return yaml.safe_load(f)
+    except Exception:
+        logger.warning("Kunne ikke laste %s", HIERARCHY_FILE)
+        return None
+
+
+def _build_hierarchy_indexes(hierarchy: dict) -> tuple[dict, dict, dict]:
+    """Build lookup tables from the hierarchy data.
+
+    Returns:
+        (pbl_chapter_hints, pbl_section_hints, reg_chapter_hints)
+
+        pbl_chapter_hints: {pbl_chapter_num: [hint_strings]}
+            e.g. {20: ["→ Operative regler: SAK10 kap. 2-4 (...)"]}
+
+        pbl_section_hints: {pbl_section_num: [hint_strings]}
+            e.g. {"20-5": ["→ Se SAK10 § 4-1 for konkrete unntak ..."]}
+
+        reg_chapter_hints: {(reg_id, chapter_num): hint_string}
+            e.g. {("sak10", 4): "→ Implementerer PBL § 20-5 ..."}
+    """
+    pbl_ch_hints: dict[int, list[str]] = {}
+    pbl_sec_hints: dict[str, list[str]] = {}
+    reg_ch_hints: dict[tuple[str, int], str] = {}
+    reg_header_hints: dict[str, str] = {}
+
+    for reg_id, reg in hierarchy.get("regulations", {}).items():
+        short = reg.get("short", reg_id.upper())
+        hjemmel_chapters = reg.get("hjemmel_chapters", [])
+        hjemmel_sections = reg.get("hjemmel_sections", [])
+
+        # Regulation-level header hint
+        ch_str = ", ".join(str(c) for c in hjemmel_chapters)
+        sec_str = ", ".join(f"§ {s}" for s in hjemmel_sections)
+        parts = [f"kap. {ch_str}"]
+        if sec_str:
+            parts.append(sec_str)
+        reg_header_hints[reg_id] = (
+            f"  ⬆ Forskrift til PBL — hjemmel i {', '.join(parts)}"
+        )
+
+        # Chapter-level: which PBL chapters does each regulation chapter implement?
+        # Group by PBL chapter → list of (reg, chapter_range, description)
+        ch_impl = reg.get("chapter_implements", {})
+        pbl_to_reg_chapters: dict[int, list[tuple[str, int, str]]] = {}
+        for ch_num, ch_map in ch_impl.items():
+            ch_num_int = int(ch_num)
+            desc = ch_map.get("description", "")
+            for pbl_ch in ch_map.get("pbl_chapters", []):
+                pbl_to_reg_chapters.setdefault(pbl_ch, []).append(
+                    (short, ch_num_int, desc)
+                )
+
+            # Reverse: regulation chapter → PBL chapter hint
+            pbl_refs = ch_map.get("pbl_chapters", [])
+            if pbl_refs:
+                pbl_ref_str = ", ".join(str(c) for c in pbl_refs)
+                reg_ch_hints[(reg_id, ch_num_int)] = (
+                    f"  → Implementerer PBL kap. {pbl_ref_str} — {desc}"
+                )
+
+        for pbl_ch, entries in pbl_to_reg_chapters.items():
+            # Group consecutive chapter numbers for compact display
+            ch_nums = sorted(set(e[1] for e in entries))
+            if len(ch_nums) > 2:
+                ch_range = f"{ch_nums[0]}-{ch_nums[-1]}"
+            else:
+                ch_range = ", ".join(str(c) for c in ch_nums)
+            descriptions = "; ".join(
+                e[2] for e in entries if e[2]
+            )
+            hint = f"  → Operative regler: {short} kap. {ch_range}"
+            if descriptions:
+                hint += f" ({descriptions})"
+            pbl_ch_hints.setdefault(pbl_ch, []).append(hint)
+
+        # Section-level: which regulation sections implement which PBL sections?
+        for reg_sec, mapping in reg.get("section_implements", {}).items():
+            desc = mapping.get("description", "")
+            for pbl_sec in mapping.get("pbl", []):
+                hint = f"    → Se {short} § {reg_sec}"
+                if desc:
+                    hint += f": {desc}"
+                pbl_sec_hints.setdefault(pbl_sec, []).append(hint)
+
+    return pbl_ch_hints, pbl_sec_hints, (reg_ch_hints, reg_header_hints)
+
+
 def build_section_context() -> str:
     """Build the full section list for the system prompt.
 
-    Returns a formatted string with all sections grouped by law and chapter.
+    Returns a formatted string with all sections grouped by law and chapter,
+    enriched with hierarchy hints from regulation_hierarchy.yaml.
     """
+    hierarchy = _load_hierarchy()
+    pbl_ch_hints: dict[int, list[str]] = {}
+    pbl_sec_hints: dict[str, list[str]] = {}
+    reg_ch_hints: dict[tuple[str, int], str] = {}
+    reg_header_hints: dict[str, str] = {}
+
+    if hierarchy:
+        pbl_ch_hints, pbl_sec_hints, (reg_ch_hints, reg_header_hints) = (
+            _build_hierarchy_indexes(hierarchy)
+        )
+
     lines: list[str] = []
     for law_id in ("pbl", "sak10", "tek17"):
         data = _load_structure(law_id)
         label = LAW_LABELS[law_id]
         lines.append(f"=== {label} ===")
 
+        # Add regulation-level header hint (e.g. "⬆ Forskrift til PBL")
+        if law_id in reg_header_hints:
+            lines.append(reg_header_hints[law_id])
+
         chapters = data.get("chapters", {})
         for ch_num in sorted(chapters.keys(), key=lambda x: int(x)):
             ch = chapters[ch_num]
             lines.append(f"Kap. {ch_num}: {ch['title']}")
+
+            # Add regulation chapter → PBL hint
+            if (law_id, int(ch_num)) in reg_ch_hints:
+                lines.append(reg_ch_hints[(law_id, int(ch_num))])
+
+            # Add PBL chapter → regulation hints
+            if law_id == "pbl" and int(ch_num) in pbl_ch_hints:
+                for hint in pbl_ch_hints[int(ch_num)]:
+                    lines.append(hint)
+
             for sec_num, sec_title in ch.get("sections", {}).items():
                 lines.append(f"  {law_id} § {sec_num}: {sec_title}")
+
+                # Add PBL section → regulation section hints
+                if law_id == "pbl" and sec_num in pbl_sec_hints:
+                    for hint in pbl_sec_hints[sec_num]:
+                        lines.append(hint)
 
         lines.append("")
 
