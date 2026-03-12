@@ -166,13 +166,46 @@ def build_chapter_context() -> str:
 
     Returns a hierarchical view of all laws with Del → Kap structure
     and curated keywords per chapter for disambiguation.
+    Enriched with hierarchy hints from regulation_hierarchy.yaml.
     """
+    hierarchy = _load_hierarchy()
+
+    # Build reverse mapping: PBL chapter → [(reg_short, reg_chapters, desc)]
+    pbl_ch_to_regs: dict[int, list[tuple[str, list[int], str]]] = {}
+    reg_headers: dict[str, str] = {}  # reg_id → header hint
+    reg_ch_to_pbl: dict[tuple[str, int], str] = {}  # (reg_id, ch) → hint
+
+    if hierarchy:
+        for reg_id, reg in hierarchy.get("regulations", {}).items():
+            short = reg.get("short", reg_id.upper())
+            hjemmel_ch = reg.get("hjemmel_chapters", [])
+            reg_headers[reg_id] = (
+                f"  ⬆ Forskrift til PBL (hjemmel kap. "
+                f"{', '.join(str(c) for c in hjemmel_ch)})"
+            )
+            for ch_num, ch_map in reg.get("chapter_implements", {}).items():
+                ch_int = int(ch_num)
+                desc = ch_map.get("description", "")
+                for pbl_ch in ch_map.get("pbl_chapters", []):
+                    pbl_ch_to_regs.setdefault(pbl_ch, []).append(
+                        (short, [ch_int], desc)
+                    )
+                pbl_refs = ch_map.get("pbl_chapters", [])
+                if pbl_refs:
+                    reg_ch_to_pbl[(reg_id, ch_int)] = (
+                        f" [→PBL kap.{','.join(str(c) for c in pbl_refs)}]"
+                    )
+
     lines: list[str] = []
     for law_id in ("pbl", "sak10", "tek17"):
         data = _load_structure(law_id)
         parts = data.get("parts", {})
         chapters = data.get("chapters", {})
         lines.append(f"=== {LAW_LABELS[law_id]} ===")
+
+        # Regulation header hint
+        if law_id in reg_headers:
+            lines.append(reg_headers[law_id])
 
         if parts:
             for p_num in sorted(parts.keys()):
@@ -182,13 +215,27 @@ def build_chapter_context() -> str:
                     ch = chapters.get(cn, {})
                     kw = CHAPTER_KEYWORDS.get((law_id, cn), "")
                     kw_str = f" — {kw}" if kw else ""
-                    lines.append(f"  Kap {cn}: {ch.get('title', '?')}{kw_str}")
+                    # Add hierarchy suffix for regulation chapters
+                    hier = reg_ch_to_pbl.get((law_id, cn), "")
+                    lines.append(
+                        f"  Kap {cn}: {ch.get('title', '?')}{kw_str}{hier}"
+                    )
         else:
             for cn in sorted(chapters.keys(), key=lambda x: int(x)):
                 ch = chapters[cn]
                 kw = CHAPTER_KEYWORDS.get((law_id, cn), "")
                 kw_str = f" — {kw}" if kw else ""
-                lines.append(f"  Kap {cn}: {ch.get('title', '?')}{kw_str}")
+                hier = reg_ch_to_pbl.get((law_id, cn), "")
+                lines.append(
+                    f"  Kap {cn}: {ch.get('title', '?')}{kw_str}{hier}"
+                )
+
+        # After PBL chapters, add a summary of implementing regulations
+        if law_id == "pbl" and pbl_ch_to_regs:
+            lines.append("  ---")
+            lines.append(
+                "  NB: For operative regler, se SAK10 (prosedyre) og TEK17 (teknikk)"
+            )
 
         lines.append("")
     return "\n".join(lines)
@@ -282,7 +329,32 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
 
     Shows all sections with title, cross-references, and key legal terms
     extracted from the legal text in lovdata_cache.
+    Enriched with hierarchy hints showing implementing regulation sections.
     """
+    hierarchy = _load_hierarchy()
+
+    # Build PBL section → implementing regulation section hints
+    pbl_sec_hints: dict[str, list[str]] = {}
+    reg_ch_hints: dict[tuple[str, int], str] = {}
+    if hierarchy:
+        for reg_id, reg in hierarchy.get("regulations", {}).items():
+            short = reg.get("short", reg_id.upper())
+            # Section-level hints
+            for reg_sec, mapping in reg.get("section_implements", {}).items():
+                desc = mapping.get("description", "")
+                for pbl_sec in mapping.get("pbl", []):
+                    hint = f"    → {short} § {reg_sec}: {desc}"
+                    pbl_sec_hints.setdefault(pbl_sec, []).append(hint)
+            # Chapter-level hints for regulation chapters
+            for ch_num, ch_map in reg.get("chapter_implements", {}).items():
+                pbl_refs = ch_map.get("pbl_chapters", [])
+                desc = ch_map.get("description", "")
+                if pbl_refs:
+                    reg_ch_hints[(reg_id, int(ch_num))] = (
+                        f"  → Implementerer PBL kap. "
+                        f"{', '.join(str(c) for c in pbl_refs)} — {desc}"
+                    )
+
     lines: list[str] = []
     caches: dict[str, dict[str, dict]] = {}
 
@@ -297,6 +369,12 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
             continue
 
         lines.append(f"Kap {ch_num}: {ch['title']} ({law_id.upper()})")
+
+        # Add regulation chapter → PBL hint
+        ch_hint = reg_ch_hints.get((law_id, ch_num))
+        if ch_hint:
+            lines.append(ch_hint)
+
         for sec_num, sec_title in ch.get("sections", {}).items():
             sec_data = cache.get(sec_num, {})
             ft = sec_data.get("full_text", "")
@@ -311,6 +389,11 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
 
             suffix = f"  ({'; '.join(extras)})" if extras else ""
             lines.append(f"  § {sec_num}: {sec_title}{suffix}")
+
+            # Add PBL section → regulation section hints
+            if law_id == "pbl" and sec_num in pbl_sec_hints:
+                for hint in pbl_sec_hints[sec_num]:
+                    lines.append(hint)
         lines.append("")
 
     return "\n".join(lines)
