@@ -20,8 +20,14 @@ import re
 from pathlib import Path
 from typing import Any
 
+try:
+    import yaml
+except ImportError:
+    yaml = None  # type: ignore[assignment]
+
 
 DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
+_HIERARCHY_FILE = Path(__file__).resolve().parent.parent / "data" / "regulation_hierarchy.yaml"
 
 # Tier 1 content extraction: head+conclusion for long documents.
 # Section markers that typically introduce the legal conclusion or decision.
@@ -143,6 +149,139 @@ class HypergraphQuery:
                 self._ref_to_doc_id[ref] = node["id"]
                 # Also index normalized forms: 08/2303-11 → 08_2303-11
                 self._ref_to_doc_id[ref.replace("/", "_")] = node["id"]
+
+        # Lazy hierarchy data — loaded once on first use.
+        self._hierarchy: dict | None = None
+        self._hierarchy_loaded = False
+        # Indexes built from hierarchy: PBL section → implementing regulation sections
+        self._pbl_to_reg_sections: dict[str, list[str]] = {}
+        # PBL chapter → implementing regulation sections (all sections in reg chapter)
+        self._pbl_ch_to_reg_sections: dict[int, list[str]] = {}
+        # Set of regulation section IDs that implement a PBL section
+        self._implementing_reg_ids: set[str] = set()
+        # Signal words from hierarchy chapters: keyword → list of regulation section IDs
+        self._signal_word_index: dict[str, list[str]] = {}
+
+    def _ensure_hierarchy(self) -> dict | None:
+        """Load and cache the regulation hierarchy YAML.
+
+        Returns the hierarchy dict or None if unavailable.
+        Builds all derivative indexes on first call.
+        """
+        if self._hierarchy_loaded:
+            return self._hierarchy
+        self._hierarchy_loaded = True
+
+        if yaml is None or not _HIERARCHY_FILE.exists():
+            return None
+
+        try:
+            with open(_HIERARCHY_FILE, "r", encoding="utf-8") as f:
+                self._hierarchy = yaml.safe_load(f)
+        except Exception:
+            logging.getLogger(__name__).warning(
+                "Kunne ikke laste %s", _HIERARCHY_FILE
+            )
+            return None
+
+        # Build indexes
+        for reg_id, reg in self._hierarchy.get("regulations", {}).items():
+            # Section-level: PBL § X → [reg § Y, ...]
+            for reg_sec, mapping in reg.get("section_implements", {}).items():
+                full_reg_id = f"lov:{reg_id}§{reg_sec}"
+                self._implementing_reg_ids.add(full_reg_id)
+                for pbl_sec in mapping.get("pbl", []):
+                    pbl_full = f"lov:pbl§{pbl_sec}"
+                    self._pbl_to_reg_sections.setdefault(pbl_full, []).append(
+                        full_reg_id
+                    )
+
+            # Chapter-level: PBL kap → all sections in that reg chapter
+            ch_impl = reg.get("chapter_implements", {})
+            for ch_num, ch_map in ch_impl.items():
+                # Collect all section IDs in this regulation chapter
+                reg_ch_sections = [
+                    f"lov:{reg_id}§{sec}"
+                    for sec in reg.get("section_implements", {})
+                    if sec.split("-")[0] == str(ch_num)
+                ]
+
+                for pbl_ch in ch_map.get("pbl_chapters", []):
+                    self._pbl_ch_to_reg_sections.setdefault(pbl_ch, []).extend(
+                        reg_ch_sections
+                    )
+
+                # Signal words index
+                for word in ch_map.get("signal_words", []):
+                    word_lower = word.lower()
+                    self._signal_word_index.setdefault(word_lower, []).extend(
+                        reg_ch_sections
+                    )
+
+        return self._hierarchy
+
+    def _expand_with_hierarchy(self, section_ids: list[str]) -> list[str]:
+        """Expand PBL sections with implementing regulation sections.
+
+        Given classified PBL sections, finds the corresponding SAK10/TEK17
+        sections that implement them (using regulation_hierarchy.yaml).
+
+        Direction: lov → forskrift ONLY (never the reverse).
+        Deduplicates and preserves original sections at the front.
+
+        Args:
+            section_ids: Classified section IDs, e.g. ["lov:pbl§20-5"]
+
+        Returns:
+            Expanded list with original sections followed by implementing
+            regulation sections, e.g. ["lov:pbl§20-5", "lov:sak10§4-1", ...]
+        """
+        self._ensure_hierarchy()
+        if not self._pbl_to_reg_sections:
+            return section_ids
+
+        expanded = list(section_ids)
+        seen = set(section_ids)
+
+        for sec_id in section_ids:
+            # Only expand PBL sections (lov → forskrift direction)
+            if not sec_id.startswith("lov:pbl§"):
+                continue
+
+            # Direct section-level mappings
+            for reg_sec in self._pbl_to_reg_sections.get(sec_id, []):
+                if reg_sec not in seen and reg_sec in self._nodes_by_id:
+                    expanded.append(reg_sec)
+                    seen.add(reg_sec)
+
+        return expanded
+
+    def _signal_word_sections(self, keywords: list[str]) -> list[str]:
+        """Find regulation sections matching signal words from keywords.
+
+        Uses the signal_words index from regulation_hierarchy.yaml to
+        identify regulation sections that are relevant based on keyword
+        matches, even before full classification.
+
+        Args:
+            keywords: Search terms from the user question.
+
+        Returns:
+            List of regulation section IDs matching signal words.
+        """
+        self._ensure_hierarchy()
+        if not self._signal_word_index:
+            return []
+
+        matched: list[str] = []
+        seen: set[str] = set()
+        for kw in keywords:
+            kw_lower = kw.lower()
+            for sec_id in self._signal_word_index.get(kw_lower, []):
+                if sec_id not in seen and sec_id in self._nodes_by_id:
+                    matched.append(sec_id)
+                    seen.add(sec_id)
+        return matched
 
     # ---- Node access ----
 
@@ -1067,7 +1206,7 @@ class HypergraphQuery:
                 for t in theme_ids
             }
 
-        # Relation weights
+        # Relation weights — base values
         RELATION_WEIGHT = {
             "tolker": 3,
             "hjemmel": 2,
@@ -1077,6 +1216,11 @@ class HypergraphQuery:
             "refererer": 0,
             "forarbeid-til": 1,
         }
+
+        # Contextual boost: "utfyller" gets weight 3 when the section is
+        # an implementing regulation section for a classified PBL section.
+        self._ensure_hierarchy()
+        hierarchy_expanded_ids = self._implementing_reg_ids & target_sections
 
         # Collect candidate documents from all classified sections.
         # Track processed edges per document to avoid double-counting when
@@ -1115,12 +1259,17 @@ class HypergraphQuery:
                 entry["overlap"] = len(entry["matched_sections"])
 
                 # 2. Relation type score (sum of weights for matched sections)
+                #    Contextual boost: utfyller gets 3 (instead of 1) when
+                #    the section is an implementing regulation section.
                 rel_sum = 0
                 for s in edge.get("sections", []):
                     s_id = s["id"] if isinstance(s, dict) else s
                     if s_id in target_sections:
                         rel = s.get("relation", "refererer") if isinstance(s, dict) else "refererer"
-                        rel_sum += RELATION_WEIGHT.get(rel, 0)
+                        weight = RELATION_WEIGHT.get(rel, 0)
+                        if rel == "utfyller" and hierarchy_expanded_ids:
+                            weight = 3
+                        rel_sum += weight
                 entry["relation_score"] += rel_sum
 
                 # 3. Theme match (max across edges)
@@ -1456,9 +1605,9 @@ class HypergraphQuery:
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
     ) -> list[dict]:
-        """Broad search: combines graph traversal, paragraph regex, and BM25.
+        """Broad search: combines graph traversal, paragraph regex, BM25, and hierarchy.
 
-        Uses four parallel discovery channels fused with Reciprocal Rank
+        Uses six parallel discovery channels fused with Reciprocal Rank
         Fusion (RRF) for robust ranking without manual score calibration:
 
         1. **Graph traversal** — finds docs linked to classified sections
@@ -1471,6 +1620,11 @@ class HypergraphQuery:
         4. **BM25 search** — full-text BM25Okapi ranking with Norwegian
            Snowball stemming.  Handles morphological variation (bygge/
            bygget/bygning) and provides TF-IDF-weighted scoring.
+        5. **Semantic embedding search** — cosine similarity over
+           pre-computed document embeddings.
+        6. **Hierarchy channel** — when classified PBL sections have
+           implementing regulation sections (SAK10/TEK17), documents
+           linked to those regulation sections get extra RRF contribution.
 
         Channels are fused using RRF (k=60), so documents found by
         multiple channels naturally rank highest without requiring
@@ -1494,9 +1648,33 @@ class HypergraphQuery:
 
         from byggsok.search import rrf_fuse
 
-        # ── Channel 1: Graph traversal ──
+        # ── Hierarchy expansion: PBL → implementing forskrift sections ──
+        expanded_ids = self._expand_with_hierarchy(section_ids)
+        hierarchy_added = [s for s in expanded_ids if s not in section_ids]
+        if hierarchy_added:
+            logger.info(
+                "Hierarki-ekspansjon: %d PBL-§§ → +%d forskrifts-§§ (%s)",
+                len(section_ids), len(hierarchy_added),
+                ", ".join(hierarchy_added[:5]),
+            )
+
+        # Signal-words pre-routing: add regulation sections matching keywords
+        signal_sections: list[str] = []
+        if keywords:
+            signal_sections = self._signal_word_sections(keywords)
+            for ss in signal_sections:
+                if ss not in expanded_ids:
+                    expanded_ids.append(ss)
+            if signal_sections:
+                logger.info(
+                    "Signal-words: %d ekstra seksjoner fra nøkkelord (%s)",
+                    len(signal_sections),
+                    ", ".join(signal_sections[:5]),
+                )
+
+        # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
-            section_ids, theme_ids, keywords=None, limit=999,
+            expanded_ids, theme_ids, keywords=None, limit=999,
         )
 
         # Collect all doc metadata keyed by dedup key
@@ -1621,11 +1799,42 @@ class HypergraphQuery:
                     len(embedding_ranked), query_str,
                 )
 
+        # ── Channel 6: Hierarchy — docs from implementing regulation §§ ──
+        hierarchy_ranked: list[tuple[str, float]] = []
+        if hierarchy_added:
+            # Run a separate graph traversal on ONLY the hierarchy-added sections
+            hier_results = self.resolve_question_ranked(
+                hierarchy_added, theme_ids, keywords=None, limit=999,
+            )
+            for r in hier_results:
+                dk = self._dedup_key(r["id"])
+                score = float(r.get("relevance_score", 0))
+                if score > 0:
+                    hierarchy_ranked.append((dk, score))
+                    if dk not in doc_meta:
+                        doc_meta[dk] = {
+                            "doc": r,
+                            "graph_score": 0,
+                            "text_score": 0,
+                            "bm25_score": 0.0,
+                            "matched_sections": r.get("matched_sections", []),
+                        }
+                    # Merge matched_sections from hierarchy results
+                    existing_ms = set(doc_meta[dk].get("matched_sections", []))
+                    existing_ms.update(r.get("matched_sections", []))
+                    doc_meta[dk]["matched_sections"] = sorted(existing_ms)
+            if hierarchy_ranked:
+                logger.info(
+                    "Hierarki-kanal: %d treff fra %d forskrifts-§§",
+                    len(hierarchy_ranked), len(hierarchy_added),
+                )
+
         # ── RRF Fusion ──
         # Collect non-empty rank lists for fusion
         rank_lists = [
             rl for rl in
-            [graph_ranked, text_ranked, bm25_ranked, embedding_ranked]
+            [graph_ranked, text_ranked, bm25_ranked, embedding_ranked,
+             hierarchy_ranked]
             if rl
         ]
 
@@ -1655,11 +1864,14 @@ class HypergraphQuery:
         top = results[:cutoff]
 
         # ── Section-balanced injection ──
+        # Uses expanded_ids (including hierarchy sections) so that
+        # implementing regulation sections also get balanced coverage.
         _MIN_PER_SECTION = 3
-        if len(section_ids) > 1:
+        balance_sections = expanded_ids if len(expanded_ids) > 1 else section_ids
+        if len(balance_sections) > 1:
             top_ids = {self._dedup_key(r["id"]) for r in top}
             injected: list[dict] = []
-            for sec in section_ids:
+            for sec in balance_sections:
                 already = sum(
                     1 for r in top
                     if sec in set(r.get("matched_sections", []))
@@ -1695,10 +1907,10 @@ class HypergraphQuery:
             )
 
         logger.info(
-            "Broad: %d graf + %d tekst + %d bm25 → %d unike → %d etter cutoff "
-            "(score %d–%d)",
+            "Broad: %d graf + %d tekst + %d bm25 + %d hierarki → %d unike → "
+            "%d etter cutoff (score %d–%d)",
             len(graph_ranked), len(text_ranked), len(bm25_ranked),
-            len(doc_meta), len(top),
+            len(hierarchy_ranked), len(doc_meta), len(top),
             top[0]["relevance_score"] if top else 0,
             top[-1]["relevance_score"] if top else 0,
         )
