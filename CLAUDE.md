@@ -104,9 +104,6 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
    Scorer er additive. Gap-basert cutoff returnerer 5-15 dokumenter.
 
-   **Alternativt (med API-nøkkel):** `hg.resolve_question(question)`
-   kaller Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
-
 2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
    `matched_sections`. Baser svaret på de 3-5 høyest rangerte.
    Du har nå også lovteksten fra steg 3 — bruk den til å gi
