@@ -306,6 +306,29 @@ python -m byggsok.cli stats
 - Iterate on these lessons rigorously until the mistake rate declines.
 - Review lessons at the start of each session when relevant to the project.
 
+### 3b. Problemlogging og designbeslutninger
+
+Når problemer oppdages med søk, klassifisering eller andre funksjoner:
+
+1. **Logg problemet** i `tasks/lessons.md` med:
+   - Kort beskrivelse av observert feil/svakhet
+   - Konkret eksempel som utløste problemet
+   - Hvilken komponent som var berørt
+
+2. **Logg løsningen** sammen med problemet:
+   - Hva ble forsøkt (inkl. forkastede alternativer)
+   - Hva ble implementert og hvorfor det ble valgt
+   - Hvilke filer som ble endret
+
+3. **Akkumuler krav** i kravregisteret (nederst i lessons.md):
+   - Hvert løst problem representerer et krav til fremtidig arkitektur
+   - Hvis vi migrerer til ny arkitektur, skal kravregisteret sikre at
+     kjente problemer ikke gjenoppstår
+
+Hold loggene korte og konsise — maks 3-5 linjer per problem/løsning.
+Målet er et søkbart register over designbeslutninger, ikke detaljert
+dokumentasjon.
+
 ### 4. Verification Before Done
 
 - Never mark a task complete without proving it works.
