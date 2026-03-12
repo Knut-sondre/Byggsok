@@ -39,28 +39,43 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 
 Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
-1. **Klassifiser ALLTID først — du gjør det selv.**
+1. **Trestegs-klassifisering — du gjør det selv.**
    Du (Claude Code) er allerede en LLM og kan klassifisere direkte.
-   Ingen API-nøkkel trengs. Bruk dette workflowet:
+   Ingen API-nøkkel trengs. Bruk dette workflowet (~2800-3500 tokens):
 
    ```python
    from byggsok.classifier import (
-       classification_context, parse_classification,
-       theme_context, parse_themes,
+       build_chapter_context, parse_chapters,
+       build_section_detail, read_section_texts,
+       parse_classification, theme_context, parse_themes,
    )
    from byggsok.hypergraph_query import HypergraphQuery
 
-   # Steg 1: Hent paragraf- og tema-kontekst
-   section_context, valid_ids = classification_context()
+   # Steg 1: Hent kapitteloversikt (~1175 tokens)
+   chapter_ctx = build_chapter_context()
    themes = theme_context()
 
-   # Steg 2: Les section_context og identifiser:
-   #   a) 1-5 relevante paragrafer: ["lov:pbl§20-5", "lov:sak10§4-1"]
+   # Les chapter_ctx og identifiser:
+   #   a) 3-5 relevante kapitler: [("pbl", 1), ("pbl", 12), ("sak10", 4)]
    #   b) 1-3 relevante temaer: ["strandsone", "soknadsplikt"]
 
-   # Steg 3: Valider og slå opp bredt
-   section_ids = parse_classification('["lov:pbl§20-5", "lov:sak10§4-1"]')
-   theme_ids = parse_themes('["strandsone", "soknadsplikt"]')
+   # Steg 2: Hent berikede §§ for valgte kapitler (~500-800 tokens)
+   section_detail = build_section_detail([("pbl", 1), ("pbl", 12)])
+
+   # Les section_detail og velg 1-8 spesifikke paragrafer.
+   # Hver § vises med tittel, kryssreferanser og nøkkelord.
+
+   # Steg 3: Les full lovtekst for valgte §§ (~1000-2000 tokens)
+   law_text = read_section_texts([
+       "lov:pbl§1-7", "lov:pbl§12-15", "lov:pbl§12-4"
+   ])
+
+   # Les lovteksten — den gir deg den juridiske substansen
+   # du trenger for å svare presist.
+
+   # Steg 4: Slå opp i hypergrafen med de klassifiserte §§
+   section_ids = parse_classification('["lov:pbl§1-7", "lov:pbl§12-15"]')
+   theme_ids = parse_themes('["rammetillatelse", "reguleringsplan"]')
    hg = HypergraphQuery()
    results = hg.resolve_question_broad(
        section_ids, theme_ids,
@@ -68,29 +83,31 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    )
    ```
 
-   `resolve_question_broad()` bruker tre parallelle oppdagelseskanaler:
+   **Steg 1** viser Del → Kap-hierarkiet med kuraterte nøkkelord per
+   kapittel. Nøkkelordene disambiguerer kapitler (f.eks. «felles
+   plan+byggesak/rammetillatelse(§1-7)» i Kap 1) og lar deg velge
+   riktige kapitler på tvers av plandel og byggesaksdel.
 
-   1. **Graf-traversering** — følger hyperkanter fra klassifiserte §§,
-      scorer på paragraf-overlapp, relasjonstype og tema-match
-   2. **Paragraf-referansesøk** — finner dokumenter som *nevner*
-      klassifiserte paragrafer i teksten (f.eks. «§ 30-5»), selv om de
-      ikke er lenket via hyperkant
-   3. **Keyword-tekstsøk** — søker med synonym-ekspansjon i label (×5),
-      snippet (×1) og fulltekst (×2)
+   **Steg 2** viser alle §§ i de valgte kapitlene med titler,
+   kryssreferanser (§-refs fra lovteksten) og nøkkelord (f.eks.
+   «vesentlige virkninger», «plankrav»). Her velger du spesifikke §§.
 
-   Scorer er additive: dokumenter funnet av flere kanaler rangeres høyest.
+   **Steg 3** leser selve lovteksten for de valgte §§. Dette gir deg
+   juridisk substans — ikke bare titler. Totalt token-budsjett: ≤5000.
 
-   **Adaptiv resultatstørrelse:** Gap-basert cutoff finner naturlige
-   score-dropp og returnerer 5-15 dokumenter. Tre tiers:
-   - Tier 1 (topp 5): Full innhold (maks 8k tegn/doc)
-   - Tier 2 (neste 5): text_snippet (~3k tegn)
-   - Tier 3 (neste 5): text_snippet (~3k tegn)
+   **Steg 4** bruker `resolve_question_broad()` som før, med tre
+   parallelle oppdagelseskanaler:
 
-   **Alternativt (med API-nøkkel):** `hg.resolve_question(question)` kaller
-   Haiku via Anthropic API. Krever `ANTHROPIC_API_KEY`.
+   1. **Graf-traversering** — følger hyperkanter fra klassifiserte §§
+   2. **Paragraf-referansesøk** — finner dokumenter som nevner §§ i tekst
+   3. **Keyword-tekstsøk** — søker med synonym-ekspansjon
+
+   Scorer er additive. Gap-basert cutoff returnerer 5-15 dokumenter.
 
 2. **Bruk resultatene.** Hvert dokument har `relevance_score` og
    `matched_sections`. Baser svaret på de 3-5 høyest rangerte.
+   Du har nå også lovteksten fra steg 3 — bruk den til å gi
+   presise juridiske svar.
 
 3. **Print ALT innhold fra resolve_question_broad().**
    Funksjonen returnerer tier-inndelte resultater (~5-14k tokens totalt):
@@ -115,20 +132,15 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    ```
 
    Dette koster ~5-14k tokens — uproblematisk for hovedkonteksten.
-   Tier 2-snippets inneholder ofte nøkkelinformasjon som går tapt
-   om man bare printer metadata.
 
 4. **IKKE bruk subagenter for spørsmålsoppslag.** Resultatene fra
    `resolve_question_broad()` er for store for subagent-output
    (~25k token-grense). Kjør alltid oppslaget direkte med Bash i
-   hovedkonteksten. Hvis du likevel må bruke en subagent, print bare
-   metadata (ID + score + label) og les enkeltdokumenter etterpå med
-   `hq.read_full_content(doc_id)` eller `hq.lookup_document(doc_id)`.
+   hovedkonteksten.
 
 5. **Ikke hopp over klassifiseringen.** Direkte keyword-søk (`hg.search()`)
-   gir for bred treffmengde og mangler juridisk forståelse. Klassifiseringen
-   forstår sammensatte spørsmål ("garasje i strandsonen uten å søke" →
-   pbl§1-8 + pbl§20-5 + sak10§4-1 + tema:strandsone + tema:unntak-soknadsplikt).
+   gir for bred treffmengde og mangler juridisk forståelse. Trestegs-
+   klassifiseringen forstår sammensatte spørsmål og leser lovteksten.
 
 6. **Fallback.** Hvis klassifiseringen returnerer tom liste,
    bruk `hg.search(text=...)` som reserve. `resolve_question_broad()`

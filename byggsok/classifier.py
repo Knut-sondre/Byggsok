@@ -1,12 +1,36 @@
 #!/usr/bin/env python3
 """
-One-step LLM classifier for mapping natural-language questions
+LLM classifier for mapping natural-language questions
 to relevant law sections in PBL, SAK10 and TEK17.
 
-Sends all 469 section titles as context to Claude Haiku in a single
-call (~7 000 tokens) and gets back 1-5 ranked section IDs.
+Supports two workflows:
+1. **Three-stage** (recommended, ~2800 tokens):
+   - build_chapter_context() → LLM picks 3-5 chapters
+   - build_section_detail() → LLM picks 1-8 sections
+   - read_section_texts() → full legal text for selected sections
 
-Usage:
+2. **Legacy single-stage** (~5000 tokens):
+   - classification_context() → LLM picks 1-5 sections from flat list
+
+Usage (three-stage):
+    from byggsok.classifier import (
+        build_chapter_context, parse_chapters,
+        build_section_detail, read_section_texts,
+        theme_context, parse_themes, parse_classification,
+    )
+
+    # Step 1: Read chapter overview (~720 tokens)
+    ctx = build_chapter_context()
+    # LLM selects chapters → [["pbl", 1], ["pbl", 12], ["sak10", 4]]
+
+    # Step 2: Read enriched sections for selected chapters (~800 tokens)
+    detail = build_section_detail([("pbl", 1), ("pbl", 12), ("sak10", 4)])
+    # LLM selects sections → ["lov:pbl§1-7", "lov:pbl§12-15"]
+
+    # Step 3: Read full legal text for selected sections (~1300 tokens)
+    texts = read_section_texts(["lov:pbl§1-7", "lov:pbl§12-15"])
+
+Usage (legacy):
     from byggsok.classifier import classify
     sections = classify("Kan jeg bygge garasje uten å søke?")
     # -> ["lov:pbl§20-5", "lov:sak10§4-1", "lov:pbl§20-1"]
@@ -17,6 +41,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -48,6 +73,304 @@ LAW_LABELS = {
     "sak10": "Byggesaksforskriften (SAK10)",
     "tek17": "Byggteknisk forskrift (TEK17)",
 }
+
+# ---------------------------------------------------------------------------
+# Three-stage classification: chapter → section → legal text
+# ---------------------------------------------------------------------------
+
+# Curated chapter descriptors for stage 1.
+# Each entry maps (law_id, chapter_number) to a short keyword string
+# that disambiguates the chapter for LLM classification.
+CHAPTER_KEYWORDS: dict[tuple[str, int], str] = {
+    # PBL
+    ("pbl", 1): "formål, virkeområde, tiltaksbegrep(§1-6), felles plan+byggesak/rammetillatelse(§1-7), strandsone/100m-forbud(§1-8), klage(§1-9)",
+    ("pbl", 2): "kart, geodata, grunnundersøkelser, naturfareutredninger",
+    ("pbl", 3): "planleggingsmyndighet (kommune/region/stat)",
+    ("pbl", 4): "planprogram, konsekvensutredning, ROS-analyse",
+    ("pbl", 5): "medvirkning, høring, offentlig ettersyn, innsigelse, mekling",
+    ("pbl", 6): "statlige planretningslinjer, statlig arealplan/reguleringsplan",
+    ("pbl", 7): "regional planstrategi",
+    ("pbl", 8): "regional plan, regional planbestemmelse, virkning",
+    ("pbl", 9): "interkommunalt plansamarbeid",
+    ("pbl", 10): "kommunal planstrategi",
+    ("pbl", 11): "kommuneplan, samfunnsdel, arealdel, arealformål, hensynssoner, rettsvirkning, plankrav",
+    ("pbl", 12): "reguleringsplan, områderegulering, detaljregulering, arealformål, rettsvirkning, felles plan+byggesøknad(§12-15)",
+    ("pbl", 13): "midlertidig forbud mot tiltak, bygge-/deleforbud, varighet",
+    ("pbl", 14): "konsekvensutredninger, naturmangfold, virkeområde",
+    ("pbl", 15): "innløsning, ekspropriasjon, grunneierrettigheter, erstatning",
+    ("pbl", 16): "utbyggingsavtale, avtalens innhold, forutsetninger, klage",
+    ("pbl", 17): "opparbeidelsesplikt veg/vann/avløp, uteoppholdsareal, parkering",
+    ("pbl", 18): "refusjon, fordeling av utgifter til veg/vann/avløp",
+    ("pbl", 19): "dispensasjon, vilkår, midlertidig dispensasjon, dispensasjonsmyndighet",
+    ("pbl", 20): "søknadsplikt, søknadspliktige tiltak(§20-1), unntak(§20-5), tiltakshaver(§20-4), bruksendring",
+    ("pbl", 21): "søknadsbehandling, forhåndskonferanse, nabovarsel(§21-3), rammetillatelse(§21-4), saksbehandlingsfrister(§21-7), ferdigattest, bortfall",
+    ("pbl", 22): "sentral godkjenning, foretak, ansvarsrett",
+    ("pbl", 23): "ansvar: søker/prosjekterende/utførende/kontrollerende, kvalifikasjonskrav",
+    ("pbl", 24): "kvalitetssikring, kontroll, prosjektering, utførelse",
+    ("pbl", 25): "tilsyn, tilsynsplikt, eksisterende byggverk",
+    ("pbl", 26): "opprettelse og endring av eiendom, fradeling",
+    ("pbl", 27): "infrastruktur: vannforsyning, avløp, atkomst, fjernvarme",
+    ("pbl", 28): "byggetomta, byggegrunn, nabogrunn, gjerde, overvann, sikring basseng/brønn",
+    ("pbl", 29): "krav til tiltaket: utforming, plassering, høyde, avstand nabogrense(§29-4), universell utforming(§29-3), tekniske krav",
+    ("pbl", 30): "særskilte tiltak: driftsbygning landbruk, farlige byggverk, skilt/reklame, midlertidige bygg",
+    ("pbl", 31): "eksisterende byggverk: vedlikeholdsplikt(§31-1), krav ved tiltak(§31-2), planstrid(§31-3), unntak(§31-4), riving, sikring",
+    ("pbl", 32): "ulovlighetsoppfølging: pålegg, stans, tvangsmulkt, overtredelsesgebyr, straff",
+    ("pbl", 33): "gebyr, undersøkelse på fast eiendom",
+    ("pbl", 34): "ikrafttreden, overgangsbestemmelser",
+    ("pbl", 35): "endringer i annet lovverk",
+    # SAK10
+    ("sak10", 1): "generelle bestemmelser, definisjoner, virkeområde",
+    ("sak10", 2): "søknadspliktige tiltak, oppdeling boenhet, bruksendring",
+    ("sak10", 3): "tiltak tiltakshaver kan forestå, mindre tiltak, driftsbygning, fasadeendring",
+    ("sak10", 4): "unntak fra byggesaksbehandling: garasje, uthus, tilbygg, levegg, avstandskrav, plassering",
+    ("sak10", 5): "søknad og dokumentasjon, nabovarsling",
+    ("sak10", 6): "kommunens saksbehandling, vilkår, dispensasjon",
+    ("sak10", 7): "tidsfrister: 3-ukersfrist, 12-ukersfrist, oversittelse",
+    ("sak10", 8): "ferdigstillelse, ferdigattest, midlertidig brukstillatelse",
+    ("sak10", 9): "foretak og tiltaksklasser, inndeling",
+    ("sak10", 10): "krav til kvalitetssikring",
+    ("sak10", 11): "utdanning og praksis, kvalifikasjonskrav",
+    ("sak10", 12): "ansvar: søker/prosjekterende/utførende/kontrollerende",
+    ("sak10", 13): "sentral godkjenning for ansvarsrett",
+    ("sak10", 14): "kontroll av tiltak, obligatorisk uavhengig kontroll",
+    ("sak10", 15): "kommunens tilsyn, strategi, rapportering",
+    ("sak10", 16): "overtredelsesgebyr",
+    ("sak10", 17): "refusjon",
+    ("sak10", 18): "utbyggingsavtaler",
+    ("sak10", 19): "bevaringsverdige bygninger, pålegg om utbedring",
+    ("sak10", 20): "ikrafttreden, overgangsbestemmelser",
+    # TEK17
+    ("tek17", 1): "felles bestemmelser, definisjoner, virkeområde, bruksendring",
+    ("tek17", 2): "dokumentasjon for oppfyllelse av krav, funksjonskrav",
+    ("tek17", 3): "dokumentasjon av byggevarer",
+    ("tek17", 4): "FDV-dokumentasjon, forvaltning, drift, vedlikehold",
+    ("tek17", 5): "grad av utnytting: BRA, BYA, tomteutnyttelse",
+    ("tek17", 6): "beregnings- og måleregler: etasje, høyde, avstand, gesims",
+    ("tek17", 7): "sikkerhet mot naturpåkjenninger: flom, skred, stormflo",
+    ("tek17", 8): "uteareal: uteoppholdsareal, universell utforming, parkering, gangatkomst",
+    ("tek17", 9): "ytre miljø: avfall, miljøgifter, forurensning",
+    ("tek17", 10): "konstruksjonssikkerhet: bæreevne, stabilitet",
+    ("tek17", 11): "sikkerhet ved brann: brannklasser, rømning, brannceller, brannspredning, avstand mellom bygg",
+    ("tek17", 12): "planløsning: boenhet, tilgjengelighet, universell utforming, trapp, balkong, bod",
+    ("tek17", 13): "inneklima og helse: ventilasjon, lys, fukt, radon, støy",
+    ("tek17", 14): "energi: energikrav, energieffektivitet, energiforsyning",
+    ("tek17", 15): "installasjoner: vann, avløp, heis, elektro, ventilasjon, drenering",
+    ("tek17", 16): "sikkerhetskontroll av heis",
+    ("tek17", 17): "klima og livsløp, klimagassregnskap",
+    ("tek17", 18): "ikrafttredelse, overgangsbestemmelser",
+}
+
+
+def build_chapter_context() -> str:
+    """Build a curated chapter overview for stage 1 classification (~720 tokens).
+
+    Returns a hierarchical view of all laws with Del → Kap structure
+    and curated keywords per chapter for disambiguation.
+    """
+    lines: list[str] = []
+    for law_id in ("pbl", "sak10", "tek17"):
+        data = _load_structure(law_id)
+        parts = data.get("parts", {})
+        chapters = data.get("chapters", {})
+        lines.append(f"=== {LAW_LABELS[law_id]} ===")
+
+        if parts:
+            for p_num in sorted(parts.keys()):
+                p = parts[p_num]
+                lines.append(f"Del {p_num}: {p['title']}")
+                for cn in p.get("chapters", []):
+                    ch = chapters.get(cn, {})
+                    kw = CHAPTER_KEYWORDS.get((law_id, cn), "")
+                    kw_str = f" — {kw}" if kw else ""
+                    lines.append(f"  Kap {cn}: {ch.get('title', '?')}{kw_str}")
+        else:
+            for cn in sorted(chapters.keys(), key=lambda x: int(x)):
+                ch = chapters[cn]
+                kw = CHAPTER_KEYWORDS.get((law_id, cn), "")
+                kw_str = f" — {kw}" if kw else ""
+                lines.append(f"  Kap {cn}: {ch.get('title', '?')}{kw_str}")
+
+        lines.append("")
+    return "\n".join(lines)
+
+
+def _valid_chapters() -> set[tuple[str, int]]:
+    """Build a set of all valid (law_id, chapter_number) tuples."""
+    chapters: set[tuple[str, int]] = set()
+    for law_id in ("pbl", "sak10", "tek17"):
+        data = _load_structure(law_id)
+        for ch_num in data.get("chapters", {}):
+            chapters.add((law_id, int(ch_num)))
+    return chapters
+
+
+def parse_chapters(text: str) -> list[tuple[str, int]]:
+    """Parse chapter selection from LLM output.
+
+    Accepts JSON like [["pbl", 1], ["pbl", 12], ["sak10", 4]]
+    and validates against existing chapters.
+    """
+    text = text.strip()
+    start = text.find("[")
+    end = text.rfind("]")
+    if start == -1 or end == -1:
+        return []
+
+    try:
+        raw = json.loads(text[start:end + 1])
+    except json.JSONDecodeError:
+        return []
+
+    if not isinstance(raw, list):
+        return []
+
+    valid = _valid_chapters()
+    result: list[tuple[str, int]] = []
+    for item in raw:
+        if isinstance(item, list) and len(item) == 2:
+            law_id, ch_num = item[0], item[1]
+            if isinstance(law_id, str) and isinstance(ch_num, int):
+                pair = (law_id, ch_num)
+                if pair in valid and pair not in result:
+                    result.append(pair)
+
+    return result[:7]
+
+
+def _load_lovdata_cache(law_id: str) -> dict[str, dict]:
+    """Load lovdata cache and return a dict mapping section number to data."""
+    cache_file = DATA_DIR / "lovdata_cache" / f"{law_id}_sections.json"
+    if not cache_file.exists():
+        return {}
+    with open(cache_file, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return {s["number"]: s for s in data.get("sections", [])}
+
+
+def _extract_cross_refs(text: str) -> list[str]:
+    """Extract paragraph references (§ X-Y patterns) from legal text."""
+    refs = re.findall(r"§§?\s*(\d+-\d+[a-z]?)", text)
+    return list(dict.fromkeys(refs))[:6]
+
+
+def _extract_legal_terms(text: str) -> list[str]:
+    """Extract distinguishing legal terms from legal text."""
+    terms = []
+    text_lower = text.lower()
+    for term in [
+        "reguleringsplan", "plankrav", "arealformål", "arealdel",
+        "boligbebyggelse", "rettsvirkning", "bindende", "vesentlige virkninger",
+        "rammetillatelse", "byggetillatelse", "søknad", "tillatelse",
+        "dispensasjon", "strandsone", "100-meter", "nabogrense",
+        "bruksendring", "universell utforming", "eksisterende byggverk",
+        "søknadsplikt", "unntak", "ansvarsrett", "tiltaksklasse",
+        "ferdigattest", "midlertidig", "oppføring", "bygning",
+        "riving", "tvangsmulkt", "overtredelsesgebyr", "innsigelse",
+        "utbyggingsavtale", "ekspropriasjon", "refusjon",
+        "boenhet", "tilgjengelighet", "brannkrav", "ventilasjon",
+        "energikrav", "konstruksjonssikkerhet", "overvann",
+        "uteoppholdsareal", "parkering", "avstand",
+        "større bygge-", "planforslag", "kommuneplan",
+    ]:
+        if term in text_lower:
+            terms.append(term)
+    return terms[:5]
+
+
+def build_section_detail(chapters: list[tuple[str, int]]) -> str:
+    """Build enriched section list for selected chapters (stage 2, ~150 tok/kap).
+
+    Shows all sections with title, cross-references, and key legal terms
+    extracted from the legal text in lovdata_cache.
+    """
+    lines: list[str] = []
+    caches: dict[str, dict[str, dict]] = {}
+
+    for law_id, ch_num in chapters:
+        if law_id not in caches:
+            caches[law_id] = _load_lovdata_cache(law_id)
+        cache = caches[law_id]
+
+        data = _load_structure(law_id)
+        ch = data.get("chapters", {}).get(ch_num, {})
+        if not ch:
+            continue
+
+        lines.append(f"Kap {ch_num}: {ch['title']} ({law_id.upper()})")
+        for sec_num, sec_title in ch.get("sections", {}).items():
+            sec_data = cache.get(sec_num, {})
+            ft = sec_data.get("full_text", "")
+            refs = _extract_cross_refs(ft)
+            terms = _extract_legal_terms(ft)
+
+            extras: list[str] = []
+            if refs:
+                extras.append("refs: §" + "§".join(refs))
+            if terms:
+                extras.append("[" + ", ".join(terms) + "]")
+
+            suffix = f"  ({'; '.join(extras)})" if extras else ""
+            lines.append(f"  § {sec_num}: {sec_title}{suffix}")
+        lines.append("")
+
+    return "\n".join(lines)
+
+
+def read_section_texts(
+    section_ids: list[str],
+    *,
+    max_chars: int = 12000,
+) -> str:
+    """Read full legal text for selected sections (stage 3).
+
+    Reads from lovdata_cache and concatenates, respecting a character budget.
+    Prioritises sections in the order given (most important first).
+
+    Args:
+        section_ids: List like ["lov:pbl§1-7", "lov:pbl§12-15"]
+        max_chars: Maximum total characters (default 12000 ≈ 3500 tokens)
+
+    Returns:
+        Formatted string with full legal text per section.
+    """
+    caches: dict[str, dict[str, dict]] = {}
+    lines: list[str] = []
+    chars_used = 0
+
+    for sid in section_ids:
+        # Parse "lov:pbl§1-7" → law_id="pbl", sec_num="1-7"
+        bare = sid.replace("lov:", "")
+        if "§" not in bare:
+            continue
+        law_id, sec_num = bare.split("§", 1)
+
+        if law_id not in caches:
+            caches[law_id] = _load_lovdata_cache(law_id)
+        cache = caches[law_id]
+
+        sec_data = cache.get(sec_num)
+        if not sec_data:
+            continue
+
+        title = sec_data.get("title", "")
+        ft = sec_data.get("full_text", "")
+        if not ft:
+            continue
+
+        entry = f"§ {sec_num} {title} ({law_id.upper()}):\n{ft}"
+        if chars_used + len(entry) > max_chars:
+            # Try to fit a truncated version
+            remaining = max_chars - chars_used - 100
+            if remaining > 200:
+                entry = f"§ {sec_num} {title} ({law_id.upper()}):\n{ft[:remaining]}…"
+            else:
+                break
+
+        lines.append(entry)
+        chars_used += len(entry)
+
+    return "\n\n".join(lines)
+
 
 SYSTEM_PROMPT = """\
 Du er en ekspert på norsk byggesakslovgivning. Gitt et spørsmål fra en bruker,
