@@ -255,6 +255,14 @@ def cmd_stats(hg: HypergraphQuery, _args: argparse.Namespace) -> None:
     print()
 
 
+def cmd_build_embeddings(hg: HypergraphQuery, _args: argparse.Namespace) -> None:
+    import logging
+    logging.basicConfig(level=logging.INFO)
+    print("Bygger embedding-indeks for semantisk søk...")
+    hg.build_embedding_index()
+    print("Ferdig! Embeddings cachet til data/embeddings_cache/")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         prog="byggsok",
@@ -304,6 +312,7 @@ def main() -> None:
 
     # stats
     sub.add_parser("stats", help="Vis statistikk")
+    sub.add_parser("build-embeddings", help="Generer embedding-cache for semantisk søk")
 
     args = parser.parse_args()
     if not args.command:
@@ -322,6 +331,7 @@ def main() -> None:
         "gaps": cmd_gaps,
         "ask": cmd_ask,
         "stats": cmd_stats,
+        "build-embeddings": cmd_build_embeddings,
     }
     commands[args.command](hg, args)
 
