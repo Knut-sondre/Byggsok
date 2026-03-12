@@ -107,6 +107,22 @@ regulations:
         pbl_chapters: [32]
         description: "Overtredelsesgebyr"
         signal_words: [overtredelsesgebyr, gebyr, sanksjon]
+      17:
+        pbl_chapters: [18]
+        description: "Refusjon — fordeling av utgifter til veg, vann og avløp"
+        signal_words: [refusjon, refusjonsberegning, kostnadsfordeling]
+      18:
+        pbl_chapters: [16]
+        description: "Utbyggingsavtaler — unntak fra saksbehandlingskrav"
+        signal_words: [utbyggingsavtale, utbyggeravtale]
+      19:
+        pbl_chapters: [31]
+        description: "Pålegg om utbedring av bevaringsverdige bygninger"
+        signal_words: [bevaringsverdig, kulturminne, utbedringspålegg, vern]
+      20:
+        pbl_chapters: []
+        description: "Ikrafttreden og overgangsbestemmelser (administrativt)"
+        signal_words: []
 
     # ── Paragrafnivå: SAK10 § → PBL §(er) ──
     # Kritiske direktekoblinger der én forskriftsparagraf presiserer én lovparagraf.
@@ -171,9 +187,54 @@ regulations:
       "14-2":
         pbl: ["24-1"]
         description: "Obligatorisk uavhengig kontroll"
+      "4-4":
+        pbl: ["20-5"]
+        description: "Unntak for nødvendige sikringstiltak etter akutte hendelser"
+      "5-3":
+        pbl: ["21-2"]
+        description: "Gjennomføringsplan for byggetiltaket"
+      "6-2":
+        pbl: ["21-5"]
+        description: "Kommunens samordningsplikt med andre myndigheter"
+      "6-8":
+        pbl: ["20-4"]
+        description: "Krav til selvbygger — tiltakshaver uten ansvarlige foretak"
+      "9-1":
+        pbl: ["23-2", "22-3"]
+        description: "Generelle krav til foretak med ansvarsrett"
+      "9-3":
+        pbl: ["22-3"]
+        description: "Fastsettelse av tiltaksklasser"
+      "10-1":
+        pbl: ["24-1"]
+        description: "Kvalitetssikringsrutiner for prosjektering og utførelse"
+      "11-1":
+        pbl: ["23-3"]
+        description: "Kvalifikasjonskrav for ansvarlige foretak"
+      "11-3":
+        pbl: ["23-3"]
+        description: "Krav til utdanning og praksis for foretak"
+      "13-1":
+        pbl: ["22-1"]
+        description: "Organ for sentral godkjenning for ansvarsrett"
+      "13-6":
+        pbl: ["22-2"]
+        description: "Tilbaketrekking av sentral godkjenning"
+      "14-1":
+        pbl: ["24-1"]
+        description: "Krav til uavhengighet for kontrollerende foretak"
+      "15-1":
+        pbl: ["25-1"]
+        description: "Strategi for kommunens tilsyn med byggesaker"
       "16-1":
         pbl: ["32-8"]
         description: "Overtredelsesgebyr — forhold og størrelser"
+      "16-2":
+        pbl: ["32-8"]
+        description: "Utmåling av overtredelsesgebyr"
+      "19-3":
+        pbl: ["31-4"]
+        description: "Bevaringsverdige bygninger — kommunens pålegg om utbedring"
 
   tek17:
     type: forskrift
@@ -289,6 +350,18 @@ regulations:
         pbl_chapters: [29]
         description: "Installasjoner — sanitær, varme, gass, løfteinnretninger"
         signal_words: [sanitær, vannforsyning, varmeanlegg, gassinstallasjon, løfteinnretning]
+      16:
+        pbl_chapters: [29]
+        description: "Sikkerhetskontroll av heis — periodisk kontroll og godkjenning"
+        signal_words: [heis, heiskontroll, sikkerhetskontroll, løfteinnretning]
+      17:
+        pbl_chapters: [29]
+        description: "Klima og livsløp — klimagassregnskap fra materialer"
+        signal_words: [klimagassregnskap, klimagass, livsløp, materialvalg]
+      18:
+        pbl_chapters: []
+        description: "Ikrafttredelse og overgangsbestemmelser (administrativt)"
+        signal_words: []
 
     # ── Paragrafnivå: TEK17 § → PBL §(er) ──
     section_implements:
@@ -340,6 +413,42 @@ regulations:
       "13-1":
         pbl: ["29-5"]
         description: "Inneklima — generelle krav"
+      "7-3":
+        pbl: ["28-1"]
+        description: "Sikkerhet mot skred"
+      "9-5":
+        pbl: ["29-8"]
+        description: "Byggavfall og ombruk — avfallshåndtering"
+      "11-4":
+        pbl: ["28-7"]
+        description: "Bæreevne og stabilitet ved brann"
+      "11-7":
+        pbl: ["28-7"]
+        description: "Brannseksjoner — inndeling og krav"
+      "11-8":
+        pbl: ["28-7"]
+        description: "Brannceller — inndeling og brannmotstand"
+      "11-14":
+        pbl: ["28-7"]
+        description: "Rømningsvei — krav til utforming og dimensjonering"
+      "12-2":
+        pbl: ["29-3"]
+        description: "Krav om tilgjengelig boenhet"
+      "12-3":
+        pbl: ["29-3"]
+        description: "Krav om heis i byggverk"
+      "13-5":
+        pbl: ["29-5"]
+        description: "Radon — tiltak mot stråling fra grunnen"
       "14-1":
         pbl: ["29-5"]
         description: "Energi — generelle krav"
+      "14-2":
+        pbl: ["29-5"]
+        description: "Krav til energieffektivitet — u-verdier og energirammer"
+      "15-9":
+        pbl: ["29-9"]
+        description: "Heiser — krav til personsikkerhet"
+      "16-1":
+        pbl: ["29-9"]
+        description: "Sikkerhetskontroll av heis — administrative bestemmelser"
