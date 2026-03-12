@@ -1,0 +1,345 @@
+# Rettskildehierarki: Lov → Forskrift
+# =====================================
+# Definerer hierarkiske relasjoner mellom PBL og underordnede forskrifter.
+# Brukes av classifier.py (hierarki-hint) og hypergraph_query.py (seksjonsekspansjon).
+#
+# Strukturen er generell og støtter fremtidige forskrifter.
+# Oppdater denne filen når nye kapittel- eller paragrafkoblinger identifiseres.
+#
+# Sist oppdatert: 2026-03-12
+
+# ── Overordnet lov ──
+laws:
+  pbl:
+    type: lov
+    label: "Plan- og bygningsloven"
+    short: PBL
+    reference: "LOV-2008-06-27-71"
+
+# ── Forskrifter hjemlet i PBL ──
+regulations:
+  sak10:
+    type: forskrift
+    label: "Byggesaksforskriften"
+    short: SAK10
+    reference: "FOR-2010-03-26-488"
+    hjemmel: pbl
+    hjemmel_chapters: [20, 21, 22, 23, 24, 25, 32]
+    hjemmel_sections: ["22-5"]
+
+    # ── Kapittelnivå: SAK10-kapittel → PBL-kapittel(er) ──
+    # Hvert SAK10-kapittel implementerer ett eller flere PBL-kapitler.
+    # signal_words brukes for tidlig routing i klassifiseringen.
+    chapter_implements:
+      1:
+        pbl_chapters: [20]
+        description: "Generelle bestemmelser, formål og virkeområde"
+        signal_words: []
+      2:
+        pbl_chapters: [20]
+        description: "Søknadspliktige tiltak med krav om ansvarlige foretak (bruksendring, oppdeling)"
+        signal_words: [bruksendring, oppdeling, boenhet, søknadspliktig]
+      3:
+        pbl_chapters: [20]
+        description: "Søknadspliktige tiltak tiltakshaver kan stå for selv (uten ansvarlig foretak)"
+        signal_words: [tiltakshaver, selvbygger, egeninnsats, uten ansvarlig]
+      4:
+        pbl_chapters: [20]
+        description: "Unntak fra søknadsplikt — konkrete størrelses- og avstandskrav"
+        signal_words:
+          - unntak
+          - unntatt
+          - uten søknad
+          - søknadsfritt
+          - ikke søknadspliktig
+          - ikke krever søknad
+      5:
+        pbl_chapters: [21]
+        description: "Krav til søknad, nabovarsel og dokumentasjon"
+        signal_words: [nabovarsel, nabovarsling, søknadskrav, dokumentasjon]
+      6:
+        pbl_chapters: [21]
+        description: "Kommunens saksbehandling, forhåndskonferanse, tillatelser"
+        signal_words: [saksbehandling, forhåndskonferanse, rammetillatelse, igangsettingstillatelse]
+      7:
+        pbl_chapters: [21]
+        description: "Tidsfrister for saksbehandling"
+        signal_words: [tidsfrist, saksbehandlingstid, frist, gebyrbortfall]
+      8:
+        pbl_chapters: [21]
+        description: "Ferdigstillelse og ferdigattest"
+        signal_words: [ferdigattest, ferdigstillelse, midlertidig brukstillatelse]
+      9:
+        pbl_chapters: [22, 23]
+        description: "Krav til foretak, tiltaksklasser og godkjenning"
+        signal_words: [foretak, tiltaksklasse, godkjenning, kvalifikasjonskrav]
+      10:
+        pbl_chapters: [24]
+        description: "Kvalitetssikringsrutiner"
+        signal_words: [kvalitetssikring, KS-rutiner]
+      11:
+        pbl_chapters: [23]
+        description: "Krav til utdanning og praksis for ansvarlige foretak"
+        signal_words: [utdanning, praksis, kompetansekrav, kvalifikasjon]
+      12:
+        pbl_chapters: [23]
+        description: "Ansvar i byggesaker — ansvarlig søker, prosjekterende, utførende, kontrollerende"
+        signal_words:
+          - ansvarlig søker
+          - ansvarlig prosjekterende
+          - ansvarlig utførende
+          - ansvarlig kontrollerende
+          - ansvarsrett
+          - ansvarsområde
+      13:
+        pbl_chapters: [22]
+        description: "Sentral godkjenning for ansvarsrett"
+        signal_words: [sentral godkjenning, godkjenningsregister]
+      14:
+        pbl_chapters: [24]
+        description: "Uavhengig kontroll av tiltak"
+        signal_words: [uavhengig kontroll, obligatorisk kontroll, kontrollplan, sluttkontroll]
+      15:
+        pbl_chapters: [25]
+        description: "Kommunens tilsyn med byggesaker"
+        signal_words: [tilsyn, tilsynsstrategi, tilsynsrapport]
+      16:
+        pbl_chapters: [32]
+        description: "Overtredelsesgebyr"
+        signal_words: [overtredelsesgebyr, gebyr, sanksjon]
+
+    # ── Paragrafnivå: SAK10 § → PBL §(er) ──
+    # Kritiske direktekoblinger der én forskriftsparagraf presiserer én lovparagraf.
+    section_implements:
+      "2-1":
+        pbl: ["20-2", "20-3"]
+        description: "Bruksendring som søknadspliktig tiltak med krav om ansvarlige foretak"
+      "2-2":
+        pbl: ["20-2"]
+        description: "Oppdeling av boenhet som søknadspliktig tiltak"
+      "3-1":
+        pbl: ["20-4"]
+        description: "Mindre tiltak tiltakshaver kan søke om selv"
+      "3-2":
+        pbl: ["20-4"]
+        description: "Driftsbygninger i landbruket tiltakshaver kan søke om selv"
+      "4-1":
+        pbl: ["20-5", "20-1"]
+        description: "Konkrete unntak fra søknadsplikt — tiltak som ikke krever søknad"
+      "4-2":
+        pbl: ["20-5"]
+        description: "Plassering av tiltak unntatt søknadsplikt"
+      "4-3":
+        pbl: ["20-6"]
+        description: "Unntak for tiltak behandlet etter andre lover"
+      "5-1":
+        pbl: ["21-2"]
+        description: "Generelle krav til innhold i søknad"
+      "5-2":
+        pbl: ["21-3"]
+        description: "Krav til nabovarsel"
+      "5-4":
+        pbl: ["21-2"]
+        description: "Opplysninger som skal gis i søknad"
+      "6-1":
+        pbl: ["21-1"]
+        description: "Forhåndskonferanse"
+      "6-4":
+        pbl: ["21-4"]
+        description: "Rammetillatelse"
+      "7-1":
+        pbl: ["21-7"]
+        description: "Tidsfrister for saksbehandling"
+      "8-1":
+        pbl: ["21-10"]
+        description: "Ferdigstillelse, ferdigattest og midlertidig brukstillatelse"
+      "12-1":
+        pbl: ["23-1"]
+        description: "Tiltakshavers ansvar"
+      "12-2":
+        pbl: ["23-4"]
+        description: "Ansvarlig søkers ansvar"
+      "12-3":
+        pbl: ["23-5"]
+        description: "Ansvarlig prosjekterendes ansvar"
+      "12-4":
+        pbl: ["23-6"]
+        description: "Ansvarlig utførendes ansvar"
+      "12-5":
+        pbl: ["23-7"]
+        description: "Ansvarlig kontrollerendes ansvar"
+      "14-2":
+        pbl: ["24-1"]
+        description: "Obligatorisk uavhengig kontroll"
+      "16-1":
+        pbl: ["32-8"]
+        description: "Overtredelsesgebyr — forhold og størrelser"
+
+  tek17:
+    type: forskrift
+    label: "Byggteknisk forskrift"
+    short: TEK17
+    reference: "FOR-2017-06-19-840"
+    hjemmel: pbl
+    hjemmel_chapters: [27, 28, 29, 30, 31]
+    hjemmel_sections: ["29-5", "29-12", "31-2"]
+
+    # ── Kapittelnivå: TEK17-kapittel → PBL-kapittel(er) ──
+    chapter_implements:
+      1:
+        pbl_chapters: [29]
+        description: "Generelle bestemmelser, formål og definisjoner"
+        signal_words: []
+      2:
+        pbl_chapters: [29]
+        description: "Dokumentasjon for oppfyllelse av tekniske krav"
+        signal_words: [dokumentasjon, ytelseskrav, funksjonskrav]
+      3:
+        pbl_chapters: [29]
+        description: "Dokumentasjon av byggevarer"
+        signal_words: [byggevare, CE-merking, produktdokumentasjon]
+      4:
+        pbl_chapters: [29]
+        description: "FDV-dokumentasjon for driftsfasen"
+        signal_words: [FDV, forvaltning, drift, vedlikehold]
+      5:
+        pbl_chapters: [29]
+        description: "Grad av utnytting — BYA, BRA, høyder, avstand"
+        signal_words:
+          - grad av utnytting
+          - BYA
+          - "%‑BYA"
+          - BRA
+          - "%‑BRA"
+          - tomteutnyttelse
+          - bebygd areal
+          - bruksareal
+      6:
+        pbl_chapters: [29]
+        description: "Beregnings- og måleregler for areal, høyde og avstand"
+        signal_words:
+          - gesimshøyde
+          - mønehøyde
+          - arealberegning
+          - høydeberegning
+          - etasjeantall
+          - frittliggende bygning
+      7:
+        pbl_chapters: [28]
+        description: "Sikkerhet mot naturpåkjenninger (flom, skred, grunnforhold)"
+        signal_words: [flom, stormflo, skred, grunnforhold, naturfare, kvikkleire]
+      8:
+        pbl_chapters: [28, 29]
+        description: "Uteareal og plassering av byggverk"
+        signal_words: [uteareal, uteoppholdsareal, lekeplass, parkering]
+      9:
+        pbl_chapters: [29]
+        description: "Ytre miljø — energi, avfall, forurensning"
+        signal_words: [ytre miljø, forurensning, avfallshåndtering, miljøpåvirkning]
+      10:
+        pbl_chapters: [29]
+        description: "Konstruksjonssikkerhet (bæreevne, eurokode)"
+        signal_words: [konstruksjon, bæreevne, eurokode, snølast, vindlast, jordskjelv]
+      11:
+        pbl_chapters: [28]
+        description: "Sikkerhet ved brann — brannklasse, rømning, slokking"
+        signal_words:
+          - brann
+          - brannsikkerhet
+          - brannklasse
+          - rømningsvei
+          - brannmotstand
+          - branncelle
+          - slokking
+          - brannalarmanlegg
+      12:
+        pbl_chapters: [29, 31]
+        description: "Planløsning, universell utforming og krav til boenhet"
+        signal_words:
+          - universell utforming
+          - tilgjengelighet
+          - planløsning
+          - boenhet
+          - trapp
+          - heis
+          - rullestol
+      13:
+        pbl_chapters: [29]
+        description: "Miljø og helse — inneklima, ventilasjon, dagslys, radon"
+        signal_words:
+          - inneklima
+          - ventilasjon
+          - dagslys
+          - radon
+          - støy
+          - luftkvalitet
+          - fukt
+      14:
+        pbl_chapters: [29]
+        description: "Energi — energikrav, isolasjon, energiforsyning"
+        signal_words:
+          - energikrav
+          - energieffektivitet
+          - u-verdi
+          - varmeisolasjon
+          - passivhus
+          - energiforsyning
+          - nesten nullenergi
+      15:
+        pbl_chapters: [29]
+        description: "Installasjoner — sanitær, varme, gass, løfteinnretninger"
+        signal_words: [sanitær, vannforsyning, varmeanlegg, gassinstallasjon, løfteinnretning]
+
+    # ── Paragrafnivå: TEK17 § → PBL §(er) ──
+    section_implements:
+      "5-2":
+        pbl: ["29-4"]
+        description: "Bebygd areal (BYA) — definisjon og beregning"
+      "5-3":
+        pbl: ["29-4"]
+        description: "Prosent bebygd areal (%‑BYA)"
+      "5-4":
+        pbl: ["29-4"]
+        description: "Bruksareal (BRA) — definisjon og beregning"
+      "5-9":
+        pbl: ["29-4"]
+        description: "Bygningers høyde"
+      "6-2":
+        pbl: ["29-4"]
+        description: "Høyde — beregningsregler for gesims og møne"
+      "6-3":
+        pbl: ["29-4"]
+        description: "Avstand fra nabogrense — beregningsregler"
+      "6-4":
+        pbl: ["29-4"]
+        description: "Areal — beregningsregler"
+      "6-5":
+        pbl: ["29-4"]
+        description: "Frittliggende bygning — definisjon og arealkrav"
+      "7-1":
+        pbl: ["28-1"]
+        description: "Generelle krav om sikkerhet mot naturpåkjenninger"
+      "7-2":
+        pbl: ["28-1"]
+        description: "Sikkerhet mot flom og stormflo"
+      "8-1":
+        pbl: ["28-7"]
+        description: "Uteareal — generelle krav"
+      "10-1":
+        pbl: ["29-5"]
+        description: "Konstruksjonssikkerhet — generelle krav"
+      "11-1":
+        pbl: ["28-7"]
+        description: "Sikkerhet ved brann — generelle krav"
+      "12-1":
+        pbl: ["29-3", "31-2"]
+        description: "Krav til boenhet"
+      "12-7":
+        pbl: ["29-3"]
+        description: "Krav til universell utforming av byggverk"
+      "13-1":
+        pbl: ["29-5"]
+        description: "Inneklima — generelle krav"
+      "14-1":
+        pbl: ["29-5"]
+        description: "Energi — generelle krav"
