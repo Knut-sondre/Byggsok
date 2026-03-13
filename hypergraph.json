@@ -57810,6 +57810,30 @@
         {
           "id": "kap:pbl-19",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -57856,6 +57880,142 @@
         {
           "id": "kap:pbl-32",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -57909,6 +58069,14 @@
         {
           "id": "kap:pbl-19",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -57963,6 +58131,18 @@
         {
           "id": "kap:pbl-19",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -57980,6 +58160,42 @@
         {
           "id": "kap:pbl-31",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -58018,6 +58234,50 @@
         {
           "id": "kap:sak10-4",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:tek17§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
@@ -59305,6 +59565,10 @@
         {
           "id": "lov:pbl§32-3",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§4-3",
+          "relation": "anvender"
         }
       ],
       "themes": [
@@ -60066,6 +60330,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§11-7",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§11-9",
           "relation": "anvender"
         }
@@ -60196,6 +60464,10 @@
       "sections": [
         {
           "id": "lov:pbl§11-6",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§11-7",
           "relation": "anvender"
         },
         {
@@ -64359,6 +64631,7 @@
       "data:tek17-kap11"
     ],
     "lov:pbl§1-1": [
+      "data:ot-prp-32-2007-2008-dispensasjon",
       "data:pbl-kap19",
       "dok:data:kdd-2016-16-2522-2",
       "dok:data:kdd-2017-17-1253-25",
@@ -64513,6 +64786,8 @@
       "data:la-2022-95573",
       "data:lb-2024-8424",
       "data:nml-kap2-prinsipper",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
       "data:t-2-16-miljoforvaltningen",
@@ -64686,7 +64961,9 @@
     "lov:pbl§11-7": [
       "data:h-6-18-kystnaere-sjoomraader",
       "data:hr-2020-1869-a",
+      "data:rt-2004-1092",
       "data:rt-2007-257",
+      "data:rt-2009-661",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2014-14-1518",
       "dok:data:kdd-2014-14_1518",
@@ -65112,6 +65389,7 @@
       "dok:data:somb-2019-1262"
     ],
     "lov:pbl§19-1": [
+      "data:ot-prp-32-2007-2008-dispensasjon",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2014-14-1799-1",
       "dok:data:kdd-2015-15-3058-22",
@@ -65140,6 +65418,10 @@
       "data:la-2022-95573",
       "data:lb-2019-183702",
       "data:lb-2024-8424",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-110-l-2016-2017",
+      "data:prop-169-l-2020-2021",
+      "data:prop-64-l-2020-2021",
       "data:rt-2007-257",
       "data:rt-2009-661",
       "data:t-2-09-plandelen",
@@ -65275,6 +65557,7 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§19-4": [
+      "data:ot-prp-32-2007-2008-dispensasjon",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
       "dok:data:somb-2011-2256",
@@ -65313,6 +65596,8 @@
       "data:hr-2010-412-a",
       "data:lb-2020-19894",
       "data:lf-2024-88140",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "data:rt-1983-1067",
       "data:rt-2010-291",
       "dok:data:kdd-2010-10-2102-3",
@@ -65452,6 +65737,7 @@
     "lov:pbl§20-2": [
       "data:h-1-10-byggesaksdelen",
       "data:h-4-21-ladepunkter",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -65583,6 +65869,7 @@
     ],
     "lov:pbl§20-4": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2015-15-3470-2",
@@ -65615,6 +65902,8 @@
     ],
     "lov:pbl§20-5": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2014-14-1518-7",
       "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-3470-2",
@@ -65863,6 +66152,7 @@
       "data:h-13-03-tidsfrister",
       "data:h-13-04-tidsfrister-sanksjoner",
       "data:h-6-17-lovendringer",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2012-12-994-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-4385-2",
@@ -66067,6 +66357,7 @@
     ],
     "lov:pbl§27-1": [
       "data:h-01-06-opparbeidelse",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-312-2",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2014-14-6652-2",
@@ -66106,6 +66397,7 @@
     ],
     "lov:pbl§27-2": [
       "data:h-01-06-opparbeidelse",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2016-16-1447-2",
       "dok:data:kdd-2017-17-1557-2",
@@ -66153,6 +66445,7 @@
     ],
     "lov:pbl§27-4": [
       "data:h-01-06-opparbeidelse",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-1518-7",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
@@ -66270,6 +66563,8 @@
       "data:le-2015-186577",
       "data:lf-2012-071027",
       "data:lg-2023-37886",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-10-2664-2",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2012-12-2853-2",
@@ -66510,6 +66805,8 @@
     "lov:pbl§31-2": [
       "data:h-1-10-byggesaksdelen",
       "data:lb-2020-19894",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2010-10-818-2",
       "dok:data:kdd-2014-14-6652-2",
@@ -66544,6 +66841,7 @@
       "dok:data:somb-2022-6138"
     ],
     "lov:pbl§31-4": [
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2019-19-5053-3",
       "dok:data:kdd-2022-22-7841-2",
       "dok:data:kdd-2023-23-2527",
@@ -66568,6 +66866,7 @@
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:lb-2009-6346",
       "data:lb-2022-20040",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-2837-2",
       "dok:data:kdd-2016-16-3588-2",
       "dok:data:kdd-2017-17-1486-2",
@@ -66621,6 +66920,7 @@
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:hr-2022-234-a",
       "data:hr-2024-2211-a",
+      "data:ot-prp-45-2007-2008",
       "data:rt-2002-209",
       "dok:data:kdd-2008-08-2303-11",
       "dok:data:kdd-2010-",
@@ -66680,6 +66980,7 @@
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:hr-2021-797-a",
       "data:lb-2016-76112",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2013-13-1162-2",
       "dok:data:kdd-2013-13-1672-2",
@@ -67101,6 +67402,8 @@
       "dok:data:somb-2017-2757"
     ],
     "lov:sak10§4-1": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
@@ -67181,6 +67484,7 @@
       "dok:data:sak10-id650376"
     ],
     "lov:sak10§4-3": [
+      "data:hr-2022-234-a",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2014-14-7246-2",
@@ -67533,6 +67837,8 @@
       "dok:data:kdd-2024-24_2387"
     ],
     "lov:tek17§5-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
@@ -67592,6 +67898,8 @@
       "dok:data:somb-2022-5706"
     ],
     "lov:tek17§5-4": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
@@ -67655,6 +67963,8 @@
       "dok:data:kdd-2023-23_1848"
     ],
     "lov:tek17§6-1": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
@@ -67717,6 +68027,8 @@
       "dok:data:somb-2022-5706"
     ],
     "lov:tek17§6-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",
@@ -67783,6 +68095,8 @@
       "dok:data:somb-2022-5706"
     ],
     "lov:tek17§6-3": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-814-2",

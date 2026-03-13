@@ -1041,6 +1041,60 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
     print(f"  {source_label}: {doc_count} unique documents processed")
 
 
+def _extract_document_section_refs(text: str) -> list[str]:
+    """Extract §-references from document body text (rettspraksis, forarbeider).
+
+    Assumes bare § X-Y references are PBL (plan- og bygningsloven),
+    while SAK10/TEK17 references require explicit context keywords.
+    Returns valid node IDs like 'lov:pbl§19-2'.
+    """
+    refs = set()
+
+    # Collect positions of non-PBL § references to exclude them
+    non_pbl_positions = set()
+    for m in RE_NON_PBL_CONTEXT.finditer(text):
+        para_pos = text.find("§", m.start() + 1)
+        if para_pos != -1 and para_pos < m.end() + 5:
+            non_pbl_positions.add(para_pos)
+
+    # Bare § X-Y → PBL
+    for m in RE_PARAGRAPH.finditer(text):
+        if m.start() in non_pbl_positions:
+            continue
+        sec = m.group(1)
+        if is_valid_section("pbl", sec):
+            refs.add(f"lov:pbl§{sec}")
+
+    # Explicit SAK10 references
+    for m in RE_SAK10.finditer(text):
+        sec = m.group(1)
+        if is_valid_section("sak10", sec):
+            refs.add(f"lov:sak10§{sec}")
+
+    # Explicit TEK17 references
+    for m in RE_TEK.finditer(text):
+        sec = m.group(1)
+        if is_valid_section("tek17", sec):
+            refs.add(f"lov:tek17§{sec}")
+
+    # Range references "§§ X-Y og Z-W"
+    for m in RE_SECTION_RANGE.finditer(text):
+        for g in (m.group(1), m.group(2)):
+            if is_valid_section("pbl", g):
+                refs.add(f"lov:pbl§{g}")
+
+    # "jf. § X-Y" forward references
+    for m in RE_JF_REF.finditer(text):
+        sec = m.group(1)
+        preceding = text[max(0, m.start() - 60):m.start()]
+        if RE_NON_PBL_CONTEXT.search(preceding):
+            continue
+        if is_valid_section("pbl", sec):
+            refs.add(f"lov:pbl§{sec}")
+
+    return sorted(refs)
+
+
 def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
     """Convert related IDs from frontmatter to existing section node IDs.
 
@@ -1085,6 +1139,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
     """
     total = 0
     by_type: dict[str, int] = {}
+    text_ref_stats: dict[str, int] = {}  # Track §-refs added from text parsing
 
     for scan_dir in scan_dirs:
         if not scan_dir.exists():
@@ -1119,6 +1174,19 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             # Resolve related references to section/chapter IDs
             related_refs = fm.get("related", [])
             section_ids = _resolve_related_to_section_ids(related_refs)
+
+            # Parse §-references from body text for rettspraksis and forarbeider
+            if fm_type in ("rettspraksis", "forarbeid"):
+                text_refs = _extract_document_section_refs(body)
+                existing = set(section_ids)
+                added_from_text = 0
+                for ref in text_refs:
+                    if ref not in existing:
+                        section_ids.append(ref)
+                        existing.add(ref)
+                        added_from_text += 1
+                if added_from_text > 0:
+                    text_ref_stats[file_id] = added_from_text
 
             # Determine the relation type based on document type
             if fm_type == "lov":
@@ -1220,6 +1288,10 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
     for nt, count in sorted(by_type.items()):
         print(f"  data/{nt}: {count} documents processed")
     print(f"  data total: {total} documents processed")
+    if text_ref_stats:
+        total_refs = sum(text_ref_stats.values())
+        print(f"  Text §-parsing: {total_refs} new section refs from "
+              f"{len(text_ref_stats)} documents")
 
 
 def _section_ref_to_node_id(ref: str) -> str:
