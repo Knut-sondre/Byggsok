@@ -1867,23 +1867,36 @@ class HypergraphQuery:
 
         fused_scores = rrf_fuse(*rank_lists, k=60)
 
-        # ── Eckhoff source-type boost ──
+        # Count how many channels found each document (for confidence scoring)
+        channel_count: dict[str, int] = {}
+        for rl in rank_lists:
+            seen_in_channel = set()
+            for doc_id, _ in rl:
+                if doc_id not in seen_in_channel:
+                    seen_in_channel.add(doc_id)
+                    channel_count[doc_id] = channel_count.get(doc_id, 0) + 1
+
+        # ── Eckhoff source-type boost (confidence-gated) ──
         # Documents from higher Eckhoff-priority sources get an additive
-        # RRF bonus, so court rulings and preparatory works rank above
-        # administrative interpretations (all else being equal).
+        # RRF bonus, scaled by how many channels found the document.
+        # A court ruling confirmed by graph + text search + BM25 gets
+        # a larger boost than one found by only keyword match.
         _ECKHOFF_BOOST: dict[str, float] = {
-            "court_ruling": 0.010,       # Rettspraksis — «meget høy vekt»
-            "preparatory_work": 0.008,   # Forarbeider — lovgiverviljen
-            "circular": 0.004,           # Rundskriv — praktisk veiledning
+            "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
+            "preparatory_work": 0.010,   # Forarbeider — lovgiverviljen
+            "circular": 0.005,           # Rundskriv — praktisk veiledning
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
         for dk in fused_scores:
             if dk not in doc_meta:
                 continue
             node_type = doc_meta[dk]["doc"].get("type", "")
-            boost = _ECKHOFF_BOOST.get(node_type, 0.0)
-            if boost:
-                fused_scores[dk] += boost
+            base_boost = _ECKHOFF_BOOST.get(node_type, 0.0)
+            if base_boost:
+                channels = channel_count.get(dk, 1)
+                # Scale: 1 channel = 50%, 2 = 100%, 3+ = 150%
+                confidence = min(channels, 3) * 0.5
+                fused_scores[dk] += base_boost * confidence
 
         # ── Build results ──
         results: list[dict] = []
