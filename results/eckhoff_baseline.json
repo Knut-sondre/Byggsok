@@ -189,10 +189,10 @@
       ],
       "breadth": 0.5,
       "top5_diversity": 0.25,
-      "eckhoff_ndcg": 0.316,
-      "eckhoff_score": 0.352,
+      "eckhoff_ndcg": 0.466,
+      "eckhoff_score": 0.411,
       "recall": 0.25,
-      "mrr": 0.143,
+      "mrr": 0.111,
       "gold_found": 1,
       "gold_total": 4,
       "docs": [
@@ -202,7 +202,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
           "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 67,
+          "score": 71,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
@@ -218,6 +218,18 @@
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2014-14-5428-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
+          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"1...",
+          "score": 54,
+          "matched_sections": [
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
           ]
         },
         {
@@ -260,15 +272,27 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-5428-2",
+          "id": "dok:data:kdd-2014-14-1269-3",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
-          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"1...",
-          "score": 49,
+          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
+          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14...",
+          "score": 44,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
+          ]
+        },
+        {
+          "id": "data:prop-99-l-2013-2014",
+          "type": "preparatory_work",
+          "eckhoff_label": "Forarbeid",
+          "label": "Prop. 99 L (2013-2014) — Endringer i plan- og bygningsloven (forenklinger i byggesaksdelen og oppheving av krav om lokal godkjenning av foretak)",
+          "snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/Prop-...",
+          "score": 41,
+          "matched_sections": [
+            "lov:pbl§20-5",
+            "lov:sak10§4-1"
           ]
         },
         {
@@ -308,18 +332,6 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-1269-3",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
-          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14...",
-          "score": 39,
-          "matched_sections": [
-            "lov:sak10§4-1",
-            "lov:sak10§4-2"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2023-23-5591-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -354,15 +366,6 @@
             "lov:pbl§20-5",
             "lov:sak10§4-1"
           ]
-        },
-        {
-          "id": "data:prop-99-l-2013-2014",
-          "type": "preparatory_work",
-          "eckhoff_label": "Forarbeid",
-          "label": "Prop. 99 L (2013-2014) — Endringer i plan- og bygningsloven (forenklinger i byggesaksdelen og oppheving av krav om lokal godkjenning av foretak)",
-          "snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/Prop-...",
-          "score": 37,
-          "matched_sections": []
         },
         {
           "id": "dok:data:kdd-2021-21-5812-2",
@@ -411,7 +414,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-3 - Om tillatelse etter § 27-3 også omfatter adgang til å legge ledninger i grunnen",
           "snippet": "§ 27-3 - Om tillatelse etter § 27-3 også omfatter adgang til å legge ledninger i grunnen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fu...",
-          "score": 54,
+          "score": 53,
           "matched_sections": [
             "lov:pbl§27-3"
           ]
@@ -764,7 +767,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt",
           "snippet": "kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/ sourcename: KDD date: \"2015-01-01\" lastverified: \"2026-02-23\" status: gj...",
-          "score": 57,
+          "score": 59,
           "matched_sections": [
             "lov:pbl§1-8",
             "lov:pbl§19-1"
@@ -787,7 +790,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk",
           "snippet": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig teks...",
-          "score": 47,
+          "score": 46,
           "matched_sections": [
             "lov:pbl§1-8"
           ]
@@ -857,12 +860,24 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Vilkår for dispensasjon — villavogner i strandsonen",
+          "snippet": "Vilkår for dispensasjon — villavogner i strandsonen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen...",
+          "score": 40,
+          "matched_sections": [
+            "lov:pbl§1-8",
+            "lov:pbl§19-2"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2025-dispensasjon-va-anlegg",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg",
           "snippet": "Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstend...",
-          "score": 41,
+          "score": 40,
           "matched_sections": [
             "lov:pbl§1-8",
             "lov:pbl§19-2"
@@ -874,7 +889,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Byggeforbudet i 100-metersbeltet — virkning for eldre reguleringsplaner uten byggegrense",
           "snippet": "virkning-for-eldre-reguleringsplaner-uten-byggegrense/id2460440/ sourcename: KDD date: \"2016-06-10\" lastverified: \"2026-02-20\" status: gjeldende issuer: KDD casereference: \"\" questionsummary: Gjelder ...",
-          "score": 41,
+          "score": 40,
           "matched_sections": [
             "lov:pbl§1-8",
             "lov:pbl§19-2"
@@ -886,18 +901,6 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Byggegrense i strandsonen etter § 1-8 tredje ledd",
           "snippet": "sporsmal-om-byggegrense-i-strandsonen---plan--og-bygningsloven/id2683527/ sourcename: KDD date: \"2019-01-01\" lastverified: \"2026-02-20\" status: gjeldende issuer: KDD casereference: \"\" questionsummary:...",
-          "score": 41,
-          "matched_sections": [
-            "lov:pbl§1-8",
-            "lov:pbl§19-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Vilkår for dispensasjon — villavogner i strandsonen",
-          "snippet": "Vilkår for dispensasjon — villavogner i strandsonen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen...",
           "score": 40,
           "matched_sections": [
             "lov:pbl§1-8",
@@ -1079,7 +1082,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 2-1 - Spørsmål om korttidsutleie",
           "snippet": "§ 2-1 - Spørsmål om korttidsutleie Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.re...",
-          "score": 27,
+          "score": 26,
           "matched_sections": [
             "lov:sak10§9-3",
             "lov:sak10§9-4"
@@ -1117,14 +1120,15 @@
       ]
     },
     "6": {
-      "source_types": 1,
+      "source_types": 2,
       "types_present": [
-        "document"
+        "document",
+        "preparatory_work"
       ],
-      "breadth": 0.25,
+      "breadth": 0.5,
       "top5_diversity": 0.25,
       "eckhoff_ndcg": 0.316,
-      "eckhoff_score": 0.277,
+      "eckhoff_score": 0.352,
       "recall": 1.0,
       "mrr": 1.0,
       "gold_found": 2,
@@ -1212,10 +1216,21 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 2-2 - Om byggesaksforskriften § 2-2 (bruksendring)",
           "snippet": "§ 2-2 - Om byggesaksforskriften § 2-2 bruksendring Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen....",
-          "score": 43,
+          "score": 44,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:tek17§12-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2024-24-744",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-9 - Om varigheten av midlertidige unntak",
+          "snippet": "§ 20-9 - Om varigheten av midlertidige unntak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohtt...",
+          "score": 43,
+          "matched_sections": [
+            "lov:pbl§31-4"
           ]
         },
         {
@@ -1229,17 +1244,6 @@
             "lov:sak10§4-1",
             "lov:sak10§4-3",
             "lov:tek17§12-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2024-24-744",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-9 - Om varigheten av midlertidige unntak",
-          "snippet": "§ 20-9 - Om varigheten av midlertidige unntak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohtt...",
-          "score": 42,
-          "matched_sections": [
-            "lov:pbl§31-4"
           ]
         },
         {
@@ -1261,10 +1265,35 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune",
           "snippet": "§ 20-1 bokstav d, §§ 32-3 og 32-5 Klage på pålegg om tilbakeføring og fastsettelse av tvangsmulkt, Vågsøy kommune Kilde: https://www.regjeringen.no/no/dokumenter/-20-1-bokstav-d--32-3-og-32-5-klage-pa...",
-          "score": 39,
+          "score": 40,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:tek17§12-1"
+          ]
+        },
+        {
+          "id": "data:prop-64-l-2020-2021",
+          "type": "preparatory_work",
+          "eckhoff_label": "Forarbeid",
+          "label": "Prop. 64 L (2020-2021) — Endringer i plan- og bygningsloven, eierseksjonsloven og matrikkellova (eksisterende byggverk m.m.)",
+          "snippet": "Prop. 64 L 2020-2021 — Eksisterende byggverk Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-64-l-20...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§31-2",
+            "lov:pbl§31-4",
+            "lov:sak10§4-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2010-10-2102-3",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 31-2 - Om tiltak på eksisterende bebyggelse",
+          "snippet": "Vi viser til e-post fra Statens bygningstekniske etat datert 23. august 2010, der det stilles spørsmål om hvilke krav i bygningslovgivningen som gjelder ved tiltak på eksisterende bebyggelse, samt møt...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§31-2",
+            "lov:sak10§4-1"
           ]
         },
         {
@@ -1289,30 +1318,6 @@
             "lov:pbl§31-2",
             "lov:sak10§4-1",
             "lov:tek17§12-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2016-16-4200-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd",
-          "snippet": "Vi viser til e-post av 6. oktober 2016 med spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven pbl. § 29-4 andre ledd. Videre har du stilt ...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§31-2",
-            "lov:sak10§4-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2010-10-2102-3",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 31-2 - Om tiltak på eksisterende bebyggelse",
-          "snippet": "Vi viser til e-post fra Statens bygningstekniske etat datert 23. august 2010, der det stilles spørsmål om hvilke krav i bygningslovgivningen som gjelder ved tiltak på eksisterende bebyggelse, samt møt...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§31-2",
-            "lov:sak10§4-1"
           ]
         }
       ]
@@ -1548,9 +1553,9 @@
       "top5_diversity": 0.25,
       "eckhoff_ndcg": 0.316,
       "eckhoff_score": 0.277,
-      "recall": 0.667,
+      "recall": 0.333,
       "mrr": 0.077,
-      "gold_found": 2,
+      "gold_found": 1,
       "gold_total": 3,
       "docs": [
         {
@@ -1559,7 +1564,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 og SAK 10 § 6-4 - Om beregning av gesimshøyde -takterrasser/ altan i skrå flate",
           "snippet": "tolking/id754174/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"141967\" questionsummary: Opprinnelig utgitt av: Kommunal- og modernisering...",
-          "score": 66,
+          "score": 65,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§6-2",
@@ -1627,12 +1632,27 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2023-23-5591-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak",
+          "snippet": "Vår referanse: 23/5591-2 Kommunal- og distriktsdepartementet viser til henvendelse fra Austevoll kommune i e-post datert 14.11.2023. Henvendelsen gjelder spørsmål om tolkning av maksimal høyde etter p...",
+          "score": 52,
+          "matched_sections": [
+            "lov:pbl§29-4",
+            "lov:tek17§5-2",
+            "lov:tek17§5-4",
+            "lov:tek17§6-2",
+            "lov:tek17§6-3"
+          ]
+        },
+        {
           "id": "dok:data:somb-2017-839",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Plassering av fylling nærmere nabogrensen enn 4 meter",
           "snippet": "Plassering av fylling nærmere nabogrensen enn 4 meter Kilde: 2017/839 — Sivilombudethttps://www.sivilombudet.no/uttalelser/plassering-av-fylling-naermere-nabogrensen-enn-4-meter/ Plassering av fylling...",
-          "score": 52,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -1643,12 +1663,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2023-23-5591-2",
+          "id": "dok:data:kdd-2014-14-1327-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak",
-          "snippet": "Vår referanse: 23/5591-2 Kommunal- og distriktsdepartementet viser til henvendelse fra Austevoll kommune i e-post datert 14.11.2023. Henvendelsen gjelder spørsmål om tolkning av maksimal høyde etter p...",
-          "score": 52,
+          "label": "§ 20-1 - Om \"anlegg\"",
+          "snippet": "tilbakemelding-pa-anmodning-om-tolkingsuttalelse---pbl--20-1-1.-ledd-bokstav-a---anlegg/id2609600/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD caserefer...",
+          "score": 50,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -1688,12 +1708,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-1327-2",
+          "id": "dok:data:kdd-2015-15-3336-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om \"anlegg\"",
-          "snippet": "tilbakemelding-pa-anmodning-om-tolkingsuttalelse---pbl--20-1-1.-ledd-bokstav-a---anlegg/id2609600/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD caserefer...",
-          "score": 49,
+          "label": "§ 29-4 - Om tiltak unntatt fra søknadsplikt",
+          "snippet": "Kommunal- og moderniseringsdepartementet viser til Fylkesmannen i Vest-Agder sin e-post av 1. juli. Vi gjør innledningsvis oppmerksom på at henvendelser om fortolkning av plan- og bygningsloven, skal ...",
+          "score": 48,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -1708,22 +1728,6 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som \"lignende mindre tiltak\" og \"frittliggende\"",
           "snippet": "Vi viser til brev av 22. april 2020 og tidligere henvendelser. Fylkesmannen ber departementet uttale seg om tolkningen av plan- og bygningsloven pbl. § 29-4 tredje ledd bokstav b. Spørsmålet er om et ...",
-          "score": 48,
-          "matched_sections": [
-            "lov:pbl§29-4",
-            "lov:tek17§5-2",
-            "lov:tek17§5-4",
-            "lov:tek17§6-2",
-            "lov:tek17§6-3",
-            "lov:tek17§6-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2017-17-5042-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 - Departementets tolkingsuttalelse av \"lignende mindre tiltak\", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd",
-          "snippet": "departementets-tolkingsuttalelse-av-lignende-mindre-tiltak-jf-plan--og-bygningsloven-pbl--29-4-tredje-ledd/id2590230/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: ...",
           "score": 47,
           "matched_sections": [
             "lov:pbl§29-4",
@@ -1732,21 +1736,6 @@
             "lov:tek17§6-2",
             "lov:tek17§6-3",
             "lov:tek17§6-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2016-16-4200-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd",
-          "snippet": "Vi viser til e-post av 6. oktober 2016 med spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven pbl. § 29-4 andre ledd. Videre har du stilt ...",
-          "score": 47,
-          "matched_sections": [
-            "lov:pbl§29-4",
-            "lov:tek17§6-2",
-            "lov:tek17§6-3",
-            "lov:tek17§6-4",
-            "lov:tek17§6-5"
           ]
         },
         {
@@ -1765,11 +1754,11 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2015-15-3336-2",
+          "id": "dok:data:kdd-2020-20-6033-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 - Om tiltak unntatt fra søknadsplikt",
-          "snippet": "Kommunal- og moderniseringsdepartementet viser til Fylkesmannen i Vest-Agder sin e-post av 1. juli. Vi gjør innledningsvis oppmerksom på at henvendelser om fortolkning av plan- og bygningsloven, skal ...",
+          "label": "§ 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand",
+          "snippet": "§ 29-4 og SAK10 § 4-1 – Om søknadsplikt for tilbygg til frittliggende bygning når det samlede byggverket blir over 50m2 og om krav til avstand Merk: Denne filen er en strukturert gjengivelse basert på...",
           "score": 47,
           "matched_sections": [
             "lov:pbl§29-4",
@@ -1777,6 +1766,22 @@
             "lov:tek17§5-4",
             "lov:tek17§6-2",
             "lov:tek17§6-3"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2017-17-5042-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 - Departementets tolkingsuttalelse av \"lignende mindre tiltak\", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd",
+          "snippet": "departementets-tolkingsuttalelse-av-lignende-mindre-tiltak-jf-plan--og-bygningsloven-pbl--29-4-tredje-ledd/id2590230/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: ...",
+          "score": 46,
+          "matched_sections": [
+            "lov:pbl§29-4",
+            "lov:tek17§5-2",
+            "lov:tek17§5-4",
+            "lov:tek17§6-2",
+            "lov:tek17§6-3",
+            "lov:tek17§6-4"
           ]
         }
       ]
@@ -2017,10 +2022,23 @@
       "eckhoff_ndcg": 0.316,
       "eckhoff_score": 0.277,
       "recall": 0.5,
-      "mrr": 0.5,
+      "mrr": 1.0,
       "gold_found": 2,
       "gold_total": 4,
       "docs": [
+        {
+          "id": "dok:data:kdd-2024-24-2555",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak",
+          "snippet": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse ...",
+          "score": 80,
+          "matched_sections": [
+            "lov:pbl§20-1",
+            "lov:pbl§30-5",
+            "lov:sak10§4-1"
+          ]
+        },
         {
           "id": "dok:data:kdd-2017-17-5351-2",
           "type": "document",
@@ -2033,19 +2051,6 @@
             "lov:pbl§30-5",
             "lov:sak10§4-1",
             "lov:sak10§4-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2024-24-2555",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak",
-          "snippet": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse ...",
-          "score": 79,
-          "matched_sections": [
-            "lov:pbl§20-1",
-            "lov:pbl§30-5",
-            "lov:sak10§4-1"
           ]
         },
         {
@@ -2092,7 +2097,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 30-5 - Om plassering av campingvogner",
           "snippet": "fortelt-og-andre-faste-insta.html?id=650376 pkt. 5.2 lawsections: - pbl-30-5 - pbl-20-3 - pbl-11-9 - pbl-11-7 - pbl-85 related: --- § 30-5 - Om plassering av campingvogner Merk: Denne filen er en stru...",
-          "score": 54,
+          "score": 55,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§30-5",
@@ -2152,6 +2157,19 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2021-21-4304-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\"",
+          "snippet": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\" Kilde: https://www.regjeringen.no/no/dokumenter/-20-1-departementet-svarer-pa-sporsmal-om-soknadsplikt-for-a-sette-opp-en-dome/id2884938/https://www....",
+          "score": 48,
+          "matched_sections": [
+            "lov:pbl§20-1",
+            "lov:pbl§30-5",
+            "lov:sak10§4-1"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2014-14-5428-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -2162,19 +2180,6 @@
             "lov:pbl§20-1",
             "lov:sak10§4-1",
             "lov:sak10§4-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2021-21-4304-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\"",
-          "snippet": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\" Kilde: https://www.regjeringen.no/no/dokumenter/-20-1-departementet-svarer-pa-sporsmal-om-soknadsplikt-for-a-sette-opp-en-dome/id2884938/https://www....",
-          "score": 47,
-          "matched_sections": [
-            "lov:pbl§20-1",
-            "lov:pbl§30-5",
-            "lov:sak10§4-1"
           ]
         },
         {
@@ -2615,7 +2620,7 @@
       "eckhoff_ndcg": 0.316,
       "eckhoff_score": 0.277,
       "recall": 1.0,
-      "mrr": 0.25,
+      "mrr": 0.2,
       "gold_found": 2,
       "gold_total": 2,
       "docs": [
@@ -2625,7 +2630,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak",
           "snippet": "§ 20-1 - Om søknadsplikt for midlertidig parkeringsplass og materielle krav til midlertidige tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse ...",
-          "score": 84,
+          "score": 83,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§20-5",
@@ -2639,7 +2644,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
           "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 78,
+          "score": 79,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§30-5",
@@ -2661,6 +2666,19 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2014-14-1518",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 30-5 - Om plassering av campingvogner",
+          "snippet": "fortelt-og-andre-faste-insta.html?id=650376 pkt. 5.2 lawsections: - pbl-30-5 - pbl-20-3 - pbl-11-9 - pbl-11-7 - pbl-85 related: --- § 30-5 - Om plassering av campingvogner Merk: Denne filen er en stru...",
+          "score": 67,
+          "matched_sections": [
+            "lov:pbl§20-1",
+            "lov:pbl§30-5",
+            "lov:sak10§4-1"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2018-18-1556-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -2676,24 +2694,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2023-23-1487",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 18-1 - Om midlertidig utsettelse fra opparbeidelsesplikten ved fradeling etter § 20-1 bokstav m",
-          "snippet": "§ 18-1 - Om midlertidig utsettelse fra opparbeidelsesplikten ved fradeling etter § 20-1 bokstav m Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fr...",
-          "score": 62,
-          "matched_sections": [
-            "lov:pbl§20-1",
-            "lov:sak10§4-1"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2014-14-1269-3",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
           "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"14...",
-          "score": 60,
+          "score": 62,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§30-5",
@@ -2702,15 +2708,14 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-1518",
+          "id": "dok:data:kdd-2023-23-1487",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 30-5 - Om plassering av campingvogner",
-          "snippet": "fortelt-og-andre-faste-insta.html?id=650376 pkt. 5.2 lawsections: - pbl-30-5 - pbl-20-3 - pbl-11-9 - pbl-11-7 - pbl-85 related: --- § 30-5 - Om plassering av campingvogner Merk: Denne filen er en stru...",
-          "score": 60,
+          "label": "§ 18-1 - Om midlertidig utsettelse fra opparbeidelsesplikten ved fradeling etter § 20-1 bokstav m",
+          "snippet": "§ 18-1 - Om midlertidig utsettelse fra opparbeidelsesplikten ved fradeling etter § 20-1 bokstav m Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fr...",
+          "score": 62,
           "matched_sections": [
             "lov:pbl§20-1",
-            "lov:pbl§30-5",
             "lov:sak10§4-1"
           ]
         },
@@ -2750,7 +2755,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass",
           "snippet": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regj...",
-          "score": 53,
+          "score": 52,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:pbl§30-5",
@@ -2764,7 +2769,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\"",
           "snippet": "§ 20-1 - Om søknadsplikt for å sette opp en \"dome\" Kilde: https://www.regjeringen.no/no/dokumenter/-20-1-departementet-svarer-pa-sporsmal-om-soknadsplikt-for-a-sette-opp-en-dome/id2884938/https://www....",
-          "score": 50,
+          "score": 49,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§20-5",
@@ -2778,7 +2783,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om søknadsplikt for gjentagende eller sesongbaserte midlertidige tiltak",
           "snippet": "§ 20-1 - Om søknadsplikt for gjentagende eller sesongbaserte midlertidige tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendi...",
-          "score": 50,
+          "score": 49,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§20-5",
@@ -2844,7 +2849,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-3 - Om nabovarsel i sameier",
           "snippet": "§ 21-3 - Om nabovarsel i sameier Kilde: https://www.regjeringen.no/no/dokumenter/-21-3-om-nabovarsel-i-sameier/id3051043/https://www.regjeringen.no/no/dokumenter/-21-3-om-nabovarsel-i-sameier/id305104...",
-          "score": 78,
+          "score": 80,
           "matched_sections": [
             "lov:pbl§21-3",
             "lov:sak10§5-2"
@@ -2904,7 +2909,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen",
           "snippet": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen Kilde: https://www.regjeringen.no/no/dokumenter/-21-3-departementet-besvarer-sporsmal-om-nabovars...",
-          "score": 50,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§21-3",
             "lov:sak10§5-2"
@@ -2916,7 +2921,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 - Om gjenboer må samtykke til plassering av forstøtningsmur nærmere enn 4 meter fra tomtegrense",
           "snippet": "Vi viser til din e-post av 18. august 2020 hvor du stiller spørsmål om varsling av gjenboer og samtykke til plassering av forstøtningsmur. Departementets svar - Generelt om nabovarsel Utgangspunktet i...",
-          "score": 48,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§21-3",
             "lov:sak10§5-2"
@@ -3229,7 +3234,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 - Måling av avstand til nabogrense og TEK17 § 6-2",
           "snippet": "§ 29-4 - Måling av avstand til nabogrense og TEK17 § 6-2 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjer...",
-          "score": 74,
+          "score": 73,
           "matched_sections": [
             "lov:pbl§19-2",
             "lov:pbl§29-4",
@@ -3312,7 +3317,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 og SAK § 4-1 - Departementet svarer på spørsmål om måling av avstand mellom frittliggende bygninger på en eiendom",
           "snippet": "Vi viser til din e-post av 20. september 2022, der du spør om hvordan avstanden mellom bygninger inne på samme eiendom skal måles, jf. byggesaksforskriften SAK10 § 4-1, plan- og bygningsloven pbl. § 2...",
-          "score": 53,
+          "score": 54,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -3320,6 +3325,21 @@
             "lov:tek17§6-2",
             "lov:tek17§6-3",
             "lov:tek17§6-5"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2020-20-281-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er \"lignende mindre tiltak\"",
+          "snippet": "Vi viser til e-post av 10. januar 2020. Slik vi forstår henvendelsen spør du om Ringerike kommune tolker plan- og bygningsloven pbl. riktig når dere legger til grunn at pbl. § 29-4 gjelder for spredeg...",
+          "score": 54,
+          "matched_sections": [
+            "lov:pbl§29-4",
+            "lov:tek17§5-2",
+            "lov:tek17§5-4",
+            "lov:tek17§6-2",
+            "lov:tek17§6-3"
           ]
         },
         {
@@ -3339,13 +3359,14 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2020-20-281-2",
+          "id": "dok:data:kdd-2021-21-3344-4",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er \"lignende mindre tiltak\"",
-          "snippet": "Vi viser til e-post av 10. januar 2020. Slik vi forstår henvendelsen spør du om Ringerike kommune tolker plan- og bygningsloven pbl. riktig når dere legger til grunn at pbl. § 29-4 gjelder for spredeg...",
-          "score": 53,
+          "label": "§ 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen",
+          "snippet": "§ 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkning...",
+          "score": 52,
           "matched_sections": [
+            "lov:pbl§19-2",
             "lov:pbl§29-4",
             "lov:tek17§5-2",
             "lov:tek17§5-4",
@@ -3370,49 +3391,18 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2016-16-4200-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd",
-          "snippet": "Vi viser til e-post av 6. oktober 2016 med spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven pbl. § 29-4 andre ledd. Videre har du stilt ...",
-          "score": 52,
-          "matched_sections": [
-            "lov:pbl§29-4",
-            "lov:tek17§6-2",
-            "lov:tek17§6-3",
-            "lov:tek17§6-4",
-            "lov:tek17§6-5"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2022-22-1353-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 tredje ledd bokstav b - Departementet svarer på spørsmål om plassering av støttemur i nabogrense",
           "snippet": "Tiltakshaver kan søke om tillatelse til oppføring og plassering av støttemur i nabogrense. Kommunen må vurdere konkret om støttemuren er et \"lignende mindre tiltak\" etter pbl. § 29-4 tredje ledd bokst...",
-          "score": 52,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§19-2",
             "lov:pbl§29-4",
             "lov:tek17§6-2",
             "lov:tek17§6-3",
             "lov:tek17§6-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2021-21-3344-4",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen",
-          "snippet": "§ 29-4 - Om kommunen kan godkjenne nærmere plassering uten først å vurdere alternativ plassering på eiendommen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkning...",
-          "score": 51,
-          "matched_sections": [
-            "lov:pbl§19-2",
-            "lov:pbl§29-4",
-            "lov:tek17§5-2",
-            "lov:tek17§5-4",
-            "lov:tek17§6-2",
-            "lov:tek17§6-3"
           ]
         },
         {
@@ -3421,7 +3411,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Plassering av fylling nærmere nabogrensen enn 4 meter",
           "snippet": "Plassering av fylling nærmere nabogrensen enn 4 meter Kilde: 2017/839 — Sivilombudethttps://www.sivilombudet.no/uttalelser/plassering-av-fylling-naermere-nabogrensen-enn-4-meter/ Plassering av fylling...",
-          "score": 51,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -3432,26 +3422,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2018-18-1979-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 Departementet besvarer spørsmål om dispensasjon fra plan- og bygningsloven (pbl) § 29-4 og krav om brannsikring",
-          "snippet": "Vi viser til e-post av 16.april 2018. I henvendelsen stiller du spørsmål om kommunens plikt til å stille krav om brannsikring der det gis dispensasjon fra avstandsregelen i plan- og bygningsloven pbl....",
-          "score": 49,
-          "matched_sections": [
-            "lov:pbl§19-2",
-            "lov:pbl§29-4",
-            "lov:tek17§6-2",
-            "lov:tek17§6-3"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2022-22-6368-4",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4",
           "snippet": "§ 29-4 - Svar på spørsmål om en garasje vil være frittliggende der det er en konstruksjon mellom garasjen og en bolig – byggesaksforskriften § 4-1 og plan- og bygningsloven § 29-4 Merk: Denne filen er...",
-          "score": 48,
+          "score": 49,
           "matched_sections": [
             "lov:pbl§29-4",
             "lov:tek17§5-2",
@@ -3460,18 +3436,50 @@
             "lov:tek17§6-3",
             "lov:tek17§6-5"
           ]
+        },
+        {
+          "id": "dok:data:kdd-2017-17-5042-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 - Departementets tolkingsuttalelse av \"lignende mindre tiltak\", jf plan- og bygningsloven (pbl) § 29-4 tredje ledd",
+          "snippet": "departementets-tolkingsuttalelse-av-lignende-mindre-tiltak-jf-plan--og-bygningsloven-pbl--29-4-tredje-ledd/id2590230/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: ...",
+          "score": 48,
+          "matched_sections": [
+            "lov:pbl§29-4",
+            "lov:tek17§5-2",
+            "lov:tek17§5-4",
+            "lov:tek17§6-2",
+            "lov:tek17§6-3",
+            "lov:tek17§6-4"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2016-16-4200-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 andre ledd Departementet besvarer spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven § 29-4 andre ledd",
+          "snippet": "Vi viser til e-post av 6. oktober 2016 med spørsmål om innsetting av vindu og endret bruk av del av byggverk krever dispensasjon fra plan- og bygningsloven pbl. § 29-4 andre ledd. Videre har du stilt ...",
+          "score": 48,
+          "matched_sections": [
+            "lov:pbl§29-4",
+            "lov:tek17§6-2",
+            "lov:tek17§6-3",
+            "lov:tek17§6-4",
+            "lov:tek17§6-5"
+          ]
         }
       ]
     },
     "17": {
-      "source_types": 1,
+      "source_types": 2,
       "types_present": [
-        "document"
+        "document",
+        "preparatory_work"
       ],
-      "breadth": 0.25,
+      "breadth": 0.5,
       "top5_diversity": 0.25,
       "eckhoff_ndcg": 0.316,
-      "eckhoff_score": 0.277,
+      "eckhoff_score": 0.352,
       "recall": 0.333,
       "mrr": 0.25,
       "gold_found": 1,
@@ -3483,7 +3491,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
           "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 70,
+          "score": 75,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
@@ -3495,7 +3503,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 20-2 og 20-5, SAK 10 § 4-1 og TEK 17 § 5-2 - Departementets tolking av søknadsplikt i forbindelse med hagestuer, pergola mv. og forholdet til grad av utnytting - bebygd areal (BYA)",
           "snippet": "departementets-tolking-av-soknadsplikt-i-forbindelse-med-hagestuer-pergola-mv.-og-forholdet-til-grad-av-utnytting---bebygd-areal-bya/id2609730/ sourcename: KDD date: \"2018-01-01\" lastverified: \"2026-0...",
-          "score": 46,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
@@ -3507,7 +3515,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1",
           "snippet": "§ 29-4 - Departementets svar på spørsmål om en bod, forbundet med en levegg til et bolighus, er frittliggende og unntatt fra søknadsplikt - plan- og bygningsloven § 29-4 og byggesaksforskriften § 4-1 ...",
-          "score": 46,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
@@ -3534,6 +3542,18 @@
           "score": 43,
           "matched_sections": [
             "lov:pbl§20-5",
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2014-14-5428-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
+          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: \"2014-01-01\" lastverified: \"2026-02-23\" status: gjeldende issuer: KDD casereference: \"1...",
+          "score": 41,
+          "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
           ]
@@ -3612,6 +3632,18 @@
           ]
         },
         {
+          "id": "data:prop-99-l-2013-2014",
+          "type": "preparatory_work",
+          "eckhoff_label": "Forarbeid",
+          "label": "Prop. 99 L (2013-2014) — Endringer i plan- og bygningsloven (forenklinger i byggesaksdelen og oppheving av krav om lokal godkjenning av foretak)",
+          "snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/Prop-...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§20-5",
+            "lov:sak10§4-1"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2021-21-5812-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -3630,30 +3662,6 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-5 og SAK § 4-1 – Om når en bygning er \"frittliggende\"",
           "snippet": "§ 20-5 og SAK § 4-1 – Om når en bygning er \"frittliggende\" Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regj...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§20-5",
-            "lov:sak10§4-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2020-20-2310-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 tredje ledd bokstav b - Spørsmål om oppgradering av et deponigassanlegg med landskapstiltak for overvannshåndtering kan regnes som \"lignende mindre tiltak\" og \"frittliggende\"",
-          "snippet": "Vi viser til brev av 22. april 2020 og tidligere henvendelser. Fylkesmannen ber departementet uttale seg om tolkningen av plan- og bygningsloven pbl. § 29-4 tredje ledd bokstav b. Spørsmålet er om et ...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§20-5",
-            "lov:sak10§4-1"
-          ]
-        },
-        {
-          "id": "dok:data:sak10-id3077778",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 3-1 - Adgangen til å slå sammen mikrohus, avstand og søknadsplikt for tilbygg",
-          "snippet": "§ 3-1 - Adgangen til å slå sammen mikrohus, avstand og søknadsplikt for tilbygg Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig...",
           "score": 38,
           "matched_sections": [
             "lov:pbl§20-5",
@@ -3694,7 +3702,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent",
           "snippet": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent Kilde: https://www.regjeringen.no/...",
-          "score": 60,
+          "score": 59,
           "matched_sections": [
             "lov:pbl§32-1"
           ]
