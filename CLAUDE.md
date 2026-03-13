@@ -211,10 +211,8 @@ Byggsok/
 │   ├── rundskriv/               # Rundskriv
 │   ├── rettspraksis/            # Rettspraksis (36 dommer, HR + LG)
 │   └── tolkningsuttalelser/kdd/ # Kuraterte KDD-uttalelser
-├── tolkningsuttalelser/         # Rå tolkningsuttalelser
-│   ├── pbl/                     # ~300 fra regjeringen.no
-│   ├── SAK10/                   # 27 stk
-│   └── sivilombudet/            # 261 stk
+├── archive/                     # Arkiverte/utdaterte filer
+│   └── legacy-raadata/          # Rå tolkningsuttalelser (migrert til data/)
 └── research/                    # Research-rapporter
 ```
 
