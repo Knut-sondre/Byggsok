@@ -41,3 +41,60 @@ tokens — uproblematisk for hovedkonteksten.
 **Regel:** Ikke kast innhold som allerede er tier-inndelt og beriket.
 `resolve_question_with_feedback()` har innebygd begrensning (8k per doc,
 max 15 docs, gap-basert cutoff). Bruk innholdet direkte.
+
+## 2026-03-13: Rundskriv §-parsing ga recall-regresjon
+
+**Problem:** Utvidet `_extract_document_section_refs()` til rundskriv
+(i tillegg til rettspraksis og forarbeider) ga -0.033 recall.
+
+**Årsak:** 5 nye §-koblinger fra 2 rundskriv dyttet gold docs ut av
+topp-15. Rundskriv har brede §-referanser som matcher mange paragrafer,
+noe som gir mange lavkvalitets-koblinger.
+
+**Løsning:** Revertert. Rundskriv behandles allerede i `process_data_tree`
+med `related`-felt i frontmatter.
+
+**Regel:** Ikke alle kildetyper tåler aggressiv §-parsing fra tekst.
+Rettspraksis og forarbeider har presise §-referanser. Rundskriv har
+brede referanser som gir støy.
+
+## 2026-03-13: Flat Eckhoff-boost gir recall-regresjon
+
+**Problem:** Enhver økning av Eckhoff source-type boost (court_ruling,
+preparatory_work) gir recall-regresjon fordi court rulings/forarbeider
+fortrenger KDD gold docs fra topp-15.
+
+**Årsak:** Flat boost behandler alle court rulings likt — presise og
+irrelevante. En marginalt matchende HR-dom får like mye boost som en
+direkte relevant.
+
+**Løsning:** Confidence-gated boost: boost × (antall kanaler / 2).
+Dokumenter bekreftet av 3+ kanaler (graf + BM25 + keyword) får 150%
+boost, mens de funnet av bare 1 kanal får 50%. Dette lar presise
+HR-dommer stige uten å fortrenge relevante KDD-dokumenter.
+
+**Regel:** Bruk multi-kanal bekreftelse som kvalitetssignal. Et
+dokument funnet av mange uavhengige kanaler er nesten garantert
+relevant.
+
+## 2026-03-13: Baseline-drift ved eckhoff_judge
+
+**Problem:** eckhoff_judge.py viste recall-regresjon (-0.017) selv
+uten endringer — fordi baseline ble satt med én tilstand av
+hypergraph.json og evaluering kjørte med en annen.
+
+**Løsning:** Sett alltid baseline ETTER siste rebuild, og evaluer
+umiddelbart etter. Sett ny baseline før hvert eksperiment.
+
+**Regel:** `--set-baseline` skal alltid kjøres som siste steg etter
+en commit. Neste eksperiment starter med fresh baseline.
+
+## 2026-03-13: KDD §-parsing allerede implementert
+
+**Problem:** Vurderte å legge til §-parsing for KDD-dokumenter, men
+`process_kdd_source()` i build_hypergraph.py kaller allerede
+`extract_paragraphs()`, `extract_sak10()` og `extract_tek()` på
+body-tekst. Gir 9.45x flere seksjonskoblinger enn bare frontmatter.
+
+**Regel:** Les eksisterende kode før du implementerer. KDD har annen
+prosesseringspipeline enn rettspraksis/forarbeider.

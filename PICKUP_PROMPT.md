@@ -1,4 +1,4 @@
-# Pickup-prompt: Autoresearch Fase 2
+# Pickup-prompt: Semantisk relevans i søkerangering
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,56 +10,99 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-Vi er midt i autoresearch-loopen. Fase 0 (Eckhoff-metrikker) og
-Fase 1 (Eckhoff-vekting + diversitetsinjeksjon) er ferdig.
+## Hva er gjort
 
-**Neste oppgave: Fase 2 — Dekningsgap-lukking.**
+Fase 0-1 (Eckhoff-metrikker, vekting, diversitetsinjeksjon) er ferdig.
+Fase 2 delvis ferdig:
+- ✅ §-parsing for rettspraksis og forarbeider (32 nye koblinger)
+- ✅ Confidence-gated Eckhoff boost i RRF-fusjon
 
-Prioritert rekkefølge:
+Oppdaterte metrikker etter disse forbedringene:
+- eckhoff_score: 0.312 (opp fra 0.289)
+- eckhoff_ndcg: 0.348
+- recall: 0.775
+- Eckhoff snitt-dybde: 2.34
+- §§ med ≥3 kildetyper: 199 (40.7%)
 
-1. **Rettspraksis §-parsing (2A)**: 54 dommer i `data/rettspraksis/`
-   har tekst med §-referanser som ikke er koblet som kanter. Parse
-   §-refs med regex → opprett nye hyperkanter i build_hypergraph.py.
-   Mål: 58 → 100+ §§ med rettspraksis-kobling.
+## Kjerneproblemet vi skal løse
 
-2. **Forarbeider §-parsing (2B)**: 7 proposisjoner i `data/forarbeider/`
-   er koblet på kapittelnivå. Parse tekst for spesifikke §-refs →
-   opprett §-nivå kanter. Mål: presise koblinger utover kap-ekspansjon.
+Graf-kanalen i resolve_question_broad() belønner TILHØRIGHET (riktig §),
+ikke RELEVANS (handler om spørsmålet). En KDD-uttalelse om "tidsfrister"
+og en om "avstandskrav" scorer identisk hvis begge er koblet til § 29-4.
 
-3. **Sivilombudet-berikelse (2C)**: 42 av 259 frakoblet. PBL-1985 →
-   PBL-2008 mapping. Detaljer i tasks/archive/plan-sivilombudet-berikelse.md.
+Scoren i resolve_question_ranked():
+  score = overlap × 3 + relation_score × 2 + theme_score × 5
 
-**Workflow for hver forbedring:**
-1. `python scripts/diagnose_hypergraph.py` → baseline
-2. Gjør forbedring
-3. `python scripts/build_hypergraph.py` → rebuild
-4. `python scripts/diagnose_hypergraph.py` → mål delta
-5. `python -m pytest tests/test_broad_benchmark.py -v` → recall
-6. Forbedret? Commit. Regresjon? Revert.
+- KDD med `tolker: 3` → scorer 9 per seksjonsmatch
+- HR-dom med `anvender: 1` → scorer 5 per seksjonsmatch
+- Ingen semantisk relevans-faktor
 
-**Viktige filer:**
-- `byggsok/hypergraph_query.py` — søkemotor med RRF + Eckhoff-boost
+En presis HR-dom som faktisk omtaler problemstillingen er mye mer
+verdt enn en KDD-uttalelse som bare tilfeldigvis er koblet til
+samme paragraf.
+
+## Oppgaver (prioritert)
+
+### 1. BM25-vektet graf-scoring [Hovedoppgave]
+
+Endre graf-kanalen slik at strukturelle treff vektes med tekstlikhet.
+I stedet for binær overlap (koblet=ja/nei), multipliser graf-score
+med BM25-likhet mellom spørsmålets keywords og dokumentets innhold.
+
+Et dokument koblet til riktig § OG som omtaler problemstillingen
+skal score markant høyere enn et som bare er på riktig §.
+
+Implementering: I resolve_question_broad(), etter at graf-kanalen
+har produsert resultater (graph_results), re-rank dem med BM25-score
+mot keywords. Eller: kombiner graf-rank og BM25-rank per dokument
+før RRF-fusjon.
+
+### 2. Oppdater benchmark gold docs [Støtteoppgave]
+
+De 20 benchmark-casene i tests/test_broad_benchmark.py har gold docs
+som er nesten utelukkende KDD-uttalelser. Legg til relevante HR-dommer
+og forarbeider som gold docs der de finnes. Dette sikrer at
+optimaliseringen belønner presise kilder, ikke bare KDD-volum.
+
+### 3. Juster relation weights [Etter benchmark-oppdatering]
+
+Etter at benchmark har riktige gold docs:
+- Øk `anvender` (rettspraksis) fra 1 til 2
+- Øk `forarbeid-til` fra 1 til 2
+- Evaluer om dette forbedrer uten recall-regresjon
+
+## Evaluerings-workflow
+
+1. `python scripts/eckhoff_judge.py --set-baseline` → sett baseline FØR endring
+2. Gjør endring
+3. For graf-endringer: `python scripts/build_hypergraph.py` → rebuild
+4. `python scripts/eckhoff_judge.py` → evaluer mot baseline
+5. Forbedret? Commit. Regresjon? Revert.
+
+VIKTIG: eckhoff_judge.py kjører med disable_injection=True for å
+måle organisk grafkvalitet. Installer PyStemmer og rank_bm25 hvis
+de mangler (pip install PyStemmer rank_bm25).
+
+## Nøkkelfiler
+
+- `byggsok/hypergraph_query.py` — resolve_question_broad() med 6 kanaler + RRF
+- `byggsok/search.py` — BM25Index og rrf_fuse()
 - `scripts/build_hypergraph.py` — bygger hypergraph.json
-- `scripts/diagnose_hypergraph.py` — Eckhoff-metrikker
-- `tests/test_broad_benchmark.py` — 20 benchmark-cases
+- `scripts/eckhoff_judge.py` — evaluering med Eckhoff-metrikker
+- `tests/test_broad_benchmark.py` — 20 benchmark-cases med gold docs
 
-**Baseline-metrikker:**
-- Eckhoff snitt-dybde: 2.29
-- §§ med ≥3 kildetyper: 40.1%
-- Broad recall: 72%
-- Ranked recall: 80%
+## Designprinsipper
 
-Start med oppgave 2A (rettspraksis §-parsing). Les først noen
-rettspraksis-filer for å forstå formatet, deretter implementer
-parsing og nye kanter i build_hypergraph.py.
-```
+- KDD-uttalelser som ikke har semantisk relevans til spørsmålet skal
+  nedprioriteres, selv om de er koblet til riktig paragraf
+- Presise HR-dommer, sivilombudet-uttalelser og forarbeider som
+  faktisk omtaler problemstillingen er mer verdifulle
+- Multi-kanal bekreftelse (funnet av graf + BM25 + keyword) er et
+  sterkt signal om relevans
+- Mål → forbedring → mål → behold/forkast. Ingen endring uten
+  målbar forbedring.
 
----
-
-## Alternativ: Full gjennomgang-prompt
-
-```
-Les CLAUDE.md og TASKS.md. Gi meg en statusoppdatering over hvor
-prosjektet står, og foreslå de 3 viktigste neste stegene basert
-på Eckhoff-metrikker og benchmark-resultater.
+Start med oppgave 1 (BM25-vektet graf-scoring). Les først
+hypergraph_query.py for å forstå resolve_question_broad(),
+deretter implementer og evaluer.
 ```
