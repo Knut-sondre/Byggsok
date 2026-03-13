@@ -1077,6 +1077,54 @@ def _resolve_related_to_section_ids(related: list[str]) -> list[str]:
     return result
 
 
+def _parse_section_refs_from_text(text: str) -> list[str]:
+    """Extract §-references from body text, return as related-format refs.
+
+    Handles patterns like:
+      pbl. § 29-4, pbl § 29-4      → pbl-29-4
+      SAK10 § 4-3, sak10 § 4-3     → sak10-4-3
+      TEK17 § 12-1, tek17 § 12-1   → tek17-12-1
+      § 29-4 (bare, defaults to pbl) → pbl-29-4
+
+    Each ref is validated against the structure YAML before inclusion.
+    """
+    refs: set[str] = set()
+
+    # Explicit law prefix + § + section number
+    for m in re.finditer(
+        r'(?:pbl|PBL)\.?\s*§\s*(\d{1,2}-\d{1,2}[a-z]?)', text
+    ):
+        ref = f"pbl-{m.group(1)}"
+        if _kdd_law_section_to_node_id(ref):
+            refs.add(ref)
+
+    for m in re.finditer(
+        r'(?:sak10|SAK10)\.?\s*§\s*(\d{1,2}-\d{1,2}[a-z]?)', text
+    ):
+        ref = f"sak10-{m.group(1)}"
+        if _kdd_law_section_to_node_id(ref):
+            refs.add(ref)
+
+    for m in re.finditer(
+        r'(?:tek17|TEK17)\.?\s*§\s*(\d{1,2}-\d{1,2}[a-z]?)', text
+    ):
+        ref = f"tek17-{m.group(1)}"
+        if _kdd_law_section_to_node_id(ref):
+            refs.add(ref)
+
+    # Bare § NN-NN (no law prefix) — default to pbl
+    for m in re.finditer(r'(?<![a-zA-Z0-9])§§?\s*(\d{1,2}-\d{1,2}[a-z]?)', text):
+        # Skip if preceded by a law prefix (already captured above)
+        prefix_text = text[max(0, m.start() - 20):m.start()]
+        if re.search(r'(?:pbl|PBL|sak10|SAK10|tek17|TEK17)\.?\s*$', prefix_text):
+            continue
+        ref = f"pbl-{m.group(1)}"
+        if _kdd_law_section_to_node_id(ref):
+            refs.add(ref)
+
+    return list(refs)
+
+
 def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
     """Process structured data files (lovtekster, forskrifter, forarbeider, rundskriv, rettspraksis).
 
@@ -1119,6 +1167,22 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             # Resolve related references to section/chapter IDs
             related_refs = fm.get("related", [])
             section_ids = _resolve_related_to_section_ids(related_refs)
+
+            # For rettspraksis and forarbeider: parse §-refs from body + summary
+            if fm_type in ("rettspraksis", "forarbeid"):
+                body_refs = _parse_section_refs_from_text(body)
+                summary_refs = _parse_section_refs_from_text(summary)
+                all_text_refs = set(body_refs) | set(summary_refs)
+                existing_ids = set(section_ids)
+                new_from_text = 0
+                for ref in all_text_refs:
+                    node_id = _kdd_law_section_to_node_id(ref)
+                    if node_id and node_id not in existing_ids:
+                        section_ids.append(node_id)
+                        existing_ids.add(node_id)
+                        new_from_text += 1
+                if new_from_text > 0:
+                    print(f"    {file_id}: +{new_from_text} §-refs from text")
 
             # Determine the relation type based on document type
             if fm_type == "lov":

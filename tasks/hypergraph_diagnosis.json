@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-13",
-  "hypergraph_generated": "2026-03-07",
+  "hypergraph_generated": "2026-03-13",
   "hypergraph_stats": {
     "total_nodes": 1467,
     "hyperedges": 927,
@@ -21,23 +21,23 @@
     "suggested_concept_count": 65
   },
   "eckhoff": {
-    "avg_depth": 2.29,
-    "sections_with_3plus": 196,
-    "sections_with_3plus_pct": 40.1,
+    "avg_depth": 2.34,
+    "sections_with_3plus": 199,
+    "sections_with_3plus_pct": 40.7,
     "depth_distribution": {
       "0": 42,
       "1": 123,
-      "2": 128,
-      "3": 101,
-      "4": 48,
-      "5": 37,
-      "6": 10
+      "2": 125,
+      "3": 85,
+      "4": 67,
+      "5": 35,
+      "6": 12
     },
     "type_coverage": {
       "law_text": 265,
       "regulation_text": 275,
-      "preparatory_work": 109,
-      "court_ruling": 58,
+      "preparatory_work": 132,
+      "court_ruling": 59,
       "document": 301,
       "circular": 111
     }
