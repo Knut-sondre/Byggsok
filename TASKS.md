@@ -112,7 +112,7 @@ PBL-tolkningsuttalelser leses nå kun fra `data/tolkningsuttalelser/kdd/` (KDD-f
 Legacy-lesing fra `tolkningsuttalelser/pbl/` via `process_source()` er fjernet.
 
 **Endringer i `build_hypergraph.py`:**
-- PBL fjernet fra `LAW_SOURCES` (kommentert ut, `process_source()` beholdt for fremtidig bruk)
+- PBL fjernet fra `LAW_SOURCES` (`process_source()` og `LAW_SOURCES` senere fjernet helt i P4)
 - `process_kdd_source()` refaktorert med deduplicering: 704 filer → 341 unike dokumenter
 - Temaer merges fra alle forekomster i ulike tema-mapper
 - Kryssreferanser ekstraheres nå fra KDD body-tekst (124 løst, 149 droppet)
@@ -192,13 +192,22 @@ beholde `CONVERSION_GUIDE.md` og slette den andre).
 
 ### P4: Konverter SAK10 og sivilombudet til `data/`-strukturen
 
-**Status:** Ikke startet
+**Status:** Fullført
 **Kompleksitet:** Middels
 **Avhenger av:** P1 (KDD-migrering fungerer først)
+**Dato:** 2026-03-13
 
-Etter at PBL er migrert til KDD-format, bør SAK10 (27 filer) og sivilombudet
-(261 filer) også konverteres til `data/`-strukturen med frontmatter.
-Når alle tre er migrert kan `process_source()` og `LAW_SOURCES` fjernes helt.
+#### Hva ble gjort
+
+Alle tolkningsuttalelser (PBL, SAK10, sivilombudet) er nå i `data/`-strukturen
+med YAML-frontmatter og prosesseres via `process_kdd_source()`.
+
+- SAK10: 27 filer konvertert til `data/tolkningsuttalelser/sak10/` (7 tema-mapper)
+- Sivilombudet: 259 filer konvertert til `data/tolkningsuttalelser/sivilombudet/` (13 tema-mapper)
+- Legacy `process_source()` og `LAW_SOURCES` fjernet fra `build_hypergraph.py`
+- `TOLKNINGSUTTALELSER_DIR`-konstanten fjernet (ikke lenger nødvendig)
+- Rå-mapper arkivert til `arkiv/tolkningsuttalelser_raa/` (PBL, SAK10, sivilombudet)
+- Hypergraf-build verifisert: 627 dokumenter (341 PBL + 27 SAK10 + 259 sivilombudet), 927 hyperkanter
 
 ---
 

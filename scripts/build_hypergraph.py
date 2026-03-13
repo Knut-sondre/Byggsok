@@ -17,7 +17,6 @@ import yaml
 # === Configuration ===
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-TOLKNINGSUTTALELSER_DIR = BASE_DIR / "tolkningsuttalelser"
 OUTPUT_FILE = BASE_DIR / "hypergraph.json"
 LAW_STRUCTURE_DIR = BASE_DIR / "data"
 KDD_DIR = BASE_DIR / "data" / "tolkningsuttalelser" / "kdd"
@@ -46,12 +45,9 @@ DATA_SCAN_DIRS = [
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
-# PBL has been migrated to KDD format in data/tolkningsuttalelser/kdd/ and is
-# now processed via process_kdd_source(). SAK10 and Sivilombudet likewise.
-# process_source() is retained for potential future use (P4).
-LAW_SOURCES = [
-    # {"id": "pbl", "dir": TOLKNINGSUTTALELSER_DIR / "pbl", "label": "Plan- og bygningsloven"},
-]
+# All tolkningsuttalelser (PBL, SAK10, Sivilombudet) are now in data/ with
+# YAML frontmatter and processed via process_kdd_source(). Legacy process_source()
+# and LAW_SOURCES have been removed (P4 complete).
 
 # Known legal concepts to extract from document text.
 # Keys are canonical IDs, values are regex patterns to match in text.
@@ -513,188 +509,6 @@ def year_from_filename(filename: str) -> str | None:
     if prefix == "somb" and len(parts) >= 2 and parts[1].isdigit() and len(parts[1]) == 4:
         return parts[1]
     return None
-
-
-def process_source(source_config: dict, nodes: dict, hyperedges: list,
-                   all_files_def: dict):
-    """Process a single law source directory and add to shared nodes/edges."""
-    source_id = source_config["id"]
-    source_dir = source_config["dir"]
-    index_file = source_dir / "_index.yaml"
-
-    if not index_file.exists():
-        print(f"  WARN: {index_file} not found, skipping {source_id}", file=sys.stderr)
-        return
-
-    with open(index_file, "r", encoding="utf-8") as f:
-        index = yaml.safe_load(f)
-
-    themes_def = index.get("themes", {})
-    files_def = index.get("files", {})
-
-    # Register all file IDs so cross-references can resolve across sources
-    all_files_def.update(files_def)
-
-    # Theme nodes (skip removed themes)
-    for theme_id, theme_info in themes_def.items():
-        if theme_id in REMOVED_THEMES:
-            continue
-        nid = f"tema:{theme_id}"
-        if nid not in nodes:
-            nodes[nid] = {
-                "id": nid,
-                "type": "theme",
-                "label": theme_info["title"],
-                "description": theme_info.get("description", ""),
-                "paragraphs": theme_info.get("paragraphs", []),
-            }
-
-    # Process each document
-    doc_count = 0
-    for file_id, file_info in files_def.items():
-        file_id_str = str(file_id)
-        md_path = source_dir / f"{file_id_str}.md"
-
-        if not md_path.exists():
-            print(f"  WARN: {md_path.name} not found in {source_id}, skipping",
-                  file=sys.stderr)
-            continue
-
-        text = md_path.read_text(encoding="utf-8")
-        reference = file_info.get("reference", file_id_str)
-        # Support both "themes" (list) and "theme" (string, backward-compatible)
-        theme_ids = file_info.get("themes", None)
-        if theme_ids is None:
-            single_theme = file_info.get("theme", "")
-            theme_ids = [single_theme] if single_theme else []
-        elif isinstance(theme_ids, str):
-            theme_ids = [theme_ids] if theme_ids else []
-        title = file_info.get("title", "")
-        source_url = file_info.get("source", "")
-
-        # Extract year from filename
-        year = year_from_filename(file_id_str)
-
-        # Extract date from document text
-        header_text = text[:2000]
-        doc_date = parse_date(header_text)
-
-        # Extract all the things
-        paragraphs = extract_paragraphs(text)
-        sak10_refs = extract_sak10(text)
-        tek_refs = extract_tek(text)
-        concepts = extract_concepts(text)
-        cross_refs = extract_cross_refs(text, str(reference))
-
-        # Build a clean text snippet for full-text search
-        clean_text = re.sub(r'[#*_\[\]()>`]', '', text)
-        clean_text = re.sub(r'\s+', ' ', clean_text).strip()
-        text_snippet = smart_snippet(clean_text)
-
-        # Create document node with law_source tag
-        doc_id = f"dok:{file_id_str}"
-        content_path = str(md_path.relative_to(BASE_DIR))
-        nodes[doc_id] = {
-            "id": doc_id,
-            "type": "document",
-            "law_source": source_id,
-            "label": title,
-            "reference": str(reference),
-            "source": source_url,
-            "themes": theme_ids,
-            "year": year,
-            "date": doc_date,
-            "text_snippet": text_snippet,
-            "content_path": content_path,
-        }
-
-        # Create law section nodes (if not already present)
-        section_ids = []
-        for p in paragraphs:
-            if p["id"] not in nodes:
-                nodes[p["id"]] = {
-                    "id": p["id"],
-                    "type": "law_section",
-                    "law": "pbl",
-                    "section": p["section"],
-                    "label": f"pbl. § {p['section']}",
-                }
-            section_ids.append(p["id"])
-
-        for sak_id in sak10_refs:
-            if sak_id not in nodes:
-                section_num = sak_id.split("§")[1]
-                nodes[sak_id] = {
-                    "id": sak_id,
-                    "type": "law_section",
-                    "law": "sak10",
-                    "section": section_num,
-                    "label": f"SAK10 § {section_num}",
-                }
-            section_ids.append(sak_id)
-
-        for tek_id in tek_refs:
-            if tek_id not in nodes:
-                section_num = tek_id.split("§")[1]
-                nodes[tek_id] = {
-                    "id": tek_id,
-                    "type": "law_section",
-                    "law": "tek17",
-                    "section": section_num,
-                    "label": f"TEK17 § {section_num}",
-                }
-            section_ids.append(tek_id)
-
-        # Enrich with regex-detected themes from body text
-        seen_themes = set(theme_ids)
-        for tid in extract_themes_from_text(text):
-            if tid not in seen_themes:
-                seen_themes.add(tid)
-                theme_ids.append(tid)
-
-        # Filter out removed themes (v3.1)
-        theme_ids = _filter_themes(theme_ids)
-
-        # Create concept nodes
-        for c in concepts:
-            if c not in nodes:
-                label = c.replace("begrep:", "").replace("-", " ").title()
-                nodes[c] = {
-                    "id": c,
-                    "type": "concept",
-                    "label": label,
-                }
-
-        # Ensure theme nodes exist
-        for tid in theme_ids:
-            _ensure_theme_node(tid, nodes)
-
-        # Build hyperedge for this document — with typed relations
-        theme_node_ids = [f"tema:{tid}" for tid in theme_ids if tid]
-        sections_typed = []
-        for sec_id in sorted(set(section_ids)):
-            if sec_id.startswith("lov:sak10") or sec_id.startswith("lov:tek17"):
-                relation = "utfyller"
-            else:
-                relation = "tolker"
-            sections_typed.append({"id": sec_id, "relation": relation})
-
-        hyperedge = {
-            "id": f"he:{file_id_str}",
-            "document": doc_id,
-            "sections": sections_typed,
-            "themes": theme_node_ids,
-            "concepts": sorted(set(concepts)),
-        }
-
-        if cross_refs:
-            # Store raw references as ref: — resolved in second pass
-            hyperedge["cross_references"] = [f"ref:{cr}" for cr in cross_refs]
-
-        hyperedges.append(hyperedge)
-        doc_count += 1
-
-    print(f"  {source_id}: {doc_count} documents processed")
 
 
 # === Mapping from KDD topic keywords to existing theme IDs ===
@@ -2350,9 +2164,6 @@ def build_hypergraph():
     hyperedges = []
     all_files_def = {}
 
-    for source in LAW_SOURCES:
-        process_source(source, nodes, hyperedges, all_files_def)
-
     # --- KDD tolkningsuttalelser (frontmatter-based, includes PBL) ---
     process_kdd_source(KDD_DIR, nodes, hyperedges, all_files_def)
 
@@ -2504,14 +2315,14 @@ def build_hypergraph():
 
     from datetime import date
 
-    all_source_labels = [s["label"] for s in LAW_SOURCES] + [
+    all_source_labels = [
         "KDD (Kommunal- og distriktsdepartementet, PBL)",
         "Byggesaksforskriften (SAK10)",
         "Sivilombudet",
         "Rettspraksis (Høyesterett og lagmannsrett)",
     ]
     sources_desc = " + ".join(all_source_labels)
-    all_source_ids = [s["id"] for s in LAW_SOURCES] + ["kdd", "sak10", "sivilombudet", "hr", "lg"]
+    all_source_ids = ["kdd", "sak10", "sivilombudet", "hr", "lg"]
     hypergraph = {
         "$schema": "hypergraph-v2",
         "description": f"Hypergraf over tolkningsuttalelser: {sources_desc}",

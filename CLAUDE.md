@@ -28,7 +28,7 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 | Lovparagrafer med full_text | 477 (av 489) |
 | Lovparagrafer med tema-tags | 325 (66.5%) |
 | Lovtekst-filer | 72 (PBL 36, SAK10 18, TEK17 18) |
-| Tolkningsuttalelser | 627 (KDD 368, Sivilombudet 259) |
+| Tolkningsuttalelser | 627 (KDD/PBL 341, KDD/SAK10 27, Sivilombudet 259) |
 | Rettspraksis | 54 (HR 20, Lagmannsrett 16, RT 18) |
 | Forarbeider | 7 proposisjoner |
 | Rundskriv | 21 (10 gjeldende, 10 delvis oppdatert, 1 SPR) |
@@ -210,11 +210,12 @@ Byggsok/
 │   ├── forarbeider/             # Proposisjoner
 │   ├── rundskriv/               # Rundskriv
 │   ├── rettspraksis/            # Rettspraksis (36 dommer, HR + LG)
-│   └── tolkningsuttalelser/kdd/ # Kuraterte KDD-uttalelser
-├── tolkningsuttalelser/         # Rå tolkningsuttalelser
-│   ├── pbl/                     # ~300 fra regjeringen.no
-│   ├── SAK10/                   # 27 stk
-│   └── sivilombudet/            # 261 stk
+│   └── tolkningsuttalelser/      # Alle tolkningsuttalelser (med frontmatter)
+│       ├── kdd/                 # KDD PBL-uttalelser (341 unike)
+│       ├── sak10/               # KDD SAK10-uttalelser (27 stk, 7 tema-mapper)
+│       └── sivilombudet/        # Sivilombudet-uttalelser (259 stk, 13 tema-mapper)
+├── arkiv/                       # Arkiverte rå-data (ikke lenger i bruk)
+│   └── tolkningsuttalelser_raa/ # Originale tolkningsuttalelser uten frontmatter
 └── research/                    # Research-rapporter
 ```
 

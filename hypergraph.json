@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-12",
+  "generated": "2026-03-13",
   "sources": [
     "kdd",
     "sak10",
