@@ -338,3 +338,74 @@ python -m byggsok.cli stats
 - **Simplicity First** — Make every change as simple as possible. Minimize code impact.
 - **No Laziness** — Identify root causes. Avoid temporary fixes. Apply senior developer standards.
 - **Minimal Impact** — Touch only what is necessary. Avoid introducing new bugs.
+
+---
+
+## Autoresearch — Autonom Forbedringsloop
+
+> **Status**: Under utvikling
+> **Branch**: `autoresearch/hypergraf-forbedring`
+> **Base**: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
+> **Inspirert av**: [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+> og [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch)
+
+### Hva er dette?
+
+En autonom eksperiment-loop som iterativt forbedrer hypergrafens
+dekningsgrad og søkekvalitet. Mønsteret er:
+
+> Mål baseline → gjør én forbedring → rebuild → mål delta → behold/forkast → gjenta
+
+### Sikkerhetsregler
+
+- **Loopen kjører ALDRI på hovedbranchen.** All eksperimentering skjer
+  på `autoresearch/hypergraf-forbedring` eller sub-brancher.
+- **Hovedbranchen berøres kun via PR** etter manuell gjennomgang.
+- **`git reset --hard`** brukes kun på autoresearch-branchen ved regresjon.
+- **`hypergraph.json`** på hovedbranchen forblir uberørt under eksperimentering.
+
+### Primærmetrikker (lavere er bedre)
+
+| Metrikk | Kilde | Baseline |
+|---------|-------|----------|
+| `orphaned_pct` | `diagnose_hypergraph.py` | 32.1% |
+| `sak10_orphaned` | `diagnose_hypergraph.py` | 42 |
+| `tek17_orphaned` | `diagnose_hypergraph.py` | 67 |
+
+### Sekundærmetrikker (høyere er bedre)
+
+| Metrikk | Kilde | Baseline |
+|---------|-------|----------|
+| `avg_recall` | `test_broad_benchmark.py` | ~65% |
+| `avg_precision_at_5` | `test_broad_benchmark.py` | TBD |
+
+### Eksperiment-syklus (~1-2 min)
+
+```
+1. python scripts/diagnose_hypergraph.py   → baseline JSON
+2. Gjør én forbedring (auto-tag, kryssref, kobling)
+3. python scripts/build_hypergraph.py      → rebuild
+4. python scripts/diagnose_hypergraph.py   → mål delta
+5. Forbedret? → git commit. Regresjon? → git reset --hard
+6. Logg til results.jsonl (ucommittet)
+7. Gjenta
+```
+
+### Forbedringstargets (prioritert)
+
+1. **Auto-tematisering** — 110 foreldreløse §§ har tema-forslag klare
+2. **Kryssreferanse-resolusjon** — 55 §§ med refs i full_text men ingen kanter
+3. **SAK10-dokumentkobling** — 42 foreldreløse, eksisterende docs nevner dem
+4. **TEK17-dokumentkobling** — 67 foreldreløse
+5. **Benchmark-drevet vektjustering** — recall/P@5 per endring
+
+### Nøkkelfiler
+
+| Fil | Rolle |
+|-----|-------|
+| `scripts/experiment_loop.py` | Hovedscript for autonom loop |
+| `results.jsonl` | Append-only eksperimentlogg (ucommittet) |
+| `scripts/diagnose_hypergraph.py` | Metrikk-måling |
+| `scripts/build_hypergraph.py` | Rebuild hypergraf |
+| `tests/test_broad_benchmark.py` | Søke-benchmark (15 cases) |
+| `scripts/eval/harness.py` | Eval-harness for innholdsekstraksjon |
