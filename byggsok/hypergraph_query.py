@@ -1992,6 +1992,35 @@ class HypergraphQuery:
             top = top + eckhoff_injected
             top.sort(key=lambda d: d["relevance_score"], reverse=True)
 
+        # ── Post-cutoff BM25 relevance re-ranking ──
+        # After gap cutoff and all injections are done, apply BM25 textual
+        # relevance as a tie-breaking re-ranker on the final result set.
+        # This differentiates same-§ KDD/somb docs by topical relevance
+        # WITHOUT affecting which docs make the cutoff (no recall impact).
+        #
+        # Only applies to "document" type (KDD/sivilombudet).  Higher
+        # Eckhoff-priority types (court_ruling, preparatory_work, circular)
+        # are excluded to preserve Eckhoff diversity in top positions.
+        _BM25_RERANK_EXEMPT = {"court_ruling", "preparatory_work", "circular"}
+        if bm25_ranked and top:
+            bm25_by_dk = {dk: s for dk, s in bm25_ranked}
+            bm25_max = max(bm25_by_dk.values()) if bm25_by_dk else 1.0
+            if bm25_max <= 0:
+                bm25_max = 1.0
+            for r in top:
+                if r.get("type") in _BM25_RERANK_EXEMPT:
+                    continue
+                dk = self._dedup_key(r["id"])
+                bm25_raw = bm25_by_dk.get(dk, 0.0)
+                if bm25_raw > 0:
+                    bm25_norm = bm25_raw / bm25_max
+                    # Small additive bonus that only affects ordering
+                    # within the final top-N, not the cutoff boundary.
+                    bonus = int(4 * bm25_norm)  # max +4 points
+                    r["relevance_score"] += bonus
+                    r["bm25_rerank_bonus"] = bonus
+            top.sort(key=lambda d: d["relevance_score"], reverse=True)
+
         if top_n_full_content > 0:
             self.enrich_with_full_content(
                 top, top_n_full_content, mid_n_snippets, max_content_chars,
