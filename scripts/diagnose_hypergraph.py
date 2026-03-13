@@ -146,6 +146,86 @@ def extract_chapter(node_id: str) -> str:
     return m.group(1) if m else "?"
 
 
+# Eckhoff source-type hierarchy.  Maps node types in the graph to
+# a descriptive Eckhoff level.  Used for measuring how many distinct
+# source types cover each law section.
+ECKHOFF_LEVELS = {
+    "law_text": "lovtekst",
+    "regulation_text": "forskriftstekst",
+    "preparatory_work": "forarbeid",
+    "court_ruling": "rettspraksis",
+    "document": "forvaltningspraksis",    # KDD + Sivilombudet
+    "circular": "rundskriv",
+}
+
+
+def eckhoff_coverage(hg: dict) -> dict:
+    """Compute Eckhoff source-type coverage per law section.
+
+    Returns dict with per-section data and aggregate statistics.
+    """
+    node_types = {n["id"]: n.get("type") for n in hg["nodes"]}
+    law_sections = {n["id"] for n in hg["nodes"] if n.get("type") == "law_section"}
+
+    # Build chapter → sections mapping for resolving chapter-level edges
+    chapter_to_sections: dict[str, set[str]] = defaultdict(set)
+    for n in hg["nodes"]:
+        if n.get("type") == "law_section" and n.get("chapter"):
+            chapter_to_sections[n["chapter"]].add(n["id"])
+
+    # Map each section to set of source types linked via edges
+    section_sources: dict[str, set[str]] = defaultdict(set)
+    for edge in hg["hyperedges"]:
+        doc_id = edge.get("document", "")
+        doc_type = node_types.get(doc_id, "unknown")
+        if doc_type not in ECKHOFF_LEVELS:
+            continue
+        for sec in edge.get("sections", []):
+            sid = sec["id"] if isinstance(sec, dict) else sec
+            if sid in law_sections:
+                section_sources[sid].add(doc_type)
+            elif sid.startswith("kap:"):
+                # Resolve chapter-level links to individual sections
+                for member_sid in chapter_to_sections.get(sid, set()):
+                    section_sources[member_sid].add(doc_type)
+
+    # Aggregate stats
+    depth_distribution: dict[int, int] = defaultdict(int)
+    for sid in law_sections:
+        depth = len(section_sources.get(sid, set()))
+        depth_distribution[depth] += 1
+
+    # Coverage per source type
+    type_coverage: dict[str, int] = {}
+    for stype in ECKHOFF_LEVELS:
+        type_coverage[stype] = sum(
+            1 for sid in law_sections
+            if stype in section_sources.get(sid, set())
+        )
+
+    total_sections = len(law_sections)
+    total_depth = sum(len(s) for s in section_sources.values())
+    avg_depth = total_depth / total_sections if total_sections else 0
+
+    sections_with_3plus = sum(
+        1 for sid in law_sections
+        if len(section_sources.get(sid, set())) >= 3
+    )
+
+    return {
+        "avg_depth": round(avg_depth, 2),
+        "total_sections": total_sections,
+        "sections_with_3plus": sections_with_3plus,
+        "sections_with_3plus_pct": round(sections_with_3plus / total_sections * 100, 1)
+        if total_sections else 0,
+        "depth_distribution": dict(sorted(depth_distribution.items())),
+        "type_coverage": type_coverage,
+        "section_sources": {
+            sid: sorted(sources) for sid, sources in sorted(section_sources.items())
+        },
+    }
+
+
 def analyze_edge_coverage(hg: dict) -> dict:
     """Build section → edge mapping and classify coverage levels."""
     nodes = {n["id"]: n for n in hg["nodes"]}
@@ -336,6 +416,7 @@ def find_inconsistencies(coverage: dict) -> list[dict]:
 def build_report(hg: dict) -> dict:
     """Build the complete diagnosis report."""
     coverage = analyze_edge_coverage(hg)
+    eckhoff = eckhoff_coverage(hg)
     xrefs = extract_fulltext_xrefs(hg)
     inconsistencies = find_inconsistencies(coverage)
 
@@ -415,6 +496,13 @@ def build_report(hg: dict) -> dict:
             "concepts": hg_stats.get("concepts", "?"),
         },
         "summary": summary,
+        "eckhoff": {
+            "avg_depth": eckhoff["avg_depth"],
+            "sections_with_3plus": eckhoff["sections_with_3plus"],
+            "sections_with_3plus_pct": eckhoff["sections_with_3plus_pct"],
+            "depth_distribution": eckhoff["depth_distribution"],
+            "type_coverage": eckhoff["type_coverage"],
+        },
         "by_law": by_law,
         "orphaned_sections": coverage["orphaned"],
         "under_connected_sections": coverage["under_connected"],
@@ -445,6 +533,24 @@ def print_report(report: dict):
     print(f"  {s['under_connected']} under-connected (1-2 kanter)")
     print(f"  {s['moderate']} moderat dekket (3-5 kanter)")
     print(f"  {s['well_covered']} godt dekket (6+ kanter)")
+
+    # Eckhoff coverage
+    eck = report.get("eckhoff", {})
+    if eck:
+        print(f"\nECKHOFF RETTSKILDEDEKNING:")
+        print(f"  Snitt dybde per §: {eck['avg_depth']}")
+        print(f"  §§ med ≥3 kildetyper: {eck['sections_with_3plus']} "
+              f"({eck['sections_with_3plus_pct']}%)")
+        dd = eck.get("depth_distribution", {})
+        for depth in sorted(dd.keys(), key=int):
+            bar = "█" * min(dd[depth] // 3, 30)
+            print(f"    {depth} kildetyper: {dd[depth]:>4d} §§  {bar}")
+        tc = eck.get("type_coverage", {})
+        if tc:
+            print(f"  Dekning per kildetype:")
+            for stype, count in sorted(tc.items(), key=lambda x: -x[1]):
+                label = ECKHOFF_LEVELS.get(stype, stype)
+                print(f"    {label:25s}: {count:>4d} §§")
 
     print(f"\nPER LOV:")
     for law in ["pbl", "sak10", "tek17"]:

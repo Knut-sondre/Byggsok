@@ -106,7 +106,82 @@ CROSS_PARAGRAPH_CASES = [
     },
 ]
 
-ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES
+# ── 5 Eckhoff multi-source cases ──
+# These test scenarios where the gold standard includes sources from
+# multiple Eckhoff levels (lovtekst + rettspraksis + tolkningsuttalelse etc).
+ECKHOFF_CASES = [
+    # ── 15. Strandsone dispensasjon — krever HR + forarbeid + KDD ──
+    {
+        "question": "Kan kommunen gi dispensasjon fra byggeforbud i strandsonen?",
+        "sections": ["lov:pbl§1-8", "lov:pbl§19-2"],
+        "themes": ["dispensasjon", "strandsone"],
+        "keywords": ["dispensasjon", "strandsone", "byggeforbud", "100-meter"],
+        "gold_docs": [
+            "data:hr-2020-1869-a",                      # HR: strandsone LNF-formål
+            "data:ot-prp-32-2007-2008-dispensasjon",     # Forarbeid: disp-bestemmelsene
+            "dok:data:kdd-2016-eldre-planer-strandsonen", # KDD: byggeforbud strandsone
+        ],
+        "description": "Eckhoff: strandsone-dispensasjon (HR + forarbeid + KDD)",
+    },
+
+    # ── 16. Avstandskrav — krever rettspraksis + sivilombudet + KDD ──
+    {
+        "question": "Kan kommunen dispensere fra 4-meterskravet til nabogrense?",
+        "sections": ["lov:pbl§29-4", "lov:pbl§19-2"],
+        "themes": ["avstand-hovedregel", "dispensasjon"],
+        "keywords": ["avstand", "nabogrense", "4 meter", "dispensasjon"],
+        "gold_docs": [
+            "dok:data:somb-2009-1336",              # Somb: dispensasjon avstand nabogrense
+            "dok:data:kdd-2020-20-281-2",           # KDD: avstandskrav
+            "dok:data:kdd-2024-24-2387",            # KDD: måling avstand nabogrense
+        ],
+        "description": "Eckhoff: avstandskrav (sivilombudet + KDD)",
+    },
+
+    # ── 17. Søknadsplikt — krever KDD + SAK10-veiledning ──
+    {
+        "question": "Er det søknadsplikt for å bygge en bod under 15 m² i egen hage?",
+        "sections": ["lov:pbl§20-5", "lov:sak10§4-1"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["søknadsplikt", "bod", "15 m²", "frittliggende"],
+        "gold_docs": [
+            "dok:data:kdd-2017-17-1339-2",          # KDD: unntak søknadsplikt
+            "dok:data:kdd-2020-20-6033-2",          # KDD: tilbygg frittliggende
+            "dok:data:sak10-id2960743",             # SAK10 veiledning
+        ],
+        "description": "Eckhoff: søknadsplikt bod (KDD + SAK10)",
+    },
+
+    # ── 18. Ulovlighetsoppfølging — krever sivilombudet + KDD ──
+    {
+        "question": "Kommunen har oppdaget ulovlig byggetiltak men gjør ingenting. Hva sier loven?",
+        "sections": ["lov:pbl§32-1", "lov:pbl§32-3"],
+        "themes": ["ulovlighetsoppfoelging"],
+        "keywords": ["ulovlig", "oppfølging", "pålegg", "kommunen"],
+        "gold_docs": [
+            "dok:data:kdd-2018-18-3286-2",          # KDD: omgjøre ulovlighetsavgjørelse
+            "dok:data:somb-2020-2911",              # Somb: manglende oppfølging
+            "dok:data:kdd-2022-22-2641-4",          # KDD: ulovlighetsoppfølging foretak
+        ],
+        "description": "Eckhoff: ulovlighetsoppfølging (KDD + sivilombudet)",
+    },
+
+    # ── 19. Bruksendring — krever HR + KDD ──
+    {
+        "question": "Er det bruksendring å gjøre om kontor til bolig i en bygård?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§31-2"],
+        "themes": ["bruksendring"],
+        "keywords": ["bruksendring", "kontor", "bolig", "søknadsplikt"],
+        "gold_docs": [
+            "data:hr-2010-412-a",                   # HR: Vangen Eiendom bruksendring
+            "dok:data:kdd-2022-22-4570-2",          # KDD: bruksendring i boenhet
+            "dok:data:kdd-2022-22-1943-2",          # KDD: bruksendring eldre bygning
+        ],
+        "description": "Eckhoff: bruksendring kontor→bolig (HR + KDD)",
+    },
+]
+
+ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES
 
 
 # ── Search methods ──
