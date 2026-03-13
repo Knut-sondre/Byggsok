@@ -16,12 +16,12 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Mål |
-|---------|----------------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | ≥55% |
-| Benchmark broad recall | **72%** | ≥80% |
-| Benchmark ranked recall | **80%** | ≥85% |
+| Metrikk | Baseline (2026-03-13) | Etter fase 2 (delvis) | Mål |
+|---------|----------------------|----------------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.34** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** (196/489) | **40.7%** (199/489) | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.312** | ≥0.40 |
+| recall (judge) | **0.758** | **0.775** | ≥0.85 |
 
 ### Eckhoff-dekning per kildenivå
 
@@ -42,32 +42,41 @@
 |------|-------------|--------|
 | 0 | Eckhoff-metrikker i diagnose | ✅ Ferdig |
 | 1 | Eckhoff-vekting + diversitetsinjeksjon i RRF | ✅ Ferdig |
-| 2 | Dekningsgap-lukking (§-parsing, nye koblinger) | **Neste** |
+| 2a | §-parsing for rettspraksis/forarbeider | ✅ Ferdig (+32 koblinger) |
+| 2b | Confidence-gated Eckhoff boost | ✅ Ferdig |
+| 2c | **Semantisk relevans i graf-scoring** | **Neste** |
+| 2d | Oppdater benchmark gold docs (HR/forarbeider) | Neste |
+| 2e | Sivilombudet-berikelse (42 frakoblet) | Gjenstår |
 | 3 | Autonom loop-infrastruktur (`experiment_loop.py`) | Gjenstår |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
 
-#### 2A. Rettspraksis §-parsing [Høy prioritet]
+#### 2A. Rettspraksis §-parsing ✅ FERDIG
 
-54 dommer har tekst med §-referanser som ikke er koblet i grafen.
-Parse §-refs fra domstekst → opprett direkte hyperkanter.
+Implementert `_extract_document_section_refs()` i build_hypergraph.py.
+Parser §-refs fra body-tekst i rettspraksis og forarbeider.
+Resultat: 32 nye seksjonskoblinger fra 9 dokumenter (3 rettspraksis, 6 forarbeider).
 
-- **Nå**: 58 §§ med rettspraksis-kobling
-- **Mål**: 100+ §§
-- **Metode**: Regex-parsing av `full_text` i rettspraksis-noder
-- **Fil**: `scripts/build_hypergraph.py` — ny `parse_court_ruling_refs()`
+#### 2B. Forarbeider §-parsing ✅ FERDIG
 
-#### 2B. Forarbeider §-parsing [Høy prioritet]
+Inkludert i 2A. Ot.prp. 45 (2007-2008) fikk +14 nye §-koblinger.
 
-7 proposisjoner er koblet på kapittelnivå. Parse teksten for
-spesifikke §-referanser → opprett §-nivå kanter.
+#### 2C-ny. Semantisk relevans i graf-scoring [Høy prioritet — NESTE]
 
-- **Nå**: 109 §§ via kapittel-ekspansjon (grovt)
-- **Mål**: 50+ §§ med direkte §-koblinger (presist)
-- **Metode**: Parse proposisjonstekst for `§ NN-NN`-mønstre
+**Kjerneproblemet**: Graf-kanalen belønner tilhørighet (riktig §), ikke
+relevans (handler om spørsmålet). KDD scorer 9 per match (tolker:3),
+HR-dom scorer 5 (anvender:1). En presis HR-dom som omtaler
+problemstillingen direkte er mer verdt enn en generisk KDD-uttalelse
+som bare er koblet til samme §.
 
-#### 2C. Sivilombudet-berikelse [Middels prioritet]
+**Løsning**: BM25-vektet graf-scoring — kombiner strukturell kobling
+med tekstlikhet mot spørsmålets keywords.
+
+**Støtteoppgave**: Oppdater benchmark gold docs med relevante HR-dommer
+og forarbeider (ikke bare KDD).
+
+#### 2D. Sivilombudet-berikelse [Middels prioritet]
 
 42 av 259 sivilombudet-uttalelser er frakoblet. To årsaker:
 - 25 filer med PBL-1985-referanser (gammel lov) → mapping til PBL-2008
