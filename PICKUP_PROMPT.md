@@ -13,21 +13,25 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 Vi er midt i autoresearch-loopen. Fase 0 (Eckhoff-metrikker) og
 Fase 1 (Eckhoff-vekting + diversitetsinjeksjon) er ferdig.
 
-**Neste oppgave: Fase 2 — Dekningsgap-lukking.**
+**Neste oppgave: Fase 2 — Dekningsgap-lukking (fortsetter).**
 
-Prioritert rekkefølge:
+2A (rettspraksis) og 2B (forarbeider) er delvis ferdig:
+- Body-text §-ref parsing implementert i build_hypergraph.py
+- 3 frontmatter-fikser + 28 nye forarbeid-kanter
+- Eckhoff: 2.29→2.34 dybde, 196→199 §§ med ≥3 kildetyper
+- Rettspraksis: 58→59 §§ (begrenset av korte sammendrag)
 
-1. **Rettspraksis §-parsing (2A)**: 54 dommer i `data/rettspraksis/`
-   har tekst med §-referanser som ikke er koblet som kanter. Parse
-   §-refs med regex → opprett nye hyperkanter i build_hypergraph.py.
-   Mål: 58 → 100+ §§ med rettspraksis-kobling.
+Prioritert rekkefølge for neste sesjon:
 
-2. **Forarbeider §-parsing (2B)**: 7 proposisjoner i `data/forarbeider/`
-   er koblet på kapittelnivå. Parse tekst for spesifikke §-refs →
-   opprett §-nivå kanter. Mål: presise koblinger utover kap-ekspansjon.
-
-3. **Sivilombudet-berikelse (2C)**: 42 av 259 frakoblet. PBL-1985 →
+1. **Sivilombudet-berikelse (2C)**: 42 av 259 frakoblet. PBL-1985 →
    PBL-2008 mapping. Detaljer i tasks/archive/plan-sivilombudet-berikelse.md.
+   Mål: frakoblede < 10, dekning > 96%.
+
+2. **Kryssreferanse-resolusjon (2D)**: 55 §§ med `jf. §`-refs i
+   lovtekst som ikke er koblet. Parse og opprett kanter.
+
+3. **Berike rettspraksis-filer**: Legg til flere §-refs og SAK10/TEK17-
+   koblinger i eksisterende dommer for å øke 59→100+ §§.
 
 **Workflow for hver forbedring:**
 1. `python scripts/diagnose_hypergraph.py` → baseline
@@ -43,15 +47,15 @@ Prioritert rekkefølge:
 - `scripts/diagnose_hypergraph.py` — Eckhoff-metrikker
 - `tests/test_broad_benchmark.py` — 20 benchmark-cases
 
-**Baseline-metrikker:**
-- Eckhoff snitt-dybde: 2.29
-- §§ med ≥3 kildetyper: 40.1%
+**Nåværende metrikker:**
+- Eckhoff snitt-dybde: 2.34 (var 2.29)
+- §§ med ≥3 kildetyper: 40.7% (var 40.1%)
 - Broad recall: 72%
 - Ranked recall: 80%
 
-Start med oppgave 2A (rettspraksis §-parsing). Les først noen
-rettspraksis-filer for å forstå formatet, deretter implementer
-parsing og nye kanter i build_hypergraph.py.
+Start med oppgave 2C (sivilombudet-berikelse). Les
+tasks/archive/plan-sivilombudet-berikelse.md for detaljer
+om PBL-1985→PBL-2008 mapping.
 ```
 
 ---

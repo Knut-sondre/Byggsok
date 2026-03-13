@@ -16,12 +16,12 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Mål |
-|---------|----------------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | ≥55% |
-| Benchmark broad recall | **72%** | ≥80% |
-| Benchmark ranked recall | **80%** | ≥85% |
+| Metrikk | Baseline (2026-03-13) | Nå | Mål |
+|---------|----------------------|-----|-----|
+| Eckhoff snitt-dybde per § | 2.29 | **2.34** | ≥3.0 |
+| §§ med ≥3 kildetyper | 40.1% (196/489) | **40.7%** (199/489) | ≥55% |
+| Benchmark broad recall | **72%** | **72%** | ≥80% |
+| Benchmark ranked recall | **80%** | **80%** | ≥85% |
 
 ### Eckhoff-dekning per kildenivå
 
@@ -48,24 +48,25 @@
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
 
-#### 2A. Rettspraksis §-parsing [Høy prioritet]
+#### 2A. Rettspraksis §-parsing [Delvis ferdig]
 
-54 dommer har tekst med §-referanser som ikke er koblet i grafen.
-Parse §-refs fra domstekst → opprett direkte hyperkanter.
+Implementert `_parse_section_refs_from_text()` for body-text parsing.
+Rettet 3 manglende frontmatter-refs. Forbedring begrenset fordi
+rettspraksis-filer er godt kuratert med korte sammendrag.
 
-- **Nå**: 58 §§ med rettspraksis-kobling
-- **Mål**: 100+ §§
-- **Metode**: Regex-parsing av `full_text` i rettspraksis-noder
-- **Fil**: `scripts/build_hypergraph.py` — ny `parse_court_ruling_refs()`
+- **Nå**: 59 §§ med rettspraksis-kobling (var 58)
+- **Mål**: 100+ §§ (krever nye rettspraksis-filer med rikere tekst)
+- **Gjort**: Regex-parser, 3 frontmatter-fikser
+- **Gjenstår**: Berike eksisterende filer med flere §-refs, legge til nye dommer
 
-#### 2B. Forarbeider §-parsing [Høy prioritet]
+#### 2B. Forarbeider §-parsing [Delvis ferdig]
 
-7 proposisjoner er koblet på kapittelnivå. Parse teksten for
-spesifikke §-referanser → opprett §-nivå kanter.
+Implementert body-text §-parsing for forarbeider. Fant +28 nye
+§-nivå kanter fra proposisjonstekst. Betydelig Eckhoff-forbedring:
+§§ med 4 kildetyper gikk fra 48 til 67.
 
-- **Nå**: 109 §§ via kapittel-ekspansjon (grovt)
-- **Mål**: 50+ §§ med direkte §-koblinger (presist)
-- **Metode**: Parse proposisjonstekst for `§ NN-NN`-mønstre
+- **Gjort**: Tekst-parsing integrert, +28 §-kanter
+- **Gjenstår**: Berike proposisjoner med flere §-spesifikke avsnitt
 
 #### 2C. Sivilombudet-berikelse [Middels prioritet]
 
@@ -248,8 +249,8 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Forarbeider | 7 proposisjoner |
 | Rundskriv | 21 |
 | Temaer | 35 |
-| Eckhoff snitt-dybde | 2.29 |
-| §§ med ≥3 kildetyper | 196 (40.1%) |
+| Eckhoff snitt-dybde | 2.34 |
+| §§ med ≥3 kildetyper | 199 (40.7%) |
 
 ---
 
