@@ -134,8 +134,9 @@ ECKHOFF_CASES = [
             "dok:data:somb-2009-1336",              # Somb: dispensasjon avstand nabogrense
             "dok:data:kdd-2020-20-281-2",           # KDD: avstandskrav
             "dok:data:kdd-2024-24-2387",            # KDD: måling avstand nabogrense
+            "data:h-8-15-avstandskrav",             # Rundskriv: §29-4 plassering, høyde, avstand
         ],
-        "description": "Eckhoff: avstandskrav (sivilombudet + KDD)",
+        "description": "Eckhoff: avstandskrav (sivilombudet + KDD + rundskriv)",
     },
 
     # ── 17. Søknadsplikt — krever KDD + SAK10-veiledning ──
@@ -148,8 +149,9 @@ ECKHOFF_CASES = [
             "dok:data:kdd-2017-17-1339-2",          # KDD: unntak søknadsplikt
             "dok:data:kdd-2020-20-6033-2",          # KDD: tilbygg frittliggende
             "dok:data:sak10-id2960743",             # SAK10 veiledning
+            "data:prop-99-l-2013-2014",             # Forarbeid: forenklinger §20-5
         ],
-        "description": "Eckhoff: søknadsplikt bod (KDD + SAK10)",
+        "description": "Eckhoff: søknadsplikt bod (KDD + SAK10 + forarbeid)",
     },
 
     # ── 18. Ulovlighetsoppfølging — krever sivilombudet + KDD ──
@@ -162,8 +164,9 @@ ECKHOFF_CASES = [
             "dok:data:kdd-2018-18-3286-2",          # KDD: omgjøre ulovlighetsavgjørelse
             "dok:data:somb-2020-2911",              # Somb: manglende oppfølging
             "dok:data:kdd-2022-22-2641-4",          # KDD: ulovlighetsoppfølging foretak
+            "data:h-03-01-ulovlighetsoppfoelging",  # Rundskriv: reaksjoner mot ulovligheter
         ],
-        "description": "Eckhoff: ulovlighetsoppfølging (KDD + sivilombudet)",
+        "description": "Eckhoff: ulovlighetsoppfølging (KDD + sivilombudet + rundskriv)",
     },
 
     # ── 19. Bruksendring — krever HR + KDD ──
@@ -176,8 +179,9 @@ ECKHOFF_CASES = [
             "data:hr-2010-412-a",                   # HR: Vangen Eiendom bruksendring
             "dok:data:kdd-2022-22-4570-2",          # KDD: bruksendring i boenhet
             "dok:data:kdd-2022-22-1943-2",          # KDD: bruksendring eldre bygning
+            "data:rt-1983-1067",                    # Rt: definisjon og grenser for bruksendring
         ],
-        "description": "Eckhoff: bruksendring kontor→bolig (HR + KDD)",
+        "description": "Eckhoff: bruksendring kontor→bolig (HR + Rt + KDD)",
     },
 ]
 

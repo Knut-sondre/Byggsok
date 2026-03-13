@@ -98,3 +98,50 @@ body-tekst. Gir 9.45x flere seksjonskoblinger enn bare frontmatter.
 
 **Regel:** Les eksisterende kode før du implementerer. KDD har annen
 prosesseringspipeline enn rettspraksis/forarbeider.
+
+## 2026-03-13: Frosne gold docs gir Goodhart-effekt
+
+**Problem:** Benchmark gold docs var nesten utelukkende KDD-uttalelser
+fordi de ble valgt da grafen var KDD-dominert. Alle søkeoptimaliseringer
+målte «finner du de riktige KDD-docs» — ikke «finner du de beste
+juridiske kildene». BM25 re-ranking viste +0.017 recall, men dette
+belønnet bare bedre KDD-sortering, ikke reell kvalitetsforbedring.
+
+**Årsak:** Gold docs evolverte ikke med grafen. Etter at vi la til
+54 HR-dommer, 7 forarbeider og 21 rundskriv i grafen, reflekterte
+benchmarken fortsatt bare KDD-universet. Tre blinde flekker:
+1. Forbedringer usynlige — Prop. 99 L dukket opp på rank 7 men
+   benchmarken så den ikke som verdifull (recall var 0.25, burde vært 0.40)
+2. Manglende kilder ingen press — HR-2020-1869-a aldri i resultater,
+   men med KDD-only gold docs ser recall ut som 100%
+3. Falsk terskel — søkeoptimalisering treffer et tak som ikke er reelt
+
+**Løsning:** Oppdatert gold docs i 12 av 20 cases med HR-dommer,
+forarbeider og rundskriv. Ny recall 0.698 (stabil) men nå måler
+vi mot riktig standard. Gap mellom «hva vi finner» og «hva vi
+burde finne» er nå synlig.
+
+**Regel:** Gold docs SKAL oppdateres etter hver vesentlig
+grafberikelse. Loopen trenger to faser:
+- **Fase A (benchmark-refresh):** Kjør søk, identifiser nye
+  kandidater, LLM-evaluér relevans, oppdater gold docs, sett baseline
+- **Fase B (søkeoptimalisering):** Gjør endringer, mål mot fast
+  baseline, behold/forkast
+
+Fase A trigges etter: nye kildetyper i graf, >50 nye kanter,
+eckhoff_score platå i 3+ iterasjoner. Fase B kjører mellom berikelser.
+
+**Tilleggsinnsikt:** Gold docs som ALDRI dukker opp i søkeresultater
+er verdifulle fordi de avdekker systematiske gap i søkemotoren.
+HR-dommer mangler pga: anvender-vekt=1 (vs tolker=3), færre
+§-koblinger, og annet vokabular enn KDD.
+
+## 2026-03-13: Skille mellom benchmark-endringer og søke-endringer
+
+**Problem:** BM25 re-ranking og gold doc-oppdatering ble gjort
+på samme branch, noe som gjør attribusjon vanskelig.
+
+**Regel:** Benchmark-endringer (gold docs, evalueringsmetrikker)
+og søke-endringer (vekter, scoring, kanaler) skal være separate
+commits med separate baselines. Mål søke-endringer mot GJELDENDE
+benchmark, ikke mot en som nettopp ble endret.

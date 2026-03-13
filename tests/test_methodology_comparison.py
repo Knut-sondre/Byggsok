@@ -44,6 +44,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2015-15-3974-2",   # Om bortfall og omgjøring
             "dok:data:kdd-2017-17-4707-2",   # Bortfall pga ikke igangsatt
             "dok:data:kdd-2017-17-4867-2",   # Varighet av rammetillatelse
+            "data:hr-2025-1840-a",           # HR: Sande-saken — bortfall ved svak fremdrift
         ],
         "description": "Bortfall av tillatelse — direkte match",
     },
@@ -59,6 +60,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2015-15-3470-2",   # Om "bebygd eiendom"
             "dok:data:kdd-2017-17-1398-2",   # Unnta skorstein/ildsted fra søknadsplikt
             "dok:data:kdd-2018-18-4565-2",   # Bod, forstøtningsmur — §29-4
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger i byggesaksdelen (§20-5)
         ],
         "description": "Hverdagsspråk → juridisk: unntak fra søknadsplikt",
     },
@@ -74,6 +76,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2022-22-1011-3",   # Bygningsmyndighetenes adgang §21-4/27-1/27-2
             "dok:data:kdd-2023-23-2429-2",   # Krav til VA ved fradeling
             "dok:data:kdd-2018-18-2389-2",   # Vannforsyning og slokkevann
+            "data:h-01-06-opparbeidelse",    # Rundskriv: opparbeidingsreglene §67/§27
         ],
         "description": "Privatrett vs offentlig rett — VA-tilknytning",
     },
@@ -100,6 +103,8 @@ COMPARISON_CASES = [
             "dok:data:somb-2018-4012",       # Manglende dispensasjonssøknad strandsone
             "dok:data:somb-2011-2256",       # Dispensasjon uten dispensasjonssøknad
             "dok:data:somb-2014-3266",       # Gulen kommunes strandsone-praksis
+            "data:hr-2020-1869-a",           # HR: strandsone LNF-formål
+            "data:ot-prp-32-2007-2008-dispensasjon",  # Forarbeid: dispensasjonsreglene
         ],
         "description": "Strandsone + dispensasjon — sammensatt spørsmål",
     },
@@ -126,6 +131,7 @@ COMPARISON_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-4274-3",   # Underbygging og bruksendring §31-2
             "dok:data:kdd-2023-23-2527",     # Relevansvurdering krav §31-2
+            "data:lb-2020-19894",            # LG: hovedombygging vs. rehabilitering §31-2
         ],
         "description": "Omvendt spørsmål — hva slipper man",
     },
@@ -140,6 +146,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2014-14-1637",     # Utbygging i fareområde
             "dok:data:kdd-2016-16-5325-2",   # Krav til grunnundersøkelser
             "dok:data:kdd-2015-15-3058-22",  # Dokumentasjonskrav §28-1
+            "data:h-5-18-samfunnssikkerhet", # Rundskriv: samfunnssikkerhet i planlegging
         ],
         "description": "Sammensatt: riving + flomfare + sikkerhet",
     },
@@ -154,6 +161,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2014-14-1799-1",   # Høyde- og avstandsbestemmelser
             "dok:data:kdd-2015-15-3246-2",   # Tiltak unntatt byggesaksbehandling
             "dok:data:kdd-2016-16-4200-2",   # §29-4 andre ledd
+            "data:h-8-15-avstandskrav",      # Rundskriv: §29-4 plassering, høyde, avstand
         ],
         "description": "Scenariobeskrivelse → avstandskrav",
     },
@@ -169,6 +177,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2012-12-1270-3",   # Bruksendring bu/uthus
             "dok:data:kdd-2015-15-1439-2",   # Hyblifisering og bruksendring
             "dok:data:kdd-2016-16-603-2",    # Bruksendring til asylmottak
+            "data:rt-2010-291",              # Rt: Vangen Eiendom — bruksendring og søknadsplikt
         ],
         "description": "Bruksendring — alltid søknadspliktig",
     },
