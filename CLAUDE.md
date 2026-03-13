@@ -17,6 +17,16 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 > All merge og PR-er skal bruke `claude/claude-md-mlggpmni6yvbnv90-NmAkK` som base.
 > Sjekk alltid `git branch -r` og `git remote show origin` før merge-operasjoner.
 
+### Oppstart — les disse filene først
+
+Når du starter en ny sesjon, les alltid:
+
+1. **`TASKS.md`** — Konsolidert oppgaveoversikt med prioriteringer,
+   metrikker og status for alle aktive oppgaver. Start her.
+2. **`PICKUP_PROMPT.md`** — Ferdigskrevet prompt for å starte neste
+   sesjon med riktig kontekst. Brukes ved sesjonsbytte.
+3. **`tasks/lessons.md`** — Lessons learned. Unngå kjente feil.
+
 ### Nøkkeltall
 
 | Metrikk | Verdi |
