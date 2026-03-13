@@ -17,6 +17,16 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 > All merge og PR-er skal bruke `claude/claude-md-mlggpmni6yvbnv90-NmAkK` som base.
 > Sjekk alltid `git branch -r` og `git remote show origin` før merge-operasjoner.
 
+### Oppstart — les disse filene først
+
+Når du starter en ny sesjon, les alltid:
+
+1. **`TASKS.md`** — Konsolidert oppgaveoversikt med prioriteringer,
+   metrikker og status for alle aktive oppgaver. Start her.
+2. **`PICKUP_PROMPT.md`** — Ferdigskrevet prompt for å starte neste
+   sesjon med riktig kontekst. Brukes ved sesjonsbytte.
+3. **`tasks/lessons.md`** — Lessons learned. Unngå kjente feil.
+
 ### Nøkkeltall
 
 | Metrikk | Verdi |
@@ -338,3 +348,198 @@ python -m byggsok.cli stats
 - **Simplicity First** — Make every change as simple as possible. Minimize code impact.
 - **No Laziness** — Identify root causes. Avoid temporary fixes. Apply senior developer standards.
 - **Minimal Impact** — Touch only what is necessary. Avoid introducing new bugs.
+
+---
+
+## Autoresearch — Autonom Rettskildeforbedringsloop
+
+> **Status**: Fase 0-1 implementert, fase 2-3 gjenstår
+> **Branch**: `autoresearch/hypergraf-forbedring`
+> **Base**: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
+> **Inspirert av**: [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+> og [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch)
+
+### Designprinsipper
+
+**1. Grafen er søkeruten — uten den drukner du i støy.**
+
+Ren tekstsøk gir 95% recall men 8% precision. 400+ dokumenter uten
+struktur. Grafen er trakten som snevrer ∞ mulige spørsmål ned til
+5-15 presise kilder via: spørsmål → 1-8 §§ → graftraversering →
+RRF-fusjon → Eckhoff-diversitetsinjeksjon.
+
+**2. Eckhoff-hierarkiet styrer hva som er «godt nok».**
+
+En § med bare tolkningsuttalelser (KDD) gir forvaltningens syn, men
+mangler lovgiverviljen (forarbeider) og domstolenes tolkning
+(rettspraksis). Eckhoff-dybde per § er primærmetrikken. Målet er
+≥3 kildetyper for flertallet av §§.
+
+**3. Loopen bygger relasjoner — ikke bare indekserer innhold.**
+
+Autoresearch-loopen handler IKKE om å legge til flere dokumenter.
+Den handler om å bygge *koblinger* mellom eksisterende dokumenter
+og paragrafer. En forarbeid-proposisjon som er koblet til et
+kapittel (`kap:pbl-19`) må resolves til spesifikke §§. En
+HR-dom som nevner `§ 29-4` i teksten trenger en eksplisitt
+hyperkant. Uten kanten finner søkeruten den ikke.
+
+Prioritet for loopen:
+1. **Parse §-referanser** i eksisterende dokumenttekst → nye kanter
+2. **Resolve kapittel → §** for kilder koblet på kapittelnivå
+3. **Kryssreferanse-resolusjon** fra lovtekstens `jf. §`-refs
+4. Først DERETTER: legg til nye dokumenter (DiBK-veiledere etc.)
+
+**4. Mål → forbedring → mål → behold/forkast.**
+
+Hver endring er et eksperiment. Eckhoff-metrikker før og etter.
+Regresjon = revert. Ingen endring uten målbar forbedring.
+
+**5. Kapittel-ekspansjon er implementert — bruk den.**
+
+`HypergraphQuery.__init__` ekspanderer nå kap:-kanter til §§
+automatisk. Forarbeider koblet til `kap:pbl-19` indekseres under
+alle `lov:pbl§19-*` seksjoner. Dette betyr at `resolve_question_ranked`
+finner forarbeider og lovtekster som den aldri fant før.
+
+**6. Eckhoff-diversitetsinjeksjon sikrer bredde.**
+
+`resolve_question_broad()` injiserer automatisk den beste
+court_ruling, preparatory_work og circular hvis de mangler fra
+topp-resultatene. Dette sikrer at brukeren alltid ser kilder fra
+flere rettskildenivåer — selv om tolkningsuttalelser dominerer
+RRF-scoren.
+
+### Mål
+
+Optimalisere systemets evne til å finne **juridisk presise kilder fra
+alle relevante nivåer i Eckhoffs rettskildehierarki** for et gitt
+brukerspørsmål. Grafen er søkeruten: spørsmål → §§ → rettskilder
+fra alle 7 nivåer → helhetlig juridisk vurdering.
+
+### Eckhoffs rettskildehierarki og nåværende dekning
+
+| Rettskildenivå | Type i graf | Antall | §§ dekket | Status |
+|----------------|-------------|--------|-----------|--------|
+| 1. Lovtekst | `law_text` | 36 | 265 | ✅ Via kapittel-ekspansjon |
+| 2. Forskriftstekst | `regulation_text` | 36 | 275 | ✅ Via kapittel-ekspansjon |
+| 3. Forarbeider | `preparatory_work` | 7 | 109 | ✅ Via kapittel-ekspansjon |
+| 4. Rettspraksis | `court_ruling` | 54 | 58 | **Moderat — trenger §-parsing** |
+| 5. Forvaltningspraksis (KDD) | `document` | 368 | ~264 | Bra |
+| 6. Sivilombudet | `document` | 259 | ~180 | Bra |
+| 7. Rundskriv/veiledere | `circular` | 21 | 111 | Moderat |
+| 8. DiBK-veiledere | — | 0 | 0 | **Mangler helt** |
+
+### Eckhoff-dybde per § (baseline 2026-03-13)
+
+| Kildetyper | §§ | Andel | Visuell |
+|------------|-----|-------|---------|
+| 6 | 10 | 2.0% | ███ |
+| 5 | 37 | 7.6% | ████████████ |
+| 4 | 48 | 9.8% | ████████████████ |
+| 3 | 101 | 20.7% | █████████████████████████████████ |
+| 2 | 128 | 26.2% | ██████████████████████████████████████████ |
+| 1 | 123 | 25.2% | ████████████████████████████████████████ |
+| 0 | 42 | 8.6% | ██████████████ |
+
+**Snitt dybde: 2.29** | **§§ med ≥3 kildetyper: 196 (40.1%)**
+
+### Søkeruten: Spørsmål → Eckhoff-vurdering (implementert)
+
+```
+Brukerspørsmål
+    │
+    ▼
+Trestegs-klassifisering (classifier.py)
+    │  → Identifiserer 1-8 relevante §§
+    ▼
+Kapittel-ekspansjon + hierarki-ekspansjon
+    │  → kap:pbl-19 → lov:pbl§19-1, §19-2, §19-3, §19-4
+    │  → lov:pbl§20-5 → lov:sak10§4-1 (implementerende forskrift)
+    ▼
+6 parallelle søkekanaler → RRF-fusjon
+    │  → Graf, paragraf-refs, keywords, BM25, embedding, hierarki
+    ▼
+Eckhoff source-type boost
+    │  → court_ruling +0.010, preparatory_work +0.008, circular +0.004
+    ▼
+Eckhoff-diversitetsinjeksjon
+    │  → Mangler court_ruling i topp? → injiser beste kandidat
+    │  → Mangler preparatory_work? → injiser beste kandidat
+    │  → Mangler circular? → injiser beste kandidat
+    ▼
+15 resultater med 4+ Eckhoff-kildetyper
+```
+
+### Implementasjonsstatus
+
+| Komponent | Status | Effekt |
+|-----------|--------|--------|
+| Eckhoff-metrikker (`diagnose_hypergraph.py`) | ✅ | Baseline: dybde 2.29 |
+| Kapittel→§ indeks-ekspansjon | ✅ | Forarbeider: 12→109 §§ |
+| Eckhoff source-type boost i RRF | ✅ | HR/forarbeid rangeres høyere |
+| Eckhoff-diversitetsinjeksjon | ✅ | 4 kildetyper i alle Eckhoff-cases |
+| Tekst-søk utvidet til alle kildetyper | ✅ | court_ruling/circular søkbare |
+| 5 Eckhoff-benchmark-cases | ✅ | Recall 65%→80% (Ranked) |
+| Autonom eksperiment-loop | ❌ | Fase 2-3 |
+| Forarbeider §-parsing | ❌ | Fase 2 |
+| Rettspraksis §-parsing | ❌ | Fase 2 |
+
+### Sikkerhetsregler
+
+- **Loopen kjører ALDRI på hovedbranchen.** All eksperimentering skjer
+  på `autoresearch/hypergraf-forbedring` eller sub-brancher.
+- **Hovedbranchen berøres kun via PR** etter manuell gjennomgang.
+- **`git reset --hard`** brukes kun på autoresearch-branchen ved regresjon.
+- **`hypergraph.json`** på hovedbranchen forblir uberørt under eksperimentering.
+
+### Primærmetrikker
+
+| Metrikk | Beskrivelse | Baseline | Mål |
+|---------|-------------|----------|-----|
+| `eckhoff_avg_depth` | Snitt Eckhoff-dybde per § | **2.29** | ≥3.0 |
+| `eckhoff_3plus_pct` | §§ med ≥3 kildetyper | **40.1%** | ≥55% |
+| `broad_recall` | Recall over 20 benchmark-cases | **72%** | ≥80% |
+| `ranked_recall` | Recall (ranked metode) | **80%** | ≥85% |
+
+### Sekundærmetrikker
+
+| Metrikk | Kilde | Baseline |
+|---------|-------|----------|
+| `orphaned_pct` | `diagnose_hypergraph.py` | 32.1% |
+| `rettspraksis_coverage` | §§ med court_ruling | 58 |
+
+### Forbedringstargets (prioritert etter Eckhoff-impact)
+
+1. ~~**Eckhoff-vekting i rangering**~~ ✅ Implementert
+2. ~~**Kapittel→§ ekspansjon**~~ ✅ Implementert (forarbeider 12→109 §§)
+3. ~~**Eckhoff-diversitetsinjeksjon**~~ ✅ Implementert
+4. **Rettspraksis §-parsing** — 54 dommer har tekst med §-refs.
+   Parse disse og opprett direkte hyperkanter. Mål: 58→100+ §§.
+5. **Forarbeider §-parsing** — 7 proposisjoner nevner spesifikke §§
+   i teksten. Parse og opprett §-nivå kanter (utover kapittel).
+6. **DiBK-veiledere** — Mangler helt. Høy praktisk vekt.
+7. **Kryssreferanse-resolusjon** — 55 §§ med refs i tekst uten kanter
+
+### Eksperiment-syklus
+
+```
+1. python scripts/diagnose_hypergraph.py → Eckhoff-baseline
+2. Gjør én forbedring (kobling, ny kilde, §-parsing)
+3. python scripts/build_hypergraph.py → rebuild
+4. python scripts/diagnose_hypergraph.py → mål delta
+5. python tests/test_broad_benchmark.py → recall/rangering
+6. Forbedret? → git commit. Regresjon? → git reset --hard
+7. Logg til results.jsonl → gjenta
+```
+
+### Nøkkelfiler
+
+| Fil | Rolle |
+|-----|-------|
+| `scripts/experiment_loop.py` | Hovedscript for autonom loop (GJENSTÅR) |
+| `results.jsonl` | Append-only eksperimentlogg (ucommittet) |
+| `scripts/diagnose_hypergraph.py` | Metrikk-måling med Eckhoff-dekning |
+| `scripts/build_hypergraph.py` | Rebuild hypergraf |
+| `tests/test_broad_benchmark.py` | Søke-benchmark (20 cases inkl. 5 Eckhoff) |
+| `byggsok/hypergraph_query.py` | Query-engine med Eckhoff-vekting + injeksjon |

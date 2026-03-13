@@ -112,12 +112,27 @@ class HypergraphQuery:
         # Index hyperedges by concept id
         self._edges_by_concept: dict[str, list[dict]] = {}
 
+        # Build chapter → sections mapping for resolving chapter-level edges.
+        # Forarbeider and some law_text/regulation_text nodes are linked to
+        # chapters (e.g. "kap:pbl-19") rather than individual sections.
+        # We expand these so that _edges_by_section also finds them.
+        self._chapter_to_sections: dict[str, list[str]] = {}
+        for node in data.get("nodes", []):
+            if node.get("type") == "law_section" and node.get("chapter"):
+                self._chapter_to_sections.setdefault(
+                    node["chapter"], []
+                ).append(node["id"])
+
         for edge in data.get("hyperedges", []):
             self._edges_by_doc[edge["document"]] = edge
             for sec in edge.get("sections", []):
                 # Handle typed sections (dict with "id" key) and flat strings
                 sec_id = sec["id"] if isinstance(sec, dict) else sec
                 self._edges_by_section.setdefault(sec_id, []).append(edge)
+                # Expand chapter-level links to member sections
+                if sec_id.startswith("kap:"):
+                    for member_id in self._chapter_to_sections.get(sec_id, []):
+                        self._edges_by_section.setdefault(member_id, []).append(edge)
             for theme in edge.get("themes", []):
                 self._edges_by_theme.setdefault(theme, []).append(edge)
             for concept in edge.get("concepts", []):
@@ -1703,10 +1718,17 @@ class HypergraphQuery:
             for kw in _expand_keywords(keywords or [])
         ]
 
+        # All searchable node types (documents + other Eckhoff source types)
+        _SEARCHABLE_TYPES = ("document", "court_ruling", "preparatory_work", "circular")
+
         text_ranked: list[tuple[str, float]] = []
         if para_patterns or kw_patterns:
             text_scores: list[tuple[str, float]] = []
-            for doc_node in self._nodes_by_type.get("document", []):
+            searchable_nodes = [
+                n for t in _SEARCHABLE_TYPES
+                for n in self._nodes_by_type.get(t, [])
+            ]
+            for doc_node in searchable_nodes:
                 dk = self._dedup_key(doc_node["id"])
                 label = doc_node.get("label", "")
                 snippet = doc_node.get("text_snippet", "")
@@ -1844,6 +1866,24 @@ class HypergraphQuery:
 
         fused_scores = rrf_fuse(*rank_lists, k=60)
 
+        # ── Eckhoff source-type boost ──
+        # Documents from higher Eckhoff-priority sources get an additive
+        # RRF bonus, so court rulings and preparatory works rank above
+        # administrative interpretations (all else being equal).
+        _ECKHOFF_BOOST: dict[str, float] = {
+            "court_ruling": 0.010,       # Rettspraksis — «meget høy vekt»
+            "preparatory_work": 0.008,   # Forarbeider — lovgiverviljen
+            "circular": 0.004,           # Rundskriv — praktisk veiledning
+            # "document" (KDD/Sivilombudet) gets no boost — baseline
+        }
+        for dk in fused_scores:
+            if dk not in doc_meta:
+                continue
+            node_type = doc_meta[dk]["doc"].get("type", "")
+            boost = _ECKHOFF_BOOST.get(node_type, 0.0)
+            if boost:
+                fused_scores[dk] += boost
+
         # ── Build results ──
         results: list[dict] = []
         for dk, rrf_score in fused_scores.items():
@@ -1898,6 +1938,42 @@ class HypergraphQuery:
                         break
                 top = top + injected
                 top.sort(key=lambda d: d["relevance_score"], reverse=True)
+
+        # ── Eckhoff diversity injection ──
+        # Ensure top results include sources from multiple Eckhoff levels.
+        # For each missing source type, inject the best candidate.
+        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "circular"}
+        top_ids = {self._dedup_key(r["id"]) for r in top}
+        top_types = {r.get("type") for r in top}
+        eckhoff_injected: list[dict] = []
+        for etype in _ECKHOFF_TYPES:
+            if etype in top_types:
+                continue
+            # Find best candidate of this type from all results
+            candidates = [
+                r for r in results
+                if r.get("type") == etype
+                and self._dedup_key(r["id"]) not in top_ids
+            ]
+            if candidates:
+                best = candidates[0]  # already sorted by score
+                eckhoff_injected.append(best)
+                top_ids.add(self._dedup_key(best["id"]))
+                logger.info(
+                    "Eckhoff-injeksjon: %s → %s (score=%d)",
+                    etype, best["id"], best.get("relevance_score", 0),
+                )
+        if eckhoff_injected:
+            # Make room by removing lowest-scoring non-injected docs
+            while len(top) + len(eckhoff_injected) > limit:
+                for idx in range(len(top) - 1, -1, -1):
+                    if top[idx].get("type") not in _ECKHOFF_TYPES:
+                        top.pop(idx)
+                        break
+                else:
+                    break
+            top = top + eckhoff_injected
+            top.sort(key=lambda d: d["relevance_score"], reverse=True)
 
         if top_n_full_content > 0:
             self.enrich_with_full_content(
