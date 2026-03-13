@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
 """
-Eckhoff-evaluering: deterministisk scoring med før/etter dokument-diff.
+Eckhoff-evaluering: deterministisk scoring med før/etter dokument-diff
+og semantisk kvalitetsvurdering.
 
 Scorer kildegrunnlaget fra resolve_question_broad() etter Eckhoffs
 rettskildehierarki og viser hvilke dokumenter som er nye/fjernet
-sammenlignet med baseline. Claude Code leser diffen og vurderer
-semantisk relevans — ingen API-nøkkel trengs.
+sammenlignet med baseline.
+
+Semantisk vurdering: Når det finnes endringer vs baseline, laster
+scriptet fullt innhold for nye og fjernede dokumenter og printer
+en strukturert sammenligning. Claude Code leser dette og vurderer
+om endringene gir mer relevant kildegrunnlag for spørsmålet.
 
 VIKTIG: Kjører med disable_injection=True for å måle grafens
 organiske evne til å finne diverse kildetyper — ikke
@@ -16,6 +21,7 @@ Bruk:
     python scripts/eckhoff_judge.py --set-baseline   # Lagre ny baseline
     python scripts/eckhoff_judge.py --case 15        # Kjør én case
     python scripts/eckhoff_judge.py --diff-only      # Bare dokument-diff
+    python scripts/eckhoff_judge.py --no-review      # Hopp over semantisk vurdering
 """
 
 from __future__ import annotations
@@ -200,6 +206,122 @@ def compute_diff(current_docs: list[dict], baseline_docs: list[dict]) -> dict:
     return {"added": added, "removed": removed, "kept": kept}
 
 
+# ── Semantic review ──
+
+_MAX_CONTENT_CHARS = 1500
+
+
+def _truncate_content(text: str, max_chars: int = _MAX_CONTENT_CHARS) -> str:
+    """Truncate content to max_chars, preferring paragraph boundaries."""
+    if len(text) <= max_chars:
+        return text
+    # Try to cut at last paragraph boundary before limit
+    cut = text[:max_chars].rfind("\n\n")
+    if cut > max_chars // 2:
+        return text[:cut] + "\n[...]"
+    return text[:max_chars] + "\n[...]"
+
+
+def print_semantic_review(
+    hq: HypergraphQuery,
+    changed_cases: list[dict],
+):
+    """Print semantic review section for cases with document changes.
+
+    For each changed case, loads full content for added and removed
+    documents and presents them in a structured format that Claude Code
+    can evaluate for relevance.
+    """
+    if not changed_cases:
+        return
+
+    print(f"\n{'=' * 90}")
+    print(f"  SEMANTISK VURDERING: {len(changed_cases)} cases med endringer")
+    print(f"  Claude Code: Les innholdet under og vurder om nye dokumenter")
+    print(f"  er mer relevante enn fjernede for hvert sporsmal.")
+    print(f"{'=' * 90}")
+
+    for entry in changed_cases:
+        case_idx = entry["case_idx"]
+        case = entry["case"]
+        diff = entry["diff"]
+        scored = entry["scored"]
+
+        print(f"\n  {'━' * 86}")
+        print(f"  CASE {case_idx}: {case['question']}")
+        print(f"  Paragrafer: {', '.join(case['sections'])}")
+        if case.get("themes"):
+            print(f"  Temaer: {', '.join(case['themes'])}")
+        print(f"  {'━' * 86}")
+
+        # ── Added documents with full content ──
+        if diff["added"]:
+            print(f"\n  ┌─ NYE DOKUMENTER ({len(diff['added'])} stk) "
+                  f"─────────────────────────────")
+            for d in diff["added"]:
+                doc_id = d["id"]
+                eckhoff_label = d.get("eckhoff_label", d.get("type", "?"))
+                label = d.get("label", "")
+                secs = ", ".join(d.get("matched_sections", [])[:5])
+                score = d.get("score", 0)
+
+                print(f"\n  │ + [{eckhoff_label}] {doc_id}  (score={score})")
+                print(f"  │   Tittel: {label}")
+                if secs:
+                    print(f"  │   Koblet til: {secs}")
+
+                # Load full content
+                content = hq.read_full_content(doc_id)
+                if content:
+                    content = _truncate_content(content)
+                    for line in content.split("\n"):
+                        print(f"  │   {line}")
+                else:
+                    snippet = d.get("snippet", "")
+                    if snippet:
+                        print(f"  │   Snippet: {snippet}")
+                    else:
+                        print(f"  │   (Intet innhold tilgjengelig)")
+            print(f"  └{'─' * 85}")
+
+        # ── Removed documents with full content ──
+        if diff["removed"]:
+            print(f"\n  ┌─ FJERNEDE DOKUMENTER ({len(diff['removed'])} stk) "
+                  f"────────────────────────")
+            for d in diff["removed"]:
+                doc_id = d["id"]
+                eckhoff_label = d.get("eckhoff_label", d.get("type", "?"))
+                label = d.get("label", "")
+                secs = ", ".join(d.get("matched_sections", [])[:5])
+                score = d.get("score", 0)
+
+                print(f"\n  │ - [{eckhoff_label}] {doc_id}  (score={score})")
+                print(f"  │   Tittel: {label}")
+                if secs:
+                    print(f"  │   Var koblet til: {secs}")
+
+                # Load full content
+                content = hq.read_full_content(doc_id)
+                if content:
+                    content = _truncate_content(content)
+                    for line in content.split("\n"):
+                        print(f"  │   {line}")
+                else:
+                    snippet = d.get("snippet", "")
+                    if snippet:
+                        print(f"  │   Snippet: {snippet}")
+                    else:
+                        print(f"  │   (Intet innhold tilgjengelig)")
+            print(f"  └{'─' * 85}")
+
+        # ── Evaluation prompt ──
+        n_added = len(diff["added"])
+        n_removed = len(diff["removed"])
+        print(f"\n  VURDER: Er de {n_added} nye dokumentene mer relevante for")
+        print(f"  sporsmalet \"{case['question'][:70]}\"")
+        print(f"  enn de {n_removed} fjernede? Gir byttet bedre juridisk grunnlag?")
+
+
 def print_diff(case_idx: int, case: dict, current: dict, baseline: dict | None,
                diff_only: bool = False):
     """Print document diff for one case."""
@@ -283,7 +405,7 @@ def print_diff(case_idx: int, case: dict, current: dict, baseline: dict | None,
 # ── Main ──
 
 def run(case_idx: int | None = None, set_baseline: bool = False,
-        diff_only: bool = False):
+        diff_only: bool = False, no_review: bool = False):
     """Run Eckhoff evaluation with disable_injection=True."""
     hq = HypergraphQuery()
 
@@ -308,6 +430,7 @@ def run(case_idx: int | None = None, set_baseline: bool = False,
     print(f"{'=' * 90}")
 
     all_results = {}
+    changed_cases = []  # Cases with document changes for semantic review
     metrics = ["eckhoff_score", "eckhoff_ndcg", "breadth", "top5_diversity",
                "recall", "mrr"]
     agg = {m: 0.0 for m in metrics}
@@ -353,6 +476,17 @@ def run(case_idx: int | None = None, set_baseline: bool = False,
 
         # Print diff
         print_diff(idx, case, scored, base_case, diff_only=diff_only)
+
+        # Track changed cases for semantic review
+        if base_case:
+            diff = compute_diff(scored["docs"], base_case["docs"])
+            if diff["added"] or diff["removed"]:
+                changed_cases.append({
+                    "case_idx": idx,
+                    "case": case,
+                    "diff": diff,
+                    "scored": scored,
+                })
 
         # Aggregate
         n_cases += 1
@@ -410,6 +544,13 @@ def run(case_idx: int | None = None, set_baseline: bool = False,
                 print(f"\n  VERDICT: NØYTRAL — eckhoff {eckhoff_delta:+.3f}, "
                       f"recall {recall_delta:+.3f}")
 
+    # Semantic review — load full content for changed documents
+    if changed_cases and not no_review:
+        print_semantic_review(hq, changed_cases)
+    elif changed_cases and no_review:
+        print(f"\n  Semantisk vurdering hoppet over (--no-review). "
+              f"{len(changed_cases)} cases har endringer.")
+
     # Save baseline
     if set_baseline:
         BASELINE_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -429,9 +570,11 @@ def main():
                         help="Kjor kun en spesifikk case (0-indeksert)")
     parser.add_argument("--diff-only", action="store_true",
                         help="Skjul beholdte dokumenter, vis bare nye/fjernede")
+    parser.add_argument("--no-review", action="store_true",
+                        help="Hopp over semantisk vurdering av endrede dokumenter")
     args = parser.parse_args()
     run(case_idx=args.case, set_baseline=args.set_baseline,
-        diff_only=args.diff_only)
+        diff_only=args.diff_only, no_review=args.no_review)
 
 
 if __name__ == "__main__":
