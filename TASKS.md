@@ -16,12 +16,17 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter fase 2 (delvis) | Mål |
-|---------|----------------------|----------------------|-----|
+| Metrikk | Baseline (2026-03-13) | Etter fase 2c+2d | Mål |
+|---------|----------------------|------------------|-----|
 | Eckhoff snitt-dybde per § | **2.29** | **2.34** | ≥3.0 |
 | §§ med ≥3 kildetyper | **40.1%** (196/489) | **40.7%** (199/489) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.312** | ≥0.40 |
-| recall (judge) | **0.758** | **0.775** | ≥0.85 |
+| eckhoff_score (judge) | **0.289** | **0.308** | ≥0.40 |
+| recall (judge, oppdatert gold) | **0.758** | **0.698** | ≥0.85 |
+| gold_doc_findability | — | ~70% | ≥90% |
+
+> **Merk:** Recall falt fra 0.758 til 0.698 fordi gold docs nå inkluderer
+> HR-dommer og forarbeider som søket ennå ikke finner. Dette er korrekt
+> adferd — gapet motiverer søkeforbedringer (fase 2E+).
 
 ### Eckhoff-dekning per kildenivå
 
@@ -44,10 +49,11 @@
 | 1 | Eckhoff-vekting + diversitetsinjeksjon i RRF | ✅ Ferdig |
 | 2a | §-parsing for rettspraksis/forarbeider | ✅ Ferdig (+32 koblinger) |
 | 2b | Confidence-gated Eckhoff boost | ✅ Ferdig |
-| 2c | **Semantisk relevans i graf-scoring** | **Neste** |
-| 2d | Oppdater benchmark gold docs (HR/forarbeider) | Neste |
-| 2e | Sivilombudet-berikelse (42 frakoblet) | Gjenstår |
-| 3 | Autonom loop-infrastruktur (`experiment_loop.py`) | Gjenstår |
+| 2c | BM25 post-cutoff re-ranking | ✅ Ferdig (recall +0.017, MRR +0.093) |
+| 2d | Oppdater benchmark gold docs (HR/forarbeider) | ✅ Ferdig (12/20 cases oppdatert) |
+| 2e | Juster relation weights (anvender 1→2) | **Neste** |
+| 2f | Sivilombudet-berikelse (42 frakoblet) | Gjenstår |
+| 3 | Tofase-loop: gold doc refresh + søkeoptimalisering | Gjenstår |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -62,19 +68,39 @@ Resultat: 32 nye seksjonskoblinger fra 9 dokumenter (3 rettspraksis, 6 forarbeid
 
 Inkludert i 2A. Ot.prp. 45 (2007-2008) fikk +14 nye §-koblinger.
 
-#### 2C-ny. Semantisk relevans i graf-scoring [Høy prioritet — NESTE]
+#### 2C. BM25 post-cutoff re-ranking ✅ FERDIG
 
-**Kjerneproblemet**: Graf-kanalen belønner tilhørighet (riktig §), ikke
-relevans (handler om spørsmålet). KDD scorer 9 per match (tolker:3),
-HR-dom scorer 5 (anvender:1). En presis HR-dom som omtaler
-problemstillingen direkte er mer verdt enn en generisk KDD-uttalelse
-som bare er koblet til samme §.
+Implementert i `resolve_question_broad()`. Etter gap-cutoff og
+Eckhoff-injeksjoner, re-ranker «document»-type med BM25-bonus
+(maks +4 poeng). Eckhoff-prioriterte typer (court_ruling,
+preparatory_work, circular) er unntatt for å bevare diversitet.
 
-**Løsning**: BM25-vektet graf-scoring — kombiner strukturell kobling
-med tekstlikhet mot spørsmålets keywords.
+Resultat: recall +0.017, MRR +0.093, eckhoff -0.005 (nøytralt).
 
-**Støtteoppgave**: Oppdater benchmark gold docs med relevante HR-dommer
-og forarbeider (ikke bare KDD).
+#### 2D. Gold doc-oppdatering ✅ FERDIG
+
+Oppdatert 12 av 20 benchmark-cases med HR-dommer, forarbeider og
+rundskriv som gold docs. Benchmarken måler nå «finner du de beste
+juridiske kildene» ikke bare «finner du riktige KDD-docs».
+
+Lagt til: 5 rettspraksis, 3 forarbeider, 4 rundskriv.
+8 cases uendret (ingen relevante Eckhoff-kilder tilgjengelig).
+
+**Nøkkelinnsikt**: De fleste nye gold docs (HR/forarbeider) finnes
+IKKE i søkeresultatene pga lav relasjonsvekt (anvender=1 vs tolker=3).
+Dette motiverer direkte oppgave 2E.
+
+#### 2E. Juster relation weights [Høy prioritet — NESTE]
+
+Etter gold doc-oppdatering er det nå målbart at HR-dommer og forarbeider
+ikke finnes av søket. Hovedårsaker:
+- `anvender` (rettspraksis) vekt = 1 (vs `tolker` = 3 for KDD)
+- `forarbeid-til` vekt = 1
+- Court rulings har færre §-koblinger (1-2 vs 2-4 for KDD)
+
+**Plan**: Øk `anvender` fra 1→2, `forarbeid-til` fra 1→2.
+Mål mot oppdatert baseline. Forventet: bedre recall for HR/forarbeid
+gold docs uten KDD-recall-regresjon.
 
 #### 2D. Sivilombudet-berikelse [Middels prioritet]
 
@@ -102,33 +128,79 @@ kanter i grafen.
 110 §§ er foreldreløse (ingen dokumenter). Diagnosen har tema-forslag
 klare for disse.
 
-### Fase 3: Loop-infrastruktur
+### Fase 3: Tofase-loop med gold doc co-evolusjon
+
+> **Nøkkelinnsikt (2026-03-13):** Gold docs som er frosne gir
+> Goodhart-effekt — loopen optimaliserer for å finne de *samme*
+> dokumentene bedre, ikke for å finne *bedre* dokumenter. Loopen
+> trenger to faser som alternerer.
+
+#### Fase A: Gold doc refresh (etter grafberikelse)
+
+```
+1. Kjør søk for alle 20 benchmark-cases
+2. Identifiser nye kandidater i topp-10 som ikke er gold docs
+3. Vurder relevans (LLM eller manuelt) for kandidater
+4. Oppdater gold docs der nye kilder er mer presise
+5. Sett ny eckhoff baseline
+6. Commit benchmark-endringer SEPARAT
+```
+
+**Triggere for Fase A:**
+- Nye kildetyper lagt til i graf (f.eks. DiBK-veiledere)
+- >50 nye kanter i hypergraf
+- eckhoff_score platå i 3+ Phase B-iterasjoner
+- Nye dokumenttyper dukker konsistent opp i topp-5
+
+**Gold doc-prinsipper:**
+- Gold docs representerer *ideelt* svar, ikke hva søket faktisk finner
+- Inkluder kilder fra flere Eckhoff-nivåer der de finnes
+- Gold docs som ALDRI finnes er verdifulle: de avdekker søke-gap
+- «gold_doc_findability» = ny metrikk: andel gold docs som dukker opp
+
+#### Fase B: Søkeoptimalisering (fast benchmark)
+
+```
+1. Gjør ÉN endring (vekter, scoring, kanter)
+2. Rebuild hypergraf om nødvendig
+3. python scripts/eckhoff_judge.py → mål mot baseline
+4. Forbedret? Commit. Regresjon? Revert.
+5. Sett ny baseline etter commit
+```
+
+**Regler:**
+- Aldri endre gold docs og søkekode i samme commit
+- Mål søkeendringer mot GJELDENDE benchmark
+- Attributér forbedringer til én variabel om gangen
+
+#### Manuell kjøring (før automatisering)
+
+```bash
+# ── Fase A: Gold doc refresh ──
+python scripts/eckhoff_judge.py                    # Se hva søket finner
+# Vurder: Finnes bedre kilder blant resultatene?
+# Oppdater gold docs i tests/test_*_benchmark.py
+python scripts/eckhoff_judge.py --set-baseline     # Ny baseline
+git commit -m "Oppdater gold docs"
+
+# ── Fase B: Søkeoptimalisering ──
+# Gjør endring i hypergraph_query.py eller build_hypergraph.py
+python scripts/build_hypergraph.py                 # Rebuild om nødvendig
+python scripts/eckhoff_judge.py                    # Mål delta
+# Forbedret → commit. Regresjon → revert.
+python scripts/eckhoff_judge.py --set-baseline     # Oppdater baseline
+```
+
+#### Fremtidig automatisering
 
 Lag `scripts/experiment_loop.py` med:
 - `measure()` → Eckhoff-metrikker + diagnose
 - `compare()` → delta-beregning
 - `log_result()` → append til `results.jsonl`
+- `refresh_gold_docs()` → kandidat-screening
 - Branch-sikkerhet: nekter å kjøre utenfor `autoresearch/*`
 - `--max-cycles`, `--dry-run`, `--target`
-
-### Kjøre loopen manuelt (før Fase 3 er ferdig)
-
-```bash
-# 1. Mål baseline
-python scripts/diagnose_hypergraph.py
-
-# 2. Kjør benchmark
-python -m pytest tests/test_broad_benchmark.py -v
-
-# 3. Gjør EN forbedring → rebuild
-python scripts/build_hypergraph.py
-
-# 4. Mål delta
-python scripts/diagnose_hypergraph.py
-python -m pytest tests/test_broad_benchmark.py -v
-
-# 5. Bra? Commit. Dårlig? Revert.
-```
+- `--phase A|B` for eksplisitt fasevalg
 
 ---
 
@@ -280,3 +352,11 @@ Se `tasks/lessons.md` for detaljerte oppføringer. Nøkkelprinsipper:
 
 5. **Print ALT tier-innhold** — Ikke kast `full_content`/`text_snippet`.
    Resultatene er allerede budsjett-begrenset (~5-14k tokens).
+
+6. **Gold docs må co-evolvere med grafen** — Frosne gold docs gir
+   Goodhart-effekt. Oppdater etter grafberikelse. Skille benchmark-
+   endringer fra søkeendringer i separate commits.
+
+7. **Gold docs som aldri finnes avdekker søke-gap** — HR-dommer
+   mangler i resultater pga lav relasjonsvekt, ikke pga irrelevans.
+   Ikke fjern dem — de motiverer søkeforbedringer.

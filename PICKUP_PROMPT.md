@@ -1,4 +1,4 @@
-# Pickup-prompt: Semantisk relevans i søkerangering
+# Pickup-prompt: Relation weights og søke-gap
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -12,76 +12,82 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 
 ## Hva er gjort
 
-Fase 0-1 (Eckhoff-metrikker, vekting, diversitetsinjeksjon) er ferdig.
-Fase 2 delvis ferdig:
-- ✅ §-parsing for rettspraksis og forarbeider (32 nye koblinger)
+Fase 0-2d ferdig:
+- ✅ Eckhoff-metrikker, vekting, diversitetsinjeksjon (fase 0-1)
+- ✅ §-parsing for rettspraksis og forarbeider (+32 koblinger)
 - ✅ Confidence-gated Eckhoff boost i RRF-fusjon
+- ✅ BM25 post-cutoff re-ranking (recall +0.017, MRR +0.093)
+- ✅ Gold doc-oppdatering: 12/20 cases nå med HR-dommer, forarbeider, rundskriv
 
-Oppdaterte metrikker etter disse forbedringene:
-- eckhoff_score: 0.312 (opp fra 0.289)
-- eckhoff_ndcg: 0.348
-- recall: 0.775
+Oppdaterte metrikker etter fase 2c+2d:
+- eckhoff_score: 0.308
+- recall: 0.698 (lavere pga strengere gold docs — korrekt adferd)
+- gold_doc_findability: ~70% (30% av gold docs finnes ALDRI)
 - Eckhoff snitt-dybde: 2.34
 - §§ med ≥3 kildetyper: 199 (40.7%)
 
-## Kjerneproblemet vi skal løse
+## Kjerneproblemet vi skal løse nå
 
-Graf-kanalen i resolve_question_broad() belønner TILHØRIGHET (riktig §),
-ikke RELEVANS (handler om spørsmålet). En KDD-uttalelse om "tidsfrister"
-og en om "avstandskrav" scorer identisk hvis begge er koblet til § 29-4.
+HR-dommer og forarbeider er lagt til som gold docs, men de dukker
+nesten aldri opp i søkeresultatene. Hovedårsakene:
 
-Scoren i resolve_question_ranked():
-  score = overlap × 3 + relation_score × 2 + theme_score × 5
+| Faktor          | KDD (finnes)   | HR-dom (finnes ikke) |
+|-----------------|---------------|---------------------|
+| Relasjonsvekt   | tolker: 3     | anvender: 1         |
+| §-koblinger     | 2-4 per doc   | 1-2 per doc         |
+| BM25-match      | Sterk         | Svakere (jur. prosa)|
+| Antall i graf   | 368           | 54                  |
 
-- KDD med `tolker: 3` → scorer 9 per seksjonsmatch
-- HR-dom med `anvender: 1` → scorer 5 per seksjonsmatch
-- Ingen semantisk relevans-faktor
+En HR-dom med anvender=1 gir graf-score 5 per match.
+En KDD med tolker=3 gir graf-score 9 per match.
+Med 2-4 §-overlap dominerer KDD fullstendig.
 
-En presis HR-dom som faktisk omtaler problemstillingen er mye mer
-verdt enn en KDD-uttalelse som bare tilfeldigvis er koblet til
-samme paragraf.
+## Oppgave: Juster relation weights [Fase 2E]
 
-## Oppgaver (prioritert)
-
-### 1. BM25-vektet graf-scoring [Hovedoppgave]
-
-Endre graf-kanalen slik at strukturelle treff vektes med tekstlikhet.
-I stedet for binær overlap (koblet=ja/nei), multipliser graf-score
-med BM25-likhet mellom spørsmålets keywords og dokumentets innhold.
-
-Et dokument koblet til riktig § OG som omtaler problemstillingen
-skal score markant høyere enn et som bare er på riktig §.
-
-Implementering: I resolve_question_broad(), etter at graf-kanalen
-har produsert resultater (graph_results), re-rank dem med BM25-score
-mot keywords. Eller: kombiner graf-rank og BM25-rank per dokument
-før RRF-fusjon.
-
-### 2. Oppdater benchmark gold docs [Støtteoppgave]
-
-De 20 benchmark-casene i tests/test_broad_benchmark.py har gold docs
-som er nesten utelukkende KDD-uttalelser. Legg til relevante HR-dommer
-og forarbeider som gold docs der de finnes. Dette sikrer at
-optimaliseringen belønner presise kilder, ikke bare KDD-volum.
-
-### 3. Juster relation weights [Etter benchmark-oppdatering]
-
-Etter at benchmark har riktige gold docs:
+### Steg 1: Øk relasjonsvekter
+I `build_hypergraph.py` eller `hypergraph_query.py`:
 - Øk `anvender` (rettspraksis) fra 1 til 2
 - Øk `forarbeid-til` fra 1 til 2
-- Evaluer om dette forbedrer uten recall-regresjon
+- Behold `tolker` på 3
+
+### Steg 2: Evaluer
+```bash
+python scripts/eckhoff_judge.py --set-baseline  # Sett baseline FØR
+# Gjør endring
+python scripts/build_hypergraph.py               # Rebuild
+python scripts/eckhoff_judge.py                  # Mål delta
+```
+
+Mål: recall opp (flere HR/forarbeid gold docs funnet) uten at
+presise KDD-docs faller ut av topp-15.
+
+### Steg 3: Mulige tilleggsstrategier om vekter alene ikke hjelper
+- BM25 channel boost for court_ruling/preparatory_work
+- Dedikert kanal i RRF for ikke-KDD kildetyper
+- Reduser gap-cutoff terskel for å beholde flere resultater
+
+## Tofase-loop design (VIKTIG)
+
+Loopen har nå to faser som alternerer:
+
+**Fase A (gold doc refresh):** Etter grafberikelse, re-evaluer
+om nye kilder burde være gold docs. Commit separat.
+
+**Fase B (søkeoptimalisering):** Med fast benchmark, juster
+søkealgoritmene. Mål mot baseline. Commit separat.
+
+ALDRI endre gold docs og søkekode i samme commit.
 
 ## Evaluerings-workflow
 
-1. `python scripts/eckhoff_judge.py --set-baseline` → sett baseline FØR endring
+1. `python scripts/eckhoff_judge.py --set-baseline` → sett baseline
 2. Gjør endring
 3. For graf-endringer: `python scripts/build_hypergraph.py` → rebuild
 4. `python scripts/eckhoff_judge.py` → evaluer mot baseline
 5. Forbedret? Commit. Regresjon? Revert.
 
 VIKTIG: eckhoff_judge.py kjører med disable_injection=True for å
-måle organisk grafkvalitet. Installer PyStemmer og rank_bm25 hvis
-de mangler (pip install PyStemmer rank_bm25).
+måle organisk grafkvalitet.
 
 ## Nøkkelfiler
 
@@ -90,19 +96,17 @@ de mangler (pip install PyStemmer rank_bm25).
 - `scripts/build_hypergraph.py` — bygger hypergraph.json
 - `scripts/eckhoff_judge.py` — evaluering med Eckhoff-metrikker
 - `tests/test_broad_benchmark.py` — 20 benchmark-cases med gold docs
+- `tests/test_methodology_comparison.py` — COMPARISON_CASES (10 cases)
+- `tasks/lessons.md` — Lessons learned (les ved sesjonstart)
 
 ## Designprinsipper
 
-- KDD-uttalelser som ikke har semantisk relevans til spørsmålet skal
-  nedprioriteres, selv om de er koblet til riktig paragraf
-- Presise HR-dommer, sivilombudet-uttalelser og forarbeider som
-  faktisk omtaler problemstillingen er mer verdifulle
-- Multi-kanal bekreftelse (funnet av graf + BM25 + keyword) er et
-  sterkt signal om relevans
-- Mål → forbedring → mål → behold/forkast. Ingen endring uten
-  målbar forbedring.
+- Gold docs representerer IDEELT svar, ikke hva søket faktisk finner
+- Gold docs som aldri finnes er verdifulle: de avdekker søke-gap
+- Multi-kanal bekreftelse er et sterkt relevanssignal
+- Skille benchmark-endringer fra søkeendringer (separate commits)
+- Mål → forbedring → mål → behold/forkast
 
-Start med oppgave 1 (BM25-vektet graf-scoring). Les først
-hypergraph_query.py for å forstå resolve_question_broad(),
+Start med oppgave 2E (relation weights). Sett baseline først,
 deretter implementer og evaluer.
 ```
