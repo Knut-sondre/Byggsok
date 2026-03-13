@@ -1619,6 +1619,7 @@ class HypergraphQuery:
         top_n_full_content: int = 5,
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
+        disable_injection: bool = False,
     ) -> list[dict]:
         """Broad search: combines graph traversal, paragraph regex, BM25, and hierarchy.
 
@@ -1908,7 +1909,7 @@ class HypergraphQuery:
         # implementing regulation sections also get balanced coverage.
         _MIN_PER_SECTION = 3
         balance_sections = expanded_ids if len(expanded_ids) > 1 else section_ids
-        if len(balance_sections) > 1:
+        if len(balance_sections) > 1 and not disable_injection:
             top_ids = {self._dedup_key(r["id"]) for r in top}
             injected: list[dict] = []
             for sec in balance_sections:
@@ -1942,27 +1943,30 @@ class HypergraphQuery:
         # ── Eckhoff diversity injection ──
         # Ensure top results include sources from multiple Eckhoff levels.
         # For each missing source type, inject the best candidate.
+        # Skipped when disable_injection=True (used by eckhoff_judge.py
+        # to measure the graph's organic diversity).
         _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "circular"}
         top_ids = {self._dedup_key(r["id"]) for r in top}
         top_types = {r.get("type") for r in top}
         eckhoff_injected: list[dict] = []
-        for etype in _ECKHOFF_TYPES:
-            if etype in top_types:
-                continue
-            # Find best candidate of this type from all results
-            candidates = [
-                r for r in results
-                if r.get("type") == etype
-                and self._dedup_key(r["id"]) not in top_ids
-            ]
-            if candidates:
-                best = candidates[0]  # already sorted by score
-                eckhoff_injected.append(best)
-                top_ids.add(self._dedup_key(best["id"]))
-                logger.info(
-                    "Eckhoff-injeksjon: %s → %s (score=%d)",
-                    etype, best["id"], best.get("relevance_score", 0),
-                )
+        if not disable_injection:
+            for etype in _ECKHOFF_TYPES:
+                if etype in top_types:
+                    continue
+                # Find best candidate of this type from all results
+                candidates = [
+                    r for r in results
+                    if r.get("type") == etype
+                    and self._dedup_key(r["id"]) not in top_ids
+                ]
+                if candidates:
+                    best = candidates[0]  # already sorted by score
+                    eckhoff_injected.append(best)
+                    top_ids.add(self._dedup_key(best["id"]))
+                    logger.info(
+                        "Eckhoff-injeksjon: %s → %s (score=%d)",
+                        etype, best["id"], best.get("relevance_score", 0),
+                    )
         if eckhoff_injected:
             # Make room by removing lowest-scoring non-injected docs
             while len(top) + len(eckhoff_injected) > limit:
