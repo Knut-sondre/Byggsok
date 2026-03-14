@@ -29,6 +29,11 @@ topics:
   - refusjon
   - LNF-omraade
   - midlertidig-forbud
+  - universell-utforming
+  - naturfare
+  - overgangsbestemmelser
+  - fradeling
+  - infrastruktur-tilknytning
 source_url: https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/
 source_name: Regjeringen
 date: '2008-02-15'
@@ -36,36 +41,52 @@ last_verified: '2026-03-14'
 status: gjeldende
 related:
   - pbl-1-1
+  - pbl-1-2
+  - pbl-1-3
+  - pbl-1-4
   - pbl-1-5
   - pbl-1-6
+  - pbl-1-7
   - pbl-1-8
   - pbl-1-9
+  - pbl-2-1
   - pbl-3-1
   - pbl-3-2
   - pbl-3-3
   - pbl-3-4
   - pbl-3-5
+  - pbl-3-6
   - pbl-3-7
   - pbl-4-1
   - pbl-4-2
   - pbl-4-3
   - pbl-5-1
   - pbl-5-2
+  - pbl-5-3
   - pbl-5-4
   - pbl-5-5
   - pbl-5-6
+  - pbl-5-7
   - pbl-6-1
   - pbl-6-2
   - pbl-6-3
   - pbl-6-4
   - pbl-7-1
+  - pbl-7-2
   - pbl-8-1
+  - pbl-8-2
+  - pbl-8-3
+  - pbl-8-4
   - pbl-8-5
   - pbl-9-1
+  - pbl-9-2
+  - pbl-9-3
+  - pbl-9-4
   - pbl-10-1
   - pbl-11-1
   - pbl-11-2
   - pbl-11-3
+  - pbl-11-4
   - pbl-11-5
   - pbl-11-6
   - pbl-11-7
@@ -94,8 +115,10 @@ related:
   - pbl-13-1
   - pbl-13-2
   - pbl-13-3
+  - pbl-13-4
   - pbl-14-1
   - pbl-14-2
+  - pbl-14-3
   - pbl-15-1
   - pbl-15-2
   - pbl-15-3
@@ -104,6 +127,8 @@ related:
   - pbl-16-3
   - pbl-16-4
   - pbl-17-1
+  - pbl-17-2
+  - pbl-17-3
   - pbl-18-1
   - pbl-18-3
   - ot-prp-32-2007-2008-dispensasjon
