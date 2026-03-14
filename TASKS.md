@@ -201,16 +201,25 @@ python scripts/eckhoff_judge.py                    # Mål delta
 python scripts/eckhoff_judge.py --set-baseline     # Oppdater baseline
 ```
 
-#### Fremtidig automatisering
+#### Eksperiment-loop ✅ IMPLEMENTERT
 
-Lag `scripts/experiment_loop.py` med:
-- `measure()` → Eckhoff-metrikker + diagnose
-- `compare()` → delta-beregning
-- `log_result()` → append til `results.jsonl`
-- `refresh_gold_docs()` → kandidat-screening
-- Branch-sikkerhet: nekter å kjøre utenfor `autoresearch/*`
-- `--max-cycles`, `--dry-run`, `--target`
-- `--phase A|B` for eksplisitt fasevalg
+`scripts/experiment_loop.py` med 13 guardrails fra `tasks/lessons.md`:
+
+```bash
+experiment_loop.py measure       # Vis metrikker
+experiment_loop.py baseline      # Sett baseline
+experiment_loop.py check         # Mål delta, advarer ved regresjon
+experiment_loop.py cycle "desc"  # Full cycle: check + log + anbefaling
+experiment_loop.py rebuild       # Rebuild + ny baseline (guardrail: baseline-after-rebuild)
+experiment_loop.py status        # Branch, baseline, logg-oversikt
+experiment_loop.py guardrails    # Vis alle 13 guardrails med kilder
+experiment_loop.py history       # Siste eksperimenter fra results.jsonl
+experiment_loop.py triggers      # Sjekk Fase A-triggere (platå, nye kanter)
+```
+
+Guardrails inkluderer: branch-sikkerhet, baseline-drift-forebygging,
+BM25-regresjonsvern, Goodhart-deteksjon, ratio decidendi-krav,
+og separasjon av gold doc/søkeendringer.
 
 ---
 
