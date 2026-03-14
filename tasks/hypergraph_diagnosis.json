@@ -2,41 +2,41 @@
   "generated": "2026-03-14",
   "hypergraph_generated": "2026-03-14",
   "hypergraph_stats": {
-    "total_nodes": 1486,
-    "hyperedges": 927,
+    "total_nodes": 1487,
+    "hyperedges": 928,
     "themes": 53,
     "concepts": 90
   },
   "summary": {
     "total_sections": 489,
-    "orphaned": 152,
-    "orphaned_pct": 31.1,
-    "under_connected": 97,
+    "orphaned": 150,
+    "orphaned_pct": 30.7,
+    "under_connected": 99,
     "moderate": 66,
     "well_covered": 174,
-    "orphaned_with_full_text": 152,
+    "orphaned_with_full_text": 150,
     "orphaned_with_xrefs": 53,
     "inconsistencies": 8,
-    "suggested_theme_count": 104,
+    "suggested_theme_count": 101,
     "suggested_concept_count": 63
   },
   "eckhoff": {
-    "avg_depth": 2.29,
-    "sections_with_3plus": 190,
-    "sections_with_3plus_pct": 38.9,
+    "avg_depth": 2.34,
+    "sections_with_3plus": 196,
+    "sections_with_3plus_pct": 40.1,
     "depth_distribution": {
       "0": 40,
-      "1": 131,
-      "2": 128,
-      "3": 81,
-      "4": 70,
-      "5": 26,
+      "1": 128,
+      "2": 125,
+      "3": 82,
+      "4": 65,
+      "5": 36,
       "6": 13
     },
     "type_coverage": {
       "law_text": 265,
       "regulation_text": 275,
-      "preparatory_work": 73,
+      "preparatory_work": 97,
       "court_ruling": 77,
       "document": 304,
       "circular": 124
@@ -45,11 +45,11 @@
   "by_law": {
     "pbl": {
       "total": 252,
-      "orphaned": 46,
-      "under_connected": 56,
+      "orphaned": 44,
+      "under_connected": 58,
       "moderate": 40,
       "well_covered": 110,
-      "coverage_pct": 81.7
+      "coverage_pct": 82.5
     },
     "sak10": {
       "total": 104,
@@ -99,30 +99,6 @@
       "title": "Begrensning i adgangen til å endre deler av kommuneplanens arealdel",
       "law": "pbl",
       "chapter": "11",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§12-16",
-      "label": "pbl. § 12-16",
-      "title": "Sentral godkjenning for planforetak",
-      "law": "pbl",
-      "chapter": "12",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§12-17",
-      "label": "pbl. § 12-17",
-      "title": "Tilbaketrekking av sentral godkjenning for planforetak",
-      "law": "pbl",
-      "chapter": "12",
       "edge_count": 0,
       "theme_count": 0,
       "concept_count": 0,
@@ -1956,6 +1932,30 @@
       "has_documents": true
     },
     {
+      "id": "lov:pbl§12-16",
+      "label": "pbl. § 12-16",
+      "title": "Sentral godkjenning for planforetak",
+      "law": "pbl",
+      "chapter": "12",
+      "edge_count": 1,
+      "theme_count": 5,
+      "concept_count": 5,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-17",
+      "label": "pbl. § 12-17",
+      "title": "Tilbaketrekking av sentral godkjenning for planforetak",
+      "law": "pbl",
+      "chapter": "12",
+      "edge_count": 1,
+      "theme_count": 5,
+      "concept_count": 5,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§13-2",
       "label": "pbl. § 13-2",
       "title": "Varighet",
@@ -2129,9 +2129,9 @@
       "title": "Krav til den som utfører eller lar utføre tiltak",
       "law": "pbl",
       "chapter": "2",
-      "edge_count": 1,
-      "theme_count": 2,
-      "concept_count": 3,
+      "edge_count": 2,
+      "theme_count": 6,
+      "concept_count": 7,
       "has_full_text": true,
       "has_documents": true
     },
@@ -3991,13 +3991,6 @@
     "lov:pbl§11-18": [
       "saksbehandling"
     ],
-    "lov:pbl§12-16": [
-      "reguleringsplan",
-      "saksbehandling"
-    ],
-    "lov:pbl§12-17": [
-      "saksbehandling"
-    ],
     "lov:pbl§14-5": [
       "konsekvensutredning"
     ],
@@ -4208,9 +4201,6 @@
     ],
     "lov:pbl§14-6": [
       "konsekvensutredning"
-    ],
-    "lov:pbl§2-3": [
-      "infrastruktur-tilknytning"
     ],
     "lov:pbl§22-3": [
       "saksbehandling"
