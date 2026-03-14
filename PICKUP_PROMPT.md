@@ -1,4 +1,4 @@
-# Pickup-prompt: Relation weights og søke-gap
+# Pickup-prompt: LLM-klassifisering av dokumenter for §-kobling
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,103 +10,197 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort
+## Hva er gjort (siste sesjon)
 
-Fase 0-2d ferdig:
-- ✅ Eckhoff-metrikker, vekting, diversitetsinjeksjon (fase 0-1)
-- ✅ §-parsing for rettspraksis og forarbeider (+32 koblinger)
-- ✅ Confidence-gated Eckhoff boost i RRF-fusjon
-- ✅ BM25 post-cutoff re-ranking (recall +0.017, MRR +0.093)
-- ✅ Gold doc-oppdatering: 12/20 cases nå med HR-dommer, forarbeider, rundskriv
+Fase 2E-2F ferdig — store forbedringer:
 
-Oppdaterte metrikker etter fase 2c+2d:
-- eckhoff_score: 0.308
-- recall: 0.698 (lavere pga strengere gold docs — korrekt adferd)
-- gold_doc_findability: ~70% (30% av gold docs finnes ALDRI)
-- Eckhoff snitt-dybde: 2.34
-- §§ med ≥3 kildetyper: 199 (40.7%)
+- ✅ RELATION_WEIGHT rebalansert (tolker 3→2, anvender 1→1.8, forarbeid-til 1→2)
+- ✅ BM25-indeks utvidet til court_ruling, preparatory_work, circular (82 kilder var usynlige)
+- ✅ Embedding-søk utvidet til alle Eckhoff-kildetyper
+- ✅ 25 nye benchmark-cases for udekte PBL-kapitler (kap 2-35)
+- ✅ Gold doc refresh: 24 unfindable docs fjernet, 12 nylig synlige Eckhoff-kilder lagt til
+- ✅ Ny baseline satt med eckhoff_judge.py
+- ✅ Fjernet død kode (lov/forskrift i RELATION_WEIGHT)
+- ✅ refresh_gold_docs.py — nytt verktøy for gold doc vedlikehold
+- ✅ findability-metrikk i eckhoff_judge.py
 
-## Kjerneproblemet vi skal løse nå
+Oppdaterte metrikker:
+- recall: 95.3% (var 83.3%)
+- findability: 95.3% (var 83.3%)
+- MRR: 0.755 (var 0.670)
+- eckhoff_score: 0.483 (stabil)
+- Broad recall: 98%
+- Manglende gold docs: 0 (var 24)
 
-HR-dommer og forarbeider er lagt til som gold docs, men de dukker
-nesten aldri opp i søkeresultatene. Hovedårsakene:
+## Neste oppgave: LLM-klassifisering av dokumenter
 
-| Faktor          | KDD (finnes)   | HR-dom (finnes ikke) |
-|-----------------|---------------|---------------------|
-| Relasjonsvekt   | tolker: 3     | anvender: 1         |
-| §-koblinger     | 2-4 per doc   | 1-2 per doc         |
-| BM25-match      | Sterk         | Svakere (jur. prosa)|
-| Antall i graf   | 368           | 54                  |
+### Problemet
 
-En HR-dom med anvender=1 gir graf-score 5 per match.
-En KDD med tolker=3 gir graf-score 9 per match.
-Med 2-4 §-overlap dominerer KDD fullstendig.
+154 Eckhoff-kilder i grafen er usynlige i søkeresultater pga svake §-koblinger:
+- 54 dommer: snitt ~3 koblinger, 1 har 0
+- 7 forarbeider: 3 har KUN kapittel-koblinger (0 spesifikke §§)
+- 21 rundskriv: 5 har bare 1 kobling
 
-## Oppgave: Juster relation weights [Fase 2E]
+### Løsningen
 
-### Steg 1: Øk relasjonsvekter
-I `build_hypergraph.py` eller `hypergraph_query.py`:
-- Øk `anvender` (rettspraksis) fra 1 til 2
-- Øk `forarbeid-til` fra 1 til 2
-- Behold `tolker` på 3
+Bruk Claude Sonnet til å lese alle 82 dokumenter og forbedre frontmatter:
+1. `related:` — oppdater med presise §-referanser
+2. `topics:` — forbedre med temaer OG begreper (samlet)
+3. `conclusions:` — NYTT felt med dokumentets rettslige konklusjoner
 
-### Steg 2: Evaluer
-```bash
-python scripts/eckhoff_judge.py --set-baseline  # Sett baseline FØR
-# Gjør endring
-python scripts/build_hypergraph.py               # Rebuild
-python scripts/eckhoff_judge.py                  # Mål delta
+Kostnad: ~$2 med Sonnet (med caching ~$0.80). Trivielt.
+
+### Implementer `scripts/classify_documents.py`
+
+Scriptet gjør dette for hvert dokument:
+1. Leser full markdown-fil
+2. Sender til Sonnet med komplett §-liste som kontekst
+3. Parser JSON-respons med sections, topics, conclusions
+4. Validerer mot gyldige §§ og temaer
+5. Kryss-sjekker mot regex-ekstraksjon
+6. Oppdaterer frontmatter (bare med --write)
+7. Genererer endringsrapport
+
+#### System-prompt (kritisk for kvalitet)
+
+Prompten må:
+- Skille "sentralt relevant" fra "nevnt" (jf. § X-Y ≠ relevant)
+- Disambiguere PBL/SAK10/TEK17 ("§ 4-1" kan være 3 lover)
+- Forstå dokumenttypens rolle:
+  - Rettspraksis: §§ retten ANVENDER i ratio decidendi
+  - Forarbeider: §§ lovgiver FORKLARER viljen bak
+  - Rundskriv: §§ departementet VEILEDER om
+- Inkludere komplett liste over 489 gyldige §§
+- Inkludere kombinert liste av 67 temaer + 88 begreper
+- Be om 1-3 konklusjoner per dokument
+
+#### Output-format fra Sonnet
+
+```json
+{
+  "sections": [
+    {"id": "pbl-31-2", "relevance": "primary"},
+    {"id": "pbl-19-2", "relevance": "secondary"}
+  ],
+  "chapter_refs": ["pbl-kap31"],
+  "topics": ["eksisterende-byggverk", "boenhet", "bruksendring"],
+  "conclusions": [
+    "Terskelen for bruksendring er lav — enhver endring som skaper behov for myndighetsvurdering er søknadspliktig."
+  ],
+  "reasoning": "Kort forklaring..."
+}
 ```
 
-Mål: recall opp (flere HR/forarbeid gold docs funnet) uten at
-presise KDD-docs faller ut av topp-15.
+#### Merge-strategi
 
-### Steg 3: Mulige tilleggsstrategier om vekter alene ikke hjelper
-- BM25 channel boost for court_ruling/preparatory_work
-- Dedikert kanal i RRF for ikke-KDD kildetyper
-- Reduser gap-cutoff terskel for å beholde flere resultater
+- `related:` — LLM-output ERSTATTER eksisterende (de er ufullstendige)
+- Kryss-dokumentreferanser bevares (entries som ot-prp-32-... i related)
+- Kapittelreferanser beholdes KUN hvis LLM bekrefter
+- `topics:` — merged, valideres mot THEME_REGEX + KNOWN_CONCEPTS
+- `conclusions:` — nytt felt, skrives direkte
 
-## Tofase-loop design (VIKTIG)
+#### CLI
 
-Loopen har nå to faser som alternerer:
+```bash
+python scripts/classify_documents.py                    # Dry-run
+python scripts/classify_documents.py --type rettspraksis # Bare dommer
+python scripts/classify_documents.py --file data/rettspraksis/hr-2020-1353-a.md
+python scripts/classify_documents.py --write             # Skriv
+python scripts/classify_documents.py --write --rebuild   # Skriv + rebuild
+```
 
-**Fase A (gold doc refresh):** Etter grafberikelse, re-evaluer
-om nye kilder burde være gold docs. Commit separat.
+### Eksisterende kode å gjenbruke
 
-**Fase B (søkeoptimalisering):** Med fast benchmark, juster
-søkealgoritmene. Mål mot baseline. Commit separat.
+| Funksjon | Fil | Brukes til |
+|----------|-----|------------|
+| build_section_context() | classifier.py:587 | §-kontekst for prompt |
+| _load_valid_sections() | build_hypergraph.py:1697 | Validering |
+| _extract_document_section_refs() | build_hypergraph.py:1044 | Regex kryss-sjekk |
+| _parse_frontmatter() | build_hypergraph.py:809 | Frontmatter-parsing |
+| is_valid_section() | build_hypergraph.py:1722 | Validering |
+| KNOWN_CONCEPTS | build_hypergraph.py:59 | 88 begreper |
+| THEME_REGEX | build_hypergraph.py:161 | 67 temaer |
 
-ALDRI endre gold docs og søkekode i samme commit.
+### Verifisering
 
-## Evaluerings-workflow
+```bash
+# FØR
+python scripts/eckhoff_judge.py --set-baseline
 
-1. `python scripts/eckhoff_judge.py --set-baseline` → sett baseline
-2. Gjør endring
-3. For graf-endringer: `python scripts/build_hypergraph.py` → rebuild
-4. `python scripts/eckhoff_judge.py` → evaluer mot baseline
-5. Forbedret? Commit. Regresjon? Revert.
+# Kjør klassifisering
+python scripts/classify_documents.py --write --rebuild
 
-VIKTIG: eckhoff_judge.py kjører med disable_injection=True for å
-måle organisk grafkvalitet.
+# ETTER
+python scripts/eckhoff_judge.py                  # Mål delta
+python tests/test_broad_benchmark.py             # Verifiser recall
+python scripts/diagnose_hypergraph.py            # Eckhoff-dybde
+python scripts/refresh_gold_docs.py --summary    # Sjekk usynlige kilder
+```
+
+Forventet: rettspraksis §-dekning 58→100+ §§, Eckhoff-dybde opp.
+
+### Etter klassifisering: neste batcher
+
+classify_documents.py skal designes for gjenbruk på ALLE dokumenttyper.
+Etter batch 1 (rettspraksis+forarbeider+rundskriv), kjør disse i rekkefølge:
+
+#### Batch 2: Sivilombudet — 259 filer, 0 `related:` (KRITISK)
+
+Helt frakoblet fra grafen. Høy verdi som rettskilde (Eckhoff nivå 6).
+Alle 259 mangler §-koblinger. Størst impact per fil.
+
+- Katalog: data/tolkningsuttalelser/sivilombudet/ (organisert i underkataloger per tema)
+- Frontmatter har `law_sections:` (eldre format) men `related: []` er tom
+- Typisk format: id=somb-YYYY-NNNN, type=tolkningsuttalelse
+- Dokumenttypens rolle: Sivilombudet KRITISERER forvaltningens §-anvendelse
+- Kostnad: ~$6 med Sonnet
+
+#### Batch 3: KDD-tolkningsuttalelser uten koblinger — 563 filer (HØYEST VOLUM)
+
+563 av 704 KDD-filer har tomme `related:`-felt. KDD er den viktigste
+kildetypen for praktisk byggesak — departementets tolkninger brukes
+direkte av kommunene.
+
+- Katalog: data/tolkningsuttalelser/kdd/ (organisert i underkataloger per tema)
+- ~141 filer har allerede koblinger (behold/forbedre)
+- Dokumenttypens rolle: Departementet TOLKER §§ på forespørsel
+- Kostnad: ~$13 med Sonnet
+
+#### Batch 4: SAK10-tolkningsuttalelser — 27 filer, 0 `related:`
+
+Spesialiserte uttalelser om byggesaksforskriften.
+
+- Katalog: data/tolkningsuttalelser/sak10/
+- Dokumenttypens rolle: Departementet TOLKER SAK10-§§
+- Kostnad: ~$0.60 med Sonnet
+
+#### Totalplan
+
+| Batch | Type | Filer | Kostnad | Impact |
+|-------|------|-------|---------|--------|
+| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ~$2 | Moderat |
+| 2 | Sivilombudet | 259 | ~$6 | **Høy** — 259 nye kilder synlige |
+| 3 | KDD uten koblinger | 563 | ~$13 | **Svært høy** — hovedkilden |
+| 4 | SAK10-tolkningsuttalelser | 27 | ~$0.60 | Moderat |
+| **Totalt** | **Alle** | **931** | **~$22** | **Transformativt** |
+
+Etter hver batch: gold doc refresh + benchmark-verifisering.
+
+#### Deretter
+
+1. DiBK-veiledere (mangler helt — må scrapes/importeres først)
+2. Ny benchmark-ekspansjon med synliggjorte kilder
 
 ## Nøkkelfiler
 
-- `byggsok/hypergraph_query.py` — resolve_question_broad() med 6 kanaler + RRF
-- `byggsok/search.py` — BM25Index og rrf_fuse()
-- `scripts/build_hypergraph.py` — bygger hypergraph.json
-- `scripts/eckhoff_judge.py` — evaluering med Eckhoff-metrikker
-- `tests/test_broad_benchmark.py` — 20 benchmark-cases med gold docs
-- `tests/test_methodology_comparison.py` — COMPARISON_CASES (10 cases)
-- `tasks/lessons.md` — Lessons learned (les ved sesjonstart)
+- byggsok/hypergraph_query.py — 6-kanal søk med RRF
+- scripts/build_hypergraph.py — bygger hypergraph.json
+- scripts/eckhoff_judge.py — evaluering
+- scripts/refresh_gold_docs.py — gold doc screening
+- tests/test_broad_benchmark.py — 45 cases benchmark
+- tests/test_methodology_comparison.py — 10 COMPARISON_CASES
 
-## Designprinsipper
-
-- Gold docs representerer IDEELT svar, ikke hva søket faktisk finner
-- Gold docs som aldri finnes er verdifulle: de avdekker søke-gap
-- Multi-kanal bekreftelse er et sterkt relevanssignal
-- Skille benchmark-endringer fra søkeendringer (separate commits)
-- Mål → forbedring → mål → behold/forkast
-
-Start med oppgave 2E (relation weights). Sett baseline først,
-deretter implementer og evaluer.
+Start med å implementere scripts/classify_documents.py.
+Test på 1 fil per type først, deretter full kjøring.
+Designet skal støtte alle 4 batcher uten kodeendringer (bare --type flagg).
 ```
