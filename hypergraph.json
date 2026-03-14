@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1483,
+    "total_nodes": 1484,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -56,7 +56,7 @@
     },
     "law_sections_with_documents": 268,
     "law_sections_without_documents": 221,
-    "themes": 52,
+    "themes": 53,
     "concepts": 88,
     "law_texts": 36,
     "regulation_texts": 36,
@@ -23592,6 +23592,13 @@
       "id": "tema:ferdigattest",
       "type": "theme",
       "label": "Ferdigattest",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:fordel-ulempe-vurdering",
+      "type": "theme",
+      "label": "Fordel Ulempe Vurdering",
       "description": "",
       "paragraphs": []
     },
@@ -60552,7 +60559,9 @@
         }
       ],
       "themes": [
-        "tema:dispensasjon"
+        "tema:dispensasjon",
+        "tema:fordel-ulempe-vurdering",
+        "tema:strandsone"
       ],
       "concepts": []
     },
@@ -60631,7 +60640,8 @@
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },
