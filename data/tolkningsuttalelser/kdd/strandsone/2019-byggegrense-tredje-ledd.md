@@ -1,39 +1,40 @@
 ---
 id: kdd-2019-byggegrense-strandsonen
 type: tolkningsuttalelse
-title: "Byggegrense i strandsonen etter § 1-8 tredje ledd"
-short_title: "KDD om byggegrense i strandsonen"
-summary: >
-  KDD klargjør hva som oppfyller kravet til «byggegrense» i pbl. § 1-8 tredje
-  ledd, og endrer sin tidligere tolkning: Ved dispensasjon fra byggegrense i plan
-  er det tilstrekkelig å behandle saken ut fra byggegrensen i planen — det kreves
+title: Byggegrense i strandsonen etter § 1-8 tredje ledd
+short_title: KDD om byggegrense i strandsonen
+summary: 'KDD klargjør hva som oppfyller kravet til «byggegrense» i pbl. § 1-8 tredje ledd, og endrer sin tidligere tolkning:
+  Ved dispensasjon fra byggegrense i plan er det tilstrekkelig å behandle saken ut fra byggegrensen i planen — det kreves
   ikke dispensasjon både fra planen og fra § 1-8.
+
+  '
 topics:
-  - plankrav
-  - dispensasjon
-  - strandsone
+- plankrav
+- dispensasjon
+- strandsone
 source_url: https://www.regjeringen.no/no/dokumenter/-1-8-tredje-ledd---sporsmal-om-byggegrense-i-strandsonen---plan--og-bygningsloven/id2683527/
 source_name: KDD
-date: "2019-01-01"
-last_verified: "2026-02-20"
+date: '2019-01-01'
+last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
-case_reference: ""
-question_summary: >
-  Hva oppfyller kravet til «byggegrense» i § 1-8 tredje ledd? Kreves
-  dispensasjon både fra planen og fra forbudet i § 1-8 når byggegrensen
-  i planen skal fravikes?
-conclusion_summary: >
-  Byggegrensen må være fastsatt på en klar og entydig måte. Ved dispensasjon
-  fra byggegrense i plan er det tilstrekkelig å behandle saken ut fra planen —
-  man trenger ikke dispensasjon både fra planen og fra § 1-8.
+case_reference: ''
+question_summary: 'Hva oppfyller kravet til «byggegrense» i § 1-8 tredje ledd? Kreves dispensasjon både fra planen og fra
+  forbudet i § 1-8 når byggegrensen i planen skal fravikes?
+
+  '
+conclusion_summary: 'Byggegrensen må være fastsatt på en klar og entydig måte. Ved dispensasjon fra byggegrense i plan er
+  det tilstrekkelig å behandle saken ut fra planen — man trenger ikke dispensasjon både fra planen og fra § 1-8.
+
+  '
 law_sections:
-  - pbl-1-8
-  - pbl-19-2
+- pbl-1-8
+- pbl-19-2
 related:
-  - pbl-kap19
-  - kdd-2016-eldre-planer-strandsonen
-  - spr-strandsonen
+- pbl-1-8
+conclusions:
+- Byggegrensen må være fastsatt på en klar og entydig måte. Ved dispensasjon fra byggegrense i plan er det tilstrekkelig å
+  behandle saken ut fra planen — man trenger ikke dispensasjon både fra planen og fra § 1-8.
 ---
 
 # Byggegrense i strandsonen etter § 1-8 tredje ledd

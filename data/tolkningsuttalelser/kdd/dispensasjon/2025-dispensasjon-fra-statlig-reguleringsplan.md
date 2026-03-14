@@ -1,33 +1,37 @@
 ---
 id: kdd-2025-dispensasjon-statlig-reguleringsplan
 type: tolkningsuttalelse
-title: "Dispensasjon fra statlig reguleringsplan"
-short_title: "KDD om dispensasjon fra statlig reguleringsplan"
-summary: >
-  KDD uttaler at de vanlige dispensasjonsreglene i pbl. kapittel 19 gjelder
-  også for statlige reguleringsplaner. Søknad om dispensasjon sendes til
-  kommunen, som behandler søknaden etter de alminnelige vilkårene i § 19-2.
+title: Dispensasjon fra statlig reguleringsplan
+short_title: KDD om dispensasjon fra statlig reguleringsplan
+summary: 'KDD uttaler at de vanlige dispensasjonsreglene i pbl. kapittel 19 gjelder også for statlige reguleringsplaner. Søknad
+  om dispensasjon sendes til kommunen, som behandler søknaden etter de alminnelige vilkårene i § 19-2.
+
+  '
 topics:
-  - dispensasjon
-  - plankrav
+- dispensasjon
+- plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-dispensasjon-fra-statlig-reguleringsplan/id2413301/
 source_name: KDD
-date: "2025-01-01"
-last_verified: "2026-02-20"
+date: '2025-01-01'
+last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
-case_reference: ""
-question_summary: >
-  Gjelder det særskilte regler for dispensasjon fra statlig reguleringsplan,
-  og hvem behandler søknaden?
-conclusion_summary: >
-  De vanlige reglene for dispensasjon i kapittel 19 gjelder også for statlige
-  reguleringsplaner. Kommunen behandler søknaden.
+case_reference: ''
+question_summary: 'Gjelder det særskilte regler for dispensasjon fra statlig reguleringsplan, og hvem behandler søknaden?
+
+  '
+conclusion_summary: 'De vanlige reglene for dispensasjon i kapittel 19 gjelder også for statlige reguleringsplaner. Kommunen
+  behandler søknaden.
+
+  '
 law_sections:
-  - pbl-19-2
-  - pbl-12-1
+- pbl-19-2
+- pbl-12-1
 related:
-  - pbl-kap19
+- pbl-19-2
+- pbl-12-1
+conclusions:
+- De vanlige reglene for dispensasjon i kapittel 19 gjelder også for statlige reguleringsplaner. Kommunen behandler søknaden.
 ---
 
 # Dispensasjon fra statlig reguleringsplan

@@ -1,36 +1,40 @@
 ---
 id: kdd-2025-dispensasjon-va-anlegg
 type: tolkningsuttalelse
-title: "Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg"
-short_title: "KDD om VA-anlegg i strandsonen"
-summary: >
-  KDD vurderer om etablering av VA-anlegg (vann- og avløpsanlegg) i
-  100-metersbeltet eller LNFR-områder krever dispensasjon fra pbl. § 1-8
-  og/eller arealplaner, og hvilke vilkår som gjelder.
+title: Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg
+short_title: KDD om VA-anlegg i strandsonen
+summary: 'KDD vurderer om etablering av VA-anlegg (vann- og avløpsanlegg) i 100-metersbeltet eller LNFR-områder krever dispensasjon
+  fra pbl. § 1-8 og/eller arealplaner, og hvilke vilkår som gjelder.
+
+  '
 topics:
-  - dispensasjon
-  - strandsone
-  - infrastruktur-tilknytning
+- dispensasjon
+- strandsone
+- infrastruktur-tilknytning
 source_url: https://www.regjeringen.no/no/dokumenter/-19-2-sporsmal-om-krav-til-dispensasjon-fra-100-metersbeltet-eller-lnfr-for-etablering-av-va-anlegg/id3126941/
 source_name: KDD
-date: "2025-01-01"
-last_verified: "2026-02-20"
+date: '2025-01-01'
+last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
-case_reference: ""
-question_summary: >
-  Krever etablering av VA-anlegg i 100-metersbeltet eller i LNFR-områder
-  dispensasjon fra byggeforbudet i pbl. § 1-8 og/eller fra arealplaner?
-conclusion_summary: >
-  VA-anlegg er i utgangspunktet omfattet av byggeforbudet i § 1-8 og
-  vil normalt kreve dispensasjon dersom de ligger i 100-metersbeltet
-  eller i strid med arealformål i kommuneplan/reguleringsplan.
+case_reference: ''
+question_summary: 'Krever etablering av VA-anlegg i 100-metersbeltet eller i LNFR-områder dispensasjon fra byggeforbudet i
+  pbl. § 1-8 og/eller fra arealplaner?
+
+  '
+conclusion_summary: 'VA-anlegg er i utgangspunktet omfattet av byggeforbudet i § 1-8 og vil normalt kreve dispensasjon dersom
+  de ligger i 100-metersbeltet eller i strid med arealformål i kommuneplan/reguleringsplan.
+
+  '
 law_sections:
-  - pbl-1-8
-  - pbl-19-2
+- pbl-1-8
+- pbl-19-2
 related:
-  - pbl-kap19
-  - spr-strandsonen
+- pbl-1-8
+- pbl-19-2
+conclusions:
+- VA-anlegg er i utgangspunktet omfattet av byggeforbudet i § 1-8 og vil normalt kreve dispensasjon dersom de ligger i 100-metersbeltet
+  eller i strid med arealformål i kommuneplan/reguleringsplan.
 ---
 
 # Krav til dispensasjon fra 100-metersbeltet eller LNFR for etablering av VA-anlegg

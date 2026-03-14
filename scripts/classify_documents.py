@@ -50,10 +50,11 @@ DOC_TYPE_DIRS: dict[str, list[Path]] = {
     "forarbeid": [BASE_DIR / "data" / "forarbeider"],
     "rundskriv": [BASE_DIR / "data" / "rundskriv"],
     "sivilombudet": [BASE_DIR / "data" / "tolkningsuttalelser" / "sivilombudet"],
+    "kdd": [BASE_DIR / "data" / "tolkningsuttalelser" / "kdd"],
 }
 
 # Whether a doc type uses recursive directory scanning (subdirs per theme)
-RECURSIVE_SCAN_TYPES = frozenset(["sivilombudet"])
+RECURSIVE_SCAN_TYPES = frozenset(["sivilombudet", "kdd"])
 
 # Frontmatter types that should be processed
 TARGET_TYPES = frozenset(["rettspraksis", "forarbeid", "rundskriv", "tolkningsuttalelse"])
@@ -103,6 +104,8 @@ VIKTIG — skille mellom "sentralt relevant" og "nevnt":
 - Rundskriv: §§ som DEPARTEMENTET VEILEDER OM (ikke bare referert til)
 - Tolkningsuttalelse (Sivilombudet): §§ som OMBUDET KRITISERER forvaltningens anvendelse av,
   eller vurderer direkte — ikke alle §§ som er referert i saksbakgrunnen
+- Tolkningsuttalelse (KDD): §§ som DEPARTEMENTET TOLKER på forespørsel —
+  fokuser på §§ som er SENTRALT TEMA for uttalelsen, ikke bare nevnt i kontekst
 
 PBL/SAK10/TEK17-disambiguering:
 - "§ 4-1" alene → PBL § 4-1 (ikke SAK10 § 4-1)
@@ -481,7 +484,7 @@ def collect_files(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="LLM-klassifisering av Eckhoff-dokumenter")
-    parser.add_argument("--type", choices=["rettspraksis", "forarbeid", "rundskriv", "sivilombudet"],
+    parser.add_argument("--type", choices=["rettspraksis", "forarbeid", "rundskriv", "sivilombudet", "kdd"],
                         help="Kjør bare for én dokumenttype")
     parser.add_argument("--file", type=Path,
                         help="Klassifiser ett spesifikt dokument")

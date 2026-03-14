@@ -9,25 +9,25 @@
   },
   "summary": {
     "total_sections": 489,
-    "orphaned": 154,
-    "orphaned_pct": 31.5,
+    "orphaned": 152,
+    "orphaned_pct": 31.1,
     "under_connected": 97,
-    "moderate": 64,
+    "moderate": 66,
     "well_covered": 174,
-    "orphaned_with_full_text": 154,
+    "orphaned_with_full_text": 152,
     "orphaned_with_xrefs": 53,
     "inconsistencies": 8,
-    "suggested_theme_count": 105,
+    "suggested_theme_count": 104,
     "suggested_concept_count": 63
   },
   "eckhoff": {
-    "avg_depth": 2.28,
+    "avg_depth": 2.29,
     "sections_with_3plus": 190,
     "sections_with_3plus_pct": 38.9,
     "depth_distribution": {
-      "0": 42,
-      "1": 130,
-      "2": 127,
+      "0": 40,
+      "1": 131,
+      "2": 128,
       "3": 81,
       "4": 70,
       "5": 26,
@@ -38,7 +38,7 @@
       "regulation_text": 275,
       "preparatory_work": 73,
       "court_ruling": 77,
-      "document": 301,
+      "document": 304,
       "circular": 124
     }
   },
@@ -46,8 +46,8 @@
     "pbl": {
       "total": 252,
       "orphaned": 46,
-      "under_connected": 58,
-      "moderate": 38,
+      "under_connected": 56,
+      "moderate": 40,
       "well_covered": 110,
       "coverage_pct": 81.7
     },
@@ -61,11 +61,11 @@
     },
     "tek17": {
       "total": 133,
-      "orphaned": 67,
-      "under_connected": 19,
+      "orphaned": 65,
+      "under_connected": 21,
       "moderate": 17,
       "well_covered": 30,
-      "coverage_pct": 49.6
+      "coverage_pct": 51.1
     }
   },
   "orphaned_sections": [
@@ -1882,33 +1882,9 @@
       "has_documents": false
     },
     {
-      "id": "lov:tek17§9-1",
-      "label": "TEK17 § 9-1",
-      "title": "Generelle krav til ytre miljø",
-      "law": "tek17",
-      "chapter": "9",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:tek17§9-10",
       "label": "TEK17 § 9-10",
       "title": "Utslippskrav til vedovner",
-      "law": "tek17",
-      "chapter": "9",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:tek17§9-2",
-      "label": "TEK17 § 9-2",
-      "title": "Helse- og miljøfarlige stoffer",
       "law": "tek17",
       "chapter": "9",
       "edge_count": 0,
@@ -2160,18 +2136,6 @@
       "has_documents": true
     },
     {
-      "id": "lov:pbl§20-9",
-      "label": "pbl. § 20-9",
-      "title": "(Opphevet)",
-      "law": "pbl",
-      "chapter": "20",
-      "edge_count": 2,
-      "theme_count": 4,
-      "concept_count": 1,
-      "has_full_text": true,
-      "has_documents": true
-    },
-    {
       "id": "lov:pbl§22-2",
       "label": "pbl. § 22-2",
       "title": "Tilbaketrekking av sentral godkjenning",
@@ -2290,18 +2254,6 @@
       "concept_count": 4,
       "has_full_text": true,
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§29-10",
-      "label": "pbl. § 29-10",
-      "title": "Forskrifter om ivaretakelse av miljø",
-      "law": "pbl",
-      "chapter": "29",
-      "edge_count": 2,
-      "theme_count": 7,
-      "concept_count": 10,
-      "has_full_text": true,
-      "has_documents": false
     },
     {
       "id": "lov:pbl§29-11",
@@ -3017,9 +2969,9 @@
       "title": "Klimagassregnskap fra materialer",
       "law": "tek17",
       "chapter": "17",
-      "edge_count": 1,
-      "theme_count": 3,
-      "concept_count": 3,
+      "edge_count": 2,
+      "theme_count": 7,
+      "concept_count": 6,
       "has_full_text": true,
       "has_documents": false
     },
@@ -3034,6 +2986,30 @@
       "concept_count": 7,
       "has_full_text": true,
       "has_documents": true
+    },
+    {
+      "id": "lov:tek17§9-1",
+      "label": "TEK17 § 9-1",
+      "title": "Generelle krav til ytre miljø",
+      "law": "tek17",
+      "chapter": "9",
+      "edge_count": 1,
+      "theme_count": 4,
+      "concept_count": 4,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§9-2",
+      "label": "TEK17 § 9-2",
+      "title": "Helse- og miljøfarlige stoffer",
+      "law": "tek17",
+      "chapter": "9",
+      "edge_count": 1,
+      "theme_count": 4,
+      "concept_count": 4,
+      "has_full_text": true,
+      "has_documents": false
     },
     {
       "id": "lov:tek17§9-4",
@@ -4235,9 +4211,6 @@
     ],
     "lov:pbl§2-3": [
       "infrastruktur-tilknytning"
-    ],
-    "lov:pbl§20-9": [
-      "unntak-soknadsplikt"
     ],
     "lov:pbl§22-3": [
       "saksbehandling"

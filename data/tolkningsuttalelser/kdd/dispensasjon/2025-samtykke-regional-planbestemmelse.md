@@ -1,37 +1,40 @@
 ---
 id: kdd-2025-samtykke-regional-planbestemmelse
 type: tolkningsuttalelse
-title: "Samtykke fra regional planbestemmelse og forholdet til dispensasjon etter § 19-2"
-short_title: "KDD om regional planbestemmelse og dispensasjon"
-summary: >
-  KDD klargjør forholdet mellom samtykke etter pbl. § 8-5 (regional
-  planbestemmelse) og dispensasjon etter § 19-2. Regional planbestemmelse med
-  samtykkekrav er et selvstendig rettsgrunnlag — kommunen kan ikke omgå
-  samtykkekravet gjennom ordinær dispensasjon etter § 19-2.
+title: Samtykke fra regional planbestemmelse og forholdet til dispensasjon etter § 19-2
+short_title: KDD om regional planbestemmelse og dispensasjon
+summary: 'KDD klargjør forholdet mellom samtykke etter pbl. § 8-5 (regional planbestemmelse) og dispensasjon etter § 19-2.
+  Regional planbestemmelse med samtykkekrav er et selvstendig rettsgrunnlag — kommunen kan ikke omgå samtykkekravet gjennom
+  ordinær dispensasjon etter § 19-2.
+
+  '
 topics:
-  - dispensasjon
-  - plankrav
+- dispensasjon
+- plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/samtykke-fra-regional-planbestemmelse-og-forholdet-til-dispensasjon/id3052191/
 source_name: KDD
-date: "2025-01-01"
-last_verified: "2026-02-20"
+date: '2025-01-01'
+last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
-case_reference: ""
-question_summary: >
-  Kan kommunen gi dispensasjon etter § 19-2 fra tiltak som krever samtykke
-  etter regional planbestemmelse (§ 8-5), uten å innhente slikt samtykke?
-conclusion_summary: >
-  Nei. Regional planbestemmelse med samtykkekrav er et selvstendig
-  rettsgrunnlag. Kommunen må innhente samtykke fra regional
-  planmyndighet (fylkeskommunen) før tillatelse gis. Dispensasjon etter
-  § 19-2 kan ikke erstatte samtykke etter § 8-5.
+case_reference: ''
+question_summary: 'Kan kommunen gi dispensasjon etter § 19-2 fra tiltak som krever samtykke etter regional planbestemmelse
+  (§ 8-5), uten å innhente slikt samtykke?
+
+  '
+conclusion_summary: 'Nei. Regional planbestemmelse med samtykkekrav er et selvstendig rettsgrunnlag. Kommunen må innhente
+  samtykke fra regional planmyndighet (fylkeskommunen) før tillatelse gis. Dispensasjon etter § 19-2 kan ikke erstatte samtykke
+  etter § 8-5.
+
+  '
 law_sections:
-  - pbl-8-5
-  - pbl-19-2
+- pbl-8-5
+- pbl-19-2
 related:
-  - pbl-kap19
-  - h-2-14-innsigelse
+- pbl-19-2
+conclusions:
+- Nei. Regional planbestemmelse med samtykkekrav er et selvstendig rettsgrunnlag. Kommunen må innhente samtykke fra regional
+  planmyndighet (fylkeskommunen) før tillatelse gis. Dispensasjon etter § 19-2 kan ikke erstatte samtykke etter § 8-5.
 ---
 
 # Samtykke fra regional planbestemmelse og forholdet til dispensasjon
