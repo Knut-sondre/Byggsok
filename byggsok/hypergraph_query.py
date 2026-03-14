@@ -713,15 +713,19 @@ class HypergraphQuery:
         self._bm25_index = BM25Index(self._tokenizer)
 
         # Build corpus: label repeated 3× for boosting + snippet + full text
+        # Include all Eckhoff source types so BM25 can find court rulings,
+        # preparatory works and circulars — not just KDD/sivilombudet.
+        _BM25_TYPES = ("document", "court_ruling", "preparatory_work", "circular")
         docs: list[tuple[str, str]] = []
-        for node in self._nodes_by_type.get("document", []):
-            label = node.get("label", "")
-            snippet = node.get("text_snippet", "")
-            full_text = self._get_search_text(node)
-            # Label repetition gives BM25 a natural term-frequency boost
-            # for label terms without manual field weights.
-            text = f"{label} {label} {label} {snippet} {full_text}"
-            docs.append((node["id"], text))
+        for node_type in _BM25_TYPES:
+            for node in self._nodes_by_type.get(node_type, []):
+                label = node.get("label", "")
+                snippet = node.get("text_snippet", "")
+                full_text = self._get_search_text(node)
+                # Label repetition gives BM25 a natural term-frequency boost
+                # for label terms without manual field weights.
+                text = f"{label} {label} {label} {snippet} {full_text}"
+                docs.append((node["id"], text))
         self._bm25_index.build(docs)
         logger.info("BM25-indeks bygget: %d dokumenter", self._bm25_index.size)
 
@@ -1807,11 +1811,12 @@ class HypergraphQuery:
         if keywords:
             query_str = " ".join(keywords)
             raw_emb = self.embedding_search(query_str, top_k=50)
-            # Filter to document nodes only (skip law_section embeddings)
+            # Filter to searchable source types (skip law_section embeddings)
+            _EMB_TYPES = {"document", "court_ruling", "preparatory_work", "circular"}
             for doc_id, sim in raw_emb:
                 dk = self._dedup_key(doc_id)
                 node = self._nodes_by_id.get(doc_id)
-                if not node or node.get("type") != "document":
+                if not node or node.get("type") not in _EMB_TYPES:
                     continue
                 embedding_ranked.append((dk, sim))
                 if dk not in doc_meta:
