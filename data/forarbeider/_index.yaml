@@ -121,11 +121,19 @@ documents:
     file: prop-122-l-2009-2010.md
     status: ferdig
     covers:
+      - pbl-kap20
+      - pbl-kap21
       - pbl-kap22
       - pbl-kap23
       - pbl-kap24
+      - pbl-kap25
     topics:
       - ansvarsrett
+      - tiltaksklasse
+      - ferdigattest
+      - midlertidig-brukstillatelse
+      - tilsyn
+      - soknadsplikt
 
 planned:
   - id: nou-2003-24
