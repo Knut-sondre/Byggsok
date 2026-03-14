@@ -136,6 +136,9 @@ def score_case(results: list[dict], gold_docs: list[str]) -> dict:
             mrr = 1.0 / (i + 1)
             break
 
+    # Findability: fraction of gold docs found in results (any position)
+    findability = len(found) / len(gold_dedup) if gold_dedup else 1.0
+
     # Per-document metadata for diff
     doc_details = []
     for r in results:
@@ -164,6 +167,7 @@ def score_case(results: list[dict], gold_docs: list[str]) -> dict:
         "eckhoff_score": round(eckhoff_score, 3),
         "recall": round(recall, 3),
         "mrr": round(mrr, 3),
+        "findability": round(findability, 3),
         "gold_found": len(found),
         "gold_total": len(gold_dedup),
         "docs": doc_details,
@@ -432,7 +436,7 @@ def run(case_idx: int | None = None, set_baseline: bool = False,
     all_results = {}
     changed_cases = []  # Cases with document changes for semantic review
     metrics = ["eckhoff_score", "eckhoff_ndcg", "breadth", "top5_diversity",
-               "recall", "mrr"]
+               "recall", "mrr", "findability"]
     agg = {m: 0.0 for m in metrics}
     agg_base = {m: 0.0 for m in metrics}
     n_cases = 0
