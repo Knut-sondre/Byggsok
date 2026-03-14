@@ -1023,7 +1023,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§25-1", "lov:pbl§25-2"],
         "themes": ["tilsyn"],
         "keywords": ["tilsyn", "uanmeldt", "forhåndsvarsel", "byggeplass"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:lb-2009-6346",             # LG: erstatning manglende kontroll brukstillatelse
+            "dok:data:kdd-2023-23-4688-3",   # KDD: §25-1 tilsyn flomveier i byggesak
+            "dok:data:somb-2024-682",        # Somb: tilsyn vs ulovlighetsoppfølging §32-1/§25-1
+            "dok:data:kdd-2022-22-3218-4",   # KDD: §25-2 sakkyndig bistand på tiltakshavers regning
+        ],
         "description": "Tilsyn — uanmeldt kontroll og forhåndsvarsel",
     },
 
@@ -1033,7 +1038,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§27-2"],
         "themes": ["infrastruktur-tilknytning"],
         "keywords": ["avløp", "minirenseanlegg", "privat", "renseløsning"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-2429-2",   # KDD: §§27-1/27-2 vann og avløp ved fradeling
+            "dok:data:kdd-2022-22-5998-3",   # KDD: §27-2 tilknytningsplikt andre ledd
+            "dok:data:kdd-2022-22-6571-3",   # KDD: §27-2 krav avløp ved endring
+        ],
         "description": "Privat VA — avløpskrav uten kommunalt nett",
     },
 
@@ -1043,7 +1052,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§27-4", "lov:pbl§18-1"],
         "themes": ["infrastruktur-tilknytning"],
         "keywords": ["adkomst", "brannbil", "vei", "utrykningskjøretøy"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-2470",     # KDD: §27-4 allemannsrett som adkomst
+            "dok:data:kdd-2024-24-1787",     # KDD: §27-4 sikret adkomst fritidsbolig
+            "data:h-01-06-opparbeidelse",    # Rundskriv: opparbeidingsreglene §67
+            "dok:data:kdd-2022-22-1407-2",   # KDD: §18-1/§27-4 forholdet mellom bestemmelsene
+        ],
         "description": "Adkomstkrav — utrykningskjøretøy og byggetillatelse",
     },
 
@@ -1053,7 +1067,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§27-1", "lov:pbl§27-2"],
         "themes": ["infrastruktur-tilknytning"],
         "keywords": ["tilknytningsplikt", "kommunalt", "vann", "avløp", "brønn"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-1011-3",   # KDD: §27-1/§27-2 vilkår tilkopling
+            "dok:data:kdd-2024-24-4205-5",   # KDD: §27-1/§27-2 tilknytningsplikt kommunal ledning
+            "data:h-01-06-opparbeidelse",    # Rundskriv: opparbeidingsreglene §67
+            "dok:data:somb-2018-3058",       # Somb: anleggsbidrag kommunalt avløp
+        ],
         "description": "Tilknytningsplikt — tvangstilkobling kommunalt VA",
     },
 
@@ -1063,7 +1082,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§28-1", "lov:tek17§7-3"],
         "themes": ["naturfare"],
         "keywords": ["kvikkleire", "grunnundersøkelse", "geoteknikk", "fare"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-1637",     # KDD: §28-1 utbygging i fareområde
+            "dok:data:kdd-2015-15-3058-22",  # KDD: §28-1 dokumentasjon sikkerhet mot fare
+            "data:h-5-18-samfunnssikkerhet", # Rundskriv: samfunnssikkerhet i planlegging
+            "dok:data:kdd-2015-15-4970-2",   # KDD: §28-1 gravetiltak kvikkleireområder
+        ],
         "description": "Geoteknikk — kvikkleire og dokumentasjonskrav",
     },
 
@@ -1073,8 +1097,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§28-4"],
         "themes": [],
         "keywords": ["vedlikehold", "ubebygd", "areal", "pålegg", "skjemmende"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2011-870",        # Somb: innløsning ubebygd areal
+            "dok:data:kdd-2019-19-5053-3",   # KDD: §28-5 tolkning (nært beslektet)
+        ],
         "description": "Vedlikeholdsplikt ubebygd areal — §28-4",
+        "sparse": True,
     },
 
     # ── 84. Solforhold og nabobygg ──
