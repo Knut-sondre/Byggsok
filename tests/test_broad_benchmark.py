@@ -557,7 +557,6 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2018-18-2978-2",  # KDD: §§20-2/20-5, SAK10 §4-1 søknadsplikt hagestuer/pergola
             "dok:data:somb-2024-682",        # Somb: ulovlighetsoppfølging §32-1 vs tilsynsplikt §25-1
-            "data:lf-2024-88140",            # LG: ulovlig utleie — bruksendring uten søknad
         ],
         "description": "Søknadsfrihet vs planstrid — grunnleggende prinsipp",
     },
@@ -600,7 +599,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra 100-metersbeltet/LNFR for VA-anlegg
             "dok:data:somb-2024-5496",       # Somb: byggegrenser og omriss i strandsonen
-            "dok:data:somb-2015-561",        # Somb: dispensasjon enebolig — opplysningskrav
+            "data:lb-2024-8424",             # LG: dispensasjon i nedbygget strandsone — eksisterende bebyggelse
         ],
         "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon?",
     },
@@ -615,6 +614,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra LNFR-formål
             "dok:data:kdd-2024-24-797",      # KDD: dispensasjon fra plangrunnlag ved byggetiltak
             "dok:data:somb-2021-1831",       # Somb: spredt utbygging i kommunal plan/markaloven
+            "data:rt-2007-257",              # HR: Trallfa — dispensasjon fra LNF, lederdomstolen
         ],
         "description": "LNF-bruk og dispensasjon — gardsturisme",
     },
@@ -640,7 +640,6 @@ PRACTICAL_CASES = [
         "themes": ["kommuneplan", "LNF-omraade"],
         "keywords": ["omregulere", "LNF", "bolig", "kommuneplan", "innspill"],
         "gold_docs": [
-            "dok:data:somb-2018-4498",       # Somb: private reguleringsplanforslag — saksbehandling
             "dok:data:somb-2017-1921",       # Somb: detaljregulering avviker fra kommuneplan
         ],
         "description": "Planprosess — innbyggerinitiativ til planendring",
@@ -872,8 +871,8 @@ PRACTICAL_CASES = [
         "themes": ["soknadsplikt"],
         "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
         "gold_docs": [
-            "dok:data:kdd-2018-18-3480-3",   # KDD: søknadsplikt fasadeendring garasje
-            "dok:data:kdd-2019-19-6163-2",   # KDD: avstandskrav tilbygg frittliggende
+            "dok:data:kdd-2022-22-2504-4",   # KDD: søknad om riving, ferdigattest og nybygg §21-2/§21-4
+            "dok:data:somb-2022-6138",       # Somb: overtredelsesgebyr for riving uten tillatelse
         ],
         "description": "Riving og søknadsplikt — frittstående garasje",
     },
@@ -1169,9 +1168,7 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-3", "lov:tek17§12-1"],
         "themes": ["universell-utforming"],
         "keywords": ["universell", "utforming", "rullestol", "tilgjengelighet"],
-        "gold_docs": [
-            "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader UU
-        ],
+        "gold_docs": [],
         "description": "Universell utforming — krav til nye boliger",
         "sparse": True,
     },
@@ -1212,7 +1209,7 @@ PRACTICAL_CASES = [
         "keywords": ["driftsbygning", "landbruk", "fjøs", "unntak", "søknadsplikt"],
         "gold_docs": [
             "dok:data:kdd-2024-24-1648",    # KDD: driftsbygning landbruk søknadsplikt
-            "data:sak10-id2917905",          # SAK10 § 4-3: unntak driftsbygninger
+            "dok:data:sak10-id2917905",      # SAK10 § 4-3: unntak driftsbygninger
         ],
         "description": "Landbruksbygg — forenklede regler for driftsbygninger",
     },

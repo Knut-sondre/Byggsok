@@ -206,19 +206,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
           "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 74,
-          "matched_sections": [
-            "lov:sak10§4-1",
-            "lov:sak10§4-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2014-14-5428-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
-          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
-          "score": 57,
+          "score": 72,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
@@ -234,6 +222,18 @@
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2014-14-5428-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
+          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
+          "score": 55,
+          "matched_sections": [
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
           ]
         },
         {
@@ -300,6 +300,18 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2015-15-3246-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 - Om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegunnen er opprettet som punktfeste",
+          "snippet": "Vi viser til e-post av 26. juni 2015 med spørsmål om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegrunnen er opprettet...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§20-5",
+            "lov:sak10§4-1"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2014-14-1518-7",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -324,39 +336,27 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-1269-3",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
-          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14/...",
-          "score": 38,
-          "matched_sections": [
-            "lov:sak10§4-1",
-            "lov:sak10§4-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2015-15-3246-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 - Om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegunnen er opprettet som punktfeste",
-          "snippet": "Vi viser til e-post av 26. juni 2015 med spørsmål om tiltak som i utgangspunktet er unntatt byggesaksbehandling, kan føres opp uten søknad og saksbehandling på eiendommer der festegrunnen er opprettet...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§20-5",
-            "lov:sak10§4-1"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2023-23-5591-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-4 – Om høydebegrensningene gjelder for oppføring av solcelleanlegg på flatt tak",
           "snippet": "Vår referanse: 23/5591-2 Kommunal- og distriktsdepartementet viser til henvendelse fra Austevoll kommune i e-post datert 14.11.2023. Henvendelsen gjelder spørsmål om tolkning av maksimal høyde etter p...",
-          "score": 37,
+          "score": 38,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2014-14-1269-3",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
+          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14/...",
+          "score": 37,
+          "matched_sections": [
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
           ]
         },
         {
@@ -408,7 +408,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk",
           "snippet": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk Kilde: https://www.regjeringen.no/no/dokumenter/-27-1-27-2-og-274-tilbakemelding-pa-henvendelse-om-dokumentasjon-av--27-1-27-...",
-          "score": 65,
+          "score": 64,
           "matched_sections": [
             "lov:pbl§27-1",
             "lov:pbl§27-2"
@@ -420,7 +420,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-3 - Om tillatelse etter § 27-3 også omfatter adgang til å legge ledninger i grunnen",
           "snippet": "§ 27-3 - Om tillatelse etter § 27-3 også omfatter adgang til å legge ledninger i grunnen Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fu...",
-          "score": 55,
+          "score": 56,
           "matched_sections": [
             "lov:pbl§27-3"
           ]
@@ -452,12 +452,24 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2011-11-312-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven",
+          "snippet": "Vi viser til brev fra Fylkesmannen i Hedmark datert 21. januar 2011, og beklager at det har tatt så lang tid å besvare henvendelsen. I henvendelsen ber Fylkesmannen om en avklaring av reglene i plan- ...",
+          "score": 50,
+          "matched_sections": [
+            "lov:pbl§27-1",
+            "lov:pbl§27-3"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2023-23-2429-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 27-1 og 27-2 - Om krav til vann og avløp ved fradeling",
           "snippet": "§§ 27-1 og 27-2 - Om krav til vann og avløp ved fradeling Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regje...",
-          "score": 51,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§27-1",
             "lov:pbl§27-2"
@@ -481,22 +493,10 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 18-1 - Om opparbeiding av hovedledninger for vann og avløp i strøk regulert til fritidsbebyggelse (§ 30-6)",
           "snippet": "Innledning I brev av 9. juni 2021 rettet Sivilombudet en undersøkelse til Kommunal- og moderniseringsdepartementet, der det ble stilt spørsmål om plikt til opparbeiding av offentlig hovedledning for v...",
-          "score": 49,
+          "score": 48,
           "matched_sections": [
             "lov:pbl§27-1",
             "lov:pbl§27-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2011-11-312-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 27-1 - 27-3 Vann og avløpstilknytning - plan- og bygningsloven",
-          "snippet": "Vi viser til brev fra Fylkesmannen i Hedmark datert 21. januar 2011, og beklager at det har tatt så lang tid å besvare henvendelsen. I henvendelsen ber Fylkesmannen om en avklaring av reglene i plan- ...",
-          "score": 47,
-          "matched_sections": [
-            "lov:pbl§27-1",
-            "lov:pbl§27-3"
           ]
         },
         {
@@ -790,7 +790,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt",
           "snippet": "kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/ sourcename: KDD date: '2015-01-01' lastverified: '2026-02-23' status: gj...",
-          "score": 55,
+          "score": 56,
           "matched_sections": [
             "lov:pbl§1-8",
             "lov:pbl§19-1"
@@ -2166,19 +2166,6 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2014-14-5428-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
-          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
-          "score": 48,
-          "matched_sections": [
-            "lov:pbl§20-1",
-            "lov:sak10§4-1",
-            "lov:sak10§4-2"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2021-21-4304-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -2210,6 +2197,19 @@
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§30-5",
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2014-14-5428-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
+          "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
+          "score": 47,
+          "matched_sections": [
+            "lov:pbl§20-1",
             "lov:sak10§4-1",
             "lov:sak10§4-2"
           ]
@@ -2737,7 +2737,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 30-5 - Om plassering av campingvogner",
           "snippet": "fortelt-og-andre-faste-insta.html?id=650376 pkt. 5.2 ' lawsections: - pbl-30-5 - pbl-20-3 - pbl-11-9 - pbl-11-7 - pbl-85 related: - pbl-30-5 conclusions: - http://www.regjeringen.no/nb/dep/kmd/kampanj...",
-          "score": 60,
+          "score": 61,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§30-5",
@@ -2765,7 +2765,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn",
           "snippet": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finn...",
-          "score": 57,
+          "score": 56,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:pbl§20-5",
@@ -2789,19 +2789,6 @@
           ]
         },
         {
-          "id": "dok:data:sak10-id650376",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 4-2 - Fortelt og andre faste installasjoner",
-          "snippet": "fortelt-og-andre-faste-insta/id650376/ sourcename: KDD date: 2010-01-01 lastverified: 2026-02-24 status: gjeldende issuer: KDD casereference: 10/1897-3 lawsections: - sak10-4-2 - pbl-20-1 - pbl-20-2 -...",
-          "score": 51,
-          "matched_sections": [
-            "lov:pbl§20-1",
-            "lov:sak10§4-1",
-            "lov:sak10§4-2"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2022-22-6745-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -2812,6 +2799,19 @@
             "lov:pbl§20-1",
             "lov:pbl§20-5",
             "lov:sak10§4-1"
+          ]
+        },
+        {
+          "id": "dok:data:sak10-id650376",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 4-2 - Fortelt og andre faste installasjoner",
+          "snippet": "fortelt-og-andre-faste-insta/id650376/ sourcename: KDD date: 2010-01-01 lastverified: 2026-02-24 status: gjeldende issuer: KDD casereference: 10/1897-3 lawsections: - sak10-4-2 - pbl-20-1 - pbl-20-2 -...",
+          "score": 50,
+          "matched_sections": [
+            "lov:pbl§20-1",
+            "lov:sak10§4-1",
+            "lov:sak10§4-2"
           ]
         },
         {
@@ -3526,7 +3526,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
           "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 77,
+          "score": 75,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
@@ -3623,7 +3623,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
           "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
-          "score": 43,
+          "score": 41,
           "matched_sections": [
             "lov:sak10§4-1",
             "lov:sak10§4-2"
@@ -3643,11 +3643,11 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2018-18-3013-2",
+          "id": "dok:data:kdd-2020-20-281-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)",
-          "snippet": "departementets-tolking-av-soknadsplikt-for-innglassing-av-balkong-veranda-mv.-og-forholdet-til-grad-av-utnytting---bruksareal-bra/id2626532/ sourcename: KDD date: '2018-01-01' lastverified: '2026-02-2...",
+          "label": "§ 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er \"lignende mindre tiltak\"",
+          "snippet": "Vi viser til e-post av 10. januar 2020. Slik vi forstår henvendelsen spør du om Ringerike kommune tolker plan- og bygningsloven pbl. riktig når dere legger til grunn at pbl. § 29-4 gjelder for spredeg...",
           "score": 40,
           "matched_sections": [
             "lov:pbl§20-5",
@@ -3655,12 +3655,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2020-20-281-2",
+          "id": "dok:data:kdd-2018-18-3013-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 andre og tredje ledd og SAK 10 § 4-1 - Spørsmål om avstandskravet gjelder for spredegrøfter for mindre avløpsanlegg og om dette er \"lignende mindre tiltak\"",
-          "snippet": "Vi viser til e-post av 10. januar 2020. Slik vi forstår henvendelsen spør du om Ringerike kommune tolker plan- og bygningsloven pbl. riktig når dere legger til grunn at pbl. § 29-4 gjelder for spredeg...",
-          "score": 39,
+          "label": "§§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)",
+          "snippet": "departementets-tolking-av-soknadsplikt-for-innglassing-av-balkong-veranda-mv.-og-forholdet-til-grad-av-utnytting---bruksareal-bra/id2626532/ sourcename: KDD date: '2018-01-01' lastverified: '2026-02-2...",
+          "score": 40,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1"
@@ -3679,12 +3679,12 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2021-21-5812-2",
+          "id": "dok:data:sak10-id2960743",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn",
-          "snippet": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finn...",
-          "score": 38,
+          "label": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass",
+          "snippet": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regj...",
+          "score": 37,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1",
@@ -3692,11 +3692,11 @@
           ]
         },
         {
-          "id": "dok:data:sak10-id2960743",
+          "id": "dok:data:kdd-2021-21-5812-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass",
-          "snippet": "§ 4-2 første ledd bokstav a - Konstruksjoner på byggeplass Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regj...",
+          "label": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn",
+          "snippet": "§ 30-5 Departementet besvarer henvendelse om camping på privat grunn Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finn...",
           "score": 37,
           "matched_sections": [
             "lov:pbl§20-5",
@@ -3740,7 +3740,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent",
           "snippet": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent Kilde: https://www.regjeringen.no/...",
-          "score": 60,
+          "score": 63,
           "matched_sections": [
             "lov:pbl§32-1"
           ]
@@ -3751,7 +3751,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1",
           "snippet": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1 Kilde: https://www.regjeringen.no/no/dokumenter/-23-3-og-18-1-...",
-          "score": 54,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§32-3"
           ]
@@ -3798,6 +3798,50 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Manglende oppfølging av ulovlig mur",
           "snippet": "Manglende oppfølging av ulovlig mur Kilde: 2017/3924 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlig-mur/ Manglende oppfølging av ulovlig mur Dato og saksnummer: 2...",
+          "score": 48,
+          "matched_sections": [
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2017-17-1486-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging",
+          "snippet": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging Kilde: https://www.regjeringen.no/no/dokumenter/-21-10-tilbakemelding-pa-sporsmal-om-ferdigattest-pbl.--21-10-i-forbindelse-med-ulovli...",
+          "score": 46,
+          "matched_sections": [
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2008-1561",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende merknader.",
+          "snippet": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombuds...",
+          "score": 46,
+          "matched_sections": [
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2019-1750",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid",
+          "snippet": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid Kilde: 2019/1750 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/ Manglende u...",
+          "score": 46,
+          "matched_sections": [
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2019-3688",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Manglende oppfølging av ulovlighetsvarsler",
+          "snippet": "Manglende oppfølging av ulovlighetsvarsler Kilde: 2019/3688 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlighetsvarsler/ Manglende oppfølging av ulovlighetsvarsler ...",
           "score": 46,
           "matched_sections": [
             "lov:pbl§32-1"
@@ -3809,51 +3853,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommune 27. februar 2025. Sivilombudet konkluderer blant annet med at saksbehandlingstiden for ulovlighetsvarsler ikke er i tråd med forvaltningslovens krav. Kommunen må derfor vurdere hvilke tiltak som kan få ned restansene til et forsvarlig nivå, og Sivilombudet har bedt kommunen om å sende en redegjørelse.",
           "snippet": "Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommun...",
-          "score": 45,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2017-17-1486-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging",
-          "snippet": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging Kilde: https://www.regjeringen.no/no/dokumenter/-21-10-tilbakemelding-pa-sporsmal-om-ferdigattest-pbl.--21-10-i-forbindelse-med-ulovli...",
-          "score": 44,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2008-1561",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende merknader.",
-          "snippet": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombuds...",
-          "score": 44,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2019-1750",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid",
-          "snippet": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid Kilde: 2019/1750 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/ Manglende u...",
-          "score": 44,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2019-3688",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Manglende oppfølging av ulovlighetsvarsler",
-          "snippet": "Manglende oppfølging av ulovlighetsvarsler Kilde: 2019/3688 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlighetsvarsler/ Manglende oppfølging av ulovlighetsvarsler ...",
-          "score": 44,
+          "score": 46,
           "matched_sections": [
             "lov:pbl§32-1"
           ]
@@ -3864,7 +3864,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Kristiansund kommunes saksbehandlingstid i sak om ulovlighetsoppfølging etter plan- og bygningsloven",
           "snippet": "Kristiansund kommunes saksbehandlingstid i sak om ulovlighetsoppfølging etter plan- og bygningsloven Kilde: 2016/419 — Sivilombudethttps://www.sivilombudet.no/uttalelser/kristiansund-kommunes-saksbeha...",
-          "score": 43,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§32-1"
           ]
@@ -3875,20 +3875,20 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Manglende oppfølging av ulovlig byggetiltak",
           "snippet": "Manglende oppfølging av ulovlig byggetiltak Kilde: 2020/2911 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlig-byggetiltak/ Manglende oppfølging av ulovlig byggetilt...",
-          "score": 43,
+          "score": 44,
           "matched_sections": [
             "lov:pbl§32-1"
           ]
         },
         {
-          "id": "dok:data:kdd-2008-08-2303-11",
+          "id": "dok:data:kdd-2022-22-2641-4",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak",
-          "snippet": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengel...",
-          "score": 42,
+          "label": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak",
+          "snippet": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes...",
+          "score": 43,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
           ]
         }
       ]
@@ -5870,7 +5870,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier",
           "snippet": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på re...",
-          "score": 68,
+          "score": 66,
           "matched_sections": [
             "lov:pbl§12-1"
           ]
@@ -5888,6 +5888,17 @@
           ]
         },
         {
+          "id": "data:rt-2003-764",
+          "type": "court_ruling",
+          "eckhoff_label": "Rettspraksis",
+          "label": "Reguleringsgaranti — erstatning ved manglende gjennomføring av reguleringsplan",
+          "snippet": "Rt-2003-764 — Reguleringsgaranti — erstatning ved manglende gjennomføring Domstol: Høyesterett | Dato: 2003-06-13 | Resultat: Frifinnelse Referanse: Rt-2003-764https://lovdata.no/avgjorelse/hr-2003-76...",
+          "score": 52,
+          "matched_sections": [
+            "lov:pbl§12-4"
+          ]
+        },
+        {
           "id": "data:rt-2005-18",
           "type": "court_ruling",
           "eckhoff_label": "Rettspraksis",
@@ -5899,23 +5910,12 @@
           ]
         },
         {
-          "id": "data:rt-2003-764",
-          "type": "court_ruling",
-          "eckhoff_label": "Rettspraksis",
-          "label": "Reguleringsgaranti — erstatning ved manglende gjennomføring av reguleringsplan",
-          "snippet": "Rt-2003-764 — Reguleringsgaranti — erstatning ved manglende gjennomføring Domstol: Høyesterett | Dato: 2003-06-13 | Resultat: Frifinnelse Referanse: Rt-2003-764https://lovdata.no/avgjorelse/hr-2003-76...",
-          "score": 51,
-          "matched_sections": [
-            "lov:pbl§12-4"
-          ]
-        },
-        {
           "id": "data:rt-1998-416",
           "type": "court_ruling",
           "eckhoff_label": "Rettspraksis",
           "label": "Jordsameiedommen — reguleringsplan og erstatning for rådighetsinnskrenkninger",
           "snippet": "Rt-1998-416 — Jordsameiedommen — reguleringsplan og erstatning for rådighetsinnskrenkninger Domstol: Høyesterett | Dato: 1998-03-18 | Resultat: Frifinnelse dissens Referanse: Rt-1998-416https://lovdat...",
-          "score": 50,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -5930,6 +5930,17 @@
           "matched_sections": [
             "lov:pbl§12-4",
             "lov:pbl§12-7"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2023-23-5177",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
+          "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
+          "score": 48,
+          "matched_sections": [
+            "lov:pbl§12-4"
           ]
         },
         {
@@ -5951,17 +5962,6 @@
           "eckhoff_label": "Rettspraksis",
           "label": "Drangedal — innløsning av eiendom regulert til offentlig formål",
           "snippet": "Rt-2010-1056 — Drangedal — innløsning av eiendom regulert til offentlig formål Domstol: Høyesterett | Dato: 2010-08-25 | Resultat: Stadfestet Referanse: Rt-2010-1056https://lovdata.no/avgjorelse/hr-20...",
-          "score": 46,
-          "matched_sections": [
-            "lov:pbl§12-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2023-23-5177",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
-          "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
           "score": 46,
           "matched_sections": [
             "lov:pbl§12-4"
@@ -6898,7 +6898,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1",
           "snippet": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1 Merk: Denne filen er en strukturert gjengivelse basert på offe...",
-          "score": 58,
+          "score": 57,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -6933,7 +6933,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 18-1 - Om opparbeiding av hovedledninger for vann og avløp i strøk regulert til fritidsbebyggelse (§ 30-6)",
           "snippet": "Innledning I brev av 9. juni 2021 rettet Sivilombudet en undersøkelse til Kommunal- og moderniseringsdepartementet, der det ble stilt spørsmål om plikt til opparbeiding av offentlig hovedledning for v...",
-          "score": 51,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -6944,7 +6944,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4",
           "snippet": "§ 21-6 - Om adgangen til å avvise en søknad om opparbeidelse etter § 18-1 eller § 18-2 i medhold av § 21-6, og sikringskravet etter § 27-4 Kilde: https://www.regjeringen.no/no/dokumenter/tolkningsutta...",
-          "score": 50,
+          "score": 49,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -6967,7 +6967,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 18-1 og § 27-4 - Oppfølgingsspørsmål til sak 16/5378 - forholdet mellom § 18-1 og § 27-4 - opparbeidelsesplikt for veg og kravet til atkomst for den enkelte eiendom",
           "snippet": "Departementet mener at kravet om atkomst etter pbl. § 27-4 gjelder uavhengig av og ved siden av opparbeidingsplikten for veg etter pbl. § 18-1 første ledd bokstav a. Departementet viser til din e-post...",
-          "score": 48,
+          "score": 47,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -6978,7 +6978,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Anleggsbidrag ved etablering av et kommunalt avløpsanlegg",
           "snippet": "Anleggsbidrag ved etablering av et kommunalt avløpsanlegg Kilde: 2018/3058 — Sivilombudethttps://www.sivilombudet.no/uttalelser/anleggsbidrag-ved-etablering-av-et-kommunalt-avlopsanlegg/ Anleggsbidrag...",
-          "score": 47,
+          "score": 46,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -6989,7 +6989,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 18-2  - Om vilkår for tillatelse til opprettelse av ny grunneiendom, og sammenhengen med  § 16-5 og § 27-4",
           "snippet": "§ 18-2 - Om vilkår for tillatelse til opprettelse av ny grunneiendom, og sammenhengen med § 16-5 og § 27-4 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsutt...",
-          "score": 42,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§18-3"
           ]
@@ -7004,6 +7004,17 @@
           "matched_sections": []
         },
         {
+          "id": "dok:data:somb-2015-1194",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Bestemmelse i kommunedelplan om bruk av utbyggingsavtaler ved gjennomføring av tiltak",
+          "snippet": "Bestemmelse i kommunedelplan om bruk av utbyggingsavtaler ved gjennomføring av tiltak Kilde: 2015/1194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/bestemmelse-i-kommunedelplan-om-bruk-av-utby...",
+          "score": 40,
+          "matched_sections": [
+            "lov:pbl§18-3"
+          ]
+        },
+        {
           "id": "dok:data:kdd-2010-",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -7015,26 +7026,13 @@
           ]
         },
         {
-          "id": "dok:data:somb-2015-1194",
+          "id": "dok:data:kdd-2017-17-5351-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Bestemmelse i kommunedelplan om bruk av utbyggingsavtaler ved gjennomføring av tiltak",
-          "snippet": "Bestemmelse i kommunedelplan om bruk av utbyggingsavtaler ved gjennomføring av tiltak Kilde: 2015/1194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/bestemmelse-i-kommunedelplan-om-bruk-av-utby...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§18-3"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2007-312",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Spørsmål om hvilke krav som stilles til et dispensasjonsvedtak",
-          "snippet": "Spørsmål om hvilke krav som stilles til et dispensasjonsvedtak Kilde: 2007/312 — Sivilombudethttps://www.sivilombudet.no/uttalelser/sporsmal-om-hvilke-krav-som-stilles-til-et-dispensasjonsvedtak/ Ombu...",
-          "score": 36,
-          "matched_sections": [
-            "lov:pbl§18-1"
-          ]
+          "label": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak",
+          "snippet": "Departementets tolking av begrepet husvogn og om plassering på egen tomt er et søknadspliktig tiltak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
+          "score": 35,
+          "matched_sections": []
         },
         {
           "id": "dok:data:kdd-2020-20-3814-4",
@@ -7042,7 +7040,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-4 - Om krav til atkomst",
           "snippet": "Vi viser til deres brev datert 2. juli 2020, der dere stiller flere spørsmål om tolkningen av plan- og bygningsloven pbl. § 27-4, som gjelder atkomst til byggetomten. Departementet beklager lang saksb...",
-          "score": 35,
+          "score": 34,
           "matched_sections": [
             "lov:pbl§18-1"
           ]
@@ -7241,14 +7239,14 @@
           ]
         },
         {
-          "id": "dok:data:sak10-id2609622",
+          "id": "dok:data:kdd-2016-16-2279-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 11-2 - Utdanningsnivåer og begrepet tilsvarende",
-          "snippet": "§ 11-2 - Utdanningsnivåer og begrepet tilsvarende Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.n...",
-          "score": 42,
+          "label": "§ 21-4 og SAK10 § 12-5 - Om uavhengig kontroll",
+          "snippet": "pbl--21-4-1.-ledd-og-sak-10--12-5-bokstav-d---uavhengig-kontroll/id2548720/ sourcename: KDD date: '2016-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 16/2279-2 questio...",
+          "score": 41,
           "matched_sections": [
-            "lov:sak10§9-1"
+            "lov:sak10§12-5"
           ]
         }
       ]
@@ -7519,7 +7517,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 23-8 - Departementets tolkingsuttalelse om personlig ansvarsrett som selvbygger, jf. pbl. § 23-8 andre ledd og SAK §§ 6-8 og 12-1",
           "snippet": "departementets-tolkingsuttalelse-om-personlig-ansvarsrett-som-selvbygger-jf.-pbl.--23-8-andre-ledd-og-sak--6-8-og-12-1/id2544517/ sourcename: KDD date: '2016' lastverified: '2026-02-23' status: gjelde...",
-          "score": 66,
+          "score": 64,
           "matched_sections": [
             "lov:pbl§24-1",
             "lov:sak10§14-2"
@@ -7535,18 +7533,6 @@
           "matched_sections": [
             "lov:pbl§24-1",
             "lov:sak10§14-1",
-            "lov:sak10§14-2"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2015-1370",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Betydningen av økonomiske og praktiske konsekvenser i en etterhåndssøknad om dispensasjon",
-          "snippet": "Betydningen av økonomiske og praktiske konsekvenser i en etterhåndssøknad om dispensasjon Kilde: 2015/1370 — Sivilombudethttps://www.sivilombudet.no/uttalelser/betydningen-av-okonomiske-og-praktiske-k...",
-          "score": 60,
-          "matched_sections": [
-            "lov:pbl§24-1",
             "lov:sak10§14-2"
           ]
         },
@@ -7569,6 +7555,18 @@
           "matched_sections": [
             "lov:pbl§24-1",
             "lov:sak10§14-1",
+            "lov:sak10§14-2"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2015-1370",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Betydningen av økonomiske og praktiske konsekvenser i en etterhåndssøknad om dispensasjon",
+          "snippet": "Betydningen av økonomiske og praktiske konsekvenser i en etterhåndssøknad om dispensasjon Kilde: 2015/1370 — Sivilombudethttps://www.sivilombudet.no/uttalelser/betydningen-av-okonomiske-og-praktiske-k...",
+          "score": 58,
+          "matched_sections": [
+            "lov:pbl§24-1",
             "lov:sak10§14-2"
           ]
         },
@@ -7607,7 +7605,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 23-3 og 32-10 - Svar på anmodning om omgjøring av Fylkesmannen i Oslo og Viken sitt vedtak av 02.05.2019. Fratagelse av ansvarsrett - Majorstuveien - Oslo kommune",
           "snippet": "svar-pa-anmodning-om-omgjoring-av-fylkesmannen-i-oslo-og-viken-sitt-vedtak-av-02.05.2019.-fratagelse-av-ansvarsrett---majorstuveien---oslo-kommune/id2690248/ sourcename: KDD date: '2018' lastverified:...",
-          "score": 52,
+          "score": 53,
           "matched_sections": [
             "lov:sak10§10-1"
           ]
@@ -7618,7 +7616,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 12-2 - Ansvarlig søkers samordningsansvar",
           "snippet": "byggesaksforsriften-sak-10--12-2---ansvarlig-sokers-samordningsansvar/id2548448/ sourcename: KDD date: 2016-01-01 lastverified: 2026-02-24 status: gjeldende issuer: KDD casereference: 16/1609-2 lawsec...",
-          "score": 48,
+          "score": 49,
           "matched_sections": [
             "lov:sak10§10-1"
           ]
@@ -7629,7 +7627,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1",
           "snippet": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1 Merk: Denne filen er en strukturert gjengivelse basert på offe...",
-          "score": 38,
+          "score": 39,
           "matched_sections": [
             "lov:sak10§10-1"
           ]
@@ -7649,7 +7647,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1",
           "snippet": "Vår referanse: 23/5451 Kommunal- og distriktsdepartementet viser til henvendelse fra Karmøy kommune i e-post datert 07.11.2023. I henvendelsen stilles det spørsmål om kommunen kan fremme krav om utbed...",
-          "score": 35,
+          "score": 36,
           "matched_sections": [
             "lov:sak10§10-1"
           ]
@@ -7660,20 +7658,22 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 3-1 - Adgangen til å slå sammen mikrohus, avstand og søknadsplikt for tilbygg",
           "snippet": "§ 3-1 - Adgangen til å slå sammen mikrohus, avstand og søknadsplikt for tilbygg Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig...",
-          "score": 34,
+          "score": 33,
           "matched_sections": [
             "lov:pbl§24-1",
             "lov:sak10§14-2"
           ]
         },
         {
-          "id": "dok:data:kdd-2016-16-5523-2",
+          "id": "dok:data:kdd-2011-11-752-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Departementet besvarer henvendelse om sentral godkjenning ifm. avslag på fornyelse av godkjenningsområder for bl.a. utførelse",
-          "snippet": "Vi viser til din henvendelse av 29.12.2016, stilet til statsråd Jan-Tore Sanner. I forståelse med politisk ledelse besvares henvendelsen administrativt. Vi beklager den sene tilbakemeldingen. Du beskr...",
-          "score": 34,
-          "matched_sections": []
+          "label": "§ 23-3 - Om fristen på fem år for å gi pålegg om retting eller utbedring etter at ferdigattest er gitt",
+          "snippet": "om-fristen-pa-fem-ar-for-a-gi-pa/id637774/ sourcename: KDD date: '2011' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 11/752-2 questionsummary: Som du viser til i din e-post ...",
+          "score": 32,
+          "matched_sections": [
+            "lov:sak10§10-1"
+          ]
         }
       ]
     },
@@ -8593,8 +8593,8 @@
       "recall": 1.0,
       "mrr": 0.2,
       "findability": 1.0,
-      "gold_found": 3,
-      "gold_total": 3,
+      "gold_found": 2,
+      "gold_total": 2,
       "docs": [
         {
           "id": "dok:data:kdd-2017-17-5351-2",
@@ -8754,7 +8754,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om hvilke regler som gjelder for midlertidige mobile knuseverk",
           "snippet": "§ 20-1 - Om hvilke regler som gjelder for midlertidige mobile knuseverk Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst f...",
-          "score": 34,
+          "score": 35,
           "matched_sections": [
             "lov:pbl§20-5",
             "lov:sak10§4-1",
@@ -8971,8 +8971,8 @@
       ],
       "breadth": 0.5,
       "top5_diversity": 0.25,
-      "eckhoff_ndcg": 0.57,
-      "eckhoff_score": 0.453,
+      "eckhoff_ndcg": 0.587,
+      "eckhoff_score": 0.46,
       "recall": 1.0,
       "mrr": 1.0,
       "findability": 1.0,
@@ -9035,6 +9035,17 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2011-11-1161-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 30-5 - Reguleringsplanens virkning på midlertidige tiltak",
+          "snippet": "reguleringsplanens-virkning-pa-m/id643587/ summary: 'Det vises til brev av 18. april 2011 med spørsmål om reguleringsplanen er bindende også for midlertidige tiltak. I brevet vises det til at det er k...",
+          "score": 50,
+          "matched_sections": [
+            "lov:pbl§11-6"
+          ]
+        },
+        {
           "id": "data:hr-2020-1869-a",
           "type": "court_ruling",
           "eckhoff_label": "Rettspraksis",
@@ -9068,17 +9079,6 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2011-11-1161-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 30-5 - Reguleringsplanens virkning på midlertidige tiltak",
-          "snippet": "reguleringsplanens-virkning-pa-m/id643587/ summary: 'Det vises til brev av 18. april 2011 med spørsmål om reguleringsplanen er bindende også for midlertidige tiltak. I brevet vises det til at det er k...",
-          "score": 49,
-          "matched_sections": [
-            "lov:pbl§11-6"
-          ]
-        },
-        {
           "id": "data:rt-2009-661",
           "type": "court_ruling",
           "eckhoff_label": "Rettspraksis",
@@ -9106,7 +9106,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Undersøkelse av eget tiltak – Trondheim kommunes praksis knyttet til dispensasjon fra eldre reguleringsplaner",
           "snippet": "Undersøkelse av eget tiltak – Trondheim kommunes praksis knyttet til dispensasjon fra eldre reguleringsplaner Kilde: 2023/5332 — Sivilombudethttps://www.sivilombudet.no/uttalelser/undersokelse-av-eget...",
-          "score": 46,
+          "score": 47,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -9117,7 +9117,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse til opprettelse av grunneiendom",
           "snippet": "Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse til opprettelse av grunneiendom Merk: Denne filen er en strukturert gjengivelse b...",
-          "score": 45,
+          "score": 46,
           "matched_sections": [
             "lov:pbl§11-6",
             "lov:pbl§12-4"
@@ -9135,15 +9135,15 @@
           ]
         },
         {
-          "id": "dok:data:somb-2011-799, tidligere sak 2008-434",
+          "id": "dok:data:kdd-2017-17-1530-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Kommuneplan for Frogn 2005 – 2017 fornyet planvedtak",
-          "snippet": "Kommuneplan for Frogn 2005 – 2017 fornyet planvedtak Kilde: 2011/799, tidligere sak 2008/434 — Sivilombudethttps://www.sivilombudet.no/uttalelser/kommuneplan-for-frogn-2005-2017-fornyet-planvedtak/ Om...",
+          "label": "§ 31-2 - Om når er et påbygg er i samsvar med planen",
+          "snippet": "henvendelse-om-plan--og-bygningsloven--31-2-forste-ledd-andre-punktum---nar-er-et-pabygg-i-samsvar-med-planen/id2590124/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issue...",
           "score": 44,
           "matched_sections": [
             "lov:pbl§11-6",
-            "lov:pbl§34-2"
+            "lov:pbl§12-4"
           ]
         }
       ]
@@ -9374,8 +9374,8 @@
       "recall": 1.0,
       "mrr": 1.0,
       "findability": 1.0,
-      "gold_found": 3,
-      "gold_total": 3,
+      "gold_found": 4,
+      "gold_total": 4,
       "docs": [
         {
           "id": "dok:data:kdd-2024-24_3279",
@@ -9741,11 +9741,11 @@
       "top5_diversity": 0.5,
       "eckhoff_ndcg": 0.5,
       "eckhoff_score": 0.5,
-      "recall": 0.5,
+      "recall": 1.0,
       "mrr": 0.25,
-      "findability": 0.5,
+      "findability": 1.0,
       "gold_found": 1,
-      "gold_total": 2,
+      "gold_total": 1,
       "docs": [
         {
           "id": "dok:data:kdd-2017-17-1557-2",
@@ -9842,6 +9842,17 @@
           "matched_sections": []
         },
         {
+          "id": "dok:data:somb-2015-3565",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Fylkesmannens lovlighetskontroll av kommuneplan – manglende konsekvensutredning – barn og unges oppvekstsvilkår",
+          "snippet": "Fylkesmannens lovlighetskontroll av kommuneplan – manglende konsekvensutredning – barn og unges oppvekstsvilkår Kilde: 2015/3565 — Sivilombudethttps://www.sivilombudet.no/uttalelser/fylkesmannens-lovl...",
+          "score": 33,
+          "matched_sections": [
+            "lov:pbl§11-15"
+          ]
+        },
+        {
           "id": "dok:data:somb-2012-956",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -9860,17 +9871,6 @@
           "snippet": "Rt-2009-661 — Strandlov-dommen — kommuneplanens arealdel og strandsonen Domstol: Høyesterett | Dato: 2009-06-02 | Resultat: Stadfestet Referanse: Rt-2009-661https://lovdata.no/avgjorelse/hr-2009-661 B...",
           "score": 33,
           "matched_sections": []
-        },
-        {
-          "id": "dok:data:somb-2015-3565",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Fylkesmannens lovlighetskontroll av kommuneplan – manglende konsekvensutredning – barn og unges oppvekstsvilkår",
-          "snippet": "Fylkesmannens lovlighetskontroll av kommuneplan – manglende konsekvensutredning – barn og unges oppvekstsvilkår Kilde: 2015/3565 — Sivilombudethttps://www.sivilombudet.no/uttalelser/fylkesmannens-lovl...",
-          "score": 31,
-          "matched_sections": [
-            "lov:pbl§11-15"
-          ]
         },
         {
           "id": "dok:data:somb-2024-1117",
@@ -10296,7 +10296,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
           "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 85,
+          "score": 84,
           "matched_sections": [
             "lov:pbl§31-1"
           ]
@@ -10318,7 +10318,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen",
           "snippet": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen Kilde: 2024/5496 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-omriss-av-bygninger-og...",
-          "score": 47,
+          "score": 48,
           "matched_sections": [
             "lov:pbl§12-7"
           ]
@@ -10415,17 +10415,6 @@
           "matched_sections": []
         },
         {
-          "id": "dok:data:somb-2022-6138",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Overtredelsesgebyr for riving av bygg uten tillatelse",
-          "snippet": "Overtredelsesgebyr for riving av bygg uten tillatelse Kilde: 2022/6138 — Sivilombudethttps://www.sivilombudet.no/uttalelser/overtredelsesgebyr-for-riving-av-bygg-uten-tillatelse/ Overtredelsesgebyr fo...",
-          "score": 35,
-          "matched_sections": [
-            "lov:pbl§31-1"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2023-23-1848",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -10434,6 +10423,17 @@
           "score": 34,
           "matched_sections": [
             "lov:pbl§12-7"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2022-6138",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Overtredelsesgebyr for riving av bygg uten tillatelse",
+          "snippet": "Overtredelsesgebyr for riving av bygg uten tillatelse Kilde: 2022/6138 — Sivilombudethttps://www.sivilombudet.no/uttalelser/overtredelsesgebyr-for-riving-av-bygg-uten-tillatelse/ Overtredelsesgebyr fo...",
+          "score": 34,
+          "matched_sections": [
+            "lov:pbl§31-1"
           ]
         },
         {
@@ -10661,7 +10661,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk",
           "snippet": "§ 27-1, § 27-2 og § 27-4 - Om dokumentasjon ved fradeling til uendret bruk Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig teks...",
-          "score": 69,
+          "score": 67,
           "matched_sections": [
             "lov:pbl§26-1"
           ]
@@ -10672,18 +10672,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt",
           "snippet": "kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/ sourcename: KDD date: '2015-01-01' lastverified: '2026-02-23' status: gj...",
-          "score": 66,
-          "matched_sections": [
-            "lov:pbl§26-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2024-24-1787",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1",
-          "snippet": "§ 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fu...",
-          "score": 53,
+          "score": 64,
           "matched_sections": [
             "lov:pbl§26-1"
           ]
@@ -10694,9 +10683,20 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Rettsvirkningene av inntegnede tomtegrenser og bygningssymboler i eldre reguleringsplan",
           "snippet": "Rettsvirkningene av inntegnede tomtegrenser og bygningssymboler i eldre reguleringsplan Kilde: 2024/284 — Sivilombudethttps://www.sivilombudet.no/uttalelser/rettsvirkningene-av-inntegnede-tomtegrenser...",
-          "score": 51,
+          "score": 53,
           "matched_sections": [
             "lov:pbl§12-7"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2024-24-1787",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1",
+          "snippet": "§ 27-4 - Om sikret adkomst til eksisterende fritidsbolig ved fradeling etter pbl. § 26-1 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fu...",
+          "score": 51,
+          "matched_sections": [
+            "lov:pbl§26-1"
           ]
         },
         {
@@ -10705,7 +10705,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser",
           "snippet": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser Kilde: 2021/2112 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-sporsmal-om-bindende-tomtegrenser/ Tol...",
-          "score": 50,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§12-7"
           ]
@@ -10728,7 +10728,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Vilkår om deltakelse i fellesareal ved fradeling av eiendom I en tillatelse til fradeling etter plan- og bygningsloven satte Asker kommune som vilkår at tiltakshaveren ervervet bruksrett til felles lekeareal i området. Lekearealet var i reguleringskartet avsatt til fellesareal, men planen inneholdt ingen nærmere opplysninger om hvilke eiendommer som skulle tilknyttes arealet. Saken har først og fremst reist spørsmål om vilkåret har tilstrekkelig hjemmel i plan- og bygningsloven § 67a.",
           "snippet": "Vilkår om deltakelse i fellesareal ved fradeling av eiendom I en tillatelse til fradeling etter plan- og bygningsloven satte Asker kommune som vilkår at tiltakshaveren ervervet bruksrett til felles le...",
-          "score": 46,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§26-1"
           ]
@@ -10761,7 +10761,18 @@
           "eckhoff_label": "Forarbeid",
           "label": "Ot.prp. nr. 32 (2007-2008) — Om lov om planlegging og byggesaksbehandling (plandelen, kap. 1-18)",
           "snippet": "Ot.prp. nr. 32 2007-2008 — Plandelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokume...",
-          "score": 42,
+          "score": 43,
+          "matched_sections": [
+            "lov:pbl§12-7"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2019-1839",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Bebyggelsesplan uten grad av utnytting",
+          "snippet": "Bebyggelsesplan uten grad av utnytting Kilde: 2019/1839 — Sivilombudethttps://www.sivilombudet.no/uttalelser/bebyggelsesplan-uten-grad-av-utnytting/ Bebyggelsesplan uten grad av utnytting Dato og saks...",
+          "score": 41,
           "matched_sections": [
             "lov:pbl§12-7"
           ]
@@ -10772,7 +10783,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan",
           "snippet": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan Kilde: 2018/194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan...",
-          "score": 42,
+          "score": 41,
           "matched_sections": [
             "lov:pbl§26-1"
           ]
@@ -10783,7 +10794,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 26-1 - Om krav til vurdering av restareal ved fradeling",
           "snippet": "Vi viser til e-post av 15. august 2018 der det stilles spørsmål om det er krav til vurdering av restareal ved oppretting av ny grunneiendom. Departementets vurdering Etter plan- og bygningsloven pbl. ...",
-          "score": 41,
+          "score": 40,
           "matched_sections": [
             "lov:pbl§26-1"
           ]
@@ -10797,17 +10808,6 @@
           "score": 39,
           "matched_sections": [
             "lov:pbl§26-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2019-1839",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Bebyggelsesplan uten grad av utnytting",
-          "snippet": "Bebyggelsesplan uten grad av utnytting Kilde: 2019/1839 — Sivilombudethttps://www.sivilombudet.no/uttalelser/bebyggelsesplan-uten-grad-av-utnytting/ Bebyggelsesplan uten grad av utnytting Dato og saks...",
-          "score": 39,
-          "matched_sections": [
-            "lov:pbl§12-7"
           ]
         },
         {
@@ -11015,12 +11015,12 @@
       ],
       "breadth": 0.5,
       "top5_diversity": 0.25,
-      "eckhoff_ndcg": 0.316,
-      "eckhoff_score": 0.352,
-      "recall": 1.0,
+      "eckhoff_ndcg": 0.453,
+      "eckhoff_score": 0.406,
+      "recall": 0.75,
       "mrr": 0.333,
-      "findability": 1.0,
-      "gold_found": 4,
+      "findability": 0.75,
+      "gold_found": 3,
       "gold_total": 4,
       "docs": [
         {
@@ -11029,7 +11029,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse til opprettelse av grunneiendom",
           "snippet": "Om det er nødvendig med dispensasjon fra plangrunnlaget ved søknad om byggetiltak der det tidligere er gitt tillatelse til opprettelse av grunneiendom Merk: Denne filen er en strukturert gjengivelse b...",
-          "score": 72,
+          "score": 74,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -11040,7 +11040,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
           "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 56,
+          "score": 58,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -11051,20 +11051,9 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Undersøkelse av eget tiltak – Trondheim kommunes praksis knyttet til dispensasjon fra eldre reguleringsplaner",
           "snippet": "Undersøkelse av eget tiltak – Trondheim kommunes praksis knyttet til dispensasjon fra eldre reguleringsplaner Kilde: 2023/5332 — Sivilombudethttps://www.sivilombudet.no/uttalelser/undersokelse-av-eget...",
-          "score": 50,
+          "score": 52,
           "matched_sections": [
             "lov:pbl§12-4"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2011-720",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Endring av plangrunnlaget etter mottak av byggesøknad",
-          "snippet": "Endring av plangrunnlaget etter mottak av byggesøknad Kilde: 2011/720 — Sivilombudethttps://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-mottak-av-byggesoknad/ Ombudsmannens vurderin...",
-          "score": 45,
-          "matched_sections": [
-            "lov:pbl§13-1"
           ]
         },
         {
@@ -11073,7 +11062,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Tolkning av skjønnsmessig reguleringsplanbestemmelse – forholdet til pbl. § 29-4",
           "snippet": "Tolkning av skjønnsmessig reguleringsplanbestemmelse – forholdet til pbl. § 29-4 Kilde: 2013/2341 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-skjonnsmessig-reguleringsplanbestemme...",
-          "score": 42,
+          "score": 44,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -11091,14 +11080,36 @@
           ]
         },
         {
+          "id": "dok:data:somb-2021-2112",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser",
+          "snippet": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser Kilde: 2021/2112 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-sporsmal-om-bindende-tomtegrenser/ Tol...",
+          "score": 41,
+          "matched_sections": [
+            "lov:pbl§12-4"
+          ]
+        },
+        {
           "id": "dok:data:somb-2009-1939",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Avslag på søknad om dispensasjon for utvidelse av brygge på strandeiendom regulert til friområde Avslag på søknad om dispensasjon fra reguleringsplan for å oppgradere og utvide en brygge. Eiendommen var i reguleringsplanen avsatt til friområde, men kommunen hadde ingen planer om å gjennomføre planen. Ombudsmannen kom til at reguleringsplanen ikke kunne anses for å ha falt bort, selv om kommunen ikke hadde gjennomført den. Det var heller ikke grunnlag for å kritisere myndighetene for å ha lagt vesentlig vekt på nasjonale strandsoneinteresser.",
           "snippet": "Avslag på søknad om dispensasjon for utvidelse av brygge på strandeiendom regulert til friområde Avslag på søknad om dispensasjon fra reguleringsplan for å oppgradere og utvide en brygge. Eiendommen v...",
-          "score": 40,
+          "score": 41,
           "matched_sections": [
             "lov:pbl§12-4"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2011-720",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Endring av plangrunnlaget etter mottak av byggesøknad",
+          "snippet": "Endring av plangrunnlaget etter mottak av byggesøknad Kilde: 2011/720 — Sivilombudethttps://www.sivilombudet.no/uttalelser/endring-av-plangrunnlaget-etter-mottak-av-byggesoknad/ Ombudsmannens vurderin...",
+          "score": 41,
+          "matched_sections": [
+            "lov:pbl§13-1"
           ]
         },
         {
@@ -11111,56 +11122,12 @@
           "matched_sections": []
         },
         {
-          "id": "dok:data:somb-2013-2962",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Midlertidig forbuds virkning for innkomne, ubehandlede byggesøknader",
-          "snippet": "Midlertidig forbuds virkning for innkomne, ubehandlede byggesøknader Kilde: 2013/2962 — Sivilombudethttps://www.sivilombudet.no/uttalelser/midlertidig-forbuds-virkning-for-innkomne-ubehandlede-byggeso...",
-          "score": 39,
-          "matched_sections": [
-            "lov:pbl§13-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2024-5496",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen",
-          "snippet": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen Kilde: 2024/5496 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-omriss-av-bygninger-og...",
-          "score": 39,
-          "matched_sections": [
-            "lov:pbl§13-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2021-2112",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser",
-          "snippet": "Tolkning av reguleringsplan – spørsmål om bindende tomtegrenser Kilde: 2021/2112 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-sporsmal-om-bindende-tomtegrenser/ Tol...",
-          "score": 39,
-          "matched_sections": [
-            "lov:pbl§12-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2020-20-6272-4",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 26-1 - Departementet svarer på spørsmål om plan- og bygningsloven § 26-1 og forholdet til skjønnsmessige bestemmelser",
-          "snippet": "Vi viser til brev av 24. november 2020, der Fylkesmannen nå Statsforvalteren ber departementet uttale seg om plan- og bygningsloven pbl. § 26-1 første punktum kan benyttes som avslagshjemmel der frade...",
-          "score": 37,
-          "matched_sections": [
-            "lov:pbl§13-1"
-          ]
-        },
-        {
           "id": "data:hr-2022-718-a",
           "type": "court_ruling",
           "eckhoff_label": "Rettspraksis",
           "label": "Tolkning av reguleringsplan — utnyttelsesgrad",
           "snippet": "HR-2022-718-A — Tolkning av reguleringsplan — utnyttelsesgrad Domstol: Høyesterett | Dato: 2022-04-06 | Resultat: Stadfestet Referanse: HR-2022-718-Ahttps://lovdata.no/avgjorelse/hr-2022-718-a Berørte...",
-          "score": 36,
+          "score": 37,
           "matched_sections": [
             "lov:pbl§12-4"
           ]
@@ -11186,6 +11153,39 @@
           "matched_sections": [
             "lov:pbl§12-4"
           ]
+        },
+        {
+          "id": "data:rt-2005-18",
+          "type": "court_ruling",
+          "eckhoff_label": "Rettspraksis",
+          "label": "Bygdøy Sjøbad — rettsvirkning av eldre reguleringsplaner",
+          "snippet": "Rt-2005-18 — Bygdøy Sjøbad — rettsvirkning av eldre reguleringsplaner Domstol: Høyesterett | Dato: 2005-01-12 | Resultat: Opphevet Referanse: Rt-2005-18https://lovdata.no/avgjorelse/hr-2005-18 Berørte...",
+          "score": 36,
+          "matched_sections": [
+            "lov:pbl§12-4"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2024-5496",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen",
+          "snippet": "Tolkning av reguleringsplan – omriss av bygninger og byggegrenser i strandsonen Kilde: 2024/5496 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsplan-omriss-av-bygninger-og...",
+          "score": 36,
+          "matched_sections": [
+            "lov:pbl§13-1"
+          ]
+        },
+        {
+          "id": "data:rt-2008-362",
+          "type": "court_ruling",
+          "eckhoff_label": "Rettspraksis",
+          "label": "Naturbetong I — negativ servitutt vs. reguleringsplan",
+          "snippet": "Rt-2008-362 — Naturbetong I — negativ servitutt vs. reguleringsplan Domstol: Høyesterett | Dato: 2008-03-14 | Resultat: Stadfestet dissens Referanse: Rt-2008-362https://lovdata.no/avgjorelse/hr-2008-3...",
+          "score": 35,
+          "matched_sections": [
+            "lov:pbl§12-4"
+          ]
         }
       ]
     },
@@ -11197,9 +11197,9 @@
         "preparatory_work"
       ],
       "breadth": 0.75,
-      "top5_diversity": 0.5,
-      "eckhoff_ndcg": 0.5,
-      "eckhoff_score": 0.575,
+      "top5_diversity": 0.25,
+      "eckhoff_ndcg": 0.485,
+      "eckhoff_score": 0.494,
       "recall": 1.0,
       "mrr": 1.0,
       "findability": 1.0,
@@ -11240,6 +11240,17 @@
           "matched_sections": [
             "lov:pbl§12-7",
             "lov:pbl§19-2"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2015-15-1665",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 1-8,  § 20-1 og kapittel 20 - Oppfylling av sandstrender langs kysten",
+          "snippet": "tilbakemelding-pa-sporsmal-om-hvilke-regler-som-gjelder-ved-oppfylling-av-sandstrender-langs-kysten/id2581984/ sourcename: KDD date: '2015-01-01' lastverified: '2026-02-23' status: gjeldende issuer: K...",
+          "score": 41,
+          "matched_sections": [
+            "lov:pbl§12-7"
           ]
         },
         {
@@ -11291,17 +11302,6 @@
           ]
         },
         {
-          "id": "dok:data:somb-2018-194",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan",
-          "snippet": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan Kilde: 2018/194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan...",
-          "score": 38,
-          "matched_sections": [
-            "lov:pbl§19-2"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2022-22-5204-4",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -11311,6 +11311,17 @@
           "matched_sections": [
             "lov:pbl§12-7",
             "lov:tek17§8-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2018-194",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan",
+          "snippet": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan Kilde: 2018/194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan...",
+          "score": 37,
+          "matched_sections": [
+            "lov:pbl§19-2"
           ]
         },
         {
@@ -11337,6 +11348,17 @@
           ]
         },
         {
+          "id": "dok:data:kdd-2017-17-1539-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 -Departementet besvarer henvendelse i forbindelse med rundskriv H-8/15 til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense",
+          "snippet": "Vi viser til henvendelse av 16.03.2017. I henvendelsen vises det til rundskriv H-8/15, hvor det ønskes avklaringer rundt plan- og bygningsloven pbl. § 29-4 om avstand og forholdet til skjæringer og fy...",
+          "score": 35,
+          "matched_sections": [
+            "lov:pbl§12-7"
+          ]
+        },
+        {
           "id": "dok:data:somb-2017-27",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -11348,36 +11370,14 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2015-15-1665",
+          "id": "dok:data:kdd-2011-11-1161-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 1-8,  § 20-1 og kapittel 20 - Oppfylling av sandstrender langs kysten",
-          "snippet": "tilbakemelding-pa-sporsmal-om-hvilke-regler-som-gjelder-ved-oppfylling-av-sandstrender-langs-kysten/id2581984/ sourcename: KDD date: '2015-01-01' lastverified: '2026-02-23' status: gjeldende issuer: K...",
+          "label": "§ 30-5 - Reguleringsplanens virkning på midlertidige tiltak",
+          "snippet": "reguleringsplanens-virkning-pa-m/id643587/ summary: 'Det vises til brev av 18. april 2011 med spørsmål om reguleringsplanen er bindende også for midlertidige tiltak. I brevet vises det til at det er k...",
           "score": 33,
           "matched_sections": [
             "lov:pbl§12-7"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Dispensasjon fra statlig reguleringsplan",
-          "snippet": "Dispensasjon fra statlig reguleringsplan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://...",
-          "score": 33,
-          "matched_sections": [
-            "lov:pbl§19-2"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2021-3723",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Tolkning av reguleringsbestemmelser om gesims- og mønehøyde",
-          "snippet": "Tolkning av reguleringsbestemmelser om gesims- og mønehøyde Kilde: 2021/3723 — Sivilombudethttps://www.sivilombudet.no/uttalelser/tolkning-av-reguleringsbestemmelser-om-gesims-og-monehoyde/ Tolkning a...",
-          "score": 33,
-          "matched_sections": [
-            "lov:pbl§19-2"
           ]
         }
       ]
@@ -11468,23 +11468,23 @@
           ]
         },
         {
-          "id": "dok:data:somb-2014-3445",
+          "id": "dok:data:somb-2018-194",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Dispensasjon fra eldre reguleringsplan – spørsmål om hensynene bak planen er vesentlig tilsidesatt",
-          "snippet": "Dispensasjon fra eldre reguleringsplan – spørsmål om hensynene bak planen er vesentlig tilsidesatt Kilde: 2014/3445 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-eldre-reguleri...",
+          "label": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan",
+          "snippet": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan Kilde: 2018/194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan...",
           "score": 42,
           "matched_sections": [
             "lov:pbl§19-2"
           ]
         },
         {
-          "id": "dok:data:somb-2018-194",
+          "id": "dok:data:somb-2014-3445",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan",
-          "snippet": "Dispensasjon fra bestemmelse om utnyttelsesgrad i reguleringsplan Kilde: 2018/194 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-bestemmelse-om-utnyttelsesgrad-i-reguleringsplan...",
-          "score": 41,
+          "label": "Dispensasjon fra eldre reguleringsplan – spørsmål om hensynene bak planen er vesentlig tilsidesatt",
+          "snippet": "Dispensasjon fra eldre reguleringsplan – spørsmål om hensynene bak planen er vesentlig tilsidesatt Kilde: 2014/3445 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-fra-eldre-reguleri...",
+          "score": 42,
           "matched_sections": [
             "lov:pbl§19-2"
           ]
@@ -11551,7 +11551,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-9 - Anmodning om omgjøring av Fylkesmannen i Trøndelag sitt vedtak av 10. mai 2019 - Frøya Vindkraftpark",
           "snippet": "froya-vindkraftpark/id2662986/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 19/2614-8 questionsummary: Vi viser til brev av hhv conclusionsummar...",
-          "score": 36,
+          "score": 37,
           "matched_sections": [
             "lov:pbl§19-2"
           ]
@@ -11562,7 +11562,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Dispensasjon for oppføring av leilighetsbygg",
           "snippet": "Dispensasjon for oppføring av leilighetsbygg Kilde: 2007/124 — Sivilombudethttps://www.sivilombudet.no/uttalelser/dispensasjon-for-oppforing-av-leilighetsbygg/ Dispensasjon for oppføring av leilighets...",
-          "score": 36,
+          "score": 37,
           "matched_sections": [
             "lov:pbl§19-2"
           ]
@@ -11580,7 +11580,7 @@
       "eckhoff_ndcg": 0.466,
       "eckhoff_score": 0.411,
       "recall": 1.0,
-      "mrr": 0.333,
+      "mrr": 0.167,
       "findability": 1.0,
       "gold_found": 2,
       "gold_total": 2,
@@ -11605,17 +11605,6 @@
           "score": 51,
           "matched_sections": [
             "lov:pbl§19-2"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2023-23-5177",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
-          "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 47,
-          "matched_sections": [
-            "lov:pbl§31-1"
           ]
         },
         {
@@ -11660,6 +11649,17 @@
           "score": 41,
           "matched_sections": [
             "lov:pbl§19-2"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2023-23-5177",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
+          "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§31-1"
           ]
         },
         {
@@ -11946,8 +11946,8 @@
       ],
       "breadth": 0.75,
       "top5_diversity": 0.25,
-      "eckhoff_ndcg": 0.474,
-      "eckhoff_score": 0.49,
+      "eckhoff_ndcg": 0.485,
+      "eckhoff_score": 0.494,
       "recall": 1.0,
       "mrr": 1.0,
       "findability": 1.0,
@@ -11960,9 +11960,20 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent",
           "snippet": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent Kilde: https://www.regjeringen.no/...",
-          "score": 75,
+          "score": 76,
           "matched_sections": [
             "lov:pbl§19-2",
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2024-682",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven – forholdet mellom tilsyn og ulovlighetsoppfølging",
+          "snippet": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven – forholdet mellom tilsyn og ulovlighetsoppfølging Kilde: 2024/682 — Sivilombudethttps://www.sivilombudet.no/utta...",
+          "score": 47,
+          "matched_sections": [
             "lov:pbl§32-1"
           ]
         },
@@ -11979,23 +11990,12 @@
           ]
         },
         {
-          "id": "dok:data:somb-2024-682",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven – forholdet mellom tilsyn og ulovlighetsoppfølging",
-          "snippet": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven – forholdet mellom tilsyn og ulovlighetsoppfølging Kilde: 2024/682 — Sivilombudethttps://www.sivilombudet.no/utta...",
-          "score": 46,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
           "id": "dok:data:somb-2020-573",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Kommunestyrets konstatering av at dispensasjon for utbygging av vindkraftverk i Kjølberget ikke er bortfalt",
           "snippet": "Kommunestyrets konstatering av at dispensasjon for utbygging av vindkraftverk i Kjølberget ikke er bortfalt Kilde: 2020/573 — Sivilombudethttps://www.sivilombudet.no/uttalelser/kommunestyrets-konstate...",
-          "score": 43,
+          "score": 44,
           "matched_sections": [
             "lov:pbl§19-2",
             "lov:pbl§32-1"
@@ -12007,21 +12007,10 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende merknader.",
           "snippet": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombuds...",
-          "score": 43,
+          "score": 44,
           "matched_sections": [
             "lov:pbl§19-2",
             "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2008-08-2303-11",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak",
-          "snippet": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengel...",
-          "score": 43,
-          "matched_sections": [
-            "lov:pbl§32-3"
           ]
         },
         {
@@ -12036,25 +12025,13 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2013-13-1048-2",
+          "id": "dok:data:kdd-2008-08-2303-11",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving",
-          "snippet": "palegg-om-sikring-eller-riving-etter-plan--og-bygningsloven--31-3---sporsmal-om-rett-adressat/id2609697/ sourcename: KDD date: '2013' lastverified: '2026-02-23' status: gjeldende issuer: KDD caserefer...",
-          "score": 41,
+          "label": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak",
+          "snippet": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengel...",
+          "score": 42,
           "matched_sections": [
-            "lov:pbl§32-3"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2018-4398",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving",
-          "snippet": "Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving Kilde: 2018/4398 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsopp...",
-          "score": 40,
-          "matched_sections": [
-            "lov:pbl§32-1",
             "lov:pbl§32-3"
           ]
         },
@@ -12068,15 +12045,37 @@
           "matched_sections": []
         },
         {
-          "id": "dok:data:kdd-2014-14-1269-3",
+          "id": "dok:data:kdd-2013-13-1048-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
-          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14/...",
+          "label": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving",
+          "snippet": "palegg-om-sikring-eller-riving-etter-plan--og-bygningsloven--31-3---sporsmal-om-rett-adressat/id2609697/ sourcename: KDD date: '2013' lastverified: '2026-02-23' status: gjeldende issuer: KDD caserefer...",
+          "score": 40,
+          "matched_sections": [
+            "lov:pbl§32-3"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2018-4398",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving",
+          "snippet": "Manglende ulovlighetsoppfølging etter plan- og bygningsloven § 32-1 – klagerett og fylkesmennenes prøving Kilde: 2018/4398 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsopp...",
           "score": 39,
           "matched_sections": [
-            "lov:pbl§19-2",
+            "lov:pbl§32-1",
             "lov:pbl§32-3"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2019-1750",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid",
+          "snippet": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid Kilde: 2019/1750 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/ Manglende u...",
+          "score": 39,
+          "matched_sections": [
+            "lov:pbl§32-1"
           ]
         },
         {
@@ -12092,14 +12091,26 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2018-18-3013-2",
+          "id": "dok:data:kdd-2014-14-1269-3",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§§ 20-1 og 20-2 og SAK § 4-1 - Departementets tolking av søknadsplikt for innglassing av balkong, veranda mv. og forholdet til grad av utnytting - bruksareal (BRA)",
-          "snippet": "departementets-tolking-av-soknadsplikt-for-innglassing-av-balkong-veranda-mv.-og-forholdet-til-grad-av-utnytting---bruksareal-bra/id2626532/ sourcename: KDD date: '2018-01-01' lastverified: '2026-02-2...",
+          "label": "§ 20-1 - Om midlertidig bygning, konstruksjon eller anlegg",
+          "snippet": "Tilbakemelding-pa-henvendelse-om-midlertidig-bygning-konstruksjon-eller-anlegg/id2008989/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14/...",
           "score": 38,
           "matched_sections": [
-            "lov:pbl§19-2"
+            "lov:pbl§19-2",
+            "lov:pbl§32-3"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2024-5423",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommune 27. februar 2025. Sivilombudet konkluderer blant annet med at saksbehandlingstiden for ulovlighetsvarsler ikke er i tråd med forvaltningslovens krav. Kommunen må derfor vurdere hvilke tiltak som kan få ned restansene til et forsvarlig nivå, og Sivilombudet har bedt kommunen om å sende en redegjørelse.",
+          "snippet": "Avsluttende brev: Grimstad kommune – saksbehandlingstiden i byggesaksavdelingen og kommunens oppfølging av en konkret ulovlighetssak Avsluttende brev som ble sendt fra Sivilombudet til Grimstad kommun...",
+          "score": 38,
+          "matched_sections": [
+            "lov:pbl§32-1"
           ]
         },
         {
@@ -12111,17 +12122,6 @@
           "score": 37,
           "matched_sections": [
             "lov:pbl§32-1",
-            "lov:pbl§32-3"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2022-5706",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Søknad om endring av rammetillatelse til oppføring av enebolig",
-          "snippet": "Søknad om endring av rammetillatelse til oppføring av enebolig Kilde: 2022/5706 — Sivilombudethttps://www.sivilombudet.no/uttalelser/soknad-om-endring-av-rammetillatelse-til-oppforing-av-enebolig/ Søk...",
-          "score": 37,
-          "matched_sections": [
             "lov:pbl§32-3"
           ]
         }
@@ -12821,10 +12821,10 @@
       "top5_diversity": 0.25,
       "eckhoff_ndcg": 0.316,
       "eckhoff_score": 0.277,
-      "recall": 1.0,
-      "mrr": 0.333,
-      "findability": 1.0,
-      "gold_found": 2,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "findability": 0.0,
+      "gold_found": 0,
       "gold_total": 2,
       "docs": [
         {
@@ -13767,7 +13767,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 27-2 - Om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad",
           "snippet": "§ 27-2 - Om kommunen kan kreve ansvarserklæring for prosjektering av overvann ved rammesøknad Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KD...",
-          "score": 63,
+          "score": 62,
           "matched_sections": [
             "lov:pbl§21-2",
             "lov:sak10§5-1"
@@ -13831,7 +13831,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-9 - Om beregning av treårsfristen",
           "snippet": "departementet-besvarer-sporsmal-om-beregning-av-trearsfristen-i-plan--og-bygningsloven/id2631218/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 1...",
-          "score": 54,
+          "score": 53,
           "matched_sections": [
             "lov:pbl§21-2",
             "lov:pbl§21-4",
@@ -13844,7 +13844,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 28-1 og SAK § 5-4 - Kommunens adgang til å kreve dokumentasjon av sikkerhet mot fare ved søknad om fradeling ifm innløsning av festetomt",
           "snippet": "kommunens-adgang-til-a-kreve-dokumentasjon-av-sikkerhet-mot-fare-ved-soknad-om-fradeling-ifm-innlosning-av-festetomt/id2609590/ sourcename: KDD date: '2015-01-01' lastverified: '2026-02-23' status: gj...",
-          "score": 52,
+          "score": 51,
           "matched_sections": [
             "lov:pbl§21-2",
             "lov:sak10§5-1",
@@ -13898,7 +13898,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid",
           "snippet": "§ 21-7 og SAK10 §§ 7-1 og 7-2 - Departementet svarer på spørsmål om beregning av saksbehandlingstid Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse ...",
-          "score": 44,
+          "score": 43,
           "matched_sections": [
             "lov:pbl§21-2",
             "lov:pbl§21-4",
@@ -13956,7 +13956,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 28-1 - Om utbygging i fareområde",
           "snippet": "§ 28-1 - Om utbygging i fareområde Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohttps://www.re...",
-          "score": 56,
+          "score": 55,
           "matched_sections": [
             "lov:sak10§5-1",
             "lov:sak10§5-2",
@@ -14137,7 +14137,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-3 - Om nabovarsel i sameier",
           "snippet": "§ 21-3 - Om nabovarsel i sameier Kilde: https://www.regjeringen.no/no/dokumenter/-21-3-om-nabovarsel-i-sameier/id3051043/https://www.regjeringen.no/no/dokumenter/-21-3-om-nabovarsel-i-sameier/id305104...",
-          "score": 87,
+          "score": 86,
           "matched_sections": [
             "lov:pbl§21-3",
             "lov:sak10§5-2"
@@ -14201,7 +14201,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen",
           "snippet": "§ 21-3 - Om nabovarsel når mottaker er død og dødsboet eller boets adresse ikke fremgår av matrikkelen Kilde: https://www.regjeringen.no/no/dokumenter/-21-3-departementet-besvarer-sporsmal-om-nabovars...",
-          "score": 56,
+          "score": 55,
           "matched_sections": [
             "lov:pbl§21-3",
             "lov:sak10§5-2"
@@ -14222,7 +14222,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Virkningen av midlertidig bygge- og deleforbud for tidligere innsendt søknad om rammetillatelse – betydningen av om søknaden var «fullstendig»",
           "snippet": "Virkningen av midlertidig bygge- og deleforbud for tidligere innsendt søknad om rammetillatelse – betydningen av om søknaden var «fullstendig» Kilde: 2010/3235 — Sivilombudethttps://www.sivilombudet.n...",
-          "score": 49,
+          "score": 50,
           "matched_sections": [
             "lov:pbl§21-4",
             "lov:sak10§5-1",
@@ -14965,7 +14965,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Søknad om endring av rammetillatelse til oppføring av enebolig",
           "snippet": "Søknad om endring av rammetillatelse til oppføring av enebolig Kilde: 2022/5706 — Sivilombudethttps://www.sivilombudet.no/uttalelser/soknad-om-endring-av-rammetillatelse-til-oppforing-av-enebolig/ Søk...",
-          "score": 37,
+          "score": 38,
           "matched_sections": [
             "lov:pbl§21-4"
           ]
@@ -14982,17 +14982,6 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2023-23-5218",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning",
-          "snippet": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD....",
-          "score": 36,
-          "matched_sections": [
-            "lov:pbl§1-9"
-          ]
-        },
-        {
           "id": "dok:data:somb-2022-2305",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -15000,6 +14989,39 @@
           "snippet": "Frafall av rett etter byggetillatelse under klageinstansens behandling Kilde: 2022/2305 — Sivilombudethttps://www.sivilombudet.no/uttalelser/frafall-av-rett-etter-byggetillatelse-under-klageinstansens...",
           "score": 36,
           "matched_sections": []
+        },
+        {
+          "id": "dok:data:kdd-2019-19-5385-3",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 21-9 - Når 3-årsfristen for bortfall begynner å løpe",
+          "snippet": "tilbakemelding-pa-sporsmal-om-nar-3-arsfristen-for-bortfall-i-plan--og-bygningsloven--21-9-begynner-a-lope/id2692646/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: ...",
+          "score": 35,
+          "matched_sections": [
+            "lov:pbl§21-4"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2016-16-3588-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5",
+          "snippet": "departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/ sourcename: KDD date: '2016-01-01' las...",
+          "score": 35,
+          "matched_sections": [
+            "lov:pbl§21-4"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2024-24-1648",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier",
+          "snippet": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på re...",
+          "score": 33,
+          "matched_sections": [
+            "lov:pbl§21-4"
+          ]
         },
         {
           "id": "dok:data:somb-2006-1631",
@@ -15011,36 +15033,14 @@
           "matched_sections": []
         },
         {
-          "id": "dok:data:kdd-2024-24-1648",
+          "id": "dok:data:kdd-2023-23-5218",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier",
-          "snippet": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på re...",
+          "label": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning",
+          "snippet": "Om rettslig klageinteresse for miljøorganisasjoner i forbindelse med ulovlighetsoppfølgning Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD....",
           "score": 32,
           "matched_sections": [
-            "lov:pbl§21-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2019-19-5385-3",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 21-9 - Når 3-årsfristen for bortfall begynner å løpe",
-          "snippet": "tilbakemelding-pa-sporsmal-om-nar-3-arsfristen-for-bortfall-i-plan--og-bygningsloven--21-9-begynner-a-lope/id2692646/ sourcename: KDD date: '2019' lastverified: '2026-02-23' status: gjeldende issuer: ...",
-          "score": 32,
-          "matched_sections": [
-            "lov:pbl§21-4"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2016-16-3588-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 21-5 - Departementet besvarer spørsmål om hva kommunen kan gjøre dersom en særlovsmyndighet har avslått tiltaket etter særlovsregelverket - plan-og bygningsloven § 21-5",
-          "snippet": "departementet-besvarer-sporsmal-om-hva-kommunen-kan-gjore-dersom-en-sarlovsmyndighet-har-avslatt-etter-sarlovsregelverket--plan-og-bygningsloven--21-5/id2518937/ sourcename: KDD date: '2016-01-01' las...",
-          "score": 32,
-          "matched_sections": [
-            "lov:pbl§21-4"
+            "lov:pbl§1-9"
           ]
         },
         {
@@ -16246,7 +16246,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-2 Anmodning om omgjøring av endelig vedtak i klagesak - gnr 30 bnr 57 - Hvalstadåsen 38 i Asker kommune",
           "snippet": "gnr-30-bnr-57---hvalstadasen-38-i-asker-kommune/id2572825/ sourcename: KDD date: '2017' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 17/402-8 questionsummary: Vi viser til b...",
-          "score": 48,
+          "score": 49,
           "matched_sections": [
             "lov:pbl§29-2"
           ]
@@ -16257,7 +16257,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 26-1 - Departementet svarer på spørsmål om plan- og bygningsloven § 26-1 og forholdet til skjønnsmessige bestemmelser",
           "snippet": "Vi viser til brev av 24. november 2020, der Fylkesmannen nå Statsforvalteren ber departementet uttale seg om plan- og bygningsloven pbl. § 26-1 første punktum kan benyttes som avslagshjemmel der frade...",
-          "score": 44,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§29-2"
           ]
@@ -16312,7 +16312,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 31-3 Departementet besvarer spørsmål om pbl § 31-3 gjelder for offentlig veganlegg (vegbane, vegfylling mv)",
           "snippet": "Vi viser til din e-post datert 27. februar 2019. Spørsmålet er om kommunen kan bruke plan- og bygningsloven pbl. § 31-3 til å pålegge eier av en fylkesveg å sikre veganlegget, eventuelt bare vegfyllin...",
-          "score": 35,
+          "score": 36,
           "matched_sections": [
             "lov:pbl§29-2"
           ]
@@ -16325,17 +16325,6 @@
           "snippet": "tolking/id754174/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: '141967' questionsummary: 'Opprinnelig utgitt av: Kommunal- og moderniserin...",
           "score": 35,
           "matched_sections": []
-        },
-        {
-          "id": "dok:data:kdd-2012-12-994-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 29-4 - Om ledninger (private) i grunnen, vilkårsfastsettelse og krav til dokumentasjon",
-          "snippet": "Det vises til brev av 23. mars 2012. Departementet beklager meget sen tilbakemelding. Bærum kommune ber departementet redegjøre for hvordan plan- og bygningsloven pbl. § 29-4 skal anvendes i tilfeller...",
-          "score": 34,
-          "matched_sections": [
-            "lov:pbl§29-1"
-          ]
         },
         {
           "id": "dok:data:kdd-2022-22-4185-2",
@@ -16370,6 +16359,17 @@
           "score": 33,
           "matched_sections": [
             "lov:pbl§29-2"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2012-12-994-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 29-4 - Om ledninger (private) i grunnen, vilkårsfastsettelse og krav til dokumentasjon",
+          "snippet": "Det vises til brev av 23. mars 2012. Departementet beklager meget sen tilbakemelding. Bærum kommune ber departementet redegjøre for hvordan plan- og bygningsloven pbl. § 29-4 skal anvendes i tilfeller...",
+          "score": 33,
+          "matched_sections": [
+            "lov:pbl§29-1"
           ]
         },
         {
@@ -17024,11 +17024,11 @@
       "top5_diversity": 0.25,
       "eckhoff_ndcg": 0.316,
       "eckhoff_score": 0.352,
-      "recall": 0.0,
+      "recall": 1.0,
       "mrr": 0.0,
-      "findability": 0.0,
+      "findability": 1.0,
       "gold_found": 0,
-      "gold_total": 1,
+      "gold_total": 0,
       "docs": [
         {
           "id": "dok:data:sak10-id2922478",
@@ -17147,6 +17147,19 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-1 - Om søknadsplikt for avvikling av heis",
           "snippet": "§ 20-1 - Om søknadsplikt for avvikling av heis Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.noht...",
+          "score": 36,
+          "matched_sections": [
+            "lov:pbl§29-3",
+            "lov:tek17§12-1",
+            "lov:tek17§12-2"
+          ]
+        },
+        {
+          "id": "data:prop-122-l-2009-2010",
+          "type": "preparatory_work",
+          "eckhoff_label": "Forarbeid",
+          "label": "Prop. 122 L (2009-2010) — Endringer i plan- og bygningsloven (byggesaksdelen)",
+          "snippet": "Prop. 122 L 2009-2010 — Justeringer i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop-...",
           "score": 35,
           "matched_sections": [
             "lov:pbl§29-3",
@@ -17162,19 +17175,6 @@
           "snippet": "§ 21-7 - Svar på spørsmål om hva som skal betegnes som \"merknader\" i plan- og bygningsloven § 21-7 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse f...",
           "score": 35,
           "matched_sections": []
-        },
-        {
-          "id": "data:prop-122-l-2009-2010",
-          "type": "preparatory_work",
-          "eckhoff_label": "Forarbeid",
-          "label": "Prop. 122 L (2009-2010) — Endringer i plan- og bygningsloven (byggesaksdelen)",
-          "snippet": "Prop. 122 L 2009-2010 — Justeringer i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop-...",
-          "score": 34,
-          "matched_sections": [
-            "lov:pbl§29-3",
-            "lov:tek17§12-1",
-            "lov:tek17§12-2"
-          ]
         },
         {
           "id": "dok:data:kdd-2024-24-2555",
@@ -17273,22 +17273,22 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2022-22-2520-2",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Departementet svarer på spørsmål om definisjon av anneks og uthus",
-          "snippet": "Vi viser til e-post av 21. februar 2022 med spørsmål om forskjellen på anneks og uthus, og kva som er avgjerande for om eit bygg er til varig opphald eller ikkje. Departementet tek ikkje stilling til ...",
-          "score": 40,
-          "matched_sections": [
-            "lov:pbl§23-1"
-          ]
-        },
-        {
           "id": "dok:data:kdd-2014-14-5639-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
           "label": "Tilbakemelding på henvendelse om kommunenes ansvar for feil ansvarlig søker har gjort under byggesaksbehandlingen",
           "snippet": "Vi viser til brev av 14. august 2014. Det følger av henvendelsen at De representerte Ringebu kommune i forbindelse med en erstatningssak som var reist mot kommunen for påståtte feil begått i byggesaks...",
+          "score": 41,
+          "matched_sections": [
+            "lov:pbl§23-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2022-22-2520-2",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Departementet svarer på spørsmål om definisjon av anneks og uthus",
+          "snippet": "Vi viser til e-post av 21. februar 2022 med spørsmål om forskjellen på anneks og uthus, og kva som er avgjerande for om eit bygg er til varig opphald eller ikkje. Departementet tek ikkje stilling til ...",
           "score": 40,
           "matched_sections": [
             "lov:pbl§23-1"
@@ -17597,8 +17597,8 @@
       "recall": 1.0,
       "mrr": 1.0,
       "findability": 1.0,
-      "gold_found": 1,
-      "gold_total": 1,
+      "gold_found": 2,
+      "gold_total": 2,
       "docs": [
         {
           "id": "dok:data:kdd-2024-24-1648",
@@ -17606,7 +17606,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier",
           "snippet": "§ 12-1 - Søknadsplikt for reguleringspliktige landbruksveier Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på re...",
-          "score": 72,
+          "score": 71,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:sak10§4-1",
@@ -17645,7 +17645,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-3 tredje ledd - Fortøyning/oppankring av lekter- søknadsplikt etter plan og bygningsloven kap 20",
           "snippet": "Fortoyningoppankring-av-lekter--soknadsplikt-etter-plan-og-bygningsloven-kap-20/id2009296/ sourcename: KDD date: '2014-01-01' lastverified: '2026-02-23' status: gjeldende issuer: KDD casereference: 14...",
-          "score": 57,
+          "score": 56,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:sak10§4-1",
@@ -17722,7 +17722,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 20-6 - Om søknadsplikt for eiendomsendringer i konsesjonsgitte vindkraftområder og om SAK10 § 4-3",
           "snippet": "§ 20-6 - Om søknadsplikt for eiendomsendringer i konsesjonsgitte vindkraftområder og om SAK10 § 4-3 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse ...",
-          "score": 47,
+          "score": 46,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:sak10§4-1",
@@ -17748,7 +17748,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 4-3 - Støytiltak ved vegprosjekt unntatt søknadsplikt",
           "snippet": "§ 4-3 - Støytiltak ved vegprosjekt unntatt søknadsplikt Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeri...",
-          "score": 43,
+          "score": 42,
           "matched_sections": [
             "lov:pbl§20-1",
             "lov:sak10§4-1",
@@ -18274,7 +18274,7 @@
           "eckhoff_label": "Forarbeid",
           "label": "Prop. 64 L (2020-2021) — Endringer i plan- og bygningsloven, eierseksjonsloven og matrikkellova (eksisterende byggverk m.m.)",
           "snippet": "Prop. 64 L 2020-2021 — Eksisterende byggverk Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-64-l-20...",
-          "score": 54,
+          "score": 53,
           "matched_sections": [
             "lov:pbl§31-4"
           ]
@@ -18305,7 +18305,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 31-2 - Om relevansvurderingen av krav til automatisk slokkeanlegg ved etablering av nye boenheter på loft",
           "snippet": "§ 31-2 - Om relevansvurderingen av krav til automatisk slokkeanlegg ved etablering av nye boenheter på loft Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsut...",
-          "score": 46,
+          "score": 45,
           "matched_sections": [
             "lov:pbl§31-4"
           ]
@@ -18328,7 +18328,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving",
           "snippet": "palegg-om-sikring-eller-riving-etter-plan--og-bygningsloven--31-3---sporsmal-om-rett-adressat/id2609697/ sourcename: KDD date: '2013' lastverified: '2026-02-23' status: gjeldende issuer: KDD caserefer...",
-          "score": 42,
+          "score": 43,
           "matched_sections": [
             "lov:pbl§31-3"
           ]
@@ -18363,17 +18363,6 @@
           "matched_sections": []
         },
         {
-          "id": "dok:data:kdd-2024-24-744",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 20-9 - Om varigheten av midlertidige unntak",
-          "snippet": "§ 20-9 - Om varigheten av midlertidige unntak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohtt...",
-          "score": 35,
-          "matched_sections": [
-            "lov:pbl§31-4"
-          ]
-        },
-        {
           "id": "dok:data:sak10-id3077778",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
@@ -18382,6 +18371,17 @@
           "score": 34,
           "matched_sections": [
             "lov:sak10§19-3"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2024-24-744",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 20-9 - Om varigheten av midlertidige unntak",
+          "snippet": "§ 20-9 - Om varigheten av midlertidige unntak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes på regjeringen.nohtt...",
+          "score": 34,
+          "matched_sections": [
+            "lov:pbl§31-4"
           ]
         },
         {
@@ -18844,7 +18844,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 31-2 - Om tiltak på eksisterende bebyggelse",
           "snippet": "Vi viser til e-post fra Statens bygningstekniske etat datert 23. august 2010, der det stilles spørsmål om hvilke krav i bygningslovgivningen som gjelder ved tiltak på eksisterende bebyggelse, samt møt...",
-          "score": 46,
+          "score": 47,
           "matched_sections": [
             "lov:pbl§31-2"
           ]
@@ -19119,7 +19119,7 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan",
           "snippet": "§ 29-2 - Om visuelle kvaliteter, krav til avslagshjemmel, krav til begrunnelse og om bevaring i plan Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse...",
-          "score": 85,
+          "score": 84,
           "matched_sections": [
             "lov:pbl§31-1"
           ]
@@ -19283,8 +19283,8 @@
       ],
       "breadth": 0.75,
       "top5_diversity": 0.5,
-      "eckhoff_ndcg": 0.522,
-      "eckhoff_score": 0.584,
+      "eckhoff_ndcg": 0.538,
+      "eckhoff_score": 0.59,
       "recall": 1.0,
       "mrr": 0.333,
       "findability": 1.0,
@@ -19309,20 +19309,9 @@
           "eckhoff_label": "Forvaltningspraksis",
           "label": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent",
           "snippet": "§ 23-1 - Om kommunens adgang til å unnta fra krav om ansvarsrett ved søknad om etterfølgende tillatelse når foretaket som har utført arbeidet er konkurs eller ukjent Kilde: https://www.regjeringen.no/...",
-          "score": 70,
+          "score": 72,
           "matched_sections": [
             "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:kdd-2008-08-2303-11",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak",
-          "snippet": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengel...",
-          "score": 47,
-          "matched_sections": [
-            "lov:pbl§32-3"
           ]
         },
         {
@@ -19350,12 +19339,23 @@
           ]
         },
         {
-          "id": "dok:data:kdd-2013-13-1048-2",
+          "id": "dok:data:somb-2008-1561",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving",
-          "snippet": "palegg-om-sikring-eller-riving-etter-plan--og-bygningsloven--31-3---sporsmal-om-rett-adressat/id2609697/ sourcename: KDD date: '2013' lastverified: '2026-02-23' status: gjeldende issuer: KDD caserefer...",
-          "score": 43,
+          "label": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende merknader.",
+          "snippet": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombuds...",
+          "score": 44,
+          "matched_sections": [
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:kdd-2008-08-2303-11",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak",
+          "snippet": "§ 32-3 - Tilbakemelding på oppfølgingsspørsmål vedrørende innsendelse av revidert søknad i forbindelse med ulovlighetssak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengel...",
+          "score": 44,
           "matched_sections": [
             "lov:pbl§32-3"
           ]
@@ -19373,23 +19373,12 @@
           ]
         },
         {
-          "id": "dok:data:somb-2008-1561",
+          "id": "dok:data:kdd-2013-13-1048-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombudsmannen kom til at fylkesmannen ikke hadde rettslig grunnlag for stadfestelsen, og ba fylkesmannen om å foreta en fornyet vurdering. Fylkesmannen opphevet deretter kommunens vedtak og eget vedtak. Saken ble hjemvist til kommunen for ny behandling i tråd med ombudsmannens avsluttende merknader.",
-          "snippet": "Bygningsmyndighetenes adgang til å unnlate bruk av sanksjoner mot ulovlig byggetiltak Fylkesmannen i Finnmark stadfestet Karasjok kommunes vedtak om å unnlate å forfølge et ulovlig byggetiltak. Ombuds...",
+          "label": "§ 31-3 - Om hvem som er rett adressat for et pålegg om sikring eller riving",
+          "snippet": "palegg-om-sikring-eller-riving-etter-plan--og-bygningsloven--31-3---sporsmal-om-rett-adressat/id2609697/ sourcename: KDD date: '2013' lastverified: '2026-02-23' status: gjeldende issuer: KDD caserefer...",
           "score": 42,
-          "matched_sections": [
-            "lov:pbl§32-1"
-          ]
-        },
-        {
-          "id": "dok:data:somb-2023-2570",
-          "type": "document",
-          "eckhoff_label": "Forvaltningspraksis",
-          "label": "Beregning av tvangsmulkt ved innkreving etter ulovlighetsoppfølging – virkningen av utsatt iverksetting for pålegg om retting av tiltaket",
-          "snippet": "Beregning av tvangsmulkt ved innkreving etter ulovlighetsoppfølging – virkningen av utsatt iverksetting for pålegg om retting av tiltaket Kilde: 2023/2570 — Sivilombudethttps://www.sivilombudet.no/utt...",
-          "score": 40,
           "matched_sections": [
             "lov:pbl§32-3"
           ]
@@ -19407,58 +19396,69 @@
           ]
         },
         {
-          "id": "dok:data:somb-2012-823",
+          "id": "dok:data:kdd-2022-22-2641-4",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Pålegg om retting av ulovlig forhold – kommunen omgjorde eget vedtak under forberedende klagesaksbehandling og fylkesmannens senere vedtak ble nytt førsteinstansvedtak som det var klagerett på",
-          "snippet": "Pålegg om retting av ulovlig forhold – kommunen omgjorde eget vedtak under forberedende klagesaksbehandling og fylkesmannens senere vedtak ble nytt førsteinstansvedtak som det var klagerett på Kilde: ...",
+          "label": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak",
+          "snippet": "§ 32-1 og § 32-10 - Om ulovlighetsoppfølging og ansvarlige foretak Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fullstendig tekst finnes...",
           "score": 39,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
           ]
         },
         {
-          "id": "dok:data:kdd-2017-17-3005-2",
+          "id": "dok:data:kdd-2017-17-1486-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§§ 32-2, 32-3 og 32-4 - Departementet besvarer spørsmål om pbl. §§ 32-2, 32-3 og 32-4",
-          "snippet": "§§ 32-2, 32-3 og 32-4 - Departementet besvarer spørsmål om pbl. §§ 32-2, 32-3 og 32-4 Merk: Denne filen er en strukturert gjengivelse basert på offentlig tilgjengelig tolkningsuttalelse fra KDD. Fulls...",
+          "label": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging",
+          "snippet": "§ 21-10 - Om ferdigattest i forbindelse med ulovlighetsoppfølging Kilde: https://www.regjeringen.no/no/dokumenter/-21-10-tilbakemelding-pa-sporsmal-om-ferdigattest-pbl.--21-10-i-forbindelse-med-ulovli...",
           "score": 38,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
           ]
         },
         {
-          "id": "dok:data:kdd-2020-20-6894-2",
+          "id": "dok:data:somb-2024-197",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven §§ 32-3 og 32-4",
-          "snippet": "§§ 32-3 og 32-4 Departementet svarer på spørsmål om rett adressat for pålegg om opphør av bruk - plan- og bygningsloven §§ 32-3 og 32-4 Merk: Denne filen er en strukturert gjengivelse basert på offent...",
+          "label": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven",
+          "snippet": "Kommunens behandling og avslutning av en sak om mulige brudd på plan- og bygningsloven Kilde: 2024/197 — Sivilombudethttps://www.sivilombudet.no/uttalelser/kommunens-behandling-og-avslutning-av-en-sak...",
           "score": 38,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
           ]
         },
         {
-          "id": "dok:data:somb-2022-5706",
+          "id": "dok:data:kdd-2018-18-3286-2",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "Søknad om endring av rammetillatelse til oppføring av enebolig",
-          "snippet": "Søknad om endring av rammetillatelse til oppføring av enebolig Kilde: 2022/5706 — Sivilombudethttps://www.sivilombudet.no/uttalelser/soknad-om-endring-av-rammetillatelse-til-oppforing-av-enebolig/ Søk...",
-          "score": 38,
+          "label": "§ 32-1 - Om adgangen til å omgjøre en avgjørelse om å ikke forfølge ulovlighet",
+          "snippet": "sporsmal-om-adgangen-til-a-omgjore-en-avgjorelse-om-a-ikke-forfolge-ulovlighet-etter-plan--og-bygningsloven--32-1/id2613117/ sourcename: KDD date: '2018-01-01' lastverified: '2026-02-23' status: gjeld...",
+          "score": 37,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
           ]
         },
         {
-          "id": "dok:data:kdd-2023-23_5451",
+          "id": "dok:data:somb-2019-1750",
           "type": "document",
           "eckhoff_label": "Forvaltningspraksis",
-          "label": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1",
-          "snippet": "§§ 23-3 og 18-1 - Om § 23-3 er en selvstendig hjemmel for pålegg om retting, og om adgangen til å stille krav om bankgaranti etter § 18-1 Kilde: https://www.regjeringen.no/no/dokumenter/-23-3-og-18-1-...",
-          "score": 36,
+          "label": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid",
+          "snippet": "Manglende ulovlighetsoppfølging og lang saksbehandlingstid Kilde: 2019/1750 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-ulovlighetsoppfolging-og-lang-saksbehandlingstid/ Manglende u...",
+          "score": 37,
           "matched_sections": [
-            "lov:pbl§32-3"
+            "lov:pbl§32-1"
+          ]
+        },
+        {
+          "id": "dok:data:somb-2019-3688",
+          "type": "document",
+          "eckhoff_label": "Forvaltningspraksis",
+          "label": "Manglende oppfølging av ulovlighetsvarsler",
+          "snippet": "Manglende oppfølging av ulovlighetsvarsler Kilde: 2019/3688 — Sivilombudethttps://www.sivilombudet.no/uttalelser/manglende-oppfolging-av-ulovlighetsvarsler/ Manglende oppfølging av ulovlighetsvarsler ...",
+          "score": 37,
+          "matched_sections": [
+            "lov:pbl§32-1"
           ]
         }
       ]
@@ -19574,7 +19574,7 @@
           "eckhoff_label": "Rettspraksis",
           "label": "Overtredelsesgebyr og EMK — krav om uaktsomhet",
           "snippet": "HR-2021-797-A — Overtredelsesgebyr og EMK — krav om uaktsomhet Domstol: Høyesterett | Dato: 2021-04-15 | Resultat: Domfellelse Referanse: HR-2021-797-Ahttps://lovdata.no/avgjorelse/hr-2021-797-a Berør...",
-          "score": 58,
+          "score": 59,
           "matched_sections": [
             "lov:pbl§32-1",
             "lov:pbl§32-8",
@@ -19640,7 +19640,7 @@
           "eckhoff_label": "Rundskriv",
           "label": "Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven",
           "snippet": "Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven Merk: Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/rundskriv-h-0301/id279074/. NB: Sk...",
-          "score": 53,
+          "score": 54,
           "matched_sections": [
             "lov:pbl§32-1",
             "lov:pbl§32-8",
