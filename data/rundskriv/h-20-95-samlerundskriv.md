@@ -1,23 +1,35 @@
 ---
 id: h-20-95-samlerundskriv
 type: rundskriv
-title: "Rundskriv H-20/95 — Samlerundskriv for byggesaksbehandling"
-short_title: "H-20/95 Samlerundskriv"
-summary: >
-  Samlerundskriv som trekker sammen aktuelle emner fra eldre rundskriv
-  om byggesaksbehandling. Dekker søknadsplikt, avstandskrav og
-  saksbehandlingsrutiner.
+title: Rundskriv H-20/95 — Samlerundskriv for byggesaksbehandling
+short_title: H-20/95 Samlerundskriv
+summary: 'Samlerundskriv som trekker sammen aktuelle emner fra eldre rundskriv om byggesaksbehandling. Dekker søknadsplikt,
+  avstandskrav og saksbehandlingsrutiner.
+
+  '
 topics:
-  - saksbehandling
-  - soknadsplikt
+- saksbehandling
+- soknadsplikt
+- avstand-hovedregel
+- nabovarsling
 source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-2095/id107998/
 source_name: Regjeringen
-date: "1995-01-01"
-last_verified: "2026-02-23"
+date: '1995-01-01'
+last_verified: '2026-02-23'
 status: delvis_oppdatert
 related:
-  - pbl-20-1
-  - pbl-29-4
+- pbl-20-1
+- pbl-20-2
+- pbl-29-4
+- pbl-21-3
+- pbl-21-6
+- pbl-1-9
+conclusions:
+- Samlerundskrivet gir en samlet oversikt over byggesaksbehandlingen etter pbl 1985 — prinsippene er i stor grad videreført
+  i pbl 2008.
+- Grensedragning mellom søknadspliktige og ikke-søknadspliktige tiltak ble i 1995 fastsatt gjennom meldeplikt — nå erstattet
+  av søknadsfritak i SAK10 kap. 4.
+- 4-metersregelen (§ 29-4) og nabovarslingsplikten (§ 21-3) er videreført uendret.
 ---
 
 # Rundskriv H-20/95 — Samlerundskriv for byggesaksbehandling

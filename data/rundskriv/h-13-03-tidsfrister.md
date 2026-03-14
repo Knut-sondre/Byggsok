@@ -1,21 +1,29 @@
 ---
 id: h-13-03-tidsfrister
 type: rundskriv
-title: "Rundskriv H-13/03 — Lovendringer om tidsfrister i byggesaker"
-short_title: "H-13/03 Tidsfrister"
-summary: >
-  Innfører 12-ukers behandlingsfrist for byggesaker. Flere saker
-  behandles som enkle tiltak. Tidsfristbestemmelsene er videreført
-  i pbl 2008 § 21-7.
+title: Rundskriv H-13/03 — Lovendringer om tidsfrister i byggesaker
+short_title: H-13/03 Tidsfrister
+summary: 'Innfører 12-ukers behandlingsfrist for byggesaker. Flere saker behandles som enkle tiltak. Tidsfristbestemmelsene
+  er videreført i pbl 2008 § 21-7.
+
+  '
 topics:
-  - saksbehandling
+- saksbehandling
+- gebyr
 source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-1303/id109203/
 source_name: Regjeringen
-date: "2003-07-01"
-last_verified: "2026-02-23"
+date: '2003-07-01'
+last_verified: '2026-02-23'
 status: delvis_oppdatert
 related:
-  - pbl-21-7
+- pbl-21-7
+- pbl-21-2
+- pbl-21-4
+conclusions:
+- 12-ukersfristen løper fra det tidspunkt søknaden er komplett — kommunen har meldeplikt om mangler uten ugrunnet opphold.
+- Flere tiltak klassifiseres som «enkle tiltak» med kortere behandlingsfrist (3 uker), begrenset til saker uten dispensasjon
+  og uten nabomerknader som krever særskilt vurdering.
+- Bestemmelsene er videreført i pbl 2008 § 21-7 — prinsippene fra H-13/03 gjelder fortsatt.
 ---
 
 # Rundskriv H-13/03 — Lovendringer om tidsfrister i byggesaker

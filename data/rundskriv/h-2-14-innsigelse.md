@@ -1,31 +1,37 @@
 ---
 id: h-2-14-dispensasjon
 type: rundskriv
-title: "Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker etter plan- og bygningsloven"
-short_title: "H-2/14 Innsigelse"
-summary: >
-  Rundskrivet gir retningslinjer for bruk av innsigelse i plansaker. Relevant
-  for dispensasjon fordi det klargjør hvilke nasjonale og regionale interesser
-  som kan begrunne innsigelse — og dermed også begrense dispensasjonsadgangen.
-  Erstatter tidligere rundskriv T-2/09.
+title: Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker etter plan- og bygningsloven
+short_title: H-2/14 Innsigelse
+summary: 'Rundskrivet gir retningslinjer for bruk av innsigelse i plansaker. Relevant for dispensasjon fordi det klargjør
+  hvilke nasjonale og regionale interesser som kan begrunne innsigelse — og dermed også begrense dispensasjonsadgangen. Erstatter
+  tidligere rundskriv T-2/09.
+
+  '
 topics:
-  - innsigelse
-  - dispensasjon
-  - statlige interesser
-  - regionale interesser
-  - arealplanlegging
-  - strandsone
-  - jordvern
-  - naturmangfold
-  - kulturminner
+- innsigelse
+- dispensasjon
+- strandsone
+- naturfare
+- statlig-planlegging
 source_url: https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/
 source_name: Regjeringen
-date: "2014-02-17"
-last_verified: "2026-02-20"
+date: '2014-02-17'
+last_verified: '2026-02-20'
 status: gjeldende
 related:
-  - pbl-kap19
-  - spr-strandsonen
+- pbl-5-4
+- pbl-5-5
+- pbl-5-6
+- pbl-19-1
+- pbl-19-2
+- spr-strandsonen
+conclusions:
+- Innsigelse skal bare fremmes ved nasjonale eller vesentlige regionale interesser — kommunalt selvstyre tillegges vekt og
+  tidlig dialog foretrekkes fremfor innsigelse.
+- Innsigelsesgrunnene angir hva som er «nasjonale eller regionale interesser» i § 19-2 — negativ uttalelse fra innsigelsesmyndighet
+  tilsier stor varsomhet med dispensasjon i samme sak.
+- Rundskrivet erstatter T-2/09 som retningslinje for innsigelse og samordner statlige innsigelsesmyndigheters praksis.
 ---
 
 # Rundskriv H-2/14 — Retningslinjer for innsigelse i plansaker

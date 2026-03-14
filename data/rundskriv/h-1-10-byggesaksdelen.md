@@ -1,53 +1,61 @@
 ---
 id: h-1-10-byggesaksdelen
 type: rundskriv
-title: "Rundskriv H-1/10 — Ikraftsetting av byggesaksdelen i plan- og bygningsloven"
-short_title: "H-1/10 Byggesaksdelen"
-summary: >
-  Hovedrundskrivet for ny pbl byggesaksdel. Gjennomgår alle nye bestemmelser
-  som trådte i kraft 1. juli 2010: tiltaksbegrepet, søknadsplikt, unntak fra
-  søknadsplikt, ansvarsrett, ferdigattest og tilsyn. Eldre rundskriv etter
-  pbl 1985 gjelder fortsatt så langt de passer.
+title: Rundskriv H-1/10 — Ikraftsetting av byggesaksdelen i plan- og bygningsloven
+short_title: H-1/10 Byggesaksdelen
+summary: 'Hovedrundskrivet for ny pbl byggesaksdel. Gjennomgår alle nye bestemmelser som trådte i kraft 1. juli 2010: tiltaksbegrepet,
+  søknadsplikt, unntak fra søknadsplikt, ansvarsrett, ferdigattest og tilsyn. Eldre rundskriv etter pbl 1985 gjelder fortsatt
+  så langt de passer.
+
+  '
 topics:
-  - saksbehandling
-  - soknadsplikt
-  - unntak-soknadsplikt
-  - ansvarsrett
-  - ferdigattest
-  - tilsyn
+- saksbehandling
+- soknadsplikt
+- unntak-soknadsplikt
+- ansvarsrett
+- ferdigattest
+- tilsyn
+- tiltaksklasse
+- rammetillatelse
+- igangsettingstillatelse
 source_url: https://www.regjeringen.no/no/dokumenter/ikraftsetting-av-byggesaksdelen-i-plan--/id607665/
 source_name: Regjeringen
-date: "2010-06-22"
-last_verified: "2026-02-23"
+date: '2010-06-22'
+last_verified: '2026-02-23'
 status: gjeldende
 related:
-  - pbl-1-6
-  - pbl-20-1
-  - pbl-20-2
-  - pbl-20-3
-  - pbl-20-4
-  - pbl-20-5
-  - pbl-21-1
-  - pbl-21-2
-  - pbl-21-4
-  - pbl-21-6
-  - pbl-21-7
-  - pbl-21-9
-  - pbl-21-10
-  - pbl-22-1
-  - pbl-23-1
-  - pbl-23-3
-  - pbl-23-6
-  - pbl-23-7
-  - pbl-24-1
-  - pbl-24-2
-  - pbl-26-1
-  - pbl-29-1
-  - pbl-29-4
-  - pbl-29-5
-  - pbl-30-1
-  - pbl-31-1
-  - pbl-31-2
+- pbl-1-6
+- pbl-20-1
+- pbl-20-2
+- pbl-20-3
+- pbl-20-4
+- pbl-20-5
+- pbl-21-1
+- pbl-21-2
+- pbl-21-4
+- pbl-21-6
+- pbl-21-7
+- pbl-21-9
+- pbl-21-10
+- pbl-22-1
+- pbl-23-1
+- pbl-23-3
+- pbl-23-6
+- pbl-23-7
+- pbl-24-1
+- pbl-24-2
+- pbl-26-1
+- pbl-29-1
+- pbl-29-4
+- pbl-29-5
+- pbl-30-1
+- pbl-31-1
+- pbl-31-2
+conclusions:
+- Tiltaksbegrepet i § 1-6 er videre enn søknadsplikten i kap. 20 — alle tiltak er regulert av loven, men ikke alle er søknadspliktige.
+- Eldre rundskriv fra pbl 1985 er fortsatt aktuelle i den utstrekning de passer med pbl 2008 — de erstattes ikke av H-1/10
+  med mindre dette uttrykkelig fremgår.
+- Klagebehandling over byggesaker er delegert til Statsforvalteren (tidl. Fylkesmannen) og er ikke lenger departementets oppgave.
 ---
 
 # Rundskriv H-1/10 — Ikraftsetting av byggesaksdelen i plan- og bygningsloven

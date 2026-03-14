@@ -1,34 +1,46 @@
 ---
 id: ot-prp-32-2007-2008-dispensasjon
 type: forarbeid
-title: "Ot.prp. nr. 32 (2007-2008) — Om dispensasjon (kapittel 19)"
-short_title: "Ot.prp. nr. 32 (2007-2008) kap. 19"
-summary: >
-  Forarbeidene til plan- og bygningslovens dispensasjonsbestemmelser (kap. 19).
-  Proposisjonen drøfter de to kumulative vilkårene i § 19-2, «kan»-skjønnet,
-  relevante fordeler og ulemper, forholdet til plansystemet, og skillet mellom
-  dispensasjon fra planer og fra tekniske krav.
+title: Ot.prp. nr. 32 (2007-2008) — Om dispensasjon (kapittel 19)
+short_title: Ot.prp. nr. 32 (2007-2008) kap. 19
+summary: 'Forarbeidene til plan- og bygningslovens dispensasjonsbestemmelser (kap. 19). Proposisjonen drøfter de to kumulative
+  vilkårene i § 19-2, «kan»-skjønnet, relevante fordeler og ulemper, forholdet til plansystemet, og skillet mellom dispensasjon
+  fra planer og fra tekniske krav.
+
+  '
 document_type: ot-prp
-parliament_session: "2007-2008"
+parliament_session: 2007-2008
 topics:
-  - dispensasjon
-  - forarbeider
-  - kan-skjønn
-  - vesentlig tilsidesatt
-  - klart større
-  - personlige fordeler
-  - plankrav
-  - 100-metersbeltet
-  - kommunalt selvstyre
+- dispensasjon
+- fordel-ulempe-vurdering
+- strandsone
+- plankrav
+- saksbehandling
 source_url: https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/
 source_name: Regjeringen
-date: "2008-02-29"
-last_verified: "2026-02-20"
+date: '2008-02-29'
+last_verified: '2026-02-20'
 status: gjeldende
 related:
-  - pbl-kap19
-  - prop-169-l-2020-2021
-  - kdd-2024-dispensasjon-relevante-fordeler
+- pbl-19-1
+- pbl-19-2
+- pbl-19-3
+- pbl-19-4
+- pbl-1-1
+- pbl-1-8
+- prop-169-l-2020-2021
+- kdd-2024-dispensasjon-relevante-fordeler
+conclusions:
+- Dispensasjonsvilkårene i § 19-2 andre ledd er rettsanvendelsesskjønn som kan prøves fullt ut av domstolene — en bevisst
+  endring fra Rt. 2007 s. 257 (Trallfa-dommen) der hele § 7-vurderingen ble ansett som fritt skjønn.
+- 'Terskelen heves fra alminnelig interesseovervekt (gammel § 7) til kvalifisert interesseovervekt: fordelene må være «klart»
+  større enn ulempene. En marginal fordelsovervekt er ikke tilstrekkelig.'
+- Personlige hensyn (økonomi, helse, familie) er normalt irrelevante i dispensasjonsvurderingen; kun «helt spesielle sosialmedisinske»
+  hensyn kan unntaksvis tillegges vekt.
+- 'Hensynene bak bestemmelsen det dispenseres fra — og hensynene i § 1-1 — utgjør en absolutt skranke: de kan ikke bli «vesentlig
+  tilsidesatt». Vurderingen forutsetter konkret identifikasjon av hvilke hensyn som bærer.'
+- Selv om vilkårene er oppfylt har kommunen et fritt «kan»-skjønn om dispensasjon bør gis; dette skjønnet er kun begrenset
+  av de alminnelige forvaltningsrettslige krav til saklighet og forsvarlighet.
 ---
 
 # Ot.prp. nr. 32 (2007-2008) — Dispensasjonsbestemmelsene

@@ -1,40 +1,50 @@
 ---
 id: t-2-09-plandelen
 type: rundskriv
-title: "Rundskriv T-2/09 — Ikraftsetting av ny plandel i plan- og bygningsloven"
-short_title: "T-2/09 Plandelen"
-summary: >
-  Hovedrundskrivet for ny plandel i pbl 2008. Gjennomgår alle nye
-  planbestemmelser fra plandelen som trådte i kraft 1. juli 2009.
-  Dekker kommuneplan, reguleringsplan, hensynssoner, dispensasjon
-  og strandsonebestemmelsen.
+title: Rundskriv T-2/09 — Ikraftsetting av ny plandel i plan- og bygningsloven
+short_title: T-2/09 Plandelen
+summary: 'Hovedrundskrivet for ny plandel i pbl 2008. Gjennomgår alle nye planbestemmelser fra plandelen som trådte i kraft
+  1. juli 2009. Dekker kommuneplan, reguleringsplan, hensynssoner, dispensasjon og strandsonebestemmelsen.
+
+  '
 topics:
-  - plankrav
-  - strandsone
-  - dispensasjon
+- plankrav
+- strandsone
+- dispensasjon
+- reguleringsplan
+- kommuneplan
+- hensynssone
+- konsekvensutredning
 source_url: https://www.regjeringen.no/no/dokumenter/ikraftsetting-plandel-plan-bygningslov/id571076/
 source_name: Regjeringen
-date: "2009-06-23"
-last_verified: "2026-02-23"
+date: '2009-06-23'
+last_verified: '2026-02-23'
 status: gjeldende
 related:
-  - pbl-1-6
-  - pbl-1-8
-  - pbl-11-5
-  - pbl-11-7
-  - pbl-11-8
-  - pbl-11-9
-  - pbl-11-10
-  - pbl-11-11
-  - pbl-12-1
-  - pbl-12-4
-  - pbl-12-6
-  - pbl-12-7
-  - pbl-12-12
-  - pbl-12-14
-  - pbl-19-1
-  - pbl-19-2
-  - pbl-19-4
+- pbl-1-6
+- pbl-1-8
+- pbl-11-5
+- pbl-11-7
+- pbl-11-8
+- pbl-11-9
+- pbl-11-10
+- pbl-11-11
+- pbl-12-1
+- pbl-12-4
+- pbl-12-6
+- pbl-12-7
+- pbl-12-12
+- pbl-12-14
+- pbl-19-1
+- pbl-19-2
+- pbl-19-4
+conclusions:
+- 'Dispensasjonsvilkårene i § 19-2 er kumulative: hensynene bak bestemmelsen det dispenseres fra må ikke bli vesentlig tilsidesatt,
+  OG fordelene ved dispensasjon må være klart større enn ulempene.'
+- Hensynssoner (§ 11-8) er et nytt planverktøy i pbl 2008 som erstatter eldre båndleggingsbestemmelser — de kan brukes til
+  å ivareta fare, friluftsliv, infrastruktur og bevaring på tvers av arealformål.
+- Byggeforbudet i § 1-8 er videreført og skjerpet i ny pbl — avklaring av arealbruk i strandsonen skal primært skje gjennom
+  plan.
 ---
 
 # Rundskriv T-2/09 — Ikraftsetting av ny plandel i plan- og bygningsloven
