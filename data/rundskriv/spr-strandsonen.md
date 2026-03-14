@@ -25,7 +25,6 @@ related:
 - pbl-19-2
 - pbl-11-8
 - pbl-6-1
-- nml-kap2-prinsipper
 conclusions:
 - Dispensasjon fra § 1-8 (byggeforbud i 100-metersbeltet) krever at begge vilkårene i § 19-2 er oppfylt — jo høyere press
   på arealene (sone 1), desto strengere dispensasjonspraksis.

@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1483,
+    "total_nodes": 1484,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -56,7 +56,7 @@
     },
     "law_sections_with_documents": 268,
     "law_sections_without_documents": 221,
-    "themes": 52,
+    "themes": 53,
     "concepts": 88,
     "law_texts": 36,
     "regulation_texts": 36,
@@ -23592,6 +23592,13 @@
       "id": "tema:ferdigattest",
       "type": "theme",
       "label": "Ferdigattest",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:fordel-ulempe-vurdering",
+      "type": "theme",
+      "label": "Fordel Ulempe Vurdering",
       "description": "",
       "paragraphs": []
     },
@@ -59644,10 +59651,6 @@
       "document": "data:spr-strandsonen",
       "sections": [
         {
-          "id": "kap:nml-2-prinsipper",
-          "relation": "veileder"
-        },
-        {
           "id": "lov:pbl§1-8",
           "relation": "veileder"
         },
@@ -60552,7 +60555,8 @@
         }
       ],
       "themes": [
-        "tema:dispensasjon"
+        "tema:dispensasjon",
+        "tema:fordel-ulempe-vurdering"
       ],
       "concepts": []
     },
@@ -60631,7 +60635,8 @@
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:forvaltningsrett"
       ],
       "concepts": []
     },
@@ -65158,8 +65163,7 @@
   "paragraph_index": {
     "kap:nml-2-prinsipper": [
       "data:pbl-kap1",
-      "data:pbl-kap19",
-      "data:spr-strandsonen"
+      "data:pbl-kap19"
     ],
     "kap:pbl-1": [
       "data:pbl-kap19",
