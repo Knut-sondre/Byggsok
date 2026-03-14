@@ -16,6 +16,16 @@ Batch 2 (259 sivilombudet-filer) er LLM-klassifisert med topics, related
 og conclusions. Du skal nå lese et utvalg av disse filene og vurdere om
 klassifiseringen er juridisk korrekt — ikke bare om feltene finnes.
 
+### Viktig: Gjør vurderingen selv — ikke bruk API
+
+Du er allerede en LLM. Les dokumentene direkte med Read-verktøyet og
+gjør den semantiske vurderingen selv i denne chatten (eller via subagenter).
+**Ikke bruk `classify_documents.py` eller kall Anthropic API** — det er
+kostbart og unødvendig når du kan lese og vurdere direkte.
+
+For 41 filer som mangler conclusions: les teksten, skriv conclusions med
+Edit-verktøyet. For stikkprøven: les, vurder, reparer — alt i chatten.
+
 ### Hva som skal vurderes (semantisk, ikke strukturelt)
 
 For hvert dokument du leser, vurder:
