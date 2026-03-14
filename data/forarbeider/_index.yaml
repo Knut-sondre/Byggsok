@@ -30,13 +30,17 @@ documents:
       - dispensasjon
 
   - id: prop-169-l-2020-2021
-    title: "Prop. 169 L (2020-2021) — Endring av § 19-2"
+    title: "Prop. 169 L (2020-2021) — Regional plan, dispensasjon m.m."
     file: prop-169-l-2020-2021.md
     status: ferdig
     covers:
+      - pbl-kap8
+      - pbl-kap12
       - pbl-kap19
     topics:
       - dispensasjon
+      - reguleringsplan
+      - hensynssone
 
   - id: ot-prp-45-2007-2008
     title: "Ot.prp. nr. 45 (2007-2008) — Byggesaksdelen (kap. 20-32)"
@@ -117,11 +121,19 @@ documents:
     file: prop-122-l-2009-2010.md
     status: ferdig
     covers:
+      - pbl-kap20
+      - pbl-kap21
       - pbl-kap22
       - pbl-kap23
       - pbl-kap24
+      - pbl-kap25
     topics:
       - ansvarsrett
+      - tiltaksklasse
+      - ferdigattest
+      - midlertidig-brukstillatelse
+      - tilsyn
+      - soknadsplikt
 
 planned:
   - id: nou-2003-24
