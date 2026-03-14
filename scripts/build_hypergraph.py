@@ -886,13 +886,16 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
                 "md_path": md_path,
                 "all_topics": set(fm.get("topics", []) or []),
                 "all_law_sections": set(fm.get("law_sections", []) or []),
+                "all_related": set(fm.get("related", []) or []),
             }
         else:
-            # Merge topics and law_sections from this duplicate occurrence
+            # Merge topics, law_sections, and related from this duplicate occurrence
             for t in (fm.get("topics", []) or []):
                 docs_data[file_id]["all_topics"].add(t)
             for ls in (fm.get("law_sections", []) or []):
                 docs_data[file_id]["all_law_sections"].add(ls)
+            for r in (fm.get("related", []) or []):
+                docs_data[file_id]["all_related"].add(r)
 
     # Second pass: create nodes and hyperedges from deduplicated data
     doc_count = 0
@@ -921,6 +924,12 @@ def process_kdd_source(kdd_dir: Path, nodes: dict, hyperedges: list,
             if node_id is None:
                 continue
             section_ids.append(node_id)
+
+        # Also include curated `related` section refs (format: pbl-29-4 → lov:pbl§29-4)
+        for rel_ref in sorted(data.get("all_related", set())):
+            node_id = _kdd_law_section_to_node_id(rel_ref)
+            if node_id is not None and node_id not in section_ids:
+                section_ids.append(node_id)
 
         # Supplement with regex-based extraction from body text.
         # Frontmatter law_sections typically only lists primary sections;
