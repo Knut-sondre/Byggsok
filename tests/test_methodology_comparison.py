@@ -103,6 +103,8 @@ COMPARISON_CASES = [
             "dok:data:somb-2014-3266",       # Gulen kommunes strandsone-praksis
             "data:hr-2020-1869-a",           # HR: strandsone LNF-formål
             "data:ot-prp-32-2007-2008-dispensasjon",  # Forarbeid: dispensasjonsreglene
+            "dok:data:kdd-2024-24-3279",     # KDD: dispensasjon 100-metersbeltet VA-anlegg
+            "data:lb-2024-8424",             # LG: brygge Bærum — dispensasjon nedbygget strandsone
         ],
         "description": "Strandsone + dispensasjon — sammensatt spørsmål",
     },
