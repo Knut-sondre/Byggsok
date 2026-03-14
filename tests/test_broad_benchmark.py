@@ -545,7 +545,593 @@ CHAPTER_CASES = [
     },
 ]
 
-ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES + CHAPTER_CASES
+# ── Praktiske cases fra reelle brukerperspektiver ──
+# Fyller hull i tema- og kapitteldekning. Gold docs oppdages via loopen.
+PRACTICAL_CASES = [
+    # ── 45. Søknadsfritt men ulovlig ──
+    {
+        "question": "Som ansvarlig søker satte jeg opp en liten redskapsbod i tro om at den var unntatt søknadsplikt. Nå sier kommunen at den er i strid med reguleringsplanen og derfor ulovlig. Hvordan kan et søknadsfritt tiltak være ulovlig?",
+        "sections": ["lov:pbl§20-5", "lov:pbl§32-1", "lov:sak10§4-1"],
+        "themes": ["unntak-soknadsplikt", "ulovlighetsoppfoelging"],
+        "keywords": ["søknadsfritt", "ulovlig", "reguleringsplan", "bod"],
+        "gold_docs": [],
+        "description": "Søknadsfrihet vs planstrid — grunnleggende prinsipp",
+    },
+
+    # ── 46. Søke før reguleringsplan vedtatt ──
+    {
+        "question": "Vi planlegger et større utbyggingsprosjekt som krever ny detaljregulering. Kan vi søke om byggetillatelse før reguleringsplanen er endelig vedtatt, eller må vi vente til planen er godkjent?",
+        "sections": ["lov:pbl§12-1", "lov:pbl§21-4"],
+        "themes": ["plankrav"],
+        "keywords": ["detaljregulering", "byggetillatelse", "plankrav", "rekkefølge"],
+        "gold_docs": [],
+        "description": "Plankrav og rekkefølge — søknad før vedtatt plan",
+    },
+
+    # ── 47. Gammel reguleringsplan vs ny kommuneplan ──
+    {
+        "question": "Eiendommen min omfattes av en gammel reguleringsplan som tillater rekkehus, men i ny kommuneplan er området avsatt til grøntområde. Kan jeg fortsatt bygge rekkehus, eller stopper kommuneplanen det?",
+        "sections": ["lov:pbl§11-6", "lov:pbl§12-4", "lov:pbl§34-2"],
+        "themes": ["reguleringsplan", "kommuneplan"],
+        "keywords": ["reguleringsplan", "kommuneplan", "motstrid", "rettsvirkning"],
+        "gold_docs": [],
+        "description": "Plankonflikt — gammel reg.plan vs ny kommuneplan",
+    },
+
+    # ── 48. Tilbygg hytte i strandsonen ──
+    {
+        "question": "Hytta mi ble bygd før byggeforbudet i strandsonen kom. Nå ønsker jeg å bygge et lite tilbygg, 50 meter fra vannet. Trenger jeg dispensasjon selv om hytta allerede ligger innenfor 100-metersbeltet?",
+        "sections": ["lov:pbl§1-8", "lov:pbl§19-2", "lov:pbl§20-1"],
+        "themes": ["strandsone", "dispensasjon"],
+        "keywords": ["tilbygg", "hytte", "strandsone", "100-meter", "dispensasjon"],
+        "gold_docs": [],
+        "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon?",
+    },
+
+    # ── 49. LNF-område og gardsturisme ──
+    {
+        "question": "Jeg driver en gård i et LNF-område og vil starte et lite gartneri med kafé på eiendommen. Må kommuneplanen endres, eller kan jeg søke dispensasjon for å få dette til?",
+        "sections": ["lov:pbl§11-7", "lov:pbl§19-2"],
+        "themes": ["LNF-omraade", "dispensasjon"],
+        "keywords": ["LNF", "landbruk", "kafé", "dispensasjon", "næringsvirksomhet"],
+        "gold_docs": [],
+        "description": "LNF-bruk og dispensasjon — gardsturisme",
+    },
+
+    # ── 50. Fremtidig boligområde med tidsbegrensning ──
+    {
+        "question": "Kommuneplanens arealdel viser at deler av eiendommen min er satt av til 'framtidig boligområde etter 2030'. Betyr det at jeg ikke kan bygge noe der før år 2030?",
+        "sections": ["lov:pbl§11-7", "lov:pbl§11-8"],
+        "themes": ["kommuneplan", "hensynssone"],
+        "keywords": ["framtidig", "boligområde", "kommuneplan", "hensynssone"],
+        "gold_docs": [],
+        "description": "Kommuneplan — tidsbestemt arealformål",
+        "sparse": True,
+    },
+
+    # ── 51. Omregulere LNF til bolig ──
+    {
+        "question": "Hvordan kan jeg få omregulert jordet mitt fra LNF til boligformål i kommuneplanen? Kan jeg selv be kommunen vurdere å endre arealbruken på eiendommen min?",
+        "sections": ["lov:pbl§11-5", "lov:pbl§11-15"],
+        "themes": ["kommuneplan", "LNF-omraade"],
+        "keywords": ["omregulere", "LNF", "bolig", "kommuneplan", "innspill"],
+        "gold_docs": [],
+        "description": "Planprosess — innbyggerinitiativ til planendring",
+        "sparse": True,
+    },
+
+    # ── 52. Eldre reguleringsplan med formkrav ──
+    {
+        "question": "Reguleringsplanen fra 1985 sier at alle hus skal ha flatt tak, men de fleste naboene har valmet tak. Må jeg følge plankravet om flatt tak, eller kan jeg søke om å få bygge saltak?",
+        "sections": ["lov:pbl§12-4", "lov:pbl§19-2", "lov:pbl§34-2"],
+        "themes": ["reguleringsplan", "dispensasjon", "overgangsbestemmelser"],
+        "keywords": ["reguleringsplan", "flatt tak", "dispensasjon", "eldre plan"],
+        "gold_docs": [],
+        "description": "Eldre plan med utdaterte formkrav — dispensasjon",
+    },
+
+    # ── 53. Fremtidig vei gjennom tomt ──
+    {
+        "question": "Reguleringsplanen viser en fremtidig vei tvers gjennom tomta mi. Betyr det at jeg ikke kan sette opp garasje der nå?",
+        "sections": ["lov:pbl§12-4", "lov:pbl§15-2"],
+        "themes": ["reguleringsplan"],
+        "keywords": ["fremtidig", "vei", "båndlegging", "byggerett", "reguleringsplan"],
+        "gold_docs": [],
+        "description": "Båndlegging i reguleringsplan — byggerett vs fremtidig formål",
+    },
+
+    # ── 54. Bevaring av kulturmiljø ──
+    {
+        "question": "Jeg er ansvarlig søker for å rehabilitere et hus i et område regulert til bevaring av kulturmiljø. Må vi ha en spesiell tillatelse for å endre på fasaden, eller gjelder vanlige byggesaksregler her?",
+        "sections": ["lov:pbl§12-7", "lov:pbl§31-1"],
+        "themes": ["eksisterende-byggverk", "reguleringsplan"],
+        "keywords": ["bevaring", "kulturmiljø", "fasade", "rehabilitering"],
+        "gold_docs": [],
+        "description": "Verneverdi — bevaring kulturmiljø og fasadeendring",
+    },
+
+    # ── 55. Tolkning av planbestemmelse ──
+    {
+        "question": "Reguleringsplanen har uklare formuleringer om takfarge – den sier 'jordfarge' på tak. Kan vi bruke grå takstein som regnes som jordfarget, og hvem avgjør om det er innenfor planen?",
+        "sections": ["lov:pbl§12-4", "lov:pbl§12-7"],
+        "themes": ["reguleringsplan"],
+        "keywords": ["planbestemmelse", "tolkning", "takfarge", "jordfarge"],
+        "gold_docs": [],
+        "description": "Plantolkning — uklare estetiske bestemmelser",
+    },
+
+    # ── 56. Dele tomt uten planendring ──
+    {
+        "question": "Reguleringsplanen viser én stor tomt, men vi vil dele den i to mindre og bygge to boliger. Kan vi fravike planens tomteinndeling uten å endre selve planen?",
+        "sections": ["lov:pbl§12-7", "lov:pbl§26-1"],
+        "themes": ["reguleringsplan", "fradeling"],
+        "keywords": ["fradeling", "tomteinndeling", "reguleringsplan", "planendring"],
+        "gold_docs": [],
+        "description": "Fradeling vs reguleringsplan — tomteinndeling",
+    },
+
+    # ── 57. Plankrav for 10 boliger ──
+    {
+        "question": "Vi ønsker å bygge 10 eneboliger på en eiendom uten detaljregulering, men avsatt til boligformål i kommuneplanen. Kommunen sier vi må lage detaljregulering først. Gjelder det alltid?",
+        "sections": ["lov:pbl§12-1"],
+        "themes": ["plankrav", "reguleringsplan"],
+        "keywords": ["plankrav", "detaljregulering", "boligfelt", "større tiltak"],
+        "gold_docs": [],
+        "description": "Plankrav — når kreves detaljregulering (§12-1 tredje ledd)",
+    },
+
+    # ── 58. Utdatert plan som avslagsgrunnlag ──
+    {
+        "question": "En reguleringsplan fra 1995 gir utbyggingsrett, men politikerne mener planen er utdatert. Kan vi avslå en byggesøknad med begrunnelse at planen ikke lenger er aktuell, uten ny plan eller byggeforbud?",
+        "sections": ["lov:pbl§12-4", "lov:pbl§13-1"],
+        "themes": ["reguleringsplan"],
+        "keywords": ["utdatert", "reguleringsplan", "avslag", "byggesøknad", "utbyggingsrett"],
+        "gold_docs": [],
+        "description": "Planens gyldighet — kan utdatert plan gi avslag?",
+    },
+
+    # ── 59. Dispensasjon fra parkeringskrav ──
+    {
+        "question": "Reguleringsplanen krever et minimum antall parkeringsplasser for nye boliger. Prosjektet vårt er ved en togstasjon, og vi ønsker færre p-plasser enn planens krav. Kan vi få dispensasjon fra parkeringskravet?",
+        "sections": ["lov:pbl§19-2", "lov:pbl§12-7"],
+        "themes": ["dispensasjon", "parkering"],
+        "keywords": ["dispensasjon", "parkering", "reguleringsplan", "togstasjon"],
+        "gold_docs": [],
+        "description": "Dispensasjon fra parkeringskrav — kollektivnært",
+    },
+
+    # ── 60. Flere dispensasjoner vs planendring ──
+    {
+        "question": "Prosjektet vårt bryter med reguleringsplanen på flere punkter (både byggehøyde og utnyttelsesgrad). Kan vi søke om flere dispensasjoner på én gang, eller bør vi heller be om planendring?",
+        "sections": ["lov:pbl§19-2", "lov:pbl§12-14"],
+        "themes": ["dispensasjon", "reguleringsplan"],
+        "keywords": ["dispensasjon", "planendring", "byggehøyde", "utnyttelsesgrad"],
+        "gold_docs": [],
+        "description": "Grensedragning — flere dispensasjoner vs planendring",
+    },
+
+    # ── 61. Verneverdig bygård og energikrav ──
+    {
+        "question": "Vi rehabiliterer en gammel verneverdig bygård, men moderne energikrav vil ødelegge fasaden. Kan vi få dispensasjon fra isolasjons- og energieffektiviseringskravene av hensyn til byggets verneverdige fasade?",
+        "sections": ["lov:pbl§19-2", "lov:pbl§31-1", "lov:tek17§14-2"],
+        "themes": ["dispensasjon", "eksisterende-byggverk"],
+        "keywords": ["verneverdig", "energikrav", "dispensasjon", "fasade", "isolasjon"],
+        "gold_docs": [],
+        "description": "Verneverdi vs energikrav — dispensasjon TEK17",
+    },
+
+    # ── 62. Statsforvalter fraråder dispensasjon ──
+    {
+        "question": "Vi har søkt om dispensasjon fra reguleringsplanen. Statsforvalteren har frarådet dispensasjon. Kan kommunen likevel innvilge den, eller må de følge Statsforvalterens råd?",
+        "sections": ["lov:pbl§19-2", "lov:pbl§19-4"],
+        "themes": ["dispensasjon"],
+        "keywords": ["dispensasjon", "statsforvalter", "fraråde", "innvilge"],
+        "gold_docs": [],
+        "description": "Dispensasjon — statsforvalterens rolle og vekt",
+    },
+
+    # ── 63. Dispensasjon i etterkant for ulovlig tiltak ──
+    {
+        "question": "Jeg bygde en større terrasse enn det planen tillater uten å søke først. Kan jeg unngå riving ved å søke om dispensasjon i etterkant?",
+        "sections": ["lov:pbl§19-2", "lov:pbl§32-1", "lov:pbl§32-3"],
+        "themes": ["dispensasjon", "ulovlighetsoppfoelging"],
+        "keywords": ["dispensasjon", "etterkant", "ulovlig", "terrasse", "riving"],
+        "gold_docs": [],
+        "description": "Etterhåndsdispensasjon — ulovlig tiltak",
+    },
+
+    # ── 64. Gjenoppføring etter brann ──
+    {
+        "question": "Huset vårt brant ned i fjor. Kan vi gjenoppføre det slik det var uten en full byggesøknadsprosess, siden det sto et hus der fra før?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§31-2"],
+        "themes": ["eksisterende-byggverk", "soknadsplikt"],
+        "keywords": ["gjenoppføring", "brann", "søknadsplikt", "eksisterende"],
+        "gold_docs": [],
+        "description": "Gjenoppføring etter brann — søknadsplikt og krav",
+    },
+
+    # ── 65. Sammenslåing av leiligheter ──
+    {
+        "question": "Som ansvarlig søker for et borettslag som vil slå sammen to boliger til én: Må det søkes om bruksendring når to leiligheter slås sammen til én boenhet?",
+        "sections": ["lov:pbl§20-1", "lov:sak10§2-1"],
+        "themes": ["bruksendring", "soknadsplikt"],
+        "keywords": ["sammenslåing", "leilighet", "boenhet", "bruksendring"],
+        "gold_docs": [],
+        "description": "Bruksendring — sammenslåing av boenheter",
+    },
+
+    # ── 66. Kafé i bolig ──
+    {
+        "question": "Jeg vurderer å åpne en liten kafé i første etasje i huset mitt. Må jeg søke om bruksendring fra bolig til næringsformål?",
+        "sections": ["lov:pbl§20-1", "lov:sak10§2-1"],
+        "themes": ["bruksendring", "soknadsplikt"],
+        "keywords": ["kafé", "bruksendring", "bolig", "næring"],
+        "gold_docs": [],
+        "description": "Bruksendring bolig → næring — klassisk case",
+    },
+
+    # ── 67. Riving av garasje ──
+    {
+        "question": "Kan jeg rive en gammel, frittstående garasje på tomta mi uten å søke kommunen om tillatelse?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§20-5"],
+        "themes": ["soknadsplikt"],
+        "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
+        "gold_docs": [],
+        "description": "Riving og søknadsplikt — frittstående garasje",
+    },
+
+    # ── 68. Reklameskilt på fasade ──
+    {
+        "question": "Må vi søke kommunen om lov før vi monterer et stort reklameskilt på fasaden?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§30-3"],
+        "themes": ["soknadsplikt"],
+        "keywords": ["skilt", "reklame", "fasade", "søknadsplikt"],
+        "gold_docs": [],
+        "description": "Skilt og reklame — søknadsplikt §30-3",
+    },
+
+    # ── 69. Fjerning av bærende vegg ──
+    {
+        "question": "Kunden min vil fjerne en bærende vegg for å få en åpen stue. Må jeg som ansvarlig søker søke om tillatelse for å rive en bærende innervegg?",
+        "sections": ["lov:pbl§20-1"],
+        "themes": ["soknadsplikt"],
+        "keywords": ["bærende", "vegg", "konstruksjon", "søknadsplikt"],
+        "gold_docs": [],
+        "description": "Konstruktiv sikkerhet — bærende vegg søknadsplikt",
+    },
+
+    # ── 70. Støttemur i nabogrense ──
+    {
+        "question": "Trengs det byggetillatelse for en to meter høy støttemur i grensen mot naboen?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§29-4"],
+        "themes": ["soknadsplikt", "avstand-hovedregel", "terrenginngrep"],
+        "keywords": ["støttemur", "nabogrense", "avstand", "terreng"],
+        "gold_docs": [],
+        "description": "Terrenginngrep — støttemur og avstandskrav",
+    },
+
+    # ── 71. Ett-trinn vs to-trinn søknad ──
+    {
+        "question": "Hva er forskjellen på en ett-trinnssøknad og en søknad med rammetillatelse og igangsettingstillatelse? Når lønner det seg å bruke to trinn?",
+        "sections": ["lov:pbl§21-2", "lov:pbl§21-4"],
+        "themes": ["rammetillatelse", "igangsettingstillatelse"],
+        "keywords": ["ett-trinn", "rammetillatelse", "igangsettingstillatelse", "søknad"],
+        "gold_docs": [],
+        "description": "Søknadssystem — ett-trinn vs ramme+igangsetting",
+    },
+
+    # ── 72. Vilkår i byggetillatelse ──
+    {
+        "question": "Vi har fått byggetillatelse med flere vilkår, blant annet om å levere ekstra dokumentasjon før oppstart. Kan kommunen sette slike vilkår, og hva skjer hvis vi starter uten å oppfylle dem?",
+        "sections": ["lov:pbl§21-4"],
+        "themes": ["byggetillatelse"],
+        "keywords": ["vilkår", "byggetillatelse", "dokumentasjon", "oppstart"],
+        "gold_docs": [],
+        "description": "Vilkårslære — vilkår i byggetillatelse",
+    },
+
+    # ── 73. Naboprotester og søknadsbehandling ──
+    {
+        "question": "Naboen har protestert på byggesøknaden vår i nabovarselet. Betyr det at kommunen vil avslå søknaden, eller kan vi få tillatelse likevel?",
+        "sections": ["lov:pbl§21-3", "lov:pbl§21-4"],
+        "themes": ["nabovarsel"],
+        "keywords": ["nabovarsel", "protest", "merknader", "byggesøknad"],
+        "gold_docs": [],
+        "description": "Nabovarsel — effekt av naboprotester",
+    },
+
+    # ── 74. Saksbehandlingsfrist ──
+    {
+        "question": "Hvor lang tid har kommunen lov til å bruke på å behandle byggesøknaden min? Finnes det frister for saksbehandlingen?",
+        "sections": ["lov:pbl§21-7"],
+        "themes": ["saksbehandling"],
+        "keywords": ["saksbehandlingsfrist", "byggesøknad", "frist", "behandlingstid"],
+        "gold_docs": [],
+        "description": "Saksbehandlingsfrister — §21-7",
+    },
+
+    # ── 75. Mangelbrev fra kommunen ──
+    {
+        "question": "Vi fikk brev om at byggesøknaden vår har mangler og at saksbehandlingen er satt på pause. Hva betyr det, og hvor lang tid har vi på å rette opp manglene?",
+        "sections": ["lov:pbl§21-4", "lov:pbl§21-6"],
+        "themes": ["saksbehandling"],
+        "keywords": ["mangler", "søknad", "frist", "komplettering"],
+        "gold_docs": [],
+        "description": "Mangelbrev — kompletteringsfrist og konsekvens",
+    },
+
+    # ── 76. Klage på avslag ──
+    {
+        "question": "Byggesøknaden vår ble avslått av kommunen. Hvem kan vi klage til, og hvor lang frist har vi for å sende inn klage?",
+        "sections": ["lov:pbl§1-9"],
+        "themes": ["saksbehandling", "enkeltvedtak"],
+        "keywords": ["klage", "avslag", "statsforvalter", "klagefrist"],
+        "gold_docs": [],
+        "description": "Klage på byggesaksvedtak — frist og instans",
+    },
+
+    # ── 77. Naboklage på innvilget tillatelse ──
+    {
+        "question": "Vi har fått innvilget byggetillatelse. Er vedtaket endelig, eller kan naboer klage og stoppe prosjektet vårt?",
+        "sections": ["lov:pbl§21-4", "lov:pbl§1-9"],
+        "themes": ["nabovarsel", "enkeltvedtak"],
+        "keywords": ["klage", "tillatelse", "nabo", "vedtak", "rettskraft"],
+        "gold_docs": [],
+        "description": "Klagerett — naboklage på byggetillatelse",
+    },
+
+    # ── 78. Uanmeldt tilsyn ──
+    {
+        "question": "Kan kommunen ta en byggeplass på uanmeldt tilsyn uten å gi forhåndsvarsel, eller må de informere tiltakshaver først?",
+        "sections": ["lov:pbl§25-1", "lov:pbl§25-2"],
+        "themes": ["tilsyn"],
+        "keywords": ["tilsyn", "uanmeldt", "forhåndsvarsel", "byggeplass"],
+        "gold_docs": [],
+        "description": "Tilsyn — uanmeldt kontroll og forhåndsvarsel",
+    },
+
+    # ── 79. Privat avløpsløsning ──
+    {
+        "question": "Vi har bygd nytt hus uten offentlig avløp. Kommunen sier vi må installere minirenseanlegg. Er det påbudt med egen renseløsning når det ikke finnes kommunalt avløpsnett?",
+        "sections": ["lov:pbl§27-2"],
+        "themes": ["infrastruktur-tilknytning"],
+        "keywords": ["avløp", "minirenseanlegg", "privat", "renseløsning"],
+        "gold_docs": [],
+        "description": "Privat VA — avløpskrav uten kommunalt nett",
+    },
+
+    # ── 80. Adkomst for utrykningskjøretøy ──
+    {
+        "question": "Adkomsten til tomta vår er en smal, privat grusvei. Kan kommunen avslå byggesøknaden hvis ikke veien utbedres, av hensyn til brannbiler?",
+        "sections": ["lov:pbl§27-4", "lov:pbl§18-1"],
+        "themes": ["infrastruktur-tilknytning"],
+        "keywords": ["adkomst", "brannbil", "vei", "utrykningskjøretøy"],
+        "gold_docs": [],
+        "description": "Adkomstkrav — utrykningskjøretøy og byggetillatelse",
+    },
+
+    # ── 81. Tvangstilkobling kommunalt VA ──
+    {
+        "question": "Vi har privat brønn og septiktank på hytta. Nå har kommunen lagt vann- og avløpsledninger i området. Kan de tvinge oss til å koble til det kommunale nettet?",
+        "sections": ["lov:pbl§27-1", "lov:pbl§27-2"],
+        "themes": ["infrastruktur-tilknytning"],
+        "keywords": ["tilknytningsplikt", "kommunalt", "vann", "avløp", "brønn"],
+        "gold_docs": [],
+        "description": "Tilknytningsplikt — tvangstilkobling kommunalt VA",
+    },
+
+    # ── 82. Kvikkleire og byggetillatelse ──
+    {
+        "question": "Tomta vår ligger i et område med kvikkleire. Hvilke undersøkelser og tiltak kreves for at vi skal få byggetillatelse her?",
+        "sections": ["lov:pbl§28-1", "lov:tek17§7-3"],
+        "themes": ["naturfare"],
+        "keywords": ["kvikkleire", "grunnundersøkelse", "geoteknikk", "fare"],
+        "gold_docs": [],
+        "description": "Geoteknikk — kvikkleire og dokumentasjonskrav",
+    },
+
+    # ── 83. Skjemmende naboeienddom ──
+    {
+        "question": "Naboens eiendom ser ut som en skraphaug med bilvrak og rot. Kan kommunen pålegge ham å rydde opp på tomta si?",
+        "sections": ["lov:pbl§28-4"],
+        "themes": [],
+        "keywords": ["vedlikehold", "ubebygd", "areal", "pålegg", "skjemmende"],
+        "gold_docs": [],
+        "description": "Vedlikeholdsplikt ubebygd areal — §28-4",
+    },
+
+    # ── 84. Solforhold og nabobygg ──
+    {
+        "question": "Naboen har bygget et stort hus som skygger for sola i hagen vår. Er det lovlig? Tar ikke kommunen hensyn til solforhold for naboene?",
+        "sections": ["lov:pbl§29-1", "lov:pbl§29-2"],
+        "themes": [],
+        "keywords": ["sol", "skygge", "nabo", "estetikk", "hensyn"],
+        "gold_docs": [],
+        "description": "Solforhold og nabointeresser — §29-1/§29-2",
+    },
+
+    # ── 85. Estetikk som avslagsgrunnlag ──
+    {
+        "question": "Kan kommunen avslå en byggesøknad fordi det planlagte huset har en arkitektur som ikke passer inn i nabolaget?",
+        "sections": ["lov:pbl§29-2"],
+        "themes": [],
+        "keywords": ["estetikk", "arkitektur", "avslag", "tilpasning", "omgivelser"],
+        "gold_docs": [],
+        "description": "Estetikkravet §29-2 — arkitektonisk tilpasning",
+    },
+
+    # ── 86. Kjellerleilighet — dagslys og rømning ──
+    {
+        "question": "Jeg planlegger å innrede en kjellerleilighet, men kjelleren har bare små vinduer og ingen egen utgang. Finnes det krav til dagslys og rømningsvei som kan hindre godkjenning?",
+        "sections": ["lov:pbl§20-1", "lov:tek17§13-1", "lov:tek17§13-12"],
+        "themes": ["bruksendring"],
+        "keywords": ["kjeller", "dagslys", "rømningsvei", "oppholdsrom", "vinduer"],
+        "gold_docs": [],
+        "description": "Kjellerleilighet — TEK17 dagslys og rømning",
+    },
+
+    # ── 87. Anneks og brannkrav ──
+    {
+        "question": "Vi planlegger å bygge et anneks bare tre meter fra hovedhuset. Finnes det brannkrav som gjør at vi må bygge brannvegg eller øke avstanden?",
+        "sections": ["lov:pbl§29-4", "lov:tek17§11-4"],
+        "themes": ["brannsikkerhet", "avstand-hovedregel"],
+        "keywords": ["anneks", "brann", "brannvegg", "avstand", "branncelle"],
+        "gold_docs": [],
+        "description": "Brannsikkerhet — avstand mellom bygg og brannkrav",
+    },
+
+    # ── 88. Universell utforming nybygg ──
+    {
+        "question": "Må huset utformes med rullestolrampe og brede dører selv om ingen av beboerne er rullestolbrukere?",
+        "sections": ["lov:pbl§29-3", "lov:tek17§12-1"],
+        "themes": ["universell-utforming"],
+        "keywords": ["universell", "utforming", "rullestol", "tilgjengelighet"],
+        "gold_docs": [],
+        "description": "Universell utforming — krav til nye boliger",
+    },
+
+    # ── 89. Byggfeil og kommuneansvar ──
+    {
+        "question": "Det nye påbygget vårt lekket vann fra taket selv om kommunen godkjente byggesøknaden. Kan vi holde kommunen ansvarlig, eller er det bare entreprenøren som har ansvaret?",
+        "sections": ["lov:pbl§29-1", "lov:pbl§23-1"],
+        "themes": ["ansvarsrett"],
+        "keywords": ["byggfeil", "ansvar", "kommune", "entreprenør", "lekkasje"],
+        "gold_docs": [],
+        "description": "Ansvarsfordeling — kommune vs entreprenør ved byggfeil",
+    },
+
+    # ── 90. Uvanlig byggemetode ──
+    {
+        "question": "Vi vurderer å bygge huset med en uvanlig metode (f.eks. halmballer eller fraktcontainere). Kan kommunen nekte en slik løsning selv om vi dokumenterer at alle tekniske krav oppfylles?",
+        "sections": ["lov:pbl§29-1", "lov:tek17§2-2"],
+        "themes": [],
+        "keywords": ["uvanlig", "byggemetode", "dokumentasjon", "funksjonsbasert"],
+        "gold_docs": [],
+        "description": "Innovasjon — funksjonsbaserte krav og uvanlige løsninger",
+    },
+
+    # ── 91. Driftsbygning i landbruket ──
+    {
+        "question": "Jeg skal bygge et nytt fjøs på gården. Gjelder de vanlige byggesøknadsreglene for driftsbygninger i landbruket, eller finnes det forenklede regler?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§30-1", "lov:sak10§4-3"],
+        "themes": [],
+        "keywords": ["driftsbygning", "landbruk", "fjøs", "unntak", "søknadsplikt"],
+        "gold_docs": [],
+        "description": "Landbruksbygg — forenklede regler for driftsbygninger",
+    },
+
+    # ── 92. Midlertidig brakke under renovering ──
+    {
+        "question": "Mens vi pusser opp huset, vil vi bo i en brakke på tomta i ca seks måneder. Må vi søke om lov til å ha en midlertidig brakkebolig på eiendommen?",
+        "sections": ["lov:pbl§20-1", "lov:pbl§30-5"],
+        "themes": ["midlertidig-tiltak"],
+        "keywords": ["brakke", "midlertidig", "renovering", "bolig"],
+        "gold_docs": [],
+        "description": "Midlertidig bolig under renovering — §30-5",
+    },
+
+    # ── 93. Fritidsbolig som helårsbolig ──
+    {
+        "question": "Hytta vår ligger i et område regulert til fritidsbebyggelse. Kan vi folkeregistrere oss der og bo i hytta fast hele året, eller er det ulovlig?",
+        "sections": ["lov:pbl§20-1", "lov:sak10§2-1", "lov:pbl§12-4"],
+        "themes": ["bruksendring", "reguleringsplan"],
+        "keywords": ["fritidsbolig", "helårsbolig", "bruksendring", "folkeregistrere"],
+        "gold_docs": [],
+        "description": "Fritidsbolig til helårsbolig — bruksendring og plan",
+    },
+
+    # ── 94. Tilbakevirkende krav — rekkverk ──
+    {
+        "question": "Kommunen har gitt oss pålegg om å høyne rekkverket på den gamle verandaen vår fordi det ikke oppfyller dagens høydekrav. Må vi bygge om rekkverket selv om verandaen har vært slik i 60 år?",
+        "sections": ["lov:pbl§31-3", "lov:pbl§31-4"],
+        "themes": ["eksisterende-byggverk"],
+        "keywords": ["rekkverk", "pålegg", "tilbakevirkende", "eldre", "krav"],
+        "gold_docs": [],
+        "description": "Tilbakevirkende krav — §31-3/§31-4 på eksisterende bygg",
+    },
+
+    # ── 95. Heis i eldre boligblokk ──
+    {
+        "question": "Boligblokka vår fra 1970 mangler heis. Kan eldre beboere kreve at borettslaget installerer heis på grunn av reglene om universell utforming?",
+        "sections": ["lov:pbl§31-4", "lov:tek17§12-1"],
+        "themes": ["universell-utforming", "eksisterende-byggverk"],
+        "keywords": ["heis", "universell", "utforming", "boligblokk", "ettermontering"],
+        "gold_docs": [],
+        "description": "UU og eksisterende bygg — heis i eldre blokk",
+    },
+
+    # ── 96. Lovlig da bygd, nye regler nå ──
+    {
+        "question": "Eneboligen vår ble godkjent og oppført på 1980-tallet. Nå klager en nabo på at huset ligger for nær veien etter dagens regler. Kan kommunen kreve endringer når huset var lovlig da det ble bygd?",
+        "sections": ["lov:pbl§31-1"],
+        "themes": ["eksisterende-byggverk"],
+        "keywords": ["lovlig", "oppført", "nye regler", "tilbakevirkende", "avstand"],
+        "gold_docs": [],
+        "description": "Rettslig lovlighet over tid — lovlig da bygd",
+    },
+
+    # ── 97. Oppgradering gammel hytte ──
+    {
+        "question": "Hvilke krav gjelder når vi pusser opp en gammel hytte fra 1975 med dårlig isolasjon? Må hele hytta oppgraderes til dagens standard dersom vi vil bruke den mer om vinteren?",
+        "sections": ["lov:pbl§31-2", "lov:pbl§31-4"],
+        "themes": ["eksisterende-byggverk"],
+        "keywords": ["oppgradering", "hytte", "isolasjon", "standard", "vedlikehold"],
+        "gold_docs": [],
+        "description": "Oppgradering eksisterende — grensen for krav etter §31-2",
+    },
+
+    # ── 98. Falleferdig bygning ──
+    {
+        "question": "Det står en falleferdig, tom bygning i nabolaget vårt som er skjemmende og potensielt farlig. Kan kommunen pålegge eieren å sikre eller rive den?",
+        "sections": ["lov:pbl§31-5", "lov:pbl§28-4"],
+        "themes": [],
+        "keywords": ["falleferdig", "sikring", "riving", "pålegg", "farlig"],
+        "gold_docs": [],
+        "description": "Sikring og riving — §31-5 falleferdige bygninger",
+    },
+
+    # ── 99. Vernet hus og vindusbytte ──
+    {
+        "question": "Huset vårt er fra 1850 og regulert til bevaring. Vi ønsker å bytte ut de gamle vinduene med nye kopier. Må vi søke om lov før vi skifter vinduene i et vernet bygg?",
+        "sections": ["lov:pbl§31-1", "lov:pbl§12-7"],
+        "themes": ["eksisterende-byggverk", "reguleringsplan"],
+        "keywords": ["vernet", "bevaring", "vindu", "bytte", "søknadsplikt"],
+        "gold_docs": [],
+        "description": "Vern og vedlikehold — vindusskifte i bevaringsverdig bygg",
+    },
+
+    # ── 100. Ulovlig garasje i 10 år ──
+    {
+        "question": "Vi har oppdaget et ulovlig oppført garasjebygg som har stått i 10 år. Kan vi pålegge eieren å rive det nå, eller er det for sent å gripe inn?",
+        "sections": ["lov:pbl§32-1", "lov:pbl§32-3"],
+        "themes": ["ulovlighetsoppfoelging"],
+        "keywords": ["ulovlig", "garasje", "foreldelse", "riving", "pålegg"],
+        "gold_docs": [],
+        "description": "Ulovlighetsoppfølging — foreldelse og tidsfrist",
+    },
+
+    # ── 101. Etterfølgende søknad etter ulovlig bygging ──
+    {
+        "question": "Jeg satte opp en bod uten å søke, men angrer nå. Bør jeg melde fra til kommunen og søke om tillatelse i ettertid, eller risikerer jeg gebyr uansett?",
+        "sections": ["lov:pbl§32-1", "lov:pbl§20-1", "lov:pbl§32-8"],
+        "themes": ["ulovlighetsoppfoelging", "soknadsplikt"],
+        "keywords": ["etterfølgende", "søknad", "ulovlig", "overtredelsesgebyr"],
+        "gold_docs": [],
+        "description": "Etterfølgende søknad — selvmelding av ulovlig tiltak",
+    },
+
+    # ── 102. Ny eier arver ulovlig tiltak ──
+    {
+        "question": "En ny huseier har 'arvet' et ulovlig bygget tiltak fra forrige eier. Må den nye eieren stå ansvarlig og risikere gebyr?",
+        "sections": ["lov:pbl§32-1", "lov:pbl§32-8"],
+        "themes": ["ulovlighetsoppfoelging"],
+        "keywords": ["ny eier", "arvet", "ulovlig", "ansvar", "overtredelsesgebyr"],
+        "gold_docs": [],
+        "description": "Eieransvar — ny eier av eiendom med ulovlig tiltak",
+    },
+]
+
+ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES + CHAPTER_CASES + PRACTICAL_CASES
 
 
 # ── Search methods ──
