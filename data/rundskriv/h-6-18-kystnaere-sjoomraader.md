@@ -1,24 +1,35 @@
 ---
 id: h-6-18-kystnaere-sjoomraader
 type: rundskriv
-title: "Rundskriv H-6/18 — Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder"
-short_title: "H-6/18 Kystnære sjøområder"
-summary: >
-  Samordning av pbl med sektorlovgivning i kystnære sjøområder.
-  Kommuneplanens arealdel i sjø, strandsoneforvaltning og
-  100-metersbeltet. Streng praksis ved dispensasjoner.
+title: Rundskriv H-6/18 — Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder
+short_title: H-6/18 Kystnære sjøområder
+summary: 'Samordning av pbl med sektorlovgivning i kystnære sjøområder. Kommuneplanens arealdel i sjø, strandsoneforvaltning
+  og 100-metersbeltet. Streng praksis ved dispensasjoner.
+
+  '
 topics:
-  - strandsone
-  - plankrav
+- strandsone
+- plankrav
+- reguleringsplan
+- kommuneplan
+- dispensasjon
 source_url: https://www.regjeringen.no/en/documents/h-618--laws-and-guidelines-for-planning-and-resource-utilisation-in-coastal-marine-areas/id2616581/
 source_name: Regjeringen
-date: "2018-09-28"
-last_verified: "2026-02-23"
+date: '2018-09-28'
+last_verified: '2026-02-23'
 status: gjeldende
 related:
-  - pbl-1-8
-  - pbl-11-7
-  - pbl-12-5
+- pbl-1-8
+- pbl-11-7
+- pbl-12-5
+- pbl-19-1
+- pbl-19-2
+- pbl-11-8
+conclusions:
+- Avklaring av arealbruk i strandsonen og kystnære sjøområder skal skje gjennom arealplan — ikke gjennom dispensasjon fra
+  § 1-8.
+- Kommuneplanens arealdel kan fastsette arealformål i sjøområder ut til én nautisk mil utenfor grunnlinjen etter § 11-7.
+- Streng dispensasjonspraksis gjelder i 100-metersbeltet — differensiert etter press på arealene i tråd med SPR strandsonen.
 ---
 
 # Rundskriv H-6/18 — Lover og retningslinjer for planlegging og ressursutnytting i kystnære sjøområder

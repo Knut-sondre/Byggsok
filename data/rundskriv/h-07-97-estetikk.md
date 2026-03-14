@@ -1,21 +1,32 @@
 ---
 id: h-07-97-estetikk
 type: rundskriv
-title: "Rundskriv H-07/97 — Om endringer av estetikkbestemmelser i plan- og bygningsloven"
-short_title: "H-07/97 Estetikk"
-summary: >
-  Estetiske hensyn skal vektlegges sterkere i byggesaker. Kommunen
-  vurderer god byggeskikk lokalt — ingen statlig standard.
-  Pbl 1985 § 74 nr. 2 tilsvarer pbl 2008 § 29-2.
+title: Rundskriv H-07/97 — Om endringer av estetikkbestemmelser i plan- og bygningsloven
+short_title: H-07/97 Estetikk
+summary: 'Estetiske hensyn skal vektlegges sterkere i byggesaker. Kommunen vurderer god byggeskikk lokalt — ingen statlig
+  standard. Pbl 1985 § 74 nr. 2 tilsvarer pbl 2008 § 29-2.
+
+  '
 topics:
-  - estetikk
+- estetikk
+- plankrav
+- saksbehandling
 source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-0797/id108136/
 source_name: Regjeringen
-date: "1997-01-01"
-last_verified: "2026-02-23"
+date: '1997-01-01'
+last_verified: '2026-02-23'
 status: delvis_oppdatert
 related:
-  - pbl-29-2
+- pbl-29-2
+- pbl-29-1
+- pbl-11-9
+- pbl-12-7
+conclusions:
+- Begrepet «god byggeskikk» i § 29-2 skal defineres lokalt av kommunen — det finnes ingen nasjonal standard.
+- Estetikkvurderingen etter § 29-2 er rettsanvendelsesskjønn, ikke fritt forvaltningsskjønn — kommunen må begrunne vurderingen
+  konkret og den kan overprøves av klageinstansen.
+- Kommunen kan fastsette konkrete estetikkrav i reguleringsplan (§ 12-7) og i kommuneplanens arealdel (§ 11-9) som supplement
+  til lovens generelle regel.
 ---
 
 # Rundskriv H-07/97 — Om endringer av estetikkbestemmelser i plan- og bygningsloven
