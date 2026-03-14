@@ -676,17 +676,18 @@ class HypergraphQuery:
         """
         base = Path(__file__).resolve().parent.parent
         cache: dict[str, str] = {}
-        for node in self._nodes_by_type.get("document", []):
-            content_path = node.get("content_path")
-            if not content_path:
-                continue
-            fp = base / content_path
-            if not fp.exists():
-                continue
-            raw = fp.read_text(encoding="utf-8")
-            clean = re.sub(r'[#*_\[\]()>`]', '', raw)
-            clean = re.sub(r'\s+', ' ', clean).strip()
-            cache[node["id"]] = clean
+        for node_type in ("document",):
+            for node in self._nodes_by_type.get(node_type, []):
+                content_path = node.get("content_path")
+                if not content_path:
+                    continue
+                fp = base / content_path
+                if not fp.exists():
+                    continue
+                raw = fp.read_text(encoding="utf-8")
+                clean = re.sub(r'[#*_\[\]()>`]', '', raw)
+                clean = re.sub(r'\s+', ' ', clean).strip()
+                cache[node["id"]] = clean
         return cache
 
     def _get_search_text(self, node: dict) -> str:
@@ -1625,7 +1626,7 @@ class HypergraphQuery:
         theme_ids: list[str] | None = None,
         *,
         keywords: list[str] | None = None,
-        limit: int = 15,
+        limit: int = 18,
         top_n_full_content: int = 5,
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
