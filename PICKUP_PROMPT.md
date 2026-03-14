@@ -172,17 +172,31 @@ Spesialiserte uttalelser om byggesaksforskriften.
 
 - Katalog: data/tolkningsuttalelser/sak10/
 - Dokumenttypens rolle: Departementet TOLKER SAK10-§§
-- Kostnad: ~$0.60 med Sonnet
+
+**VIKTIG — klassifiseringsmetode:**
+Bruk IKKE Anthropic API / ANTHROPIC_API_KEY. Ingen ekstern API trengs.
+Claude Code ER en LLM — bruk agenter (subagenter) til å lese og
+klassifisere dokumentene direkte:
+
+1. Start parallelle agenter (f.eks. 3-5 stk med ~5-9 filer hver)
+2. Hver agent leser filene, identifiserer primære §§, temaer og
+   konklusjoner basert på dokumentinnholdet
+3. Agenten returnerer klassifiseringsresultater som JSON
+4. Hovedkonteksten validerer mot gyldige §§ og skriver frontmatter
+
+Denne metoden gir semantisk kvalitet (forstår innhold, skiller
+primær fra sekundær relevans) uten API-kostnad. Regex-ekstraksjon
+alene er IKKE tilstrekkelig — den fanger bare §§ nevnt i tittel,
+ikke §§ som er sentralt tema i dokumentets innhold.
 
 #### Totalplan
 
-| Batch | Type | Filer | Kostnad | Impact |
-|-------|------|-------|---------|--------|
-| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ~$2 | Moderat |
-| 2 | Sivilombudet | 259 | ~$6 | **Høy** — 259 nye kilder synlige |
-| 3 | KDD uten koblinger | 563 | ~$13 | **Svært høy** — hovedkilden |
-| 4 | SAK10-tolkningsuttalelser | 27 | ~$0.60 | Moderat |
-| **Totalt** | **Alle** | **931** | **~$22** | **Transformativt** |
+| Batch | Type | Filer | Metode | Impact |
+|-------|------|-------|--------|--------|
+| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ API | Moderat |
+| 2 | Sivilombudet | 259 | ✅ API | **Høy** |
+| 3 | KDD uten koblinger | 703 | ✅ Regex + agenter | **Svært høy** |
+| 4 | SAK10-tolkningsuttalelser | 27 | **Agenter** | Moderat |
 
 Etter hver batch: gold doc refresh + benchmark-verifisering.
 
