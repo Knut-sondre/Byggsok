@@ -185,7 +185,363 @@ ECKHOFF_CASES = [
     },
 ]
 
-ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES
+# ── Chapter-coverage cases (1 per uncovered PBL chapter) ──
+# Generated to ensure all PBL chapters have benchmark representation.
+# Chapters marked sparse=True have few docs in the graph.
+CHAPTER_CASES = [
+    # ── 20. Kap 2 — Kart og geodata ──
+    {
+        "question": "Må jeg levere kart og situasjonsplan når jeg søker om byggetillatelse?",
+        "sections": ["lov:pbl§2-1", "lov:pbl§2-3"],
+        "themes": [],
+        "keywords": ["kart", "situasjonsplan", "geodata", "søknad"],
+        "gold_docs": [
+            "dok:data:kdd-2016-16-5325-2",    # Krav til grunnundersøkelser §28-1
+            "dok:data:sak10-id3025750",        # Registrering tiltak unntatt søknadsplikt
+        ],
+        "description": "Kap 2: kart- og dokumentasjonskrav ved byggesøknad",
+        "sparse": True,
+    },
+
+    # ── 21. Kap 3 — Oppgaver og myndighet i planleggingen ──
+    {
+        "question": "Hvem bestemmer over arealbruken i kommunen — kommunen selv eller staten?",
+        "sections": ["lov:pbl§3-3", "lov:pbl§3-5"],
+        "themes": [],
+        "keywords": ["planmyndighet", "kommune", "stat", "arealbruk"],
+        "gold_docs": [
+            "dok:data:somb-2023-5332",         # Trondheim-praksis om dispensasjon
+            "dok:data:somb-2024-246",           # Statsforvalteren praksisomlegging
+        ],
+        "description": "Kap 3: kommunal vs statlig planmyndighet",
+        "sparse": True,
+    },
+
+    # ── 22. Kap 4 — Konsekvensutredning ──
+    {
+        "question": "Må det gjøres konsekvensutredning for det nye boligfeltet kommunen planlegger?",
+        "sections": ["lov:pbl§4-2", "lov:pbl§4-3"],
+        "themes": [],
+        "keywords": ["konsekvensutredning", "planprogram", "ROS-analyse"],
+        "gold_docs": [
+            "dok:data:somb-2015-3565",         # Manglende KU i kommuneplan
+            "dok:data:somb-2022-1343",         # KU av alternative lokaliteter
+            "dok:data:somb-2017-1921",         # Detaljreg som avviker fra arealdel
+        ],
+        "description": "Kap 4: når kreves konsekvensutredning",
+    },
+
+    # ── 23. Kap 5 — Medvirkning i planleggingen ──
+    {
+        "question": "Kan jeg som nabo klage på en ny reguleringsplan som tar utsikten min?",
+        "sections": ["lov:pbl§5-1", "lov:pbl§5-4"],
+        "themes": [],
+        "keywords": ["medvirkning", "høring", "innsigelse", "reguleringsplan"],
+        "gold_docs": [
+            "dok:data:somb-2022-1303",         # Krav til medvirkning ved endring
+            "dok:data:somb-2023-5626",         # Byggegrense mot sjø
+            "data:hr-2021-1975-a",             # IKEA Vestby — innsigelse
+        ],
+        "description": "Kap 5: medvirkning og klagerett i plansaker",
+    },
+
+    # ── 24. Kap 6 — Statlige planretningslinjer ──
+    {
+        "question": "Kan staten overstyre kommunens arealplan med egne planretningslinjer?",
+        "sections": ["lov:pbl§6-1", "lov:pbl§6-3"],
+        "themes": [],
+        "keywords": ["statlig", "planretningslinjer", "arealplan", "overstyre"],
+        "gold_docs": [
+            "data:hr-2021-1975-a",             # IKEA Vestby — statlig planbestemmelse
+            "data:spr-strandsonen",            # Statlige planretningslinjer strandsone
+        ],
+        "description": "Kap 6: statlig overstyring av kommunal planlegging",
+    },
+
+    # ── 25. Kap 7 — Regional planstrategi ──
+    {
+        "question": "Hva er en regional planstrategi og påvirker den kommunens planer?",
+        "sections": ["lov:pbl§7-1"],
+        "themes": [],
+        "keywords": ["regional", "planstrategi", "fylkeskommune"],
+        "gold_docs": [
+            "dok:data:kdd-2025-samtykke-regional-planbestemmelse",  # Samtykke regional planbestemmelse
+        ],
+        "description": "Kap 7: regional planstrategi",
+        "sparse": True,
+    },
+
+    # ── 26. Kap 8 — Regional plan og planbestemmelse ──
+    {
+        "question": "Kan fylkeskommunens regionale plan hindre kommunen i å tillate utbygging?",
+        "sections": ["lov:pbl§8-1", "lov:pbl§8-5"],
+        "themes": [],
+        "keywords": ["regional", "plan", "planbestemmelse", "utbygging"],
+        "gold_docs": [
+            "dok:data:kdd-2025-samtykke-regional-planbestemmelse",  # Regional planbestemmelse og dispensasjon
+            "dok:data:kdd-2016-16-2137",       # Kommunedelplan planbestemmelser
+        ],
+        "description": "Kap 8: regional plans rettsvirkning",
+    },
+
+    # ── 27. Kap 9 — Interkommunalt plansamarbeid ──
+    {
+        "question": "Kan to nabokommuner lage en felles reguleringsplan for et industriområde på grensen?",
+        "sections": ["lov:pbl§9-1"],
+        "themes": [],
+        "keywords": ["interkommunalt", "plansamarbeid", "felles", "reguleringsplan"],
+        "gold_docs": [
+            "dok:data:somb-2007-1423",         # Dispensasjon fra reguleringsplikten
+        ],
+        "description": "Kap 9: interkommunalt plansamarbeid",
+        "sparse": True,
+    },
+
+    # ── 28. Kap 10 — Kommunal planstrategi ──
+    {
+        "question": "Må kommunen vedta ny planstrategi etter hvert kommunevalg?",
+        "sections": ["lov:pbl§10-1"],
+        "themes": [],
+        "keywords": ["kommunal", "planstrategi", "vedta", "kommunevalg"],
+        "gold_docs": [
+            "dok:data:somb-2023-5332",         # Trondheim-praksis — dispensasjon
+        ],
+        "description": "Kap 10: kommunal planstrategi",
+        "sparse": True,
+    },
+
+    # ── 29. Kap 11 — Kommuneplan ──
+    {
+        "question": "Kan jeg bygge på en tomt som i kommuneplanen er avsatt til friområde?",
+        "sections": ["lov:pbl§11-5", "lov:pbl§11-6", "lov:pbl§11-7"],
+        "themes": [],
+        "keywords": ["kommuneplan", "arealdel", "arealformål", "friområde"],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-797",        # Dispensasjon fra plangrunnlag
+            "dok:data:somb-2017-1921",         # Detaljreg avviker fra arealdel
+            "dok:data:somb-2021-894",          # Krav om reguleringsplan
+            "data:rt-2004-1092",               # Eierseksjonering og kommuneplan
+        ],
+        "description": "Kap 11: kommuneplanens arealdel og byggerett",
+    },
+
+    # ── 30. Kap 12 — Reguleringsplan ──
+    {
+        "question": "Kan kommunen nekte meg å bygge fordi det strider mot reguleringsplanen?",
+        "sections": ["lov:pbl§12-1", "lov:pbl§12-4", "lov:pbl§12-7"],
+        "themes": ["reguleringsplan"],
+        "keywords": ["reguleringsplan", "rettsvirkning", "bestemmelser", "nekte"],
+        "gold_docs": [
+            "dok:data:somb-2024-284",          # Rettsvirkninger tomtegrenser
+            "dok:data:somb-2021-2112",         # Tolkning reguleringsplan — bindende tomtegrenser
+            "dok:data:somb-2018-3829",         # Gyldighet av planbestemmelse
+            "dok:data:kdd-2024-24-1648",       # Søknadsplikt for reguleringspliktige landbruksveier
+        ],
+        "description": "Kap 12: reguleringsplanens rettsvirkning",
+    },
+
+    # ── 31. Kap 13 — Midlertidig forbud mot tiltak ──
+    {
+        "question": "Kommunen har lagt ned midlertidig byggeforbud i vårt område. Hvor lenge kan det vare?",
+        "sections": ["lov:pbl§13-1"],
+        "themes": [],
+        "keywords": ["midlertidig", "forbud", "byggeforbud", "varighet"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1069",       # Frist for vedtak av midlertidig forbud
+            "dok:data:somb-2013-2962",         # Midlertidig forbuds virkning
+            "data:rt-2002-683",                # Vassøy Canning — midlertidig forbud
+        ],
+        "description": "Kap 13: midlertidig forbud mot tiltak — varighet",
+    },
+
+    # ── 32. Kap 14 — Konsekvensutredninger etter annet lovverk ──
+    {
+        "question": "Må det gjøres konsekvensutredning for naturmangfold ved et utbyggingsprosjekt?",
+        "sections": ["lov:pbl§14-1", "lov:pbl§14-2"],
+        "themes": [],
+        "keywords": ["konsekvensutredning", "naturmangfold", "utredning"],
+        "gold_docs": [
+            "data:rt-2007-281",                # KU — manglende utredning som ugyldighetsgrunn
+            "dok:data:somb-2022-3102",         # Mangelfull NML-vurdering i reguleringsplan
+            "dok:data:somb-2011-1327",         # Manglende NML-vurdering reindrift
+        ],
+        "description": "Kap 14: konsekvensutredning og naturmangfold",
+    },
+
+    # ── 33. Kap 15 — Innløsning og ekspropriasjon ──
+    {
+        "question": "Kan kommunen tvinge meg til å selge eiendommen for å gjennomføre reguleringsplanen?",
+        "sections": ["lov:pbl§15-2", "lov:pbl§15-3"],
+        "themes": [],
+        "keywords": ["innløsning", "ekspropriasjon", "erstatning", "reguleringsplan"],
+        "gold_docs": [
+            "dok:data:somb-2011-870-2",        # Krav om innløsning
+            "data:rt-2010-1056",               # Drangedal — innløsning regulert til offentlig formål
+            "data:rt-1998-416",                # Jordsameiedommen — erstatning
+            "data:h-14-02-ekspropriasjon",     # Rundskriv: ekspropriasjon
+        ],
+        "description": "Kap 15: ekspropriasjon og innløsning",
+    },
+
+    # ── 34. Kap 16 — Utbyggingsavtaler ──
+    {
+        "question": "Kan kommunen kreve at utbygger betaler for offentlig infrastruktur gjennom en utbyggingsavtale?",
+        "sections": ["lov:pbl§16-1", "lov:pbl§16-3"],
+        "themes": [],
+        "keywords": ["utbyggingsavtale", "infrastruktur", "rekkefølgekrav"],
+        "gold_docs": [
+            "dok:data:kdd-2021-21-3943",       # Rekkefølgekrav gjennom avtale
+            "dok:data:somb-2015-1194",         # Kommunedelplan med utbyggingsavtaler
+            "data:hr-2021-953-a",              # Mortensrud — grenser for rekkefølgekrav
+            "data:h-05-02-utbyggingsavtaler",  # Rundskriv: utbyggingsavtaler
+        ],
+        "description": "Kap 16: utbyggingsavtaler og rekkefølgekrav",
+    },
+
+    # ── 35. Kap 17 — Opparbeidelsesplikt ──
+    {
+        "question": "Må jeg bygge vei og legge vann og avløp til tomten før jeg kan bygge hus?",
+        "sections": ["lov:pbl§17-1"],
+        "themes": ["infrastruktur-tilknytning"],
+        "keywords": ["opparbeidelse", "vei", "vann", "avløp"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1487",       # Midlertidig utsettelse opparbeidelsesplikt
+            "dok:data:kdd-2021-21-3943",       # Rekkefølgekrav gjennom avtale
+            "data:h-01-06-opparbeidelse",      # Rundskriv: opparbeidingsreglene
+        ],
+        "description": "Kap 17: opparbeidelsesplikt for vei, vann og avløp",
+    },
+
+    # ── 36. Kap 18 — Refusjon av utgifter til veg, vann og avløp ──
+    {
+        "question": "Kan kommunen kreve at jeg betaler for veien som er bygget forbi tomten min?",
+        "sections": ["lov:pbl§18-1", "lov:pbl§18-3"],
+        "themes": [],
+        "keywords": ["refusjon", "vei", "vann", "avløp", "opparbeidelse"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1487",       # Midlertidig utsettelse opparbeidelsesplikt
+            "dok:data:kdd-2022-22-732-2",      # Opparbeiding hovedledninger
+            "dok:data:somb-2012-2705",         # Kommunal overtakelse vei/VA
+            "data:hr-2024-2308-a",             # Skårersletta — refusjon
+        ],
+        "description": "Kap 18: refusjon av infrastrukturkostnader",
+    },
+
+    # ── 37. Kap 22 — Sentral godkjenning ──
+    {
+        "question": "Trenger håndverkerfirmaet sentral godkjenning for å jobbe med byggesaken min?",
+        "sections": ["lov:pbl§22-1"],
+        "themes": ["ansvarsrett"],
+        "keywords": ["sentral", "godkjenning", "foretak", "ansvarsrett"],
+        "gold_docs": [
+            "dok:data:kdd-2016-16-5523-2",     # Sentral godkjenning ifm. avslag
+            "dok:data:kdd-2023-23-1820",       # Kommunens adgang unnta ansvarsrett
+            "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
+        ],
+        "description": "Kap 22: sentral godkjenning av foretak",
+    },
+
+    # ── 38. Kap 23 — Ansvar i byggesaker ──
+    {
+        "question": "Hvem er ansvarlig hvis det blir feil i byggeprosjektet — tiltakshaver eller foretaket?",
+        "sections": ["lov:pbl§23-1", "lov:pbl§23-3", "lov:pbl§23-8"],
+        "themes": ["ansvarsrett"],
+        "keywords": ["ansvar", "foretak", "tiltakshaver", "ansvarsrett"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1820",       # Kommunens adgang unnta ansvarsrett
+            "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
+            "dok:data:sak10-id2548448",        # Ansvarlig søkers samordningsansvar
+            "data:hr-2020-312-a",              # Bori III — ansvarlig søker
+        ],
+        "description": "Kap 23: ansvar i byggesaker",
+    },
+
+    # ── 39. Kap 24 — Kvalitetssikring og kontroll ──
+    {
+        "question": "Når kreves uavhengig kontroll av byggeprosjektet mitt?",
+        "sections": ["lov:pbl§24-1", "lov:pbl§24-2"],
+        "themes": [],
+        "keywords": ["uavhengig", "kontroll", "prosjektering", "kvalitetssikring"],
+        "gold_docs": [
+            "dok:data:kdd-2018-18-1449-2",     # Forhåndsvarsel uavhengig kontroll
+            "dok:data:sak10-id2548448",        # Ansvarlig søkers samordningsansvar
+            "data:h-1-10-byggesaksdelen",      # Rundskriv: byggesaksdelen
+        ],
+        "description": "Kap 24: uavhengig kontroll av byggeprosjekter",
+    },
+
+    # ── 40. Kap 25 — Tilsyn ──
+    {
+        "question": "Kan kommunen føre tilsyn med huset mitt uten at jeg har søkt om noe?",
+        "sections": ["lov:pbl§25-1", "lov:pbl§25-2"],
+        "themes": ["tilsyn"],
+        "keywords": ["tilsyn", "eksisterende", "byggverk", "kommunen"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-4688-3",     # Tilsyn med flomveier
+            "dok:data:somb-2024-682",          # Kommunens avslutning av tilsynssak
+            "dok:data:kdd-2022-22-3218-4",     # Sakkyndig bistand tilsyn
+        ],
+        "description": "Kap 25: kommunalt tilsyn med eksisterende byggverk",
+    },
+
+    # ── 41. Kap 26 — Opprettelse og endring av eiendom ──
+    {
+        "question": "Kan jeg dele fra en del av tomten min og selge den som egen eiendom?",
+        "sections": ["lov:pbl§26-1"],
+        "themes": [],
+        "keywords": ["fradeling", "tomt", "eiendom", "oppdeling"],
+        "gold_docs": [
+            "dok:data:kdd-2017-17-1557-2",     # Dokumentasjon ved fradeling
+            "dok:data:kdd-2018-18-3560-2",     # Vurdering av restareal ved fradeling
+            "dok:data:kdd-2022-22-5204-4",     # Vilkår fradeling anleggseiendom
+            "dok:data:kdd-2024-24_562",        # Søknadsplikt opprettelse punktfeste
+        ],
+        "description": "Kap 26: fradeling og opprettelse av eiendom",
+    },
+
+    # ── 42. Kap 33 — Gebyr ──
+    {
+        "question": "Hvor mye kan kommunen kreve i gebyr for behandling av byggesaken min?",
+        "sections": ["lov:pbl§33-1"],
+        "themes": [],
+        "keywords": ["gebyr", "byggesak", "selvkost", "kommunen"],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-4130",       # Klageadgang på gebyr
+            "dok:data:kdd-2023-23-5028",       # Tilleggsgebyr for merarbeid
+            "dok:data:somb-2015-947",          # Gebyrforskrift uten fraviksmulighet
+            "dok:data:somb-2012-1166",         # Brudd dokumentasjonskrav gebyr
+        ],
+        "description": "Kap 33: gebyrer for byggesaksbehandling",
+    },
+
+    # ── 43. Kap 34 — Overgangsbestemmelser ──
+    {
+        "question": "Gjelder den gamle reguleringsplanen fra 1985 fortsatt under ny plan- og bygningslov?",
+        "sections": ["lov:pbl§34-2", "lov:pbl§34-4"],
+        "themes": [],
+        "keywords": ["overgangsbestemmelse", "gammel", "plan", "rettsvirkning"],
+        "gold_docs": [
+            "dok:data:somb-2011-2155",         # Overgangsbestemmelsene plansaker
+            "dok:data:kdd-2011-11-751-2",      # §34-4 overgangsbestemmelse
+            "dok:data:somb-2014-2809",         # Byggeforbudet strandsone — eldre reguleringsplaner
+            "data:rt-2005-18",                 # Bygdøy Sjøbad — eldre reguleringsplaner
+        ],
+        "description": "Kap 34: overgangsbestemmelser og eldre planer",
+    },
+
+    # ── 44. Kap 35 — Sluttbestemmelser ──
+    {
+        "question": "Hvilke lover ble endret da den nye plan- og bygningsloven trådte i kraft?",
+        "sections": [],
+        "themes": [],
+        "keywords": ["endringer", "annet", "lovverk", "ikrafttreden"],
+        "gold_docs": [],
+        "description": "Kap 35: sluttbestemmelser (ingen §§ i graf)",
+        "sparse": True,
+    },
+]
+
+ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES + CHAPTER_CASES
 
 
 # ── Search methods ──
