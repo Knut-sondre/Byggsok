@@ -19,11 +19,16 @@ topics:
   - strandsone
   - medvirkning
   - plankrav
-  - hensynssoner
+  - hensynssone
   - arealformaal
   - konsekvensutredning
-  - planprosess
   - rekkefolgekrav
+  - saksbehandling
+  - statlig-planlegging
+  - utbyggingsavtale
+  - refusjon
+  - LNF-omraade
+  - midlertidig-forbud
 source_url: https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/
 source_name: Regjeringen
 date: '2008-02-15'
@@ -31,26 +36,76 @@ last_verified: '2026-03-14'
 status: gjeldende
 related:
   - pbl-1-1
+  - pbl-1-5
+  - pbl-1-6
   - pbl-1-8
+  - pbl-1-9
   - pbl-3-1
+  - pbl-3-2
+  - pbl-3-3
+  - pbl-3-4
+  - pbl-3-5
+  - pbl-3-7
+  - pbl-4-1
+  - pbl-4-2
+  - pbl-4-3
   - pbl-5-1
+  - pbl-5-2
+  - pbl-5-4
+  - pbl-5-5
+  - pbl-5-6
+  - pbl-6-1
+  - pbl-6-2
+  - pbl-6-3
+  - pbl-6-4
+  - pbl-7-1
+  - pbl-8-1
+  - pbl-8-5
+  - pbl-9-1
   - pbl-10-1
   - pbl-11-1
+  - pbl-11-2
+  - pbl-11-3
   - pbl-11-5
+  - pbl-11-6
   - pbl-11-7
   - pbl-11-8
   - pbl-11-9
   - pbl-11-10
   - pbl-11-11
+  - pbl-11-12
+  - pbl-11-13
+  - pbl-11-14
   - pbl-12-1
   - pbl-12-2
   - pbl-12-3
+  - pbl-12-4
   - pbl-12-5
+  - pbl-12-6
   - pbl-12-7
   - pbl-12-8
+  - pbl-12-9
+  - pbl-12-10
   - pbl-12-11
   - pbl-12-12
+  - pbl-12-13
   - pbl-12-14
+  - pbl-12-15
+  - pbl-13-1
+  - pbl-13-2
+  - pbl-13-3
+  - pbl-14-1
+  - pbl-14-2
+  - pbl-15-1
+  - pbl-15-2
+  - pbl-15-3
+  - pbl-16-1
+  - pbl-16-2
+  - pbl-16-3
+  - pbl-16-4
+  - pbl-17-1
+  - pbl-18-1
+  - pbl-18-3
   - ot-prp-32-2007-2008-dispensasjon
   - ot-prp-45-2007-2008
 conclusions:
