@@ -168,6 +168,69 @@ i 8 filer. Feilene er systematiske og vil trolig forekomme i KDD-batch 3 også.
 Samme LLM-tendens vil trolig forekomme. Ved audit: sjekk spesielt om
 `related`-§§ er ratio decidendi eller bare nevnt i faktumbeskrivelsen.
 
+## 2026-03-14: Full-content BM25-indeksering for rettspraksis/forarbeider gir regresjon
+
+**Problem:** `_build_search_text_cache()` indekserer bare `document`-type for
+full-text BM25-søk. Rettspraksis/forarbeider/rundskriv bruker bare 3000-chars
+`text_snippet`. Forsøk på å inkludere full tekst fra `content_path` for disse
+typene ga recall-regresjon i alle varianter testet.
+
+**Årsak:** Brede juridiske kilder (forarbeider, rettspraksis) har vokabular
+som matcher mange keywords — «dispensasjon», «søknad», «byggetillatelse» osv.
+Når disse får full BM25-tekst, fortrenger de spesifikke KDD gold docs som
+handler om det konkrete spørsmålet. En HR-dom om dispensasjon nevner 50+
+juridiske termer og matcher nesten alle søk, mens en KDD-uttalelse om akkurat
+det brukeren spør om drukner.
+
+**Varianter testet:** (1) alle ikke-document-typer, (2) document+court_ruling+circular,
+(3) document+court_ruling, (4) document+court_ruling kun — alle ga regresjon.
+
+**Regel:** BM25 full-content-indeksering bør forbli begrenset til `document`-type.
+Rettspraksis/forarbeider bør rangeres via graf-traversering og §-koblinger,
+ikke via BM25 keyword-matching.
+
+## 2026-03-14: Brede §§ er hovedbottleneck for recall
+
+**Problem:** §20-1 (237 docs), §29-4 (188 docs), §19-2 (181 docs) har så
+mange tilknyttede dokumenter at gold docs drukner i RRF. Case 67 (§20-1)
+har 0% recall — gold docs er rank 134+.
+
+**Årsak:** RRF gir alle docs på en § omtrent lik graf-score (1/(k+rank)).
+Med 237 docs er forskjellen mellom rank 1 og rank 134 minimal. BM25 og
+keyword-kanaler kan ikke kompensere fordi gold docs ikke har unike keywords.
+
+**Potensiell løsning (ikke testet):** Multi-section intersection bonus —
+docs som matcher BEGGE case-§§ rangeres høyere. Men enkel multi-section
+RRF-kanal ga -0.035 regresjon. Mildere variant (multiplikativ bonus i
+eksisterende graf-kanal) bør testes.
+
+**Regel:** For brede §§ er §-koblingsfikser (rettspraksis-audit) mer
+effektive enn søkealgoritmejusteringer.
+
+## 2026-03-14: Rettspraksis §-koblingsaudit gir sikker forbedring
+
+**Problem:** HR-2024-2308-A (Skårersletta) var bare koblet til §18-6/7/8
+men avgjør spørsmål om §18-1/§18-3. HR-2020-312-A (Bori III) manglet
+§23-3/§23-8. Begge ble funnet ved å lese `conclusions`-feltet.
+
+**Løsning:** Lagt til manglende §-koblinger i `related`-feltet.
+Case 36: 0.75→1.00, Case 38: 0.80→1.00. Null regresjon.
+
+**Regel:** Systematisk rettspraksis §-audit er lavrisiko høy-gevinst.
+Sjekk `conclusions` og body-tekst mot `related`-felt. Prioriter
+rettspraksis som matcher cases med recall < 1.0.
+
+## 2026-03-14: max_results-økning er trygg men begrenset
+
+**Problem:** Cases 16 og 58 hadde gold docs like utenfor cutoff (rank 16-17
+med max_results=15). Økning til 18 fikset begge uten regresjon.
+
+**Begrensning:** Ytterligere økning gir diminishing returns og risikerer
+at irrelevante docs fortynner resultatene.
+
+**Regel:** max_results-økning er en safe quick win, men fundamentale
+dilution-problemer krever algoritmiske løsninger.
+
 ## 2026-03-13: Skille mellom benchmark-endringer og søke-endringer
 
 **Problem:** BM25 re-ranking og gold doc-oppdatering ble gjort

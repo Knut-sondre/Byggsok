@@ -20,14 +20,14 @@
 |---------|----------------------|-------------------|------------------------|-----|
 | Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | ≥3.0 |
 | §§ med ≥3 kildetyper | **40.1%** (196/489) | **38.9%** (190/489) | **38.9%** (190/489) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.497** | ≥0.40 |
-| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.959** | ≥0.85 |
-| Broad recall (benchmark) | — | **96%** | **96%** | ≥90% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | ≥0.40 |
+| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.976** | ≥0.85 |
+| Broad recall (benchmark) | — | **96%** | **97.6%** | ≥90% |
 
-> **Merk (2026-03-14):** Alle 4 LLM-klassifiseringsbatcher (1071 docs)
-> er integrert. Klassifiseringsbranchen er merget. 2 gjenværende
-> topic-fikser for lagmannsrettsdommer er cherry-picket.
-> Neste oppgave: Sivilombudet-berikelse (fase 2G).
+> **Merk (2026-03-14):** Fase 3B sesjon 1 gjennomført. 6 eksperimenter,
+> 3 beholdt (rettspraksis §-koblinger + limit-økning), 3 revertert
+> (keywords i graf-kanal, full-content BM25, multi-section overlap).
+> Cases < 1.0: 10→7. Neste: Fase 3B sesjon 2 (se PICKUP_PROMPT.md).
 
 ### Eckhoff-dekning per kildenivå
 
@@ -55,7 +55,8 @@
 | 2e | Juster relation weights (anvender→1.8, forarbeid-til→2) | ✅ Allerede implementert |
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
 | 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
-| 3 | Tofase-loop: gold doc refresh + søkeoptimalisering | Gjenstår |
+| 3a | Gold doc refresh (Fase 3A) | Gjenstår |
+| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1 ferdig, recall 0.967→0.976) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -320,6 +321,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Kapittel→§ ekspansjon | 2026-03-13 |
 | Relation weights rebalansert (anvender 1.8, forarbeid-til 2) | 2026-03-13 |
 | LLM-klassifisering av 82 Eckhoff-kilder | 2026-03-14 |
+| Fase 3B sesjon 1: rettspraksis §-koblinger + limit-økning | 2026-03-14 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---

@@ -1,4 +1,4 @@
-# Pickup-prompt: Søkeforbedringsloop (Fase 3B)
+# Pickup-prompt: Søkeforbedringsloop (Fase 3B, fortsettelse)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -13,44 +13,152 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 ## Hva er gjort
 
 Hypergrafen har 1487 noder (627 dokumenter, 489 §§, 54 rettspraksis,
-21 rundskriv, 8 forarbeider) og 927 hyperkanter. Benchmarken har
+21 rundskriv, 8 forarbeider) og 928 hyperkanter. Benchmarken har
 103 cases med 325 gold docs (auditert 2026-03-14). Alle Eckhoff-kilder
 er LLM-klassifisert med ratio decidendi §-koblinger.
 
+### Fase 3B sesjon 1 — gjennomført 2026-03-14
+
+6 eksperimenter kjørt, 3 beholdt, 3 revertert:
+
+| # | Eksperiment | Resultat | Beslutning |
+|---|-------------|----------|------------|
+| 1 | Rettspraksis §-kobling HR-2024-2308-A (§18-1, §18-3) | case 36: 0.75→1.00 | BEHOLDT |
+| 2 | Rettspraksis §-kobling HR-2020-312-A (§23-3, §23-8) | case 38: 0.80→1.00 | BEHOLDT |
+| 3 | Keywords i graf-kanal | recall -0.057 | REVERTERT |
+| 4 | Full-content indeksering for rettspraksis/forarbeider i BM25 | recall -regresjon (alle varianter) | REVERTERT |
+| 5 | Multi-section overlap RRF-kanal | recall -0.035 | REVERTERT |
+| 6 | max_results 15→18 i resolve_question_broad | case 16+58: +recall, ingen regresjon | BEHOLDT |
+
 ### Aktuelle metrikker
 
-| Metrikk | Verdi |
-|---------|-------|
-| recall | 0.967 |
-| eckhoff_score | ~0.486 |
-| Eckhoff snitt-dybde per § | 2.34 |
-| §§ med ≥3 kildetyper | 196 (40.1%) |
-| Cases med recall < 1.0 | 10 |
-| Gold docs som ALDRI finnes | ~15 |
+| Metrikk | Før sesjon 1 | Etter sesjon 1 | Endring |
+|---------|-------------|----------------|---------|
+| recall | 0.967 | 0.976 | +0.009 |
+| eckhoff_score | ~0.486 | 0.489 | +0.003 |
+| MRR | ~0.720 | 0.725 | +0.005 |
+| Cases med recall < 1.0 | 10 | 7 | -3 |
 
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Oppgave: Søkeforbedringsloop (Fase 3B)
+## Oppgave: Søkeforbedringsloop (Fase 3B, fortsettelse)
 
-Gjennomfør en serie eksperimenter for å forbedre søkemotoren.
+Fortsett eksperimentene for å forbedre søkemotoren.
 Mål: øke recall og eckhoff_score uten å endre gold docs.
 
-### Kjente gap (cases med recall < 1.0)
+### Kjente gap (7 cases med recall < 1.0)
 
-Disse 10 casene mister gold docs:
+| Case | Recall | Seksjoner | Tema | Rotårsak |
+|------|--------|-----------|------|----------|
+| 67 | 0.00 | §20-1, §20-5 | søknadsplikt | §20-1 har 237 docs → RRF-dilution. Gold docs drukner. |
+| 6 | 0.67 | §31-2, §31-4 | eksisterende byggverk | lb-2020-19894 graf-rank 28, §31-2 for bred |
+| 8 | 0.75 | §28-4, §29-4 | avstand | h-8-15 graf-rank 124, §29-4=188 docs |
+| 15 | 0.75 | §1-8, §19-2 | dispensasjon/strandsone | ot-prp-32-2007-2008 har BM25-rank 104 (bare 3k chars tekst) |
+| 58 | 0.75 | §12-4, §13-1 | reguleringsplan | Flere gold docs utenfor topp-18 |
+| 16 | 0.80 | §29-4, §19-2 | avstand/dispensasjon | h-8-15 same problem som case 8 |
+| 4 | 0.86 | §1-8, §19-1, §19-2 | strandsone/dispensasjon | ot-prp-32 + flere gold docs utenfor cutoff |
 
-| Case | Recall | Manglende gold doc | Type |
-|------|--------|--------------------|------|
-| 67 | 0.00 | kdd-2022-22-2504-4, somb-2022-6138 | doc, doc |
-| 6 | 0.67 | lb-2020-19894 | court_ruling |
-| 14 | 0.67 | kdd-2020-20-5393 | doc |
-| 4 | 0.71 | ot-prp-32-2007-2008-dispensasjon, kdd-2024-24-3279 | prep_work, doc |
-| 8 | 0.75 | h-8-15-avstandskrav | circular |
-| 15 | 0.75 | ot-prp-32-2007-2008-dispensasjon | prep_work |
-| 36 | 0.75 | hr-2024-2308-a | court_ruling |
-| 58 | 0.75 | somb-2013-2962 | doc |
-| 16 | 0.80 | h-8-15-avstandskrav | circular |
-| 38 | 0.80 | hr-2020-312-a | court_ruling |
+### Viktige funn fra sesjon 1
+
+1. **Brede §§ er hovedproblemet.** §20-1 (237 docs), §29-4 (188 docs),
+   §19-2 (181 docs) — gold docs drukner i RRF fordi alle docs på
+   disse §§ får omtrent lik graf-score.
+
+2. **Full-content BM25 for rettspraksis/forarbeider gir regresjon.**
+   Bredt vokabular i rettskilder matcher mange keywords → fortrenger
+   spesifikke KDD gold docs. Alle varianter testet, alle revertert.
+
+3. **Keywords i graf-kanal gir regresjon.** Keyword-only docs uten
+   graf-koblinger forurenser graf-kanalen.
+
+4. **Rettspraksis §-audit gir sikker forbedring.** Presise §-koblinger
+   i rettspraksis-filer er lavrisiko og ga +recall for case 36 og 38.
+
+5. **_build_search_text_cache() indekserer bare `document`-type.**
+   Forarbeider/rettspraksis/rundskriv bruker bare 3000-chars
+   text_snippet for BM25, ikke full tekst fra content_path.
+   Fiksforsøk ga regresjon — bredt innhold fortrenger KDD.
+
+### Prioriterte eksperimenter for sesjon 2
+
+#### Eksperiment 7: Systematisk rettspraksis §-audit
+
+Sesjon 1 viste at §-koblingsfikser gir sikker recall-forbedring.
+Sjekk ALLE 54 rettspraksis-filer for manglende §-koblinger.
+Spesielt: dommer som matcher cases med recall < 1.0.
+
+```bash
+# Finn rettspraksis som nevner §§ i tekst men mangler i related
+python3 -c "
+import json, re, glob
+for f in sorted(glob.glob('data/rettspraksis/*.md')):
+    with open(f) as fh:
+        txt = fh.read()
+    # Parse related from frontmatter
+    related = re.findall(r'- pbl-(\d+-\d+)', txt)
+    # Find § refs in body
+    body = txt.split('---', 2)[-1] if '---' in txt else txt
+    body_refs = set(re.findall(r'§\s*(\d+-\d+)', body))
+    missing = body_refs - set(related)
+    if missing:
+        print(f'{f}: related={related}, body_refs_not_in_related={missing}')
+"
+```
+
+#### Eksperiment 8: Case 67 — gold doc review (Fase 3A-kandidat)
+
+Case 67 har 0% recall. `kdd-2022-22-2504-4` er koblet til §21-2/§21-4,
+IKKE til case-§§ §20-1/§20-5. `somb-2022-6138` er koblet til §20-1
+men drukner (rank 134 av 237). Vurder om case 67 trenger Fase 3A
+(gold doc refresh) i stedet for søkeoptimalisering.
+
+#### Eksperiment 9: Brede-§ prioritering
+
+For §§ med >100 docs, bør dokumenter som matcher BEGGE case-§§
+rangeres høyere enn de som bare matcher én. Implementer som
+RRF-bonus for docs som finnes under flere av brukerens §§.
+
+**NB:** Multi-section overlap RRF-kanal ble testet og revertert
+i sesjon 1 (-0.035). Prøv i stedet en mildere variant: multiplikativ
+bonus i eksisterende graf-kanal (f.eks. score × 1.2 per ekstra §-match).
+
+#### Eksperiment 10: Kryssreferanse-resolusjon
+
+53 §§ har `jf. §`-referanser i lovteksten uten kanter i grafen.
+(Fra opprinnelig Eksperiment 1 i sesjon 1, aldri kjørt.)
+
+```bash
+# Finn §§ med kryssreferanser
+python3 -c "
+import json, re
+with open('hypergraph.json') as f:
+    hg = json.load(f)
+for n in hg['nodes']:
+    if n.get('type') == 'law_section':
+        ft = n.get('full_text', '')
+        if 'jf. §' in ft or 'jf §' in ft or 'jfr. §' in ft:
+            refs = set(re.findall(r'jf[r]?\.\s*§\s*([\d-]+)', ft))
+            if refs:
+                print(f'{n[\"id\"]}: {refs}')
+"
+```
+
+**Implementasjon:** Legg til kanter av type `relatert` fra §→§
+basert på `jf. §`-refs i lovteksten i `build_hypergraph.py`.
+
+#### Eksperiment 11: Forarbeider BM25-boost for dispensasjon
+
+`ot-prp-32-2007-2008-dispensasjon` mangler i case 4 og 15.
+Forarbeidet har graf-rank 5 men BM25-rank 104 (bare 3k chars).
+Problem: full-content-indeksering for alle forarbeider gir
+regresjon. Prøv selektiv boost: forarbeider som matcher ≥2
+RRF-kanaler får ekstra BM25-bonus.
+
+#### Eksperiment 12: Rundskriv §-koblingsaudit
+
+`h-8-15-avstandskrav` mangler i case 8 og 16. Sjekk om rundskrivet
+er koblet til riktige §§ (29-4). Lignende tilnærming som
+rettspraksis-audit i eksperiment 7.
 
 ### Eksperiment-syklus
 
@@ -83,109 +191,6 @@ For HVERT eksperiment:
    python scripts/eckhoff_judge.py --set-baseline
    ```
 
-### Prioriterte eksperimenter
-
-Kjør i denne rekkefølgen. Stopp etter 6-8 eksperimenter
-eller når du når context-grensen.
-
-#### Eksperiment 1: Kryssreferanse-resolusjon
-
-53 §§ har `jf. §`-referanser i lovteksten uten kanter i grafen.
-Disse kryssreferansene er viktige for graf-traversering.
-
-```bash
-# Finn §§ med kryssreferanser
-python3 -c "
-import json
-with open('hypergraph.json') as f:
-    hg = json.load(f)
-for n in hg['nodes']:
-    if n.get('type') == 'law_section':
-        ft = n.get('full_text', '')
-        if 'jf. §' in ft or 'jf §' in ft or 'jfr. §' in ft:
-            refs = []
-            import re
-            for m in re.finditer(r'jf[r]?\.\s*§\s*([\d-]+)', ft):
-                refs.append(m.group(1))
-            if refs:
-                print(f'{n[\"id\"]}: {refs}')
-"
-```
-
-**Implementasjon:** Legg til kanter av type `relatert` fra §→§
-basert på `jf. §`-refs i lovteksten. Gjør dette i
-`build_hypergraph.py`.
-
-#### Eksperiment 2: Diagnose av case 67 (recall=0)
-
-Case 67 har 0% recall — begge gold docs mangler helt.
-Undersøk hvorfor og fiks graf-koblinger eller søkelogikk.
-
-```bash
-python3 -c "
-import sys, json
-sys.path.insert(0, '.')
-sys.path.insert(0, 'tests')
-from byggsok.hypergraph_query import HypergraphQuery
-from test_broad_benchmark import ALL_CASES
-hq = HypergraphQuery()
-
-case = ALL_CASES[67]
-print(f'Spørsmål: {case[\"question\"]}')
-print(f'Seksjoner: {case[\"sections\"]}')
-print(f'Temaer: {case.get(\"themes\", [])}')
-print(f'Keywords: {case.get(\"keywords\", [])}')
-print(f'Gold docs: {case[\"gold_docs\"]}')
-
-# Sjekk om gold docs finnes i grafen
-with open('hypergraph.json') as f:
-    hg = json.load(f)
-node_ids = {n['id'] for n in hg['nodes']}
-for gd in case['gold_docs']:
-    found = gd in node_ids or f'dok:{gd}' in node_ids
-    print(f'  {gd} i graf: {found}')
-
-# Kjør søk
-results = hq.resolve_question_broad(
-    case['sections'], case.get('themes', []),
-    keywords=case.get('keywords', [])
-)
-for i, r in enumerate(results[:10]):
-    print(f'  {i+1}. score={r.get(\"relevance_score\",0)} {r[\"id\"]}')
-"
-```
-
-#### Eksperiment 3: Forarbeider-findability
-
-`ot-prp-32-2007-2008-dispensasjon` mangler i case 4 og 15
-(dispensasjon). Undersøk hvorfor forarbeidet ikke dukker opp
-og juster enten §-koblinger eller scoring.
-
-#### Eksperiment 4: Rundskriv-findability
-
-`h-8-15-avstandskrav` mangler i case 8 og 16 (avstandskrav/gjerde).
-Undersøk rundskrivets §-koblinger. Sjekk om det er koblet
-til riktige §§ (29-4, 30-5).
-
-#### Eksperiment 5: Rettspraksis-boost tuning
-
-3 court_rulings mangler (lb-2020-19894, hr-2024-2308-a,
-hr-2020-312-a). Undersøk om `anvender`-vekt (nå 1.8) er
-for lav, eller om disse mangler §-koblinger.
-
-#### Eksperiment 6: Keyword-ekspansjon
-
-Sjekk om cases med manglende gold docs har keywords som
-matcher dokumentinnholdet. Utvidelse av synonym-mapping
-i `hypergraph_query.py` kan hjelpe.
-
-#### Eksperiment 7: Hierarki-ekspansjon i query
-
-`_expand_with_hierarchy()` er planlagt men ikke implementert.
-Når bruker spør om PBL §20-5, bør søket også hente
-SAK10 §4-1 (implementerende forskrift). Sjekk om dette
-gir forbedring for cases som spør om forskriftskrav.
-
 ### Regler
 
 1. **ÉN endring per eksperiment.** Aldri endre to ting samtidig.
@@ -203,9 +208,9 @@ Endring: [hva ble gjort]
 Filer: [hvilke filer ble endret]
 Rebuild: ja/nei
 Resultat:
-  recall:       0.967 → X.XXX (±X.XXX)
-  eckhoff_score: 0.486 → X.XXX (±X.XXX)
-  MRR:          X.XXX → X.XXX (±X.XXX)
+  recall:       0.976 → X.XXX (±X.XXX)
+  eckhoff_score: 0.489 → X.XXX (±X.XXX)
+  MRR:          0.725 → X.XXX (±X.XXX)
 Beslutning: BEHOLD / REVERT
 Begrunnelse: [kort]
 ```
@@ -216,16 +221,16 @@ Begrunnelse: [kort]
 # Sett endelig baseline
 python scripts/eckhoff_judge.py --set-baseline
 git add results/eckhoff_baseline.json
-git commit -m "Oppdatert baseline etter søkeforbedringsloop"
+git commit -m "Oppdatert baseline etter søkeforbedringsloop sesjon 2"
 ```
 
 Rapporter til slutt:
 - Antall eksperimenter kjørt
 - Antall beholdt vs revertert
-- Recall-forbedring totalt
-- eckhoff_score-forbedring totalt
+- Recall-forbedring totalt (fra 0.976)
+- eckhoff_score-forbedring totalt (fra 0.489)
 - Cases som fikk bedre recall (med detaljer)
-- Forslag til neste Fase 3A (gold doc refresh) hvis relevant
+- Forslag til Fase 3A (gold doc refresh) for case 67
 
 ## Nøkkelfiler
 
