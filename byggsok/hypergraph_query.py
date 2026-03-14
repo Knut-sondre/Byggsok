@@ -1910,6 +1910,24 @@ class HypergraphQuery:
                 confidence = min(channels, 3) * 0.5
                 fused_scores[dk] += base_boost * confidence
 
+        # ── Multi-section overlap bonus ──
+        # Documents linked to multiple queried sections via the paragraph index
+        # get a mild multiplicative bonus. This helps with broad §§ (>100 docs)
+        # by surfacing docs confirmed relevant by multiple §-koblinger.
+        # Much milder than an RRF channel — avoids the -0.035 regression from
+        # the previous multi-section RRF approach.
+        if len(section_ids) > 1:
+            # Build dedup-key sets per section from paragraph_index
+            sec_dk_sets = {
+                sec: {self._dedup_key(d) for d in self._paragraph_index.get(sec, [])}
+                for sec in section_ids
+            }
+            for dk in list(fused_scores.keys()):
+                sec_count = sum(1 for dks in sec_dk_sets.values() if dk in dks)
+                if sec_count > 1:
+                    # Mild bonus: +15% per additional section match
+                    fused_scores[dk] *= 1.0 + 0.15 * (sec_count - 1)
+
         # ── Build results ──
         results: list[dict] = []
         for dk, rrf_score in fused_scores.items():
