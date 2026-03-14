@@ -1168,9 +1168,7 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-3", "lov:tek17§12-1"],
         "themes": ["universell-utforming"],
         "keywords": ["universell", "utforming", "rullestol", "tilgjengelighet"],
-        "gold_docs": [
-            "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader UU
-        ],
+        "gold_docs": [],
         "description": "Universell utforming — krav til nye boliger",
         "sparse": True,
     },
@@ -1211,7 +1209,7 @@ PRACTICAL_CASES = [
         "keywords": ["driftsbygning", "landbruk", "fjøs", "unntak", "søknadsplikt"],
         "gold_docs": [
             "dok:data:kdd-2024-24-1648",    # KDD: driftsbygning landbruk søknadsplikt
-            "data:sak10-id2917905",          # SAK10 § 4-3: unntak driftsbygninger
+            "dok:data:sak10-id2917905",      # SAK10 § 4-3: unntak driftsbygninger
         ],
         "description": "Landbruksbygg — forenklede regler for driftsbygninger",
     },
