@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-03-13
+> Sist oppdatert: 2026-03-14
 > Formål: Konsolidert oversikt over alle aktive oppgaver.
 > Erstatter tidligere separate filer i `tasks/` (arkivert).
 
@@ -16,17 +16,19 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter fase 2c+2d | Mål |
-|---------|----------------------|------------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.34** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | **40.7%** (199/489) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.308** | ≥0.40 |
-| recall (judge, oppdatert gold) | **0.758** | **0.698** | ≥0.85 |
-| gold_doc_findability | — | ~70% | ≥90% |
+| Metrikk | Baseline (2026-03-13) | Etter fase 2c+2d | Etter LLM-klass. (2026-03-14) | Mål |
+|---------|----------------------|------------------|-------------------------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.34** | **2.28** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** (196/489) | **40.7%** (199/489) | **38.9%** (190/489) | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.308** | **0.501** | ≥0.40 |
+| recall (judge, oppdatert gold) | **0.758** | **0.698** | **0.964** | ≥0.85 |
+| gold_doc_findability | — | ~70% | — | ≥90% |
 
-> **Merk:** Recall falt fra 0.758 til 0.698 fordi gold docs nå inkluderer
-> HR-dommer og forarbeider som søket ennå ikke finner. Dette er korrekt
-> adferd — gapet motiverer søkeforbedringer (fase 2E+).
+> **Merk (2026-03-14):** LLM-klassifisering av 82 Eckhoff-kilder (54
+> rettspraksis, 7 forarbeider, 21 rundskriv) ga eckhoff_score 0.308→0.501
+> og recall 0.698→0.964. Eckhoff snitt-dybde falt marginalt (2.34→2.28)
+> fordi nye presise §-koblinger erstattet bredere kapittel-koblinger.
+> Netto er dette en stor forbedring i søkekvalitet.
 
 ### Eckhoff-dekning per kildenivå
 
@@ -34,11 +36,11 @@
 |----------------|------|--------|-----------|--------|
 | 1. Lovtekst | `law_text` | 36 | 265 | OK (via kap-ekspansjon) |
 | 2. Forskriftstekst | `regulation_text` | 36 | 275 | OK (via kap-ekspansjon) |
-| 3. Forarbeider | `preparatory_work` | 7 | 109 | OK kap-nivå, trenger §-parsing |
-| 4. Rettspraksis | `court_ruling` | 54 | 58 | Trenger §-parsing |
-| 5. Forvaltningspraksis | `document` | 368 | ~264 | Bra |
+| 3. Forarbeider | `preparatory_work` | 7 | 73 | ✅ LLM-klassifisert med presise §§ |
+| 4. Rettspraksis | `court_ruling` | 54 | 77 | ✅ LLM-klassifisert (ratio decidendi §§) |
+| 5. Forvaltningspraksis | `document` | 368 | ~301 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~180 | Bra, 42 frakoblet |
-| 7. Rundskriv | `circular` | 21 | 111 | Moderat |
+| 7. Rundskriv | `circular` | 21 | 124 | ✅ LLM-klassifisert med presise §§ |
 | 8. DiBK-veiledere | — | 0 | 0 | Mangler helt |
 
 ### Implementeringsstatus
@@ -51,8 +53,9 @@
 | 2b | Confidence-gated Eckhoff boost | ✅ Ferdig |
 | 2c | BM25 post-cutoff re-ranking | ✅ Ferdig (recall +0.017, MRR +0.093) |
 | 2d | Oppdater benchmark gold docs (HR/forarbeider) | ✅ Ferdig (12/20 cases oppdatert) |
-| 2e | Juster relation weights (anvender 1→2) | **Neste** |
-| 2f | Sivilombudet-berikelse (42 frakoblet) | Gjenstår |
+| 2e | Juster relation weights (anvender→1.8, forarbeid-til→2) | ✅ Allerede implementert |
+| 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
+| 2g | Sivilombudet-berikelse (42 frakoblet) | **Neste** |
 | 3 | Tofase-loop: gold doc refresh + søkeoptimalisering | Gjenstår |
 | 4 | Verifisering og merge | Gjenstår |
 
@@ -90,19 +93,28 @@ Lagt til: 5 rettspraksis, 3 forarbeider, 4 rundskriv.
 IKKE i søkeresultatene pga lav relasjonsvekt (anvender=1 vs tolker=3).
 Dette motiverer direkte oppgave 2E.
 
-#### 2E. Juster relation weights [Høy prioritet — NESTE]
+#### 2E. Juster relation weights ✅ ALLEREDE IMPLEMENTERT
 
-Etter gold doc-oppdatering er det nå målbart at HR-dommer og forarbeider
-ikke finnes av søket. Hovedårsaker:
-- `anvender` (rettspraksis) vekt = 1 (vs `tolker` = 3 for KDD)
-- `forarbeid-til` vekt = 1
-- Court rulings har færre §-koblinger (1-2 vs 2-4 for KDD)
+Vekter er allerede justert i `hypergraph_query.py` linje 1235-1243:
+- `anvender` = 1.8 (rettspraksis, opp fra 1)
+- `forarbeid-til` = 2 (forarbeider, opp fra 1)
+- `tolker` = 2 (KDD, ned fra 3)
+- `hjemmel` = 2.5 (lovtekst)
 
-**Plan**: Øk `anvender` fra 1→2, `forarbeid-til` fra 1→2.
-Mål mot oppdatert baseline. Forventet: bedre recall for HR/forarbeid
-gold docs uten KDD-recall-regresjon.
+#### 2F. LLM-klassifisering av 82 Eckhoff-kilder ✅ FERDIG
 
-#### 2D. Sivilombudet-berikelse [Middels prioritet]
+5 parallelle agenter klassifiserte frontmatter for 82 kilder:
+- 54 rettspraksis: ratio decidendi §-koblinger
+- 7 forarbeider: kapittelrefs → spesifikke §§
+- 21 rundskriv: PBL 1985 → PBL 2008 mapping, veilednings-§§
+
+Nytt felt: `conclusions` (1-3 rettslige konklusjoner per dokument).
+Oppdatert felt: `related` (svake koblinger → presise §§).
+
+Resultat: eckhoff_score 0.308→0.501, recall 0.698→0.964.
+Kontrollsjekk: 82/82 validert, 3 minor fikser (topics + kap-ref).
+
+#### 2G. Sivilombudet-berikelse [Middels prioritet — NESTE]
 
 42 av 259 sivilombudet-uttalelser er frakoblet. To årsaker:
 - 25 filer med PBL-1985-referanser (gammel lov) → mapping til PBL-2008
@@ -115,15 +127,15 @@ Detaljert PBL-1985 → PBL-2008 kartlegging finnes i
 - **Metode**: PBL-1985-mapping i `build_hypergraph.py`, manuell
   gjennomgang av 17 filer
 
-#### 2D. Kryssreferanse-resolusjon [Middels prioritet]
+#### 2H. Kryssreferanse-resolusjon [Middels prioritet]
 
-55 §§ har `jf. §`-referanser i lovteksten som ikke er koblet som
+53 §§ har `jf. §`-referanser i lovteksten som ikke er koblet som
 kanter i grafen.
 
 - **Metode**: Parse `full_text` for `jf. §`-mønstre → nye kanter
 - **Effekt**: Bedre graf-traversering ved spørsmålsoppslag
 
-#### 2E. Tema-konsistens [Lav prioritet]
+#### 2I. Tema-konsistens [Lav prioritet]
 
 110 §§ er foreldreløse (ingen dokumenter). Diagnosen har tema-forslag
 klare for disse.
@@ -309,6 +321,8 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Søkemotor (BM25, stemming, RRF) | 2026-03-12 |
 | Eckhoff-metrikker + vekting + injeksjon | 2026-03-13 |
 | Kapittel→§ ekspansjon | 2026-03-13 |
+| Relation weights rebalansert (anvender 1.8, forarbeid-til 2) | 2026-03-13 |
+| LLM-klassifisering av 82 Eckhoff-kilder | 2026-03-14 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
@@ -317,20 +331,20 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 460 |
+| Noder i hypergraf | 1 484 |
 | Hyperkanter | 927 |
 | Lovparagrafer totalt | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med full_text | 477 (97.5%) |
-| Lovparagrafer med dokumenter | 264 (54%) |
+| Lovparagrafer med dokumenter | 268 (54.8%) |
 | Lovparagrafer med tema-tags | 325 (66.5%) |
 | KDD-tolkningsuttalelser | 368 |
 | Sivilombudet-uttalelser | 259 |
-| Rettspraksis | 54 (HR 20, LG 16, RT 18) |
-| Forarbeider | 7 proposisjoner |
-| Rundskriv | 21 |
-| Temaer | 35 |
-| Eckhoff snitt-dybde | 2.29 |
-| §§ med ≥3 kildetyper | 196 (40.1%) |
+| Rettspraksis | 54 (HR 20, LG 16, RT 18) — 77 §§ dekket |
+| Forarbeider | 7 proposisjoner — 73 §§ dekket |
+| Rundskriv | 21 — 124 §§ dekket |
+| Temaer | 53 |
+| Eckhoff snitt-dybde | 2.28 |
+| §§ med ≥3 kildetyper | 190 (38.9%) |
 
 ---
 
