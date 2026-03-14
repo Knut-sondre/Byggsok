@@ -1895,7 +1895,7 @@ class HypergraphQuery:
         # a larger boost than one found by only keyword match.
         _ECKHOFF_BOOST: dict[str, float] = {
             "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
-            "preparatory_work": 0.010,   # Forarbeider — lovgiverviljen
+            "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen (økt fra 0.010)
             "circular": 0.005,           # Rundskriv — praktisk veiledning
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
