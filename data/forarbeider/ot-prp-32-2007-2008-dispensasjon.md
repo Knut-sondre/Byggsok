@@ -16,6 +16,8 @@ topics:
 - strandsone
 - plankrav
 - saksbehandling
+- forvaltningsrett
+- reguleringsplan
 source_url: https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/
 source_name: Regjeringen
 date: '2008-02-29'
@@ -28,6 +30,7 @@ related:
 - pbl-19-4
 - pbl-1-1
 - pbl-1-8
+- pbl-21-3
 - prop-169-l-2020-2021
 - kdd-2024-dispensasjon-relevante-fordeler
 conclusions:
@@ -41,6 +44,38 @@ conclusions:
   tilsidesatt». Vurderingen forutsetter konkret identifikasjon av hvilke hensyn som bærer.'
 - Selv om vilkårene er oppfylt har kommunen et fritt «kan»-skjønn om dispensasjon bør gis; dette skjønnet er kun begrenset
   av de alminnelige forvaltningsrettslige krav til saklighet og forsvarlighet.
+- >
+  § 19-1 [søknadskrav]: Dispensasjon kan bare gis etter grunngitt søknad fra tiltakshaver. Naboer skal varsles
+  etter § 21-3, men særskilt varsel er unødvendig når dispensasjonssøknad fremmes sammen med byggesøknad.
+  Statlige og regionale myndigheter skal alltid høres ved dispensasjon fra planer, plankrav og § 1-8.
+- >
+  § 19-2 tredje ledd [helse, miljø, sikkerhet]: Ved dispensasjon fra lov og forskrift skal det legges
+  «særlig vekt» på konsekvensene for helse, miljø, jordvern, sikkerhet og tilgjengelighet. Bestemmelsen
+  er en ekstra sikkerhetsventil mot dispensasjoner med alvorlige konsekvenser for personers liv og helse.
+- >
+  § 19-2 fjerde ledd [opphevet 2021]: Det opprinnelige fjerde ledd krevde at det ved dispensasjon fra
+  planer, plankrav og § 1-8 skulle legges «særlig vekt på statlige og regionale rammer og mål». Bestemmelsen
+  ble opphevet ved Prop. 169 L (2020-2021) fordi hensynene ble innarbeidet i nye § 19-2 første ledd.
+- >
+  § 19-2 [dispensasjon fra planer vs. lov]: Terskelen for dispensasjon fra arealplaner er høyere enn
+  fra lov og forskrift, fordi planer bygger på brede demokratiske prosesser. Dispensasjon fra eldre,
+  utdaterte planer kan likevel gis lettere der reguleringsbestemmelsene motvirker hensiktsmessig utvikling.
+- >
+  § 19-3 [midlertidig dispensasjon]: Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid.
+  De materielle vilkårene i § 19-2 gjelder, men terskelen kan være noe lavere fordi tiltaket er reversibelt.
+  Søkeren må ved utløp fjerne eller endre det utførte uten utgift for kommunen.
+- >
+  § 19-4 [dispensasjonsmyndighet]: Dispensasjonsmyndigheten tilligger kommunen som hovedregel. Kongen
+  kan i forskrift legge myndigheten midlertidig til regionalt eller statlig organ for å ivareta nasjonale
+  eller viktige regionale interesser i strandsonen eller fjellområder.
+- >
+  § 1-1 [formålsbestemmelsen som skranke]: Hensynene i formålsbestemmelsen § 1-1 utgjør en selvstendig
+  skranke ved dispensasjonsvurderingen — dispensasjon kan ikke gis dersom lovens overordnede formål om
+  bærekraftig utvikling og medvirkning settes vesentlig til side, uavhengig av den konkrete bestemmelsen.
+- >
+  § 1-8 [strandsone]: Proposisjonen understreker at det opprinnelige fjerde ledd i § 19-2 stilte strengere
+  krav ved dispensasjon fra strandsonevernet i § 1-8. Etter opphevelsen av fjerde ledd i 2021 ivaretas
+  strandsonehensynet gjennom skranken om nasjonale og regionale interesser i § 19-2 første ledd.
 ---
 
 # Ot.prp. nr. 32 (2007-2008) — Dispensasjonsbestemmelsene
@@ -48,6 +83,27 @@ conclusions:
 > **Merk**: Dette er et strukturert sammendrag av forarbeidene til plan- og bygningslovens
 > kapittel 19 om dispensasjon. Fullstendig tekst finnes på
 > [regjeringen.no](https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/).
+
+## § 19-1 — Søknad om dispensasjon
+
+Proposisjonen fastslår at dispensasjon krever **grunngitt søknad** fra tiltakshaver.
+Begrunnelseskravet er bevisst: det er søkeren som må godtgjøre at vilkårene for
+dispensasjon er oppfylt. Kommunen har ingen plikt til å vurdere dispensasjon av eget
+tiltak.
+
+Nabovarsling skal følge reglene i § 21-3, men proposisjonen presiserer at **særskilt
+varsel er unødvendig** når dispensasjonssøknad fremmes sammen med ordinær byggesøknad.
+Dette fordi nabovarselet i byggesaken da allerede dekker hensynet til naboenes
+interesser.
+
+Statlige og regionale myndigheter hvis saksområde blir **direkte berørt**, skal
+gis mulighet til å uttale seg før dispensasjon fra planer, plankrav og § 1-8.
+Departementet understreker at dette er en viktig prosessuell garanti for å ivareta
+nasjonale og regionale interesser:
+
+> «Berørte regionale og statlige myndigheter skal gis mulighet til å uttale seg
+> før dispensasjon gis fra planer, plankrav og forbudet i § 1-8. Uttalelsesretten
+> er en viktig rettssikkerhetsgaranti.»
 
 ## Bakgrunn
 
@@ -67,7 +123,25 @@ Lovforslaget bygger særlig på:
 
 Dispensasjonsbestemmelsene ble drøftet inngående fordi de erstatter den tidligere
 § 7 i plan- og bygningsloven av 1985, som hadde det vage kriteriet «særlige
-grunner». Proposisjonen representerer en **innstramming** av dispensasjonsadgangen.
+grunner». Proposisjonen representerer en **innstramming** av dispensasjonsadgangen:
+
+> «Departementet mener det er behov for å stramme inn dispensasjonsadgangen.
+> Dispensasjon bør forbeholdes tilfeller der det foreligger klare grunner for å
+> fravike den aktuelle bestemmelsen. Vilkårene for dispensasjon bør framgå
+> klarere av loven enn i dag.»
+
+### Forkastede alternativer
+
+Under lovforberedelsen ble flere modeller vurdert:
+
+1. **Videreføring av «særlige grunner»** — forkastet fordi kriteriet var for
+   vagt og ga liten rettssikkerhet.
+2. **Ren forbudsmodell** (dispensasjon kun fra planer, ikke fra loven) — forkastet
+   fordi behovet for fleksibilitet tilsier at dispensasjon også bør være mulig fra
+   lovens egne regler.
+3. **Den vedtatte modellen** med kumulative vilkår og kvalifisert interesseovervekt
+   — valgt fordi den kombinerer klarere rettslige kriterier med tilstrekkelig
+   fleksibilitet.
 
 ## Overordnede hensyn
 
@@ -83,6 +157,22 @@ Departementet la vekt på å finne en balanse mellom:
 
 3. **Rettssikkerhet**: Vilkårene for dispensasjon bør være klarere enn i den tidligere
    loven, slik at det blir enklere å forutsi utfallet og etterprøve vedtak.
+
+## §§ 1-1 og 1-8 — Formål og strandsone som skranker
+
+Proposisjonen gir **formålsbestemmelsen § 1-1** en selvstendig rolle i
+dispensasjonsvurderingen. Hensynene i § 1-1 — bærekraftig utvikling, samordning,
+estetikk, medvirkning — kan ikke settes vesentlig til side, og dette gjelder
+**uavhengig av** den spesifikke bestemmelsen det dispenseres fra:
+
+> «I tillegg må det heller ikke dispenseres dersom hensynene i formålsbestemmelsen
+> settes vesentlig til side.»
+
+For **§ 1-8 om strandsonen** understreker proposisjonen at byggeforbudet i
+100-metersbeltet langs sjøen har særlig nasjonal betydning. Dispensasjon fra
+strandsonevernet var underlagt strengere krav i det opprinnelige § 19-2 fjerde
+ledd (se nedenfor). Etter opphevelsen av fjerde ledd i 2021 ivaretas hensynet
+gjennom skranken i § 19-2 første ledd om nasjonale og regionale interesser.
 
 ## § 19-2 — Dispensasjonsvilkårene
 
@@ -173,6 +263,13 @@ oppfylt. Kommunen kan avslå etter en helhetsvurdering der det legges vekt
 på bl.a. planens formål, øvrig praksis, og om det har vært mange dispensasjoner
 i området slik at en ny plan bør utarbeides.
 
+### Delegering til forskrift
+
+§ 19-2 fjerde ledd (nåværende, ikke det opphevede) gir departementet hjemmel
+til å gi forskrift om **omfanget av dispensasjoner**, tidsfrister for behandling
+og regler om andre myndigheters uttalelser. Denne delegasjonshjemmelen er ikke
+benyttet per 2026.
+
 ## Forholdet mellom dispensasjon og plansystemet
 
 Departementet drøfter inngående spenningen mellom dispensasjon og planer:
@@ -212,6 +309,39 @@ jordvern, sikkerhet og tilgjengelighet:
 > er ment som en ekstra sikkerhetsventil mot å gi dispensasjoner som kan
 > få alvorlige konsekvenser for personers liv og helse.
 
+## § 19-3 — Midlertidig dispensasjon
+
+Departementet videreførte ordningen med midlertidig dispensasjon fra den tidligere
+loven. Midlertidig dispensasjon kan gis **tidsbestemt eller for ubestemt tid**.
+Proposisjonen presiserer at de materielle vilkårene i § 19-2 gjelder også for
+midlertidig dispensasjon, men at terskelen kan ligge **noe lavere** fordi tiltaket
+er reversibelt.
+
+Ved dispensasjonstidens utløp — eller ved pålegg — må søkeren **uten utgift for
+kommunen** fjerne eller endre det utførte, opphøre med midlertidig tillatt bruk,
+eller gjenopprette den tidligere tilstand. Kommunen kan kreve at det tinglyses en
+erklæring om disse forpliktelsene.
+
+> «Midlertidig dispensasjon er særlig aktuelt der behovet er tidsbegrenset eller
+> der kommunen ønsker å prøve ut en løsning før permanent tillatelse eventuelt
+> gis.»
+
+Typiske anvendelsesområder er midlertidige konstruksjoner, arrangementer og
+bruksendringer.
+
+## § 19-4 — Dispensasjonsmyndigheten
+
+Dispensasjonsmyndigheten tilligger **kommunen** som hovedregel. Departementet
+vurderte om myndigheten i visse tilfeller burde ligge hos fylkesmannen (nå
+statsforvalteren) eller departementet, men konkluderte med at kommunen som
+planmyndighet er best egnet til å vurdere dispensasjon.
+
+Kongen kan likevel i **forskrift** legge myndigheten midlertidig til regionalt
+eller statlig organ dersom det er nødvendig for å ivareta **nasjonale eller viktige
+regionale interesser** i nærmere angitte deler av strandsonen eller fjellområder.
+Denne hjemmelen ble innført som en sikkerhetsventil for å beskytte områder med
+særlig nasjonalt vernebehov.
+
 ## Fjerde ledd (opphevet i 2021)
 
 Det opprinnelige fjerde ledd stilte strengere krav ved dispensasjon fra
@@ -238,6 +368,20 @@ formuleringen i første ledd om nasjonale og regionale interesser.
 > «De forhold som gjør seg gjeldende ved den konkrete dispensasjonsvurderingen,
 > bør knyttes til de areal- og ressursdisponeringshensyn som har begrunnet
 > den aktuelle bestemmelse.»
+
+### Om kumulative vilkår
+
+> «Vilkårene i andre ledd er kumulative. Det innebærer at begge vilkår må
+> være oppfylt for at dispensasjon skal kunne gis. Selv om fordelene er klart
+> større enn ulempene, kan dispensasjon ikke gis dersom hensynene bak
+> bestemmelsen blir vesentlig tilsidesatt.»
+
+### Om endringen fra rettstilstanden under § 7
+
+> «Lovforslaget har klarere rettslige kriterier som må være oppfylt for å
+> kunne godkjenne en søknad om dispensasjon. Med slike kriterier som grunnlag
+> for dispensasjonsvedtaket vil lovforslaget innebære en endring av
+> rettstilstanden i forhold til den aktuelle dommen [Rt. 2007 s. 257].»
 
 ### Om plansystemets integritet
 
