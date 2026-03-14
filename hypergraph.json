@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-13",
+  "generated": "2026-03-14",
   "sources": [
     "kdd",
     "sak10",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1467,
+    "total_nodes": 1483,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -56,7 +56,7 @@
     },
     "law_sections_with_documents": 268,
     "law_sections_without_documents": 221,
-    "themes": 36,
+    "themes": 52,
     "concepts": 88,
     "law_texts": 36,
     "regulation_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 927,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 325
+    "paragraph_index_sections": 328
   },
   "nodes": [
     {
@@ -23498,6 +23498,13 @@
       "chapter": "9"
     },
     {
+      "id": "tema:LNF-omraade",
+      "type": "theme",
+      "label": "Lnf Omraade",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:ansvarsrett",
       "type": "theme",
       "label": "Ansvarsrett",
@@ -23533,9 +23540,30 @@
       "paragraphs": []
     },
     {
+      "id": "tema:brannsikkerhet",
+      "type": "theme",
+      "label": "Brannsikkerhet",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:bruksendring",
       "type": "theme",
       "label": "Bruksendring",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:bya",
+      "type": "theme",
+      "label": "Bya",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:byggetillatelse",
+      "type": "theme",
+      "label": "Byggetillatelse",
       "description": "",
       "paragraphs": []
     },
@@ -23554,9 +23582,23 @@
       "paragraphs": []
     },
     {
+      "id": "tema:enkeltvedtak",
+      "type": "theme",
+      "label": "Enkeltvedtak",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:ferdigattest",
       "type": "theme",
       "label": "Ferdigattest",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:forvaltningsrett",
+      "type": "theme",
+      "label": "Forvaltningsrett",
       "description": "",
       "paragraphs": []
     },
@@ -23617,6 +23659,13 @@
       "paragraphs": []
     },
     {
+      "id": "tema:legalitetsprinsippet",
+      "type": "theme",
+      "label": "Legalitetsprinsippet",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:medvirkning",
       "type": "theme",
       "label": "Medvirkning",
@@ -23659,6 +23708,20 @@
       "paragraphs": []
     },
     {
+      "id": "tema:overtredelsesgebyr",
+      "type": "theme",
+      "label": "Overtredelsesgebyr",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:parkering",
+      "type": "theme",
+      "label": "Parkering",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:plankrav",
       "type": "theme",
       "label": "Plankrav",
@@ -23666,9 +23729,23 @@
       "paragraphs": []
     },
     {
+      "id": "tema:privatrettslig",
+      "type": "theme",
+      "label": "Privatrettslig",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:rammetillatelse",
       "type": "theme",
       "label": "Rammetillatelse",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:refusjon",
+      "type": "theme",
+      "label": "Refusjon",
       "description": "",
       "paragraphs": []
     },
@@ -23694,6 +23771,13 @@
       "paragraphs": []
     },
     {
+      "id": "tema:seksjonering",
+      "type": "theme",
+      "label": "Seksjonering",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:soknadsplikt",
       "type": "theme",
       "label": "Søknadsplikt",
@@ -23715,6 +23799,13 @@
       "paragraphs": []
     },
     {
+      "id": "tema:terrenginngrep",
+      "type": "theme",
+      "label": "Terrenginngrep",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:tilsyn",
       "type": "theme",
       "label": "Tilsyn",
@@ -23722,9 +23813,23 @@
       "paragraphs": []
     },
     {
+      "id": "tema:tiltaksbegrep",
+      "type": "theme",
+      "label": "Tiltaksbegrep",
+      "description": "",
+      "paragraphs": []
+    },
+    {
       "id": "tema:tiltaksklasse",
       "type": "theme",
       "label": "Tiltaksklasse",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:tvangsmulkt",
+      "type": "theme",
+      "label": "Tvangsmulkt",
       "description": "",
       "paragraphs": []
     },
@@ -23746,6 +23851,13 @@
       "id": "tema:unntak-soknadsplikt",
       "type": "theme",
       "label": "Unntak Søknadsplikt",
+      "description": "",
+      "paragraphs": []
+    },
+    {
+      "id": "tema:utbyggingsavtale",
+      "type": "theme",
+      "label": "Utbyggingsavtale",
       "description": "",
       "paragraphs": []
     }
@@ -57808,10 +57920,6 @@
       "document": "data:ot-prp-32-2007-2008-dispensasjon",
       "sections": [
         {
-          "id": "kap:pbl-19",
-          "relation": "forarbeid-til"
-        },
-        {
           "id": "lov:pbl§1-1",
           "relation": "forarbeid-til"
         },
@@ -57828,6 +57936,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§19-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§19-4",
           "relation": "forarbeid-til"
         },
@@ -57838,8 +57950,9 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:plankrav",
         "tema:strandsone",
+        "tema:plankrav",
+        "tema:saksbehandling",
         "tema:medvirkning",
         "tema:reguleringsplan"
       ],
@@ -57853,34 +57966,6 @@
       "id": "he:data:ot-prp-45-2007-2008",
       "document": "data:ot-prp-45-2007-2008",
       "sections": [
-        {
-          "id": "kap:pbl-20",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-21",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-22",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-27",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-29",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-31",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-32",
-          "relation": "forarbeid-til"
-        },
         {
           "id": "lov:pbl§20-1",
           "relation": "forarbeid-til"
@@ -57899,6 +57984,26 @@
         },
         {
           "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§24-1",
           "relation": "forarbeid-til"
         },
         {
@@ -57986,6 +58091,50 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
         },
@@ -58020,19 +58169,19 @@
       ],
       "themes": [
         "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt",
         "tema:avstand-hovedregel",
+        "tema:ansvarsrett",
+        "tema:tiltaksklasse",
         "tema:saksbehandling",
         "tema:ulovlighetsoppfoelging",
         "tema:infrastruktur-tilknytning",
         "tema:eksisterende-byggverk",
-        "tema:ansvarsrett",
         "tema:bruksendring",
         "tema:dispensasjon",
         "tema:medvirkning",
         "tema:midlertidige-tiltak",
-        "tema:strandsone",
-        "tema:tiltaksklasse",
-        "tema:unntak-soknadsplikt"
+        "tema:strandsone"
       ],
       "concepts": [
         "begrep:atkomst",
@@ -58063,11 +58212,15 @@
       "document": "data:prop-110-l-2016-2017",
       "sections": [
         {
-          "id": "kap:pbl-12",
+          "id": "lov:pbl§12-10",
           "relation": "forarbeid-til"
         },
         {
-          "id": "kap:pbl-19",
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-8",
           "relation": "forarbeid-til"
         },
         {
@@ -58082,8 +58235,9 @@
       "themes": [
         "tema:dispensasjon",
         "tema:reguleringsplan",
-        "tema:infrastruktur-tilknytning",
-        "tema:rekkefolgekrav"
+        "tema:rekkefolgekrav",
+        "tema:saksbehandling",
+        "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
         "begrep:kumulering",
@@ -58095,26 +58249,142 @@
       "document": "data:prop-122-l-2009-2010",
       "sections": [
         {
-          "id": "kap:pbl-22",
+          "id": "lov:pbl§21-4",
           "relation": "forarbeid-til"
         },
         {
-          "id": "kap:pbl-23",
+          "id": "lov:pbl§22-1",
           "relation": "forarbeid-til"
         },
         {
-          "id": "kap:pbl-24",
+          "id": "lov:pbl§22-2",
           "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§24-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§24-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§31-13",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:ansvarsrett",
+        "tema:tiltaksklasse",
         "tema:ferdigattest",
         "tema:midlertidig-brukstillatelse",
-        "tema:overgangsbestemmelser",
-        "tema:soknadsplikt",
         "tema:tilsyn",
-        "tema:tiltaksklasse"
+        "tema:overgangsbestemmelser",
+        "tema:soknadsplikt"
       ],
       "concepts": [
         "begrep:brannsikkerhet",
@@ -58129,11 +58399,15 @@
       "document": "data:prop-169-l-2020-2021",
       "sections": [
         {
-          "id": "kap:pbl-19",
+          "id": "lov:pbl§1-1",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-1",
           "relation": "forarbeid-til"
         },
         {
@@ -58147,6 +58421,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
+        "tema:strandsone",
+        "tema:saksbehandling",
         "tema:plankrav"
       ],
       "concepts": [
@@ -58157,10 +58433,6 @@
       "id": "he:data:prop-64-l-2020-2021",
       "document": "data:prop-64-l-2020-2021",
       "sections": [
-        {
-          "id": "kap:pbl-31",
-          "relation": "forarbeid-til"
-        },
         {
           "id": "lov:pbl§19-2",
           "relation": "forarbeid-til"
@@ -58201,9 +58473,10 @@
       "themes": [
         "tema:eksisterende-byggverk",
         "tema:bruksendring",
+        "tema:universell-utforming",
+        "tema:overgangsbestemmelser",
         "tema:dispensasjon",
         "tema:infrastruktur-tilknytning",
-        "tema:overgangsbestemmelser",
         "tema:soknadsplikt"
       ],
       "concepts": [
@@ -58224,19 +58497,19 @@
       "document": "data:prop-99-l-2013-2014",
       "sections": [
         {
-          "id": "kap:pbl-20",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:pbl-22",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "kap:sak10-4",
+          "id": "lov:pbl§20-1",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-1",
           "relation": "forarbeid-til"
         },
         {
@@ -58268,7 +58541,31 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:pbl§20-1",
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-2",
           "relation": "utfyller"
         },
         {
@@ -58283,6 +58580,7 @@
       "themes": [
         "tema:soknadsplikt",
         "tema:unntak-soknadsplikt",
+        "tema:ansvarsrett",
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
         "tema:tilsyn"
@@ -58308,11 +58606,23 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§18-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§18-3",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§27-1",
           "relation": "veileder"
         },
         {
           "id": "lov:pbl§27-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§27-3",
           "relation": "veileder"
         },
         {
@@ -58338,6 +58648,7 @@
       ],
       "themes": [
         "tema:infrastruktur-tilknytning",
+        "tema:rekkefolgekrav",
         "tema:reguleringsplan"
       ],
       "concepts": [
@@ -58365,6 +58676,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§32-4",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§32-5",
           "relation": "veileder"
         },
@@ -58387,7 +58702,8 @@
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging",
-        "tema:ansvarsrett"
+        "tema:ansvarsrett",
+        "tema:tilsyn"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -58406,11 +58722,19 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§17-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§17-3",
           "relation": "veileder"
         },
         {
           "id": "lov:pbl§17-4",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§17-5",
           "relation": "veileder"
         }
       ],
@@ -58430,11 +58754,29 @@
       "document": "data:h-07-97-estetikk",
       "sections": [
         {
+          "id": "lov:pbl§11-9",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§29-1",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§29-2",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§5-4",
+          "relation": "utfyller"
         }
       ],
       "themes": [
+        "tema:plankrav",
+        "tema:saksbehandling",
         "tema:eksisterende-byggverk",
         "tema:kommuneplan",
         "tema:reguleringsplan"
@@ -58699,6 +59041,9 @@
         "tema:ansvarsrett",
         "tema:ferdigattest",
         "tema:tilsyn",
+        "tema:tiltaksklasse",
+        "tema:rammetillatelse",
+        "tema:igangsettingstillatelse",
         "tema:bortfall-av-tillatelse"
       ],
       "concepts": [
@@ -58715,8 +59060,24 @@
       "document": "data:h-13-03-tidsfrister",
       "sections": [
         {
+          "id": "lov:pbl§21-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§21-7",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-1",
@@ -58742,8 +59103,20 @@
       "document": "data:h-13-04-tidsfrister-sanksjoner",
       "sections": [
         {
+          "id": "lov:pbl§21-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§21-7",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§7-1",
@@ -58769,13 +59142,25 @@
       "document": "data:h-14-02-ekspropriasjon",
       "sections": [
         {
+          "id": "lov:pbl§15-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§16-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§16-3",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§16-5",
           "relation": "veileder"
         }
       ],
       "themes": [
-        "tema:plankrav",
         "tema:reguleringsplan",
+        "tema:plankrav",
         "tema:saksbehandling"
       ],
       "concepts": []
@@ -58784,6 +59169,10 @@
       "id": "he:data:h-17-92-klage-utsatt-iverksetting",
       "document": "data:h-17-92-klage-utsatt-iverksetting",
       "sections": [
+        {
+          "id": "lov:pbl§1-9",
+          "relation": "veileder"
+        },
         {
           "id": "lov:pbl§21-4",
           "relation": "veileder"
@@ -58819,13 +59208,34 @@
       "document": "data:h-2-14-dispensasjon",
       "sections": [
         {
-          "id": "kap:pbl-19",
+          "id": "lov:pbl§19-1",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§5-4",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§5-5",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§5-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:dispensasjon",
         "tema:strandsone",
+        "tema:naturfare",
         "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
@@ -58838,7 +59248,23 @@
       "document": "data:h-20-95-samlerundskriv",
       "sections": [
         {
+          "id": "lov:pbl§1-9",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§20-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§21-6",
           "relation": "veileder"
         },
         {
@@ -58855,6 +59281,18 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
           "relation": "utfyller"
         },
         {
@@ -58888,11 +59326,19 @@
       "document": "data:h-4-21-ladepunkter",
       "sections": [
         {
+          "id": "lov:pbl§1-6",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "veileder"
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-5",
           "relation": "veileder"
         },
         {
@@ -58975,6 +59421,7 @@
         "tema:naturfare",
         "tema:plankrav",
         "tema:hensynssone",
+        "tema:saksbehandling",
         "tema:kommuneplan",
         "tema:reguleringsplan"
       ],
@@ -58991,12 +59438,42 @@
       "document": "data:h-50-93-skilt-reklame",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§29-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§30-3",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§32-3",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§32-5",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:soknadsplikt",
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling",
         "tema:kommuneplan",
         "tema:reguleringsplan",
         "tema:strandsone"
@@ -59019,6 +59496,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§32-8",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -59033,11 +59514,20 @@
         {
           "id": "lov:sak10§7-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:dispensasjon",
         "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
         "tema:rammetillatelse"
       ],
       "concepts": [
@@ -59057,18 +59547,34 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§11-8",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§12-5",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:strandsone",
         "tema:plankrav",
-        "tema:arealformaal",
+        "tema:reguleringsplan",
         "tema:dispensasjon",
+        "tema:arealformaal",
         "tema:hensynssone",
-        "tema:kommuneplan",
-        "tema:reguleringsplan"
+        "tema:kommuneplan"
       ],
       "concepts": [
         "begrep:byggegrense"
@@ -59079,8 +59585,20 @@
       "document": "data:h-8-15-avstandskrav",
       "sections": [
         {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1",
@@ -59130,17 +59648,34 @@
           "relation": "veileder"
         },
         {
-          "id": "kap:pbl-19",
+          "id": "lov:pbl§1-8",
           "relation": "veileder"
         },
         {
-          "id": "lov:pbl§1-8",
+          "id": "lov:pbl§11-8",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§6-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:strandsone",
         "tema:dispensasjon",
+        "tema:naturfare",
         "tema:hensynssone"
       ],
       "concepts": []
@@ -59226,12 +59761,12 @@
         "tema:plankrav",
         "tema:strandsone",
         "tema:dispensasjon",
-        "tema:arealformaal",
+        "tema:reguleringsplan",
         "tema:hensynssone",
+        "tema:arealformaal",
         "tema:infrastruktur-tilknytning",
         "tema:kommuneplan",
-        "tema:konsekvensutredning",
-        "tema:reguleringsplan"
+        "tema:konsekvensutredning"
       ],
       "concepts": [
         "begrep:byggegrense",
@@ -59249,13 +59784,30 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§5-4",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§5-5",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§5-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:strandsone",
-        "tema:plankrav"
+        "tema:naturfare",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:flom"
@@ -59268,10 +59820,23 @@
         {
           "id": "lov:pbl§1-8",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:strandsone",
+        "tema:dispensasjon",
         "tema:reguleringsplan"
       ],
       "concepts": []
@@ -59299,7 +59864,9 @@
       ],
       "themes": [
         "tema:saksbehandling",
-        "tema:bruksendring"
+        "tema:bruksendring",
+        "tema:forvaltningsrett",
+        "tema:enkeltvedtak"
       ],
       "concepts": []
     },
@@ -59314,11 +59881,28 @@
         {
           "id": "lov:pbl§12-3",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:plankrav",
         "tema:reguleringsplan",
+        "tema:soknadsplikt",
         "tema:rammetillatelse"
       ],
       "concepts": []
@@ -59326,9 +59910,20 @@
     {
       "id": "he:data:hr-2016-2229-a",
       "document": "data:hr-2016-2229-a",
-      "sections": [],
+      "sections": [
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        }
+      ],
       "themes": [
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon",
+        "tema:forvaltningsrett"
       ],
       "concepts": []
     },
@@ -59341,16 +59936,26 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§23-4",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
-        "tema:ansvarsrett"
+        "tema:ansvarsrett",
+        "tema:brannsikkerhet",
+        "tema:tiltaksklasse"
       ],
       "concepts": [
         "begrep:brannsikkerhet",
@@ -59366,13 +59971,30 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§32-9",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:strandsone",
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:terrenginngrep"
       ],
       "concepts": [
         "begrep:terrenginngrep"
@@ -59407,6 +60029,7 @@
         "tema:kommuneplan",
         "tema:strandsone",
         "tema:dispensasjon",
+        "tema:LNF-omraade",
         "tema:arealformaal"
       ],
       "concepts": [
@@ -59418,8 +60041,20 @@
       "document": "data:hr-2020-312-a",
       "sections": [
         {
+          "id": "lov:pbl§23-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§23-4",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§12-2",
@@ -59427,7 +60062,9 @@
         }
       ],
       "themes": [
-        "tema:ansvarsrett"
+        "tema:ansvarsrett",
+        "tema:saksbehandling",
+        "tema:forvaltningsrett"
       ],
       "concepts": []
     },
@@ -59484,7 +60121,8 @@
         }
       ],
       "themes": [
-        "tema:ansvarsrett"
+        "tema:ansvarsrett",
+        "tema:tiltaksklasse"
       ],
       "concepts": []
     },
@@ -59497,13 +60135,19 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§17-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§17-3",
           "relation": "anvender"
         }
       ],
       "themes": [
         "tema:rekkefolgekrav",
-        "tema:reguleringsplan"
+        "tema:utbyggingsavtale",
+        "tema:reguleringsplan",
+        "tema:forvaltningsrett"
       ],
       "concepts": [
         "begrep:utbyggingsavtale"
@@ -59513,6 +60157,10 @@
       "id": "he:data:hr-2021-797-a",
       "document": "data:hr-2021-797-a",
       "sections": [
+        {
+          "id": "lov:pbl§32-1",
+          "relation": "anvender"
+        },
         {
           "id": "lov:pbl§32-8",
           "relation": "anvender"
@@ -59527,7 +60175,10 @@
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:overtredelsesgebyr",
+        "tema:forvaltningsrett",
+        "tema:enkeltvedtak"
       ],
       "concepts": [
         "begrep:overtredelsesgebyr"
@@ -59544,10 +60195,17 @@
         {
           "id": "lov:pbl§12-7",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "anvender"
         }
       ],
       "themes": [
         "tema:rekkefolgekrav",
+        "tema:reguleringsplan",
+        "tema:utbyggingsavtale",
+        "tema:infrastruktur-tilknytning",
         "tema:plankrav"
       ],
       "concepts": [
@@ -59574,7 +60232,8 @@
       "themes": [
         "tema:ulovlighetsoppfoelging",
         "tema:soknadsplikt",
-        "tema:unntak-soknadsplikt"
+        "tema:unntak-soknadsplikt",
+        "tema:LNF-omraade"
       ],
       "concepts": [
         "begrep:tillatelse"
@@ -59595,6 +60254,10 @@
       ],
       "themes": [
         "tema:reguleringsplan",
+        "tema:grad-av-utnytting",
+        "tema:arealformaal",
+        "tema:legalitetsprinsippet",
+        "tema:bya",
         "tema:plankrav"
       ],
       "concepts": [
@@ -59616,7 +60279,10 @@
       ],
       "themes": [
         "tema:strandsone",
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:legalitetsprinsippet",
+        "tema:soknadsplikt",
+        "tema:tvangsmulkt"
       ],
       "concepts": [
         "begrep:legalitetsprinsippet",
@@ -59641,7 +60307,10 @@
         }
       ],
       "themes": [
-        "tema:infrastruktur-tilknytning"
+        "tema:infrastruktur-tilknytning",
+        "tema:refusjon",
+        "tema:forvaltningsrett",
+        "tema:enkeltvedtak"
       ],
       "concepts": [
         "begrep:refusjon"
@@ -59652,12 +60321,26 @@
       "document": "data:hr-2025-1840-a",
       "sections": [
         {
+          "id": "lov:pbl§21-4",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§21-9",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
-        "tema:bortfall-av-tillatelse"
+        "tema:bortfall-av-tillatelse",
+        "tema:igangsettingstillatelse",
+        "tema:byggetillatelse"
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
@@ -59754,8 +60437,28 @@
       "document": "data:lb-2009-6346",
       "sections": [
         {
+          "id": "lov:pbl§21-10",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§25-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§32-1",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§15-1",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§16-1",
@@ -59764,7 +60467,8 @@
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging",
-        "tema:tilsyn"
+        "tema:tilsyn",
+        "tema:ferdigattest"
       ],
       "concepts": []
     },
@@ -59779,7 +60483,8 @@
       ],
       "themes": [
         "tema:bortfall-av-tillatelse",
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:byggetillatelse"
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
@@ -59806,7 +60511,8 @@
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:overtredelsesgebyr"
       ],
       "concepts": [
         "begrep:overtredelsesgebyr"
@@ -59827,7 +60533,8 @@
       ],
       "themes": [
         "tema:reguleringsplan",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },
@@ -59868,8 +60575,9 @@
       ],
       "themes": [
         "tema:kommuneplan",
-        "tema:plankrav",
-        "tema:hensynssone"
+        "tema:hensynssone",
+        "tema:saksbehandling",
+        "tema:plankrav"
       ],
       "concepts": []
     },
@@ -59904,8 +60612,8 @@
       ],
       "themes": [
         "tema:eksisterende-byggverk",
-        "tema:bruksendring",
-        "tema:hovedombygging"
+        "tema:hovedombygging",
+        "tema:bruksendring"
       ],
       "concepts": []
     },
@@ -59989,8 +60697,20 @@
       "document": "data:le-2015-186577",
       "sections": [
         {
+          "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1",
@@ -60014,7 +60734,8 @@
         }
       ],
       "themes": [
-        "tema:avstand-hovedregel"
+        "tema:avstand-hovedregel",
+        "tema:tiltaksbegrep"
       ],
       "concepts": [
         "begrep:stottemur"
@@ -60082,6 +60803,7 @@
       "themes": [
         "tema:bruksendring",
         "tema:ulovlighetsoppfoelging",
+        "tema:soknadsplikt",
         "tema:unntak-soknadsplikt"
       ],
       "concepts": []
@@ -60105,7 +60827,8 @@
       ],
       "themes": [
         "tema:medvirkning",
-        "tema:reguleringsplan"
+        "tema:reguleringsplan",
+        "tema:saksbehandling"
       ],
       "concepts": [
         "begrep:vesentlig-endring"
@@ -60134,6 +60857,10 @@
       "document": "data:lg-2023-37886",
       "sections": [
         {
+          "id": "lov:pbl§12-4",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "anvender"
         },
@@ -60159,7 +60886,9 @@
         }
       ],
       "themes": [
-        "tema:avstand-hovedregel"
+        "tema:avstand-hovedregel",
+        "tema:reguleringsplan",
+        "tema:parkering"
       ],
       "concepts": [
         "begrep:byggegrense",
@@ -60189,7 +60918,8 @@
       ],
       "themes": [
         "tema:bruksendring",
-        "tema:soknadsplikt"
+        "tema:soknadsplikt",
+        "tema:tiltaksbegrep"
       ],
       "concepts": [
         "begrep:tillatelse"
@@ -60202,12 +60932,25 @@
         {
           "id": "lov:pbl§11-6",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§11-7",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:kommuneplan",
         "tema:plankrav",
-        "tema:dispensasjon"
+        "tema:dispensasjon",
+        "tema:arealformaal"
       ],
       "concepts": []
     },
@@ -60230,8 +60973,8 @@
       ],
       "themes": [
         "tema:reguleringsplan",
-        "tema:plankrav",
-        "tema:arealformaal"
+        "tema:arealformaal",
+        "tema:plankrav"
       ],
       "concepts": []
     },
@@ -60239,6 +60982,10 @@
       "id": "he:data:rt-2000-1066",
       "document": "data:rt-2000-1066",
       "sections": [
+        {
+          "id": "lov:pbl§11-6",
+          "relation": "anvender"
+        },
         {
           "id": "lov:pbl§12-1",
           "relation": "anvender"
@@ -60251,6 +60998,7 @@
       "themes": [
         "tema:plankrav",
         "tema:reguleringsplan",
+        "tema:medvirkning",
         "tema:kommuneplan"
       ],
       "concepts": [
@@ -60262,16 +61010,25 @@
       "document": "data:rt-2002-209",
       "sections": [
         {
+          "id": "lov:pbl§32-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§32-10",
           "relation": "anvender"
         },
         {
           "id": "lov:pbl§32-3",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:sak10§16-1",
+          "relation": "utfyller"
         }
       ],
       "themes": [
-        "tema:ulovlighetsoppfoelging"
+        "tema:ulovlighetsoppfoelging",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },
@@ -60294,7 +61051,8 @@
       ],
       "themes": [
         "tema:midlertidig-forbud",
-        "tema:plankrav"
+        "tema:plankrav",
+        "tema:reguleringsplan"
       ],
       "concepts": []
     },
@@ -60312,8 +61070,8 @@
         }
       ],
       "themes": [
-        "tema:plankrav",
-        "tema:reguleringsplan"
+        "tema:reguleringsplan",
+        "tema:plankrav"
       ],
       "concepts": []
     },
@@ -60341,7 +61099,8 @@
       "themes": [
         "tema:kommuneplan",
         "tema:plankrav",
-        "tema:arealformaal"
+        "tema:arealformaal",
+        "tema:seksjonering"
       ],
       "concepts": [
         "begrep:tillatelse"
@@ -60361,8 +61120,9 @@
         }
       ],
       "themes": [
+        "tema:reguleringsplan",
         "tema:plankrav",
-        "tema:reguleringsplan"
+        "tema:overgangsbestemmelser"
       ],
       "concepts": []
     },
@@ -60386,8 +61146,9 @@
       "themes": [
         "tema:reguleringsplan",
         "tema:medvirkning",
-        "tema:plankrav",
-        "tema:arealformaal"
+        "tema:saksbehandling",
+        "tema:arealformaal",
+        "tema:plankrav"
       ],
       "concepts": []
     },
@@ -60397,6 +61158,10 @@
       "sections": [
         {
           "id": "lov:pbl§11-7",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-1",
           "relation": "anvender"
         },
         {
@@ -60410,6 +61175,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
+        "tema:LNF-omraade",
         "tema:kommuneplan"
       ],
       "concepts": [
@@ -60420,6 +61186,10 @@
       "id": "he:data:rt-2007-281",
       "document": "data:rt-2007-281",
       "sections": [
+        {
+          "id": "lov:pbl§12-10",
+          "relation": "anvender"
+        },
         {
           "id": "lov:pbl§14-1",
           "relation": "anvender"
@@ -60435,7 +61205,8 @@
       ],
       "themes": [
         "tema:konsekvensutredning",
-        "tema:reguleringsplan"
+        "tema:reguleringsplan",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },
@@ -60453,8 +61224,9 @@
         }
       ],
       "themes": [
+        "tema:reguleringsplan",
         "tema:plankrav",
-        "tema:reguleringsplan"
+        "tema:privatrettslig"
       ],
       "concepts": []
     },
@@ -60462,6 +61234,10 @@
       "id": "he:data:rt-2009-661",
       "document": "data:rt-2009-661",
       "sections": [
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "anvender"
+        },
         {
           "id": "lov:pbl§11-6",
           "relation": "anvender"
@@ -60483,6 +61259,7 @@
         "tema:kommuneplan",
         "tema:dispensasjon",
         "tema:strandsone",
+        "tema:LNF-omraade",
         "tema:arealformaal"
       ],
       "concepts": [
@@ -60498,12 +61275,17 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§12-5",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§15-2",
           "relation": "anvender"
         }
       ],
       "themes": [
         "tema:reguleringsplan",
+        "tema:arealformaal",
         "tema:plankrav"
       ],
       "concepts": []
@@ -60517,6 +61299,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§20-2",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -60527,11 +61313,20 @@
         {
           "id": "lov:sak10§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:bruksendring",
-        "tema:soknadsplikt"
+        "tema:soknadsplikt",
+        "tema:tiltaksbegrep"
       ],
       "concepts": []
     },
@@ -60542,10 +61337,17 @@
         {
           "id": "lov:pbl§12-4",
           "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "anvender"
         }
       ],
       "themes": [
-        "tema:plankrav"
+        "tema:reguleringsplan",
+        "tema:plankrav",
+        "tema:privatrettslig",
+        "tema:ulovlighetsoppfoelging"
       ],
       "concepts": [
         "begrep:tillatelse"
@@ -60560,16 +61362,38 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§23-3",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§24-1",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§9-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-2",
+          "relation": "utfyller"
         }
       ],
       "themes": [
-        "tema:ansvarsrett"
+        "tema:ansvarsrett",
+        "tema:tiltaksklasse",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },
@@ -64359,8 +65183,7 @@
     "kap:pbl-12": [
       "data:pbl-kap11",
       "data:pbl-kap13",
-      "data:pbl-kap16",
-      "data:prop-110-l-2016-2017"
+      "data:pbl-kap16"
     ],
     "kap:pbl-16": [
       "data:pbl-kap13",
@@ -64379,21 +65202,15 @@
       "data:sak10-kap17"
     ],
     "kap:pbl-19": [
-      "data:h-2-14-dispensasjon",
       "data:nml-kap2-prinsipper",
-      "data:ot-prp-32-2007-2008-dispensasjon",
       "data:pbl-kap1",
       "data:pbl-kap11",
       "data:pbl-kap12",
       "data:pbl-kap15",
       "data:pbl-kap26",
-      "data:prop-110-l-2016-2017",
-      "data:prop-169-l-2020-2021",
-      "data:sak10-kap7",
-      "data:spr-strandsonen"
+      "data:sak10-kap7"
     ],
     "kap:pbl-20": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap12",
       "data:pbl-kap2",
       "data:pbl-kap21",
@@ -64407,14 +65224,12 @@
       "data:pbl-kap31",
       "data:pbl-kap32",
       "data:pbl-kap34",
-      "data:prop-99-l-2013-2014",
       "data:sak10-kap1",
       "data:sak10-kap2-4",
       "data:tek17-kap1",
       "data:tek17-kap5"
     ],
     "kap:pbl-21": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap12",
       "data:pbl-kap2",
       "data:pbl-kap20",
@@ -64429,17 +65244,13 @@
       "data:sak10-kap8"
     ],
     "kap:pbl-22": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap23",
-      "data:prop-122-l-2009-2010",
-      "data:prop-99-l-2013-2014",
       "data:sak10-kap13"
     ],
     "kap:pbl-23": [
       "data:pbl-kap22",
       "data:pbl-kap24",
       "data:pbl-kap25",
-      "data:prop-122-l-2009-2010",
       "data:sak10-kap10",
       "data:sak10-kap11",
       "data:sak10-kap12",
@@ -64450,7 +65261,6 @@
     "kap:pbl-24": [
       "data:pbl-kap23",
       "data:pbl-kap25",
-      "data:prop-122-l-2009-2010",
       "data:sak10-kap14"
     ],
     "kap:pbl-25": [
@@ -64460,7 +65270,6 @@
       "data:sak10-kap15"
     ],
     "kap:pbl-27": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap17",
       "data:pbl-kap28",
       "data:tek17-kap12"
@@ -64472,7 +65281,6 @@
       "data:tek17-kap9"
     ],
     "kap:pbl-29": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap27",
       "data:pbl-kap28",
       "data:pbl-kap30",
@@ -64503,12 +65311,9 @@
       "data:pbl-kap6"
     ],
     "kap:pbl-31": [
-      "data:ot-prp-45-2007-2008",
-      "data:prop-64-l-2020-2021",
       "data:sak10-kap19"
     ],
     "kap:pbl-32": [
-      "data:ot-prp-45-2007-2008",
       "data:pbl-kap25",
       "data:pbl-kap33",
       "data:sak10-kap15",
@@ -64562,9 +65367,6 @@
       "data:sak10-kap5",
       "data:sak10-kap6",
       "data:sak10-kap7"
-    ],
-    "kap:sak10-4": [
-      "data:prop-99-l-2013-2014"
     ],
     "kap:sak10-6": [
       "data:sak10-kap7"
@@ -64633,6 +65435,7 @@
     "lov:pbl§1-1": [
       "data:ot-prp-32-2007-2008-dispensasjon",
       "data:pbl-kap19",
+      "data:prop-169-l-2020-2021",
       "dok:data:kdd-2016-16-2522-2",
       "dok:data:kdd-2017-17-1253-25",
       "dok:data:kdd-2018-18-3451-2",
@@ -64729,6 +65532,7 @@
     ],
     "lov:pbl§1-6": [
       "data:h-1-10-byggesaksdelen",
+      "data:h-4-21-ladepunkter",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2011-11-1161-2",
@@ -64788,6 +65592,7 @@
       "data:nml-kap2-prinsipper",
       "data:ot-prp-32-2007-2008-dispensasjon",
       "data:prop-169-l-2020-2021",
+      "data:rt-2009-661",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
       "data:t-2-16-miljoforvaltningen",
@@ -64837,6 +65642,8 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§1-9": [
+      "data:h-17-92-klage-utsatt-iverksetting",
+      "data:h-20-95-samlerundskriv",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2021-21-1713-3",
       "dok:data:kdd-2023-23-5218",
@@ -64935,6 +65742,7 @@
       "data:hr-2020-1869-a",
       "data:lb-2019-43891",
       "data:rt-1993-278",
+      "data:rt-2000-1066",
       "data:rt-2004-1092",
       "data:rt-2009-661",
       "dok:data:kdd-2011-11-1161-2",
@@ -64961,6 +65769,7 @@
     "lov:pbl§11-7": [
       "data:h-6-18-kystnaere-sjoomraader",
       "data:hr-2020-1869-a",
+      "data:rt-1993-278",
       "data:rt-2004-1092",
       "data:rt-2007-257",
       "data:rt-2009-661",
@@ -64980,7 +65789,9 @@
     ],
     "lov:pbl§11-8": [
       "data:h-5-18-samfunnssikkerhet",
+      "data:h-6-18-kystnaere-sjoomraader",
       "data:lb-2019-43891",
+      "data:spr-strandsonen",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2021-21-2860-2",
       "dok:data:somb-2012-1175",
@@ -64989,6 +65800,7 @@
       "dok:data:somb-2018-4757"
     ],
     "lov:pbl§11-9": [
+      "data:h-07-97-estetikk",
       "data:lb-2019-43891",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
@@ -65056,7 +65868,9 @@
     ],
     "lov:pbl§12-10": [
       "data:lg-2019-140082",
+      "data:prop-110-l-2016-2017",
       "data:rt-2006-179",
+      "data:rt-2007-281",
       "dok:data:somb-2016-36",
       "dok:data:somb-2022-1303",
       "dok:data:somb-2022-5348",
@@ -65121,6 +65935,7 @@
     "lov:pbl§12-4": [
       "data:hr-2021-953-a",
       "data:hr-2022-718-a",
+      "data:lg-2023-37886",
       "data:rt-1998-416",
       "data:rt-2003-764",
       "data:rt-2005-18",
@@ -65153,6 +65968,7 @@
     "lov:pbl§12-5": [
       "data:h-6-18-kystnaere-sjoomraader",
       "data:rt-1998-416",
+      "data:rt-2010-1056",
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2016-16-2279-2",
       "dok:data:somb-2012-783",
@@ -65164,10 +65980,13 @@
       "dok:data:kdd-2016-16-3856-2"
     ],
     "lov:pbl§12-7": [
+      "data:h-07-97-estetikk",
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
       "data:hr-2022-718-a",
+      "data:prop-110-l-2016-2017",
       "data:rt-2008-362",
+      "data:rt-2011-228",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2011-11-1161-2",
       "dok:data:kdd-2014-14-1518",
@@ -65201,6 +66020,7 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§12-8": [
+      "data:prop-110-l-2016-2017",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-9": [
@@ -65247,6 +66067,7 @@
       "dok:data:kdd-2016-16-1798-2"
     ],
     "lov:pbl§15-2": [
+      "data:h-14-02-ekspropriasjon",
       "data:rt-1998-416",
       "data:rt-2003-764",
       "data:rt-2010-1056",
@@ -65291,6 +66112,7 @@
       "dok:data:somb-2023-4816"
     ],
     "lov:pbl§16-3": [
+      "data:h-14-02-ekspropriasjon",
       "dok:data:kdd-2021-21-5393-2"
     ],
     "lov:pbl§16-4": [
@@ -65298,6 +66120,7 @@
       "dok:data:somb-2023-4816"
     ],
     "lov:pbl§16-5": [
+      "data:h-14-02-ekspropriasjon",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:somb-2011-1557b",
@@ -65305,10 +66128,12 @@
     ],
     "lov:pbl§17-1": [
       "data:h-05-02-utbyggingsavtaler",
+      "data:hr-2021-2364-a",
       "dok:data:kdd-2021-21-3943",
       "dok:data:kdd-2021-21_3943"
     ],
     "lov:pbl§17-2": [
+      "data:h-05-02-utbyggingsavtaler",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2015-15_3058-22",
       "dok:data:kdd-2017-17-1557-2",
@@ -65332,12 +66157,16 @@
     "lov:pbl§17-3": [
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
+      "data:hr-2021-953-a",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
     "lov:pbl§17-4": [
       "data:h-05-02-utbyggingsavtaler",
       "dok:data:somb-2009-2897"
+    ],
+    "lov:pbl§17-5": [
+      "data:h-05-02-utbyggingsavtaler"
     ],
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
@@ -65359,11 +66188,13 @@
       "dok:data:somb-2018-3058"
     ],
     "lov:pbl§18-2": [
+      "data:h-01-06-opparbeidelse",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:kdd-2023-23-4688-3"
     ],
     "lov:pbl§18-3": [
+      "data:h-01-06-opparbeidelse",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2023-23-2595-4",
       "dok:data:somb-2012-2705",
@@ -65389,8 +66220,15 @@
       "dok:data:somb-2019-1262"
     ],
     "lov:pbl§19-1": [
+      "data:h-2-14-dispensasjon",
+      "data:h-6-18-kystnaere-sjoomraader",
+      "data:h-8-15-avstandskrav",
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
+      "data:rt-2007-257",
+      "data:spr-strandsonen",
       "data:t-2-09-plandelen",
+      "data:t-3-07-friluftsloven",
       "dok:data:kdd-2014-14-1799-1",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2015-15-4533-2",
@@ -65412,7 +66250,11 @@
       "dok:data:somb-2024-246"
     ],
     "lov:pbl§19-2": [
+      "data:h-2-14-dispensasjon",
       "data:h-6-17-lovendringer",
+      "data:h-6-18-kystnaere-sjoomraader",
+      "data:h-8-15-avstandskrav",
+      "data:hr-2016-2229-a",
       "data:hr-2020-1869-a",
       "data:la-2019-8060",
       "data:la-2022-95573",
@@ -65422,9 +66264,13 @@
       "data:prop-110-l-2016-2017",
       "data:prop-169-l-2020-2021",
       "data:prop-64-l-2020-2021",
+      "data:rt-1993-278",
       "data:rt-2007-257",
       "data:rt-2009-661",
+      "data:spr-strandsonen",
       "data:t-2-09-plandelen",
+      "data:t-2-16-miljoforvaltningen",
+      "data:t-3-07-friluftsloven",
       "dok:data:kdd-2012-12-2853-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-6652-2",
@@ -65548,6 +66394,7 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§19-3": [
+      "data:ot-prp-32-2007-2008-dispensasjon",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
       "dok:data:kdd-2023-23-1487",
@@ -65593,11 +66440,16 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-20-95-samlerundskriv",
       "data:h-4-21-ladepunkter",
+      "data:h-50-93-skilt-reklame",
       "data:hr-2010-412-a",
+      "data:hr-2015-1092-a",
+      "data:hr-2020-1353-a",
       "data:lb-2020-19894",
+      "data:le-2015-186577",
       "data:lf-2024-88140",
       "data:ot-prp-45-2007-2008",
       "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
       "data:rt-1983-1067",
       "data:rt-2010-291",
       "dok:data:kdd-2010-10-2102-3",
@@ -65736,8 +66588,10 @@
     ],
     "lov:pbl§20-2": [
       "data:h-1-10-byggesaksdelen",
+      "data:h-20-95-samlerundskriv",
       "data:h-4-21-ladepunkter",
       "data:ot-prp-45-2007-2008",
+      "data:rt-2010-291",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -65902,6 +66756,7 @@
     ],
     "lov:pbl§20-5": [
       "data:h-1-10-byggesaksdelen",
+      "data:h-4-21-ladepunkter",
       "data:ot-prp-45-2007-2008",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2014-14-1518-7",
@@ -65981,6 +66836,7 @@
     ],
     "lov:pbl§21-10": [
       "data:h-1-10-byggesaksdelen",
+      "data:lb-2009-6346",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2016-16-3588-2",
@@ -66007,6 +66863,8 @@
     ],
     "lov:pbl§21-2": [
       "data:h-1-10-byggesaksdelen",
+      "data:h-13-03-tidsfrister",
+      "data:h-13-04-tidsfrister-sanksjoner",
       "dok:data:kdd-2012-12-5919",
       "dok:data:kdd-2012-12_5919",
       "dok:data:kdd-2014-14-1637",
@@ -66044,6 +66902,7 @@
       "dok:data:somb-2018-4012"
     ],
     "lov:pbl§21-3": [
+      "data:h-20-95-samlerundskriv",
       "dok:data:kdd-2016-16-3679-2",
       "dok:data:kdd-2020-20-4288-3",
       "dok:data:kdd-2020-20-5393",
@@ -66056,7 +66915,10 @@
     ],
     "lov:pbl§21-4": [
       "data:h-1-10-byggesaksdelen",
+      "data:h-13-03-tidsfrister",
       "data:h-17-92-klage-utsatt-iverksetting",
+      "data:hr-2025-1840-a",
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2016-16-2279-2",
@@ -66126,6 +66988,7 @@
     "lov:pbl§21-6": [
       "data:h-1-10-byggesaksdelen",
       "data:h-17-92-klage-utsatt-iverksetting",
+      "data:h-20-95-samlerundskriv",
       "dok:data:kdd-2010-10-3101-3",
       "dok:data:kdd-2012-12-994-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -66153,6 +67016,7 @@
       "data:h-13-04-tidsfrister-sanksjoner",
       "data:h-6-17-lovendringer",
       "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2012-12-994-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-4385-2",
@@ -66235,7 +67099,17 @@
       "dok:data:somb-2022-2305"
     ],
     "lov:pbl§22-1": [
-      "data:h-1-10-byggesaksdelen"
+      "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014"
+    ],
+    "lov:pbl§22-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010"
+    ],
+    "lov:pbl§22-3": [
+      "data:prop-122-l-2009-2010"
     ],
     "lov:pbl§22-4": [
       "dok:data:kdd-2021-21-5393-2"
@@ -66247,7 +67121,10 @@
     "lov:pbl§23-1": [
       "data:h-1-10-byggesaksdelen",
       "data:hr-2017-1834-a",
+      "data:hr-2020-312-a",
       "data:hr-2021-2201-a",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
       "data:rt-2015-276",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -66272,8 +67149,13 @@
       "dok:data:kdd-2023-23_1820",
       "dok:data:kdd-2023-23_5177"
     ],
+    "lov:pbl§23-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010"
+    ],
     "lov:pbl§23-3": [
       "data:h-1-10-byggesaksdelen",
+      "data:rt-2015-276",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-752-2",
       "dok:data:kdd-2018-18-2402-6",
@@ -66282,6 +67164,7 @@
       "dok:data:sak10-id2548448"
     ],
     "lov:pbl§23-4": [
+      "data:hr-2017-1834-a",
       "data:hr-2020-312-a",
       "data:hr-2021-2201-a",
       "dok:data:kdd-2020-20-3746-4",
@@ -66310,12 +67193,17 @@
     ],
     "lov:pbl§24-1": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:rt-2015-276",
       "dok:data:kdd-2018-18-1449-2"
     ],
     "lov:pbl§24-2": [
-      "data:h-1-10-byggesaksdelen"
+      "data:h-1-10-byggesaksdelen",
+      "data:prop-122-l-2009-2010"
     ],
     "lov:pbl§25-1": [
+      "data:lb-2009-6346",
       "dok:data:kdd-2022-22-1011-3",
       "dok:data:kdd-2023-23-4413-2",
       "dok:data:kdd-2023-23-4688-3",
@@ -66436,6 +67324,7 @@
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§27-3": [
+      "data:h-01-06-opparbeidelse",
       "dok:data:kdd-2011-11-312-2",
       "dok:data:kdd-2025-25-386",
       "dok:data:kdd-2025-25_386",
@@ -66521,6 +67410,7 @@
       "dok:data:kdd-2017-17-549-2"
     ],
     "lov:pbl§29-1": [
+      "data:h-07-97-estetikk",
       "data:h-1-10-byggesaksdelen",
       "dok:data:kdd-2020-20-6671-4",
       "dok:data:kdd-2022-22-4185-2",
@@ -66533,6 +67423,7 @@
     ],
     "lov:pbl§29-2": [
       "data:h-07-97-estetikk",
+      "data:h-50-93-skilt-reklame",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2017-17-402-8",
@@ -66864,9 +67755,11 @@
     ],
     "lov:pbl§32-1": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:hr-2021-797-a",
       "data:lb-2009-6346",
       "data:lb-2022-20040",
       "data:ot-prp-45-2007-2008",
+      "data:rt-2002-209",
       "dok:data:kdd-2014-14-2837-2",
       "dok:data:kdd-2016-16-3588-2",
       "dok:data:kdd-2017-17-1486-2",
@@ -66918,6 +67811,7 @@
     ],
     "lov:pbl§32-3": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:h-50-93-skilt-reklame",
       "data:hr-2022-234-a",
       "data:hr-2024-2211-a",
       "data:ot-prp-45-2007-2008",
@@ -66946,6 +67840,7 @@
       "dok:data:somb-2023-2570"
     ],
     "lov:pbl§32-4": [
+      "data:h-03-01-ulovlighetsoppfoelging",
       "dok:data:kdd-2017-17-3005-2",
       "dok:data:kdd-2017-17-4867-2",
       "dok:data:kdd-2019-19-2614-8",
@@ -66954,6 +67849,7 @@
     ],
     "lov:pbl§32-5": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:h-50-93-skilt-reklame",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2015-15-1054-2",
@@ -66978,6 +67874,7 @@
     ],
     "lov:pbl§32-8": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:h-6-17-lovendringer",
       "data:hr-2021-797-a",
       "data:lb-2016-76112",
       "data:ot-prp-45-2007-2008",
@@ -67149,6 +68046,7 @@
       "dok:data:somb-2022-1303"
     ],
     "lov:pbl§5-4": [
+      "data:h-2-14-dispensasjon",
       "data:hr-2021-1975-a",
       "data:t-2-16-miljoforvaltningen",
       "dok:data:kdd-2015-15-3058-22",
@@ -67169,10 +68067,14 @@
       "dok:data:somb-2024-1708"
     ],
     "lov:pbl§5-5": [
+      "data:h-2-14-dispensasjon",
+      "data:t-2-16-miljoforvaltningen",
       "dok:data:somb-2011-595",
       "dok:data:somb-2012-136"
     ],
     "lov:pbl§5-6": [
+      "data:h-2-14-dispensasjon",
+      "data:t-2-16-miljoforvaltningen",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§5-7": [
@@ -67181,6 +68083,7 @@
     ],
     "lov:pbl§6-1": [
       "data:hr-2021-1975-a",
+      "data:spr-strandsonen",
       "dok:data:kdd-2008-08-2303-11",
       "dok:data:kdd-2021-21-593-3",
       "dok:data:kdd-2022-22-7365-2"
@@ -67354,6 +68257,7 @@
       "dok:data:sak10-id3077778"
     ],
     "lov:sak10§2-1": [
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2014-14-7093-2",
@@ -67702,6 +68606,7 @@
       "dok:data:sak10-id3077778"
     ],
     "lov:tek17§12-1": [
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2014-14-7093-2",
@@ -67720,6 +68625,7 @@
       "dok:data:sak10-id3017031"
     ],
     "lov:tek17§12-2": [
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2014-14-7093-2",
