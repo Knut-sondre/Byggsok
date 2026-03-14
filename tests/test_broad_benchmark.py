@@ -557,7 +557,6 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2018-18-2978-2",  # KDD: §§20-2/20-5, SAK10 §4-1 søknadsplikt hagestuer/pergola
             "dok:data:somb-2024-682",        # Somb: ulovlighetsoppfølging §32-1 vs tilsynsplikt §25-1
-            "data:lf-2024-88140",            # LG: ulovlig utleie — bruksendring uten søknad
         ],
         "description": "Søknadsfrihet vs planstrid — grunnleggende prinsipp",
     },
@@ -600,7 +599,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra 100-metersbeltet/LNFR for VA-anlegg
             "dok:data:somb-2024-5496",       # Somb: byggegrenser og omriss i strandsonen
-            "dok:data:somb-2015-561",        # Somb: dispensasjon enebolig — opplysningskrav
+            "data:lb-2024-8424",             # LG: dispensasjon i nedbygget strandsone — eksisterende bebyggelse
         ],
         "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon?",
     },
@@ -615,6 +614,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra LNFR-formål
             "dok:data:kdd-2024-24-797",      # KDD: dispensasjon fra plangrunnlag ved byggetiltak
             "dok:data:somb-2021-1831",       # Somb: spredt utbygging i kommunal plan/markaloven
+            "data:rt-2007-257",              # HR: Trallfa — dispensasjon fra LNF, lederdomstolen
         ],
         "description": "LNF-bruk og dispensasjon — gardsturisme",
     },
