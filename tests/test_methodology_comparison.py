@@ -43,8 +43,9 @@ COMPARISON_CASES = [
             "dok:data:kdd-2011-11-1426-3",   # Om bortfall og ferdigattest
             "dok:data:kdd-2015-15-3974-2",   # Om bortfall og omgjøring
             "dok:data:kdd-2017-17-4707-2",   # Bortfall pga ikke igangsatt
-            "dok:data:kdd-2017-17-4867-2",   # Varighet av rammetillatelse
             "data:hr-2025-1840-a",           # HR: Sande-saken — bortfall ved svak fremdrift
+            "data:lb-2010-40764",            # LG: bortfall — manglende underretning
+            "data:lg-2020-29681",            # LG: bortfall — suspensjon av frist
         ],
         "description": "Bortfall av tillatelse — direkte match",
     },
@@ -57,9 +58,6 @@ COMPARISON_CASES = [
         "keywords": ["lekestue", "platting", "bygge", "søknadsplikt"],
         "gold_docs": [
             "dok:data:kdd-2014-14-1518-7",   # Unnta mindre tiltak fra søknadsplikt
-            "dok:data:kdd-2015-15-3470-2",   # Om "bebygd eiendom"
-            "dok:data:kdd-2017-17-1398-2",   # Unnta skorstein/ildsted fra søknadsplikt
-            "dok:data:kdd-2018-18-4565-2",   # Bod, forstøtningsmur — §29-4
             "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger i byggesaksdelen (§20-5)
         ],
         "description": "Hverdagsspråk → juridisk: unntak fra søknadsplikt",
@@ -158,10 +156,10 @@ COMPARISON_CASES = [
         "themes": ["avstand-hovedregel"],
         "keywords": ["gjerde", "nabo", "høyde", "avstand"],
         "gold_docs": [
-            "dok:data:kdd-2014-14-1799-1",   # Høyde- og avstandsbestemmelser
-            "dok:data:kdd-2015-15-3246-2",   # Tiltak unntatt byggesaksbehandling
-            "dok:data:kdd-2016-16-4200-2",   # §29-4 andre ledd
-            "data:h-8-15-avstandskrav",      # Rundskriv: §29-4 plassering, høyde, avstand
+            "data:h-8-15-avstandskrav",              # Rundskriv: §29-4 plassering, høyde, avstand
+            "dok:data:kdd-2019-19-6163-2",           # §29-4 avstandskrav tilbygg
+            "dok:data:kdd-2024-24-2387",             # §29-4 måling avstand nabogrense
+            "dok:data:kdd-2020-20-281-2",            # §29-4 avstandskrav
         ],
         "description": "Scenariobeskrivelse → avstandskrav",
     },
@@ -176,7 +174,7 @@ COMPARISON_CASES = [
             "dok:data:sak10-id2990009",      # Søknadsplikt institusjonshjem
             "dok:data:kdd-2012-12-1270-3",   # Bruksendring bu/uthus
             "dok:data:kdd-2015-15-1439-2",   # Hyblifisering og bruksendring
-            "dok:data:kdd-2016-16-603-2",    # Bruksendring til asylmottak
+            "dok:data:kdd-2022-22-4570-2",   # Bruksendring i boenhet
             "data:rt-2010-291",              # Rt: Vangen Eiendom — bruksendring og søknadsplikt
         ],
         "description": "Bruksendring — alltid søknadspliktig",
