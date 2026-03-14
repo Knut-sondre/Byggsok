@@ -755,7 +755,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§19-2", "lov:pbl§12-7"],
         "themes": ["dispensasjon", "parkering"],
         "keywords": ["dispensasjon", "parkering", "reguleringsplan", "togstasjon"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1848",     # KDD: parkeringskrav og beregning utnytting
+            "dok:data:somb-2018-194",        # Somb: dispensasjon fra utnyttelsesgrad i reg.plan
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: plandelen kap. 1-19
+        ],
         "description": "Dispensasjon fra parkeringskrav — kollektivnært",
     },
 
@@ -765,7 +769,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§19-2", "lov:pbl§12-14"],
         "themes": ["dispensasjon", "reguleringsplan"],
         "keywords": ["dispensasjon", "planendring", "byggehøyde", "utnyttelsesgrad"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2015-1365",       # Somb: dispensasjon utnyttelsesgrad — terskel
+            "dok:data:somb-2015-3269",       # Somb: dispensasjon gesimshøyde + utnyttelsesgrad
+            "dok:data:somb-2014-3445",       # Somb: eldre plan — hensynene bak vesentlig tilsidesatt
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: plandelen — dispensasjonsregler
+        ],
         "description": "Grensedragning — flere dispensasjoner vs planendring",
     },
 
@@ -775,7 +784,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§19-2", "lov:pbl§31-1", "lov:tek17§14-2"],
         "themes": ["dispensasjon", "eksisterende-byggverk"],
         "keywords": ["verneverdig", "energikrav", "dispensasjon", "fasade", "isolasjon"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader eksist. bygg
+            "dok:data:kdd-2023-23-5177",     # KDD: §29-2 visuelle kvaliteter og bevaring
+        ],
         "description": "Verneverdi vs energikrav — dispensasjon TEK17",
     },
 
@@ -785,7 +797,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§19-2", "lov:pbl§19-4"],
         "themes": ["dispensasjon"],
         "keywords": ["dispensasjon", "statsforvalter", "fraråde", "innvilge"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2011-2256",       # Somb: fylkesmannens dispensasjon uten søknad
+            "dok:data:somb-2014-3266",       # Somb: Gulen dispensasjonspraksis — eget tiltak
+            "data:la-2019-8060",             # LG: sjøbod strandsone — presedenseffekt
+            "dok:data:somb-2018-4760",       # Somb: fordel-/ulempevurderingen ved dispensasjon
+        ],
         "description": "Dispensasjon — statsforvalterens rolle og vekt",
     },
 
@@ -795,7 +812,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§19-2", "lov:pbl§32-1", "lov:pbl§32-3"],
         "themes": ["dispensasjon", "ulovlighetsoppfoelging"],
         "keywords": ["dispensasjon", "etterkant", "ulovlig", "terrasse", "riving"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23_1820",     # KDD: etterfølgende godkjenning — ansvarsrett
+            "data:la-2022-95573",            # LG: etterhåndsgodkjennelse i strandsone
+            "dok:data:somb-2008-1561",       # Somb: unnlate sanksjoner ulovlig tiltak
+            "dok:data:kdd-2008-08-2303-11",  # KDD: §32-3 revidert søknad ulovlighetsoppfølging
+        ],
         "description": "Etterhåndsdispensasjon — ulovlig tiltak",
     },
 
