@@ -1962,7 +1962,7 @@
       "law": "pbl",
       "chapter": "11",
       "edge_count": 1,
-      "theme_count": 5,
+      "theme_count": 6,
       "concept_count": 7,
       "has_full_text": true,
       "has_documents": true
@@ -1974,7 +1974,7 @@
       "law": "pbl",
       "chapter": "12",
       "edge_count": 2,
-      "theme_count": 3,
+      "theme_count": 4,
       "concept_count": 4,
       "has_full_text": true,
       "has_documents": true
@@ -2898,7 +2898,7 @@
       "law": "tek17",
       "chapter": "11",
       "edge_count": 2,
-      "theme_count": 9,
+      "theme_count": 10,
       "concept_count": 14,
       "has_full_text": true,
       "has_documents": true
@@ -4218,8 +4218,7 @@
       "kommuneplan"
     ],
     "lov:pbl§11-4": [
-      "kommuneplan",
-      "saksbehandling"
+      "kommuneplan"
     ],
     "lov:pbl§12-15": [
       "reguleringsplan"
