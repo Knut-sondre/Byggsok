@@ -1,4 +1,4 @@
-# Pickup-prompt: LLM-klassifisering av dokumenter for §-kobling
+# Pickup-prompt: Integrasjon av klassifiseringsbranch
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,211 +10,108 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (siste sesjon)
+## Hva er gjort
 
-Fase 2E-2F ferdig — store forbedringer:
+Alle 4 klassifiseringsbatcher er ferdig:
 
-- ✅ RELATION_WEIGHT rebalansert (tolker 3→2, anvender 1→1.8, forarbeid-til 1→2)
-- ✅ BM25-indeks utvidet til court_ruling, preparatory_work, circular (82 kilder var usynlige)
-- ✅ Embedding-søk utvidet til alle Eckhoff-kildetyper
-- ✅ 25 nye benchmark-cases for udekte PBL-kapitler (kap 2-35)
-- ✅ Gold doc refresh: 24 unfindable docs fjernet, 12 nylig synlige Eckhoff-kilder lagt til
-- ✅ Ny baseline satt med eckhoff_judge.py
-- ✅ Fjernet død kode (lov/forskrift i RELATION_WEIGHT)
-- ✅ refresh_gold_docs.py — nytt verktøy for gold doc vedlikehold
-- ✅ findability-metrikk i eckhoff_judge.py
+| Batch | Type | Filer | Status |
+|-------|------|-------|--------|
+| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ Ferdig |
+| 2 | Sivilombudet | 259 | ✅ Ferdig |
+| 3 | KDD-tolkningsuttalelser | 703 | ✅ Ferdig |
+| 4 | SAK10-tolkningsuttalelser | 27 | ✅ Ferdig |
 
-Oppdaterte metrikker:
-- recall: 95.3% (var 83.3%)
-- findability: 95.3% (var 83.3%)
-- MRR: 0.755 (var 0.670)
-- eckhoff_score: 0.483 (stabil)
-- Broad recall: 98%
-- Manglende gold docs: 0 (var 24)
+Totalt ~1071 dokumenter klassifisert med:
+- `related:` — presise lov:-referanser (primær + sekundær)
+- `topics:` / `concepts:` — validert mot gyldige lister
+- `conclusions:` — 1-3 rettslige konklusjoner per dokument
 
-## Neste oppgave: LLM-klassifisering av dokumenter
+Branch: `claude/llm-document-classification-mjxeb`
+Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-### Problemet
+## Neste oppgave: Mål, vurder, integrer
 
-154 Eckhoff-kilder i grafen er usynlige i søkeresultater pga svake §-koblinger:
-- 54 dommer: snitt ~3 koblinger, 1 har 0
-- 7 forarbeider: 3 har KUN kapittel-koblinger (0 spesifikke §§)
-- 21 rundskriv: 5 har bare 1 kobling
+### Steg 1 — Mål delta
 
-### Løsningen
-
-Bruk Claude Sonnet til å lese alle 82 dokumenter og forbedre frontmatter:
-1. `related:` — oppdater med presise §-referanser
-2. `topics:` — forbedre med temaer OG begreper (samlet)
-3. `conclusions:` — NYTT felt med dokumentets rettslige konklusjoner
-
-Kostnad: ~$2 med Sonnet (med caching ~$0.80). Trivielt.
-
-### Implementer `scripts/classify_documents.py`
-
-Scriptet gjør dette for hvert dokument:
-1. Leser full markdown-fil
-2. Sender til Sonnet med komplett §-liste som kontekst
-3. Parser JSON-respons med sections, topics, conclusions
-4. Validerer mot gyldige §§ og temaer
-5. Kryss-sjekker mot regex-ekstraksjon
-6. Oppdaterer frontmatter (bare med --write)
-7. Genererer endringsrapport
-
-#### System-prompt (kritisk for kvalitet)
-
-Prompten må:
-- Skille "sentralt relevant" fra "nevnt" (jf. § X-Y ≠ relevant)
-- Disambiguere PBL/SAK10/TEK17 ("§ 4-1" kan være 3 lover)
-- Forstå dokumenttypens rolle:
-  - Rettspraksis: §§ retten ANVENDER i ratio decidendi
-  - Forarbeider: §§ lovgiver FORKLARER viljen bak
-  - Rundskriv: §§ departementet VEILEDER om
-- Inkludere komplett liste over 489 gyldige §§
-- Inkludere kombinert liste av 67 temaer + 88 begreper
-- Be om 1-3 konklusjoner per dokument
-
-#### Output-format fra Sonnet
-
-```json
-{
-  "sections": [
-    {"id": "pbl-31-2", "relevance": "primary"},
-    {"id": "pbl-19-2", "relevance": "secondary"}
-  ],
-  "chapter_refs": ["pbl-kap31"],
-  "topics": ["eksisterende-byggverk", "boenhet", "bruksendring"],
-  "conclusions": [
-    "Terskelen for bruksendring er lav — enhver endring som skaper behov for myndighetsvurdering er søknadspliktig."
-  ],
-  "reasoning": "Kort forklaring..."
-}
-```
-
-#### Merge-strategi
-
-- `related:` — LLM-output ERSTATTER eksisterende (de er ufullstendige)
-- Kryss-dokumentreferanser bevares (entries som ot-prp-32-... i related)
-- Kapittelreferanser beholdes KUN hvis LLM bekrefter
-- `topics:` — merged, valideres mot THEME_REGEX + KNOWN_CONCEPTS
-- `conclusions:` — nytt felt, skrives direkte
-
-#### CLI
+Bygg hypergrafen og kjør alle metrikker på klassifiseringsbranchen:
 
 ```bash
-python scripts/classify_documents.py                    # Dry-run
-python scripts/classify_documents.py --type rettspraksis # Bare dommer
-python scripts/classify_documents.py --file data/rettspraksis/hr-2020-1353-a.md
-python scripts/classify_documents.py --write             # Skriv
-python scripts/classify_documents.py --write --rebuild   # Skriv + rebuild
+git checkout claude/llm-document-classification-mjxeb
+python scripts/build_hypergraph.py
+python scripts/eckhoff_judge.py
+python scripts/diagnose_hypergraph.py
+python tests/test_broad_benchmark.py
 ```
 
-### Eksisterende kode å gjenbruke
+Sammenlign mot baseline (hovedbranch):
 
-| Funksjon | Fil | Brukes til |
-|----------|-----|------------|
-| build_section_context() | classifier.py:587 | §-kontekst for prompt |
-| _load_valid_sections() | build_hypergraph.py:1697 | Validering |
-| _extract_document_section_refs() | build_hypergraph.py:1044 | Regex kryss-sjekk |
-| _parse_frontmatter() | build_hypergraph.py:809 | Frontmatter-parsing |
-| is_valid_section() | build_hypergraph.py:1722 | Validering |
-| KNOWN_CONCEPTS | build_hypergraph.py:59 | 88 begreper |
-| THEME_REGEX | build_hypergraph.py:161 | 67 temaer |
+| Metrikk | Hovedbranch | Mål |
+|---------|-------------|-----|
+| eckhoff_score | 0.483 | > 0.483 |
+| recall | 0.953 | > 0.953 |
+| Eckhoff snitt-dybde | 2.29 | > 2.29 |
+| §§ med ≥3 kildetyper | 40.1% | > 40.1% |
 
-### Verifisering
+Kjør også på hovedbranchen for å ha ferske tall:
 
 ```bash
-# FØR
-python scripts/eckhoff_judge.py --set-baseline
-
-# Kjør klassifisering
-python scripts/classify_documents.py --write --rebuild
-
-# ETTER
-python scripts/eckhoff_judge.py                  # Mål delta
-python tests/test_broad_benchmark.py             # Verifiser recall
-python scripts/diagnose_hypergraph.py            # Eckhoff-dybde
-python scripts/refresh_gold_docs.py --summary    # Sjekk usynlige kilder
+git stash && git checkout claude/claude-md-mlggpmni6yvbnv90-NmAkK
+python scripts/build_hypergraph.py && python scripts/eckhoff_judge.py
+git checkout claude/llm-document-classification-mjxeb && git stash pop
 ```
 
-Forventet: rettspraksis §-dekning 58→100+ §§, Eckhoff-dybde opp.
+### Steg 2 — Vurder hva som skal inn
 
-### Etter klassifisering: neste batcher
+Ikke alt fra klassifiseringsbranchen må inn. Vurder hver komponent:
 
-classify_documents.py skal designes for gjenbruk på ALLE dokumenttyper.
-Etter batch 1 (rettspraksis+forarbeider+rundskriv), kjør disse i rekkefølge:
+**a) Frontmatter-endringer i .md-filer**
+- Alle 1071 filer, eller utvalgte?
+- `related:` og `conclusions:` er de viktigste feltene
+- Sjekk stikkprøver: er klassifiseringen presis nok?
+- Sjekk om noen filer har fått feil §§ eller mistet viktig info
 
-#### Batch 2: Sivilombudet — 259 filer, 0 `related:` (KRITISK)
+**b) hypergraph.json**
+- Alltid ja — hvis metrikker er positive
+- Rebuild etter merge er uansett nødvendig
 
-Helt frakoblet fra grafen. Høy verdi som rettskilde (Eckhoff nivå 6).
-Alle 259 mangler §-koblinger. Størst impact per fil.
+**c) Hjelpeskriptene**
+- `scripts/classify_documents.py` — nyttig for fremtidige batcher?
+- `scripts/apply_batch*_classifications.py` — engangsscripts, slett
+- Eventuelle `_update_*.py` — vurder om de trengs i main
 
-- Katalog: data/tolkningsuttalelser/sivilombudet/ (organisert i underkataloger per tema)
-- Frontmatter har `law_sections:` (eldre format) men `related: []` er tom
-- Typisk format: id=somb-YYYY-NNNN, type=tolkningsuttalelse
-- Dokumenttypens rolle: Sivilombudet KRITISERER forvaltningens §-anvendelse
-- Kostnad: ~$6 med Sonnet
+**d) Endringer i build_hypergraph.py**
+- Sjekk diff: har klassifiseringsbranchen endret bygglogikk?
+- Hvis ja: er endringene forbedringer eller hack?
 
-#### Batch 3: KDD-tolkningsuttalelser uten koblinger — 563 filer (HØYEST VOLUM)
+### Steg 3 — Gjennomfør integrasjon
 
-563 av 704 KDD-filer har tomme `related:`-felt. KDD er den viktigste
-kildetypen for praktisk byggesak — departementets tolkninger brukes
-direkte av kommunene.
+Anbefalt strategi:
 
-- Katalog: data/tolkningsuttalelser/kdd/ (organisert i underkataloger per tema)
-- ~141 filer har allerede koblinger (behold/forbedre)
-- Dokumenttypens rolle: Departementet TOLKER §§ på forespørsel
-- Kostnad: ~$13 med Sonnet
+1. Opprett PR fra `claude/llm-document-classification-mjxeb`
+   → `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
+2. Ekskluder engangsscripts fra PR (eller slett dem først)
+3. Merge PR
+4. Rebuild hypergraf på hovedbranch
+5. Sett ny baseline: `python scripts/eckhoff_judge.py --set-baseline`
+6. Oppdater TASKS.md med nye metrikker
 
-#### Batch 4: SAK10-tolkningsuttalelser — 27 filer, 0 `related:`
+Alternativ ved konflikter: cherry-pick frontmatter-commits +
+rebuild hypergraf manuelt.
 
-Spesialiserte uttalelser om byggesaksforskriften.
+### Steg 4 — Oppdater PICKUP_PROMPT.md
 
-- Katalog: data/tolkningsuttalelser/sak10/
-- Dokumenttypens rolle: Departementet TOLKER SAK10-§§
-
-**VIKTIG — klassifiseringsmetode:**
-Bruk IKKE Anthropic API / ANTHROPIC_API_KEY. Ingen ekstern API trengs.
-Claude Code ER en LLM — bruk agenter (subagenter) til å lese og
-klassifisere dokumentene direkte:
-
-1. Start parallelle agenter (f.eks. 3-5 stk med ~5-9 filer hver)
-2. Hver agent leser filene, identifiserer primære §§, temaer og
-   konklusjoner basert på dokumentinnholdet
-3. Agenten returnerer klassifiseringsresultater som JSON
-4. Hovedkonteksten validerer mot gyldige §§ og skriver frontmatter
-
-Denne metoden gir semantisk kvalitet (forstår innhold, skiller
-primær fra sekundær relevans) uten API-kostnad. Regex-ekstraksjon
-alene er IKKE tilstrekkelig — den fanger bare §§ nevnt i tittel,
-ikke §§ som er sentralt tema i dokumentets innhold.
-
-#### Totalplan
-
-| Batch | Type | Filer | Metode | Impact |
-|-------|------|-------|--------|--------|
-| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ API | Moderat |
-| 2 | Sivilombudet | 259 | ✅ API | **Høy** |
-| 3 | KDD uten koblinger | 703 | ✅ Regex + agenter | **Svært høy** |
-| 4 | SAK10-tolkningsuttalelser | 27 | **Agenter** | Moderat |
-
-Etter hver batch: gold doc refresh + benchmark-verifisering.
-
-#### Deretter
-
-1. DiBK-veiledere (mangler helt — må scrapes/importeres først)
-2. Ny benchmark-ekspansjon med synliggjorte kilder
+Etter integrasjon, oppdater denne filen med neste oppgave.
+Aktuelle kandidater:
+- Sivilombudet-berikelse (42 frakoblede, PBL-1985→2008 mapping)
+- DiBK-veiledere (mangler helt)
+- Kryssreferanse-resolusjon (53 §§ med jf.-refs)
+- Gold doc refresh + benchmark-ekspansjon
 
 ## Nøkkelfiler
 
-- byggsok/hypergraph_query.py — 6-kanal søk med RRF
+- byggsok/hypergraph_query.py — søkemotor
 - scripts/build_hypergraph.py — bygger hypergraph.json
 - scripts/eckhoff_judge.py — evaluering
-- scripts/refresh_gold_docs.py — gold doc screening
+- scripts/diagnose_hypergraph.py — Eckhoff-dekning
 - tests/test_broad_benchmark.py — 45 cases benchmark
-- tests/test_methodology_comparison.py — 10 COMPARISON_CASES
-
-Start med å implementere scripts/classify_documents.py.
-Test på 1 fil per type først, deretter full kjøring.
-Designet skal støtte alle 4 batcher uten kodeendringer (bare --type flagg).
 ```
