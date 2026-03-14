@@ -118,8 +118,9 @@ ECKHOFF_CASES = [
             "data:hr-2020-1869-a",                      # HR: strandsone LNF-formål
             "data:ot-prp-32-2007-2008-dispensasjon",     # Forarbeid: disp-bestemmelsene
             "dok:data:kdd-2016-eldre-planer-strandsonen", # KDD: byggeforbud strandsone
+            "data:lb-2024-8424",                         # LG: brygge Bærum — dispensasjon nedbygget strandsone
         ],
-        "description": "Eckhoff: strandsone-dispensasjon (HR + forarbeid + KDD)",
+        "description": "Eckhoff: strandsone-dispensasjon (HR + forarbeid + KDD + LG)",
     },
 
     # ── 16. Avstandskrav — krever rettspraksis + sivilombudet + KDD ──
@@ -133,8 +134,9 @@ ECKHOFF_CASES = [
             "dok:data:kdd-2024-24-2387",            # KDD: måling avstand nabogrense
             "dok:data:kdd-2019-19-6163-2",          # KDD: avstandskrav tilbygg §29-4
             "data:h-8-15-avstandskrav",             # Rundskriv: §29-4 plassering, høyde, avstand
+            "dok:data:kdd-2021-21-3636-3",          # KDD: levegg frittliggende — §29-4 tolkningsendring
         ],
-        "description": "Eckhoff: avstandskrav (sivilombudet + KDD + rundskriv)",
+        "description": "Eckhoff: avstandskrav (KDD + rundskriv + tolkningsendring)",
     },
 
     # ── 17. Søknadsplikt — krever KDD + SAK10-veiledning ──
@@ -223,8 +225,10 @@ CHAPTER_CASES = [
             "dok:data:somb-2015-3565",         # Manglende KU i kommuneplan
             "dok:data:somb-2022-1343",         # KU av alternative lokaliteter
             "dok:data:somb-2017-1921",         # Detaljreg som avviker fra arealdel
+            "data:rt-2007-281",                # HR: manglende KU som ugyldighetsgrunn
+            "data:h-5-18-samfunnssikkerhet",   # Rundskriv: samfunnssikkerhet i planlegging
         ],
-        "description": "Kap 4: når kreves konsekvensutredning",
+        "description": "Kap 4: når kreves konsekvensutredning (HR + rundskriv + somb)",
     },
 
     # ── 23. Kap 5 — Medvirkning i planleggingen ──
@@ -317,8 +321,9 @@ CHAPTER_CASES = [
             "dok:data:somb-2017-1921",         # Detaljreg avviker fra arealdel
             "dok:data:somb-2021-894",          # Krav om reguleringsplan
             "data:rt-2004-1092",               # Eierseksjonering og kommuneplan
+            "data:rt-2009-661",                # HR: Strandlov-dommen — kommuneplanens arealdel
         ],
-        "description": "Kap 11: kommuneplanens arealdel og byggerett",
+        "description": "Kap 11: kommuneplanens arealdel og byggerett (HR + somb)",
     },
 
     # ── 30. Kap 12 — Reguleringsplan ──
@@ -332,8 +337,9 @@ CHAPTER_CASES = [
             "dok:data:somb-2021-2112",         # Tolkning reguleringsplan — bindende tomtegrenser
             "dok:data:somb-2018-3829",         # Gyldighet av planbestemmelse
             "dok:data:kdd-2024-24-1648",       # Søknadsplikt for reguleringspliktige landbruksveier
+            "data:hr-2022-718-a",              # HR: tolkning reguleringsplan — utnyttelsesgrad
         ],
-        "description": "Kap 12: reguleringsplanens rettsvirkning",
+        "description": "Kap 12: reguleringsplanens rettsvirkning (HR + somb + KDD)",
     },
 
     # ── 31. Kap 13 — Midlertidig forbud mot tiltak ──
@@ -431,8 +437,10 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-1820",       # Kommunens adgang unnta ansvarsrett
             "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
+            "data:prop-122-l-2009-2010",       # Forarbeid: sentral godkjenning er frivillig
+            "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
         ],
-        "description": "Kap 22: sentral godkjenning av foretak",
+        "description": "Kap 22: sentral godkjenning (KDD + forarbeid + HR)",
     },
 
     # ── 38. Kap 23 — Ansvar i byggesaker ──
@@ -446,8 +454,9 @@ CHAPTER_CASES = [
             "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
             "dok:data:sak10-id2548448",        # Ansvarlig søkers samordningsansvar
             "data:hr-2020-312-a",              # Bori III — ansvarlig søker
+            "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
         ],
-        "description": "Kap 23: ansvar i byggesaker",
+        "description": "Kap 23: ansvar i byggesaker (KDD + HR Bori I+III)",
     },
 
     # ── 39. Kap 24 — Kvalitetssikring og kontroll ──
@@ -460,8 +469,10 @@ CHAPTER_CASES = [
             "dok:data:kdd-2018-18-1449-2",     # Forhåndsvarsel uavhengig kontroll
             "dok:data:sak10-id2548448",        # Ansvarlig søkers samordningsansvar
             "data:h-1-10-byggesaksdelen",      # Rundskriv: byggesaksdelen
+            "data:prop-122-l-2009-2010",       # Forarbeid: obligatorisk uavhengig kontroll
+            "data:rt-2015-276",                # HR: Bori I — kontrollansvar og tredjepartsansvar
         ],
-        "description": "Kap 24: uavhengig kontroll av byggeprosjekter",
+        "description": "Kap 24: uavhengig kontroll (KDD + forarbeid + HR)",
     },
 
     # ── 40. Kap 25 — Tilsyn ──
