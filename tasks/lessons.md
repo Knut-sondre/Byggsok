@@ -136,6 +136,38 @@ er verdifulle fordi de avdekker systematiske gap i søkemotoren.
 HR-dommer mangler pga: anvender-vekt=1 (vs tolker=3), færre
 §-koblinger, og annet vokabular enn KDD.
 
+## 2026-03-14: Systematiske klassifiseringsfeil i sivilombudet-batch (LLM-audit)
+
+**Kontekst:** Stikkprøve-audit av 16 sivilombudet-filer avdekket 10 rettelser
+i 8 filer. Feilene er systematiske og vil trolig forekomme i KDD-batch 3 også.
+
+**Feil 1: `related` inneholder §§ fra sakskontekst, ikke ratio decidendi**
+- Saker om saksomkostninger (fvl. § 36) fikk `pbl-19-1`, `pbl-1-8` fordi
+  dispensasjon/strandsone var bakgrunn for saken — ikke fordi de ble *anvendt*
+- Saker om VA-rettigheter fikk `pbl-27-1` fordi ledninger nevnes, ikke fordi
+  Ombudet avgjorde saken etter § 27-1
+- **Regel:** `related` = §§ som *avgjør* saken (ratio decidendi). En paragraf
+  som bare setter saksrammen, er ikke `related`.
+
+**Feil 2: `topics` inneholder tema fra sakskontekst, ikke juridisk vurdering**
+- Sak om reguleringsplan/saklighetsprinsipp fikk `infrastruktur-tilknytning`
+  fordi vann/avløp var bakgrunn
+- Sak om støy og saksbehandling fikk `midlertidige-tiltak` fordi et midlertidig
+  tiltak var involvert
+- `soknadsplikt` lagt til på saker der søknadsplikten ikke var det juridiske tema
+- `dispensasjon` lagt til der dispensasjon bare er saksbakgrunn, ikke tema
+- **Regel:** `topics` = det juridiske temaet Ombudet tar stilling til.
+  Hva saken *handler om*, ikke hva den *er bakgrunn for*.
+
+**Feil 3: Bakgrunnshjemler i `related`**
+- `pbl-3-2` og `pbl-12-14` lagt til som prinsipielle bakgrunnsreferanser
+  i en sak om reguleringsplantolkning — uten at Ombudet anvender dem
+- **Regel:** Bare §§ Ombudet eksplisitt anvender i den juridiske begrunnelsen.
+
+**Implikasjon for KDD-batch 3:**
+Samme LLM-tendens vil trolig forekomme. Ved audit: sjekk spesielt om
+`related`-§§ er ratio decidendi eller bare nevnt i faktumbeskrivelsen.
+
 ## 2026-03-13: Skille mellom benchmark-endringer og søke-endringer
 
 **Problem:** BM25 re-ranking og gold doc-oppdatering ble gjort
