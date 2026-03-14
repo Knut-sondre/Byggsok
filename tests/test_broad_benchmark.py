@@ -871,8 +871,8 @@ PRACTICAL_CASES = [
         "themes": ["soknadsplikt"],
         "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
         "gold_docs": [
-            "dok:data:kdd-2018-18-3480-3",   # KDD: søknadsplikt fasadeendring garasje
-            "dok:data:kdd-2019-19-6163-2",   # KDD: avstandskrav tilbygg frittliggende
+            "dok:data:kdd-2022-22-2504-4",   # KDD: søknad om riving, ferdigattest og nybygg §21-2/§21-4
+            "dok:data:somb-2022-6138",       # Somb: overtredelsesgebyr for riving uten tillatelse
         ],
         "description": "Riving og søknadsplikt — frittstående garasje",
     },
