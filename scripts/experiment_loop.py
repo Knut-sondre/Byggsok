@@ -27,10 +27,10 @@ Bruk:
 Typisk arbeidsflyt:
     1. experiment_loop.py baseline          # Sett baseline FØR endring
     2. <gjør ÉN endring>
-    3. experiment_loop.py rebuild           # Rebuild graf + ny baseline
-    4. experiment_loop.py check             # Mål delta
-    5. experiment_loop.py log "beskrivelse" # Logg resultat
-    6. git commit / git checkout .          # Behold eller revert
+    3. experiment_loop.py rebuild           # Rebuild graf (UTEN å resette baseline)
+    4. experiment_loop.py cycle "beskrivelse"  # Mål delta + logg + anbefaling
+    5. git commit / git checkout .          # Behold eller revert
+    6. experiment_loop.py baseline          # Sett ny baseline ETTER commit
 """
 
 from __future__ import annotations
@@ -40,7 +40,6 @@ import json
 import re
 import subprocess
 import sys
-import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -105,6 +104,14 @@ GUARDRAILS = [
         "rule": "Gold docs MÅ oppdateres etter grafberikelse (>50 kanter, "
                 "nye kildetyper, eckhoff-platå i 3+ iterasjoner)",
         "source": "lessons.md: 2026-03-13 Goodhart-effekt",
+    },
+    {
+        "id": "gold-docs-manual-review",
+        "rule": "Nye gold docs MÅ vurderes manuelt mot spørsmålet. "
+                "Automatisk recall-forbedring er meningsløs hvis nye gold docs "
+                "ikke er genuint bedre kilder enn de gamle. Sammenlign FØR- og "
+                "ETTER-dokumentene opp mot hva spørsmålet faktisk handler om.",
+        "source": "Brukerinstruks 2026-03-14",
     },
     {
         "id": "rettspraksis-audit-safe",
@@ -344,24 +351,35 @@ def cmd_check():
 
 
 def cmd_rebuild():
-    """Rebuild hypergraph + set new baseline (lessons: baseline-after-rebuild)."""
+    """Rebuild hypergraph.json uten å endre baseline.
+
+    Baseline settes SEPARAT — enten FØR endring (for å ha sammenligningsgrunnlag)
+    eller ETTER commit (for å starte neste eksperiment med ren tilstand).
+    Se guardrail 'baseline-after-rebuild': baseline og hypergraph.json må være
+    i sync, men rebuild alene skal IKKE resette sammenligningsgrunnlaget.
+    """
     if not check_branch_safety():
         sys.exit(1)
 
     if not run_build_hypergraph():
         sys.exit(1)
 
-    print("  Setter baseline etter rebuild (guardrail: baseline-after-rebuild)...")
-    cmd_baseline()
+    print("  Rebuild ferdig. Kjør 'check' for å måle delta mot baseline.")
+    print("  Etter commit: kjør 'baseline' for å oppdatere sammenligningsgrunnlaget.")
 
 
-def cmd_log(description: str, phase: str = "B"):
-    """Log an experiment result to results.jsonl."""
+def cmd_log(description: str, phase: str = "B", metrics: dict | None = None):
+    """Log an experiment result to results.jsonl.
+
+    If metrics is provided (e.g. from cmd_cycle), reuses them instead of
+    running eckhoff_judge a second time (~2 min saved).
+    """
     if not BASELINE_PATH.exists():
         print("  Ingen baseline — kan ikke logge uten referansepunkt.")
         sys.exit(1)
 
-    metrics = run_eckhoff_judge(no_review=True)
+    if metrics is None:
+        metrics = run_eckhoff_judge(no_review=True)
     git_status = check_uncommitted_changes()
 
     try:
@@ -410,20 +428,22 @@ def cmd_log(description: str, phase: str = "B"):
         m = entry["metrics"].get(name, {})
         if "delta" in m:
             sign = "+" if m["delta"] >= 0 else ""
-            print(f"    {name}: {m.get('baseline', '?'):.3f} → "
+            baseline_val = m.get("baseline")
+            baseline_str = f"{baseline_val:.3f}" if isinstance(baseline_val, (int, float)) else "?"
+            print(f"    {name}: {baseline_str} → "
                   f"{m['current']:.3f} ({sign}{m['delta']:.3f})")
     if entry["verdict"]:
         print(f"    Verdict: {entry['verdict']}")
 
 
 def cmd_cycle(description: str, phase: str = "B"):
-    """Full cycle: check delta + log result."""
+    """Full cycle: check delta + log result (single eckhoff_judge run)."""
     if not check_branch_safety():
         sys.exit(1)
 
     metrics = cmd_check()
     print()
-    cmd_log(description, phase=phase)
+    cmd_log(description, phase=phase, metrics=metrics)
 
     # Suggest action based on metrics
     regressions = []
@@ -553,6 +573,99 @@ def cmd_history(n: int = 10):
             print(f"     {verdict}")
 
 
+def cmd_review(case_idx: int | None = None):
+    """Show gold docs vs actual results for manual quality review.
+
+    For Phase A (gold doc refresh): viser hva søket finner vs. hva gold docs sier
+    er riktig. Lar brukeren manuelt vurdere om nye kandidater er genuint bedre
+    kilder enn eksisterende gold docs for hvert spørsmål.
+
+    Guardrail: gold-docs-manual-review — nye gold docs MÅ vurderes manuelt.
+    """
+    from test_broad_benchmark import ALL_CASES
+    from byggsok.hypergraph_query import HypergraphQuery
+
+    hq = HypergraphQuery()
+
+    cases = ALL_CASES
+    start = 0
+    if case_idx is not None:
+        cases = [ALL_CASES[case_idx]]
+        start = case_idx
+
+    print(f"\n{'=' * 80}")
+    print(f"  MANUELL GOLD DOC-VURDERING — Fase A")
+    print(f"  Guardrail: Nye gold docs MÅ vurderes manuelt mot spørsmålet.")
+    print(f"  Spørsmål å stille: Er de nye kandidatene genuint bedre juridiske")
+    print(f"  kilder enn eksisterende gold docs for akkurat DETTE spørsmålet?")
+    print(f"{'=' * 80}")
+
+    for i, case in enumerate(cases):
+        idx = start + i
+        q = case["question"]
+        gold_ids = set(g.replace("_", "-") for g in case["gold_docs"])
+
+        results = hq.resolve_question_broad(
+            case["sections"],
+            case["themes"] or None,
+            keywords=case["keywords"],
+            limit=15,
+            top_n_full_content=0,
+            disable_injection=True,
+        )
+        result_ids = {r["id"].replace("_", "-") for r in results}
+
+        found_gold = gold_ids & result_ids
+        missing_gold = gold_ids - result_ids
+        new_candidates = result_ids - gold_ids
+
+        # Only show cases where there's a mismatch worth reviewing
+        if not missing_gold and not new_candidates:
+            continue
+
+        recall = len(found_gold) / len(gold_ids) if gold_ids else 1.0
+
+        print(f"\n  {'━' * 76}")
+        print(f"  CASE {idx} (recall {recall:.2f}): {q}")
+        print(f"  Seksjoner: {', '.join(case['sections'])}")
+        print(f"  {'━' * 76}")
+
+        if found_gold:
+            print(f"\n  GOLD DOCS FUNNET ({len(found_gold)}):")
+            for r in results:
+                rid = r["id"].replace("_", "-")
+                if rid in found_gold:
+                    rank = next(j+1 for j, x in enumerate(results) if x["id"].replace("_", "-") == rid)
+                    print(f"    ✓ [rank {rank}] {r['id']} [{r.get('type','')}]")
+                    print(f"      {r.get('label', '')[:80]}")
+
+        if missing_gold:
+            print(f"\n  GOLD DOCS IKKE FUNNET ({len(missing_gold)}):")
+            for gid in sorted(missing_gold):
+                node = hq.node(gid) or hq.node(gid.replace("-", "_"))
+                label = node.get("label", "(ukjent)") if node else "(ikke i graf)"
+                ntype = node.get("type", "?") if node else "?"
+                print(f"    ✗ {gid} [{ntype}]")
+                print(f"      {label[:80]}")
+
+        if new_candidates:
+            print(f"\n  NYE KANDIDATER (i resultater, ikke gold doc) ({len(new_candidates)}):")
+            for r in results:
+                rid = r["id"].replace("_", "-")
+                if rid in new_candidates:
+                    rank = next(j+1 for j, x in enumerate(results) if x["id"].replace("_", "-") == rid)
+                    print(f"    ? [rank {rank}, score={r.get('relevance_score',0)}] "
+                          f"{r['id']} [{r.get('type','')}]")
+                    print(f"      {r.get('label', '')[:80]}")
+                    snippet = r.get("text_snippet", "")
+                    if snippet:
+                        print(f"      «{snippet[:150]}»")
+
+        print(f"\n  VURDER: Er noen av kandidatene genuint bedre juridiske kilder")
+        print(f"  for dette spørsmålet enn de manglende gold docs?")
+        print(f"  Bør gold docs oppdateres, eller er søkemotoren problemet?")
+
+
 def cmd_phase_a_triggers():
     """Check if Phase A (gold doc refresh) is warranted."""
     print(f"\n{'=' * 70}")
@@ -561,11 +674,11 @@ def cmd_phase_a_triggers():
 
     triggers = []
 
-    # Check experiment log for eckhoff_score plateau
     if LOG_PATH.exists():
         with open(LOG_PATH, encoding="utf-8") as f:
             entries = [json.loads(line) for line in f if line.strip()]
 
+        # Check for eckhoff_score plateau in last 3 Phase B experiments
         phase_b = [e for e in entries if e.get("phase") == "B"]
         if len(phase_b) >= 3:
             last_3 = phase_b[-3:]
@@ -580,11 +693,7 @@ def cmd_phase_a_triggers():
                     f"(deltas: {[f'{d:.3f}' for d in deltas]})"
                 )
 
-    # Count new edges since last Phase A
-    # (heuristic: check if hypergraph.json is newer than last Phase A log)
-    if LOG_PATH.exists():
-        with open(LOG_PATH, encoding="utf-8") as f:
-            entries = [json.loads(line) for line in f if line.strip()]
+        # Check if Phase A has ever been run
         phase_a_entries = [e for e in entries if e.get("phase") == "A"]
         if not phase_a_entries:
             triggers.append("Ingen Fase A har blitt kjørt ennå")
@@ -619,6 +728,7 @@ Kommandoer:
   guardrails            Vis aktive guardrails
   history [N]           Vis siste N eksperimenter
   triggers              Sjekk Fase A-triggere
+  review [CASE]         Manuell gold doc-vurdering (Fase A)
 
 Typisk arbeidsflyt:
   1. experiment_loop.py baseline
@@ -631,6 +741,7 @@ Typisk arbeidsflyt:
     parser.add_argument("command", choices=[
         "measure", "baseline", "check", "log", "cycle",
         "rebuild", "status", "guardrails", "history", "triggers",
+        "review",
     ])
     parser.add_argument("description", nargs="?", default="",
                         help="Beskrivelse av eksperimentet (for log/cycle)")
@@ -667,6 +778,9 @@ Typisk arbeidsflyt:
         cmd_history(n=args.n)
     elif args.command == "triggers":
         cmd_phase_a_triggers()
+    elif args.command == "review":
+        case_num = int(args.description) if args.description else None
+        cmd_review(case_idx=case_num)
 
 
 if __name__ == "__main__":
