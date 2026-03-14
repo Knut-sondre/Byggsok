@@ -1,15 +1,16 @@
 """LLM-klassifisering av Eckhoff-kilder for forbedrede §-koblinger.
 
-Leser rettspraksis, forarbeider og rundskriv og ber Claude Sonnet om å
-identifisere presise §-referanser, temaer/begreper og rettslige konklusjoner.
-Oppdaterer frontmatter med forbedret metadata (bare med --write).
+Leser rettspraksis, forarbeider, rundskriv og sivilombudet-uttalelser og ber
+Claude Sonnet om å identifisere presise §-referanser, temaer/begreper og
+rettslige konklusjoner. Oppdaterer frontmatter med forbedret metadata (bare med --write).
 
 Bruk:
-    python scripts/classify_documents.py                     # dry-run, alle typer
-    python scripts/classify_documents.py --type rettspraksis # bare dommer
+    python scripts/classify_documents.py                       # dry-run, alle typer
+    python scripts/classify_documents.py --type rettspraksis   # bare dommer
+    python scripts/classify_documents.py --type sivilombudet   # batch 2
     python scripts/classify_documents.py --file data/rettspraksis/hr-2020-1353-a.md
-    python scripts/classify_documents.py --write             # skriv til disk
-    python scripts/classify_documents.py --write --rebuild   # skriv + rebuild
+    python scripts/classify_documents.py --write               # skriv til disk
+    python scripts/classify_documents.py --write --rebuild     # skriv + rebuild
 """
 
 from __future__ import annotations
@@ -48,10 +49,14 @@ DOC_TYPE_DIRS: dict[str, list[Path]] = {
     "rettspraksis": [BASE_DIR / "data" / "rettspraksis"],
     "forarbeid": [BASE_DIR / "data" / "forarbeider"],
     "rundskriv": [BASE_DIR / "data" / "rundskriv"],
+    "sivilombudet": [BASE_DIR / "data" / "tolkningsuttalelser" / "sivilombudet"],
 }
 
+# Whether a doc type uses recursive directory scanning (subdirs per theme)
+RECURSIVE_SCAN_TYPES = frozenset(["sivilombudet"])
+
 # Frontmatter types that should be processed
-TARGET_TYPES = frozenset(["rettspraksis", "forarbeid", "rundskriv"])
+TARGET_TYPES = frozenset(["rettspraksis", "forarbeid", "rundskriv", "tolkningsuttalelse"])
 
 # Doc-to-doc cross-reference pattern (e.g. "ot-prp-32-...", "prop-169-...")
 RE_CROSS_DOC = re.compile(
@@ -86,7 +91,7 @@ def _build_topics_list() -> str:
 
 SYSTEM_PROMPT = """\
 Du er juridisk ekspert på norsk plan- og bygningsrett.
-Du skal analysere juridiske dokumenter (rettspraksis, forarbeider, rundskriv)
+Du skal analysere juridiske dokumenter (rettspraksis, forarbeider, rundskriv, tolkningsuttalelser)
 og identifisere:
 1. Hvilke lovparagrafer dokumentet er SENTRALT relevant for
 2. Relevante temaer og begreper fra fastsatte lister
@@ -96,6 +101,8 @@ VIKTIG — skille mellom "sentralt relevant" og "nevnt":
 - Rettspraksis: §§ som RETTEN ANVENDER i ratio decidendi (ikke bare nevnt i saksforhold)
 - Forarbeider: §§ som LOVGIVER FORKLARER viljen bak (ikke bare sitert)
 - Rundskriv: §§ som DEPARTEMENTET VEILEDER OM (ikke bare referert til)
+- Tolkningsuttalelse (Sivilombudet): §§ som OMBUDET KRITISERER forvaltningens anvendelse av,
+  eller vurderer direkte — ikke alle §§ som er referert i saksbakgrunnen
 
 PBL/SAK10/TEK17-disambiguering:
 - "§ 4-1" alene → PBL § 4-1 (ikke SAK10 § 4-1)
@@ -359,6 +366,13 @@ def classify_document(
         print(f"  SKIP: type={doc_type!r} not in target types", file=sys.stderr)
         return None
 
+    # For tolkningsuttalelse, use law_sections as existing_related fallback
+    existing_related = fm.get("related", []) or []
+    if doc_type == "tolkningsuttalelse" and not existing_related:
+        # Migrate law_sections → related as reference point
+        law_sections = fm.get("law_sections", []) or []
+        existing_related = list(law_sections)
+
     # Read body
     text = md_path.read_text(encoding="utf-8")
     fm_end_match = re.search(r"^\-\-\-\s*$", text[3:], re.MULTILINE)
@@ -370,7 +384,6 @@ def classify_document(
     # Prepare user message
     doc_label = fm.get("title", md_path.stem)
     doc_summary = fm.get("summary", "")
-    existing_related = fm.get("related", []) or []
 
     user_msg = f"""Dokument: {doc_label}
 Type: {doc_type}
@@ -433,27 +446,24 @@ def collect_files(
     files = []
     dirs_to_scan = {}
     if doc_type:
-        # Map frontmatter type to directory
-        type_map = {
-            "rettspraksis": "rettspraksis",
-            "forarbeid": "forarbeid",
-            "rundskriv": "rundskriv",
-        }
-        key = type_map.get(doc_type, doc_type)
-        if key in DOC_TYPE_DIRS:
-            dirs_to_scan = {key: DOC_TYPE_DIRS[key]}
+        if doc_type in DOC_TYPE_DIRS:
+            dirs_to_scan = {doc_type: DOC_TYPE_DIRS[doc_type]}
         else:
             print(f"Unknown type: {doc_type}. Valid: {list(DOC_TYPE_DIRS)}", file=sys.stderr)
             sys.exit(1)
     else:
         dirs_to_scan = DOC_TYPE_DIRS
 
-    for _type, dirs in dirs_to_scan.items():
+    for dtype, dirs in dirs_to_scan.items():
+        recursive = dtype in RECURSIVE_SCAN_TYPES
         for d in dirs:
             if d.exists():
-                files.extend(sorted(d.glob("*.md")))
+                if recursive:
+                    files.extend(sorted(d.rglob("*.md")))
+                else:
+                    files.extend(sorted(d.glob("*.md")))
 
-    # Filter out _index.yaml and non-target types
+    # Filter out _index files and non-target types
     result = []
     for f in files:
         if f.name.startswith("_"):
@@ -471,7 +481,7 @@ def collect_files(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="LLM-klassifisering av Eckhoff-dokumenter")
-    parser.add_argument("--type", choices=["rettspraksis", "forarbeid", "rundskriv"],
+    parser.add_argument("--type", choices=["rettspraksis", "forarbeid", "rundskriv", "sivilombudet"],
                         help="Kjør bare for én dokumenttype")
     parser.add_argument("--file", type=Path,
                         help="Klassifiser ett spesifikt dokument")
