@@ -1226,6 +1226,8 @@ class HypergraphQuery:
         # anvender 1→1.8: Rettspraksis nearly on par with KDD
         # forarbeid-til 1→2: Forarbeider = lovgiverviljen, higher Eckhoff rank than KDD
         # hjemmel 2→2.5: Normative sources (lov/forskrift) are authoritative
+        # Note: document type → relation type mapping:
+        #   lov (law_text) → hjemmel, forskrift (regulation_text) → utfyller
         RELATION_WEIGHT = {
             "tolker": 2,
             "hjemmel": 2.5,
@@ -1234,8 +1236,6 @@ class HypergraphQuery:
             "anvender": 1.8,
             "refererer": 0,
             "forarbeid-til": 2,
-            "lov": 2.5,
-            "forskrift": 2.5,
         }
 
         # Contextual boost: "utfyller" gets weight 3 when the section is
