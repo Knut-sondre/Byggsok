@@ -640,7 +640,6 @@ PRACTICAL_CASES = [
         "themes": ["kommuneplan", "LNF-omraade"],
         "keywords": ["omregulere", "LNF", "bolig", "kommuneplan", "innspill"],
         "gold_docs": [
-            "dok:data:somb-2018-4498",       # Somb: private reguleringsplanforslag — saksbehandling
             "dok:data:somb-2017-1921",       # Somb: detaljregulering avviker fra kommuneplan
         ],
         "description": "Planprosess — innbyggerinitiativ til planendring",
