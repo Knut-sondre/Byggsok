@@ -824,20 +824,60 @@ def _parse_frontmatter(md_path: Path) -> dict | None:
         return None
 
 
+# Mapping from old PBL-1985 single-number sections to PBL-2008 chapter-section format.
+# Used as fallback when a pbl-N reference fails validation against PBL-2008 structure.
+PBL_1985_TO_2008: dict[str, str] = {
+    "7": "19-2",    # Dispensasjon
+    "14": "11-1",   # Kommuneplan
+    "15": "6-2",    # Rikspolitiske retningslinjer → statlige planretningslinjer
+    "20": "12-1",   # Reguleringsplan
+    "25": "12-5",   # Arealformål
+    "26": "12-1",   # Bebyggelsesplan
+    "27-1": "27-4", # Tilknytning vei
+    "27-2": "27-1", # Tilknytning vann/avløp
+    "30": "12-4",   # Virkning av reguleringsplan
+    "31": "31-2",   # Krav til eksisterende bygg
+    "33": "13-1",   # Midlertidig forbud mot deling og byggearbeid
+    "63": "26-1",   # Deling av eiendom
+    "65": "28-1",   # Byggetomt/tomteinndeling
+    "66": "27-4",   # Vei og avløp (tilknytningsplikt vei)
+    "67": "18-1",   # Opparbeidelsesplikt
+    "69": "28-7",   # Uteareal, lekeplass, garasjeanlegg
+    "70": "29-4",   # Avstandskrav/plassering
+    "74": "29-2",   # Estetikk/utforming
+    "84": "20-5",   # Mindre tiltak
+    "87": "31-2",   # Eksisterende bygg
+    "88": "31-3",   # Vedlikehold
+    "93": "20-1",   # Søknadsplikt
+    "94": "21-4",   # Søknadsbehandling
+    "95": "21-10",  # Ferdigattest
+    "96": "20-1",   # Bruksendringstillatelse
+    "109": "33-1",  # Gebyr
+}
+
+
 def _kdd_law_section_to_node_id(section_ref: str) -> str | None:
     """Convert KDD law_section format (e.g. 'pbl-19-2') to node ID ('lov:pbl§19-2').
 
     Supports pbl, sak10, and tek17 prefixes.
     Validates against structure YAML to filter out invalid references
     (old PBL-1985 numbers, hallucinated sections, etc.).
+
+    For pbl references that fail validation, tries PBL_1985_TO_2008 mapping
+    as a fallback to handle sivilombudet uttalelser using old paragraph numbers.
     """
     for prefix in ("pbl-", "sak10-", "tek17-"):
         if section_ref.startswith(prefix):
             law = prefix.rstrip("-")
             section = section_ref[len(prefix):]
-            if not is_valid_section(law, section):
-                return None
-            return f"lov:{law}§{section}"
+            if is_valid_section(law, section):
+                return f"lov:{law}§{section}"
+            # Fallback: try PBL-1985 single-number mapping for pbl references
+            if law == "pbl":
+                new_section = PBL_1985_TO_2008.get(section)
+                if new_section and is_valid_section(law, new_section):
+                    return f"lov:{law}§{new_section}"
+            return None
     return None
 
 

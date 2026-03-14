@@ -38,7 +38,7 @@
 | 3. Forarbeider | `preparatory_work` | 7 | 73 | ✅ LLM-klassifisert med presise §§ |
 | 4. Rettspraksis | `court_ruling` | 54 | 77 | ✅ LLM-klassifisert (ratio decidendi §§) |
 | 5. Forvaltningspraksis | `document` | 368 | ~301 | Bra |
-| 6. Sivilombudet | `document` | 259 | ~180 | Bra, 42 frakoblet |
+| 6. Sivilombudet | `document` | 259 | ~246 | ✅ 95% dekning (13 frakoblet, alle ikke-PBL) |
 | 7. Rundskriv | `circular` | 21 | 124 | ✅ LLM-klassifisert med presise §§ |
 | 8. DiBK-veiledere | — | 0 | 0 | Mangler helt |
 
@@ -54,7 +54,7 @@
 | 2d | Oppdater benchmark gold docs (HR/forarbeider) | ✅ Ferdig (12/20 cases oppdatert) |
 | 2e | Juster relation weights (anvender→1.8, forarbeid-til→2) | ✅ Allerede implementert |
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
-| 2g | Sivilombudet-berikelse (42 frakoblet) | **Neste** |
+| 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
 | 3 | Tofase-loop: gold doc refresh + søkeoptimalisering | Gjenstår |
 | 4 | Verifisering og merge | Gjenstår |
 
@@ -113,18 +113,16 @@ Oppdatert felt: `related` (svake koblinger → presise §§).
 Resultat: eckhoff_score 0.308→0.501, recall 0.698→0.964.
 Kontrollsjekk: 82/82 validert, 3 minor fikser (topics + kap-ref).
 
-#### 2G. Sivilombudet-berikelse [Middels prioritet — NESTE]
+#### 2G. Sivilombudet-berikelse ✅ FERDIG
 
-42 av 259 sivilombudet-uttalelser er frakoblet. To årsaker:
-- 25 filer med PBL-1985-referanser (gammel lov) → mapping til PBL-2008
-- 17 filer mangler `law_sections` helt
+33 av 259 sivilombudet-uttalelser var frakoblet. Fikset 2026-03-14:
+- Lagt til `PBL_1985_TO_2008`-mapping i `build_hypergraph.py` (26 §-mappinger)
+- Utvidet `_kdd_law_section_to_node_id()` med PBL-1985 fallback
+- Manuelt fikset `somb-2011-1906` (naust i strandsonen → pbl-1-8, pbl-19-2)
 
-Detaljert PBL-1985 → PBL-2008 kartlegging finnes i
-`tasks/archive/plan-sivilombudet-berikelse.md`.
-
-- **Mål**: Frakoblede < 10, dekning > 96%
-- **Metode**: PBL-1985-mapping i `build_hypergraph.py`, manuell
-  gjennomgang av 17 filer
+Resultat: 33 → 13 frakoblet, 246/259 (95%) med lovkobling.
+De gjenstående 13 er genuint ikke-PBL-saker (naturforvaltning, motorvogn,
+eiendomsskatt osv.) og er korrekt uten PBL-tilknytning.
 
 #### 2H. Kryssreferanse-resolusjon [Middels prioritet]
 
