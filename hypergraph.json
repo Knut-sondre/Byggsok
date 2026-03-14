@@ -61477,7 +61477,8 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:fordel-ulempe-vurdering"
+        "tema:fordel-ulempe-vurdering",
+        "tema:strandsone"
       ],
       "concepts": []
     },
@@ -61557,7 +61558,8 @@
       ],
       "themes": [
         "tema:ulovlighetsoppfoelging",
-        "tema:forvaltningsrett"
+        "tema:forvaltningsrett",
+        "tema:saksbehandling"
       ],
       "concepts": []
     },

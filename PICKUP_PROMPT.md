@@ -1,4 +1,4 @@
-# Pickup-prompt: Integrasjon av klassifiseringsbranch
+# Pickup-prompt: Sivilombudet-berikelse (fase 2G)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -12,106 +12,111 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 
 ## Hva er gjort
 
-Alle 4 klassifiseringsbatcher er ferdig:
+Alle 4 LLM-klassifiseringsbatcher er ferdig og integrert på hovedbranch:
 
 | Batch | Type | Filer | Status |
 |-------|------|-------|--------|
-| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ Ferdig |
-| 2 | Sivilombudet | 259 | ✅ Ferdig |
-| 3 | KDD-tolkningsuttalelser | 703 | ✅ Ferdig |
-| 4 | SAK10-tolkningsuttalelser | 27 | ✅ Ferdig |
+| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ Merget |
+| 2 | Sivilombudet | 259 | ✅ Merget |
+| 3 | KDD-tolkningsuttalelser | 703 | ✅ Merget |
+| 4 | SAK10-tolkningsuttalelser | 27 | ✅ Merget |
 
-Totalt ~1071 dokumenter klassifisert med:
-- `related:` — presise lov:-referanser (primær + sekundær)
-- `topics:` / `concepts:` — validert mot gyldige lister
-- `conclusions:` — 1-3 rettslige konklusjoner per dokument
+Aktuelle metrikker (2026-03-14):
 
-Branch: `claude/llm-document-classification-mjxeb`
+| Metrikk | Verdi |
+|---------|-------|
+| eckhoff_score | 0.497 |
+| recall | 0.959 |
+| Eckhoff snitt-dybde | 2.29 |
+| §§ med ≥3 kildetyper | 38.9% (190/489) |
+| Broad recall | 96% |
+
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Neste oppgave: Mål, vurder, integrer
+## Neste oppgave: Sivilombudet-berikelse (fase 2G)
 
-### Steg 1 — Mål delta
+42 av 259 sivilombudet-uttalelser er frakoblet fra hypergrafen.
+To årsaker:
 
-Bygg hypergrafen og kjør alle metrikker på klassifiseringsbranchen:
+1. **44 filer** har PBL-1985-referanser i `law_sections` (f.eks. `pbl-7`,
+   `pbl-93`) som ikke matcher PBL-2008-format → avvist av validering
+2. **17 filer** mangler `law_sections` helt
+
+Detaljert plan: `tasks/archive/plan-sivilombudet-berikelse.md`
+
+### Steg 1 — PBL-1985 → PBL-2008 mapping i build_hypergraph.py
+
+Legg til en mapping-dict og utvid `_kdd_law_section_to_node_id()`:
+
+```python
+PBL_1985_TO_2008 = {
+    "7": "19-2",      # Dispensasjon
+    "14": "11-1",     # Kommuneplan
+    "20": "12-1",     # Reguleringsplan
+    "25": "12-5",     # Arealformål
+    "26": "12-1",     # Bebyggelsesplan
+    "27-1": "27-4",   # Tilknytning vei
+    "27-2": "27-1",   # Tilknytning vann/avløp
+    "31": "31-2",     # Krav til eksisterende bygg
+    "33": "33-1",     # Gebyr
+    "63": "26-1",     # Deling av eiendom
+    "66": "27-1",     # Vei og avløp
+    "67": "18-1",     # Opparbeidelsesplikt
+    "70": "29-4",     # Avstandskrav/plassering
+    "74": "29-2",     # Estetikk/utforming
+    "84": "20-5",     # Mindre tiltak
+    "87": "31-2",     # Eksisterende bygg
+    "88": "31-3",     # Vedlikehold
+    "93": "20-1",     # Søknadsplikt
+    "94": "21-4",     # Søknadsbehandling
+    "95": "21-10",    # Ferdigattest
+    "96": "20-1",     # Bruksendringstillatelse
+    "109": "18-6",    # Refusjon
+}
+```
+
+Funksjonen `_kdd_law_section_to_node_id()` må utvides med en
+fallback der PBL-seksjoner som feiler validering sjekkes mot
+mapping-tabellen. Se planen for detaljer.
+
+### Steg 2 — Berik 17 filer uten law_sections
+
+For hver av de 17 filene listet i planen:
+1. Les title, summary, conclusion_summary
+2. Identifiser relevante PBL/SAK10/TEK17-paragrafer
+3. Legg til law_sections i frontmatter
+4. Marker med `law_sections: []` hvis ikke PBL-relevant
+
+### Steg 3 — Rebuild og mål
 
 ```bash
-git checkout claude/llm-document-classification-mjxeb
 python scripts/build_hypergraph.py
-python scripts/eckhoff_judge.py
 python scripts/diagnose_hypergraph.py
-python tests/test_broad_benchmark.py
+python scripts/eckhoff_judge.py
 ```
 
-Sammenlign mot baseline (hovedbranch):
+Forventet effekt:
 
-| Metrikk | Hovedbranch | Mål |
-|---------|-------------|-----|
-| eckhoff_score | 0.483 | > 0.483 |
-| recall | 0.953 | > 0.953 |
-| Eckhoff snitt-dybde | 2.29 | > 2.29 |
-| §§ med ≥3 kildetyper | 40.1% | > 40.1% |
-
-Kjør også på hovedbranchen for å ha ferske tall:
-
-```bash
-git stash && git checkout claude/claude-md-mlggpmni6yvbnv90-NmAkK
-python scripts/build_hypergraph.py && python scripts/eckhoff_judge.py
-git checkout claude/llm-document-classification-mjxeb && git stash pop
-```
-
-### Steg 2 — Vurder hva som skal inn
-
-Ikke alt fra klassifiseringsbranchen må inn. Vurder hver komponent:
-
-**a) Frontmatter-endringer i .md-filer**
-- Alle 1071 filer, eller utvalgte?
-- `related:` og `conclusions:` er de viktigste feltene
-- Sjekk stikkprøver: er klassifiseringen presis nok?
-- Sjekk om noen filer har fått feil §§ eller mistet viktig info
-
-**b) hypergraph.json**
-- Alltid ja — hvis metrikker er positive
-- Rebuild etter merge er uansett nødvendig
-
-**c) Hjelpeskriptene**
-- `scripts/classify_documents.py` — nyttig for fremtidige batcher?
-- `scripts/apply_batch*_classifications.py` — engangsscripts, slett
-- Eventuelle `_update_*.py` — vurder om de trengs i main
-
-**d) Endringer i build_hypergraph.py**
-- Sjekk diff: har klassifiseringsbranchen endret bygglogikk?
-- Hvis ja: er endringene forbedringer eller hack?
-
-### Steg 3 — Gjennomfør integrasjon
-
-Anbefalt strategi:
-
-1. Opprett PR fra `claude/llm-document-classification-mjxeb`
-   → `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
-2. Ekskluder engangsscripts fra PR (eller slett dem først)
-3. Merge PR
-4. Rebuild hypergraf på hovedbranch
-5. Sett ny baseline: `python scripts/eckhoff_judge.py --set-baseline`
-6. Oppdater TASKS.md med nye metrikker
-
-Alternativ ved konflikter: cherry-pick frontmatter-commits +
-rebuild hypergraf manuelt.
+| Metrikk | Nå | Mål |
+|---------|-----|-----|
+| Frakoblede sivilombudet | 42 | < 10 |
+| Sivilombudet med lovkobling | 217 (84%) | 250+ (96%) |
+| PBL-1985-referanser løst | 0 | 44 |
+| Filer uten law_sections | 17 | 0 |
 
 ### Steg 4 — Oppdater PICKUP_PROMPT.md
 
-Etter integrasjon, oppdater denne filen med neste oppgave.
+Etter berikelse, oppdater denne filen med neste oppgave.
 Aktuelle kandidater:
-- Sivilombudet-berikelse (42 frakoblede, PBL-1985→2008 mapping)
-- DiBK-veiledere (mangler helt)
 - Kryssreferanse-resolusjon (53 §§ med jf.-refs)
+- DiBK-veiledere (mangler helt)
 - Gold doc refresh + benchmark-ekspansjon
 
 ## Nøkkelfiler
 
-- byggsok/hypergraph_query.py — søkemotor
-- scripts/build_hypergraph.py — bygger hypergraph.json
-- scripts/eckhoff_judge.py — evaluering
+- scripts/build_hypergraph.py — mapping + fallback (linje 827-841)
+- tasks/archive/plan-sivilombudet-berikelse.md — detaljert plan
 - scripts/diagnose_hypergraph.py — Eckhoff-dekning
-- tests/test_broad_benchmark.py — 45 cases benchmark
+- scripts/eckhoff_judge.py — evaluering
+- data/tolkningsuttalelser/sivilombudet/ — 259 filer
 ```

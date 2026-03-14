@@ -16,19 +16,18 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter fase 2c+2d | Etter LLM-klass. (2026-03-14) | Mål |
-|---------|----------------------|------------------|-------------------------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.34** | **2.28** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | **40.7%** (199/489) | **38.9%** (190/489) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.308** | **0.501** | ≥0.40 |
-| recall (judge, oppdatert gold) | **0.758** | **0.698** | **0.964** | ≥0.85 |
-| gold_doc_findability | — | ~70% | — | ≥90% |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Mål |
+|---------|----------------------|-------------------|------------------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** (196/489) | **38.9%** (190/489) | **38.9%** (190/489) | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.497** | ≥0.40 |
+| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.959** | ≥0.85 |
+| Broad recall (benchmark) | — | **96%** | **96%** | ≥90% |
 
-> **Merk (2026-03-14):** LLM-klassifisering av 82 Eckhoff-kilder (54
-> rettspraksis, 7 forarbeider, 21 rundskriv) ga eckhoff_score 0.308→0.501
-> og recall 0.698→0.964. Eckhoff snitt-dybde falt marginalt (2.34→2.28)
-> fordi nye presise §-koblinger erstattet bredere kapittel-koblinger.
-> Netto er dette en stor forbedring i søkekvalitet.
+> **Merk (2026-03-14):** Alle 4 LLM-klassifiseringsbatcher (1071 docs)
+> er integrert. Klassifiseringsbranchen er merget. 2 gjenværende
+> topic-fikser for lagmannsrettsdommer er cherry-picket.
+> Neste oppgave: Sivilombudet-berikelse (fase 2G).
 
 ### Eckhoff-dekning per kildenivå
 
