@@ -924,7 +924,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-2", "lov:pbl§21-4"],
         "themes": ["rammetillatelse", "igangsettingstillatelse"],
         "keywords": ["ett-trinn", "rammetillatelse", "igangsettingstillatelse", "søknad"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-2504-4",   # KDD: §21-2/§21-4 riving, ferdigattest, nybygg
+            "dok:data:kdd-2016-16-2572-2",   # KDD: §21-7/SAK §7-1 tidsfrist søknad om endring
+        ],
         "description": "Søknadssystem — ett-trinn vs ramme+igangsetting",
     },
 
@@ -934,7 +937,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-4"],
         "themes": ["byggetillatelse"],
         "keywords": ["vilkår", "byggetillatelse", "dokumentasjon", "oppstart"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2012-12-994-2",    # KDD: §29-4 vilkårsfastsettelse og dokumentasjon
+            "data:hr-2025-1840-a",           # HR: Sande-saken — bortfall av byggetillatelse
+            "dok:data:kdd-2015-15-3058-22",  # KDD: §28-1 kommunens adgang til å kreve dokumentasjon
+        ],
         "description": "Vilkårslære — vilkår i byggetillatelse",
     },
 
@@ -944,7 +951,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-3", "lov:pbl§21-4"],
         "themes": ["nabovarsel"],
         "keywords": ["nabovarsel", "protest", "merknader", "byggesøknad"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2020-20_5393",     # KDD: nabovarsel i sameier
+            "dok:data:kdd-2016-16-3679-2",   # KDD: §21-4 nabovarsel til panthaver
+            "dok:data:kdd-2023-23-4541",     # KDD: §21-7 hva er «merknader»
+        ],
         "description": "Nabovarsel — effekt av naboprotester",
     },
 
@@ -954,7 +965,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-7"],
         "themes": ["saksbehandling"],
         "keywords": ["saksbehandlingsfrist", "byggesøknad", "frist", "behandlingstid"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-4385-2",   # KDD: §§21-7/33-1 saksbehandlingstid og gebyr
+            "dok:data:kdd-2016-16-3302-2",   # KDD: §21-7/SAK §7-2/§7-3 fristberegning
+            "dok:data:kdd-2020-20-3746-4",   # KDD: §21-7 Sivilombudsmannens undersøkelse
+            "dok:data:somb-2022-4625",       # Somb: Frøya saksbehandlingstid byggesaker
+        ],
         "description": "Saksbehandlingsfrister — §21-7",
     },
 
@@ -964,7 +980,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-4", "lov:pbl§21-6"],
         "themes": ["saksbehandling"],
         "keywords": ["mangler", "søknad", "frist", "komplettering"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-729-4",    # KDD: §21-6 behandling søknad etter konkurs
+            "dok:data:kdd-2023-23-2123-2",   # KDD: §21-7 fristberegning endret plangrunnlag
+            "dok:data:kdd-2020-20-3746-4",   # KDD: §21-7 Sivilombudsmannens undersøkelse
+        ],
         "description": "Mangelbrev — kompletteringsfrist og konsekvens",
     },
 
@@ -974,7 +994,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§1-9"],
         "themes": ["saksbehandling", "enkeltvedtak"],
         "keywords": ["klage", "avslag", "statsforvalter", "klagefrist"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-17-92-klage-utsatt-iverksetting",  # Rundskriv: fvl. §42 klage byggesaker
+            "dok:data:somb-2006-2066",       # Somb: oppreisning klagefrist byggesak
+            "dok:data:kdd-2023-23-5218",     # KDD: klageinteresse miljøorganisasjoner
+            "dok:data:somb-2018-756",        # Somb: saksbehandlingstid byggesaksklager Oslo
+        ],
         "description": "Klage på byggesaksvedtak — frist og instans",
     },
 
@@ -984,7 +1009,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§21-4", "lov:pbl§1-9"],
         "themes": ["nabovarsel", "enkeltvedtak"],
         "keywords": ["klage", "tillatelse", "nabo", "vedtak", "rettskraft"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-17-92-klage-utsatt-iverksetting",  # Rundskriv: fvl. §42 klage byggesaker
+            "dok:data:somb-2022-2305",       # Somb: frafall av rett under klagebehandling
+            "dok:data:somb-2010-14",         # Somb: avvisning søknad — rettskraft forvaltningsvedtak
+        ],
         "description": "Klagerett — naboklage på byggetillatelse",
     },
 
