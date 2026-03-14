@@ -554,7 +554,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-5", "lov:pbl§32-1", "lov:sak10§4-1"],
         "themes": ["unntak-soknadsplikt", "ulovlighetsoppfoelging"],
         "keywords": ["søknadsfritt", "ulovlig", "reguleringsplan", "bod"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2018-18-2978-2",  # KDD: §§20-2/20-5, SAK10 §4-1 søknadsplikt hagestuer/pergola
+            "dok:data:somb-2024-682",        # Somb: ulovlighetsoppfølging §32-1 vs tilsynsplikt §25-1
+            "data:lf-2024-88140",            # LG: ulovlig utleie — bruksendring uten søknad
+        ],
         "description": "Søknadsfrihet vs planstrid — grunnleggende prinsipp",
     },
 
@@ -564,7 +568,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-1", "lov:pbl§21-4"],
         "themes": ["plankrav"],
         "keywords": ["detaljregulering", "byggetillatelse", "plankrav", "rekkefølge"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:hr-2015-1092-a",           # HR: Maria Schultz' gate — krav om detaljregulering
+            "data:rt-2000-1066",             # HR: Skotta — krav om reguleringsplan for større tiltak
+            "dok:data:kdd-2024-24-1648",     # KDD: §12-1 søknadsplikt reguleringspliktige veier
+            "dok:data:somb-2021-894",        # Somb: krav om reguleringsplan for tiltak
+        ],
         "description": "Plankrav og rekkefølge — søknad før vedtatt plan",
     },
 
@@ -574,7 +583,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§11-6", "lov:pbl§12-4", "lov:pbl§34-2"],
         "themes": ["reguleringsplan", "kommuneplan"],
         "keywords": ["reguleringsplan", "kommuneplan", "motstrid", "rettsvirkning"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:rt-2005-18",               # HR: Bygdøy Sjøbad — rettsvirkning eldre reguleringsplaner
+            "data:rt-1993-278",              # HR: kommuneplanens rettsvirkning vs styringssignal
+            "dok:data:somb-2023-5332",       # Somb: Trondheim praksis dispensasjon eldre planer
+        ],
         "description": "Plankonflikt — gammel reg.plan vs ny kommuneplan",
     },
 
@@ -584,7 +597,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§1-8", "lov:pbl§19-2", "lov:pbl§20-1"],
         "themes": ["strandsone", "dispensasjon"],
         "keywords": ["tilbygg", "hytte", "strandsone", "100-meter", "dispensasjon"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra 100-metersbeltet/LNFR for VA-anlegg
+            "dok:data:somb-2024-5496",       # Somb: byggegrenser og omriss i strandsonen
+            "dok:data:somb-2015-561",        # Somb: dispensasjon enebolig — opplysningskrav
+        ],
         "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon?",
     },
 
@@ -594,7 +611,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§11-7", "lov:pbl§19-2"],
         "themes": ["LNF-omraade", "dispensasjon"],
         "keywords": ["LNF", "landbruk", "kafé", "dispensasjon", "næringsvirksomhet"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra LNFR-formål
+            "dok:data:kdd-2024-24-797",      # KDD: dispensasjon fra plangrunnlag ved byggetiltak
+            "dok:data:somb-2021-1831",       # Somb: spredt utbygging i kommunal plan/markaloven
+        ],
         "description": "LNF-bruk og dispensasjon — gardsturisme",
     },
 
@@ -604,7 +625,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§11-7", "lov:pbl§11-8"],
         "themes": ["kommuneplan", "hensynssone"],
         "keywords": ["framtidig", "boligområde", "kommuneplan", "hensynssone"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:lb-2019-43891",            # LG: hensynssone i kommuneplan — rekkevidden av §11-8
+            "data:t-2-09-plandelen",         # Rundskriv: T-2/09 ikraftsetting ny plandel
+        ],
         "description": "Kommuneplan — tidsbestemt arealformål",
         "sparse": True,
     },
@@ -615,7 +639,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§11-5", "lov:pbl§11-15"],
         "themes": ["kommuneplan", "LNF-omraade"],
         "keywords": ["omregulere", "LNF", "bolig", "kommuneplan", "innspill"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2018-4498",       # Somb: private reguleringsplanforslag — saksbehandling
+            "dok:data:somb-2017-1921",       # Somb: detaljregulering avviker fra kommuneplan
+        ],
         "description": "Planprosess — innbyggerinitiativ til planendring",
         "sparse": True,
     },
@@ -626,7 +653,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-4", "lov:pbl§19-2", "lov:pbl§34-2"],
         "themes": ["reguleringsplan", "dispensasjon", "overgangsbestemmelser"],
         "keywords": ["reguleringsplan", "flatt tak", "dispensasjon", "eldre plan"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:rt-2005-18",               # HR: Bygdøy Sjøbad — rettsvirkning eldre planer
+            "dok:data:somb-2023-5332",       # Somb: Trondheim praksis eldre planer dispensasjon
+            "dok:data:somb-2014-3445",       # Somb: dispensasjon eldre plan — hensynene bak
+            "dok:data:somb-2019-589",        # Somb: dispensasjon fra eldre planer — systematisk
+        ],
         "description": "Eldre plan med utdaterte formkrav — dispensasjon",
     },
 
