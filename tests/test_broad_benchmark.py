@@ -1210,7 +1210,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§30-1", "lov:sak10§4-3"],
         "themes": [],
         "keywords": ["driftsbygning", "landbruk", "fjøs", "unntak", "søknadsplikt"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-1648",    # KDD: driftsbygning landbruk søknadsplikt
+            "data:sak10-id2917905",          # SAK10 § 4-3: unntak driftsbygninger
+        ],
         "description": "Landbruksbygg — forenklede regler for driftsbygninger",
     },
 
@@ -1220,7 +1223,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§30-5"],
         "themes": ["midlertidig-tiltak"],
         "keywords": ["brakke", "midlertidig", "renovering", "bolig"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-1518",     # KDD: midlertidig tiltak §30-5
+            "dok:data:kdd-2014-14-1269-3",   # KDD: midlertidige tiltak varighet
+            "dok:data:kdd-2021-21-5812-2",   # KDD: midlertidig bruksendring
+        ],
         "description": "Midlertidig bolig under renovering — §30-5",
     },
 
@@ -1230,7 +1237,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:sak10§2-1", "lov:pbl§12-4"],
         "themes": ["bruksendring", "reguleringsplan"],
         "keywords": ["fritidsbolig", "helårsbolig", "bruksendring", "folkeregistrere"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-1943-2",   # KDD: bruksendring fritidsbolig helårsbolig
+            "dok:data:kdd-2015-15-1439-2",   # KDD: fritidsbolig bruksendring
+            "dok:data:kdd-2022-22-4570-2",   # KDD: bruksendring boenhet
+        ],
         "description": "Fritidsbolig til helårsbolig — bruksendring og plan",
     },
 
@@ -1240,7 +1251,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-3", "lov:pbl§31-4"],
         "themes": ["eksisterende-byggverk"],
         "keywords": ["rekkverk", "pålegg", "tilbakevirkende", "eldre", "krav"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2013-13-1048-2",   # KDD: pålegg eksisterende bygg §31-4
+            "dok:data:kdd-2023-23-4274-3",   # KDD: tilbakevirkende krav eksisterende
+            "data:prop-64-l-2020-2021",      # Forarbeid: endringer kap 31
+        ],
         "description": "Tilbakevirkende krav — §31-3/§31-4 på eksisterende bygg",
     },
 
@@ -1250,7 +1265,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-4", "lov:tek17§12-1"],
         "themes": ["universell-utforming", "eksisterende-byggverk"],
         "keywords": ["heis", "universell", "utforming", "boligblokk", "ettermontering"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-2527",     # KDD: universell utforming eksisterende
+            "dok:data:kdd-2022-22-5620-3",   # KDD: UU krav eldre bygninger
+        ],
         "description": "UU og eksisterende bygg — heis i eldre blokk",
     },
 
@@ -1260,7 +1278,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-1"],
         "themes": ["eksisterende-byggverk"],
         "keywords": ["lovlig", "oppført", "nye regler", "tilbakevirkende", "avstand"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2013-13-1162-2",   # KDD: lovlig bygd, nye regler
+            "dok:data:somb-2011-3124",        # Somb: bestandsvern §31-1
+        ],
+        "sparse": True,
         "description": "Rettslig lovlighet over tid — lovlig da bygd",
     },
 
@@ -1270,7 +1292,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-2", "lov:pbl§31-4"],
         "themes": ["eksisterende-byggverk"],
         "keywords": ["oppgradering", "hytte", "isolasjon", "standard", "vedlikehold"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-4274-3",   # KDD: krav ved oppgradering §31-2
+            "dok:data:kdd-2010-10-2102-3",   # KDD: hovedombygging vedlikehold
+            "data:prop-64-l-2020-2021",      # Forarbeid: endringer kap 31
+            "dok:data:kdd-2022-22-1943-2",   # KDD: bruksendring oppgradering
+        ],
         "description": "Oppgradering eksisterende — grensen for krav etter §31-2",
     },
 
@@ -1280,7 +1307,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-5", "lov:pbl§28-4"],
         "themes": [],
         "keywords": ["falleferdig", "sikring", "riving", "pålegg", "farlig"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2013-13-1048-2",   # KDD: sikring falleferdig §31-5
+            "dok:data:somb-2012-1175",        # Somb: pålegg sikring/riving
+            "dok:data:kdd-2015-15-1054-2",   # KDD: kommunens pålegg farlig bygg
+        ],
         "description": "Sikring og riving — §31-5 falleferdige bygninger",
     },
 
@@ -1290,7 +1321,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§31-1", "lov:pbl§12-7"],
         "themes": ["eksisterende-byggverk", "reguleringsplan"],
         "keywords": ["vernet", "bevaring", "vindu", "bytte", "søknadsplikt"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-5177",     # KDD: vedlikehold bevaringsverdig bygg
+            "data:prop-110-l-2016-2017",     # Forarbeid: kulturminner/vern i pbl
+        ],
         "description": "Vern og vedlikehold — vindusskifte i bevaringsverdig bygg",
     },
 
@@ -1300,7 +1334,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§32-1", "lov:pbl§32-3"],
         "themes": ["ulovlighetsoppfoelging"],
         "keywords": ["ulovlig", "garasje", "foreldelse", "riving", "pålegg"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-03-01-ulovlighetsoppfoelging",  # Rundskriv: ulovlighetsoppfølging
+            "dok:data:kdd-2008-08-2303-11",  # KDD: ulovlig tiltak oppfølging
+            "dok:data:somb-2018-4398",        # Somb: ulovlighetsoppfølging foreldelse
+            "data:rt-2002-209",               # HR: foreldelse ulovlig byggetiltak
+        ],
         "description": "Ulovlighetsoppfølging — foreldelse og tidsfrist",
     },
 
@@ -1310,7 +1349,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§32-1", "lov:pbl§20-1", "lov:pbl§32-8"],
         "themes": ["ulovlighetsoppfoelging", "soknadsplikt"],
         "keywords": ["etterfølgende", "søknad", "ulovlig", "overtredelsesgebyr"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23_1820",     # KDD: etterfølgende søknad
+            "dok:data:somb-2022-6138",        # Somb: ulovlig tiltak søknad i ettertid
+            "dok:data:kdd-2024-24-183-4",    # KDD: overtredelsesgebyr
+            "data:hr-2021-797-a",            # HR: ulovlighetsoppfølging
+        ],
         "description": "Etterfølgende søknad — selvmelding av ulovlig tiltak",
     },
 
@@ -1320,7 +1364,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§32-1", "lov:pbl§32-8"],
         "themes": ["ulovlighetsoppfoelging"],
         "keywords": ["ny eier", "arvet", "ulovlig", "ansvar", "overtredelsesgebyr"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2019-19-1856-8",   # KDD: ansvar ny eier ulovlig tiltak
+            "data:hr-2021-797-a",            # HR: eieransvar ulovlig bygg
+            "data:h-03-01-ulovlighetsoppfoelging",  # Rundskriv: ulovlighetsoppfølging
+            "data:lb-2016-76112",            # LG: ny eier overtredelsesgebyr
+        ],
         "description": "Eieransvar — ny eier av eiendom med ulovlig tiltak",
     },
 ]
