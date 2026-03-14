@@ -2,10 +2,10 @@
   "generated": "2026-03-14",
   "hypergraph_generated": "2026-03-14",
   "hypergraph_stats": {
-    "total_nodes": 1484,
+    "total_nodes": 1486,
     "hyperedges": 927,
     "themes": 53,
-    "concepts": 88
+    "concepts": 90
   },
   "summary": {
     "total_sections": 489,
@@ -1963,7 +1963,7 @@
       "chapter": "13",
       "edge_count": 2,
       "theme_count": 6,
-      "concept_count": 11,
+      "concept_count": 12,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2767,7 +2767,7 @@
       "chapter": "6",
       "edge_count": 1,
       "theme_count": 5,
-      "concept_count": 5,
+      "concept_count": 6,
       "has_full_text": true,
       "has_documents": true
     },
