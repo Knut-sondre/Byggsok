@@ -827,7 +827,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§31-2"],
         "themes": ["eksisterende-byggverk", "soknadsplikt"],
         "keywords": ["gjenoppføring", "brann", "søknadsplikt", "eksisterende"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2010-10-2102-3",   # KDD: §31-2 tiltak på eksisterende bebyggelse
+            "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader
+            "data:prop-64-l-2020-2021",      # Forarbeid: endringer PBL — eksisterende bygg
+        ],
         "description": "Gjenoppføring etter brann — søknadsplikt og krav",
     },
 
@@ -837,7 +841,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:sak10§2-1"],
         "themes": ["bruksendring", "soknadsplikt"],
         "keywords": ["sammenslåing", "leilighet", "boenhet", "bruksendring"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-4570-2",   # KDD: bruksendring i boenhet, SAK10 §2-1
+            "data:rt-1983-1067",             # HR: bruksendring — definisjon og grenser
+            "data:rt-2010-291",              # HR: Vangen Eiendom — bruksendring og søknadsplikt
+            "dok:data:kdd-2015-15-1439-2",   # KDD: hyblifisering og bruksendring
+        ],
         "description": "Bruksendring — sammenslåing av boenheter",
     },
 
@@ -847,7 +856,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:sak10§2-1"],
         "themes": ["bruksendring", "soknadsplikt"],
         "keywords": ["kafé", "bruksendring", "bolig", "næring"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:lf-2024-88140",            # LG: ulovlig utleie — bruksendring uten søknad
+            "dok:data:kdd-2018-18-1639-3",   # KDD: korttidsutleie, §20-2/§20-1/SAK §2-1
+            "dok:data:kdd-2012-12-1270-3",   # KDD: bruksendring bu/uthus i LNF
+            "dok:data:kdd-2022-22-4570-2",   # KDD: bruksendring i boenhet, SAK10 §2-1
+        ],
         "description": "Bruksendring bolig → næring — klassisk case",
     },
 
@@ -857,7 +871,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§20-5"],
         "themes": ["soknadsplikt"],
         "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2018-18-3480-3",   # KDD: søknadsplikt fasadeendring garasje
+            "dok:data:kdd-2019-19-6163-2",   # KDD: avstandskrav tilbygg frittliggende
+        ],
         "description": "Riving og søknadsplikt — frittstående garasje",
     },
 
@@ -867,7 +884,9 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§30-3"],
         "themes": ["soknadsplikt"],
         "keywords": ["skilt", "reklame", "fasade", "søknadsplikt"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-50-93-skilt-reklame",    # Rundskriv: H-50/93 skilt og reklameinnretninger
+        ],
         "description": "Skilt og reklame — søknadsplikt §30-3",
     },
 
@@ -877,8 +896,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1"],
         "themes": ["soknadsplikt"],
         "keywords": ["bærende", "vegg", "konstruksjon", "søknadsplikt"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2010-10-2102-3",   # KDD: §31-2 tiltak på eksisterende bebyggelse
+        ],
         "description": "Konstruktiv sikkerhet — bærende vegg søknadsplikt",
+        "sparse": True,
     },
 
     # ── 70. Støttemur i nabogrense ──
@@ -887,7 +909,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:pbl§29-4"],
         "themes": ["soknadsplikt", "avstand-hovedregel", "terrenginngrep"],
         "keywords": ["støttemur", "nabogrense", "avstand", "terreng"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-2387",     # KDD: §29-4 avstand nabogrense TEK17 §6-2
+            "dok:data:somb-2017-839",        # Somb: fylling nær nabogrense — avstandskrav
+            "dok:data:kdd-2017-17-5042-2",   # KDD: «lignende mindre tiltak» §29-4
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger byggesaksdelen
+        ],
         "description": "Terrenginngrep — støttemur og avstandskrav",
     },
 
