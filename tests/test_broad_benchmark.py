@@ -668,7 +668,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-4", "lov:pbl§15-2"],
         "themes": ["reguleringsplan"],
         "keywords": ["fremtidig", "vei", "båndlegging", "byggerett", "reguleringsplan"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:rt-2010-1056",             # HR: Drangedal — innløsning eiendom regulert til offentlig formål
+            "data:rt-1998-416",              # HR: Jordsameiedommen — erstatning for rådighetsinnskrenkninger
+            "data:rt-2003-764",              # HR: Reguleringsgaranti — manglende gjennomføring
+        ],
         "description": "Båndlegging i reguleringsplan — byggerett vs fremtidig formål",
     },
 
@@ -678,7 +682,10 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-7", "lov:pbl§31-1"],
         "themes": ["eksisterende-byggverk", "reguleringsplan"],
         "keywords": ["bevaring", "kulturmiljø", "fasade", "rehabilitering"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-5177",     # KDD: §29-2 visuelle kvaliteter, bevaring, avslagshjemmel
+            "data:prop-110-l-2016-2017",     # Forarbeid: endringer PBL — effektive planprosesser
+        ],
         "description": "Verneverdi — bevaring kulturmiljø og fasadeendring",
     },
 
@@ -688,7 +695,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-4", "lov:pbl§12-7"],
         "themes": ["reguleringsplan"],
         "keywords": ["planbestemmelse", "tolkning", "takfarge", "jordfarge"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:hr-2022-718-a",            # HR: tolkning av reguleringsplan — utnyttelsesgrad
+            "dok:data:somb-2012-1852",       # Somb: uklar planbestemmelse må tolkes
+            "dok:data:somb-2013-2341",       # Somb: skjønnsmessig planbestemmelse vs §29-4
+            "dok:data:somb-2018-3829",       # Somb: planbestemmelse vs retningslinjer
+        ],
         "description": "Plantolkning — uklare estetiske bestemmelser",
     },
 
@@ -698,7 +710,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-7", "lov:pbl§26-1"],
         "themes": ["reguleringsplan", "fradeling"],
         "keywords": ["fradeling", "tomteinndeling", "reguleringsplan", "planendring"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2021-2112",       # Somb: bindende tomtegrenser i reguleringsplan
+            "dok:data:kdd-2022-22-5204-4",   # KDD: §26-1 fradeling anleggseiendom
+            "dok:data:somb-2016-713",        # Somb: tomtens egnethet §26-1
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: plandelen kap. 1-19
+        ],
         "description": "Fradeling vs reguleringsplan — tomteinndeling",
     },
 
@@ -708,7 +725,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-1"],
         "themes": ["plankrav", "reguleringsplan"],
         "keywords": ["plankrav", "detaljregulering", "boligfelt", "større tiltak"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:hr-2015-1092-a",           # HR: Maria Schultz' gate — krav om detaljregulering
+            "data:rt-2000-1066",             # HR: Skotta — krav om reguleringsplan for større tiltak
+            "dok:data:kdd-2024-24-1648",     # KDD: §12-1 søknadsplikt reguleringspliktige veier
+            "dok:data:somb-2021-894",        # Somb: krav om reguleringsplan
+        ],
         "description": "Plankrav — når kreves detaljregulering (§12-1 tredje ledd)",
     },
 
@@ -718,7 +740,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§12-4", "lov:pbl§13-1"],
         "themes": ["reguleringsplan"],
         "keywords": ["utdatert", "reguleringsplan", "avslag", "byggesøknad", "utbyggingsrett"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:somb-2011-720",        # Somb: endring plangrunnlag etter mottak byggesøknad
+            "dok:data:kdd-2022-22-6460-3",   # KDD: §§21-4/11-6/12-4 — søknad mellom vedtak ved innsigelse
+            "dok:data:somb-2013-2962",       # Somb: midlertidig forbuds virkning for byggesøknader
+            "dok:data:somb-2023-5332",       # Somb: Trondheim praksis eldre planer dispensasjon
+        ],
         "description": "Planens gyldighet — kan utdatert plan gi avslag?",
     },
 
