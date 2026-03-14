@@ -1896,7 +1896,7 @@ class HypergraphQuery:
         _ECKHOFF_BOOST: dict[str, float] = {
             "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
             "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen (økt fra 0.010)
-            "circular": 0.005,           # Rundskriv — praktisk veiledning
+            "circular": 0.008,           # Rundskriv — praktisk veiledning (økt fra 0.005)
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
         for dk in fused_scores:
