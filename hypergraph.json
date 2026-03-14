@@ -62116,7 +62116,15 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§23-3",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§23-4",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§23-8",
           "relation": "anvender"
         },
         {
@@ -62128,7 +62136,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§10-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-3",
           "relation": "utfyller"
         }
       ],
@@ -69402,6 +69422,7 @@
     ],
     "lov:pbl§23-3": [
       "data:h-1-10-byggesaksdelen",
+      "data:hr-2020-312-a",
       "data:rt-2015-276",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-752-2",
@@ -69430,6 +69451,7 @@
       "dok:data:kdd-2016-16-2279-2"
     ],
     "lov:pbl§23-8": [
+      "data:hr-2020-312-a",
       "dok:data:kdd-2016-16-1798-2",
       "dok:data:kdd-2023-23-3661-3",
       "dok:data:sak10-id2548448",
