@@ -1,35 +1,37 @@
 ---
 id: kdd-2023-dispensasjon-vindkraft
 type: tolkningsuttalelse
-title: "Dispensasjonsbehandling av vindkraftsaker etter pbl. § 19-2"
-short_title: "KDD om vindkraft og dispensasjon"
-summary: >
-  KDD besvarer spørsmål om dispensasjonsbehandling av vindkraftsaker etter
-  plan- og bygningsloven § 19-2. Uttalelsen klargjør forholdet mellom
-  dispensasjon og planbehandling for vindkraftanlegg.
+title: Dispensasjonsbehandling av vindkraftsaker etter pbl. § 19-2
+short_title: KDD om vindkraft og dispensasjon
+summary: 'KDD besvarer spørsmål om dispensasjonsbehandling av vindkraftsaker etter plan- og bygningsloven § 19-2. Uttalelsen
+  klargjør forholdet mellom dispensasjon og planbehandling for vindkraftanlegg.
+
+  '
 topics:
-  - dispensasjon
-  - plankrav
+- dispensasjon
+- plankrav
 source_url: https://www.regjeringen.no/no/dokumenter/sporsmal-vedrorende-dispensasjonsbehandling-av-vindkraftsaker-plan-og-bygningsloven-19-2/id2938831/
 source_name: KDD
-date: "2023-01-01"
-last_verified: "2026-02-20"
+date: '2023-01-01'
+last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
-case_reference: ""
-question_summary: >
-  Kan vindkraftanlegg behandles gjennom dispensasjon fra arealplaner, eller
-  kreves det reguleringsplanbehandling?
-conclusion_summary: >
-  Vindkraftanlegg er vesentlige tiltak som normalt bør behandles gjennom
-  planprosess, ikke gjennom dispensasjon. Dispensasjon kan i prinsippet gis,
-  men terskelen er høy for tiltak av denne størrelsen og samfunnsmessige
-  betydning.
+case_reference: ''
+question_summary: 'Kan vindkraftanlegg behandles gjennom dispensasjon fra arealplaner, eller kreves det reguleringsplanbehandling?
+
+  '
+conclusion_summary: 'Vindkraftanlegg er vesentlige tiltak som normalt bør behandles gjennom planprosess, ikke gjennom dispensasjon.
+  Dispensasjon kan i prinsippet gis, men terskelen er høy for tiltak av denne størrelsen og samfunnsmessige betydning.
+
+  '
 law_sections:
-  - pbl-19-2
-  - pbl-12-1
+- pbl-19-2
+- pbl-12-1
 related:
-  - pbl-kap19
+- pbl-19-2
+conclusions:
+- Vindkraftanlegg er vesentlige tiltak som normalt bør behandles gjennom planprosess, ikke gjennom dispensasjon. Dispensasjon
+  kan i prinsippet gis, men terskelen er høy for tiltak av denne størrelsen og samfunnsmessige betydning.
 ---
 
 # Dispensasjonsbehandling av vindkraftsaker
