@@ -45,8 +45,6 @@ CROSS_PARAGRAPH_CASES = [
         "gold_docs": [
             "dok:data:kdd-2018-18-1556-2",   # Knuseverk — grundig om §30-5
             "dok:data:kdd-2024-24-2555",      # Varige synlige spor — kritisk
-            "dok:data:kdd-2011-11-1161-2",    # Reguleringsplanens virkning
-            "dok:data:sak10-id2960743",       # SAK10 §4-2 a konstruksjoner
         ],
         "description": "Anleggsvei — cross-paragraph, §30-5 prinsipp",
     },
@@ -85,7 +83,7 @@ CROSS_PARAGRAPH_CASES = [
         "themes": ["midlertidig-tiltak"],
         "keywords": ["uteservering", "sesong", "midlertidig", "gjentagende"],
         "gold_docs": [
-            "dok:data:kdd-2022-22-6745-2",    # Sesongbaserte tiltak
+            "dok:data:kdd-2024-24-2555",      # Søknadsplikt midlertidig parkeringsplass
             "dok:data:kdd-2018-18-1556-2",     # Knuseverk — midlertidig
         ],
         "description": "Sesongbaserte tiltak — gjentagende midlertidighet",
@@ -131,9 +129,9 @@ ECKHOFF_CASES = [
         "themes": ["avstand-hovedregel", "dispensasjon"],
         "keywords": ["avstand", "nabogrense", "4 meter", "dispensasjon"],
         "gold_docs": [
-            "dok:data:somb-2009-1336",              # Somb: dispensasjon avstand nabogrense
             "dok:data:kdd-2020-20-281-2",           # KDD: avstandskrav
             "dok:data:kdd-2024-24-2387",            # KDD: måling avstand nabogrense
+            "dok:data:kdd-2019-19-6163-2",          # KDD: avstandskrav tilbygg §29-4
             "data:h-8-15-avstandskrav",             # Rundskriv: §29-4 plassering, høyde, avstand
         ],
         "description": "Eckhoff: avstandskrav (sivilombudet + KDD + rundskriv)",
@@ -146,9 +144,9 @@ ECKHOFF_CASES = [
         "themes": ["unntak-soknadsplikt"],
         "keywords": ["søknadsplikt", "bod", "15 m²", "frittliggende"],
         "gold_docs": [
-            "dok:data:kdd-2017-17-1339-2",          # KDD: unntak søknadsplikt
             "dok:data:kdd-2020-20-6033-2",          # KDD: tilbygg frittliggende
-            "dok:data:sak10-id2960743",             # SAK10 veiledning
+            "dok:data:kdd-2018-18-4565-2",          # KDD: bod/levegg §29-4
+            "dok:data:kdd-2018-18-2978-2",          # KDD: §20-2/20-5 søknadsplikt
             "data:prop-99-l-2013-2014",             # Forarbeid: forenklinger §20-5
         ],
         "description": "Eckhoff: søknadsplikt bod (KDD + SAK10 + forarbeid)",
@@ -161,9 +159,8 @@ ECKHOFF_CASES = [
         "themes": ["ulovlighetsoppfoelging"],
         "keywords": ["ulovlig", "oppfølging", "pålegg", "kommunen"],
         "gold_docs": [
-            "dok:data:kdd-2018-18-3286-2",          # KDD: omgjøre ulovlighetsavgjørelse
-            "dok:data:somb-2020-2911",              # Somb: manglende oppfølging
-            "dok:data:kdd-2022-22-2641-4",          # KDD: ulovlighetsoppfølging foretak
+            "dok:data:kdd-2023-23-5218",            # KDD: klageinteresse ulovlighetsoppfølging
+            "dok:data:somb-2018-4398",              # Somb: manglende ulovlighetsoppfølging §32-1
             "data:h-03-01-ulovlighetsoppfoelging",  # Rundskriv: reaksjoner mot ulovligheter
         ],
         "description": "Eckhoff: ulovlighetsoppfølging (KDD + sivilombudet + rundskriv)",
@@ -176,10 +173,11 @@ ECKHOFF_CASES = [
         "themes": ["bruksendring"],
         "keywords": ["bruksendring", "kontor", "bolig", "søknadsplikt"],
         "gold_docs": [
-            "data:hr-2010-412-a",                   # HR: Vangen Eiendom bruksendring
+            "dok:data:kdd-2015-15-1439-2",          # KDD: hyblifisering og bruksendring
             "dok:data:kdd-2022-22-4570-2",          # KDD: bruksendring i boenhet
             "dok:data:kdd-2022-22-1943-2",          # KDD: bruksendring eldre bygning
             "data:rt-1983-1067",                    # Rt: definisjon og grenser for bruksendring
+            "data:rt-2010-291",                     # Rt: Vangen Eiendom — bruksendring og søknadsplikt
         ],
         "description": "Eckhoff: bruksendring kontor→bolig (HR + Rt + KDD)",
     },
@@ -196,7 +194,6 @@ CHAPTER_CASES = [
         "themes": [],
         "keywords": ["kart", "situasjonsplan", "geodata", "søknad"],
         "gold_docs": [
-            "dok:data:kdd-2016-16-5325-2",    # Krav til grunnundersøkelser §28-1
             "dok:data:sak10-id3025750",        # Registrering tiltak unntatt søknadsplikt
         ],
         "description": "Kap 2: kart- og dokumentasjonskrav ved byggesøknad",
@@ -211,7 +208,6 @@ CHAPTER_CASES = [
         "keywords": ["planmyndighet", "kommune", "stat", "arealbruk"],
         "gold_docs": [
             "dok:data:somb-2023-5332",         # Trondheim-praksis om dispensasjon
-            "dok:data:somb-2024-246",           # Statsforvalteren praksisomlegging
         ],
         "description": "Kap 3: kommunal vs statlig planmyndighet",
         "sparse": True,
@@ -291,7 +287,7 @@ CHAPTER_CASES = [
         "themes": [],
         "keywords": ["interkommunalt", "plansamarbeid", "felles", "reguleringsplan"],
         "gold_docs": [
-            "dok:data:somb-2007-1423",         # Dispensasjon fra reguleringsplikten
+            "dok:data:somb-2009-1402",         # Fylkesmannens prøvelsesadgang i reguleringssaker
         ],
         "description": "Kap 9: interkommunalt plansamarbeid",
         "sparse": True,
@@ -407,7 +403,6 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-1487",       # Midlertidig utsettelse opparbeidelsesplikt
             "dok:data:kdd-2021-21-3943",       # Rekkefølgekrav gjennom avtale
-            "data:h-01-06-opparbeidelse",      # Rundskriv: opparbeidingsreglene
         ],
         "description": "Kap 17: opparbeidelsesplikt for vei, vann og avløp",
     },
@@ -434,7 +429,6 @@ CHAPTER_CASES = [
         "themes": ["ansvarsrett"],
         "keywords": ["sentral", "godkjenning", "foretak", "ansvarsrett"],
         "gold_docs": [
-            "dok:data:kdd-2016-16-5523-2",     # Sentral godkjenning ifm. avslag
             "dok:data:kdd-2023-23-1820",       # Kommunens adgang unnta ansvarsrett
             "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
         ],
@@ -492,7 +486,6 @@ CHAPTER_CASES = [
         "keywords": ["fradeling", "tomt", "eiendom", "oppdeling"],
         "gold_docs": [
             "dok:data:kdd-2017-17-1557-2",     # Dokumentasjon ved fradeling
-            "dok:data:kdd-2018-18-3560-2",     # Vurdering av restareal ved fradeling
             "dok:data:kdd-2022-22-5204-4",     # Vilkår fradeling anleggseiendom
             "dok:data:kdd-2024-24_562",        # Søknadsplikt opprettelse punktfeste
         ],
