@@ -1221,15 +1221,21 @@ class HypergraphQuery:
                 for t in theme_ids
             }
 
-        # Relation weights — base values
+        # Relation weights — rebalanced to reduce KDD dominance
+        # tolker 3→2: KDD still valuable, but shouldn't dominate over semantic match
+        # anvender 1→1.8: Rettspraksis nearly on par with KDD
+        # forarbeid-til 1→2: Forarbeider = lovgiverviljen, higher Eckhoff rank than KDD
+        # hjemmel 2→2.5: Normative sources (lov/forskrift) are authoritative
         RELATION_WEIGHT = {
-            "tolker": 3,
-            "hjemmel": 2,
+            "tolker": 2,
+            "hjemmel": 2.5,
             "utfyller": 1,
             "veileder": 1,
-            "anvender": 1,
+            "anvender": 1.8,
             "refererer": 0,
-            "forarbeid-til": 1,
+            "forarbeid-til": 2,
+            "lov": 2.5,
+            "forskrift": 2.5,
         }
 
         # Contextual boost: "utfyller" gets weight 3 when the section is
