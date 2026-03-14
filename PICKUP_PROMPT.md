@@ -1,4 +1,4 @@
-# Pickup-prompt: Sivilombudet-berikelse (fase 2G)
+# Pickup-prompt: Kryssreferanse-resolusjon (fase 2H)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -12,14 +12,17 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 
 ## Hva er gjort
 
-Alle 4 LLM-klassifiseringsbatcher er ferdig og integrert på hovedbranch:
+Alle fase 2-oppgaver t.o.m. 2G er ferdig:
 
-| Batch | Type | Filer | Status |
-|-------|------|-------|--------|
-| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ✅ Merget |
-| 2 | Sivilombudet | 259 | ✅ Merget |
-| 3 | KDD-tolkningsuttalelser | 703 | ✅ Merget |
-| 4 | SAK10-tolkningsuttalelser | 27 | ✅ Merget |
+| Fase | Beskrivelse | Status |
+|------|-------------|--------|
+| 2a | §-parsing rettspraksis/forarbeider | ✅ Ferdig |
+| 2b | Confidence-gated Eckhoff boost | ✅ Ferdig |
+| 2c | BM25 post-cutoff re-ranking | ✅ Ferdig |
+| 2d | Gold doc refresh | ✅ Ferdig |
+| 2e | Relation weights rebalansert | ✅ Ferdig |
+| 2f | LLM-klassifisering 82 Eckhoff-kilder | ✅ Ferdig |
+| 2g | Sivilombudet-berikelse (33→13 frakoblet) | ✅ Ferdig |
 
 Aktuelle metrikker (2026-03-14):
 
@@ -30,93 +33,50 @@ Aktuelle metrikker (2026-03-14):
 | Eckhoff snitt-dybde | 2.29 |
 | §§ med ≥3 kildetyper | 38.9% (190/489) |
 | Broad recall | 96% |
+| Sivilombudet med lovkobling | 246/259 (95%) |
 
+Fase 2G (sivilombudet-berikelse) fikset:
+- Lagt til `PBL_1985_TO_2008`-mapping i `build_hypergraph.py` (26 §-mappinger)
+- Fallback i `_kdd_law_section_to_node_id()` for PBL-1985-referanser
+- Manuelt fikset `somb-2011-1906` (naust i strandsonen)
+- 33 → 13 frakoblede sivilombudet-kanter (de 13 gjenstående er genuint ikke-PBL)
+
+Branch for denne sesjonen: `claude/phase-2b-implementation-ClwYY`
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Neste oppgave: Sivilombudet-berikelse (fase 2G)
+## Neste oppgave: Kryssreferanse-resolusjon (fase 2H)
 
-42 av 259 sivilombudet-uttalelser er frakoblet fra hypergrafen.
-To årsaker:
+53 §§ har `jf. §`-referanser i lovteksten (`full_text`) som ikke er
+koblet som kanter i grafen. Disse kryssreferansene er lovgivers egne
+«se også»-lenker mellom paragrafer — og representerer direkte relevante
+sammenhenger for spørsmålsoppslag.
 
-1. **44 filer** har PBL-1985-referanser i `law_sections` (f.eks. `pbl-7`,
-   `pbl-93`) som ikke matcher PBL-2008-format → avvist av validering
-2. **17 filer** mangler `law_sections` helt
+### Fremgangsmåte
 
-Detaljert plan: `tasks/archive/plan-sivilombudet-berikelse.md`
+1. Parse `full_text` på alle law_section-noder for mønstre som:
+   - `jf. § X-Y`
+   - `jf. §§ X-Y og X-Z`
+   - `etter § X-Y`
+   - `i § X-Y`
+2. Valider at mål-§§ er gyldige seksjoner i grafen
+3. Opprett nye hyperkanter med relasjon `kryssreferanse`
+   (eller legg til i eksisterende hyperedge for §)
+4. Rebuild og mål Eckhoff-delta
 
-### Steg 1 — PBL-1985 → PBL-2008 mapping i build_hypergraph.py
+### Forventet effekt
 
-Legg til en mapping-dict og utvid `_kdd_law_section_to_node_id()`:
+- 53 §§ med ubrukede kryssreferanser → nye kanter i grafen
+- Bedre graf-traversering: spørsmål om § X kan nå nå § Y via lovtekst-lenker
+- Mulig Eckhoff-forbedring for §§ som er «nedstrøms» i kryssref-nettverket
 
-```python
-PBL_1985_TO_2008 = {
-    "7": "19-2",      # Dispensasjon
-    "14": "11-1",     # Kommuneplan
-    "20": "12-1",     # Reguleringsplan
-    "25": "12-5",     # Arealformål
-    "26": "12-1",     # Bebyggelsesplan
-    "27-1": "27-4",   # Tilknytning vei
-    "27-2": "27-1",   # Tilknytning vann/avløp
-    "31": "31-2",     # Krav til eksisterende bygg
-    "33": "33-1",     # Gebyr
-    "63": "26-1",     # Deling av eiendom
-    "66": "27-1",     # Vei og avløp
-    "67": "18-1",     # Opparbeidelsesplikt
-    "70": "29-4",     # Avstandskrav/plassering
-    "74": "29-2",     # Estetikk/utforming
-    "84": "20-5",     # Mindre tiltak
-    "87": "31-2",     # Eksisterende bygg
-    "88": "31-3",     # Vedlikehold
-    "93": "20-1",     # Søknadsplikt
-    "94": "21-4",     # Søknadsbehandling
-    "95": "21-10",    # Ferdigattest
-    "96": "20-1",     # Bruksendringstillatelse
-    "109": "18-6",    # Refusjon
-}
-```
+### Nøkkelfiler
 
-Funksjonen `_kdd_law_section_to_node_id()` må utvides med en
-fallback der PBL-seksjoner som feiler validering sjekkes mot
-mapping-tabellen. Se planen for detaljer.
+- `scripts/build_hypergraph.py` — legg til kryssref-parsing her
+- `scripts/diagnose_hypergraph.py` — mål effekt
+- `data/lovdata_cache/pbl_sections.json` etc. — kilde for full_text
 
-### Steg 2 — Berik 17 filer uten law_sections
+## Alternativ neste oppgave: DiBK-veiledere
 
-For hver av de 17 filene listet i planen:
-1. Les title, summary, conclusion_summary
-2. Identifiser relevante PBL/SAK10/TEK17-paragrafer
-3. Legg til law_sections i frontmatter
-4. Marker med `law_sections: []` hvis ikke PBL-relevant
-
-### Steg 3 — Rebuild og mål
-
-```bash
-python scripts/build_hypergraph.py
-python scripts/diagnose_hypergraph.py
-python scripts/eckhoff_judge.py
-```
-
-Forventet effekt:
-
-| Metrikk | Nå | Mål |
-|---------|-----|-----|
-| Frakoblede sivilombudet | 42 | < 10 |
-| Sivilombudet med lovkobling | 217 (84%) | 250+ (96%) |
-| PBL-1985-referanser løst | 0 | 44 |
-| Filer uten law_sections | 17 | 0 |
-
-### Steg 4 — Oppdater PICKUP_PROMPT.md
-
-Etter berikelse, oppdater denne filen med neste oppgave.
-Aktuelle kandidater:
-- Kryssreferanse-resolusjon (53 §§ med jf.-refs)
-- DiBK-veiledere (mangler helt)
-- Gold doc refresh + benchmark-ekspansjon
-
-## Nøkkelfiler
-
-- scripts/build_hypergraph.py — mapping + fallback (linje 827-841)
-- tasks/archive/plan-sivilombudet-berikelse.md — detaljert plan
-- scripts/diagnose_hypergraph.py — Eckhoff-dekning
-- scripts/eckhoff_judge.py — evaluering
-- data/tolkningsuttalelser/sivilombudet/ — 259 filer
+DiBK-veiledere mangler helt (0 dokumenter). Se `research/05_dibk_veiledninger.md`.
+Høy praktisk nytteverdi — men krever avklaring av scraping-tilgang.
 ```
