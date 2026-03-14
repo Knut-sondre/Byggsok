@@ -139,11 +139,57 @@ python scripts/refresh_gold_docs.py --summary    # Sjekk usynlige kilder
 
 Forventet: rettspraksis §-dekning 58→100+ §§, Eckhoff-dybde opp.
 
-### Etter klassifisering: neste steg
+### Etter klassifisering: neste batcher
 
-1. Gold doc refresh med nye synlige kilder
-2. Sivilombudet-berikelse (42 frakoblet)
-3. DiBK-veiledere (mangler helt)
+classify_documents.py skal designes for gjenbruk på ALLE dokumenttyper.
+Etter batch 1 (rettspraksis+forarbeider+rundskriv), kjør disse i rekkefølge:
+
+#### Batch 2: Sivilombudet — 259 filer, 0 `related:` (KRITISK)
+
+Helt frakoblet fra grafen. Høy verdi som rettskilde (Eckhoff nivå 6).
+Alle 259 mangler §-koblinger. Størst impact per fil.
+
+- Katalog: data/tolkningsuttalelser/sivilombudet/ (organisert i underkataloger per tema)
+- Frontmatter har `law_sections:` (eldre format) men `related: []` er tom
+- Typisk format: id=somb-YYYY-NNNN, type=tolkningsuttalelse
+- Dokumenttypens rolle: Sivilombudet KRITISERER forvaltningens §-anvendelse
+- Kostnad: ~$6 med Sonnet
+
+#### Batch 3: KDD-tolkningsuttalelser uten koblinger — 563 filer (HØYEST VOLUM)
+
+563 av 704 KDD-filer har tomme `related:`-felt. KDD er den viktigste
+kildetypen for praktisk byggesak — departementets tolkninger brukes
+direkte av kommunene.
+
+- Katalog: data/tolkningsuttalelser/kdd/ (organisert i underkataloger per tema)
+- ~141 filer har allerede koblinger (behold/forbedre)
+- Dokumenttypens rolle: Departementet TOLKER §§ på forespørsel
+- Kostnad: ~$13 med Sonnet
+
+#### Batch 4: SAK10-tolkningsuttalelser — 27 filer, 0 `related:`
+
+Spesialiserte uttalelser om byggesaksforskriften.
+
+- Katalog: data/tolkningsuttalelser/sak10/
+- Dokumenttypens rolle: Departementet TOLKER SAK10-§§
+- Kostnad: ~$0.60 med Sonnet
+
+#### Totalplan
+
+| Batch | Type | Filer | Kostnad | Impact |
+|-------|------|-------|---------|--------|
+| 1 | Rettspraksis + forarbeider + rundskriv | 82 | ~$2 | Moderat |
+| 2 | Sivilombudet | 259 | ~$6 | **Høy** — 259 nye kilder synlige |
+| 3 | KDD uten koblinger | 563 | ~$13 | **Svært høy** — hovedkilden |
+| 4 | SAK10-tolkningsuttalelser | 27 | ~$0.60 | Moderat |
+| **Totalt** | **Alle** | **931** | **~$22** | **Transformativt** |
+
+Etter hver batch: gold doc refresh + benchmark-verifisering.
+
+#### Deretter
+
+1. DiBK-veiledere (mangler helt — må scrapes/importeres først)
+2. Ny benchmark-ekspansjon med synliggjorte kilder
 
 ## Nøkkelfiler
 
@@ -156,4 +202,5 @@ Forventet: rettspraksis §-dekning 58→100+ §§, Eckhoff-dybde opp.
 
 Start med å implementere scripts/classify_documents.py.
 Test på 1 fil per type først, deretter full kjøring.
+Designet skal støtte alle 4 batcher uten kodeendringer (bare --type flagg).
 ```
