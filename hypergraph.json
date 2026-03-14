@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1484,
+    "total_nodes": 1486,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -57,7 +57,7 @@
     "law_sections_with_documents": 268,
     "law_sections_without_documents": 221,
     "themes": 53,
-    "concepts": 88,
+    "concepts": 90,
     "law_texts": 36,
     "regulation_texts": 36,
     "preparatory_works": 7,
@@ -1776,6 +1776,11 @@
       "label": "Driftsbygg"
     },
     {
+      "id": "begrep:eiendomsskatt",
+      "type": "concept",
+      "label": "Eiendomsskatt"
+    },
+    {
       "id": "begrep:energikrav",
       "type": "concept",
       "label": "Energikrav"
@@ -1899,6 +1904,11 @@
       "id": "begrep:kvikkleire",
       "type": "concept",
       "label": "Kvikkleire"
+    },
+    {
+      "id": "begrep:landbruk",
+      "type": "concept",
+      "label": "Landbruk"
     },
     {
       "id": "begrep:legalitetsprinsippet",
@@ -9855,8 +9865,8 @@
       "reference": "2007/1360",
       "source": "https://www.sivilombudet.no/uttalelser/reduksjon-av-krav-om-saksomkostninger-etter-forvaltningsloven-nodvendighetskriteriet/",
       "themes": [
-        "dispensasjon",
-        "saksbehandling"
+        "saksbehandling",
+        "dispensasjon"
       ],
       "year": "2008",
       "date": "2008-06-24",
@@ -9948,7 +9958,6 @@
       "reference": "2007/1992",
       "source": "https://www.sivilombudet.no/uttalelser/regulering-av-hyttetomter-ved-etablering-av-skjaergardspark/",
       "themes": [
-        "infrastruktur-tilknytning",
         "reguleringsplan",
         "saksbehandling",
         "strandsone",
@@ -10226,7 +10235,6 @@
       "themes": [
         "infrastruktur-tilknytning",
         "saksbehandling",
-        "soknadsplikt",
         "bruksendring",
         "fradeling"
       ],
@@ -10885,8 +10893,7 @@
       "source": "https://www.sivilombudet.no/uttalelser/forstaelsen-av-vedtak-om-plassering-av-uthus-og-anneks/",
       "themes": [
         "avstand-hovedregel",
-        "saksbehandling",
-        "soknadsplikt"
+        "saksbehandling"
       ],
       "year": "2011",
       "date": "2011-09-01",
@@ -11798,9 +11805,10 @@
       "reference": "2012/654",
       "source": "https://www.sivilombudet.no/uttalelser/behovet-for-dispensasjon-fra-uthulet-reguleringsplanbestemmelse/",
       "themes": [
-        "avstand-hovedregel",
         "dispensasjon",
         "reguleringsplan",
+        "saksbehandling",
+        "avstand-hovedregel",
         "avstand-spesialtiltak",
         "medvirkning"
       ],
@@ -12629,6 +12637,7 @@
       "reference": "2017/1066",
       "source": "https://www.sivilombudet.no/uttalelser/eiendomsskattetakst-pa-fritidseiendom-i-sarpsborg-kommune-likhetsprinsippet/",
       "themes": [
+        "saksbehandling",
         "strandsone",
         "fradeling"
       ],
@@ -12761,7 +12770,6 @@
       "source": "https://www.sivilombudet.no/uttalelser/om-naeringseiendom-er-omfattet-av-landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
         "saksbehandling",
-        "unntak-soknadsplikt",
         "bruksendring",
         "kommuneplan",
         "reguleringsplan"
@@ -12892,7 +12900,6 @@
       "reference": "2017/760",
       "source": "https://www.sivilombudet.no/uttalelser/retting-av-stoyforhold-bruk-av-lydanlegg-pa-sommerleir/",
       "themes": [
-        "midlertidige-tiltak",
         "saksbehandling",
         "kommuneplan"
       ],
@@ -14074,8 +14081,8 @@
       "themes": [
         "bortfall-av-tillatelse",
         "saksbehandling",
-        "strandsone",
-        "dispensasjon"
+        "dispensasjon",
+        "strandsone"
       ],
       "year": "2022",
       "date": "2022-07-18",
@@ -46364,9 +46371,10 @@
         }
       ],
       "themes": [
-        "tema:avstand-hovedregel",
         "tema:dispensasjon",
         "tema:reguleringsplan",
+        "tema:saksbehandling",
+        "tema:avstand-hovedregel",
         "tema:avstand-spesialtiltak",
         "tema:medvirkning"
       ],
@@ -47405,8 +47413,8 @@
       "themes": [
         "tema:bortfall-av-tillatelse",
         "tema:saksbehandling",
-        "tema:strandsone",
-        "tema:dispensasjon"
+        "tema:dispensasjon",
+        "tema:strandsone"
       ],
       "concepts": [
         "begrep:bortfall-tillatelse",
@@ -49126,7 +49134,6 @@
         }
       ],
       "themes": [
-        "tema:infrastruktur-tilknytning",
         "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:strandsone",
@@ -49561,7 +49568,6 @@
         }
       ],
       "themes": [
-        "tema:midlertidige-tiltak",
         "tema:saksbehandling",
         "tema:kommuneplan"
       ],
@@ -50105,8 +50111,8 @@
       "document": "dok:data:somb-2007-1360",
       "sections": [],
       "themes": [
-        "tema:dispensasjon",
-        "tema:saksbehandling"
+        "tema:saksbehandling",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:enkeltvedtak",
@@ -50486,7 +50492,6 @@
       "themes": [
         "tema:infrastruktur-tilknytning",
         "tema:saksbehandling",
-        "tema:soknadsplikt",
         "tema:bruksendring",
         "tema:fradeling"
       ],
@@ -51197,8 +51202,7 @@
       "sections": [],
       "themes": [
         "tema:avstand-hovedregel",
-        "tema:saksbehandling",
-        "tema:soknadsplikt"
+        "tema:saksbehandling"
       ],
       "concepts": [
         "begrep:byggetillatelse",
@@ -53466,7 +53470,6 @@
       ],
       "themes": [
         "tema:saksbehandling",
-        "tema:unntak-soknadsplikt",
         "tema:bruksendring",
         "tema:kommuneplan",
         "tema:reguleringsplan"
@@ -53474,8 +53477,10 @@
       "concepts": [
         "begrep:LNF-omraade",
         "begrep:bra",
+        "begrep:eiendomsskatt",
         "begrep:forvaltningsrett",
         "begrep:garasje",
+        "begrep:landbruk",
         "begrep:tillatelse"
       ]
     },
@@ -53550,6 +53555,14 @@
         },
         {
           "id": "lov:pbl§1-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§11-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§12-4",
           "relation": "tolker"
         }
       ],
@@ -55964,6 +55977,7 @@
         }
       ],
       "themes": [
+        "tema:saksbehandling",
         "tema:strandsone",
         "tema:fradeling"
       ],
@@ -55971,6 +55985,7 @@
         "begrep:LNF-omraade",
         "begrep:bod",
         "begrep:boenhet",
+        "begrep:eiendomsskatt",
         "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:klage"
@@ -65816,6 +65831,7 @@
       "dok:data:somb-2014-1065",
       "dok:data:somb-2017-142",
       "dok:data:somb-2017-1921",
+      "dok:data:somb-2017-3013",
       "dok:data:somb-2021-1831",
       "dok:data:somb-2021-894",
       "dok:data:somb-2022-1374"
@@ -66013,6 +66029,7 @@
       "dok:data:somb-2013-2341",
       "dok:data:somb-2015-3504",
       "dok:data:somb-2016-713",
+      "dok:data:somb-2017-3013",
       "dok:data:somb-2018-3829",
       "dok:data:somb-2021-1831",
       "dok:data:somb-2021-2112",
