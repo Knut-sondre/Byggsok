@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1486,
+    "total_nodes": 1487,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -60,12 +60,12 @@
     "concepts": 90,
     "law_texts": 36,
     "regulation_texts": 36,
-    "preparatory_works": 7,
+    "preparatory_works": 8,
     "circulars": 21,
-    "hyperedges": 927,
+    "hyperedges": 928,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 330
+    "paragraph_index_sections": 332
   },
   "nodes": [
     {
@@ -22978,12 +22978,26 @@
       "parliament_session": "2007-2008"
     },
     {
+      "id": "data:ot-prp-32-2007-2008-plandelen",
+      "type": "preparatory_work",
+      "label": "Ot.prp. nr. 32 (2007-2008) — Om lov om planlegging og byggesaksbehandling (plandelen, kap. 1-18)",
+      "short_title": "Ot.prp. nr. 32 (2007-2008) plandelen",
+      "summary": "Hovedproposisjonen for plandelen av plan- og bygningsloven av 2008, fremmet av Miljøverndepartementet 15. februar 2008. Dekker kap. 1-18: fellesbestemmelser (formål, strandsone), planlegging og myndighet (kap. 3), medvirkning (kap. 5), regional planlegging (kap. 7-8), kommunal planlegging (kap. 10-12), og konsekvensutredninger (kap. 14). Dispensasjonsbestemmelsene (kap. 19) er behandlet i egen fil (ot-prp-32-2007-2008-dispensasjon). Plandelen trådte i kraft 1. juli 2009.\n",
+      "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/",
+      "date": "2008-02-15",
+      "status": "gjeldende",
+      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Plandelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/ og som PDFhttps://www.regjeringen.no/contentassets/feaa16f059aa4db2b6ba095abf47c924/no/pdfs/otp200720080032000dddpdfs.pdf. Dispensasjonsbestemmelsene kap. 19 er behandlet i ot-prp-32-2007-2008-dispensasjon.md. Bakgrunn Ot.prp. nr. 32 2007-2008 ble fremmet av Miljøverndepartementet 15. februar 2008 og er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008 LOV-2008-06-27-71. Plandelen trådte i kraft 1. juli 2009, ett år før byggesaksdelen. Proposisjonen bygger særlig på: - NOU 2003:14 — Bedre kommunal og regional planlegging etter plan- og bygningsloven Planlovutvalget, del I - NOU 2001:7 — Bedre kommunal og regional planlegging del II - Omfattende høringsrunder med kommuner, fylker, organisasjoner og fagmiljøer Planlovutvalget ble oppnevnt i 1998 og fikk i mandat å modernisere plandelen, styrke medvirkning, og klargjøre statlige og regionale interessers rolle i kommunal planlegging. Forholdet til Ot.prp. nr. 45 2007-2008 De to proposisjonene danner til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen kap. 1-19 | Byggesaksdelen kap. 20-32 | | Fremmet | 15. februar 2008 | 14. mars 2008 | | Ikrafttreden | 1. juli 2009 | [...] rer og klargjør KU-regelverket: «Hensikten med konsekvensutredning er å sikre at virkningene av planer og tiltak for miljø og samfunn klarlegges og tas hensyn til ved utarbeiding av planer og søknader om tillatelse.» Kravet om planprogram ved KU-pliktige planer sikrer at utredningsbehovet avklares tidlig og at berørte myndigheter og interesser involveres. --- Sentrale prinsipper Planens formelle status Kommuneplanens arealdel og reguleringsplan er juridisk bindende for nye tiltak. Proposisjonen presiserer hierarkiet: «Reguleringsplan setter de konkrete rammene for enkelt-tiltak. Kommuneplanens arealdel gir de overordnede rammene som reguleringsplaner skal forholde seg til. Statlige planretningslinjer og planbestemmelser setter nasjonale minimumskrav.» Innsigelse som statlig kontrollmekanisme Innsigelsessystemet ble videreført og klargjort. Staten og regional planmyndighet kan fremme innsigelse for å ivareta nasjonale og regionale interesser. Innsigelse hindrer planen fra å tre i kraft — uenighet avgjøres av departementet Kommunal- og distriktsdepartementet fra 2021, tidligere Miljøverndepartementet. Dispensasjon versus planendring Proposisjonen understreket at dispensasjon ikke er ment som alternativ til planendring ved vesentlige arealbruksendringer se ot-prp-32-2007-2008-dispensasjon.md: «Der behovet for endret arealbruk er av et visst omfang, bør dette løses gjennom ordinær planbehandling. Dispensasjonsadgangen skal ikke brukes til å omgå eller uthule plansystemet.»",
+      "content_path": "data/forarbeider/ot-prp-32-2007-2008-plandelen.md",
+      "document_type": "ot-prp",
+      "parliament_session": "2007-2008"
+    },
+    {
       "id": "data:ot-prp-45-2007-2008",
       "type": "preparatory_work",
       "label": "Ot.prp. nr. 45 (2007-2008) — Om lov om planlegging og byggesaksbehandling (byggesaksdelen)",
       "short_title": "Ot.prp. nr. 45 (2007-2008)",
       "summary": "Hovedproposisjonen for byggesaksdelen av plan- og bygningsloven av 2008. Dekker søknadsplikt (kap. 20), saksbehandling (kap. 21), godkjenning av foretak (kap. 22-23), plassering og avstand (§ 29-4), infrastruktur (kap. 27), eksisterende byggverk (kap. 31) og ulovlighetsoppfølging (kap. 32). Proposisjonen bygger på NOU 2003:24 og NOU 2005:12 og representerer en modernisering og forenkling av byggesaksreglene.\n",
-      "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id508535/",
+      "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id506136/?ch=1",
       "date": "2008-03-14",
       "status": "gjeldende",
       "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id508535/. Bakgrunn Ot.prp. nr. 45 2007-2008 er den sentrale proposisjonen for byggesaksdelen av plan- og bygningsloven av 2008 del 4, kapittel 20-32. Proposisjonen ble fremmet av Miljøverndepartementet 14. mars 2008 og vedtatt av Stortinget 27. juni 2008. Loven trådte i kraft 1. juli 2010. Byggesaksdelen ble behandlet i en egen proposisjon, adskilt fra plandelen Ot.prp. nr. 32, fordi de to delene hadde forskjellig fremdrift i lovarbeidet. Dispensasjonsbestemmelsene kap. 19 ble plassert i Ot.prp. nr. 32 fordi de er felles for plan- og byggesaker. Utredningsgrunnlaget Proposisjonen bygger særlig på: - NOU 2003:24 — Mer effektiv bygningslovgivning Bygningslovutvalget, del I - NOU 2005:12 — Mer effektiv bygningslovgivning II Bygningslovutvalget, del II - Omfattende høringsrunder med kommuner, næringsliv, organisasjoner og fagmiljøer Bygningslovutvalget ble oppnevnt i 2002 med mandat om å foreslå tiltak for å effektivisere byggesaksbehandlingen, klargjøre ansvarsforhold og forenkle regelverket. Utvalgets forslag dannet grunnstammen i proposisjonen, men departementet avvek på flere punkter. Overordnede mål Departementet la vekt på fire hovedmål for den nye byggesakslovgivningen: 1. Forenkling: Enklere regler for enkle tiltak. Flere tiltak uten søknadsp [...] speiles i: - Tiltaksklasser 1-3 som differensierer krav - Unntak fra søknadsplikt for mindre tiltak - Forenklede prosedyrer for tiltak i samsvar med plan - Mulighet for unntak fra tekniske krav i eksisterende byggverk Ansvar og kontroll Proposisjonen bygger på prinsippet om at den som gjennomfører byggetiltak skal ha dokumenterte kvalifikasjoner og bære formelt ansvar: «Systemet med ansvarlige foretak skal sikre at tiltak planlegges, prosjekteres og utføres av kvalifiserte aktører. Foretaket — ikke enkeltpersoner — er ansvarlig overfor bygningsmyndighetene.» Rettssikkerhet Departementet la vekt på å styrke rettssikkerheten for alle parter: - Tidsfrister gir forutsigbarhet for tiltakshaver - Nabovarsling sikrer medvirkning fra berørte - Klagerett på byggetillatelser - Krav om begrunnelse for vedtak Forholdet mellom Ot.prp. nr. 32 og nr. 45 De to proposisjonene utgjør til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen del 2-3 + dispensasjon kap. 19 | Byggesaksdelen del 4, kap. 20-32 | | Fremmet | 29. februar 2008 | 14. mars 2008 | | Omfang | ~250 sider | ~400 sider | | Hovedtema | Arealplanlegging, strandsone, dispensasjon | Søknad, godkjenning, kontroll, sanksjoner | Dispensasjonsbestemmelsene kap. 19 ble behandlet i Ot.prp. nr. 32 fordi dispensasjon gjelder for hele loven, ikke bare byggesaker. Likevel er byggesaker den vanligste dispensasjonskonteksten i praksis.",
@@ -22994,13 +23008,13 @@
     {
       "id": "data:prop-110-l-2016-2017",
       "type": "preparatory_work",
-      "label": "Prop. 110 L (2016-2017) — Endringer i plan- og bygningsloven m.m. (mer effektive planprosesser, forenklinger mv.)",
+      "label": "Prop. 110 L (2016-2017) — Endringer i plan- og bygningsloven m.m. (mer effektive planprosesser, enklere saksbehandling og konsekvensutredninger)",
       "short_title": "Prop. 110 L (2016-2017)",
-      "summary": "Proposisjonen om endringer i plan- og bygningsloven for mer effektive planprosesser og forenklinger. Viktigste endring for byggesaksområdet: Ny § 19-2 fjerde ledd som krever at kommunen vurderer om det bør settes vilkår ved dispensasjon. Innfører også endringer i planbestemmelser, herunder forenklet reguleringsplanprosess og justeringer i rekkefølgebestemmelser.\n",
-      "source": "https://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2554703/",
+      "summary": "Proposisjonen om endringer i plan- og bygningsloven for mer effektive planprosesser og enklere saksbehandling, fremmet av Kommunal- og moderniseringsdepartementet. Sentrale endringer: (1) Utvidet adgang til forenklet planendring etter § 12-14 («i liten grad» erstatter «mindre endringer»); (2) Frivillig sentral godkjenning av foretak som lager private planforslag (§§ 12-16–12-17); (3) Obligatorisk regionalt planforum; (4) Jordvern eksplisitt i dispensasjonsbestemmelsen (§ 19-2); (5) Plikt til å vurdere vilkår ved dispensasjon (§ 19-2 fjerde ledd, opphevet 2021 av Prop. 169 L); (6) Bedre tilgang til opplysninger om infrastruktur i grunnen (§ 2-3). Trådte i kraft 1. juli 2017.\n",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2549350/",
       "date": "2017-06-16",
       "status": "gjeldende",
-      "text_snippet": "Prop. 110 L 2016-2017 — Effektive planprosesser og forenklinger Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2554703/. Bakgrunn Prop. 110 L 2016-2017 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringen Solbergs arbeid med å forenkle og effektivisere plan- og bygningsloven. Proposisjonen omfatter endringer i flere kapitler av loven, med vekt på planprosessene og dispensasjonsbestemmelsene. Endringene trådte i kraft 1. juli 2017. Dispensasjonsbestemmelsen — § 19-2 Vilkår ved dispensasjon Den viktigste endringen for byggesaksområdet var innføring av et nytt krav om at kommunen skal vurdere om det bør settes vilkår ved dispensasjon. Departementet uttaler: «Det er ønskelig at kommunen i større grad vurderer om det bør stilles vilkår for dispensasjon. Vilkår kan bidra til å redusere ulempene ved dispensasjonen og dermed gjøre det forsvarlig å gi dispensasjon i situasjoner der det ellers ville vært tvilsomt.» Vilkår må ha saklig sammenheng med dispensasjonen og ikke være uforholdsmessig tyngende for tiltakshaver. Typiske vilkår kan være: - Krav om tilpasset utforming eller materialbruk - Begrensninger i bruk eller åpningstider - Krav om kompenserende tiltak f.eks. beplantning, støyskjerming Begrunnelsen for endringen Departementet så at dispensasjonspraksis ofte var «alt eller ingenting» — enten full dispensasjon eller fullt avslag. Ved å [...] nfrastruktur og kvaliteter i uteområder er på plass i rett tid. Kommunen bør imidlertid være bevisst på at for omfattende eller upresise rekkefølgekrav kan forsinke boligbygging unødvendig.» Utbyggingsavtaler Proposisjonen klargjorde forholdet mellom utbyggingsavtaler og rekkefølgebestemmelser. Utbyggingsavtaler kan brukes til å fordele kostnader ved opparbeidelse av infrastruktur som er fastsatt gjennom rekkefølgebestemmelser. Konsekvenser for dispensasjonspraksis Endringen i § 19-2 hadde praktisk betydning for byggesaksbehandlingen: 1. Utvidet handlingsrom: Kommunen kan gi dispensasjon med vilkår i stedet for å avslå, noe som åpner for flere dispensasjoner. 2. Bedre begrunnede vedtak: Kravet om å vurdere vilkår tvinger kommunen til å tenke mer nyansert om konsekvensene av dispensasjonen. 3. Forholdsmessighet: Vilkår muliggjør en mer forholdsmessig praksis der dispensasjon tilpasses den konkrete situasjonen. Forholdet til senere endringer Prop. 110 L 2016-2017 er én av tre sentrale endringsproposisjoner for dispensasjonsbestemmelsen: | Tidspunkt | Proposisjon | Endring | |-----------|------------|---------| | 2008 | Ot.prp. nr. 32 2007-2008 | Opprinnelig § 19-2 med to kumulative vilkår | | 2017 | Prop. 110 L 2016-2017 | Vilkårsbruk ved dispensasjon | | 2021 | Prop. 169 L 2020-2021 | «Samlet vurdering» fjernes, fjerde ledd oppheves | Samlet viser utviklingen en bevegelse mot mer fleksibilitet og forenkling, men med bevaring av den materielle terskelen for dispensasjon.",
+      "text_snippet": "Prop. 110 L 2016-2017 — Effektive planprosesser og forenklinger Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2549350/ og som PDFhttps://www.regjeringen.no/contentassets/1c8dd16ac29149cd9c02a21280dda1de/no/pdfs/prp201620170110000dddpdfs.pdf. Bakgrunn Prop. 110 L 2016-2017 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringen Solbergs arbeid med å forenkle og effektivisere plan- og bygningsloven. Endringene ble vedtatt av Stortinget 16. juni 2017 og trådte i kraft 1. juli 2017 med unntak av § 2-3 om ledninger i grunnen. Proposisjonen berører tre hoveddeler av loven: 1. Plandelen — forenkling av planprosesser, ny godkjenningsordning 2. Dispensasjonsbestemmelsen — vilkårsbruk, jordvern 3. Fellesbestemmelser — infrastruktur i grunnen --- Del 1: Plandelen — Planprosessforenklinger § 2-3 — Infrastruktur i grunnen Et nytt element i proposisjonen er kravet om bedre tilgang til opplysninger om ledninger og annen infrastruktur i grunnen: «Den som har ansvar for ledninger og annen infrastruktur i grunnen, skal registrere og gjøre tilgjengelig for planmyndighetene informasjon om ledningenes plassering.» Formålet er å forebygge skader ved gravearbeider og gi planleggere bedre informasjon. Bestemmelsen ble iverksatt på et noe senere tidspunkt enn de øvrige lovendringene. Obligatorisk regionalt planforum Regionalt planforum ble gjort obligatorisk i [...] et og dyrkbar jord, blir vesentlig tilsidesatt.» Departementet presiserte at dette er en kodifisering av eksisterende rettspraksis — jordvernhensyn var allerede relevante etter de generelle vilkårene. Den eksplisitte nevningen skjerper imidlertid synligheten av jordvern som dispensasjonsskranke. --- Sammenstilling: Konsekvenser for planpraksis Hva endret seg i reguleringsplanprosessen? | Bestemmelse | Endring | Praktisk virkning | |-------------|---------|-------------------| | § 12-14 | «I liten grad» erstatter «mindre endringer» | Mer rom for planfaglig skjønn ved endring | | §§ 12-16–17 | Frivillig godkjenning for planforetak | Kvalitetsdokumentasjon for private planleggere | | § 12-8 | Klargjøring av oppstartsmøte | Tydeligere forventningsavklaring | | § 12-10 | 12-ukers frist presisert | Fristen starter ved komplett forslag | | Planforum | Obligatorisk | Konflikter avklares tidligere i prosessen | Forholdet til de to øvrige dispensasjonsproposisjonene | Tidspunkt | Proposisjon | Endring | |-----------|------------|---------| | 2008 | Ot.prp. nr. 32 2007-2008 | Opprinnelig § 19-2 med to kumulative vilkår | | 2017 | Prop. 110 L 2016-2017 | Vilkårsbruk + jordvern | | 2021 | Prop. 169 L 2020-2021 | Fjerde ledd oppheves, «samlet vurdering» fjernes, nasjonale/regionale interesser inn i første ledd | Samlet viser utviklingen en bevegelse mot mer fleksibilitet og forenkling, men med bevaring av den materielle terskelen for dispensasjon «klart større» fordeler vs. ulemper.",
       "content_path": "data/forarbeider/prop-110-l-2016-2017.md",
       "document_type": "prop-l",
       "parliament_session": "2016-2017"
@@ -59863,6 +59877,140 @@
       ]
     },
     {
+      "id": "he:data:ot-prp-32-2007-2008-plandelen",
+      "document": "data:ot-prp-32-2007-2008-plandelen",
+      "sections": [
+        {
+          "id": "lov:pbl§1-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§10-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:reguleringsplan",
+        "tema:strandsone",
+        "tema:plankrav",
+        "tema:arealformaal",
+        "tema:rekkefolgekrav",
+        "tema:dispensasjon",
+        "tema:grad-av-utnytting",
+        "tema:hensynssone",
+        "tema:infrastruktur-tilknytning",
+        "tema:kommuneplan",
+        "tema:konsekvensutredning",
+        "tema:medvirkning",
+        "tema:midlertidig-forbud",
+        "tema:universell-utforming"
+      ],
+      "concepts": [
+        "begrep:byggegrense",
+        "begrep:byggetillatelse",
+        "begrep:klage",
+        "begrep:tillatelse",
+        "begrep:utbyggingsavtale",
+        "begrep:vesentlig-endring"
+      ]
+    },
+    {
       "id": "he:data:ot-prp-45-2007-2008",
       "document": "data:ot-prp-45-2007-2008",
       "sections": [
@@ -60116,6 +60264,22 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-16",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-17",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§12-7",
           "relation": "forarbeid-til"
         },
@@ -60124,7 +60288,15 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-9",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§2-3",
           "relation": "forarbeid-til"
         },
         {
@@ -60140,6 +60312,9 @@
         "tema:infrastruktur-tilknytning"
       ],
       "concepts": [
+        "begrep:fordel-ulempe-vurdering",
+        "begrep:forvaltningsrett",
+        "begrep:hoveddel",
         "begrep:kumulering",
         "begrep:utbyggingsavtale"
       ]
@@ -67333,6 +67508,7 @@
     ],
     "lov:pbl§1-1": [
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:pbl-kap19",
       "data:prop-169-l-2020-2021",
       "dok:data:kdd-2016-16-2522-2",
@@ -67432,6 +67608,7 @@
     "lov:pbl§1-6": [
       "data:h-1-10-byggesaksdelen",
       "data:h-4-21-ladepunkter",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2011-11-1161-2",
@@ -67490,6 +67667,7 @@
       "data:lb-2024-8424",
       "data:nml-kap2-prinsipper",
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-169-l-2020-2021",
       "data:rt-2009-661",
       "data:spr-strandsonen",
@@ -67585,6 +67763,7 @@
       "dok:data:somb-2025-171"
     ],
     "lov:pbl§10-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2007-985",
       "dok:data:somb-2008-1561",
       "dok:data:somb-2008-405",
@@ -67592,10 +67771,12 @@
       "dok:data:somb-2023-5332"
     ],
     "lov:pbl§11-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:sak10-id2609622",
       "dok:data:sak10-id2668777"
     ],
     "lov:pbl§11-10": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-2137",
@@ -67605,6 +67786,7 @@
       "dok:data:somb-2021-894"
     ],
     "lov:pbl§11-11": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-09-plandelen",
       "dok:data:somb-2014-2809",
       "dok:data:somb-2019-994",
@@ -67637,6 +67819,7 @@
       "dok:data:somb-2015-1370"
     ],
     "lov:pbl§11-5": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-09-plandelen",
       "dok:data:somb-2012-1175",
       "dok:data:somb-2012-956",
@@ -67677,6 +67860,7 @@
     "lov:pbl§11-7": [
       "data:h-6-18-kystnaere-sjoomraader",
       "data:hr-2020-1869-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-1993-278",
       "data:rt-2004-1092",
       "data:rt-2007-257",
@@ -67701,6 +67885,7 @@
       "data:h-5-18-samfunnssikkerhet",
       "data:h-6-18-kystnaere-sjoomraader",
       "data:lb-2019-43891",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2021-21-2860-2",
@@ -67712,6 +67897,7 @@
     "lov:pbl§11-9": [
       "data:h-07-97-estetikk",
       "data:lb-2019-43891",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2011-11-1161-2",
@@ -67746,6 +67932,7 @@
     ],
     "lov:pbl§12-1": [
       "data:hr-2015-1092-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2000-1066",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-",
@@ -67798,6 +67985,7 @@
     ],
     "lov:pbl§12-11": [
       "data:lb-2017-95137",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2012-3160",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498",
@@ -67805,6 +67993,7 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§12-12": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2006-179",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2018-18-3055-2",
@@ -67822,6 +68011,8 @@
     ],
     "lov:pbl§12-14": [
       "data:lg-2019-140082",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "data:rt-2005-18",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2024-24-969",
@@ -67840,13 +68031,22 @@
     "lov:pbl§12-15": [
       "dok:data:somb-2011-591"
     ],
+    "lov:pbl§12-16": [
+      "data:prop-110-l-2016-2017"
+    ],
+    "lov:pbl§12-17": [
+      "data:prop-110-l-2016-2017"
+    ],
     "lov:pbl§12-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:sak10-id2548448",
       "dok:data:somb-2021-894"
     ],
     "lov:pbl§12-3": [
       "data:hr-2015-1092-a",
       "data:lb-2017-95137",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "data:rt-2000-1066",
       "dok:data:kdd-2024-24-969",
       "dok:data:kdd-2024-24_969",
@@ -67896,6 +68096,7 @@
     ],
     "lov:pbl§12-5": [
       "data:h-6-18-kystnaere-sjoomraader",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-1998-416",
       "data:rt-2010-1056",
       "dok:data:kdd-2015-15-1439-2",
@@ -67907,6 +68108,7 @@
     ],
     "lov:pbl§12-6": [
       "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-3856-2"
     ],
@@ -67915,6 +68117,7 @@
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
       "data:hr-2022-718-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "data:rt-2008-362",
       "data:rt-2011-228",
@@ -67953,10 +68156,12 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§12-8": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-9": [
+      "data:prop-110-l-2016-2017",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498"
     ],
@@ -68072,6 +68277,7 @@
     ],
     "lov:pbl§17-2": [
       "data:h-05-02-utbyggingsavtaler",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2015-15_3058-22",
       "dok:data:kdd-2017-17-1557-2",
@@ -68204,6 +68410,7 @@
       "data:lb-2019-183702",
       "data:lb-2024-8424",
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "data:prop-169-l-2020-2021",
       "data:prop-64-l-2020-2021",
@@ -68408,6 +68615,7 @@
       "dok:data:sak10-id3005348"
     ],
     "lov:pbl§2-3": [
+      "data:prop-110-l-2016-2017",
       "dok:data:somb-2009-1608"
     ],
     "lov:pbl§20-1": [
@@ -69656,6 +69864,7 @@
       "dok:data:kdd-2022-22-5620-3"
     ],
     "lov:pbl§3-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-1813-9",
       "dok:data:kdd-2024-24-969",
@@ -70114,6 +70323,7 @@
       "dok:data:somb-2023-5332"
     ],
     "lov:pbl§5-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2015-15-5686-3",
       "dok:data:kdd-2020-20-3746-4",
       "dok:data:somb-2022-1303"

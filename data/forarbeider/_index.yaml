@@ -68,6 +68,26 @@ documents:
       - soknadsplikt
       - unntak-soknadsplikt
 
+  - id: ot-prp-32-2007-2008-plandelen
+    title: "Ot.prp. nr. 32 (2007-2008) — Plandelen (kap. 1-18)"
+    file: ot-prp-32-2007-2008-plandelen.md
+    status: ferdig
+    covers:
+      - pbl-kap1
+      - pbl-kap3
+      - pbl-kap5
+      - pbl-kap10
+      - pbl-kap11
+      - pbl-kap12
+      - pbl-kap13
+      - pbl-kap14
+    topics:
+      - kommuneplan
+      - reguleringsplan
+      - strandsone
+      - medvirkning
+      - planprosess
+
   - id: prop-110-l-2016-2017
     title: "Prop. 110 L (2016-2017) — Effektive planprosesser og forenklinger"
     file: prop-110-l-2016-2017.md
@@ -75,9 +95,13 @@ documents:
     covers:
       - pbl-kap19
       - pbl-kap12
+      - pbl-kap2
     topics:
-      - plankrav
+      - reguleringsplan
+      - planprosess
       - dispensasjon
+      - rekkefolgekrav
+      - jordvern
 
   - id: prop-64-l-2020-2021
     title: "Prop. 64 L (2020-2021) — Eksisterende byggverk"
