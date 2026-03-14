@@ -1111,7 +1111,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-1", "lov:pbl§29-2"],
         "themes": [],
         "keywords": ["sol", "skygge", "nabo", "estetikk", "hensyn"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-07-97-estetikk",         # Rundskriv: estetikkbestemmelser PBL
+            "dok:data:kdd-2023-23-5177",     # KDD: §29-2 visuelle kvaliteter, bevaring
+            "dok:data:kdd-2022-22-1719-2",   # KDD: §29-2 forholdet til §29-4
+        ],
         "description": "Solforhold og nabointeresser — §29-1/§29-2",
     },
 
@@ -1121,7 +1125,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-2"],
         "themes": [],
         "keywords": ["estetikk", "arkitektur", "avslag", "tilpasning", "omgivelser"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-5177",     # KDD: §29-2 visuelle kvaliteter, avslagshjemmel
+            "data:h-07-97-estetikk",         # Rundskriv: estetikkbestemmelser PBL
+            "dok:data:kdd-2019-19-3943-4",   # KDD: §29-2 presedens som avslag
+            "dok:data:kdd-2022-22-1719-2",   # KDD: §29-2 forholdet til §29-4
+        ],
         "description": "Estetikkravet §29-2 — arkitektonisk tilpasning",
     },
 
@@ -1131,7 +1140,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§20-1", "lov:tek17§13-1", "lov:tek17§13-12"],
         "themes": ["bruksendring"],
         "keywords": ["kjeller", "dagslys", "rømningsvei", "oppholdsrom", "vinduer"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2016-16-4200-2",   # KDD: §29-4 vindu og endret bruk kjeller
+            "dok:data:kdd-2016-16-524-2",    # KDD: §29-5 forsvarlig planløsning bruksendring
+            "dok:data:kdd-2022-22-4570-2",   # KDD: bruksendring boenhet SAK10 §2-1
+            "dok:data:kdd-2023-23-2527",     # KDD: §31-2 slokkeanlegg nye boenheter
+        ],
         "description": "Kjellerleilighet — TEK17 dagslys og rømning",
     },
 
@@ -1141,7 +1155,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-4", "lov:tek17§11-4"],
         "themes": ["brannsikkerhet", "avstand-hovedregel"],
         "keywords": ["anneks", "brann", "brannvegg", "avstand", "branncelle"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2024-24-2387",     # KDD: §29-4 avstand nabogrense TEK17 §6-2
+            "dok:data:kdd-2022-22-6331-4",   # KDD: §29-4/SAK §4-1 avstand frittliggende
+            "dok:data:kdd-2019-19-6163-2",   # KDD: §29-4 avstandskrav tilbygg frittliggende
+        ],
         "description": "Brannsikkerhet — avstand mellom bygg og brannkrav",
     },
 
@@ -1151,8 +1169,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-3", "lov:tek17§12-1"],
         "themes": ["universell-utforming"],
         "keywords": ["universell", "utforming", "rullestol", "tilgjengelighet"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader UU
+        ],
         "description": "Universell utforming — krav til nye boliger",
+        "sparse": True,
     },
 
     # ── 89. Byggfeil og kommuneansvar ──
@@ -1161,7 +1182,12 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-1", "lov:pbl§23-1"],
         "themes": ["ansvarsrett"],
         "keywords": ["byggfeil", "ansvar", "kommune", "entreprenør", "lekkasje"],
-        "gold_docs": [],
+        "gold_docs": [
+            "dok:data:kdd-2014-14-5639-2",   # KDD: kommunens ansvar for feil ansvarlig søker
+            "data:hr-2017-1834-a",           # HR: Bori II — ansvarlig utførende branncelle
+            "data:hr-2021-2201-a",           # HR: Bori IV — terskel tredjepartsansvar
+            "data:prop-122-l-2009-2010",     # Forarbeid: endringer byggesaksdelen
+        ],
         "description": "Ansvarsfordeling — kommune vs entreprenør ved byggfeil",
     },
 
@@ -1171,8 +1197,11 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-1", "lov:tek17§2-2"],
         "themes": [],
         "keywords": ["uvanlig", "byggemetode", "dokumentasjon", "funksjonsbasert"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:h-20-95-samlerundskriv",   # Rundskriv: samlerundskriv byggesak
+        ],
         "description": "Innovasjon — funksjonsbaserte krav og uvanlige løsninger",
+        "sparse": True,
     },
 
     # ── 91. Driftsbygning i landbruket ──
