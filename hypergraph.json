@@ -62365,6 +62365,14 @@
       "document": "data:hr-2024-2308-a",
       "sections": [
         {
+          "id": "lov:pbl§18-1",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§18-3",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:pbl§18-6",
           "relation": "anvender"
         },
@@ -68314,6 +68322,7 @@
     ],
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
+      "data:hr-2024-2308-a",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2016-16-5378-3",
@@ -68341,6 +68350,7 @@
     ],
     "lov:pbl§18-3": [
       "data:h-01-06-opparbeidelse",
+      "data:hr-2024-2308-a",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2023-23-2595-4",
       "dok:data:somb-2012-2705",
