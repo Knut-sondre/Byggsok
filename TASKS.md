@@ -24,9 +24,10 @@
 | recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.976** | **0.986** (+0.010) | ≥0.85 |
 | Broad recall (benchmark) | — | **96%** | **97.6%** | **98.6%** | ≥90% |
 
-> **Merk (2026-03-15):** Fase 3B sesjon 5 gjennomført. 3 eksperimenter beholdt:
-> Case 67 gold doc refresh (0→0.5), eval limit 15→18 (Case 4 fikset),
-> tema-berikelse i BM25 (Case 15 fikset). eckhoff_score 0.529→0.613.
+> **Merk (2026-03-15):** Fase 3B sesjon 6 gjennomført. §20-1 bokstav-oppdeling
+> med 15 sub-noder (a-n + gen), 173 docs mappet, boost 1.25×/demotion 0.80×.
+> eckhoff 0.617→0.619, recall stabil 0.986. Fase 2 (bokstav a sub-split)
+> vurdert men ikke nødvendig — ingen benchmark-dilution.
 > 4 gap-cases gjenstår: 67 (0.5), 6 (0.667), 47 (0.667), 89 (0.750).
 
 ### Eckhoff-dekning per kildenivå
@@ -56,7 +57,8 @@
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
 | 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
 | 3a | Gold doc refresh (Fase 3A) | Gjenstår |
-| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-5 ferdig, eckhoff 0.529→0.613, recall 0.973→0.986) |
+| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-6 ferdig, eckhoff 0.529→0.619, recall 0.973→0.986) |
+| 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -394,6 +396,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3B sesjon 2-3: multi-section bonus, boost-tuning (nøytralt) | 2026-03-14 |
 | Fase 3B sesjon 4: forarbeider direkte §-koblinger (related 81→288, depth 2.29→2.69) | 2026-03-15 |
 | Fase 3B sesjon 5: gold doc refresh, limit→18, tema-BM25 (eckhoff 0.529→0.613) | 2026-03-15 |
+| Fase 3B sesjon 6: §20-1 bokstav-oppdeling (15 sub-noder, 173 docs, boost/demotion) | 2026-03-15 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
@@ -402,7 +405,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 484 |
+| Noder i hypergraf | 1 502 |
 | Hyperkanter | 927 |
 | Lovparagrafer totalt | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med full_text | 477 (97.5%) |
