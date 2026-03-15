@@ -1,4 +1,4 @@
-# Pickup-prompt: §20-1 Reklassifisering — gen → spesifikk bokstav (Sesjon 13)
+# Pickup-prompt: §20-1 Videre forbedring (Sesjon 14)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,179 +10,113 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 12)
+## Hva er gjort (sesjon 13)
 
-Tre steg fullført:
+### §20-1 reklassifisering — gen → spesifikk bokstav
 
-1. **B-dekning ot-prp-45 og ot-prp-32:** Sjekket og fikset manglende
-   §-headings. Begge har nå 100% B-dekning.
+1. **16 gen-docs reklassifisert** til spesifikke bokstaver (a-n).
+   Gen-only gikk fra 49 → 33. Commit: `77bb2cd`.
 
-2. **Anvender-vekt 1.8 → 2.5:** eckhoff +0.007, breadth +0.005.
-   Commit: `ab8afeb`.
+2. **3 feil-klassifiseringer korrigert** basert på faktisk lovtekst:
+   - kdd-2014-14-6652-2: f→d (bruksendring er bokstav d)
+   - kdd-2017-17-1539-2: g→k (terrenginngrep er bokstav k)
+   - kdd-2022-22-6880-2: f→d (bruksendring eksisterende bygning)
+   Commit: `e3865de`.
 
-3. **Gap-cases:** Undersøkt cases 67, 6, 47, 89. Recall forbedret
-   etter gold doc refresh i sesjon 11.
+3. **Viktig funn — PICKUP_PROMPT hadde feil bokstavdefinisjoner.**
+   d, f, g, k var alle feil. Korrigert (se under).
 
-Branch: `claude/check-b-coverage-ot-prp-fJIoe` (merget)
+4. **54 rettspraksis har 0 hyperkanter** — de finnes i paragraph_index
+   men har ingen graf-kanter, selv om frontmatter har `related`-felt.
+   Build-scriptet oppretter ikke kanter fra disse. Viktig for videre arbeid.
+
+Branch: `claude/rewrite-pickup-prompt-20-1-GKLgn`
 
 ### Nåværende metrikker
 
 | Metrikk | Verdi |
 |---------|-------|
-| eckhoff_score | ~0.677 |
-| recall | ~0.985 |
-| breadth | ~0.799 |
-| mrr | ~0.767 |
-| forarbeid-til vekt | 2.5 |
-| anvender vekt | 2.5 |
+| eckhoff_score | ~0.678 |
+| recall | ~0.988 |
+| breadth | ~0.806 |
+| mrr | ~0.772 |
 
 ---
 
-## OPPGAVE: Systematisk §20-1 reklassifisering
+## KORREKTE §20-1 bokstavdefinisjoner (fra lovtekst)
 
-### Problem
+**VIKTIG**: Bruk ALLTID disse definisjonene. Tidligere sesjoner hadde
+feil definisjoner for d, f, g og k.
 
-§20-1 (søknadspliktige tiltak) har 173 mappede dokumenter i
-`data/pbl_20_1_bokstav_mapping.yaml`. Av disse sitter **49 på
-bare `gen`** (generelt) uten spesifikk bokstav-tilordning.
+| Bokstav | Tiltakstype |
+|---------|-------------|
+| a | oppføring, tilbygging, påbygging, underbygging av bygning, konstruksjon eller anlegg |
+| b | vesentlig endring eller vesentlig reparasjon av tiltak som nevnt under a |
+| c | fasadeendring |
+| d | bruksendring eller vesentlig utvidelse eller vesentlig endring av tidligere drift |
+| e | riving av tiltak som nevnt under a |
+| f | oppføring, endring eller reparasjon av bygningstekniske installasjoner |
+| g | oppdeling eller sammenføyning av bruksenheter i boliger, annen ombygging som medfører fravikelse fra bolig |
+| h | oppføring av innhegning mot veg |
+| i | plassering av skilt- og reklameinnretninger |
+| j | plassering av midlertidige bygninger, konstruksjoner eller anlegg |
+| k | vesentlig terrenginngrep |
+| l | anlegg av veg, parkeringsplass og landingsplass |
+| m | opprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, eller arealoverføring |
+| n | vesentlig endring av bygning, konstruksjon eller anlegg slik at det i det vesentlige blir som et nytt tiltak (hovedombygging) |
+| gen | Behold KUN for docs som genuint handler om §20-1 søknadspliktsystemet generelt (prosedyre, prosess, ikke tiltak) |
 
-Nåværende fordeling:
+### For bokstav a: sub-nivåer
 
-| Bokstav | Docs | Beskrivelse |
-|---------|------|-------------|
-| gen | 54 (49 alene) | Generelle / ikke-klassifiserte |
-| d | 27 | Ny frittstående småbygning |
-| m | 29 | Eiendomsgrenser |
-| j | 19 | Mindre tiltak |
-| a:* | 30 | Oppføring/tilbygg/konstruksjon/anlegg/plassering |
-| f | 10 | Bruksendring |
-| k | 5 | Arkitektur-godkjenning |
-| l | 6 | Vegeiendeler, sluser |
-| b | 3 | Endring av bygning |
-| c | 3 | Delvis riving |
-| e | 2 | Riving |
-| g | 3 | Vesentlige virkninger |
-| h | 3 | Bruksendring bolig |
-| i | 1 | Skilt/reklame |
-| n | 2 | Hovedombygging |
+| Sub-nivå | Beskrivelse |
+|----------|-------------|
+| a:oppforing | Ny oppføring av bygning |
+| a:tilbygg | Tilbygging, påbygging, underbygging |
+| a:konstruksjon | Konstruksjon (bru, mur, dam etc.) |
+| a:anlegg | Anlegg (vei, kai etc.) |
+| a:plassering | Plassering av bygning/konstruksjon |
 
-### Hvorfor dette er viktig
+---
 
-§20-1 er den bredeste paragrafen i PBL med 173 docs. Søkemotoren
-bruker bokstav sub-node keyword-boosting (1.25× match, 0.80×
-demotion) for å filtrere relevante docs. Docs på `gen` får alltid
-boost — de unnslipper filtreringen, noe som diluterer presisjon.
+## OPPGAVER (prioritert rekkefølge)
 
-Case 67 (riving av garasje) hadde 0% recall nettopp fordi gold docs
-druknet i 173-doc-poolen (lessons learned 2026-03-15). Færre `gen`-
-docs betyr bedre filtrering for alle §20-1-spørsmål.
+### 1. Rettspraksis-kanter fra frontmatter [HØY PRIORITET]
 
-### Metode
+54 rettspraksis-noder har 0 hyperkanter. De finnes i `_paragraph_index`
+men mangler graf-kanter. Frontmatter har `related`-felt (f.eks.
+`related: [pbl-20-1, pbl-20-2]`) som ikke brukes av `build_hypergraph.py`.
 
-For HVER av de 49 gen-only docs:
+**Oppgave:** Utvid `build_hypergraph.py` til å opprette `tolker`/`anvender`-
+hyperkanter fra rettspraksis `related`-felt. Forventet: 58→100+ §§ med
+rettspraksis-dekning.
+
+**Metode:**
+1. Finn hvor rettspraksis-noder opprettes i `build_hypergraph.py`
+2. Parse `related`-felt → opprett hyperkanter til `lov:pbl§X-Y`
+3. Rebuild og mål: Eckhoff-dybde og rettspraksis-dekning bør øke
+
+### 2. Gjenstående gen-docs (33 stk)
+
+Det gjenstår 33 gen-only docs. Mange av disse er genuint generelle
+(ot-prp-45, prop-99-l, rundskriv). Mål: ~15-20 gen, ikke 0.
+
+### Metode for videre reklassifisering
+
+For HVER gen-only doc:
 
 1. **Les dokumentets innhold** (tittel, summary, conclusions, body)
-2. **Identifiser tiltakstypen** ut fra PBL §20-1 bokstav a-n:
-   - a: oppføring, tilbygging, påbygging, underbygging av bygning/konstruksjon/anlegg
-   - b: vesentlig endring/reparasjon av bygning
-   - c: fasadeendring
-   - d: ny frittstående/fastbygd småbygning (uthus, garasje, bod)
-   - e: riving av bygning/konstruksjon/anlegg
-   - f: bruksendring eller vesentlig utvidelse
-   - g: vesentlig terrenginngrep (endring/anlegg med vesentlige virkninger)
-   - h: bruksendring/oppdeling av boenhet
-   - i: skilt/reklame
-   - j: mindre tiltak på bebygd eiendom
-   - k: ombygging/endring med godkjenning
-   - l: vesentlig utvidelse/endring av VA
-   - m: opprettelse av ny grunneiendom/eiendomsendring
-   - n: hovedombygging
-   - **gen** — behold KUN for docs som genuint handler om §20-1
-     søknadspliktsystemet generelt (prosedyre, prosess, ikke tiltak)
-3. **For bokstav a**: velg sub-nivå (oppforing/tilbygg/konstruksjon/anlegg/plassering)
+2. **Identifiser tiltakstypen** ut fra tabellen over
+3. **For bokstav a**: velg sub-nivå
 4. **Oppdater** `data/pbl_20_1_bokstav_mapping.yaml`
+5. **Rebuild og mål** — ingen endring uten positiv/nøytral metrikk
 
-### Viktige klassifiseringsregler
+### Klassifiseringsregler
 
-- Et dokument kan ha **flere bokstaver** (f.eks. [d, j] for
-  frittstående byggverk som også er mindre tiltak)
+- Et dokument kan ha **flere bokstaver** (f.eks. [d, j])
 - Fokuser på **hva tiltaket ER**, ikke konsekvenser/håndhevelse
-- Rundskriv og forarbeider som handler om §20-1-systemet generelt
-  (ot-prp-45, prop-99-l etc.) er korrekt som `gen`
-- HR-dommer og KDD-uttalelser som handler om et konkret tiltak
-  bør ALLTID ha spesifikk bokstav
-
-### Gjennomføring
-
-#### Steg 1: List gen-only docs med kontekst
-
-```python
-from byggsok.hypergraph_query import HypergraphQuery
-import re
-
-hq = HypergraphQuery()
-
-with open('data/pbl_20_1_bokstav_mapping.yaml') as f:
-    text = f.read()
-
-# Finn alle gen-only docs
-gen_docs = re.findall(r"'([^']+)': \[gen\]", text)
-print(f'Gen-only docs: {len(gen_docs)}\n')
-
-for doc_id in gen_docs:
-    node = hq.graph['nodes'].get(doc_id, {})
-    label = node.get('label', 'UKJENT')
-    source_type = node.get('source_type', '?')
-    conclusions = node.get('conclusions', [])
-    summary = node.get('summary', '')[:120]
-    print(f'--- {doc_id} [{source_type}] ---')
-    print(f'  {label}')
-    if summary:
-        print(f'  Summary: {summary}')
-    if conclusions:
-        print(f'  Conclusions: {conclusions[0][:100]}')
-    print()
-```
-
-#### Steg 2: Klassifiser i batches
-
-Gå gjennom 10-15 docs om gangen. For hvert doc:
-- Les innholdet (bruk `hq.read_full_content(doc_id)` om nødvendig)
-- Bestem bokstav(er)
-- Logg beslutningen
-
-#### Steg 3: Oppdater mapping-filen
-
-Rediger `data/pbl_20_1_bokstav_mapping.yaml` med nye bokstaver.
-Behold YAML-formatet (Python dict literal med unquoted bokstaver).
-
-#### Steg 4: Verifiser og mål
-
-```bash
-# Rebuild hypergraf (sub-noder leses fra mapping)
-python scripts/build_hypergraph.py
-
-# Mål effekt
-python scripts/eckhoff_judge.py --no-review
-```
-
-**Forventet effekt:** Bedre presisjon for §20-1-søk, spesielt
-cases der sub-node boosting nå kan filtrere mer effektivt.
-Recall bør forbli stabil eller øke.
-
-#### Steg 5: Commit og baseline
-
-```bash
-# Separate commits
-git add data/pbl_20_1_bokstav_mapping.yaml
-git commit -m "Reklassifiser N gen-docs til spesifikke §20-1 bokstaver"
-
-python scripts/build_hypergraph.py
-git add hypergraph.json
-git commit -m "Rebuild hypergraf etter §20-1 reklassifisering"
-
-python scripts/eckhoff_judge.py --set-baseline
-```
+- Rundskriv og forarbeider om §20-1-systemet generelt = `gen`
+- HR-dommer og KDD om konkret tiltak = ALLTID spesifikk bokstav
+- **Les dokumentet først** — ikke gjett fra ID alene
 
 ---
 
@@ -197,13 +131,14 @@ python scripts/eckhoff_judge.py --set-baseline
 | `scripts/eckhoff_judge.py` | Evaluering |
 | `tasks/lessons.md` | Se §20-1 lessons (2026-03-15) |
 
-## Regler
+## Lessons learned (sesjon 13)
 
-1. **Les dokumentet før du klassifiserer** — ikke gjett fra ID alene
-2. **Behold gen for genuint generelle docs** — mål er ~15-20 gen, ikke 0
-3. **Rebuild etter mapping-endring** — sub-noder genereres fra filen
-4. **Separate commits** for mapping-endring og rebuild
-5. **Sett baseline** etter rebuild, mål effekt med eckhoff_judge
-6. **Case 67 er strukturelt vanskelig** — ikke forvent mirakel der,
-   men færre gen-docs hjelper generelt
+1. **Verifiser bokstavdefinisjoner mot faktisk lovtekst** — ikke stol
+   på hukommelse eller tidligere prompts. Les PBL §20-1 direkte.
+2. **Goodhart-effekt**: Optimering mot benchmark kan skjule feil
+   definisjoner. Hvis «korrekt» reklassifisering gir regresjon,
+   sjekk om definisjonene dine er riktige, ikke bare gold docs.
+3. **Mål etter HVER batch** — ikke samle opp mange endringer.
+4. **Rettspraksis-kanter mangler** — 54 dommer uten hyperkanter er
+   et strukturelt problem som bør fikses i build_hypergraph.py.
 ```
