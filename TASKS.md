@@ -236,6 +236,66 @@ Disse er den viktigste manglende kildetypen.
 - **Blocker**: Krever klargjøring av lisens/scraping-tilgang
 - **Research**: Se `research/05_dibk_veiledninger.md`
 
+### DiBK tiltakskategorier — Langsiktig utbyggingsplan [Middels prioritet]
+
+DiBK bruker ~55 tiltakskategorier i ByggSøk og søknadsskjemaer som er
+finere enn PBL § 20-1 sine 14 bokstaver. Eksempler: nybygg_bolig,
+tilbygg_under50, bruksendring, riving_helt, anlegg_veg, mikrohus.
+
+Disse kategoriene er verdifulle som **supplement** til bokstav-oppdelingen,
+men ikke som erstatning — de er designet for søknadsprosess, ikke
+rettskildesøk. Planen har tre faser:
+
+#### Fase A: Keyword-matching i søk [Etter bokstav-oppdeling]
+
+Registrer DiBK-tiltakskategorier som begreps-noder (`begrep:mikrohus`,
+`begrep:tilbygg_under50` etc.) med synonymer og kobling til riktig
+§ 20-1-bokstav. Når en bruker søker med DiBK-terminologi, matcher
+søkemotoren begrepet → bokstav → relevante dokumenter.
+
+**Implementasjon:**
+- Legg til ~55 begreps-noder med `maps_to_bokstav`-felt
+- Utvid keyword-ekspansjon i `resolve_question_broad()` til å
+  inkludere DiBK-synonymer
+- Krever: Bokstav-oppdeling av § 20-1 (fase 1 av tiltakstype-oppdelingen)
+
+#### Fase B: DiBK-veileder-kobling [Etter DiBK-innhenting]
+
+Når DiBK-veiledere (~235 nye noder) legges til i grafen, kobles de
+til både:
+1. Riktig § 20-1-bokstav sub-node
+2. Spesifikk DiBK-tiltakskategori som sekundær tag
+
+Dette gir to navigasjonsveier: juridisk (via bokstav) og praktisk
+(via tiltakskategori).
+
+**Forutsetter:** DiBK-veiledere er innhentet og strukturert.
+
+#### Fase C: Brukervennlig navigasjon [UI-fase]
+
+I en fremtidig UI kan DiBK-tiltakskategorier brukes som filtre:
+- Bruker velger "Nybygg > Bolig" → viser alle kilder for
+  nybygg_bolig, inkludert § 20-1a docs, DiBK-veiledere,
+  relevante rundskriv og rettspraksis
+- Tiltakskategoriene fungerer som brukerens inngangspunkt,
+  mens bokstavene fungerer som grafens søkerute
+
+**Full DiBK-kategoriliste (for referanse):**
+
+| Gruppe | Kategorier |
+|--------|-----------|
+| Nytt bygg | nybygg_bolig, nybygg_over70, nybygg_under70, nybygg_blandet_formal, mikrohus, driftsbygg_over1000, driftsbygg_under1000 |
+| Tilbygg/påbygg | tilbygg_over50, tilbygg_under50, pabygg, underbygg, driftsbygg_tilbygg_over1000, driftsbygg_tilbygg_under1000 |
+| Fasade/endring | fasadeendring, bruksendring, tilleggsdel_hoveddel, endring_drift, hovedombygging, endring_bygg_annet, endring_driftsbygg_over1000, endring_driftsbygg_under1000 |
+| Boenhet | boenhet_oppdeling, boenhet_sammenslaing |
+| Riving | riving_helt, riving_under70, riving_tilbygg_under50, riving_driftsbygg_under1000, riving_deler, riving_anlegg |
+| Innvendig | innvendig_brannskille, innvendig_lydskille, innvendig_fundamenter, innvendig_barekonstruksjon, innvendig_vatrom |
+| Teknisk inst. | tekn_inst_ny, tekn_inst_utvendig, tekn_inst_innvendig, tekn_inst_reparasjon |
+| Anlegg | anlegg_veg, anlegg_parkering, anlegg_terreng, anlegg_konstruksjon, endring_anlegg, nytt_va_anlegg, endring_va_anlegg, nytt_off_veianlegg, endring_veianlegg |
+| Skilt/reklame | skilt_liten, skilt_stor, skilt_fasade_liten, skilt_fasade_stor |
+| Øvrig | innhegning, antenne, midlertidig, mindre_tiltak |
+| Eiendom | grunneiendom, anleggseiendom, festegrunn, arealoverfoering |
+
 ### PBL plandelen — Rettspraksis [Middels prioritet]
 
 PBL kap. 3-14 (~25% av loven) har nesten ingen rettspraksis.
