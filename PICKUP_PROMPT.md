@@ -1,4 +1,4 @@
-# Pickup-prompt: Søkeforbedringsloop (Fase 3B, sesjon 4)
+# Pickup-prompt: Søkeforbedringsloop (Fase 3B, sesjon 5)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -16,6 +16,22 @@ Hypergrafen har 1487 noder (627 dokumenter, 489 §§, 54 rettspraksis,
 21 rundskriv, 8 forarbeider) og 928 hyperkanter. Benchmarken har
 103 cases med 325 gold docs (auditert 2026-03-14). Alle Eckhoff-kilder
 er LLM-klassifisert med ratio decidendi §-koblinger.
+
+### Fase 3B sesjon 4 — gjennomført 2026-03-15
+
+Direkte §-koblinger lagt til for alle forarbeider (proposisjoner):
+
+- **related-koblinger**: ~81 → 288 (+207, 3.6× økning)
+- **conclusions**: ~40 → 262 (+222, 6.5× økning)
+- **Eckhoff snitt-dybde**: 2.29 → 2.69 (+0.40 — mest siden LLM-klassifisering)
+- **ot-prp-32 §19-2**: Direkte `lov:pbl§19-2` lagt til i `related` + 13 paragraph-spesifikke conclusions inkl. §19-2-terskelen («vesentlig tilsidesatt»)
+- **prop-99-l** (forenklinger): Beriket med §20-5 unntak for garasje/uthus
+- **ot-prp-45**: Beriket med §20-1 søknadsplikt
+
+**OBS:** eckhoff_score (judge) ikke remålt etter rebuild. Må gjøres i sesjon 5.
+
+Non-determinisme-sjekk (3 runs): eckhoff_score 0.527–0.530 (±0.002) — stabilt.
+Persistente gap-cases i alle 3 runs: 4, 15, 58, 67.
 
 ### Fase 3B sesjon 1 — gjennomført 2026-03-14
 
@@ -51,31 +67,35 @@ er LLM-klassifisert med ratio decidendi §-koblinger.
 
 ### Aktuelle metrikker
 
-| Metrikk | Før sesjon 1 | Etter sesjon 1 | Etter sesjon 2 | Etter sesjon 3 |
-|---------|-------------|----------------|----------------|----------------|
-| recall | 0.967 | 0.976 | 0.976 | 0.973 |
-| eckhoff_score | ~0.486 | 0.489 | 0.528 | 0.529 |
-| Cases med recall < 1.0 | 10 | 7 | 5 | 7 |
+| Metrikk | Før sesjon 1 | Etter sesjon 1 | Etter sesjon 2 | Etter sesjon 3 | Etter sesjon 4 |
+|---------|-------------|----------------|----------------|----------------|----------------|
+| recall | 0.967 | 0.976 | 0.976 | 0.973 | ~0.973* |
+| eckhoff_score | ~0.486 | 0.489 | 0.528 | 0.529 | ~0.529* |
+| Eckhoff snitt-dybde | — | — | — | 2.29 | **2.69** |
+| Cases med recall < 1.0 | 10 | 7 | 5 | 7 | 4** |
+
+*Ikke remålt etter rebuild i sesjon 4 — gjøres først i sesjon 5.
+**4 persistente cases bekreftet over 3 ikke-deterministiske kjøringer.
 
 Merk: recall og case-count er non-deterministiske (embedding ±0.002–0.007).
-Sesjon 3 er reelt nøytral — ingen forbedringer funnet, alle eksperimenter
-var enten risikoeksponerte eller ga regresjon.
+Sesjon 3 nøytral. Sesjon 4 forbedret snitt-dybde vesentlig (+0.40).
 
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Oppgave: Søkeforbedringsloop (Fase 3B, sesjon 4)
+## Oppgave: Søkeforbedringsloop (Fase 3B, sesjon 5)
 
-Fortsett eksperimentene for å forbedre søkemotoren.
-Mål: øke recall og eckhoff_score uten å endre gold docs.
+Start med å rebuilde hypergraf og re-måle eckhoff_score — sesjon 4 la til
+forarbeider §-koblinger uten å ta ny måling. Deretter eksperimenter for å
+lukke de 4 persistente gap-casene.
 
-### Kjente gap (cases med recall < 1.0 — non-deterministisk)
+### Kjente gap (cases med recall < 1.0 — bekreftet i 3 runs)
 
 | Case | Recall | Seksjoner | Tema | Rotårsak |
 |------|--------|-----------|------|----------|
 | 67 | 0.00 | §20-1, §20-5 | søknadsplikt/riving | Fase 3A: gold docs koblet til §21-2/§21-4, ikke §20-1/§20-5 |
-| 6 | 0.67 | §31-2, §31-4 | eksisterende byggverk | lb-2020-19894 ved rank 17-19 (outside limit=15) |
-| 15 | 0.75 | §1-8, §19-2 | dispensasjon/strandsone | ot-prp-32 ved rank 31-33 (17-point gap) |
-| 4 | 0.86 | §1-8, §19-1, §19-2 | strandsone/dispensasjon | ot-prp-32 ved rank 18-19 (2-point gap) |
+| 58 | ~0.50 | §19-2, reguleringsplan | dispensasjon/eldre plan | Uavklart — trenger analyse |
+| 15 | 0.75 | §1-8, §19-2 | dispensasjon/strandsone | ot-prp-32 kobling lagt til sesjon 4 — sjekk om det hjelper |
+| 4 | 0.86 | §1-8, §19-1, §19-2 | strandsone/dispensasjon | ot-prp-32 §19-2 lagt til sesjon 4 — sjekk rank |
 
 ### Viktige funn fra sesjon 3
 
@@ -101,30 +121,38 @@ Mål: øke recall og eckhoff_score uten å endre gold docs.
    i hypergraph.json men brukes ikke i query-laget. Ekspansjon hjalp
    ot-prp-32 for Case 15, men displaserte andre gold docs for Case 4.
 
-### Prioriterte eksperimenter for sesjon 4
+### Prioriterte steg for sesjon 5
 
-#### Eksperiment 21: Direct §-kobling for ot-prp-32
+#### Steg 0 (ALLTID FØRST): Rebuild + ny baseline
 
-ot-prp-32-2007-2008-dispensasjon er koblet til kap:pbl-19 (via kapittel).
-Sjekk om proposisjonen eksplisitt behandler §19-2 i tekst.
-Legg eventuelt til `lov:pbl§19-2` direkte i `related`-feltet.
-Merk: dette er forarbeider (preparatory_work), ikke rettspraksis — lavere risiko.
+```bash
+python scripts/build_hypergraph.py
+python scripts/eckhoff_judge.py --set-baseline
+```
 
-#### Eksperiment 22: Case 6 — BM25 keyword-matching
+Dette måler effekten av sesjon 4 (forarbeider §-koblinger).
 
-lb-2020-19894 inneholder "relevanskravet", "hovedombygging", "tiltak",
-men ikke "tegninger" eller "gammelt" (Case 6 keywords). Vurder:
-- Legg til relevante keywords i dokumentets `topics`-felt
-- Alternativt: legg til synonymer i LEGAL_SYNONYMS for "eksisterende byggverk"
+#### Eksperiment 24: Case 67 — Fase 3A gold doc refresh
 
-#### Eksperiment 23: Øke limit i eckhoff_judge (limit=15→17)?
+Case 67 (riving av garasje) har konsistent 0% recall. Rotårsak: gold docs
+er koblet til §21-2/§21-4 (byggesaksbehandling), men caset handler om §20-1/§20-5
+(søknadsplikt for riving). Sjekk hvilke dokumenter søket faktisk finner for
+Case 67, og oppdater gold docs til riktige §§.
 
-eckhoff_judge.py bruker limit=15. Case 6 og Case 4 har gold docs ved
-rank 17-19 — de er synlige for brukeren. Å øke limit til 17 vil gi
-"recall credit" for disse casene. Vurder om dette er en valid metrikk-
-endring eller bare inflasjon.
+Merk: dette er Fase 3A (gold doc refresh), ikke 3B. Commit separat.
 
-ADVARSEL: Aldri endre gold docs. Dette er fortsatt Fase 3B.
+#### Eksperiment 25: limit=15→17 i eckhoff_judge
+
+Case 6 (lb-2020-19894) og Case 4 (ot-prp-32) ligger ved rank 16-19.
+Å øke limit til 17 gir recall-credit for disse uten å endre søket.
+Test om dette er en valid metrikk-justering eller bare inflasjon.
+
+#### Eksperiment 26: Case 58 — analyse og §-kobling
+
+Identifiser rotårsak for Case 58 (eldre reguleringsplan + dispensasjon).
+Sjekk hvilke §§ caset bruker og om riktige dokumenter mangler koblinger.
+
+ADVARSEL: Aldri endre gold docs og søkekode i samme commit.
 
 ### Eksperiment-syklus
 
@@ -191,12 +219,13 @@ git commit -m "Oppdatert baseline etter søkeforbedringsloop sesjon 4"
 ```
 
 Rapporter til slutt:
+- Ny eckhoff_score etter rebuild (sesjon 4-effekt)
 - Antall eksperimenter kjørt
 - Antall beholdt vs revertert
-- Recall-forbedring totalt (fra 0.973)
-- eckhoff_score-forbedring totalt (fra 0.529)
+- Recall-forbedring totalt (fra ~0.973)
+- eckhoff_score-forbedring totalt (fra ~0.529)
 - Cases som fikk bedre recall (med detaljer)
-- Anbefalinger for Fase 3A (gold doc refresh)
+- Status for Case 67 (Fase 3A)
 
 ## Nøkkelfiler
 

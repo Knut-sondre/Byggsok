@@ -231,6 +231,30 @@ at irrelevante docs fortynner resultatene.
 **Regel:** max_results-økning er en safe quick win, men fundamentale
 dilution-problemer krever algoritmiske løsninger.
 
+## 2026-03-15: Forarbeider direkte §-koblinger gir størst Eckhoff-dybde-gevinst
+
+**Funn:** Å legge til direkte `lov:pbl§XX-Y`-koblinger i `related`-feltet for
+alle 7 proposisjoner økte Eckhoff snitt-dybde fra 2.29 til 2.69 (+0.40) — den
+største forbedringen siden LLM-klassifisering i sesjon 1 (som ga +0.41). Dette
+skjedde uten endringer i søkemotoren.
+
+**Årsak:** Proposisjoner var koblet til `kap:pbl-XX` via kapittelkobling, ikke
+direkte til spesifikke paragrafer. Selv om kapittel-ekspansjon i `__init__` gjør
+disse søkbare, teller direkte koblinger tyngre i Eckhoff-dybde-metrikken og gir
+bedre graf-traversering ved spørsmålsoppslag.
+
+**Skala:** related ~81 → 288 (+207), conclusions ~40 → 262 (+222). Proposisjoner
+dekker nå 262 spesifikke §§ direkte, mot ~81 kapittelnivå-koblinger tidligere.
+
+**Regel:** Direkte §-koblinger i `related` er vesentlig mer verdifullt enn
+kapittelkoblinger. Når en proposisjon behandler en spesifikk paragraf i teksten
+(f.eks. «§19-2 krever at fordelen er vesentlig»), legg den direkte i `related`.
+Gjelder for alle kildetyper — men spesielt forarbeider siden de er presise om
+hvilke §§ de behandler.
+
+**Neste:** Tilsvarende analyse for rettspraksis §-koblinger kan gi lignende
+gevinst (54 dommer, kun ~77 §§ dekket via ratio decidendi, mer innhold å parse).
+
 ## 2026-03-13: Skille mellom benchmark-endringer og søke-endringer
 
 **Problem:** BM25 re-ranking og gold doc-oppdatering ble gjort
