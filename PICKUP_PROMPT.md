@@ -1,4 +1,4 @@
-# Pickup-prompt: Søkeforbedring (Fase 3B, sesjon 9)
+# Pickup-prompt: Søkeforbedring (Fase 3B, sesjon 10)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -17,38 +17,37 @@ Hypergrafen har 1507 noder (627 dokumenter, 489 §§, 20 §20-1 sub-noder,
 Benchmarken har 103 cases med 325 gold docs (auditert 2026-03-15).
 Alle Eckhoff-kilder er LLM-klassifisert med ratio decidendi §-koblinger.
 
-### Fase 3B sesjon 8 — gjennomført 2026-03-15
+### Fase 3B sesjon 9 — gjennomført 2026-03-15
 
-Tre eksperiment-serier gjennomført:
+**Tre oppgaver gjennomført:**
 
-| Eksperiment | Endring | Resultat |
-|-------------|---------|----------|
-| 1A: Forarbeider conclusions i BM25 | Leser `conclusions`-felt fra forarbeider-frontmatter, inkluderer i BM25-indeks | **eckhoff +0.041**, recall +0.006, breadth +0.036 ✅ COMMITTED |
-| 1B: Summary + conclusions i BM25 | Legger til `summary` i tillegg | Nøytralt — ingen forbedring over conclusions-only. Revertert |
-| 1B+: All Eckhoff conclusions i BM25 | Utvider til rettspraksis + rundskriv | Nøytralt med recall -0.006. Revertert — bare forarbeider-conclusions gir gevinst |
-| 3A: Rettspraksis reklassifisering | hr-2010-412-a: gen→d, hr-2020-1353-a: gen→k | Nøytralt (eckhoff -0.004, recall +0.003). Committed (korrektere) |
-| 3D+n: Legge til n for kdd-2012-12-1270-3 | Mapping: [a:oppforing, d] → [a:oppforing, d, n] | Inkludert i mapping-commit |
-| 3D-e: Bokstav e styrking | Søkte etter riving-docs i KDD-korpus | Ingen kandidater kvalifiserte — de handler om §31 (pålegg), §19 (dispensasjon), ikke §20-1 |
-| 4: Case 67 — keyword-title-boost | Additivt bonus for keyword→tittel-match | eckhoff -0.010, recall -0.007. Revertert |
-| 4: Case 67 — sterkere sub-node boost | 1.25→1.40 boost, 0.80→0.75 demotion | Recall -0.008. Revertert |
-| 4: Case 67 — sub-node som RRF-kanal | Dedikert kanal for bokstav-matchede docs | Ingen bedring for case 67. Revertert |
+1. **Gold doc refresh** — Lagt til ot-prp-45-2007-2008 som gold doc for
+   case 11 og 41 (forarbeider for byggesaksdelen). Committed separat.
 
-**Nøkkelinnsikt sesjon 8:**
-- Forarbeider-conclusions i BM25 er den største enkeltforbedringen denne sesjonen (+0.041 eckhoff)
-- Case 67 (riving) er et strukturelt problem: somb-2022-6138 er rank ~35 blant 173 §20-1 docs
-  fordi den er koblet til mange enforcement-§§ (§32-8 etc.) som diluterer graf-score
-- Bokstav e har bare 2 docs, og det finnes ingen KDD-docs som handler om riving under §20-1
-- Sub-node boosting (1.25×) + demotion (0.80×) er allerede nær-optimal; sterkere verdier gir regresjon
-- Rettspraksis/rundskriv conclusions i BM25 gir ikke forbedring — bare forarbeider
+2. **Gap-cases 6, 47** — Analysert og akseptert som strukturelle gap:
+   - Case 6: lb-2020-19894 rank >30 (strukturelt, svært mange §31-docs)
+   - Case 47: somb-2023-5332 rank 19 (displasert av rt-2000-1066)
+
+3. **Forarbeider per-kapittel splitting (Eksperiment 1C)** ✅ COMMITTED
+   - Ot.prp. 45 splittes i 14 kapittel-sub-docs i BM25-indeksen
+   - Fiks: filter-betingelse matchet aldri (`"byggesak"` → `"ot-prp-45"`)
+   - Chapter precision: 67% (8/12 queries matcher riktig kapittel)
+   - 10 av 11 queries forbedret BM25-rank vs uten splitting
+   - eckhoff +0.016, recall -0.006, broad recall 93% (uendret)
+
+**Nøkkelinnsikt sesjon 9:**
+- Forarbeider-splitting gir *mer relevant* forarbeider-innhold per query
+- Viktig å verifisere at filter-betingelser faktisk matcher noe
+- Ot-prp-32 (plandelen) splitting gir strandsone-regresjon — kun ot-prp-45
 
 ### Aktuelle metrikker
 
-| Metrikk | Sesjon 6 | Sesjon 7 | Sesjon 8 (nå) |
+| Metrikk | Sesjon 7 | Sesjon 8 | Sesjon 9 (nå) |
 |---------|----------|----------|---------------|
-| recall | 0.986 | 0.986 | **0.992** |
-| eckhoff_score | 0.619 | 0.618 | **0.659** |
-| breadth | 0.748 | 0.752 | **0.791** |
-| mrr | — | 0.701 | **0.668** |
+| recall | 0.986 | 0.992 | **0.987** |
+| eckhoff_score | 0.618 | 0.659 | **0.671** |
+| breadth | 0.752 | 0.791 | **0.786** |
+| mrr | 0.701 | 0.668 | **0.711** |
 | Eckhoff snitt-dybde | 2.69 | 2.69 | **2.69** |
 | §§ med ≥3 kildetyper | 49.9% | 49.9% | **49.9%** |
 
@@ -56,67 +55,50 @@ Tre eksperiment-serier gjennomført:
 
 | Case | Recall | Seksjoner | Tema | Rotårsak |
 |------|--------|-----------|------|----------|
-| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 rank ~35, strukturelt problem — svært mange §20-1 docs, enforcement-§§ diluterer |
-| 6 | 0.667 | §31-2, §31-4 | eksisterende bygg | lb-2020-19894 utenfor limit=18 |
-| 47 | 0.667 | §12-4, §12-1 | plankonflikt | somb-2023-5332 displasert av rt-2000-1066 |
-| 89 | 0.750 | §29-1, §23-1 | byggfeil/ansvar | prop-122 ikke i topp 25 |
+| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 rank ~35, strukturelt |
+| 6 | 0.667 | §31-2, §31-4 | eksisterende bygg | lb-2020-19894 rank >30, strukturelt |
+| 47 | 0.667 | §12-4, §12-1 | plankonflikt | somb-2023-5332 rank 19, akseptert |
 
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Oppgave: Tre forbedringsområder
+## Oppgave: Neste forbedringsområder
 
 Jobb gjennom dem i rekkefølge. Hvert eksperiment: baseline → ÉN endring → mål → commit/revert.
 
 ---
 
-### 1. Systematisk gold doc refresh (Fase 3A)
+### 1. Rettspraksis §-parsing (Fase 2 fra Autoresearch)
 
-**Bakgrunn:** Benchmarken har 103 cases. Mange ble laget tidlig da grafen
-var svakere. Nå som søket finner flere Eckhoff-kilder (rettspraksis,
-forarbeider, rundskriv), bør gold docs oppdateres.
-
-**Prioriter cases med eckhoff < 0.40 og recall = 1.0** — disse har
-gode søkeresultater men smalt gold doc-utvalg.
+**Bakgrunn:** 54 rettspraksis-dokumenter har tekst med §-referanser, men
+bare 58 §§ har rettspraksis-koblinger. §-parsing av dommenes tekst kan
+øke dekningen til 100+ §§.
 
 **Metode:**
-1. Kjør `python scripts/eckhoff_judge.py` og identifiser cases med eckhoff < 0.40
-2. For hver: se hva søket faktisk returnerer
-3. Vurder: Er noen nye topp-resultater bedre gold docs enn eksisterende?
-4. Oppdater `tests/test_broad_benchmark.py` med bedre gold docs
-5. **VIKTIG:** Commit gold doc-endringer SEPARAT fra søkeendringer
+1. Les `conclusions`-feltet i rettspraksis-markdown-filer
+2. Parse §-referanser (f.eks. "§ 29-4", "§ 20-1 bokstav a")
+3. Opprett nye `related`-refs i YAML-frontmatter
+4. Rebuild hypergraf og mål Eckhoff-dybde-endring
+
+**Mål:** eckhoff_avg_depth fra 2.69 → ≥2.8, §§ med ≥3 kildetyper fra 49.9% → ≥52%
 
 ---
 
-### 2. Case 6, 47, 89 — andre gap-cases
+### 2. Forarbeider §-parsing (utover kapittel-nivå)
 
-**Case 6 (§31-2, §31-4, eksisterende bygg):**
-lb-2020-19894 (Drammensveien 41, hovedombygging) er utenfor limit=18.
-- Mulighet: se om limit-økning for spesifikke §-kombisjoner hjelper
-- Eller: vurder om gold doc bør byttes
+**Bakgrunn:** 7 forarbeider er koblet på kapittelnivå via kapittel-ekspansjon.
+Men conclusions-teksten nevner spesifikke §§ som kan gi mer presise kanter.
 
-**Case 47 (§12-4, §12-1, plankonflikt):**
-somb-2023-5332 displasert av rt-2000-1066.
-- Vurder om rt-2000-1066 er en bedre gold doc (rettspraksis > sivilombudet)
-- Eller: finn måte å booste displasert doc
-
-**Case 89 (§29-1, §23-1, byggfeil/ansvar):**
-prop-122 ikke i topp 25.
-- Forarbeider-conclusions i BM25 burde ha hjulpet — sjekk om det faktisk ga bedring
+**Metode:**
+- Parse §-refs i conclusions og lag direkte §-kanter
+- Forskjell fra splitting: dette endrer *hypergraf-kanter*, ikke BM25-indeks
 
 ---
 
-### 3. Forarbeider per-kapittel splitting (Eksperiment 1C)
+### 3. Ot-prp-32 splitting (forsiktig)
 
-**Bakgrunn:** Forarbeider er store dokumenter (Ot.prp. 45 dekker hele PBL).
-I BM25 matcher de bredt. Splitting per PBL-kapittel ville gi smalere,
-mer presise BM25-noder.
-
-**Metode:**
-- Bruk `conclusions`-feltets §-referanser til å dele opp forarbeider
-- Hvert forarbeid → N sub-dokumenter (ett per kapittel/tema)
-- Implementer i `_ensure_bm25_index()` som virtuelle sub-dokumenter
-
-**Risiko:** Kan fragmentere forarbeider for mye. Test nøye.
+**Bakgrunn:** Ot-prp-32 (plandelen) har 90 conclusions og 18 kapitler.
+Splitting ga strandsone-regresjon i sesjon 8. Analysér HVORFOR og
+prøv mer forsiktig splitting (f.eks. bare kapitler >5 conclusions).
 
 ---
 
@@ -142,7 +124,7 @@ For HVERT eksperiment:
 
 | Fil | Innhold |
 |-----|---------|
-| byggsok/hypergraph_query.py | Søkemotor (vekter, RRF, Eckhoff-injeksjon, sub-node boost, conclusions-BM25) |
+| byggsok/hypergraph_query.py | Søkemotor (vekter, RRF, Eckhoff-injeksjon, sub-node boost, conclusions-BM25, kapittel-splitting) |
 | scripts/build_hypergraph.py | Grafbygging (§-parsing, bokstav-subnoder nivå 1+2, kantopprettelse) |
 | scripts/eckhoff_judge.py | Evaluering (--set-baseline, limit=18) |
 | tests/test_broad_benchmark.py | 103 cases med gold docs |

@@ -338,3 +338,31 @@ tape for dokumenter som direkte handler om søknadsplikt.
 **Regel:** Aksepter at enkelte gap-cases krever enten (a) gold doc-revisjon,
 (b) svært målrettet innhold-kobling, eller (c) accepts som strukturell
 begrensning. Ikke tving globale endringer som gir regresjon.
+
+## 2026-03-15: BM25 kapittel-splitting — filterbetingelse må matche filstien
+
+**Problem:** Forarbeider per-kapittel splitting i BM25 var implementert med
+betingelsen `"byggesak" in content_path`, men filstien er
+`data/forarbeider/ot-prp-45-2007-2008.md` — ingen match. Splitten ble
+aldri aktivert. 0 sub-docs opprettet.
+
+**Årsak:** Feil antakelse om filnavn. Ot.prp. 45 handler om byggesaksdelen
+av PBL men filnavnet inneholder ikke "byggesak".
+
+**Løsning:** Endret filter til `"ot-prp-45" in content_path`. 14 sub-docs
+opprettet. Chapter precision 67% (8/12), 10 av 11 queries forbedret rank.
+
+**Regel:** Alltid verifiser at filtre faktisk matcher noe — sjekk
+`_bm25_chapter_parent` har >0 entries etter `_ensure_bm25_index()`.
+
+## 2026-03-15: Mål forarbeider-relevans separat fra generell recall
+
+**Problem:** Generelle recall-metrikker (KDD-uttalelser dominerer) skjuler
+om forarbeider-splitting faktisk forbedrer forarbeider-innholdsrelevans.
+
+**Løsning:** Bruk målrettet BM25 chapter-precision test: for N queries
+med kjent relevant PBL-kapittel, sjekk om BM25 returnerer riktig
+kapittel-sub-doc. Sammenlign rank med/uten splitting direkte.
+
+**Regel:** Ved forarbeider-spesifikke endringer, mål forarbeider-spesifikke
+metrikker. Generell recall er utilstrekkelig som eneste mål.
