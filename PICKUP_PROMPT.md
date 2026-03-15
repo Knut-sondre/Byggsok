@@ -52,7 +52,7 @@ Alle Eckhoff-kilder er LLM-klassifisert med ratio decidendi §-koblinger.
 
 Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-## Oppgave: To forbedringsområder
+## Oppgave: Tre forbedringsområder
 
 Jobb gjennom dem i rekkefølge.
 
@@ -82,6 +82,31 @@ Da vil BM25 matche riktig tekst-node mot riktig søk.
 
 **Prioriter cases med eckhoff < 0.40 og recall = 1.0** — disse har
 gode søkeresultater men smalt gold doc-utvalg.
+
+---
+
+### 3. §20-1 bokstav a sub-splitting
+
+**Bakgrunn:** Bokstav a har 30 docs (29 KDD/somb + 1 dom) — allerede
+den største bokstaven. Oppføring/tilbygg er den vanligste tiltakstypen,
+så dette vil vokse mest når nye dokumenttyper legges til (DiBK-veiledere,
+flere dommer, forarbeider). Sub-splitting bør gjøres proaktivt.
+
+**Sub-noder (fra PBL-teksten):**
+
+| Sub-node | Tiltakstype | Nøkkelord |
+|----------|-------------|-----------|
+| lov:pbl§20-1-a-oppforing | oppføring av bygning | nybygg, bolig, hytte, fritidsbolig |
+| lov:pbl§20-1-a-tilbygg | tilbygging, påbygging, underbygging | tilbygg, påbygg, underbygg, utvidelse |
+| lov:pbl§20-1-a-konstruksjon | konstruksjon (ikke bygning) | konstruksjon, mur, gjerde, brygge |
+| lov:pbl§20-1-a-anlegg | anlegg | anlegg, vei, parkering |
+| lov:pbl§20-1-a-plassering | plassering (midlertidig oppstilling) | plassering, campingvogn, container |
+
+**Implementasjon:**
+1. Klassifiser 30 bokstav-a docs til sub-noder (keyword + LLM)
+2. Oppdater `data/pbl_20_1_bokstav_mapping.yaml` med sub-labels
+3. Utvid `inject_bokstav_subnodes()` til å støtte nivå-2 sub-noder
+4. Rebuild og mål effekt
 
 ---
 
