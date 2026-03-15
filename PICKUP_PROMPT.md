@@ -32,12 +32,6 @@ Også testet men revertert:
   → Bekrefter lessons: fulltekst for forarbeider er for bredt
 - Tema-repetisjon 2× vs 3×: 2× for svak for Case 15, 3× gir Case 47 regresjon (akseptabel)
 
-### Sesjon 5 — steg 0: Rebuild + baseline
-
-Forarbeider §-koblinger fra sesjon 4 ga:
-- eckhoff_score: 0.529 → 0.578 (+0.049) — etter rebuild
-- Case 58: recall ~0.50 → 1.000 (FIKSET av forarbeider-koblinger)
-
 ### Aktuelle metrikker
 
 | Metrikk | Sesjon 3 | Sesjon 4 | Sesjon 5 (nå) |
@@ -48,61 +42,142 @@ Forarbeider §-koblinger fra sesjon 4 ga:
 | §§ med ≥3 kildetyper | 40.1% | — | **49.9%** |
 | Cases med recall < 1.0 | 7 | 4 | **4** |
 
-### Fikste gap-cases (fra sesjon 4+5)
-
-| Case | Før | Etter | Hva fikset det |
-|------|-----|-------|----------------|
-| 4 | 0.857 | **1.000** | limit 15→18 (ot-prp-32 innenfor) |
-| 15 | 0.750 | **1.000** | Tema-berikelse i BM25 (ot-prp-32 nå matcher "strandsone") |
-| 58 | ~0.50 | **1.000** | Forarbeider direkte §-koblinger (sesjon 4) |
-| 67 | 0.000 | **0.500** | Gold doc refresh (prop-99 erstatter kdd-22-2504-4) |
-
-Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
-
-## Oppgave: Søkeforbedringsloop (Fase 3B, sesjon 6)
-
-### Gjenværende gap-cases (recall < 1.0)
+### Gjenværende gap-cases
 
 | Case | Recall | Seksjoner | Tema | Rotårsak |
 |------|--------|-----------|------|----------|
-| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 drukner i §20-1 (238 docs) — dilution |
-| 6 | 0.667 | §31-2, §31-4 | eksisterende bygg/tegninger | lb-2020-19894 utenfor limit=18, keywords matcher ikke |
-| 47 | 0.667 | §12-4, §12-1 | plankonflikt/reg.plan | somb-2023-5332 displasert av rt-2000-1066 (tema-berikelse side-effekt) |
+| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 drukner i §20-1 (238 docs) |
+| 6 | 0.667 | §31-2, §31-4 | eksisterende bygg | lb-2020-19894 utenfor limit=18 |
+| 47 | 0.667 | §12-4, §12-1 | plankonflikt | somb-2023-5332 displasert av rt-2000-1066 |
 | 89 | 0.750 | §29-1, §23-1 | byggfeil/ansvar | prop-122 ikke i topp 25 |
 
-### Viktige funn fra sesjon 5
+Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
-1. **Forarbeider fulltekst i BM25 gir massiv eckhoff-forbedring (+0.112)
-   men også massiv MRR-regresjon (-0.148).** Forarbeider har bredt
-   vokabular som matcher nesten alle søk. Tema-berikelse (3× tema-ord)
-   er mye tryggere og gir +0.025 eckhoff uten recall-regresjon.
+## Oppgave: Tre konkrete forbedringsområder
 
-2. **Tema-berikelse via hyperedge er effektiv.** Å legge tema-ord fra
-   hyperedge inn i BM25-teksten for Eckhoff-kilder (rettspraksis,
-   forarbeider, rundskriv) gir presise BM25-matcher uten bred matching.
+Sesjon 5 avdekket tre store muligheter. Jobb gjennom dem i rekkefølge.
 
-3. **Eval limit 15→18 er berettiget.** Gap-basert cutoff i søkemotoren
-   returnerer organisk 17-18 resultater. limit=15 var for restriktivt.
+---
 
-4. **Case 67 er et fundamentalt dilution-problem.** §20-1 har 238 docs.
-   somb-2022-6138 har riktige koblinger men drukner i mengden.
+### 1. Forarbeider i BM25 — kontrollert fulltekst-indeksering
 
-5. **Case 89 har prop-122 utenfor topp 25.** Forarbeidet er ikke koblet
-   til §29-1 eller §23-1 i grafen — trenger §-kobling-audit.
+**Bakgrunn:** Forarbeider fulltekst i BM25 ga eckhoff +0.112 (enorm),
+men MRR -0.148 pga bred vokabular-matching. Tema-berikelse (3× tema-ord)
+ga +0.025 — mye tryggere men langt fra potensialet. Det er et stort gap
+mellom +0.025 og +0.112 som kan utnyttes.
 
-### Prioriterte steg for sesjon 6
+**Problemet:** Hver proposisjon er et langt dokument (~5-15k tegn) som
+dekker mange kapitler og temaer. Hele teksten i BM25 gir "dispensasjon",
+"søknad", "byggetillatelse" etc. i nesten alle søk — bredden drukner
+spesifisiteten.
 
-1. **Fase 3A: Gold doc refresh for cases 6, 47, 89.**
-   Case 47 er ny regresjon fra tema-berikelse — sjekk om gold docs bør
-   oppdateres. Case 6 og 89 har persistent gap.
+**Eksperiment-plan (test i rekkefølge, mål delta for hvert):**
 
-2. **Case 67 dilution-løsning.** §20-1 har 238 docs. Mulige tilnærminger:
-   - Multi-section intersection bonus (match BEGGE §20-1 OG §20-5)
-   - Keyword-boost for "rive/riving" i BM25
-   - Konsept-basert matching via "begrep:riving"
+#### Eksperiment A: Conclusions-only i BM25
+Legg bare `conclusions`-teksten (1-3 presise setninger per forarbeid)
+inn i BM25. Disse er allerede kuratert og spesifikke.
+Forventet: Mildere enn fulltekst, men kanskje for svak.
 
-3. **Forarbeider §-kobling for prop-122** (Case 89).
-   Sjekk om prop-122 diskuterer §29-1 eller §23-1 i teksten.
+#### Eksperiment B: Summary + conclusions i BM25
+Legg `summary` + `conclusions` inn i BM25 (maks ~500 tegn totalt).
+Mer kontekst enn bare conclusions, men fortsatt kontrollert.
+
+#### Eksperiment C: Oppdeling av forarbeider per PBL-kapittel
+**Nøkkelide:** Splitt hvert forarbeid i separate tekster per kapittel/tema.
+F.eks. `ot-prp-32-2007-2008-dispensasjon` diskuterer:
+- §19-1 søknad om dispensasjon
+- §19-2 vilkår (kumulative krav, «kan»-skjønn)
+- §1-8 strandsone-dispensasjon
+- Forholdet til plansystemet
+
+Splitt dette til 3-4 separate tekst-noder i grafen, hver med sin
+spesifikke §-kobling og tekst. Da vil BM25 matche riktig tekst-node
+mot riktig søk — "strandsone dispensasjon" matcher bare §1-8-seksjonen,
+ikke hele proposisjonen.
+
+**Implementasjon for eksperiment C:**
+1. Parse forarbeider-MD-filer og identifiser seksjonsgrenser
+   (markdown headers, §-referanser)
+2. Opprett sub-noder: `data:ot-prp-32-kap19-1`, `data:ot-prp-32-kap19-2` etc.
+3. Koble sub-noder til spesifikke §§ (1:1 eller 1:få)
+4. Indekser sub-node-tekst i BM25 (kort, spesifikt)
+5. Behold original-noden som paraply (for graf-traversering)
+
+**Mål etter hvert eksperiment:** eckhoff, recall, MRR, NDCG.
+Behold det som gir best eckhoff uten recall-regresjon.
+
+---
+
+### 2. Systematisk gold doc refresh (Fase 3A)
+
+**Bakgrunn:** Mange cases (11, 12, 13, 41 etc.) har eckhoff=0.277
+med bare 1 kildetype (KDD). Søket finner faktisk forarbeider og
+rettspraksis for disse, men det teller ikke fordi gold docs er
+KDD-only. En systematisk Fase 3A-runde vil gi et stort eckhoff-hopp
+uten å endre søkemotoren.
+
+**Fremgangsmåte:**
+1. Kjør `python scripts/eckhoff_judge.py` og list alle cases der
+   søkeresultatene inneholder kildetyper som gold docs ikke dekker
+2. For hver slik case: vurder om de nye kildene er genuint relevante
+3. Oppdater gold docs der det gir mening
+4. Commit benchmark-endringer SEPARAT fra søkeendringer
+5. Sett ny baseline
+
+**Prioriter cases med eckhoff < 0.40 og recall = 1.0** — disse har
+gode søkeresultater men smalt gold doc-utvalg.
+
+---
+
+### 3. §20-1 tiltakstype-oppdeling (løser dilution)
+
+**Bakgrunn:** §20-1 er den viktigste paragrafen i PBL. Den lister
+14 søknadspliktige tiltakstyper (bokstav a-n). I dag er alle 238
+dokumenter koblet til én node `lov:pbl§20-1`, noe som gir massiv
+dilution — et spørsmål om riving (bokstav e) konkurrerer med
+dokumenter om bruksendring (d), terrenginngrep (k), innhegning (h) etc.
+
+**Tiltakstypene i §20-1:**
+
+| Bokstav | Tiltakstype | Relevans |
+|---------|-------------|----------|
+| a | Oppføring, tilbygging, påbygging av bygning/konstruksjon | Kjerne — de fleste byggesaker |
+| b | Vesentlig endring eller reparasjon | Eksisterende bygg |
+| c | Fasadeendring | Estetikk |
+| d | Bruksendring, vesentlig utvidelse | Konvertering |
+| e | Riving | Case 67! |
+| f | Bygningstekniske installasjoner | Teknisk |
+| g | Oppdeling/sammenføyning bruksenheter | Bolig |
+| h | Innhegning mot veg | Spesifikt |
+| i | Skilt- og reklameinnretninger | Spesifikt |
+| j | Midlertidige bygninger | Midlertidig |
+| k | Vesentlig terrenginngrep | Terreng |
+| l | Veg, parkeringsplass, landingsplass | Infrastruktur |
+| m | Opprettelse grunneiendom, arealoverføring | Eiendom |
+| n | Hovedombygging | Stort tiltak |
+
+**Implementasjon:**
+1. Opprett sub-noder for tiltakstypene: `lov:pbl§20-1-a` til
+   `lov:pbl§20-1-n` (eller grupper av beslektede: a+b, d, e, g etc.)
+2. Klassifiser eksisterende 238 dokumenter til riktig tiltakstype
+   basert på tittel, law_sections og body-tekst
+3. Oppdater hyperedges: dokumenter kobles til spesifikk tiltakstype-node
+   i stedet for (eller i tillegg til) generell §20-1
+4. Behold `lov:pbl§20-1` som overordnet node med kanter til sub-nodene
+5. Oppdater `resolve_question_broad()` til å ekspandere §20-1-søk
+   til sub-noder når keywords gir tiltakstype-hint
+
+**Effekt:** Søk for "riving av garasje" treffer `lov:pbl§20-1-e` som
+har ~10-15 dokumenter i stedet for 238. somb-2022-6138 og andre
+riving-docs rangeres nå topp 5 i stedet for å drukne.
+
+**Utover Case 67:** Tiltakstype-oppdelingen er verdifull for hele
+systemet — spørsmål om bruksendring treffer §20-1-d, terrenginngrep
+treffer §20-1-k etc. §20-1 forgreines inn i tiltakstyper som igjen
+er direkte koblet til kravene som stilles andre steder i PBL
+(f.eks. §29-4 avstandskrav → primært for §20-1-a oppføring).
+
+---
 
 ### Eksperiment-syklus
 
