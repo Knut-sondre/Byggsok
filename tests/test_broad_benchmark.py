@@ -210,6 +210,7 @@ CHAPTER_CASES = [
         "keywords": ["planmyndighet", "kommune", "stat", "arealbruk"],
         "gold_docs": [
             "dok:data:somb-2023-5332",         # Trondheim-praksis om dispensasjon
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §3-3/§3-5 planmyndighet
         ],
         "description": "Kap 3: kommunal vs statlig planmyndighet",
         "sparse": True,
@@ -241,6 +242,7 @@ CHAPTER_CASES = [
             "dok:data:somb-2022-1303",         # Krav til medvirkning ved endring
             "dok:data:somb-2023-5626",         # Byggegrense mot sjø
             "data:hr-2021-1975-a",             # IKEA Vestby — innsigelse
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §5-1/§5-4 medvirkning
         ],
         "description": "Kap 5: medvirkning og klagerett i plansaker",
     },
@@ -266,6 +268,7 @@ CHAPTER_CASES = [
         "keywords": ["regional", "planstrategi", "fylkeskommune"],
         "gold_docs": [
             "dok:data:kdd-2025-samtykke-regional-planbestemmelse",  # Samtykke regional planbestemmelse
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §7-1 regional planstrategi
         ],
         "description": "Kap 7: regional planstrategi",
         "sparse": True,
@@ -455,6 +458,7 @@ CHAPTER_CASES = [
             "dok:data:sak10-id2548448",        # Ansvarlig søkers samordningsansvar
             "data:hr-2020-312-a",              # Bori III — ansvarlig søker
             "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
+            "data:ot-prp-45-2007-2008",        # Forarbeid: §23-1/§23-3/§23-8 ansvar
         ],
         "description": "Kap 23: ansvar i byggesaker (KDD + HR Bori I+III)",
     },
@@ -485,6 +489,8 @@ CHAPTER_CASES = [
             "dok:data:kdd-2023-23-4688-3",     # Tilsyn med flomveier
             "dok:data:somb-2024-682",          # Kommunens avslutning av tilsynssak
             "dok:data:kdd-2022-22-3218-4",     # Sakkyndig bistand tilsyn
+            "data:prop-99-l-2013-2014",        # Forarbeid: §25-1/§25-2 tilsyn
+            "data:ot-prp-45-2007-2008",        # Forarbeid: §25-1/§25-2 tilsyn
         ],
         "description": "Kap 25: kommunalt tilsyn med eksisterende byggverk",
     },
@@ -926,6 +932,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2022-22-2504-4",   # KDD: §21-2/§21-4 riving, ferdigattest, nybygg
             "dok:data:kdd-2016-16-2572-2",   # KDD: §21-7/SAK §7-1 tidsfrist søknad om endring
+            "data:ot-prp-45-2007-2008",      # Forarbeid: §21-2/§21-4 søknadssystem
         ],
         "description": "Søknadssystem — ett-trinn vs ramme+igangsetting",
     },
@@ -1027,6 +1034,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2023-23-4688-3",   # KDD: §25-1 tilsyn flomveier i byggesak
             "dok:data:somb-2024-682",        # Somb: tilsyn vs ulovlighetsoppfølging §32-1/§25-1
             "dok:data:kdd-2022-22-3218-4",   # KDD: §25-2 sakkyndig bistand på tiltakshavers regning
+            "data:prop-99-l-2013-2014",      # Forarbeid: §25-1/§25-2 tilsyn
         ],
         "description": "Tilsyn — uanmeldt kontroll og forhåndsvarsel",
     },
@@ -1278,6 +1286,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2013-13-1162-2",   # KDD: lovlig bygd, nye regler
             "dok:data:somb-2011-3124",        # Somb: bestandsvern §31-1
+            "dok:data:prop-64-l-2020-2021",   # Forarbeid: §31-1 bestandsvern
         ],
         "sparse": True,
         "description": "Rettslig lovlighet over tid — lovlig da bygd",
