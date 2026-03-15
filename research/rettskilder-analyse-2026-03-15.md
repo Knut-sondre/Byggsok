@@ -74,7 +74,50 @@ https://www.dibk.no/regelverk/sak/{del}/{kapittel}/{paragraf}
 **Importstrategi:** Samme som TEK17 — forutsigbar URL-struktur.
 **Impact:** +100 §§ med ny kildetype → SAK10 Eckhoff-dybde ↑↑
 
-### 3. Nyere KDD-tolkningsuttalelser (2024-2025) — MIDDELS PRIORITET
+### 3. KDD Lovkommentar til plandelen — HØY PRIORITET
+
+**Kilde:** https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/
+**Type:** Lovkommentar/veileder (syntese av forarbeider, praksis, tolkninger)
+**Lisens:** Fritt tilgjengelig
+**Volum:** Komplett kommentarutgave for hele plandelen
+**Dekker:** Alle PBL plandel-paragrafer (~150 §§, kap. 1-14)
+
+**Hvorfor:** Dette er en **gratis kommentarutgave** publisert av KDD i 2022
+som dekker *alle* paragrafer i plandelen av PBL. Den syntetiserer forarbeider,
+tolkningsuttalelser, rettspraksis og juridisk teori for hver paragraf.
+Inneholder den typen autoritativ lovtolkning som normalt bare finnes i
+betalte kommentarutgaver (Rettsdata/Gyldendal). Ville gi en komplett
+referanse for planrelaterte spørsmål.
+
+**Importstrategi:**
+- Velstrukturert HTML på regjeringen.no med kapittelvis navigasjon
+- Paragraf-for-paragraf kommentarer → naturlig mapping til §-noder
+- Estimert arbeid: lavt-middels (god struktur, enkel parsing)
+
+**Impact:** +~150 §§ med rik, syntetisert lovtolkning. Særlig verdifull
+fordi den kombinerer flere Eckhoff-nivåer i én kilde.
+
+### 4. Prop. 115 L (2024-2025) — HØY PRIORITET
+
+**Kilde:** https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/
+**Type:** Forarbeider (Eckhoff nivå 3)
+**Lisens:** Offentlig tilgjengelig
+**Volum:** 1 proposisjon, dekker 48 PBL-paragrafer
+**Dekker:** Fortetting, transformasjon, grunneierfinansiering
+
+**Hvorfor:** Vedtatt juni 2025, dette er den **nyeste og mest omfattende
+lovendringen** i PBL. Endrer 48 paragrafer knyttet til fortetting,
+transformasjon og infrastrukturfinansiering. Helt fraværende fra
+systemet. Kritisk for å svare korrekt på spørsmål om gjeldende rett.
+
+**Importstrategi:**
+- HTML på regjeringen.no med kapittelvis struktur
+- Spesifikke §-referanser i teksten → direkte hyperkanter
+- Estimert arbeid: lavt (kjent format, 1 dokument)
+
+**Impact:** +48 §§ med oppdaterte forarbeider, dekker gjeldende lovendringer
+
+### 5. Nyere KDD-tolkningsuttalelser (2024-2025) — MIDDELS PRIORITET
 
 **Kilde:** https://www.regjeringen.no/no/dokument/lover_regler/tolkningsuttalelser/plan--og-bygningsrett/plan--og-bygningsloven/id600034/
 **Type:** Forvaltningspraksis (Eckhoff nivå 5)
@@ -98,7 +141,7 @@ rundt 2023-2024. Nyere uttalelser dekker lovendringer fra juli 2025
 
 **Impact:** +30-60 dokumenter, forbedrer PBL-dekning spesielt for nyere §§
 
-### 4. Nyere Sivilombudet-uttalelser (2024-2025) — MIDDELS PRIORITET
+### 6. Nyere Sivilombudet-uttalelser (2024-2025) — MIDDELS PRIORITET
 
 **Kilde:** https://www.sivilombudet.no/uttalelser/
 **Type:** Forvaltningspraksis (Eckhoff nivå 5-6)
@@ -119,7 +162,7 @@ rundt 2023-2024. Nyere uttalelser dekker lovendringer fra juli 2025
 
 **Impact:** +20-40 dokumenter, bedre dekning av aktuelle problemstillinger
 
-### 5. NOU-er (forarbeider) — MIDDELS PRIORITET
+### 7. NOU-er (forarbeider) — MIDDELS PRIORITET
 
 **Kilde:** regjeringen.no og lovdata.no
 **Type:** Forarbeider (Eckhoff nivå 3)
@@ -147,7 +190,7 @@ lovvalg og er viktige for lovtolkning.
 **Impact:** Forbedrer forarbeider-dekning betraktelig, spesielt for
 byggesaksdelen (SAK10-relaterte §§)
 
-### 6. Stortingsinnstillinger — LAV-MIDDELS PRIORITET
+### 8. Stortingsinnstillinger — LAV-MIDDELS PRIORITET
 
 **Kilde:** stortinget.no
 **Type:** Forarbeider (Eckhoff nivå 3)
@@ -163,7 +206,7 @@ syn på lovforslaget og eventuelle endringer. Kompletterer Ot.prp.
 **Importstrategi:** HTML på stortinget.no
 **Impact:** Begrenset men viktig for lovtolkning
 
-### 7. DiBK temaveiledninger — LAV PRIORITET
+### 9. DiBK temaveiledninger — LAV PRIORITET
 
 **Kilde:** https://www.dibk.no/saksbehandling-tilsyn-og-kontroll/
 **Type:** Veileder
@@ -182,20 +225,23 @@ syn på lovforslaget og eventuelle endringer. Kompletterer Ot.prp.
 
 | Steg | Kilde | Arbeid | Impact | Eckhoff-effekt |
 |------|-------|--------|--------|----------------|
-| **1** | DiBK TEK17-veiledning | Middels | Veldig høy | TEK17 court_ruling 3.8%→??, ny kildetype for ~130 §§ |
+| **1** | DiBK TEK17-veiledning | Middels | Veldig høy | Ny kildetype for ~130 §§ |
 | **2** | DiBK SAK10-veiledning | Middels | Høy | SAK10 +100 §§ med ny kildetype |
-| **3** | Nye KDD-uttalelser 2024-25 | Lavt | Middels | +30-60 dok, PBL-oppdatering |
-| **4** | Nye Sivilombudet 2024-25 | Lavt | Middels | +20-40 dok |
-| **5** | NOU-er (2003:24, 2005:12) | Middels-høyt | Middels | Forarbeider-dybde ↑ |
-| **6** | Stortingsinnstillinger | Middels | Lav-middels | Komplett forarbeider-kjede |
+| **3** | KDD Lovkommentar plandelen | Lavt-middels | Høy | +~150 PBL §§ med rik lovtolkning |
+| **4** | Prop. 115 L (2024-2025) | Lavt | Høy | +48 §§ oppdaterte forarbeider |
+| **5** | Nye KDD-uttalelser 2024-25 | Lavt | Middels | +30-60 dok, PBL-oppdatering |
+| **6** | Nye Sivilombudet 2024-25 | Lavt | Middels | +20-40 dok |
+| **7** | NOU-er (2003:24, 2005:12) | Middels-høyt | Middels | Forarbeider-dybde ↑ |
+| **8** | Stortingsinnstillinger | Middels | Lav-middels | Komplett forarbeider-kjede |
 
 ### Samlet estimert effekt
 
-Hvis steg 1-4 gjennomføres:
-- **Eckhoff snittdybde:** 2.69 → ~3.1-3.3 (over målet på 3.0)
-- **§§ med ≥3 kildetyper:** 49.9% → ~60-65% (over målet på 55%)
+Hvis steg 1-6 gjennomføres:
+- **Eckhoff snittdybde:** 2.69 → ~3.2-3.5 (godt over målet på 3.0)
+- **§§ med ≥3 kildetyper:** 49.9% → ~65-70% (godt over målet på 55%)
 - **TEK17 dekning:** 51.1% → ~85%+
 - **SAK10 dekning:** 61.5% → ~80%+
+- **PBL plandel:** Komplett med lovkommentar + oppdaterte forarbeider
 
 ---
 
@@ -227,7 +273,15 @@ Hvis steg 1-4 gjennomføres:
    struktur, dekker den største svakheten (TEK17 51.1% dekning).
    PDF-versjon tilgjengelig som alternativ til scraping.
 
-2. **Nye KDD + Sivilombudet-uttalelser** — Kjent format, eksisterende
+2. **KDD Lovkommentar til plandelen** — Gratis kommentarutgave fra 2022
+   som dekker alle ~150 plandel-paragrafer. Syntetiserer forarbeider,
+   praksis og tolkninger. Velstrukturert HTML, enkel å importere.
+
+3. **Prop. 115 L (2024-2025)** — Nyeste lovendring, 48 PBL-paragrafer.
+   Kritisk for korrekte svar om gjeldende rett.
+
+4. **Nye KDD + Sivilombudet-uttalelser** — Kjent format, eksisterende
    pipeline, oppdaterer med 50-100 nye dokumenter.
 
-Disse fire kildene alene ville bringe Eckhoff-dybden over 3.0-målet.
+Disse kildene ville bringe Eckhoff-dybden godt over 3.0-målet og gi
+særlig stor forbedring for TEK17 (fra 51% til 85%+ dekning).
