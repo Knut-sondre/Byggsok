@@ -727,8 +727,11 @@ class HypergraphQuery:
         # Pre-load conclusions from forarbeider source files for BM25.
         # Conclusions are curated legal findings (11-90 per doc) that give
         # precise BM25 matching without the broad vocabulary noise of full text.
-        _prep_conclusions: dict[str, str] = {}
+        # Note: Tested extending to court_ruling + circular but it was neutral
+        # with recall -0.006 — only forarbeider conclusions improve results.
+        _eckhoff_conclusions: dict[str, str] = {}
         base_dir = Path(__file__).resolve().parent.parent
+        import yaml as _yaml
         for node in self._nodes_by_type.get("preparatory_work", []):
             content_path = node.get("content_path")
             if not content_path:
@@ -741,11 +744,10 @@ class HypergraphQuery:
             if not fm_match:
                 continue
             try:
-                import yaml
-                fm = yaml.safe_load(fm_match.group(1))
+                fm = _yaml.safe_load(fm_match.group(1))
                 concs = fm.get("conclusions", [])
                 if concs:
-                    _prep_conclusions[node["id"]] = " ".join(str(c) for c in concs)
+                    _eckhoff_conclusions[node["id"]] = " ".join(str(c) for c in concs)
             except Exception:
                 pass
 
@@ -758,9 +760,9 @@ class HypergraphQuery:
                 # Label repetition gives BM25 a natural term-frequency boost
                 # for label terms without manual field weights.
                 text = f"{label} {label} {label} {snippet} {full_text}"
-                # For preparatory_work, append conclusions for precise BM25 matching
-                if node_type == "preparatory_work" and node["id"] in _prep_conclusions:
-                    text = f"{text} {_prep_conclusions[node['id']]}"
+                # For Eckhoff sources, append conclusions for precise BM25 matching
+                if node["id"] in _eckhoff_conclusions:
+                    text = f"{text} {_eckhoff_conclusions[node['id']]}"
                 # For Eckhoff sources, append theme keywords to improve
                 # BM25 matching on topic-specific queries (e.g. "strandsone")
                 if node_type in _ECKHOFF_TYPES:
