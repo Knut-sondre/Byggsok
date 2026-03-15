@@ -871,7 +871,7 @@ PRACTICAL_CASES = [
         "themes": ["soknadsplikt"],
         "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
         "gold_docs": [
-            "dok:data:kdd-2022-22-2504-4",   # KDD: søknad om riving, ferdigattest og nybygg §21-2/§21-4
+            "data:prop-99-l-2013-2014",      # Forarbeid: §20-5 unntak for garasje/uthus (forenklinger)
             "dok:data:somb-2022-6138",       # Somb: overtredelsesgebyr for riving uten tillatelse
         ],
         "description": "Riving og søknadsplikt — frittstående garasje",
