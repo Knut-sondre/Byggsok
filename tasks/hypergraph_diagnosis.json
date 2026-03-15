@@ -1734,8 +1734,8 @@
       "law": "pbl",
       "chapter": "11",
       "edge_count": 1,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1746,8 +1746,8 @@
       "law": "pbl",
       "chapter": "11",
       "edge_count": 1,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1770,8 +1770,8 @@
       "law": "pbl",
       "chapter": "11",
       "edge_count": 2,
-      "theme_count": 23,
-      "concept_count": 14,
+      "theme_count": 24,
+      "concept_count": 18,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1783,7 +1783,7 @@
       "chapter": "11",
       "edge_count": 2,
       "theme_count": 23,
-      "concept_count": 17,
+      "concept_count": 20,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1818,8 +1818,8 @@
       "law": "pbl",
       "chapter": "13",
       "edge_count": 2,
-      "theme_count": 20,
-      "concept_count": 13,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1830,8 +1830,8 @@
       "law": "pbl",
       "chapter": "14",
       "edge_count": 2,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1842,8 +1842,8 @@
       "law": "pbl",
       "chapter": "14",
       "edge_count": 2,
-      "theme_count": 22,
-      "concept_count": 15,
+      "theme_count": 23,
+      "concept_count": 18,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1866,8 +1866,8 @@
       "law": "pbl",
       "chapter": "15",
       "edge_count": 1,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1987,7 +1987,7 @@
       "chapter": "22",
       "edge_count": 2,
       "theme_count": 27,
-      "concept_count": 33,
+      "concept_count": 35,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1998,8 +1998,8 @@
       "law": "pbl",
       "chapter": "25",
       "edge_count": 1,
-      "theme_count": 13,
-      "concept_count": 12,
+      "theme_count": 15,
+      "concept_count": 14,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2011,7 +2011,7 @@
       "chapter": "27",
       "edge_count": 1,
       "theme_count": 26,
-      "concept_count": 31,
+      "concept_count": 33,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2083,7 +2083,7 @@
       "chapter": "3",
       "edge_count": 2,
       "theme_count": 26,
-      "concept_count": 17,
+      "concept_count": 20,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2094,8 +2094,8 @@
       "law": "pbl",
       "chapter": "3",
       "edge_count": 1,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2106,8 +2106,8 @@
       "law": "pbl",
       "chapter": "3",
       "edge_count": 2,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2119,7 +2119,7 @@
       "chapter": "30",
       "edge_count": 2,
       "theme_count": 26,
-      "concept_count": 31,
+      "concept_count": 33,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2167,7 +2167,7 @@
       "chapter": "31",
       "edge_count": 2,
       "theme_count": 28,
-      "concept_count": 37,
+      "concept_count": 39,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2179,7 +2179,7 @@
       "chapter": "32",
       "edge_count": 2,
       "theme_count": 26,
-      "concept_count": 31,
+      "concept_count": 33,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2226,8 +2226,8 @@
       "law": "pbl",
       "chapter": "7",
       "edge_count": 2,
-      "theme_count": 20,
-      "concept_count": 13,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2238,8 +2238,8 @@
       "law": "pbl",
       "chapter": "8",
       "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 15,
+      "theme_count": 25,
+      "concept_count": 19,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2250,8 +2250,8 @@
       "law": "pbl",
       "chapter": "8",
       "edge_count": 2,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2263,7 +2263,7 @@
       "chapter": "9",
       "edge_count": 2,
       "theme_count": 21,
-      "concept_count": 14,
+      "concept_count": 17,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2274,8 +2274,8 @@
       "law": "pbl",
       "chapter": "9",
       "edge_count": 1,
-      "theme_count": 20,
-      "concept_count": 12,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2286,8 +2286,8 @@
       "law": "pbl",
       "chapter": "9",
       "edge_count": 2,
-      "theme_count": 23,
-      "concept_count": 15,
+      "theme_count": 24,
+      "concept_count": 18,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2298,8 +2298,8 @@
       "law": "pbl",
       "chapter": "9",
       "edge_count": 2,
-      "theme_count": 23,
-      "concept_count": 15,
+      "theme_count": 24,
+      "concept_count": 19,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2419,7 +2419,7 @@
       "chapter": "13",
       "edge_count": 2,
       "theme_count": 27,
-      "concept_count": 33,
+      "concept_count": 35,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2731,7 +2731,7 @@
       "chapter": "9",
       "edge_count": 2,
       "theme_count": 27,
-      "concept_count": 32,
+      "concept_count": 34,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2743,7 +2743,7 @@
       "chapter": "9",
       "edge_count": 2,
       "theme_count": 27,
-      "concept_count": 32,
+      "concept_count": 34,
       "has_full_text": true,
       "has_documents": false
     },
@@ -2767,7 +2767,7 @@
       "chapter": "9",
       "edge_count": 2,
       "theme_count": 26,
-      "concept_count": 33,
+      "concept_count": 35,
       "has_full_text": true,
       "has_documents": true
     },
@@ -2779,7 +2779,7 @@
       "chapter": "9",
       "edge_count": 2,
       "theme_count": 26,
-      "concept_count": 33,
+      "concept_count": 35,
       "has_full_text": true,
       "has_documents": false
     }
