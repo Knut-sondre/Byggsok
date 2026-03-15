@@ -997,16 +997,33 @@ Regional planbestemmelse gjør regional plan bindende i spesifikke områder
 
 ## Kapittel 9 — Interkommunalt plansamarbeid
 
-### §§ 9-1 til 9-4 — Organisering og planprosess
+### § 9-1 — Interkommunalt plansamarbeid
 
 Kapittel 9 regulerer samarbeid mellom kommuner om planlegging over
-kommunegrenser. Departementet kan pålegge kommuner å samarbeide.
-Samarbeidet organiseres gjennom felles styre, men **hver kommune beholder
-vedtaksmyndigheten** over planer som gjelder eget territorium:
+kommunegrenser. Departementet kan pålegge kommuner å samarbeide:
 
 > «Interkommunalt plansamarbeid innebærer at to eller flere kommuner
 > samarbeider om utarbeiding av planer, men vedtaket treffes av den
 > enkelte kommune.»
+
+### § 9-2 — Organisering av interkommunalt plansamarbeid
+
+Samarbeidet organiseres gjennom felles styre, men **hver kommune beholder
+vedtaksmyndigheten** over planer som gjelder eget territorium. Styret
+koordinerer planarbeidet og sikrer at kommunenes planer er samordnet.
+
+### § 9-3 — Planprosess for interkommunale planer
+
+Planprosessen for interkommunale planer følger ordinære prosedyrer for
+kommunale planer, med nødvendige tilpasninger for samarbeidssituasjonen.
+Departementet understreket at medvirkning og høring skal gjennomføres
+i alle berørte kommuner.
+
+### § 9-4 — Planbehandling ved interkommunalt samarbeid
+
+Planvedtak treffes av den enkelte kommune for sitt territorium, selv om
+planen er utarbeidet i fellesskap. Departementet kan gripe inn dersom
+kommunene ikke blir enige om en samordnet løsning.
 
 ---
 
@@ -1452,7 +1469,7 @@ Denne fristen er sentral for planens gjennomføringskraft.
 
 ## Kapittel 16 — Utbyggingsavtale
 
-### §§ 16-1 til 16-4 — Rammer for utbyggingsavtaler
+### § 16-1 — Definisjon av utbyggingsavtale
 
 Utbyggingsavtaler ble lovfestet i 2005 og videreført i 2008-loven.
 Proposisjonen presiserte rammene for hva kommunen kan kreve:
@@ -1461,17 +1478,27 @@ Proposisjonen presiserte rammene for hva kommunen kan kreve:
 > planvedtak. Avtalen kan ikke gå lenger enn det som er hjemlet i loven,
 > og den kan ikke innskrenke utbyggers rettigheter etter planen.»
 
-**Forutsetningsvedtak** (§ 16-2): Kommunestyret må vedta at utbyggingsavtaler
-kan brukes i kommunen eller det aktuelle området. Uten slikt vedtak kan
-kommunen ikke inngå utbyggingsavtaler.
+### § 16-2 — Forutsetninger for bruk av utbyggingsavtale
 
-**Innholdsbegrensning** (§ 16-3): Avtalen kan bare gjelde tiltak som er
-nødvendige for gjennomføring av planen. Kommunen kan ikke kreve ytelser
-uten saklig sammenheng med planens gjennomføring. Forholdsmessighetskrav
-setter grense for hva utbygger kan belastes med.
+Kommunestyret må vedta at utbyggingsavtaler kan brukes i kommunen eller
+det aktuelle området. Uten slikt vedtak kan kommunen ikke inngå
+utbyggingsavtaler. Forutsetningsvedtaket sikrer demokratisk forankring
+og forutsigbarhet for utbyggere.
 
-**Saksbehandling** (§ 16-4): Forhandlinger skal kunngjøres, og avtalen
-legges ut til offentlig ettersyn i 30 dager — dette sikrer åpenhet.
+### § 16-3 — Avtalens innhold
+
+Avtalen kan bare gjelde tiltak som er nødvendige for gjennomføring av
+planen. Kommunen kan ikke kreve ytelser uten saklig sammenheng med
+planens gjennomføring. Forholdsmessighetskrav setter grense for hva
+utbygger kan belastes med:
+
+> «Avtalen kan ikke gå lenger enn det som er nødvendig for
+> gjennomføring av den aktuelle planen.»
+
+### § 16-4 — Saksbehandling av utbyggingsavtale
+
+Forhandlinger skal kunngjøres, og avtalen legges ut til offentlig ettersyn
+i 30 dager — dette sikrer åpenhet.
 
 ---
 
