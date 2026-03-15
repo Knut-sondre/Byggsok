@@ -165,6 +165,10 @@ class HypergraphQuery:
                 # Also index normalized forms: 08/2303-11 → 08_2303-11
                 self._ref_to_doc_id[ref.replace("/", "_")] = node["id"]
 
+        # Lazy forarbeid B+C conclusions map: node_id → {section_num → conclusion_text}.
+        # Built on first enrich_with_full_content() call for preparatory_work nodes.
+        self._forarbeid_conclusions_map: dict[str, dict[str, str]] | None = None
+
         # Lazy hierarchy data — loaded once on first use.
         self._hierarchy: dict | None = None
         self._hierarchy_loaded = False
@@ -1085,6 +1089,151 @@ class HypergraphQuery:
             result = result + "…"
         return result
 
+    def _load_forarbeid_conclusions_map(self) -> dict[str, dict[str, str]]:
+        """Build §-keyed conclusions map for all forarbeider (lazy, cached).
+
+        Returns: {node_id: {section_num: conclusion_text}}
+        E.g. {"data:ot-prp-45-2007-2008": {"20-1": "§ 20-1 ...: tekst"}}
+        """
+        if self._forarbeid_conclusions_map is not None:
+            return self._forarbeid_conclusions_map
+
+        result: dict[str, dict[str, str]] = {}
+        if yaml is None:
+            self._forarbeid_conclusions_map = result
+            return result
+
+        base_dir = Path(__file__).resolve().parent.parent
+        # Matches "§ 20-1 Title text: conclusion" at start of a conclusion string
+        _sec_re = re.compile(
+            r'^\s*§\s*([\d]+[a-z]?-[\d]+[a-z]?)\s+[^:]+:\s*(.+)$',
+            re.DOTALL | re.MULTILINE,
+        )
+        for node in self._nodes_by_type.get("preparatory_work", []):
+            content_path = node.get("content_path")
+            if not content_path:
+                continue
+            fp = base_dir / content_path
+            if not fp.exists():
+                continue
+            try:
+                raw = fp.read_text(encoding="utf-8")
+                fm_match = re.match(r'^---\n(.*?)\n---', raw, re.DOTALL)
+                if not fm_match:
+                    continue
+                fm = yaml.safe_load(fm_match.group(1))
+                if not isinstance(fm, dict):
+                    continue
+                concs = fm.get("conclusions", [])
+                if not concs:
+                    continue
+                sec_map: dict[str, str] = {}
+                for c in concs:
+                    c_str = str(c).strip()
+                    m = _sec_re.match(c_str)
+                    if m:
+                        sec_map[m.group(1)] = c_str
+                if sec_map:
+                    result[node["id"]] = sec_map
+            except Exception:
+                pass
+
+        self._forarbeid_conclusions_map = result
+        return result
+
+    @staticmethod
+    def _extract_forarbeid_section(
+        text: str, section_num: str, max_chars: int = 1500
+    ) -> str | None:
+        """Extract the §-section from a forarbeid body matching section_num.
+
+        Finds headings like "### § 20-1" or "## § 20-1" (including combined
+        headings like "### § 20-3 og § 20-4") and returns content until
+        the next heading at the same or higher level.
+
+        Returns None if section_num is not found.
+        """
+        escaped = re.escape(section_num)
+        heading_re = re.compile(
+            r'^(#{2,3})\s+.*?§\s*' + escaped + r'\b',
+            re.MULTILINE,
+        )
+        m = heading_re.search(text)
+        if not m:
+            return None
+
+        level = len(m.group(1))
+        heading_start = m.start()
+        # Find next heading at same or higher level (≤ current # count)
+        next_heading_re = re.compile(r'^#{1,' + str(level) + r'}\s', re.MULTILINE)
+        next_m = next_heading_re.search(text, m.end())
+
+        if next_m:
+            section_text = text[heading_start:next_m.start()].strip()
+        else:
+            section_text = text[heading_start:].strip()
+
+        if not section_text:
+            return None
+        if len(section_text) > max_chars:
+            section_text = section_text[:max_chars].rstrip() + "…"
+        return section_text
+
+    def _build_forarbeid_bc_content(
+        self,
+        node_id: str,
+        full_text: str,
+        section_nums: list[str],
+        max_chars: int = 3000,
+    ) -> str | None:
+        """Build B+C formatted content for a forarbeid node (Tier 1).
+
+        Combines Strategy C (§-specific conclusions from frontmatter) and
+        Strategy B (§-section passage from body text) for each matched §.
+        Returns None if no matched content is found.
+        """
+        conc_map = self._load_forarbeid_conclusions_map()
+        node_concs = conc_map.get(node_id, {})
+        node = self._nodes_by_id.get(node_id, {})
+        short_title = node.get("short_title") or node.get("label", node_id)
+
+        parts = []
+        for snum in section_nums:
+            c_text = node_concs.get(snum)
+            b_text = self._extract_forarbeid_section(full_text, snum)
+            if not c_text and not b_text:
+                continue
+            section_parts = []
+            if c_text:
+                section_parts.append(
+                    f"=== Departementets konklusjon (fra {short_title}) ===\n{c_text}"
+                )
+            if b_text:
+                section_parts.append(f"=== Fra proposisjonsteksten ===\n{b_text}")
+            parts.append("\n\n".join(section_parts))
+
+        if not parts:
+            return None
+        combined = "\n\n---\n\n".join(parts)
+        if len(combined) > max_chars:
+            combined = combined[:max_chars].rstrip() + "…"
+        return combined
+
+    def _build_forarbeid_c_only(
+        self,
+        node_id: str,
+        section_nums: list[str],
+    ) -> str | None:
+        """Build C-only (conclusions) content for a forarbeid node (Tier 2/3).
+
+        Returns the matched §-specific conclusions joined by newlines,
+        or None if no conclusions are found for the given sections.
+        """
+        conc_map = self._load_forarbeid_conclusions_map()
+        node_concs = conc_map.get(node_id, {})
+        lines = [node_concs[snum] for snum in section_nums if snum in node_concs]
+        return "\n\n".join(lines) if lines else None
+
     def enrich_with_full_content(
         self,
         results: list[dict],
@@ -1097,11 +1246,13 @@ class HypergraphQuery:
         """Read full or extended content for top results in tiers.
 
         Tier 1 (top_n): Full file content, capped at max_content_chars.
-            Uses smart head+conclusion extraction for long documents.
+            For preparatory_work with query_section_ids: B+C format (3k chars),
+            §-specific conclusions + body passage. Falls back to smart head+tail.
         Tier 2 (mid_n): Conclusion-aware snippet (~3k chars) at query time.
+            For preparatory_work: C-only (§-specific conclusions).
             Falls back to pre-built text_snippet if full content unavailable.
-        Tier 3 (remaining): Query-aware passage extraction — short excerpts
-            around §§ and/or keywords that match the question.
+        Tier 3 (remaining): Query-aware passage extraction (§ + keywords).
+            For preparatory_work: C-only conclusions as relevant_passages.
 
         Args:
             results: Ranked document dicts (must have 'id' field).
@@ -1114,24 +1265,58 @@ class HypergraphQuery:
         Returns:
             The same list, with entries enriched in-place.
         """
+        # Pre-extract section numbers for B+C strategy (e.g. "lov:pbl§20-1" → "20-1")
+        _section_nums: list[str] = []
+        for sid in (query_section_ids or []):
+            m = re.search(r'§(.+)$', sid)
+            if m:
+                _section_nums.append(m.group(1))
+
         for i, result in enumerate(results):
+            is_forarbeid = result.get("type") == "preparatory_work"
             if i < top_n:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
-                    result["full_content"] = self._smart_tier1(
-                        full_text, max_content_chars,
-                    )
-                    result.pop("text_snippet", None)
+                    if is_forarbeid and _section_nums:
+                        bc = self._build_forarbeid_bc_content(
+                            result["id"], full_text, _section_nums, max_chars=3000,
+                        )
+                        if bc:
+                            result["full_content"] = bc
+                            result.pop("text_snippet", None)
+                        else:
+                            result["full_content"] = self._smart_tier1(
+                                full_text, max_content_chars,
+                            )
+                            result.pop("text_snippet", None)
+                    else:
+                        result["full_content"] = self._smart_tier1(
+                            full_text, max_content_chars,
+                        )
+                        result.pop("text_snippet", None)
             elif i < top_n + mid_n:
                 # Tier 2: conclusion-aware extraction at query time
-                full_text = self.read_full_content(result["id"])
-                if full_text:
-                    result["text_snippet"] = self._smart_tier2(full_text)
+                if is_forarbeid and _section_nums:
+                    c_only = self._build_forarbeid_c_only(result["id"], _section_nums)
+                    if c_only:
+                        result["text_snippet"] = c_only
+                    else:
+                        full_text = self.read_full_content(result["id"])
+                        if full_text:
+                            result["text_snippet"] = self._smart_tier2(full_text)
+                else:
+                    full_text = self.read_full_content(result["id"])
+                    if full_text:
+                        result["text_snippet"] = self._smart_tier2(full_text)
                 # else: keep existing text_snippet from hypergraph
             else:
                 # Tier 3: query-aware passage extraction (§ + keywords)
                 result.pop("text_snippet", None)
-                if query_section_ids or query_keywords:
+                if is_forarbeid and _section_nums:
+                    c_only = self._build_forarbeid_c_only(result["id"], _section_nums)
+                    if c_only:
+                        result["relevant_passages"] = c_only
+                elif query_section_ids or query_keywords:
                     full_text = self.read_full_content(result["id"])
                     if full_text:
                         passages = self._extract_relevant_passages(
