@@ -366,3 +366,47 @@ kapittel-sub-doc. Sammenlign rank med/uten splitting direkte.
 
 **Regel:** Ved forarbeider-spesifikke endringer, mål forarbeider-spesifikke
 metrikker. Generell recall er utilstrekkelig som eneste mål.
+
+## 2026-03-15: Feil lovdefinisjoner i prompt → systematiske feil-klassifiseringer
+
+**Problem:** PICKUP_PROMPT.md hadde feil definisjoner for PBL §20-1
+bokstav d, f, g og k. Dette førte til at 6 dokumenter ble feil-klassifisert
+(3 i runde 1, 3 forsøkt i runde 2 men fanget av benchmark-regresjon).
+
+**Feil definisjoner:**
+- d ble antatt = frittstående småbygning (riktig: bruksendring)
+- f ble antatt = bruksendring (riktig: bygningstekniske installasjoner)
+- g ble antatt = terrenginngrep (riktig: oppdeling/sammenføyning bruksenheter)
+- k ble antatt = ombygging med godkjenning (riktig: vesentlig terrenginngrep)
+
+**Konsekvens:** Runde 2-reklassifisering (d→f, g→k) ga recall -0.012.
+Først antatt benchmark-feil, men viste seg at definisjonene var feil.
+
+**Regel:** Les ALLTID den faktiske lovteksten før juridisk klassifiseringsarbeid.
+Bruk `read_section_texts()` eller les filer i `data/lov/`. Stol aldri på
+definisjoner fra tidligere prompts eller hukommelse.
+
+## 2026-03-15: Goodhart-effekt — benchmark-regresjon avslører ekte feil
+
+**Problem:** Da «korrekt» reklassifisering (basert på feil definisjoner)
+ga benchmark-regresjon, var første instinkt å anta at gold docs var feil.
+
+**Innsikt:** Benchmarken fanget faktisk opp en ekte feil — premissene
+(bokstav-definisjonene) var gale, ikke benchmarken. Regresjonen var
+et korrekt signal.
+
+**Regel:** Når en endring du tror er korrekt gir regresjon, sjekk
+premissene dine før du antar at benchmarken er feil.
+
+## 2026-03-15: 54 rettspraksis har 0 hyperkanter
+
+**Problem:** Alle 54 rettspraksis-noder eksisterer i `_paragraph_index`
+men har 0 hyperkanter i grafen. Frontmatter har `related`-felt
+(f.eks. `related: [pbl-20-1, pbl-20-2]`) men `build_hypergraph.py`
+oppretter ikke kanter fra disse.
+
+**Konsekvens:** Rettspraksis finnes via paragraph_index-søk men ikke via
+graf-traversering. Dette begrenser rettspraksis-dekning.
+
+**Neste steg:** Fiks `build_hypergraph.py` til å opprette hyperkanter
+fra rettspraksis frontmatter `related`-felt.

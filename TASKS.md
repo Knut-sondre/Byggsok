@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-03-15 (sesjon 11)
+> Sist oppdatert: 2026-03-15 (sesjon 13)
 > Formål: Konsolidert oversikt over alle aktive oppgaver.
 > Erstatter tidligere separate filer i `tasks/` (arkivert).
 
@@ -16,20 +16,20 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 | Sesjon 11 (nå) | Mål |
-|---------|----------------------|-------------------|------------------------|----------|----------|-----------|----------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | **2.69** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** | **0.670** | ≥0.40 |
-| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** | **0.985** | ≥0.85 |
-| breadth | — | — | — | — | **0.791** | **0.782** | **0.794** | — |
-| mrr | — | — | — | — | **0.668** | **0.711** | **0.767** | — |
-| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | **84%+** (Prop 99L fikset) | ≥95% |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 | Sesjon 11 | Sesjon 13 (nå) | Mål |
+|---------|----------------------|-------------------|------------------------|----------|----------|-----------|----------|----------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | **2.69** | **2.69** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** | **0.670** | **0.677** | ≥0.40 |
+| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** | **0.985** | **0.985** | ≥0.85 |
+| breadth | — | — | — | — | **0.791** | **0.782** | **0.794** | **0.801** | — |
+| mrr | — | — | — | — | **0.668** | **0.711** | **0.767** | **0.772** | — |
+| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | **84%+** (Prop 99L fikset) | **84%+** | ≥95% |
 
-> **Merk (2026-03-15, sesjon 11):** Gold doc refresh (22 nye forarbeider gold docs i 21 cases),
-> forarbeid-til vekt 2→2.5 (eckhoff +0.017), Prop. 99 L B-dekning 13%→100% (8 §-headings).
-> 41/103 cases har nå forarbeider som gold docs. Neste: B-dekning for ot-prp-45/ot-prp-32,
-> gap-cases, anvender-vekt eksperiment.
+> **Merk (2026-03-15, sesjon 13):** §20-1 reklassifisering: 16 gen→spesifikk + 6 korreksjoner.
+> Gen-only gikk fra 49→33. Viktig funn: PICKUP_PROMPT hadde feil §20-1 bokstavdefinisjoner
+> (d, f, g, k) — korrigert. 54 rettspraksis har 0 hyperkanter (strukturelt problem).
+> Neste: Rettspraksis-kanter fra frontmatter, videre gen-reklassifisering, DiBK-veiledere.
 
 ### Eckhoff-dekning per kildenivå
 
@@ -60,6 +60,8 @@
 | 3a | Gold doc refresh (Fase 3A) | ✅ Ferdig (22 forarbeider gold docs i 21 cases, sesjon 11) |
 | 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-11 ferdig, eckhoff 0.529→0.670, recall 0.973→0.985) |
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
+| 3d | §20-1 reklassifisering gen→spesifikk | ✅ Ferdig (49→33 gen-only, 6 korreksjoner, sesjon 13) |
+| 3e | Rettspraksis-kanter fra frontmatter | **Neste** (54 dommer med 0 hyperkanter) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -127,6 +129,21 @@ Kontrollsjekk: 82/82 validert, 3 minor fikser (topics + kap-ref).
 Resultat: 33 → 13 frakoblet, 246/259 (95%) med lovkobling.
 De gjenstående 13 er genuint ikke-PBL-saker (naturforvaltning, motorvogn,
 eiendomsskatt osv.) og er korrekt uten PBL-tilknytning.
+
+#### 3E. Rettspraksis-kanter fra frontmatter [Høy prioritet — NESTE]
+
+54 rettspraksis-noder har 0 hyperkanter i grafen. De eksisterer i
+`_paragraph_index` (og finnes via paragraph-ref-søk), men har ingen
+graf-kanter — selv om frontmatter har `related`-felt.
+
+- **Problem**: `build_hypergraph.py` oppretter ikke kanter fra rettspraksis
+  `related`-felt. Dokumenter som `hr-2010-412-a` har `related: [pbl-20-1]`
+  men ingen hyperkant til `lov:pbl§20-1`.
+- **Effekt**: Rettspraksis finnes kun via paragraph_index, ikke graf-traversering.
+  Dette begrenser rettspraksis-dekning i søkeresultater.
+- **Metode**: Utvid `build_hypergraph.py` til å parse `related`-felt for
+  rettspraksis og opprette `tolker`/`anvender`-hyperkanter.
+- **Forventet**: Dramatisk forbedring av rettspraksis-dekning (58→100+ §§).
 
 #### 2H. Kryssreferanse-resolusjon [Middels prioritet]
 

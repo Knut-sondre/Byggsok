@@ -285,6 +285,12 @@ python -m byggsok.cli stats
 4. **Klassifiser først** — Ved byggesaksspørsmål, bruk alltid `resolve_question()`.
 5. **Oppdater denne filen** — Ved nye mønstre eller avhengigheter.
 6. **Ingen hemmeligheter** — Aldri commit API-nøkler. Bruk miljøvariabler.
+7. **Les lovteksten ved juridisk arbeid** — Når du klassifiserer dokumenter,
+   tagger paragrafer, eller gjør annet arbeid som avhenger av lovens innhold:
+   les ALLTID den faktiske lovteksten (`data/lov/`, `data/forskrift/`,
+   eller `read_section_texts()`) istedenfor å stole på hukommelse eller
+   tidligere prompts. Feil definisjoner i sesjon 13 førte til systematiske
+   feil-klassifiseringer som måtte rettes opp.
 
 ---
 

@@ -78,19 +78,27 @@ feil definisjoner for d, f, g og k.
 
 ---
 
-## OPPGAVE: Videre §20-1-forbedring
+## OPPGAVER (prioritert rekkefølge)
 
-### Gjenstående gen-docs (33 stk)
+### 1. Rettspraksis-kanter fra frontmatter [HØY PRIORITET]
+
+54 rettspraksis-noder har 0 hyperkanter. De finnes i `_paragraph_index`
+men mangler graf-kanter. Frontmatter har `related`-felt (f.eks.
+`related: [pbl-20-1, pbl-20-2]`) som ikke brukes av `build_hypergraph.py`.
+
+**Oppgave:** Utvid `build_hypergraph.py` til å opprette `tolker`/`anvender`-
+hyperkanter fra rettspraksis `related`-felt. Forventet: 58→100+ §§ med
+rettspraksis-dekning.
+
+**Metode:**
+1. Finn hvor rettspraksis-noder opprettes i `build_hypergraph.py`
+2. Parse `related`-felt → opprett hyperkanter til `lov:pbl§X-Y`
+3. Rebuild og mål: Eckhoff-dybde og rettspraksis-dekning bør øke
+
+### 2. Gjenstående gen-docs (33 stk)
 
 Det gjenstår 33 gen-only docs. Mange av disse er genuint generelle
 (ot-prp-45, prop-99-l, rundskriv). Mål: ~15-20 gen, ikke 0.
-
-### Rettspraksis uten hyperkanter
-
-54 rettspraksis-noder har 0 hyperkanter. De finnes i `_paragraph_index`
-men mangler graf-kanter. Frontmatter har `related`-felt som ikke
-brukes av `build_hypergraph.py`. Å opprette kanter fra disse ville
-dramatisk forbedre rettspraksis-dekning.
 
 ### Metode for videre reklassifisering
 
