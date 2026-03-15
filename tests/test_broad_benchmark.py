@@ -59,6 +59,7 @@ CROSS_PARAGRAPH_CASES = [
             "dok:data:kdd-2024-24-2555",      # Eksplisitt om varige synlige spor
             "dok:data:kdd-2018-18-1556-2",     # Knuseverk — midlertidig definisjon
             "dok:data:kdd-2014-14-1269-3",     # Om midlertidig bygning
+            "data:ot-prp-45-2007-2008",       # Forarbeid: §20-1 f) midlertidige tiltak, §30-5
         ],
         "description": "Varige spor — nøkkelprinsipp fra KDD 24/2555",
     },
@@ -505,6 +506,7 @@ CHAPTER_CASES = [
             "dok:data:kdd-2017-17-1557-2",     # Dokumentasjon ved fradeling
             "dok:data:kdd-2022-22-5204-4",     # Vilkår fradeling anleggseiendom
             "dok:data:kdd-2024-24_562",        # Søknadsplikt opprettelse punktfeste
+            "data:ot-prp-45-2007-2008",       # Forarbeid: §26-1 eiendomsdeling
         ],
         "description": "Kap 26: fradeling og opprettelse av eiendom",
     },
