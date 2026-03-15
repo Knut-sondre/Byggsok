@@ -100,8 +100,9 @@ CROSS_PARAGRAPH_CASES = [
             "dok:data:kdd-2022-22-675-2",     # Om nabovarsel når mottaker er død
             "dok:data:kdd-2022-22-7494-2",    # Nabovarsel i borettslag
             "dok:data:kdd-2020-20-5393",      # Nabovarsel i sameier
+            "data:ot-prp-45-2007-2008",       # Forarbeid: §21-3 nabovarsel, §32-1 ulovlighet
         ],
-        "description": "Nabovarsel + ulovlighet — tverrfaglig",
+        "description": "Nabovarsel + ulovlighet — tverrfaglig (KDD + forarbeid)",
     },
 ]
 
@@ -181,8 +182,9 @@ ECKHOFF_CASES = [
             "dok:data:kdd-2022-22-1943-2",          # KDD: bruksendring eldre bygning
             "data:rt-1983-1067",                    # Rt: definisjon og grenser for bruksendring
             "data:rt-2010-291",                     # Rt: Vangen Eiendom — bruksendring og søknadsplikt
+            "data:ot-prp-45-2007-2008",             # Forarbeid: §20-1/§31-2 bruksendring
         ],
-        "description": "Eckhoff: bruksendring kontor→bolig (HR + Rt + KDD)",
+        "description": "Eckhoff: bruksendring kontor→bolig (HR + Rt + KDD + forarbeid)",
     },
 ]
 
@@ -257,8 +259,9 @@ CHAPTER_CASES = [
         "gold_docs": [
             "data:hr-2021-1975-a",             # IKEA Vestby — statlig planbestemmelse
             "data:spr-strandsonen",            # Statlige planretningslinjer strandsone
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §6-1/§6-3 statlige planretningslinjer
         ],
-        "description": "Kap 6: statlig overstyring av kommunal planlegging",
+        "description": "Kap 6: statlig overstyring av kommunal planlegging (HR + forarbeid)",
     },
 
     # ── 25. Kap 7 — Regional planstrategi ──
@@ -284,8 +287,9 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:kdd-2025-samtykke-regional-planbestemmelse",  # Regional planbestemmelse og dispensasjon
             "dok:data:kdd-2016-16-2137",       # Kommunedelplan planbestemmelser
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §8-1/§8-5 regional plan
         ],
-        "description": "Kap 8: regional plans rettsvirkning",
+        "description": "Kap 8: regional plans rettsvirkning (KDD + forarbeid)",
     },
 
     # ── 27. Kap 9 — Interkommunalt plansamarbeid ──
@@ -296,8 +300,9 @@ CHAPTER_CASES = [
         "keywords": ["interkommunalt", "plansamarbeid", "felles", "reguleringsplan"],
         "gold_docs": [
             "dok:data:somb-2009-1402",         # Fylkesmannens prøvelsesadgang i reguleringssaker
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §9-1 interkommunalt plansamarbeid
         ],
-        "description": "Kap 9: interkommunalt plansamarbeid",
+        "description": "Kap 9: interkommunalt plansamarbeid (somb + forarbeid)",
         "sparse": True,
     },
 
@@ -309,8 +314,9 @@ CHAPTER_CASES = [
         "keywords": ["kommunal", "planstrategi", "vedta", "kommunevalg"],
         "gold_docs": [
             "dok:data:somb-2023-5332",         # Trondheim-praksis — dispensasjon
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §10-1 kommunal planstrategi
         ],
-        "description": "Kap 10: kommunal planstrategi",
+        "description": "Kap 10: kommunal planstrategi (somb + forarbeid)",
         "sparse": True,
     },
 
@@ -342,6 +348,7 @@ CHAPTER_CASES = [
             "dok:data:somb-2018-3829",         # Gyldighet av planbestemmelse
             "dok:data:kdd-2024-24-1648",       # Søknadsplikt for reguleringspliktige landbruksveier
             "data:hr-2022-718-a",              # HR: tolkning reguleringsplan — utnyttelsesgrad
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §12-1/§12-4/§12-7 reguleringsplan
         ],
         "description": "Kap 12: reguleringsplanens rettsvirkning (HR + somb + KDD)",
     },
@@ -413,8 +420,9 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-1487",       # Midlertidig utsettelse opparbeidelsesplikt
             "dok:data:kdd-2021-21-3943",       # Rekkefølgekrav gjennom avtale
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §17-1 opparbeidelsesplikt
         ],
-        "description": "Kap 17: opparbeidelsesplikt for vei, vann og avløp",
+        "description": "Kap 17: opparbeidelsesplikt for vei, vann og avløp (KDD + forarbeid)",
     },
 
     # ── 36. Kap 18 — Refusjon av utgifter til veg, vann og avløp ──
@@ -428,8 +436,9 @@ CHAPTER_CASES = [
             "dok:data:kdd-2022-22-732-2",      # Opparbeiding hovedledninger
             "dok:data:somb-2012-2705",         # Kommunal overtakelse vei/VA
             "data:hr-2024-2308-a",             # Skårersletta — refusjon
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §18-1/§18-3 refusjon
         ],
-        "description": "Kap 18: refusjon av infrastrukturkostnader",
+        "description": "Kap 18: refusjon av infrastrukturkostnader (KDD + HR + forarbeid)",
     },
 
     # ── 37. Kap 22 — Sentral godkjenning ──
@@ -443,6 +452,7 @@ CHAPTER_CASES = [
             "dok:data:kdd-2016-16-1798-2",     # Personlig ansvarsrett
             "data:prop-122-l-2009-2010",       # Forarbeid: sentral godkjenning er frivillig
             "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
+            "data:prop-99-l-2013-2014",        # Forarbeid: §22-1 forenklinger godkjenningsordningen
         ],
         "description": "Kap 22: sentral godkjenning (KDD + forarbeid + HR)",
     },
@@ -460,8 +470,9 @@ CHAPTER_CASES = [
             "data:hr-2020-312-a",              # Bori III — ansvarlig søker
             "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
             "data:ot-prp-45-2007-2008",        # Forarbeid: §23-1/§23-3/§23-8 ansvar
+            "data:prop-122-l-2009-2010",       # Forarbeid: §23-1/§23-3 justeringer ansvar
         ],
-        "description": "Kap 23: ansvar i byggesaker (KDD + HR Bori I+III)",
+        "description": "Kap 23: ansvar i byggesaker (KDD + HR Bori I+III + forarbeider)",
     },
 
     # ── 39. Kap 24 — Kvalitetssikring og kontroll ──
@@ -476,8 +487,9 @@ CHAPTER_CASES = [
             "data:h-1-10-byggesaksdelen",      # Rundskriv: byggesaksdelen
             "data:prop-122-l-2009-2010",       # Forarbeid: obligatorisk uavhengig kontroll
             "data:rt-2015-276",                # HR: Bori I — kontrollansvar og tredjepartsansvar
+            "data:ot-prp-45-2007-2008",        # Forarbeid: §24-1/§24-2 kvalitetssikring
         ],
-        "description": "Kap 24: uavhengig kontroll (KDD + forarbeid + HR)",
+        "description": "Kap 24: uavhengig kontroll (KDD + forarbeider + HR)",
     },
 
     # ── 40. Kap 25 — Tilsyn ──
@@ -492,8 +504,9 @@ CHAPTER_CASES = [
             "dok:data:kdd-2022-22-3218-4",     # Sakkyndig bistand tilsyn
             "data:prop-99-l-2013-2014",        # Forarbeid: §25-1/§25-2 tilsyn
             "data:ot-prp-45-2007-2008",        # Forarbeid: §25-1/§25-2 tilsyn
+            "data:prop-122-l-2009-2010",       # Forarbeid: §25-1/§25-2 tilsynsreformen
         ],
-        "description": "Kap 25: kommunalt tilsyn med eksisterende byggverk",
+        "description": "Kap 25: kommunalt tilsyn med eksisterende byggverk (KDD + forarbeider)",
     },
 
     # ── 41. Kap 26 — Opprettelse og endring av eiendom ──
@@ -594,8 +607,9 @@ PRACTICAL_CASES = [
             "data:rt-2005-18",               # HR: Bygdøy Sjøbad — rettsvirkning eldre reguleringsplaner
             "data:rt-1993-278",              # HR: kommuneplanens rettsvirkning vs styringssignal
             "dok:data:somb-2023-5332",       # Somb: Trondheim praksis dispensasjon eldre planer
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §12-4/§34-2 eldre planer
         ],
-        "description": "Plankonflikt — gammel reg.plan vs ny kommuneplan",
+        "description": "Plankonflikt — gammel reg.plan vs ny kommuneplan (HR + forarbeid)",
     },
 
     # ── 48. Tilbygg hytte i strandsonen ──
@@ -608,8 +622,9 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2024-24_3279",     # KDD: dispensasjon fra 100-metersbeltet/LNFR for VA-anlegg
             "dok:data:somb-2024-5496",       # Somb: byggegrenser og omriss i strandsonen
             "data:lb-2024-8424",             # LG: dispensasjon i nedbygget strandsone — eksisterende bebyggelse
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §1-8/§19-2 strandsone og dispensasjon
         ],
-        "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon?",
+        "description": "Strandsone med eksisterende bygg — tilbygg krever dispensasjon? (+ forarbeid)",
     },
 
     # ── 49. LNF-område og gardsturisme ──
@@ -665,8 +680,9 @@ PRACTICAL_CASES = [
             "dok:data:somb-2023-5332",       # Somb: Trondheim praksis eldre planer dispensasjon
             "dok:data:somb-2014-3445",       # Somb: dispensasjon eldre plan — hensynene bak
             "dok:data:somb-2019-589",        # Somb: dispensasjon fra eldre planer — systematisk
+            "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §12-4/§19-2/§34-2 dispensasjon eldre planer
         ],
-        "description": "Eldre plan med utdaterte formkrav — dispensasjon",
+        "description": "Eldre plan med utdaterte formkrav — dispensasjon (+ forarbeid)",
     },
 
     # ── 53. Fremtidig vei gjennom tomt ──
@@ -781,8 +797,9 @@ PRACTICAL_CASES = [
             "dok:data:somb-2015-3269",       # Somb: dispensasjon gesimshøyde + utnyttelsesgrad
             "dok:data:somb-2014-3445",       # Somb: eldre plan — hensynene bak vesentlig tilsidesatt
             "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: plandelen — dispensasjonsregler
+            "data:prop-110-l-2016-2017",     # Forarbeid: §19-2/§12-14 planendringer 2017
         ],
-        "description": "Grensedragning — flere dispensasjoner vs planendring",
+        "description": "Grensedragning — flere dispensasjoner vs planendring (+ forarbeid)",
     },
 
     # ── 61. Verneverdig bygård og energikrav ──
@@ -838,8 +855,10 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2010-10-2102-3",   # KDD: §31-2 tiltak på eksisterende bebyggelse
             "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader
             "data:prop-64-l-2020-2021",      # Forarbeid: endringer PBL — eksisterende bygg
+            "data:ot-prp-45-2007-2008",      # Forarbeid: §20-1/§31-2 gjenoppføring søknadsplikt
+            "data:prop-99-l-2013-2014",      # Forarbeid: §20-1/§31-2 forenklinger
         ],
-        "description": "Gjenoppføring etter brann — søknadsplikt og krav",
+        "description": "Gjenoppføring etter brann — søknadsplikt og krav (+ forarbeider)",
     },
 
     # ── 65. Sammenslåing av leiligheter ──
@@ -893,8 +912,9 @@ PRACTICAL_CASES = [
         "keywords": ["skilt", "reklame", "fasade", "søknadsplikt"],
         "gold_docs": [
             "data:h-50-93-skilt-reklame",    # Rundskriv: H-50/93 skilt og reklameinnretninger
+            "data:ot-prp-45-2007-2008",      # Forarbeid: §20-1/§30-3 skilt og reklame
         ],
-        "description": "Skilt og reklame — søknadsplikt §30-3",
+        "description": "Skilt og reklame — søknadsplikt §30-3 (rundskriv + forarbeid)",
     },
 
     # ── 69. Fjerning av bærende vegg ──
@@ -935,8 +955,9 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2022-22-2504-4",   # KDD: §21-2/§21-4 riving, ferdigattest, nybygg
             "dok:data:kdd-2016-16-2572-2",   # KDD: §21-7/SAK §7-1 tidsfrist søknad om endring
             "data:ot-prp-45-2007-2008",      # Forarbeid: §21-2/§21-4 søknadssystem
+            "data:prop-99-l-2013-2014",      # Forarbeid: §21-2/§21-4 forenklinger søknadsprosess
         ],
-        "description": "Søknadssystem — ett-trinn vs ramme+igangsetting",
+        "description": "Søknadssystem — ett-trinn vs ramme+igangsetting (KDD + forarbeider)",
     },
 
     # ── 72. Vilkår i byggetillatelse ──

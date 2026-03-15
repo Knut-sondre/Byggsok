@@ -132,8 +132,9 @@ COMPARISON_CASES = [
             "dok:data:kdd-2023-23-4274-3",   # Underbygging og bruksendring §31-2
             "dok:data:kdd-2023-23-2527",     # Relevansvurdering krav §31-2
             "data:lb-2020-19894",            # LG: hovedombygging vs. rehabilitering §31-2
+            "data:ot-prp-45-2007-2008",      # Forarbeid: §31-2/§31-4 eksisterende byggverk
         ],
-        "description": "Omvendt spørsmål — hva slipper man",
+        "description": "Omvendt spørsmål — hva slipper man (KDD + LG + forarbeid)",
     },
 
     # ── 7. Flom + riving (sammensatt) ──
