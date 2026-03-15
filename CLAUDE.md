@@ -220,11 +220,34 @@ Byggsok/
 │   ├── forarbeider/             # Proposisjoner
 │   ├── rundskriv/               # Rundskriv
 │   ├── rettspraksis/            # Rettspraksis (36 dommer, HR + LG)
-│   └── tolkningsuttalelser/kdd/ # Kuraterte KDD-uttalelser
+│   ├── tolkningsuttalelser/kdd/ # Kuraterte KDD-uttalelser
+│   └── incoming/                # Rå ustrukturert data (se under)
 ├── archive/                     # Arkiverte/utdaterte filer
 │   └── legacy-raadata/          # Rå tolkningsuttalelser (migrert til data/)
 └── research/                    # Research-rapporter
 ```
+
+### data/incoming/ — Ustrukturert innhentet data
+
+`data/incoming/` inneholder **rå data** hentet fra offentlige rettskilder
+som ennå ikke er strukturert til repositoriets format (markdown med
+YAML-frontmatter). Denne mappen er et mellomledd:
+
+```
+Offentlig kilde → data/incoming/{kilde}/ → strukturering → data/{målmappe}/
+```
+
+**Innhentingsprompter** for hver kilde finnes i
+`data/incoming/INNHENTINGSPROMPTER.md`. Prioritert rekkefølge:
+
+1. Prop. 115 L (2024-2025) — nyeste lovendring, 48 PBL-§§
+2. KDD Lovkommentar plandelen — gratis kommentarutgave, ~150 §§
+3. Nye KDD-uttalelser 2024-2025
+4. Nye Sivilombudet-uttalelser 2024-2025
+5. DiBK veiledning TEK17 — alle 133 §§
+6. DiBK veiledning SAK10 — alle 104 §§
+
+Se `research/rettskilder-analyse-2026-03-15.md` for full analyse.
 
 ## Teknisk stack
 
