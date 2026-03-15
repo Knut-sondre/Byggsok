@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1487,
+    "total_nodes": 1502,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -48,13 +48,13 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 489,
+    "law_sections": 504,
     "law_sections_by_law": {
-      "pbl": 252,
+      "pbl": 267,
       "sak10": 104,
       "tek17": 133
     },
-    "law_sections_with_documents": 270,
+    "law_sections_with_documents": 285,
     "law_sections_without_documents": 219,
     "themes": 53,
     "concepts": 90,
@@ -65,7 +65,7 @@
     "hyperedges": 928,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 352
+    "paragraph_index_sections": 367
   },
   "nodes": [
     {
@@ -16234,6 +16234,23 @@
       "title": "Tiltak som omfattes av byggesaksbestemmelsene",
       "chapter": "kap:pbl-20",
       "has_documents": true,
+      "sub_nodes": [
+        "lov:pbl§20-1-a",
+        "lov:pbl§20-1-b",
+        "lov:pbl§20-1-c",
+        "lov:pbl§20-1-d",
+        "lov:pbl§20-1-e",
+        "lov:pbl§20-1-f",
+        "lov:pbl§20-1-g",
+        "lov:pbl§20-1-gen",
+        "lov:pbl§20-1-h",
+        "lov:pbl§20-1-i",
+        "lov:pbl§20-1-j",
+        "lov:pbl§20-1-k",
+        "lov:pbl§20-1-l",
+        "lov:pbl§20-1-m",
+        "lov:pbl§20-1-n"
+      ],
       "full_text": "Følgende tiltak omfattes av byggesaksbestemmelsene i denne lov:oppføring, tilbygging, påbygging, underbygging eller plassering av bygning, konstruksjon eller anleggvesentlig endring eller vesentlig reparasjon av tiltak som nevnt under bokstav afasadeendringvarig eller tidsbestemt bruksendring, vesentlig utvidelse eller vesentlig endring av tidligere drift av tiltak som nevnt under bokstav ariving av tiltak som nevnt i bokstav aoppføring, endring eller reparasjon av bygningstekniske installasjoneroppdeling eller sammenføyning av bruksenheter i boligeroppføring av innhegning mot vegplassering av skilt- og reklameinnretningerplassering av midlertidige bygninger, konstruksjoner eller anleggvesentlig terrenginngrepanlegg av veg, parkeringsplass og landingsplassopprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, eller opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn ti år, eller matrikkelomforming, arealoverføring, endring av festegrunn eller andre endringer av grenser for matrikkelenheter, jf. matrikkellova, unntatt endringer som bare omfatter eierseksjonerhovedombygging.\n\nDepartementet kan gi forskrifter om hvilke tiltak som omfattes av bestemmelsen.",
       "detected_themes": [
         "bruksendring",
@@ -22460,6 +22477,308 @@
       "full_text": "For tiltak etter § 9-6 første ledd skal det utarbeides en sluttrapport som viser faktisk disponering av avfallet, fordelt på ulike avfallstyper og avfallsmengder. Levering til godkjent avfallsmottak, ombruk eller direkte til gjenvinning skal dokumenteres."
     },
     {
+      "id": "lov:pbl§20-1-a",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "a",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav a",
+      "title": "oppføring, tilbygg, påbygg, underbygg, plassering",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "oppføring",
+        "tilbygg",
+        "påbygg",
+        "underbygg",
+        "plassering",
+        "bygning",
+        "konstruksjon",
+        "anlegg",
+        "nybygg",
+        "garasje",
+        "bod",
+        "uthus",
+        "anneks",
+        "terrasse",
+        "platting",
+        "pergola",
+        "balkong",
+        "veranda",
+        "levegg",
+        "mikrohus",
+        "flytebrygge",
+        "dome",
+        "mesanin"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-b",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "b",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav b",
+      "title": "vesentlig endring eller reparasjon",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "vesentlig endring",
+        "vesentlig reparasjon",
+        "rehabilitering"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-c",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "c",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav c",
+      "title": "fasadeendring",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "fasadeendring",
+        "fasade",
+        "vindu"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-d",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "d",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav d",
+      "title": "bruksendring, vesentlig utvidelse, endring drift",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "bruksendring",
+        "hybel",
+        "boenhet",
+        "utleie",
+        "brukstillatelse",
+        "drift",
+        "asylmottak",
+        "korttidsutleie",
+        "institusjonshjem"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-e",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "e",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav e",
+      "title": "riving",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "riving",
+        "rive",
+        "rivning",
+        "rivingstillatelse"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-f",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "f",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav f",
+      "title": "bygningstekniske installasjoner",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "installasjon",
+        "skorstein",
+        "pipe",
+        "heis",
+        "søppelsug",
+        "solcelle",
+        "ladepunkt",
+        "ladestasjon",
+        "solenergianlegg",
+        "brønn"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-g",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "g",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav g",
+      "title": "oppdeling/sammenføyning bruksenheter",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "oppdeling",
+        "sammenføyning",
+        "bruksenhet"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-gen",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "gen",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 (generell)",
+      "title": "generell søknadsplikt (tverrgående)",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "søknadsplikt",
+        "tiltak",
+        "byggesak"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-h",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "h",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav h",
+      "title": "innhegning mot veg",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "innhegning",
+        "gjerde"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-i",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "i",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav i",
+      "title": "skilt- og reklameinnretninger",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "skilt",
+        "reklame"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-j",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "j",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav j",
+      "title": "midlertidige tiltak",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "midlertidig",
+        "campingvogn",
+        "villavogn",
+        "spikertelt",
+        "husvogn",
+        "fortelt",
+        "kontorvogn",
+        "camping"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-k",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "k",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav k",
+      "title": "vesentlig terrenginngrep",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "terrenginngrep",
+        "fylling",
+        "oppfylling",
+        "graving"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-l",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "l",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav l",
+      "title": "veg, parkering, landingsplass",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "parkering",
+        "parkeringsplass",
+        "veg",
+        "landingsplass",
+        "tennisbane",
+        "landbruksvei",
+        "veganlegg"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-m",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "m",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav m",
+      "title": "eiendom/fradeling/matrikkel",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "fradeling",
+        "festegrunn",
+        "grunneiendom",
+        "anleggseiendom",
+        "punktfeste",
+        "grensejustering",
+        "matrikkel",
+        "arealoverføring",
+        "eiendomsendring",
+        "innløsning"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§20-1-n",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "20-1",
+      "bokstav": "n",
+      "parent": "lov:pbl§20-1",
+      "label": "pbl. § 20-1 bokstav n",
+      "title": "hovedombygging",
+      "chapter": "kap:pbl-20",
+      "keywords": [
+        "hovedombygging"
+      ],
+      "has_documents": true
+    },
+    {
       "id": "data:nml-kap2-prinsipper",
       "type": "law_text",
       "label": "Alminnelige bestemmelser om bærekraftig bruk — naturmangfoldloven §§ 8-12",
@@ -24073,6 +24392,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -24311,6 +24634,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -24461,6 +24788,10 @@
         {
           "id": "lov:tek17§13-9",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -24708,6 +25039,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -24864,6 +25199,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -24965,6 +25304,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-c",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -25048,6 +25395,10 @@
         },
         {
           "id": "lov:pbl§30-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -25275,6 +25626,10 @@
         },
         {
           "id": "lov:pbl§30-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -25554,6 +25909,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -25637,6 +26000,10 @@
         },
         {
           "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -25815,6 +26182,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-b",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -25915,6 +26286,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -26191,6 +26566,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -26723,6 +27102,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -26768,6 +27151,10 @@
         },
         {
           "id": "lov:pbl§21-9",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -26875,6 +27262,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -26975,6 +27366,10 @@
         },
         {
           "id": "lov:pbl§21-9",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -27263,6 +27658,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27309,6 +27708,14 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -27363,6 +27770,14 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -27458,6 +27873,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -27594,6 +28013,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27653,6 +28076,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -27706,6 +28133,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -27775,6 +28206,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -27905,6 +28340,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -27985,6 +28424,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28057,6 +28500,14 @@
         },
         {
           "id": "lov:pbl§31-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-g",
           "relation": "tolker"
         },
         {
@@ -28143,6 +28594,14 @@
         {
           "id": "lov:tek17§12-7",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -28542,6 +29001,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28601,6 +29064,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28633,6 +29100,10 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -28685,6 +29156,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -28740,6 +29215,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28779,6 +29262,10 @@
       "sections": [
         {
           "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -28900,6 +29387,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -29016,6 +29507,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29099,6 +29594,10 @@
         {
           "id": "lov:tek17§11-6",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -29222,6 +29721,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29300,6 +29807,10 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -29402,6 +29913,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29458,6 +29973,10 @@
         },
         {
           "id": "lov:pbl§27-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -29521,6 +30040,10 @@
         {
           "id": "lov:sak10§4-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -29588,6 +30111,10 @@
         {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -29674,6 +30201,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -29748,6 +30279,10 @@
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -30358,6 +30893,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -30562,6 +31101,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -30743,6 +31286,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -30898,6 +31449,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -31004,6 +31559,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-c",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -31097,6 +31660,10 @@
         {
           "id": "lov:tek17§1-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -31227,6 +31794,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-c",
           "relation": "tolker"
         },
         {
@@ -31424,6 +31995,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -31515,6 +32090,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -31801,6 +32380,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -31972,6 +32555,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32065,6 +32652,14 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -32357,6 +32952,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32460,6 +33059,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32514,6 +33117,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32561,6 +33168,10 @@
         {
           "id": "lov:tek17§6-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -32680,6 +33291,10 @@
         {
           "id": "lov:sak10§7-6",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -32876,6 +33491,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-h",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32957,6 +33580,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -33112,6 +33739,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -33181,6 +33812,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -33291,6 +33926,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -33508,6 +34147,10 @@
         },
         {
           "id": "lov:pbl§20-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -33732,6 +34375,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -33807,6 +34454,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -33864,6 +34515,10 @@
         },
         {
           "id": "lov:pbl§27-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -34141,6 +34796,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -34343,6 +35002,14 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -35062,6 +35729,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35281,6 +35952,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35375,6 +36050,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-l",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35437,6 +36116,14 @@
         },
         {
           "id": "lov:pbl§30-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-l",
           "relation": "tolker"
         },
         {
@@ -35553,6 +36240,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-l",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35657,6 +36352,10 @@
         },
         {
           "id": "lov:pbl§26-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -35905,6 +36604,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35988,6 +36691,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-b",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -36635,6 +37342,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -36969,6 +37680,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -37244,6 +37959,10 @@
         {
           "id": "lov:tek17§12-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -37529,6 +38248,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -37610,6 +38333,10 @@
         },
         {
           "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
           "relation": "tolker"
         },
         {
@@ -38123,6 +38850,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -38196,6 +38927,10 @@
         },
         {
           "id": "lov:pbl§28-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -38663,6 +39398,10 @@
         {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-b",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -39854,6 +40593,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39912,6 +40655,10 @@
         },
         {
           "id": "lov:pbl§30-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
           "relation": "tolker"
         },
         {
@@ -39999,6 +40746,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -40129,6 +40880,10 @@
         {
           "id": "lov:sak10§4-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -40583,6 +41338,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -40692,6 +41451,10 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -40859,6 +41622,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -40917,6 +41684,10 @@
         },
         {
           "id": "lov:pbl§26-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -41048,6 +41819,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -41111,6 +41886,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -41205,6 +41984,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -41311,6 +42094,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -41449,6 +42236,10 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -41600,6 +42391,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -41844,6 +42639,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -41942,6 +42741,10 @@
         {
           "id": "lov:sak10§16-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -42139,6 +42942,10 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -42663,6 +43470,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -42891,6 +43702,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -43095,6 +43910,10 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -43340,6 +44159,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -43447,6 +44270,10 @@
         {
           "id": "lov:tek17§1-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -43610,6 +44437,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -43742,6 +44573,14 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -44420,6 +45259,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-l",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -44486,6 +45329,10 @@
         },
         {
           "id": "lov:pbl§27-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -44727,6 +45574,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -45227,6 +46078,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -45299,6 +46158,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -45361,6 +46224,10 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-2",
@@ -45456,6 +46323,10 @@
         {
           "id": "lov:tek17§13-15",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1",
@@ -45555,6 +46426,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -45619,6 +46494,14 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -45693,6 +46576,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-l",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -45762,6 +46653,14 @@
         {
           "id": "lov:sak10§4-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -45954,6 +46853,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -46377,6 +47280,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -46473,6 +47380,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -46637,6 +47548,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -46743,6 +47658,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -46911,6 +47830,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -47221,6 +48144,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -47435,6 +48362,10 @@
         {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -48268,6 +49199,10 @@
         },
         {
           "id": "lov:pbl§31-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-e",
           "relation": "tolker"
         },
         {
@@ -49390,6 +50325,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -49622,6 +50561,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -51636,6 +52579,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -51826,6 +52773,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -51960,6 +52911,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
           "relation": "tolker"
         },
         {
@@ -52317,6 +53276,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-h",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-l",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -52425,6 +53392,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-h",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -52467,6 +53442,10 @@
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -52537,6 +53516,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -52598,6 +53581,10 @@
         },
         {
           "id": "lov:pbl§28-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -52686,6 +53673,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
@@ -52919,6 +53910,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -52975,6 +53970,10 @@
         },
         {
           "id": "lov:pbl§21-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -53041,6 +54040,10 @@
         },
         {
           "id": "lov:pbl§21-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -53701,6 +54704,10 @@
         },
         {
           "id": "lov:pbl§4-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -54529,6 +55536,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -54641,6 +55652,10 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1",
@@ -54974,6 +55989,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -55034,6 +56053,10 @@
         },
         {
           "id": "lov:pbl§33-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -55950,6 +56973,10 @@
         },
         {
           "id": "lov:pbl§21-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -57676,6 +58703,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-e",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -57747,6 +58778,10 @@
         },
         {
           "id": "lov:pbl§32-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
         },
         {
@@ -60265,6 +61300,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -60657,6 +61696,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
         },
         {
           "id": "lov:sak10§2-1",
@@ -61310,6 +62353,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -61571,6 +62618,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -61788,6 +62839,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
         },
         {
           "id": "lov:sak10§19-1",
@@ -62245,6 +63300,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -62619,6 +63678,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -62686,6 +63749,10 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
           "relation": "veileder"
         },
         {
@@ -62802,6 +63869,10 @@
         },
         {
           "id": "lov:pbl§32-5",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-1-i",
           "relation": "veileder"
         },
         {
@@ -63193,6 +64264,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§20-1-gen",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -63227,6 +64302,10 @@
         },
         {
           "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "anvender"
         },
         {
@@ -63319,6 +64398,10 @@
         },
         {
           "id": "lov:pbl§32-9",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1-gen",
           "relation": "anvender"
         },
         {
@@ -63967,6 +65050,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§20-1-n",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -64080,6 +65167,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§20-1-a",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -64160,6 +65251,10 @@
         },
         {
           "id": "lov:pbl§32-9",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
           "relation": "anvender"
         },
         {
@@ -64276,6 +65371,10 @@
       "sections": [
         {
           "id": "lov:pbl§20-1",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
           "relation": "anvender"
         },
         {
@@ -64675,6 +65774,10 @@
         },
         {
           "id": "lov:pbl§20-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
           "relation": "anvender"
         },
         {
@@ -72974,6 +74077,232 @@
       "dok:data:kdd-2024-24-2400-2",
       "dok:data:kdd-2024-24-4458",
       "dok:data:kdd-2024-24_4458"
+    ],
+    "lov:pbl§20-1-gen": [
+      "data:h-1-10-byggesaksdelen",
+      "data:h-20-95-samlerundskriv",
+      "data:hr-2010-412-a",
+      "data:hr-2015-1092-a",
+      "data:hr-2020-1353-a",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2010-",
+      "dok:data:kdd-2010-10-2102-3",
+      "dok:data:kdd-2011-11-751-2",
+      "dok:data:kdd-2011-11-975-2",
+      "dok:data:kdd-2013-13-1672-2",
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2014-14-1799-1",
+      "dok:data:kdd-2014-14-4385-2",
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2014-14-7246-2",
+      "dok:data:kdd-2014-14_1637",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3336-2",
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:kdd-2017-17-1539-2",
+      "dok:data:kdd-2017-17-4308-2",
+      "dok:data:kdd-2017-17-4867-2",
+      "dok:data:kdd-2018-18-1851-2",
+      "dok:data:kdd-2018-18-5118-2",
+      "dok:data:kdd-2019-19-1117-2",
+      "dok:data:kdd-2019-19-1277-6",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2022-22-5998-3",
+      "dok:data:kdd-2022-22-6880-2",
+      "dok:data:kdd-2023-23-4688-3",
+      "dok:data:kdd-2023-23-931-2",
+      "dok:data:kdd-2024-24-183-4",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2024-24_3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077776",
+      "dok:data:somb-2009-1191",
+      "dok:data:somb-2010-14",
+      "dok:data:somb-2011-1412",
+      "dok:data:somb-2011-1482",
+      "dok:data:somb-2011-1557b",
+      "dok:data:somb-2011-709",
+      "dok:data:somb-2013-964, 2013-1686 og 2013-1687",
+      "dok:data:somb-2015-3269",
+      "dok:data:somb-2015-8",
+      "dok:data:somb-2015-947",
+      "dok:data:somb-2016-713",
+      "dok:data:somb-2019-1839",
+      "dok:data:somb-2022-1387",
+      "dok:data:somb-2024-682"
+    ],
+    "lov:pbl§20-1-f": [
+      "data:h-4-21-ladepunkter",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-3055-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id650376"
+    ],
+    "lov:pbl§20-1-i": [
+      "data:h-50-93-skilt-reklame"
+    ],
+    "lov:pbl§20-1-n": [
+      "data:lb-2020-19894"
+    ],
+    "lov:pbl§20-1-a": [
+      "data:le-2015-186577",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-1934-2",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2014-14-6352-3",
+      "dok:data:kdd-2015-15-3516-2",
+      "dok:data:kdd-2015-15-4686-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2021-21-2929-3",
+      "dok:data:kdd-2021-21-4304-2",
+      "dok:data:kdd-2021-21-4613-2",
+      "dok:data:kdd-2021-21-593-3",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-2520-2",
+      "dok:data:kdd-2022-22-3006",
+      "dok:data:kdd-2022-22-3796-3",
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2022-22_3006",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:sak10-id2989935",
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2010-3197"
+    ],
+    "lov:pbl§20-1-d": [
+      "data:lf-2024-88140",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:kdd-2012-12_5919",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2016-16-603-2",
+      "dok:data:kdd-2017-17-3912-2",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-6544-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id2960496",
+      "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348",
+      "dok:data:sak10-id3017031"
+    ],
+    "lov:pbl§20-1-m": [
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2011-11-988-2",
+      "dok:data:kdd-2012-12-5919",
+      "dok:data:kdd-2012-12_5919",
+      "dok:data:kdd-2013-13-1170-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-4467-4",
+      "dok:data:kdd-2015-15-3058-22",
+      "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2015-15_3058-22",
+      "dok:data:kdd-2016-16-5325-2",
+      "dok:data:kdd-2017-17-1557-2",
+      "dok:data:kdd-2017-17_1557-2",
+      "dok:data:kdd-2020-20-6272-4",
+      "dok:data:kdd-2022-22-1002-2",
+      "dok:data:kdd-2022-22-1813-9",
+      "dok:data:kdd-2022-22-5204-4",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2023-23_1487",
+      "dok:data:kdd-2024-24-1787",
+      "dok:data:kdd-2024-24-562",
+      "dok:data:kdd-2024-24_1787",
+      "dok:data:kdd-2024-24_562",
+      "dok:data:kdd-2024-24_797",
+      "dok:data:sak10-id2971041",
+      "dok:data:somb-2009-1608",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2010-2416"
+    ],
+    "lov:pbl§20-1-b": [
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2020-20-2310-2"
+    ],
+    "lov:pbl§20-1-j": [
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-1518",
+      "dok:data:kdd-2014-14-1518-6",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2014-14_1518",
+      "dok:data:kdd-2017-17-5351-2",
+      "dok:data:kdd-2017-17_5351-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2021-21-5812-2",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:kdd-2022-22-6745-2",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2023-23_1487",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:kdd-2024-24_2555",
+      "dok:data:sak10-id650376",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2013-2962"
+    ],
+    "lov:pbl§20-1-k": [
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:somb-2017-839"
+    ],
+    "lov:pbl§20-1-c": [
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-3480-3"
+    ],
+    "lov:pbl§20-1-h": [
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:somb-2009-767",
+      "dok:data:somb-2010-108"
+    ],
+    "lov:pbl§20-1-g": [
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id3005348"
+    ],
+    "lov:pbl§20-1-l": [
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:kdd-2024-24_1648",
+      "dok:data:kdd-2024-24_2555",
+      "dok:data:sak10-id2971041",
+      "dok:data:somb-2009-767"
+    ],
+    "lov:pbl§20-1-e": [
+      "dok:data:somb-2012-1175",
+      "dok:data:somb-2022-6138"
     ]
   }
 }

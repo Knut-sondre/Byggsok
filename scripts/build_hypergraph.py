@@ -1859,6 +1859,161 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+_BOKSTAV_LABELS = {
+    "a": "oppføring, tilbygg, påbygg, underbygg, plassering",
+    "b": "vesentlig endring eller reparasjon",
+    "c": "fasadeendring",
+    "d": "bruksendring, vesentlig utvidelse, endring drift",
+    "e": "riving",
+    "f": "bygningstekniske installasjoner",
+    "g": "oppdeling/sammenføyning bruksenheter",
+    "h": "innhegning mot veg",
+    "i": "skilt- og reklameinnretninger",
+    "j": "midlertidige tiltak",
+    "k": "vesentlig terrenginngrep",
+    "l": "veg, parkering, landingsplass",
+    "m": "eiendom/fradeling/matrikkel",
+    "n": "hovedombygging",
+    "gen": "generell søknadsplikt (tverrgående)",
+}
+
+_BOKSTAV_KEYWORDS = {
+    "a": ["oppføring", "tilbygg", "påbygg", "underbygg", "plassering", "bygning",
+           "konstruksjon", "anlegg", "nybygg", "garasje", "bod", "uthus", "anneks",
+           "terrasse", "platting", "pergola", "balkong", "veranda", "levegg",
+           "mikrohus", "flytebrygge", "dome", "mesanin"],
+    "b": ["vesentlig endring", "vesentlig reparasjon", "rehabilitering"],
+    "c": ["fasadeendring", "fasade", "vindu"],
+    "d": ["bruksendring", "hybel", "boenhet", "utleie", "brukstillatelse",
+           "drift", "asylmottak", "korttidsutleie", "institusjonshjem"],
+    "e": ["riving", "rive", "rivning", "rivingstillatelse"],
+    "f": ["installasjon", "skorstein", "pipe", "heis", "søppelsug",
+           "solcelle", "ladepunkt", "ladestasjon", "solenergianlegg", "brønn"],
+    "g": ["oppdeling", "sammenføyning", "bruksenhet"],
+    "h": ["innhegning", "gjerde"],
+    "i": ["skilt", "reklame"],
+    "j": ["midlertidig", "campingvogn", "villavogn", "spikertelt",
+           "husvogn", "fortelt", "kontorvogn", "camping"],
+    "k": ["terrenginngrep", "fylling", "oppfylling", "graving"],
+    "l": ["parkering", "parkeringsplass", "veg", "landingsplass",
+           "tennisbane", "landbruksvei", "veganlegg"],
+    "m": ["fradeling", "festegrunn", "grunneiendom", "anleggseiendom",
+           "punktfeste", "grensejustering", "matrikkel", "arealoverføring",
+           "eiendomsendring", "innløsning"],
+    "n": ["hovedombygging"],
+    "gen": ["søknadsplikt", "tiltak", "byggesak"],
+}
+
+
+def inject_bokstav_subnodes(
+    nodes: dict, hyperedges: list, paragraph_index: dict
+) -> int:
+    """Create §20-1 bokstav sub-nodes and link documents to them.
+
+    Reads data/pbl_20_1_bokstav_mapping.yaml for doc→bokstav mapping.
+    Creates sub-nodes (type=law_section_sub) for each bokstav.
+    Adds sub-node section refs to document hyperedges.
+    Updates paragraph_index with sub-node entries.
+
+    Returns number of sub-node edges created.
+    """
+    mapping_path = DATA_DIR / "pbl_20_1_bokstav_mapping.yaml"
+    if not mapping_path.exists():
+        print("  WARN: pbl_20_1_bokstav_mapping.yaml not found, skipping §20-1 sub-nodes",
+              file=sys.stderr)
+        return 0
+
+    with open(mapping_path, "r", encoding="utf-8") as f:
+        mapping = yaml.safe_load(f)
+
+    if not mapping:
+        return 0
+
+    parent_id = "lov:pbl§20-1"
+    parent_node = nodes.get(parent_id)
+    if not parent_node:
+        print("  WARN: lov:pbl§20-1 node not found, skipping sub-nodes",
+              file=sys.stderr)
+        return 0
+
+    # Build edges-by-doc index
+    edges_by_doc = {}
+    for edge in hyperedges:
+        edges_by_doc[edge["document"]] = edge
+
+    # Create sub-nodes
+    sub_node_ids = []
+    for letter, label in _BOKSTAV_LABELS.items():
+        sub_id = f"lov:pbl§20-1-{letter}"
+        sub_node_ids.append(sub_id)
+        nodes[sub_id] = {
+            "id": sub_id,
+            "type": "law_section_sub",
+            "law": "pbl",
+            "section": "20-1",
+            "bokstav": letter,
+            "parent": parent_id,
+            "label": f"pbl. § 20-1 bokstav {letter}" if letter != "gen" else "pbl. § 20-1 (generell)",
+            "title": label,
+            "chapter": "kap:pbl-20",
+            "keywords": _BOKSTAV_KEYWORDS.get(letter, []),
+            "has_documents": False,  # Updated below
+        }
+
+    # Update parent node with sub-node list
+    parent_node["sub_nodes"] = sorted(sub_node_ids)
+
+    # Link documents to sub-nodes
+    edges_created = 0
+    for doc_id, letters in mapping.items():
+        if not isinstance(letters, list):
+            letters = [letters]
+
+        edge = edges_by_doc.get(doc_id)
+        if not edge:
+            continue
+
+        for letter in letters:
+            sub_id = f"lov:pbl§20-1-{letter}"
+            if sub_id not in nodes:
+                continue
+
+            # Add sub-node to hyperedge sections (same relation as parent)
+            # Find the relation type from the parent section entry
+            relation = "tolker"  # default
+            for sec in edge.get("sections", []):
+                sec_id = sec["id"] if isinstance(sec, dict) else sec
+                if sec_id == parent_id:
+                    relation = sec.get("relation", "tolker") if isinstance(sec, dict) else "tolker"
+                    break
+
+            # Check if sub-node already in sections
+            existing_ids = {(s["id"] if isinstance(s, dict) else s) for s in edge.get("sections", [])}
+            if sub_id not in existing_ids:
+                edge["sections"].append({"id": sub_id, "relation": relation})
+                edges_created += 1
+
+            # Update paragraph_index
+            paragraph_index.setdefault(sub_id, [])
+            if doc_id not in paragraph_index[sub_id]:
+                paragraph_index[sub_id].append(doc_id)
+
+            # Mark sub-node as having documents
+            nodes[sub_id]["has_documents"] = True
+
+    # Sort paragraph_index entries
+    for sub_id in sub_node_ids:
+        if sub_id in paragraph_index:
+            paragraph_index[sub_id] = sorted(set(paragraph_index[sub_id]))
+
+    # Stats
+    sub_with_docs = sum(1 for sid in sub_node_ids if nodes[sid].get("has_documents"))
+    print(f"  §20-1 bokstav sub-nodes: {len(sub_node_ids)} created, "
+          f"{sub_with_docs} with documents, {edges_created} edges added")
+
+    return edges_created
+
+
 def inject_lovdata_texts(nodes: dict):
     """Load Lovdata section texts and add full_text to law_section nodes.
 
@@ -2427,6 +2582,9 @@ def build_hypergraph():
         if structure:
             inject_law_structure(structure, nodes, paragraph_index)
 
+    # --- §20-1 bokstav sub-nodes ---
+    inject_bokstav_subnodes(nodes, hyperedges, paragraph_index)
+
     # --- Lovdata full_text injection ---
     inject_lovdata_texts(nodes)
 
@@ -2483,7 +2641,7 @@ def build_hypergraph():
             src = n.get("law_source", "unknown")
             by_source[src] = by_source.get(src, 0) + 1
 
-    law_sections = [n for n in node_list if n["type"] == "law_section"]
+    law_sections = [n for n in node_list if n["type"] in ("law_section", "law_section_sub")]
     chapters_list = [n for n in node_list if n["type"] == "chapter"]
     by_law_sections = {}
     by_law_chapters = {}
