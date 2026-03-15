@@ -1476,7 +1476,7 @@ class HypergraphQuery:
             "veileder": 1,
             "anvender": 1.8,
             "refererer": 0,
-            "forarbeid-til": 2,
+            "forarbeid-til": 2.5,
         }
 
         # Contextual boost: "utfyller" gets weight 3 when the section is
