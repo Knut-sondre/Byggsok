@@ -1,4 +1,4 @@
-# Pickup-prompt: §20-1 bokstav-oppdeling + søkeforbedring (Fase 3B, sesjon 6)
+# Pickup-prompt: Søkeforbedring (Fase 3B, sesjon 7)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -12,36 +12,40 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 
 ## Hva er gjort
 
-Hypergrafen har 1487 noder (627 dokumenter, 489 §§, 54 rettspraksis,
-21 rundskriv, 8 forarbeider) og 928 hyperkanter. Benchmarken har
-103 cases med 325 gold docs (auditert 2026-03-15). Alle Eckhoff-kilder
-er LLM-klassifisert med ratio decidendi §-koblinger.
+Hypergrafen har 1502 noder (627 dokumenter, 489 §§, 15 §20-1 sub-noder,
+54 rettspraksis, 21 rundskriv, 8 forarbeider) og 1124 hyperkanter.
+Benchmarken har 103 cases med 325 gold docs (auditert 2026-03-15).
+Alle Eckhoff-kilder er LLM-klassifisert med ratio decidendi §-koblinger.
 
-### Fase 3B sesjon 5 — gjennomført 2026-03-15
+### Fase 3B sesjon 6 — gjennomført 2026-03-15
 
-3 eksperimenter kjørt, 3 beholdt, 0 revertert:
+§20-1 bokstav-oppdeling implementert (Oppgave 3 fra forrige prompt):
 
-| # | Eksperiment | Resultat | Beslutning |
-|---|-------------|----------|------------|
-| 24 | Case 67 gold doc refresh (Fase 3A) | recall 0.000→0.500, kdd-22-2504-4 erstattet med prop-99 | BEHOLDT |
-| 25 | Eval limit 15→18 | Case 4 recall 0.857→1.000, eckhoff +0.007 | BEHOLDT |
-| 26 | Tema-berikelse i BM25 for Eckhoff-kilder | Case 15 recall 0.750→1.000, eckhoff +0.025 | BEHOLDT |
+| Komponent | Detaljer |
+|-----------|---------|
+| Sub-noder | 15 stk (bokstav a-n + gen) med type `law_section_sub` |
+| Mapping | 173 docs klassifisert via regex+keyword → `data/pbl_20_1_bokstav_mapping.yaml` |
+| Build | `inject_bokstav_subnodes()` i build_hypergraph.py |
+| Query | Boost 1.25× for matchende sub-noder, 0.80× demotion for ikke-matchende |
+| Effekt | eckhoff 0.617→0.619, recall stabil 0.986, ingen regresjoner |
+| Case 67 | Uendret (0.500) — somb-2022-6138 er på rank ~28, sub-node boost alene løfter ikke nok |
+| Fase 2 | Bokstav a har 30 docs (>25 trigger), MEN ingen benchmark-dilution → **ikke nødvendig** |
 
 ### Aktuelle metrikker
 
-| Metrikk | Sesjon 3 | Sesjon 4 | Sesjon 5 (nå) |
+| Metrikk | Sesjon 4 | Sesjon 5 | Sesjon 6 (nå) |
 |---------|----------|----------|---------------|
-| recall | 0.973 | ~0.973 | **0.986** |
-| eckhoff_score | 0.529 | ~0.529 | **0.613** |
-| Eckhoff snitt-dybde | 2.29 | 2.69 | **2.69** |
-| §§ med ≥3 kildetyper | 40.1% | — | **49.9%** |
-| Cases med recall < 1.0 | 7 | 4 | **4** |
+| recall | ~0.973 | 0.986 | **0.986** |
+| eckhoff_score | ~0.529 | 0.613 | **0.619** |
+| Eckhoff snitt-dybde | 2.69 | 2.69 | **2.69** |
+| §§ med ≥3 kildetyper | — | 49.9% | **49.9%** |
+| Cases med recall < 1.0 | 4 | 4 | **4** |
 
 ### Gjenværende gap-cases
 
 | Case | Recall | Seksjoner | Tema | Rotårsak |
 |------|--------|-----------|------|----------|
-| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 drukner i §20-1 (173 docs) |
+| 67 | 0.500 | §20-1, §20-5 | søknadsplikt/riving | somb-2022-6138 rank ~28, sub-node boost 1.25× utilstrekkelig |
 | 6 | 0.667 | §31-2, §31-4 | eksisterende bygg | lb-2020-19894 utenfor limit=18 |
 | 47 | 0.667 | §12-4, §12-1 | plankonflikt | somb-2023-5332 displasert av rt-2000-1066 |
 | 89 | 0.750 | §29-1, §23-1 | byggfeil/ansvar | prop-122 ikke i topp 25 |
@@ -50,8 +54,7 @@ Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
 
 ## Oppgave: Tre forbedringsområder
 
-Jobb gjennom dem i rekkefølge. Oppgave 3 (§20-1-oppdeling) er den
-mest arkitekturelt viktige og bør prioriteres.
+Jobb gjennom dem i rekkefølge.
 
 ---
 
@@ -82,125 +85,42 @@ gode søkeresultater men smalt gold doc-utvalg.
 
 ---
 
-### 3. §20-1 bokstav-oppdeling (løser dilution) — HOVEDOPPGAVE
+### 3. §20-1 bokstav a sub-splitting
 
-**Problemet:** §20-1 har 173 dokumenter koblet til én node. Et spørsmål
-om riving (bokstav e, ~5 docs) konkurrerer med bruksendring (d, ~20 docs),
-eiendom/fradeling (m, ~20 docs), og generelle søknadsplikt-docs (~35 docs).
-Case 67 feiler direkte pga dette.
+**Bakgrunn:** Bokstav a har 30 docs (29 KDD/somb + 1 dom) — allerede
+den største bokstaven. Oppføring/tilbygg er den vanligste tiltakstypen,
+så dette vil vokse mest når nye dokumenttyper legges til (DiBK-veiledere,
+flere dommer, forarbeider). Sub-splitting bør gjøres proaktivt.
 
-**Strategi: Bokstav-nivå først, deretter adaptiv sub-splitting.**
+**Sub-noder (fra PBL-teksten):**
 
-DiBK-kategorier (~55 stk) er for granulerte for rettskildesøk med
-dagens dokumentmengde (173 docs / 55 kat = 3 docs snitt, mange tomme).
-DiBK-kategorier er planlagt som langsiktig utbygging (se TASKS.md).
+| Sub-node | Tiltakstype | Nøkkelord |
+|----------|-------------|-----------|
+| lov:pbl§20-1-a-oppforing | oppføring av bygning | nybygg, bolig, hytte, fritidsbolig |
+| lov:pbl§20-1-a-tilbygg | tilbygging, påbygging, underbygging | tilbygg, påbygg, underbygg, utvidelse |
+| lov:pbl§20-1-a-konstruksjon | konstruksjon (ikke bygning) | konstruksjon, mur, gjerde, brygge |
+| lov:pbl§20-1-a-anlegg | anlegg | anlegg, vei, parkering |
+| lov:pbl§20-1-a-plassering | plassering (midlertidig oppstilling) | plassering, campingvogn, container |
 
-#### Fase 1: Bokstav-oppdeling (14 + 1 sub-noder)
+**Implementasjon:**
+1. Klassifiser 30 bokstav-a docs til sub-noder (keyword + LLM)
+2. Oppdater `data/pbl_20_1_bokstav_mapping.yaml` med sub-labels
+3. Utvid `inject_bokstav_subnodes()` til å støtte nivå-2 sub-noder
+4. Rebuild og mål effekt
 
-Opprett sub-noder som følger lovens egen struktur:
+---
 
-```
-lov:pbl§20-1 (parent, beholder eksisterende kanter)
-    ├── lov:pbl§20-1-a  oppføring, tilbygg, påbygg, underbygg, plassering
-    ├── lov:pbl§20-1-b  vesentlig endring eller reparasjon
-    ├── lov:pbl§20-1-c  fasadeendring
-    ├── lov:pbl§20-1-d  bruksendring, vesentlig utvidelse, endring drift
-    ├── lov:pbl§20-1-e  riving
-    ├── lov:pbl§20-1-f  bygningstekniske installasjoner
-    ├── lov:pbl§20-1-g  oppdeling/sammenføyning bruksenheter
-    ├── lov:pbl§20-1-h  innhegning mot veg
-    ├── lov:pbl§20-1-i  skilt- og reklameinnretninger
-    ├── lov:pbl§20-1-j  midlertidige tiltak
-    ├── lov:pbl§20-1-k  vesentlig terrenginngrep
-    ├── lov:pbl§20-1-l  veg, parkering, landingsplass
-    ├── lov:pbl§20-1-m  eiendom/fradeling/matrikkel
-    ├── lov:pbl§20-1-n  hovedombygging
-    └── lov:pbl§20-1-gen generell søknadsplikt (tverrgående docs)
-```
+### Case 67 — videre strategi
 
-**Implementasjonstrinn:**
+Sub-node bokstav-oppdeling er implementert men løser ikke Case 67 alene.
+somb-2022-6138 er på rank ~28 med 173 konkurrerende docs. Mulige
+neste steg:
 
-##### Trinn 1: Definer sub-noder i pbl_struktur.yaml
-Legg til sub-noder under §20-1 med label, title og keywords per
-bokstav. Disse brukes av build_hypergraph.py.
-
-##### Trinn 2: Klassifiser 173 dokumenter til bokstav
-Tre-stegs klassifisering:
-
-a) **Automatisk (regex):** ~15 docs har eksplisitt "bokstav X" i tittel.
-   Parse disse direkte. 100% accuracy.
-
-b) **Keyword-inferens:** Bruk tydelige nøkkelord fra tittel:
-   - "riv*" → bokstav e
-   - "bruksendring" → bokstav d
-   - "fradeling", "festegrunn", "grunneiendom" → bokstav m
-   - "skorstein", "heis", "installasjon" → bokstav f
-   - "midlertidig" → bokstav j
-   - "skilt", "reklame" → bokstav i
-   - "innhegning", "gjerde" → bokstav h
-   - "terrenginngrep" → bokstav k
-   - "hovedombygging" → bokstav n
-   ~80% accuracy, dekker ~20-30% av docs.
-
-c) **LLM-klassifisering:** For resterende ~100 docs, bruk LLM
-   (Claude Haiku) til å lese tittel + sammendrag + law_sections og
-   velge bokstav(er). Multi-label: et dokument kan tilhøre flere
-   bokstaver. Docs som er genuint generelle → `gen`.
-
-**VIKTIG:** Dokumenter kobles til sub-node I TILLEGG TIL parent
-§20-1. Ikke fjern eksisterende kanter.
-
-##### Trinn 3: Oppdater build_hypergraph.py
-- Les bokstav-klassifisering fra et mapping-dokument
-  (f.eks. `data/pbl_20_1_bokstav_mapping.yaml`)
-- Opprett sub-noder i grafen med type `law_section_sub`
-- Opprett kanter fra dokumenter til sub-noder
-- Behold eksisterende kanter til parent `lov:pbl§20-1`
-
-##### Trinn 4: Oppdater resolve_question_broad()
-Når §20-1 er blant klassifiserte seksjoner:
-1. Ekspander til alle sub-noder
-2. Match keywords fra spørsmålet mot sub-node labels
-3. Boost treff på matchende sub-node (f.eks. "riving" → +e)
-4. Inkluder alltid `gen`-noden (generelle docs er alltid relevante)
-5. Dokumenter fra ikke-matchende sub-noder får redusert score
-
-##### Trinn 5: Mål effekt
-- Sett baseline FØR endring
-- Rebuild hypergraf
-- Kjør eckhoff_judge.py
-- Spesielt: sjekk Case 67 recall (mål: 0.500→1.000)
-- Sjekk at andre cases ikke regrederer
-
-**Forventet effekt:** Case 67 søk for "riving av garasje" treffer
-`lov:pbl§20-1-e` (~5 docs) + `lov:pbl§20-1-gen` (~35 docs) = ~40 docs
-i stedet for 173. somb-2022-6138 rangeres topp 5-10.
-
-#### Fase 2: Sub-splitting av bokstav a (kun hvis nødvendig)
-
-**Trigger:** Etter fase 1 — kun hvis bokstav a fortsatt har >25 docs
-OG dette fører til målbar dilution i benchmark.
-
-Splitt bokstav a i ~5 sub-noder basert på PBL-teksten:
-
-| Sub-node | Tiltakstype |
-|----------|-------------|
-| lov:pbl§20-1-a-oppforing | oppføring av bygning |
-| lov:pbl§20-1-a-tilbygg | tilbygging, påbygging, underbygging |
-| lov:pbl§20-1-a-konstruksjon | konstruksjon (ikke bygning) |
-| lov:pbl§20-1-a-anlegg | anlegg |
-| lov:pbl§20-1-a-plassering | plassering (midlertidig oppstilling) |
-
-Klassifiser bokstav-a-docs med LLM. Mål effekt som i fase 1.
-
-#### DiBK-kategorier — langsiktig plan (ikke denne sesjonen)
-
-DiBK-kategoriene (~55 stk) er dokumentert i TASKS.md under
-"DiBK tiltakskategorier — Langsiktig utbyggingsplan". De planlegges
-i tre faser:
-A) Keyword-matching via begreps-noder (etter bokstav-oppdeling)
-B) DiBK-veileder-kobling (etter DiBK-innhenting)
-C) Brukervennlig navigasjon/filtrering (UI-fase)
+1. **Sterkere sub-node-kanal** — bruk sub-node som egen RRF-kanal
+   (ikke bare boost/demotion) for å gi matched-docs separat rangering
+2. **Gold doc review** — vurder om Case 67 gold docs er optimale
+3. **Direkte keyword-boost** — "riving" i spørsmål → boost docs med
+   "riv" i tittel/sammendrag uavhengig av sub-node
 
 ---
 
@@ -226,12 +146,12 @@ For HVERT eksperiment:
 
 | Fil | Innhold |
 |-----|---------|
-| byggsok/hypergraph_query.py | Søkemotor (vekter, RRF, Eckhoff-injeksjon, tema-BM25) |
-| scripts/build_hypergraph.py | Grafbygging (§-parsing, kantopprettelse) |
+| byggsok/hypergraph_query.py | Søkemotor (vekter, RRF, Eckhoff-injeksjon, sub-node boost, tema-BM25) |
+| scripts/build_hypergraph.py | Grafbygging (§-parsing, bokstav-subnoder, kantopprettelse) |
 | scripts/eckhoff_judge.py | Evaluering (--set-baseline, limit=18) |
 | tests/test_broad_benchmark.py | 103 cases med gold docs |
 | results/eckhoff_baseline.json | Baseline for sammenligning |
-| data/pbl_struktur.yaml | PBL paragrafstruktur (utvides med sub-noder) |
+| data/pbl_20_1_bokstav_mapping.yaml | §20-1 dokument→bokstav mapping (173 docs) |
 | tasks/lessons.md | Lessons learned |
 | CLAUDE.md | Prosjektkontekst og konvensjoner |
 | TASKS.md | Oppgaveoversikt (inkl. DiBK langsiktig plan) |
