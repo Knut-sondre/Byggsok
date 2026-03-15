@@ -61,7 +61,7 @@
 | 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-11 ferdig, eckhoff 0.529→0.670, recall 0.973→0.985) |
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 3d | §20-1 reklassifisering gen→spesifikk | ✅ Ferdig (49→33 gen-only, 6 korreksjoner, sesjon 13) |
-| 3e | Rettspraksis-kanter fra frontmatter | **Neste** (54 dommer med 0 hyperkanter) |
+| 3e | Rettspraksis-kanter fra frontmatter | ✅ Ferdig (54 dommer, snitt 4.2 §§/dom, 0 uten kanter) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -130,28 +130,18 @@ Resultat: 33 → 13 frakoblet, 246/259 (95%) med lovkobling.
 De gjenstående 13 er genuint ikke-PBL-saker (naturforvaltning, motorvogn,
 eiendomsskatt osv.) og er korrekt uten PBL-tilknytning.
 
-#### 3E. Rettspraksis-kanter fra frontmatter [Høy prioritet — NESTE]
+#### 3E. Rettspraksis-kanter fra frontmatter ✅ FERDIG
 
-54 rettspraksis-noder har 0 hyperkanter i grafen. De eksisterer i
-`_paragraph_index` (og finnes via paragraph-ref-søk), men har ingen
-graf-kanter — selv om frontmatter har `related`-felt.
+Alle 54 rettspraksis-noder har hyperkanter via `process_data_tree()`.
+Frontmatter `related`-felt resolves til `lov:pbl§X-Y` via
+`_resolve_related_to_section_ids()`. Snitt 4.2 seksjoner per dom.
+Ingen rettspraksis med 0 kanter (verifisert sesjon 15).
 
-- **Problem**: `build_hypergraph.py` oppretter ikke kanter fra rettspraksis
-  `related`-felt. Dokumenter som `hr-2010-412-a` har `related: [pbl-20-1]`
-  men ingen hyperkant til `lov:pbl§20-1`.
-- **Effekt**: Rettspraksis finnes kun via paragraph_index, ikke graf-traversering.
-  Dette begrenser rettspraksis-dekning i søkeresultater.
-- **Metode**: Utvid `build_hypergraph.py` til å parse `related`-felt for
-  rettspraksis og opprette `tolker`/`anvender`-hyperkanter.
-- **Forventet**: Dramatisk forbedring av rettspraksis-dekning (58→100+ §§).
+#### 2H. Kryssreferanse-resolusjon ✅ FERDIG
 
-#### 2H. Kryssreferanse-resolusjon [Middels prioritet]
-
-53 §§ har `jf. §`-referanser i lovteksten som ikke er koblet som
-kanter i grafen.
-
-- **Metode**: Parse `full_text` for `jf. §`-mønstre → nye kanter
-- **Effekt**: Bedre graf-traversering ved spørsmålsoppslag
+146 `law_cross_reference`-kanter opprettet i `enrich_sections_from_fulltext()`.
+Parser §-refs (inkl. jf. §, SAK10, TEK17) fra lovtekst-noder.
+Implementert i build_hypergraph.py linje 2228-2244.
 
 #### 2I. Tema-konsistens [Lav prioritet]
 
@@ -268,7 +258,9 @@ Syntetiserer forarbeider, rettspraksis og tolkningsuttalelser.
 
 - **Kilde:** regjeringen.no (HTML, kapittelvis)
 - **Endelig plassering:** `data/lovkommentar/` (ny mappe)
-- **Status:** Ikke startet
+- **Status:** Infrastruktur opprettet (sesjon 15). `_index.yaml` med 16 kapitler
+  og `scripts/fetch_lovkommentar.py` klart. Krever direkte tilgang til
+  regjeringen.no (blokkert av proxy i cloud-miljø).
 - **Impact:** +~150 §§ med rik, syntetisert lovtolkning
 
 ### Prioritet 3: Nye KDD-uttalelser 2024-2025 [Lavt arbeid]

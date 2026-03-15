@@ -398,15 +398,27 @@ et korrekt signal.
 **Regel:** Når en endring du tror er korrekt gir regresjon, sjekk
 premissene dine før du antar at benchmarken er feil.
 
-## 2026-03-15: 54 rettspraksis har 0 hyperkanter
+## 2026-03-15: 54 rettspraksis har 0 hyperkanter — KORRIGERT
 
-**Problem:** Alle 54 rettspraksis-noder eksisterer i `_paragraph_index`
-men har 0 hyperkanter i grafen. Frontmatter har `related`-felt
-(f.eks. `related: [pbl-20-1, pbl-20-2]`) men `build_hypergraph.py`
-oppretter ikke kanter fra disse.
+**Opprinnelig notat:** Antok at rettspraksis hadde 0 hyperkanter. Verifisering
+(sesjon 15) viser at dette var feil — `process_data_tree()` oppretter kanter
+fra frontmatter `related`-felt for alle 54 rettspraksis. Snitt 4.2 seksjoner/dom.
 
-**Konsekvens:** Rettspraksis finnes via paragraph_index-søk men ikke via
-graf-traversering. Dette begrenser rettspraksis-dekning.
+**Lærdom:** Verifiser alltid antakelser fra TASKS.md/lessons.md mot faktisk
+hypergraph.json-data før du starter implementering.
 
-**Neste steg:** Fiks `build_hypergraph.py` til å opprette hyperkanter
-fra rettspraksis frontmatter `related`-felt.
+## 2026-03-15: Cloud-proxy blokkerer regjeringen.no
+
+**Problem:** Claude Code cloud-miljøet har en egress-proxy som blokkerer
+tilgang til regjeringen.no, sivilombudet.no, dibk.no og de fleste norske
+offentlige nettsteder. Kun dev-relaterte domener (github.com, pypi.org etc.)
+er whitelistet.
+
+**Konsekvens:** Rettskildeinnhenting (P1-P4, P6) kan ikke gjøres fra cloud-
+miljøet. WebSearch fungerer for metadata, men ikke for å hente fulltekst.
+
+**Løsning:** Opprettet `scripts/fetch_lovkommentar.py` og `_index.yaml` som
+kan kjøres lokalt med direkte internett-tilgang. Infrastruktur-first-tilnærming.
+
+**Regel:** For innhentingsoppgaver i proxy-miljø: opprett infrastruktur
+(_index.yaml, fetch-scripts), og gjør kode-oppgaver som kan gjøres lokalt.
