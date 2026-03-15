@@ -1474,7 +1474,7 @@ class HypergraphQuery:
             "hjemmel": 2.5,
             "utfyller": 1,
             "veileder": 1,
-            "anvender": 1.8,
+            "anvender": 2.5,
             "refererer": 0,
             "forarbeid-til": 2.5,
         }
