@@ -465,7 +465,7 @@ def run(case_idx: int | None = None, set_baseline: bool = False,
             case["sections"],
             case["themes"] or None,
             keywords=case["keywords"],
-            limit=15,
+            limit=18,
             top_n_full_content=0,
             disable_injection=True,
         )
