@@ -1,4 +1,4 @@
-# Pickup-prompt: Forarbeider B+C-strategi (Fase 3C, sesjon 10)
+# Pickup-prompt: Gold doc refresh → Rangeringsforbedring → Dataforbedring (Sesjon 11)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,197 +10,211 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort
+## Hva er gjort (sesjon 10)
 
-Hypergrafen har 1507 noder (627 dokumenter, 489 §§, 20 §20-1 sub-noder,
-54 rettspraksis, 21 rundskriv, 8 forarbeider) og 928 hyperkanter.
-Benchmarken har 103 cases med 325 gold docs (auditert 2026-03-15).
-Alle Eckhoff-kilder er LLM-klassifisert med ratio decidendi §-koblinger.
+B+C-strategi implementert i `enrich_with_full_content()`:
+- Tier 1: §-spesifikt innhold (konklusjon + proposisjonstekst) for forarbeider
+- Tier 2/3: C-only konklusjoner
+- Regex-bugfix: +15 body-passages, totalt 196/233 (84%) B-dekning
 
-### Fase 3B sesjon 10 — B+C datafundament (ferdig)
-
-Alle 8 forarbeider-filer er manuelt gjennomgått og forbedret:
-
-| Dekning | Antall |
-|---------|--------|
-| Related §§ totalt | 275 |
-| Strategy C (conclusions) | 275/275 (100%) |
-| Strategy B (body ### §) | 206/275 (75%) |
-| B+C (begge) | 205 |
-| C-only (bare conclusion) | 70 (bevisst — indirekte berørte §§) |
-
-Branch: `claude/review-pickup-prompt-PjEWe` (2 commits)
-
-### Fase 3B sesjon 9 — sammenligning av forarbeider-strategier
-
-Fire strategier for forarbeider-innholdsrelevans ble systematisk testet:
-
-| Strategi | Beskrivelse | Fokus | Intent | Snitt tegn |
-|----------|-------------|-------|--------|------------|
-| A: Per-kapittel BM25-splitting | Splitter conclusions i BM25-sub-docs per PBL-kapittel | **27%** | 9/12 | 1775 |
-| B: §-segmentert passage-ekstraksjon | Finner `### § XX-Y`-seksjoner i proposisjonsteksten | **86%** | 6/12 | 1310 |
-| C: Conclusions-mapping | Mapper conclusions til spesifikke §§ fra frontmatter | **96%** | 3/12 | 542 |
-| **B+C: Kombinert** | Conclusions (C) + passage-ekstraksjon (B) | **88%** | **8/12** | 1920 |
-
-**Konklusjon:** B+C er klart best — 88% fokus (vs 27% for A), 8/12 legislativ
-intensjon, og gir *både* kuratert konklusjon og departementets begrunnelse.
-
-**A-strategi er revertert.** Den ga eckhoff +0.016 men bare 27% innholdsfokus.
-B+C gir bedre innholdsrelevans uten å forurense BM25-indeksen med virtuelle sub-docs.
-
-Testskript: `scripts/test_forarbeid_strategies.py`
-
-### Aktuelle metrikker (etter A-revert)
-
-| Metrikk | Sesjon 8 | Sesjon 9 (nå) |
-|---------|----------|---------------|
-| recall | 0.992 | **0.984** |
-| eckhoff_score | 0.659 | **0.656** |
-| breadth | 0.791 | **0.782** |
-| Eckhoff snitt-dybde | 2.69 | **2.69** |
-
-Hovedbranch: `claude/claude-md-mlggpmni6yvbnv90-NmAkK`
-
-## Oppgave: Implementer B+C-strategi for forarbeider
-
-B+C påvirker **innholdsekstraksjon** (Tier 1/2/3), IKKE BM25-rangering.
-Endringene skal inn i `enrich_with_full_content()` og/eller
-`_extract_relevant_passages()` i `byggsok/hypergraph_query.py`.
+Branch: `claude/implement-bc-pickup-prompt-fWCoM`
 
 ---
 
-### 1. Implementer Strategi C — Conclusions-mapping
+## KRITISK: Gjør dette i riktig rekkefølge
 
-**Hva:** Bygg en mapping `§ → [relevante conclusions]` fra forarbeider-
-frontmatter. Når et forarbeid er i søkeresultatene og vi vet hvilke §§
-spørsmålet handler om, returnér den §-spesifikke conculsion.
+### Hvorfor rekkefølge er avgjørende
 
-**Hvor:**
-- Lazy-load conclusions-mapping i HypergraphQuery (likt _eckhoff_conclusions)
-- Parse §-referanser i conclusions-tekst: `§ 20-1 Søknadspliktige tiltak: ...`
-- Bygg dict: `{forarbeid_id: {section_num: [conclusion_text]}}`
+Benchmarken har 0 forarbeider som gold docs i dag. Analyse viser 64 forarbeid-
+treff i topp-5 med score ≥50 på tvers av 103 cases — ingen er gold docs.
 
-**Bruk:**
-- I `enrich_with_full_content()`, for preparatory_work-noder, inkluder
-  matchende conclusions som en `conclusions_for_query`-felt
-- Conclusions er korte (200-400 tegn) og svært fokuserte
+Eksempler på åpenbare mangler:
+- ot-prp-45: score=103 pos=1 for "Jeg satte opp en bod uten å søke..."
+- ot-prp-45: score=96 pos=1 for "Huset brant ned — kan vi gjenoppføre?"
+- prop-99-l: score=82 pos=1 for "Trenger håndverkerfirma sentral godkjenning?"
 
----
-
-### 2. Implementer Strategi B — §-segmentert passage-ekstraksjon
-
-**Hva:** Forbedre passage-ekstraksjon for forarbeider til å finne og
-returnere seksjoner under `### § XX-Y`-overskrifter i proposisjonsteksten.
-
-**Hvor:** I `_extract_relevant_passages()` eller en ny metode
-`_extract_forarbeid_section()`.
-
-**Metode:**
-1. For forarbeider med `### § XX-Y` overskrifter i body:
-   - Finn overskriften som matcher query-§
-   - Returner alt innhold fra overskriften til neste overskrift av samme nivå
-2. Fallback til eksisterende §-regex-matching med kontekst
-
-**Fordel over nåværende:** Returnerer hele §-seksjonen (300-1500 tegn)
-med departementets begrunnelse, sitater fra lovteksten, og kontekst —
-ikke bare 200 tegn rundt en §-referanse.
+Hvis vi øker `forarbeid-til`-vekten UTEN å oppdatere gold docs:
+- Forarbeider rykker fra pos 10 til pos 2
+- Benchmarken rapporterer: recall UENDRET (de er ikke gold docs)
+- Vi tror eksperimentet ga null effekt og reverter en reell forbedring
+→ Goodhart-effekten: loopen optimaliserer for å finne KDD-docs, ikke juss.
 
 ---
 
-### 3. Kombiner B+C i enrich_with_full_content()
+## STEG 1: Fase A — Gold doc refresh (gjør dette FØRST)
 
-**Hva:** For forarbeider i søkeresultater, bygg innhold slik:
+### Kjør kandidatanalyse
 
-```
-=== Departementets konklusjon (fra Ot.prp. 45) ===
-§ 20-1 Søknadspliktige tiltak: [conclusion fra frontmatter]
+```python
+# Fra /home/user/Byggsok/tests/:
+import sys
+sys.path.insert(0, '.')
+from test_broad_benchmark import ALL_CASES
+sys.path.insert(0, '..')
+from byggsok.hypergraph_query import HypergraphQuery
 
-=== Fra proposisjonsteksten ===
-### § 20-1 — Tiltak som krever søknad og tillatelse
-[passage fra body]
+hq = HypergraphQuery()
+
+for c in ALL_CASES:
+    results = hq.resolve_question_broad(
+        section_ids=c.get('sections', []),
+        theme_ids=c.get('themes', []),
+        keywords=c.get('keywords', []),
+        limit=10,
+    )
+    gold_ids = set(c.get('gold_docs', []))
+    for pos, r in enumerate(results[:5]):
+        if r.get('type') == 'preparatory_work' and r['relevance_score'] >= 50:
+            rid = r['id']
+            if rid not in gold_ids:
+                print(f'pos={pos+1} score={r["relevance_score"]:3d} | {rid.replace("data:","")}')
+                print(f'  Q: {c["question"][:75]}')
+                print(f'  §§: {[s.split(chr(167))[-1] for s in c.get("sections",[])]}\n')
 ```
 
-**Implementering:**
-- Tier 1 (topp 5): Full B+C med max 3000 tegn per forarbeid
-- Tier 2 (neste 5): Bare C (conclusions, ~200-400 tegn)
-- Tier 3 (resten): Bare C (conclusions) som `relevant_passages`
+### Vurderingskriterier (hvem skal inn som gold doc?)
+
+Legg til som gold doc hvis:
+- ✅ Forarbeidet er det primære rettsgrunnlaget for §§ i spørsmålet (f.eks. ot-prp-45 for byggesaksregler)
+- ✅ Score ≥ 70 i topp-3 — sterk rangering tyder på høy tekstlig relevans
+- ✅ Spørsmålet handler om departementets intensjon, lovgivervilje eller tolkningsprinsipper
+- ❌ IKKE gold doc hvis spørsmålet handler om konkret kommunepraksis (KDD er bedre)
+- ❌ IKKE gold doc hvis forarbeidet bare nevner §§ perifert
+
+### Kjente kandidater (pos 1-3, score ≥70) — sannsynlig ja
+
+| Score | Pos | Forarbeid | §§ | Spørsmål |
+|-------|-----|-----------|-----|---------|
+| 103 | 1 | ot-prp-45 | 32-1, 20-1 | Satte opp bod uten søknad — bør melde fra? |
+| 96 | 1 | ot-prp-45 | 20-1, 31-2 | Huset brant ned — gjenoppføre uten søknad? |
+| 91 | 2 | prop-99-l | 20-1, 31-2 | Huset brant ned — gjenoppføre uten søknad? |
+| 85 | 3 | prop-122-l | 23-1, 23-3 | Hvem er ansvarlig for feil i byggeprosjekt? |
+| 83 | 2 | ot-prp-45 | 20-1, 30-3 | Søknadsplikt for reklameskilt på fasaden? |
+| 82 | 1 | prop-99-l | 22-1 | Trenger håndverkerfirma sentral godkjenning? |
+| 81 | 2 | ot-prp-45 | 24-1, 24-2 | Når kreves uavhengig kontroll? |
+| 80 | 2 | ot-prp-45 | 25-1, 25-2 | Kan kommunen ta uanmeldt tilsyn? |
+| 80 | 2 | ot-prp-32-plandelen | 1-8, 19-2 | Hytta bygd før strandsoneforbud — endre? |
+| 79 | 1 | ot-prp-45 | 21-3, 32-1 | Naboen bygget uten nabovarsel — hva gjøre? |
+| 74 | 2 | ot-prp-45 | 20-1, 30-1 | Nytt fjøs på gården — vanlige søknadsregler? |
+| 73 | 1 | ot-prp-32-plandelen | 18-1, 18-3 | Kan kommunen kreve betaling for vei forbi tomten? |
+| 71 | 2 | ot-prp-45 | 22-1 | Trenger håndverkerfirma sentral godkjenning? |
+| 70 | 3 | prop-99-l | 21-3, 21-4 | Naboen protestert på nabovarselet — betyr noe? |
+| 70 | 1 | ot-prp-45 | 31-2, 31-4 | Slipper krav når huset mangler tegninger? |
+| 69 | 4 | prop-99-l | 29-4, 19-2 | Dispensasjon fra 4-meterskrav til nabogrense? |
+| 67 | 1 | ot-prp-32-plandelen | 8-1, 8-5 | Regional plan hindre kommunen? |
+| 67 | 1 | prop-99-l | 21-4, 21-6 | Brev om mangler — saksbehandling stanser? |
+| 67 | 1 | ot-prp-45 | 29-3, 12-1 | Krav om rullestolrampe selv om ingen er funksjonshemmet? |
+| 67 | 3 | prop-64-l | 31-2, 31-4 | Slipper krav når huset mangler tegninger? |
+
+### Slik legger du til gold docs i benchmarken
+
+Finn riktig case i `tests/test_broad_benchmark.py` og legg til node-ID:
+
+```python
+# Eksempel: case om "Huset brant ned"
+"gold_docs": [
+    "dok:data:kdd-...",      # eksisterende
+    "data:ot-prp-45-2007-2008",   # NY: forarbeid om §31-2/20-1
+    "data:prop-99-l-2013-2014",   # NY: endringslov med direkte relevans
+],
+```
+
+Node-IDs for forarbeider:
+- `data:ot-prp-45-2007-2008` — Byggesaksdelen (kap. 20-32)
+- `data:ot-prp-32-2007-2008-dispensasjon` — Dispensasjon (§19-*)
+- `data:ot-prp-32-2007-2008-plandelen` — Plandelen (kap. 1-18)
+- `data:prop-99-l-2013-2014` — Forenklinger, godkjenning
+- `data:prop-122-l-2009-2010` — Justeringer ikrafttredelse 2010
+- `data:prop-110-l-2016-2017` — Planendringer 2017
+- `data:prop-169-l-2020-2021` — Dispensasjonsendringer 2021
+- `data:prop-64-l-2020-2021` — Diverse endringer 2021
+
+### Etter gold doc-oppdatering
+
+```bash
+# Mål ny baseline SEPARAT fra søkeendringer
+python scripts/eckhoff_judge.py --set-baseline
+git add tests/test_broad_benchmark.py
+git commit -m "Fase A: Legg til forarbeider som gold docs (sesjon 11)"
+```
 
 ---
 
-### 4. Mål forbedring
+## STEG 2: Fase B — Rangeringseksperiment (etter ny baseline)
 
-**Metrikk 1:** Kjør `scripts/test_forarbeid_strategies.py` — verifiser at
-B+C-innhold faktisk brukes i output.
+### Eksperiment: øk `forarbeid-til`-vekt
 
-**Metrikk 2:** Kjør `python scripts/eckhoff_judge.py` — mål eckhoff-endring.
-B+C endrer innholdsekstraksjon, ikke rangering, så eckhoff bør være stabil
-mens innholdskvaliteten forbedres.
+**Mål:** Forarbeider skal nå inn i Tier 1 (topp 5) for relevante spørsmål.
+I dag: posisjon 10-18 for de fleste spørsmål.
 
-**Metrikk 3:** Manuell inspeksjon av 3-4 cases der forarbeider er i topp 5:
-- Case 11 (§20-4, ot-prp-45 er gold doc)
-- Case 41 (§21-2, ot-prp-45 er gold doc)
-- Dispensasjon-case (§19-2, ot-prp-32-dispensasjon)
-- Ferdigattest-case (§21-10)
+**Endre i `byggsok/hypergraph_query.py`** (rundt linje 1430-1445):
+```python
+# Prøv: forarbeid-til 2 → 2.5
+"forarbeid-til": 2.5,
+```
 
-Sjekk: Får brukeren §-spesifikt innhold fra forarbeidet, eller generisk?
+**Eksperiment-syklus:**
+1. `python scripts/eckhoff_judge.py --set-baseline` (etter Fase A)
+2. Endre vekten
+3. `python scripts/eckhoff_judge.py --no-review`
+4. Forbedring? Commit. Regresjon? Revert. Prøv 3.0 hvis 2.5 ikke holder.
+
+**Sjekk at forarbeider faktisk rykker opp:**
+```python
+from byggsok.hypergraph_query import HypergraphQuery
+hq = HypergraphQuery()
+results = hq.resolve_question_broad(
+    section_ids=['lov:pbl§20-1', 'lov:pbl§31-2'],
+    theme_ids=[],
+    keywords=['gjenoppføre', 'brant', 'søknad'],
+)
+for i, r in enumerate(results[:8]):
+    print(f'{i+1}. {r.get("type",""):20} score={r["relevance_score"]:3d} {r["id"][:45]}')
+```
 
 ---
 
-### Eksperiment-syklus
+## STEG 3: Dataforbedring — Prop. 99 L (etter Fase B)
 
-For HVERT eksperiment:
+### Problem: 13% B-dekning (2/15 §§ har body-passage)
 
-1. `python scripts/eckhoff_judge.py --set-baseline`
-2. Gjør ÉN endring
-3. `python scripts/eckhoff_judge.py`
-4. Forbedring/nøytralt → commit. Regresjon → revert.
+Prop. 99 L er en endringsproposisjon som omtaler §§ i prosaform uten
+dedikerte `### § XX-Y`-headings for de fleste paragrafene.
 
-### Regler
+**Mangler B-passage for:** `29-4`, `20-1`, `20-4`, `21-2`, `21-4`, `21-9`, `21-10`, `22-3`
 
-1. **ÉN endring per eksperiment.** Aldri endre to ting samtidig.
-2. **B+C endrer innholdsekstraksjon, IKKE rangering/BM25.**
-3. **Ikke legg til virtuelle sub-docs i BM25** (det var A-strategi).
-4. **Conclusions-mapping er et query-time lookup**, ikke en indeks-endring.
+**Fil:** `data/forarbeider/prop-99-l-2013-2014.md`
+
+**Metode:** Les filen, finn der §§ omtales i body-teksten, legg til
+`### § XX-Y — Tittel`-heading rett over det relevante avsnittet.
+
+**Verifiser etter endring:**
+```python
+from byggsok.hypergraph_query import HypergraphQuery
+hq = HypergraphQuery()
+full = hq.read_full_content('data:prop-99-l-2013-2014')
+for snum in ['29-4','20-1','20-4','21-2','21-4','21-9','21-10','22-3']:
+    b = HypergraphQuery._extract_forarbeid_section(full, snum)
+    print(f'§{snum}: {"✅ OK" if b else "❌ MANGLER"} ({len(b) if b else 0} tegn)')
+```
+
+**NB:** Dataforbedringer trenger ikke rebuild — leses fra fil ved query-tid.
+
+---
 
 ## Nøkkelfiler
 
 | Fil | Innhold |
 |-----|---------|
-| byggsok/hypergraph_query.py | Søkemotor — `enrich_with_full_content()` (linje ~1088), `_extract_relevant_passages()` (linje ~965), `_smart_tier1/tier2` (linje ~891/937) |
-| scripts/test_forarbeid_strategies.py | Sammenligner A/B/C/B+C innholdsrelevans (12 test-cases) |
-| scripts/eckhoff_judge.py | Evaluering (--set-baseline, limit=18) |
-| tests/test_broad_benchmark.py | 103 cases med gold docs |
-| data/forarbeider/ot-prp-45-2007-2008.md | Hovedforarbeid byggesaksdel (78 conclusions, `### §`-overskrifter) |
-| data/forarbeider/ot-prp-32-2007-2008-plandelen.md | Hovedforarbeid plandel (90 conclusions, 79 `### §`-overskrifter) |
-| tasks/lessons.md | Lessons learned |
+| `tests/test_broad_benchmark.py` | 103 benchmark-cases med gold docs |
+| `scripts/eckhoff_judge.py` | Evaluering (`--set-baseline`, `--no-review`) |
+| `byggsok/hypergraph_query.py` | Relation weights (~linje 1430), `_extract_forarbeid_section()` (~linje 1140) |
+| `data/forarbeider/prop-99-l-2013-2014.md` | Datafil med manglende §-headings |
 
-## Viktige detaljer om forarbeider-strukturen
+## Regler
 
-**Frontmatter conclusions-felt:**
-```yaml
-conclusions:
-  - "§ 20-1 Søknadspliktige tiltak: Gir en uttømmende liste..."
-  - "§ 20-2 Søknad med ansvarsrett: Hovedsøknadsformen..."
-```
-Hver conclusion starter med `§ XX-Y Tittel:` og gir 1-3 setninger
-med departementets begrunnelse.
-
-**Body-struktur:**
-```markdown
-## Kapittel 20 — Søknadssystemet
-### § 20-1 — Tiltak som krever søknad og tillatelse
-Departementet videreførte hovedprinsippet om at...
-### § 20-2 — Søknad med ansvarsrett
-...
-```
-Hver `### §`-seksjon er 200-1500 tegn med proposisjonsteksten.
-
-**NB:** Noen filer bruker `## §` (ot-prp-32-dispensasjon, prop-64-l).
-Parseren MÅ matche både `## §` og `### §` heading-nivåer.
-
-## Avhengigheter
-
-```bash
-pip install PyStemmer rank_bm25  # Kreves for søkemotor
-```
+1. **Fase A (gold docs) alltid SEPARAT commit fra Fase B (søkeendringer)**
+2. **Sett ny baseline etter Fase A** før du starter Fase B-eksperimenter
+3. **ÉN endring per Fase B-eksperiment** — aldri to vekter samtidig
+4. **Dataforbedringer (steg 3) trenger ikke rebuild** — verifiser med `_extract_forarbeid_section()`
 ```

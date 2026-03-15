@@ -1155,7 +1155,7 @@ class HypergraphQuery:
         """
         escaped = re.escape(section_num)
         heading_re = re.compile(
-            r'^(#{2,3})\s+.*?§\s*' + escaped + r'\b',
+            r'^(#{2,3})\s+.*\b' + escaped + r'\b',
             re.MULTILINE,
         )
         m = heading_re.search(text)
