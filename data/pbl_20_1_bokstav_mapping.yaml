@@ -3,10 +3,10 @@
 # bokstaver: a-n (lovens struktur), gen (generelle docs)
 # Bokstav a sub-labels: a:oppforing, a:tilbygg, a:konstruksjon, a:anlegg, a:plassering
 
-{'data:h-1-10-byggesaksdelen': [gen], 'data:h-20-95-samlerundskriv': [gen], 'data:h-4-21-ladepunkter': [f], 'data:h-50-93-skilt-reklame': [i], 'data:hr-2010-412-a': [gen], 'data:hr-2015-1092-a': [gen],
-  'data:hr-2020-1353-a': [gen], 'data:lb-2020-19894': [n], 'data:le-2015-186577': ['a:konstruksjon'], 'data:lf-2024-88140': [d], 'data:ot-prp-32-2007-2008-plandelen': [gen], 'data:ot-prp-45-2007-2008': [
+{'data:h-1-10-byggesaksdelen': [gen], 'data:h-20-95-samlerundskriv': [gen], 'data:h-4-21-ladepunkter': [f], 'data:h-50-93-skilt-reklame': [i], 'data:hr-2010-412-a': [d], 'data:hr-2015-1092-a': [gen],
+  'data:hr-2020-1353-a': [k], 'data:lb-2020-19894': [n], 'data:le-2015-186577': ['a:konstruksjon'], 'data:lf-2024-88140': [d], 'data:ot-prp-32-2007-2008-plandelen': [gen], 'data:ot-prp-45-2007-2008': [
     gen], 'data:prop-122-l-2009-2010': [gen], 'data:prop-64-l-2020-2021': [m], 'data:prop-99-l-2013-2014': [gen], 'data:rt-1983-1067': [d], 'data:rt-2010-291': [d], 'dok:data:kdd-2010-': [gen], 'dok:data:kdd-2010-10-2102-3': [
-    gen], 'dok:data:kdd-2011-11-751-2': [gen], 'dok:data:kdd-2011-11-975-2': [gen], 'dok:data:kdd-2011-11-988-2': [m], 'dok:data:kdd-2012-12-1270-3': ['a:oppforing', d], 'dok:data:kdd-2012-12-1934-2': [
+    gen], 'dok:data:kdd-2011-11-751-2': [gen], 'dok:data:kdd-2011-11-975-2': [gen], 'dok:data:kdd-2011-11-988-2': [m], 'dok:data:kdd-2012-12-1270-3': ['a:oppforing', d, n], 'dok:data:kdd-2012-12-1934-2': [
     'a:konstruksjon'], 'dok:data:kdd-2012-12-2853-2': [b], 'dok:data:kdd-2012-12-5919': [m], 'dok:data:kdd-2012-12-893-4': [d], 'dok:data:kdd-2012-12_5919': [d, m], 'dok:data:kdd-2013-13-1170-2': [m], 'dok:data:kdd-2013-13-1178-2': [
     b], 'dok:data:kdd-2013-13-1672-2': [gen], 'dok:data:kdd-2014-14-1269-3': [j], 'dok:data:kdd-2014-14-1327-2': ['a:anlegg'], 'dok:data:kdd-2014-14-1518': [j], 'dok:data:kdd-2014-14-1518-6': [j], 'dok:data:kdd-2014-14-1518-7': [
     j, m], 'dok:data:kdd-2014-14-1637': [gen], 'dok:data:kdd-2014-14-1799-1': [gen], 'dok:data:kdd-2014-14-4385-2': [gen], 'dok:data:kdd-2014-14-4467-4': [m], 'dok:data:kdd-2014-14-5428-2': ['a:plassering'],
