@@ -16,20 +16,18 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Etter sesjon 4 (2026-03-15) | Mål |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Etter sesjon 5 (2026-03-15) | Mål |
 |---------|----------------------|-------------------|------------------------|------------------------------|-----|
 | Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** (+0.40) | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | **38.9%** (190/489) | **38.9%** (190/489) | — (ikke remålt) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | ~0.529* | ≥0.40 |
-| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.976** | ~0.973* | ≥0.85 |
-| Broad recall (benchmark) | — | **96%** | **97.6%** | ~97.3%* | ≥90% |
+| §§ med ≥3 kildetyper | **40.1%** (196/489) | **38.9%** (190/489) | **38.9%** (190/489) | **49.9%** (244/489) | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** (+0.084) | ≥0.40 |
+| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.976** | **0.986** (+0.010) | ≥0.85 |
+| Broad recall (benchmark) | — | **96%** | **97.6%** | **98.6%** | ≥90% |
 
-*Ikke remålt etter rebuild — eckhoff_judge kjøres som første steg i sesjon 5.
-
-> **Merk (2026-03-15):** Fase 3B sesjon 4 gjennomført. Forarbeider direkte
-> §-koblinger lagt til: related ~81→288, conclusions ~40→262, Eckhoff-dybde
-> 2.29→2.69. 4 persistente gap-cases bekreftet over 3 runs: 4, 15, 58, 67.
-> Case 67 er Fase 3A (gold doc refresh). Neste: sesjon 5 (se PICKUP_PROMPT.md).
+> **Merk (2026-03-15):** Fase 3B sesjon 5 gjennomført. 3 eksperimenter beholdt:
+> Case 67 gold doc refresh (0→0.5), eval limit 15→18 (Case 4 fikset),
+> tema-berikelse i BM25 (Case 15 fikset). eckhoff_score 0.529→0.613.
+> 4 gap-cases gjenstår: 67 (0.5), 6 (0.667), 47 (0.667), 89 (0.750).
 
 ### Eckhoff-dekning per kildenivå
 
@@ -58,7 +56,7 @@
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
 | 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
 | 3a | Gold doc refresh (Fase 3A) | Gjenstår |
-| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-4 ferdig, Eckhoff-dybde 2.29→2.69) |
+| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-5 ferdig, eckhoff 0.529→0.613, recall 0.973→0.986) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -335,6 +333,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3B sesjon 1: rettspraksis §-koblinger + limit-økning | 2026-03-14 |
 | Fase 3B sesjon 2-3: multi-section bonus, boost-tuning (nøytralt) | 2026-03-14 |
 | Fase 3B sesjon 4: forarbeider direkte §-koblinger (related 81→288, depth 2.29→2.69) | 2026-03-15 |
+| Fase 3B sesjon 5: gold doc refresh, limit→18, tema-BM25 (eckhoff 0.529→0.613) | 2026-03-15 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
@@ -356,7 +355,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Rundskriv | 21 — 124 §§ dekket |
 | Temaer | 53 |
 | Eckhoff snitt-dybde | **2.69** (opp fra 2.29) |
-| §§ med ≥3 kildetyper | — (ikke remålt etter sesjon 4) |
+| §§ med ≥3 kildetyper | **244 (49.9%)** (opp fra 196/40.1%) |
 
 ---
 

@@ -717,6 +717,13 @@ class HypergraphQuery:
         # Include all Eckhoff source types so BM25 can find court rulings,
         # preparatory works and circulars — not just KDD/sivilombudet.
         _BM25_TYPES = ("document", "court_ruling", "preparatory_work", "circular")
+
+        # Build doc_id → themes mapping from hyperedges for Eckhoff sources.
+        # Themes like "strandsone", "dispensasjon" help BM25 match specific
+        # queries without adding full text (which causes broad vocabulary
+        # matching and displaces gold docs — see tasks/lessons.md).
+        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "circular"}
+
         docs: list[tuple[str, str]] = []
         for node_type in _BM25_TYPES:
             for node in self._nodes_by_type.get(node_type, []):
@@ -726,6 +733,17 @@ class HypergraphQuery:
                 # Label repetition gives BM25 a natural term-frequency boost
                 # for label terms without manual field weights.
                 text = f"{label} {label} {label} {snippet} {full_text}"
+                # For Eckhoff sources, append theme keywords to improve
+                # BM25 matching on topic-specific queries (e.g. "strandsone")
+                if node_type in _ECKHOFF_TYPES:
+                    edge = self._edges_by_doc.get(node["id"])
+                    if edge:
+                        theme_words = [t.replace("tema:", "").replace("-", " ")
+                                       for t in edge.get("themes", [])]
+                        if theme_words:
+                            # Repeat themes 3× for meaningful TF contribution
+                            theme_text = " ".join(theme_words * 3)
+                            text = f"{text} {theme_text}"
                 docs.append((node["id"], text))
         self._bm25_index.build(docs)
         logger.info("BM25-indeks bygget: %d dokumenter", self._bm25_index.size)

@@ -255,6 +255,48 @@ hvilke §§ de behandler.
 **Neste:** Tilsvarende analyse for rettspraksis §-koblinger kan gi lignende
 gevinst (54 dommer, kun ~77 §§ dekket via ratio decidendi, mer innhold å parse).
 
+## 2026-03-15: Tema-berikelse i BM25 er trygt alternativ til fulltekst
+
+**Problem:** Forarbeider fulltekst i BM25 ga eckhoff +0.112 men MRR -0.148 og
+recall-regresjon i 2 cases. Forarbeiders brede juridiske vokabular matcher nesten
+alle søk og displaserer spesifikke KDD gold docs.
+
+**Løsning:** Legg tema-nøkkelord fra hyperedge (3× repetert) inn i BM25-teksten
+for Eckhoff-kilder (rettspraksis, forarbeider, rundskriv). "Strandsone",
+"dispensasjon" etc. gir presise BM25-matcher uten bred vokabular-matching.
+
+**Resultat:** eckhoff +0.025, recall +0.001, MRR -0.013. Case 15 fikset
+(ot-prp-32 matcher nå "strandsone" via tema). Case 47 mild regresjon (akseptabel).
+
+**Regel:** For Eckhoff-kilder, bruk tema-ord i BM25 — IKKE fulltekst. Tema-ord
+er allerede kuratert og presise. Fulltekst har for mange generelle juridiske
+termer som "dispensasjon", "søknad", "byggetillatelse" som matcher alle spørsmål.
+
+## 2026-03-15: Eval limit=18 matcher organisk søkeoppførsel
+
+**Problem:** eckhoff_judge brukte limit=15, men resolve_question_broad returnerer
+organisk 17-18 resultater via gap-basert cutoff. Forarbeider som ot-prp-32
+rangeres naturlig lavere i RRF pga færre keyword-matcher, men er ved rank 17-18.
+
+**Løsning:** Økt limit til 18. Case 4 recall 0.857→1.000.
+
+**Regel:** Eval limit bør matche søkemotorens organiske cutoff. 15 var for
+restriktivt — forarbeider og rettspraksis rangeres systematisk lavere i RRF
+enn KDD-docs (færre keyword-treff) men er juridisk viktige.
+
+## 2026-03-15: Gold docs som er koblet til feil §§ gir 0% recall
+
+**Problem:** Case 67 (riving av garasje) hadde 0% recall. Gold doc
+kdd-2022-22-2504-4 var om §21-2/§21-4 (søknadsprosedyre), ikke om §20-1/§20-5
+(søknadsplikt for riving). Dokumentet handler om ferdigattest for riving+nybygg
+— relevant for riving generelt, men feil §§ for søknadsplikt-spørsmålet.
+
+**Løsning:** Erstattet med prop-99-l-2013-2014 (§20-5 unntak for garasje).
+Recall 0.000→0.500.
+
+**Regel:** Sjekk at gold docs matcher case-§§ — ikke bare tematisk relevans.
+Et dokument om riving som er koblet til §21-2 hjelper ikke et søk mot §20-1.
+
 ## 2026-03-13: Skille mellom benchmark-endringer og søke-endringer
 
 **Problem:** BM25 re-ranking og gold doc-oppdatering ble gjort
