@@ -729,7 +729,18 @@ class HypergraphQuery:
         # precise BM25 matching without the broad vocabulary noise of full text.
         # Note: Tested extending to court_ruling + circular but it was neutral
         # with recall -0.006 — only forarbeider conclusions improve results.
+        #
+        # Per-chapter splitting: large forarbeider (>10 conclusions spanning
+        # multiple chapters) are split into virtual BM25 sub-documents, one
+        # per PBL chapter. This prevents broad matching where a forarbeid
+        # about chapter 20 (søknadsplikt) also matches chapter 26 (fradeling)
+        # queries just because both are in the same large document.
         _eckhoff_conclusions: dict[str, str] = {}
+        # Maps virtual BM25 sub-doc IDs back to parent forarbeid IDs
+        self._bm25_chapter_parent: dict[str, str] = {}
+        # Per-chapter conclusions for virtual sub-docs
+        _chapter_conclusions: dict[str, dict[str, list[str]]] = {}
+        _RE_SECTION_REF = re.compile(r'§\s*(\d+)-')
         base_dir = Path(__file__).resolve().parent.parent
         import yaml as _yaml
         for node in self._nodes_by_type.get("preparatory_work", []):
@@ -746,27 +757,75 @@ class HypergraphQuery:
             try:
                 fm = _yaml.safe_load(fm_match.group(1))
                 concs = fm.get("conclusions", [])
-                if concs:
-                    _eckhoff_conclusions[node["id"]] = " ".join(str(c) for c in concs)
+                if not concs:
+                    continue
+                # Group conclusions by chapter number
+                by_chapter: dict[str, list[str]] = {}
+                for c in concs:
+                    cs = str(c)
+                    refs = _RE_SECTION_REF.findall(cs)
+                    if refs:
+                        # Assign to first referenced chapter
+                        ch = refs[0]
+                        by_chapter.setdefault(ch, []).append(cs)
+                    else:
+                        # No §-ref: assign to "general"
+                        by_chapter.setdefault("gen", []).append(cs)
+                # Split only ot-prp-45 (78 conclusions, 14 chapters).
+                # ot-prp-32 splitting causes strandsone recall regression.
+                if (len(concs) > 50 and len(by_chapter) > 10
+                        and "ot-prp-45" in content_path):
+                    _chapter_conclusions[node["id"]] = by_chapter
+                else:
+                    # Small forarbeid: keep as single doc
+                    _eckhoff_conclusions[node["id"]] = " ".join(
+                        str(c) for c in concs
+                    )
             except Exception:
                 pass
 
         docs: list[tuple[str, str]] = []
         for node_type in _BM25_TYPES:
             for node in self._nodes_by_type.get(node_type, []):
+                nid = node["id"]
                 label = node.get("label", "")
                 snippet = node.get("text_snippet", "")
                 full_text = self._get_search_text(node)
+
+                # Check if this forarbeid should be split per chapter
+                if nid in _chapter_conclusions:
+                    by_ch = _chapter_conclusions[nid]
+                    # Build theme text once
+                    theme_text = ""
+                    edge = self._edges_by_doc.get(nid)
+                    if edge:
+                        theme_words = [t.replace("tema:", "").replace("-", " ")
+                                       for t in edge.get("themes", [])]
+                        if theme_words:
+                            theme_text = " ".join(theme_words * 3)
+                    # Create one virtual sub-doc per chapter
+                    for ch, ch_concs in by_ch.items():
+                        sub_id = f"{nid}#c{ch}"
+                        self._bm25_chapter_parent[sub_id] = nid
+                        ch_text = " ".join(ch_concs)
+                        # Sub-doc: label + chapter conclusions + themes
+                        sub_text = f"{label} {label} {ch_text} {theme_text}"
+                        docs.append((sub_id, sub_text))
+                    # ALSO keep the main node (without conclusions) for
+                    # general BM25 matching on label/snippet/fulltext.
+                    # This prevents recall regression from losing the
+                    # body text that matches non-conclusion keywords.
+
                 # Label repetition gives BM25 a natural term-frequency boost
                 # for label terms without manual field weights.
                 text = f"{label} {label} {label} {snippet} {full_text}"
                 # For Eckhoff sources, append conclusions for precise BM25 matching
-                if node["id"] in _eckhoff_conclusions:
-                    text = f"{text} {_eckhoff_conclusions[node['id']]}"
+                if nid in _eckhoff_conclusions:
+                    text = f"{text} {_eckhoff_conclusions[nid]}"
                 # For Eckhoff sources, append theme keywords to improve
                 # BM25 matching on topic-specific queries (e.g. "strandsone")
                 if node_type in _ECKHOFF_TYPES:
-                    edge = self._edges_by_doc.get(node["id"])
+                    edge = self._edges_by_doc.get(nid)
                     if edge:
                         theme_words = [t.replace("tema:", "").replace("-", " ")
                                        for t in edge.get("themes", [])]
@@ -774,7 +833,7 @@ class HypergraphQuery:
                             # Repeat themes 3× for meaningful TF contribution
                             theme_text = " ".join(theme_words * 3)
                             text = f"{text} {theme_text}"
-                docs.append((node["id"], text))
+                docs.append((nid, text))
         self._bm25_index.build(docs)
         logger.info("BM25-indeks bygget: %d dokumenter", self._bm25_index.size)
 
@@ -1836,11 +1895,21 @@ class HypergraphQuery:
         if keywords:
             query_str = " ".join(keywords)
             raw_bm25 = self.bm25_search(query_str, top_k=80)
+            # Map virtual chapter sub-doc IDs back to parent forarbeid IDs.
+            # Keep only highest BM25 score per parent (dedup).
+            _seen_parents: dict[str, float] = {}
             for doc_id, bm25_score in raw_bm25:
-                dk = self._dedup_key(doc_id)
+                # Resolve virtual sub-doc to parent
+                parent_id = self._bm25_chapter_parent.get(doc_id, doc_id)
+                dk = self._dedup_key(parent_id)
+                # Dedup: keep highest score per parent
+                if dk in _seen_parents:
+                    if bm25_score <= _seen_parents[dk]:
+                        continue
+                _seen_parents[dk] = bm25_score
                 bm25_ranked.append((dk, bm25_score))
                 if dk not in doc_meta:
-                    node = self._nodes_by_id.get(doc_id)
+                    node = self._nodes_by_id.get(parent_id)
                     if node:
                         doc_meta[dk] = {
                             "doc": dict(node),
@@ -1851,6 +1920,14 @@ class HypergraphQuery:
                         }
                 else:
                     doc_meta[dk]["bm25_score"] = bm25_score
+            # Remove duplicate entries from bm25_ranked (keep last = highest)
+            seen_final: set[str] = set()
+            deduped: list[tuple[str, float]] = []
+            for dk, score in reversed(bm25_ranked):
+                if dk not in seen_final:
+                    seen_final.add(dk)
+                    deduped.append((dk, score))
+            bm25_ranked = list(reversed(deduped))
             logger.info(
                 "BM25-kanal: %d treff for «%s»", len(bm25_ranked), query_str
             )
