@@ -1,0 +1,124 @@
+id: prop-115-l-2024-2025
+type: forarbeid
+title: >-
+  Prop. 115 L (2024-2025) — Endringer i plan- og bygningsloven og
+  matrikkellova (nye virkemidler ved fortetting og transformasjon,
+  grunneierfinansiering av infrastruktur mv.)
+date: 2025-06-16
+parliament_session: 2024-2025
+source_url: https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/
+pdf_url: https://www.regjeringen.no/contentassets/7e4eba6a979541c09f33d0c4958fc630/no/pdfs/prp202420250115000dddpdfs.pdf
+lovdata_url: https://lovdata.no/dokument/NL/lov/2025-06-20-93
+lovvedtak: Lovvedtak 129 (2024-2025)
+innstilling: Innst. 450 L (2024-2025)
+fremmet_av: Kommunal- og distriktsdepartementet
+tilrading_dato: 2025-04-10
+forste_behandling: 2025-06-12
+andre_behandling: 2025-06-16
+sanksjonert: 2025-06-20
+ikrafttredelse:
+  - dato: 2025-07-01
+    beskrivelse: Hovedparten av endringene i PBL og matrikkellova
+  - dato: 2026-01-01
+    beskrivelse: Matrikkellova § 18 tredje ledd, § 18 fjerde ledd, § 20 første ledd
+  - dato: ubestemt
+    beskrivelse: Matrikkellova § 15 a (matrikkelomforming) — krever systemtilpasninger
+
+status: hentet-fra-websok
+merknad: >-
+  Innholdet er hentet via websøk (mars 2026) fordi regjeringen.no er
+  blokkert av nettverksproxyen i dette miljøet. Fulltekst-innhenting
+  fra PDF bør gjøres i en sesjon med nettverkstilgang.
+
+chapters:
+  - nr: 1
+    title: Innledning
+  - nr: 2
+    title: Bakgrunn for lovforslaget
+  - nr: 3
+    title: Gjeldende rett — dagens gjennomføringsverktøy
+  - nr: 4
+    title: Nye virkemidler ved fortetting og transformasjon
+  - nr: 5
+    title: Grunneierfinansiering av infrastruktur (nytt kapittel 12 A)
+  - nr: 6
+    title: Nye virkemidler ved opprettelse og endring av eiendom
+  - nr: 7
+    title: Endringer i utbyggingsavtaler og andre lovforslag
+  - nr: 8
+    title: Andre mindre lovforslag
+  - nr: 9
+    title: Økonomiske og administrative konsekvenser
+  - nr: 10
+    title: Merknader til de enkelte lovbestemmelsene
+  - nr: 11
+    title: Forslag til lovvedtak
+
+affected_sections_pbl:
+  # Fellesbestemmelser
+  - pbl-1-6    # Virkeområde — referanse til § 12 A-13
+  - pbl-3-1    # Oppgaver og hensyn i planleggingen
+  - pbl-4-2    # Planbeskrivelse og konsekvensutredning
+
+  # Statlig planlegging
+  - pbl-6-4    # Statlig arealplan — vindkraft og solkraft
+
+  # Kommuneplanens arealdel
+  - pbl-11-5   # Arealdelen
+  - pbl-11-7   # Arealformål — «gravplasser» erstatter «grav- og urnelunder»
+  - pbl-11-8   # Hensynssoner — ny bokstav e
+  - pbl-11-8a  # NY — Hensynssone for grunneierfinansiering (strategi)
+  - pbl-11-9   # Generelle bestemmelser — tomtestørrelse, avfallssystem
+  - pbl-11-10  # Bestemmelser til hensynssoner
+  - pbl-11-11  # Bestemmelser til arealformål — tomtestørrelse
+
+  # Reguleringsplan
+  - pbl-12-1   # Reguleringsplan — vindkraft, områderegulering
+  - pbl-12-2   # Områderegulering
+  - pbl-12-3   # Detaljregulering
+  - pbl-12-6   # Hensynssoner i reguleringsplan
+  - pbl-12-7   # Bestemmelser i reguleringsplan
+  - pbl-12-10  # Behandling av reguleringsplanforslag
+  - pbl-12-11  # Forslagsstillers rett til foreleggelse
+  - pbl-12-14  # Endring av reguleringsplan
+
+  # Nytt kapittel 12 A — Grunneierfinansiering av infrastruktur
+  - pbl-12A-1  # Bruk av hensynssoner med krav om grunneierfinansiering
+  - pbl-12A-2  # Bestemmelser til hensynssone
+  - pbl-12A-3  # Forskuttering av utgifter, frivillige bidrag
+  - pbl-12A-4  # Forhåndsberegning av kostnader
+  - pbl-12A-5  # Fastsettelse av kostnadsbidrag
+  - pbl-12A-6  # Periodevis oppdatering
+  - pbl-12A-7  # Forpliktelser ved ramme-/igangsettingstillatelse
+  - pbl-12A-8  # Varighet og bortfall
+  - pbl-12A-9  # Forholdet til opparbeidelsesplikten
+  - pbl-12A-10 # Dispensasjonsforbud
+  - pbl-12A-11 # Klage
+  - pbl-12A-12 # Forskriftshjemmel
+  - pbl-12A-13 # Grunneierfinansiert flytting av infrastruktur
+
+  # Ekspropriasjon
+  - pbl-16-3   # NY — Ekspropriasjon for infrastruktur under kap. 12 A
+  - pbl-16-5   # Ekspropriasjon — endring
+
+  # Utbyggingsavtaler (kapittel 17)
+  - pbl-17-1   # Definisjon av utbyggingsavtale — endret
+  - pbl-17-3   # Innholdet i utbyggingsavtaler — endret
+  - pbl-17-4   # Saksbehandling og kunngjøring — endret
+  - pbl-17-5   # NY — Fravik og forskriftshjemmel
+
+  # Opparbeidelsesplikt
+  - pbl-18-1   # Opparbeidelsesplikt — endring
+
+  # Gebyr
+  - pbl-33-1   # Gebyr — arkeologiske undersøkelser
+
+affected_sections_matrikkellova:
+  - matrl-15a   # NY — Matrikkelomforming
+  - matrl-17
+  - matrl-17a
+  - matrl-18
+  - matrl-20
+  - matrl-22
+  - matrl-35a
+  - matrl-46

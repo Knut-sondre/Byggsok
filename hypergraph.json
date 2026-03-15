@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1507,
+    "total_nodes": 1523,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -42,30 +42,30 @@
     "court_rulings_by_court": {
       "unknown": 54
     },
-    "chapters": 73,
+    "chapters": 74,
     "chapters_by_law": {
-      "pbl": 35,
+      "pbl": 36,
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 509,
+    "law_sections": 523,
     "law_sections_by_law": {
-      "pbl": 272,
+      "pbl": 286,
       "sak10": 104,
       "tek17": 133
     },
     "law_sections_with_documents": 290,
-    "law_sections_without_documents": 219,
+    "law_sections_without_documents": 233,
     "themes": 53,
     "concepts": 90,
     "law_texts": 36,
     "regulation_texts": 36,
-    "preparatory_works": 8,
+    "preparatory_works": 9,
     "circulars": 21,
-    "hyperedges": 928,
+    "hyperedges": 929,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 372
+    "paragraph_index_sections": 389
   },
   "nodes": [
     {
@@ -127,6 +127,7 @@
         "lov:pbl§11-6",
         "lov:pbl§11-7",
         "lov:pbl§11-8",
+        "lov:pbl§11-8a",
         "lov:pbl§11-9"
       ],
       "part": 2,
@@ -158,6 +159,31 @@
         "lov:pbl§12-7",
         "lov:pbl§12-8",
         "lov:pbl§12-9"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-12A",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": "12A",
+      "label": "Kapittel 12A",
+      "title": "Krav om grunneierfinansiering av infrastruktur mv.",
+      "sections": [
+        "lov:pbl§12A-1",
+        "lov:pbl§12A-10",
+        "lov:pbl§12A-11",
+        "lov:pbl§12A-12",
+        "lov:pbl§12A-13",
+        "lov:pbl§12A-2",
+        "lov:pbl§12A-3",
+        "lov:pbl§12A-4",
+        "lov:pbl§12A-5",
+        "lov:pbl§12A-6",
+        "lov:pbl§12A-7",
+        "lov:pbl§12A-8",
+        "lov:pbl§12A-9"
       ],
       "part": 2,
       "part_title": "Plandelen"
@@ -222,7 +248,7 @@
       "law": "pbl",
       "chapter": 16,
       "label": "Kapittel 16",
-      "title": "Utbyggingsavtale",
+      "title": "Ekspropriasjon",
       "sections": [
         "lov:pbl§16-1",
         "lov:pbl§16-10",
@@ -246,7 +272,7 @@
       "law": "pbl",
       "chapter": 17,
       "label": "Kapittel 17",
-      "title": "Opparbeidelsesplikt",
+      "title": "Utbyggingsavtaler",
       "sections": [
         "lov:pbl§17-1",
         "lov:pbl§17-2",
@@ -14969,6 +14995,19 @@
       ]
     },
     {
+      "id": "lov:pbl§11-8a",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-8a",
+      "label": "pbl. § 11-8a",
+      "title": "Hensynssone med strategi for utvikling av område",
+      "chapter": "kap:pbl-11",
+      "has_documents": false,
+      "detected_themes": [
+        "hensynssone"
+      ]
+    },
+    {
       "id": "lov:pbl§11-9",
       "type": "law_section",
       "law": "pbl",
@@ -15288,6 +15327,157 @@
       ]
     },
     {
+      "id": "lov:pbl§12A-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-1",
+      "label": "pbl. § 12A-1",
+      "title": "Bruk av hensynssoner med krav om grunneierfinansiering i arealplaner",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "hensynssone"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-10",
+      "label": "pbl. § 12A-10",
+      "title": "Dispensasjonsforbud",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-11",
+      "label": "pbl. § 12A-11",
+      "title": "Klage",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_concepts": [
+        "begrep:klage"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-12",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-12",
+      "label": "pbl. § 12A-12",
+      "title": "Forskriftshjemmel",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-13",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-13",
+      "label": "pbl. § 12A-13",
+      "title": "Grunneierfinansiert flytting av infrastruktur",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-2",
+      "label": "pbl. § 12A-2",
+      "title": "Bestemmelser til hensynssone med krav om grunneierfinansiering",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "hensynssone"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-3",
+      "label": "pbl. § 12A-3",
+      "title": "Forskuttering av utgifter til etablering av infrastruktur, frivillige bidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-4",
+      "label": "pbl. § 12A-4",
+      "title": "Forhåndsberegning av kostnader",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-5",
+      "label": "pbl. § 12A-5",
+      "title": "Fastsettelse av kostnadsbidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-6",
+      "label": "pbl. § 12A-6",
+      "title": "Periodevis oppdatering av kostnadsbidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-7",
+      "label": "pbl. § 12A-7",
+      "title": "Forpliktelser ved ramme- og igangsettingstillatelse",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "igangsettingstillatelse"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-8",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-8",
+      "label": "pbl. § 12A-8",
+      "title": "Varighet og bortfall av hensynssone",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "hensynssone"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-9",
+      "label": "pbl. § 12A-9",
+      "title": "Forholdet til opparbeidelsesplikten",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§13-1",
       "type": "law_section",
       "law": "pbl",
@@ -15569,7 +15759,7 @@
       "has_documents": true,
       "full_text": "Ekspropriasjon foreligger etter denne loven når eiendomsretten til fast eiendom eller til bygning eller annet som har fast tilknytning til slik eiendom, blir ervervet ved tvang mot erstatning etter skjønn, eller når bruksrett, servitutt eller annen rett til, i eller over fast eiendom blir ervervet, endret, overført eller avløst ved tvang mot erstatning etter skjønn.",
       "detected_themes": [
-        "rekkefolgekrav"
+        "innlosning"
       ]
     },
     {
@@ -15583,7 +15773,7 @@
       "has_documents": false,
       "full_text": "Når kommunen har foretatt ekspropriasjon av grunn bebygget med bolighus, bør huseieren så vidt mulig gis høve til å overta en annen boligtomt i nærheten. Kommunen skaffer midlertidig husrom til den som blir uten bolig som følge av ekspropriasjon etter denne loven.",
       "detected_themes": [
-        "rekkefolgekrav"
+        "innlosning"
       ]
     },
     {
@@ -15597,8 +15787,8 @@
       "has_documents": false,
       "full_text": "Har kommunen ervervet eiendom som i reguleringsplan er satt av til tomt for statens bygning, kan kommunen sette en rimelig frist for staten til å overta eiendommen. Hvis staten innen fristen går ut ikke har overtatt eiendommen, kan kommunen beholde den til eget bruk eller avhende tomten.\n\nNår eiendom er satt av til formål som nevnt i § 12-5 nr. 2 og det gjelder anlegg som hører under staten, svarer staten for krav om erstatning etter § 15-3 og for krav om innløsning etter § 15-2 i den utstrekning det ikke følger av lovgivningen for øvrig eller av avtale at kommunen skal bære disse utgiftene. I samme tilfelle kan staten foreta ekspropriasjon i medhold av § 16-2.\n\nBestemmelsene i første og andre ledd gjelder tilsvarende for fylkeskommunen når det gjelder eiendom som er satt av til tomt for fylkets bygning eller til anlegg som hører under fylket.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
+        "innlosning",
+        "reguleringsplan"
       ]
     },
     {
@@ -15612,7 +15802,7 @@
       "has_documents": false,
       "full_text": "Skjønn etter dette kapittel behandles av tingretten etter reglene om ekspropriasjon i lov 1. juni 1917 nr. 1 om skjønn og ekspropriasjonssaker. Skjønn etter §§ 27-3 og 28-3 behandles av jordskifteretten etter samme lov.",
       "detected_themes": [
-        "rekkefolgekrav"
+        "innlosning"
       ]
     },
     {
@@ -15621,16 +15811,13 @@
       "law": "pbl",
       "section": "16-2",
       "label": "pbl. § 16-2",
-      "title": "Forutsetninger for bruk av utbyggingsavtaler",
+      "title": "Ekspropriasjon til gjennomføring av reguleringsplan",
       "chapter": "kap:pbl-16",
       "has_documents": true,
       "full_text": "Kommunestyret kan foreta ekspropriasjon til gjennomføring av reguleringsplan. Kommunestyrets adgang til å foreta ekspropriasjon i medhold av reguleringsplan bortfaller dersom ikke kommunestyrets vedtak om ekspropriasjon er gjort innen 10 år etter at planen er kunngjort etter § 12-12 femte ledd.\n\nStaten kan foreta ekspropriasjon til gjennomføring av reguleringsplan. Reglene i tredje til sjette ledd gjelder tilsvarende.\n\nSå langt det er nødvendig for å gjennomføre reguleringsplan, kan kommunestyret selv med samtykke av departementet utvide ekspropriasjonen etter første ledd til å gjelde midlertidige eller permanente inngrep i grunn og rettigheter utenfor reguleringsområdet. Samtykke er likevel ikke nødvendig ved ekspropriasjon av grunn til vegskjæringer og fyllinger utenfor reguleringsområdet.\n\nFør kommunestyret gjør vedtak om ekspropriasjon etter første ledd og om å søke samtykke til ekspropriasjon etter tredje ledd, skal saken være best mulig klarlagt, og de som inngrepet er rettet mot, skal ha hatt mulighet til å uttale seg. Oreigningslova §§ 12 og 28 gjelder tilsvarende. § 12 første ledd andre punktum gjelder ikke.\n\nEkspropriasjon av enkelte tomter (bebygde eller ubebygde) bør i alminnelighet ikke foretas med mindre kommunen først har gitt eier eller fester en rimelig frist til å bygge i samsvar med planen, og fristen er oversittet.\n\nEkspropriasjon i medhold av denne paragrafen kan ikke foretas når det gjelder grunn som i planen er satt av til landbruk etter § 12-5 nr. 5.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
-      ],
-      "detected_concepts": [
-        "begrep:utbyggingsavtale"
+        "innlosning",
+        "reguleringsplan"
       ]
     },
     {
@@ -15639,13 +15826,13 @@
       "law": "pbl",
       "section": "16-3",
       "label": "pbl. § 16-3",
-      "title": "Avtalens innhold",
+      "title": "Ekspropriasjon uavhengig av reguleringsplan",
       "chapter": "kap:pbl-16",
       "has_documents": true,
       "full_text": "Med samtykke fra departementet kan kommunestyret selv foreta ekspropriasjon for å sikre kommunen grunnarealer til ny tettbebyggelse. Samtykke kan gis og inngrep gjennomføres selv om det ikke foreligger reguleringsplan eller aktuelle byggeplaner for vedkommende område.\n\nMed samtykke fra departementet kan kommunestyret selv foreta ekspropriasjon til regulering av strøk som er ødelagt ved brann eller på annen måte, selv om reguleringsplan ikke foreligger.\n\n§ 16-2 fjerde ledd første og andre punktum gjelder tilsvarende ved ekspropriasjon etter denne bestemmelse.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
+        "innlosning",
+        "reguleringsplan"
       ]
     },
     {
@@ -15654,16 +15841,16 @@
       "law": "pbl",
       "section": "16-4",
       "label": "pbl. § 16-4",
-      "title": "Saksbehandling og offentlighet",
+      "title": "Ekspropriasjon til vann- og avløpsanlegg mv.",
       "chapter": "kap:pbl-16",
       "has_documents": true,
       "full_text": "Til avløpsanlegg, jf. forurensningsloven § 21, for regulert strøk kan kommunestyret selv med samtykke fra departementet foreta ekspropriasjon utenfor veggrunn for ledning med tilhørende innretninger. Ved ekspropriasjon etter første punktum kan det også foretas ekspropriasjon for vannledning med tilhørende innretninger.\n\n§ 16-2 fjerde ledd første og andre punktum gjelder tilsvarende ved ekspropriasjon etter denne bestemmelse.",
-      "detected_themes": [
-        "rekkefolgekrav",
-        "saksbehandling"
-      ],
       "detected_concepts": [
-        "begrep:avlop"
+        "begrep:avlop",
+        "begrep:va-anlegg"
+      ],
+      "detected_themes": [
+        "innlosning"
       ]
     },
     {
@@ -15672,18 +15859,17 @@
       "law": "pbl",
       "section": "16-5",
       "label": "pbl. § 16-5",
-      "title": "Klage",
+      "title": "Grunneiers og festers rett til ekspropriasjon til offentlig veg, avløps- og overvannsanlegg og fellesareal samt parkbelte i industriområde",
       "chapter": "kap:pbl-16",
       "has_documents": true,
       "full_text": "En grunneier eller fester kan med samtykke fra kommunestyret foreta ekspropriasjon for å oppfylle opparbeidingsplikten i § 18-1. Retten gjelder der offentlig veg, hovedavløpsledning eller offentlig hovedanlegg for oppsamling, avledning og eventuelt behandling av lokalt overvann skal opparbeides før en eiendom bebygges, opprettes eller endres. Ved ekspropriasjon til avløpsanlegg gjelder § 16-4 første ledd andre punktum tilsvarende.\n\nEn grunneier eller fester kan med samtykke fra kommunestyret foreta ekspropriasjon til hel eller delvis gjennomføring av del av reguleringsplan hvor områder er lagt ut til felles avkjørsel, felles anlegg for disponering og avledning av overvann og fellesområde for parkering, felles lekeareal, felles gårdsplass og annet fellesareal for flere eiendommer.\n\nDersom kommunen med hjemmel i § 18-2 andre ledd har stilt som vilkår for tillatelse til tiltak at parkbelte i industriområde blir ervervet i samsvar med reguleringsplan, kan grunneieren eller festeren med samtykke av kommunestyret foreta ekspropriasjon til dette formålet.\n\nEn grunneier eller fester kan med samtykke fra kommunestyret foreta ekspropriasjon som er nødvendig for å gjennomføre tilknytningsplikten etter §§ 27-1 eller 27-2.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
+        "innlosning",
+        "reguleringsplan"
       ],
       "detected_concepts": [
         "begrep:avkjoersel",
         "begrep:avlop",
-        "begrep:klage",
         "begrep:overvann",
         "begrep:parkering",
         "begrep:tillatelse"
@@ -15695,13 +15881,13 @@
       "law": "pbl",
       "section": "16-6",
       "label": "pbl. § 16-6",
-      "title": "Forskrift",
+      "title": "Tomtearrondering",
       "chapter": "kap:pbl-16",
       "has_documents": false,
       "full_text": "For å få hensiktsmessige tomter kan kommunen etter vedtak av kommunestyret ekspropriere ubebygde grunnstykker som etter reguleringsplan ikke kan bebygges selvstendig.\n\nKommunen kan sette som vilkår for å gi byggetillatelse etter § 20-2 at søkeren erverver mindre stykker ubebygd grunn for at tomten skal få en mer hensiktsmessig grense eller form. Kommunen kan gi søkeren samtykke til å foreta nødvendig ekspropriasjon.\n\nSom ubebygd grunn etter denne paragrafen anses også grunn som det står bygning på, når denne etter kommunens skjønn er av ubetydelig økonomisk og praktisk verdi.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
+        "innlosning",
+        "reguleringsplan"
       ],
       "detected_concepts": [
         "begrep:byggetillatelse"
@@ -15718,7 +15904,7 @@
       "has_documents": false,
       "full_text": "Ekspropriasjon som kommunen etter denne lov kan foreta uten særskilt samtykke fra departementet, kan skje etter hvert og i den utstrekning kommunen bestemmer og uten hensyn til om ekspropriasjonsformålet først skal gjennomføres senere.",
       "detected_themes": [
-        "rekkefolgekrav"
+        "innlosning"
       ]
     },
     {
@@ -15732,8 +15918,8 @@
       "has_documents": false,
       "full_text": "Når forslag til reguleringsplan er vedtatt av kommunen, kan kommunestyret kreve skjønn til fastsetting av erstatning for tilfelle av ekspropriasjon etter § 16-2. Før tvangsfullbyrdelse kan kreves på grunnlag av et slikt skjønn, jf. lov 1. juni 1917 nr. 1 om skjønn og ekspropriasjonssaker § 41, må planen være endelig og departementets samtykke til ekspropriasjon være gitt i tilfelle hvor slikt samtykke trenges.",
       "detected_themes": [
-        "reguleringsplan",
-        "rekkefolgekrav"
+        "innlosning",
+        "reguleringsplan"
       ]
     },
     {
@@ -15747,7 +15933,7 @@
       "has_documents": false,
       "full_text": "Etter krav fra eier eller rettighetshaver kan det bestemmes at ekspropriasjon etter denne loven også skal omfatte grunn, bygning, rettighet eller annet som mister en vesentlig del av sin verdi for eieren eller rettighetshaveren hvis ekspropriasjonen blir satt i verk. I slike tilfelle kan det også etter krav bestemmes at ekspropriasjonen skal gå ut på avståing til eie, selv om det er krevd bruksrett eller annen særlig rett i eiendommen.\n\nNår kommunen foretar ekspropriasjon etter denne lov, kan det etter krav fra kommunen bestemmes at ekspropriasjonen også skal omfatte grunn, bygning, rettighet eller annet som nevnt i første ledd, dersom det finnes at kommunen har en grunnet interesse i slik utvidelse av ekspropriasjonen.\n\nNår det ved skjønn godtgjøres at vilkårene for erstatning etter § 15-3 første ledd er til stede, kan det etter krav fra kommunen bestemmes at kommunen kan ekspropriere vedkommende eiendom, dersom det finnes at kommunen har en grunnet interesse i det.\n\nAvgjørelser etter denne paragraf tas av retten ved det samme skjønn som er krevd for fastsettelse av erstatningen.",
       "detected_themes": [
-        "rekkefolgekrav"
+        "innlosning"
       ]
     },
     {
@@ -15756,19 +15942,17 @@
       "law": "pbl",
       "section": "17-1",
       "label": "pbl. § 17-1",
-      "title": "Opparbeidelsesplikt for veg, vann- og avløpsanlegg",
+      "title": "Adgangen til å inngå utbyggingsavtale",
       "chapter": "kap:pbl-17",
       "has_documents": true,
       "full_text": "Med utbyggingsavtale menes en avtale mellom kommunen og grunneiere eller utbyggere om utbygging av et område, som har sitt grunnlag i kommunens planmyndighet etter denne loven, og som gjelder gjennomføring av kommuneplanens arealdel eller reguleringsplan.\n\nKommunen kan ikke kreve at det skal inngås utbyggingsavtale.\n\nKommunen kan ikke inngå bindende utbyggingsavtale for et område før kommuneplanens arealdel eller reguleringsplanen for utbyggingen er vedtatt.",
       "detected_themes": [
-        "infrastruktur-tilknytning",
         "kommuneplan",
-        "reguleringsplan"
+        "reguleringsplan",
+        "rekkefolgekrav"
       ],
       "detected_concepts": [
-        "begrep:avlop",
-        "begrep:utbyggingsavtale",
-        "begrep:va-anlegg"
+        "begrep:utbyggingsavtale"
       ]
     },
     {
@@ -15777,17 +15961,16 @@
       "law": "pbl",
       "section": "17-2",
       "label": "pbl. § 17-2",
-      "title": "Kommunens adgang til å stille krav om opparbeidelse av uteoppholdsareal",
+      "title": "Forutsigbarhetsvedtak om bruk av utbyggingsavtale",
       "chapter": "kap:pbl-17",
       "has_documents": true,
       "full_text": "En utbyggingsavtale skal ha grunnlag i et vedtak fattet av kommunestyret selv. Vedtaket skal angi i hvilke tilfeller utbygging forutsetter en utbyggingsavtale, og synliggjøre kommunens forventninger til avtalen. Vedtaket skal så langt som mulig synliggjøre hvilke områder som omfattes av vedtaket, og hvilke typer tiltak utbyggingsavtalene forventes å gjelde.\n\nKommunen skal legge til rette for medvirkning fra berørte grupper og interesser for å klarlegge hvilke forutsetninger som skal til for at et område kan bygges ut.",
       "detected_themes": [
-        "infrastruktur-tilknytning",
-        "medvirkning"
+        "medvirkning",
+        "rekkefolgekrav"
       ],
       "detected_concepts": [
-        "begrep:utbyggingsavtale",
-        "begrep:uteoppholdsareal"
+        "begrep:utbyggingsavtale"
       ]
     },
     {
@@ -15796,17 +15979,17 @@
       "law": "pbl",
       "section": "17-3",
       "label": "pbl. § 17-3",
-      "title": "Refusjon av opparbeidelseskostnader",
+      "title": "Utbyggingsavtalens innhold",
       "chapter": "kap:pbl-17",
       "has_documents": true,
       "full_text": "En utbyggingsavtale kan inneholde bestemmelser om:at en grunneier eller utbygger skal besørge eller helt eller delvis bekoste tiltak som er nødvendige for gjennomføringen av planvedtakforskuttering av offentlig infrastruktur som er nødvendig for gjennomføring av planvedtakantallet boliger i et område, største og minste boligstørrelse og nærmere krav til bygningers utformingat kommunen eller andre skal ha fortrinnsrett til å kjøpe en andel av boligene til markedspris.\n\nDet kan ikke avtales at en grunneier eller utbygger helt eller delvis skal bekoste, forskuttere, gi lån til eller på annen måte finansiere sosial infrastruktur som skoler, barnehager, sykehjem eller tilsvarende tjenester som det offentlige etter lov skal skaffe til veie.\n\nEn utbyggingsavtale kan ikke gjelde infrastrukturtiltak som er tilstrekkelig etablert i samsvar med kommuneplanens arealdel eller reguleringsplan, eller der etableringen er sikret. Det samme gjelder kostnader til drift av infrastrukturen og generelle løpende utgifter knyttet til utbygging.",
       "detected_themes": [
         "infrastruktur-tilknytning",
         "kommuneplan",
-        "reguleringsplan"
+        "reguleringsplan",
+        "rekkefolgekrav"
       ],
       "detected_concepts": [
-        "begrep:refusjon",
         "begrep:utbyggingsavtale"
       ]
     },
@@ -15816,12 +15999,13 @@
       "law": "pbl",
       "section": "17-4",
       "label": "pbl. § 17-4",
-      "title": "Krav ved opparbeidelse av privat parkerings-, avkjørsels- og snuareal",
+      "title": "Grunneiers eller utbyggers bidrag til infrastruktur",
       "chapter": "kap:pbl-17",
       "has_documents": true,
       "full_text": "Grunneiers eller utbyggers bidrag etter § 17-3 første ledd bokstav a skal stå i et rimelig forhold til utbyggingens art og omfang og den belastningen den aktuelle utbyggingen påfører infrastrukturen. Det kan tas hensyn til kommunens bidrag til gjennomføring av arealplanen og forpliktelser etter avtalen.\n\nGrunneiers eller utbyggers endelige kostnad ved forskuttering av offentlig infrastruktur etter § 17-3 første ledd bokstav b skal ikke overstige rammene i første ledd.",
       "detected_themes": [
-        "infrastruktur-tilknytning"
+        "infrastruktur-tilknytning",
+        "rekkefolgekrav"
       ]
     },
     {
@@ -15830,12 +16014,12 @@
       "law": "pbl",
       "section": "17-5",
       "label": "pbl. § 17-5",
-      "title": "Forskrift",
+      "title": "Samtykke til å fravike reglene",
       "chapter": "kap:pbl-17",
       "has_documents": false,
       "full_text": "Departementet kan etter søknad gi samtykke til å fravike reglene i § 17-3 og § 17-4 dersom samfunnsmessige interesser tilsier det og grunneieren eller utbyggeren er enig.",
       "detected_themes": [
-        "infrastruktur-tilknytning"
+        "rekkefolgekrav"
       ]
     },
     {
@@ -15849,7 +16033,7 @@
       "has_documents": false,
       "full_text": "Kommunen skal:kunngjøre oppstarten av forhandlinger om utbyggingsavtalelegge ut et fremforhandlet forslag til utbyggingsavtale til offentlig ettersyn med 30 dagers frist for merknaderkunngjøre en inngått utbyggingsavtale.\n\nFørste ledd gjelder tilsvarende ved endringer i en inngått utbyggingsavtale, med mindre endringene er uvesentlige.\n\nFor utbyggingsavtale hvor den private partens forpliktelser etter § 17-3 første ledd bokstav a i all hovedsak omfattes av § 18-1 og § 18-2, kan kommunen unnta fra kravene i første og andre ledd, § 17-1 tredje ledd og § 17-2.\n\nEn utbyggingsavtale kan ikke påklages.",
       "detected_themes": [
-        "infrastruktur-tilknytning",
+        "rekkefolgekrav",
         "saksbehandling"
       ],
       "detected_concepts": [
@@ -15871,7 +16055,7 @@
         "begrep:utbyggingsavtale"
       ],
       "detected_themes": [
-        "infrastruktur-tilknytning"
+        "rekkefolgekrav"
       ]
     },
     {
@@ -15880,7 +16064,7 @@
       "law": "pbl",
       "section": "18-1",
       "label": "pbl. § 18-1",
-      "title": "Refusjonsenheten",
+      "title": "Krav til opparbeidelse av veg, hovedledning for vann og avløpsvann samt hovedanlegg for overvann",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "I regulert strøk kan grunn bare bebygges eller eksisterende bebyggelse utvides vesentlig eller gis en vesentlig endret bruk, eller eiendom opprettes eller endres, dersom følgende er oppfylt:Offentlig veg skal være opparbeidet og godkjent så langt den er vist i planen, fram til og langs den side av tomta hvor den har sin atkomst. Med veg forstås kjørebane med fortau og snuplasser, busslomme, gangveg, sykkelsti, turveg, gatetun og offentlig plass. Det kan kreves at vegen legges ut i en bredde av inntil 10 meter med nødvendige tillegg for fylling og skjæring, og opparbeides til en effektiv vegbredde av inntil 6 meter. For eiendom der bebyggelse etter planen helt eller delvis skal tjene annet enn boligformål, og for eiendom hvor planen tillater boligblokker på 4 etasjer eller mer, skal plikten gjelde en vegbredde av inntil 20 meter med nødvendige tillegg for fylling og skjæring. Det kan ikke kreves opparbeidelse av veg hvor private avkjørsler ikke blir tillatt.Hovedavløpsledning skal føre til og langs eller over tomta. Det kan ikke kreves lagt rør av større diameter enn 600 mm. Kommunen kan godta avløpsforbindelse til annet hovedavløpsanlegg.Hovedvannledning skal føre til og langs eller over tomta. Det kan ikke kreves lagt rør av større diameter enn 150 mm. Kommunen kan godta vannforsyning fra annen vannledning.Offentlig hovedanlegg for oppsamling, avledning og eventuelt behandling av lokalt overvann skal være opparbeidet og godkjent så langt det er vist i planen. Det skal fremkomme av planen hvilke eiendommer overvannsanlegget skal betjene. Overvannsledninger kan kreves opparbeidet med rør med diameter opptil 600 mm, uavhengig av om det er angitt i planen hvilke eiendommer overvannsanlegget skal betjene. Opparbeidingsplikten gjelder ikke for håndtering av overvann fra allerede bebygde eiendommer som ikke omfattes av § 18-6 første, andre og tredje ledd.\n\nKommunen kan gi kommuneplanbestemmelser om utførelsen av arbeid etter første ledd. Kommunen kan også stille krav til løsninger og produktvalg, innenfor gjeldende bestemmelser og så langt det er nødvendig for å sikre rasjonell drift og vedlikehold av anlegget.\n\nKommunen kan gi tillatelse til tiltak som nevnt i § 20-1 første ledd bokstaver a, d og m på vilkår av at arbeidene etter første ledd blir utført før tiltaket ferdigstilles. Utsettelse for tiltak som nevnt i § 20-1 første ledd bokstav a og d kan gjøres betinget av tinglyst erklæring. Utsettelse for tiltak som nevnt i § 20-1 første ledd bokstav m eller midlertidig dispensasjon for opparbeidelsen ved slike tiltak skal være betinget av tinglyst erklæring. Ved bygging kan kommunen kreve at det stilles sikkerhet for kostnadene ved ferdigstillelse.\n\nI område som i kommuneplan er avsatt til utbygging eller til råstoffutvinning, kan kommunen sette som vilkår i tillatelse etter § 20-2 at tiltak etter første ledd er gjennomført.\n\nVeger, hovedavløpsledninger, hovedvannledninger og overvannsanlegg som er lagt av en grunneier eller fester etter denne paragrafen, tilfaller kommunen uten vederlag fra det tidspunktet anlegget er ferdig og godkjent. Anlegget skal deretter holdes ved like av kommunen. Det skal holdes overtakelsesforretning. Kommunen plikter likevel ikke å overta en veg som ikke er opparbeidet i full bredde etter første ledd bokstav a.\n\nKommunen kan kreve å overta anlegget tidligere, mot selv å ferdigstille det. Er eiendommen opprettet eller endret, eller byggverket tatt i bruk, skal tiltakshaveren dekke utgiftene til ferdigstillelse. Kommunen trer inn i en forholdsmessig del av refusjonskravet der slikt krav foreligger.",
@@ -15892,9 +16076,11 @@
       ],
       "detected_concepts": [
         "begrep:atkomst",
+        "begrep:avlop",
         "begrep:midlertidig-dispensasjon",
         "begrep:overvann",
         "begrep:tillatelse",
+        "begrep:va-anlegg",
         "begrep:vannforsyning",
         "begrep:vedlikehold"
       ]
@@ -15905,7 +16091,7 @@
       "law": "pbl",
       "section": "18-10",
       "label": "pbl. § 18-10",
-      "title": "Foreløpig beregning av refusjonsandel",
+      "title": "Forfall og renteplikt",
       "chapter": "kap:pbl-18",
       "has_documents": false,
       "full_text": "Refusjonsbeløpet forfaller til betaling fem uker etter at refusjonsvedtaket er meddelt de refusjonspliktige.\n\nFor areal som er refusjonspliktig etter § 18-6 første ledd andre og tredje punktum, forfaller refusjonsbeløpet likevel ikke før oppmålingsforretning om opprettelse eller endring av eiendom blir rekvirert eller bygging blir gjennomført. For areal som på grunn av midlertidig byggeforbud eller annen særlig grunn som ikke skyldes den refusjonspliktige, ikke kan nyttes på den måte som refusjonsplikten forutsetter, forfaller refusjonsbeløpet først når adgangen til slik utnytting inntrer. Refusjonsbeløp som har utsatt forfall skal indeksreguleres etter konsumprisindeksen fra det er meddelt de refusjonspliktige og til forfall.\n\nDersom eieren eller festeren ønsker det, kan et refusjonsbeløp som det offentlige har krav på, betales over inntil fem år i årlige terminer med en rentesats fastsatt av departementet.\n\nFra forfallstidspunktet plikter refusjonsdebitor å betale den til enhver tid gjeldende forsinkelsesrente. Forsinkelsesrenteloven gjelder tilsvarende.",
@@ -15919,7 +16105,7 @@
       "law": "pbl",
       "section": "18-11",
       "label": "pbl. § 18-11",
-      "title": "Forskrift",
+      "title": "Refusjonsdebitor. Panterett",
       "chapter": "kap:pbl-18",
       "has_documents": false,
       "full_text": "Eier av det refusjonspliktige arealet er ansvarlig for betaling, om ikke annet følger av avtale med tidligere eier. Endelig fastsatt refusjonskrav har panterett i det refusjonspliktige areal eller den eiendom arealet er en del av. Refusjonskravet er tvangsgrunnlag for utlegg.\n\nEr grunnen bortfestet til bolig eller fritidshus, er festeren ansvarlig for betalingen. Er grunnen bortfestet til andre formål, er festeren ansvarlig når det ved forfall er minst 30 år igjen av festetiden, eller festeren kan kreve festeavtalen forlenget for så lang tid. Grunneieren er likevel ansvarlig om dette følger av avtale med festeren.",
@@ -15967,7 +16153,7 @@
       "law": "pbl",
       "section": "18-2",
       "label": "pbl. § 18-2",
-      "title": "Refusjonsberettigede tiltak",
+      "title": "Krav til opparbeidelse av fellesareal og av parkbelte i industriområde",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "Kommunen kan sette som vilkår for tillatelse for tiltak etter § 20-2 at felles avkjørsel, felles gårdsrom, felles anlegg for disponering og avledning av overvann eller annet fellesareal for flere eiendommer erverves, sikres og opparbeides der dette er regulert i plan.\n\nI industriområde hvor det er regulert parkbelte, kan kommunen sette som vilkår for tillatelse for tiltak etter § 20-2 på de tilgrensende tomter, at parkbeltet erverves og opparbeides langs tomta i samsvar med planen.",
@@ -15986,7 +16172,7 @@
       "law": "pbl",
       "section": "18-3",
       "label": "pbl. § 18-3",
-      "title": "Refusjonsgrunnlaget",
+      "title": "Refusjonsberettigede tiltak",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "Den som vil legge, omlegge, fornye eller utvide godkjent offentlig veg, godkjent offentlig hovedledning for vann og avløpsvann eller hovedanlegg for oppsamling, avledning og eventuelt behandling av lokalt overvann, kan kreve sine utlegg refundert. Private refusjonskrav er betinget av at tiltaket kan pålegges i medhold av § 18-1. Med veg menes anlegg som nevnt i § 18-1.\n\nVidere kan refusjon kreves av den som i medhold av reguleringsplan vil legge ut grunn til eller opparbeide felles avkjørsel, felles gårdsplass, felles anlegg for disponering og avledning av overvann, annet fellesareal for flere eiendommer eller parkbelte langs industristrøk. Private refusjonskrav er betinget av at tiltaket kan pålegges i medhold av § 18-2. Endelig kan den som vil legge, omlegge eller utvide privat anlegg for transport av vann eller avløpsvann i område som inngår i arealplan, kreve refusjon.",
@@ -16008,7 +16194,7 @@
       "law": "pbl",
       "section": "18-4",
       "label": "pbl. § 18-4",
-      "title": "Fastsettelse av refusjonsbeløpet",
+      "title": "Refusjonsenheten",
       "chapter": "kap:pbl-18",
       "has_documents": false,
       "full_text": "Utgiftene som refererer seg til en strekning hvor en sammenhengende opparbeidelse, omlegging eller utvidelse av tiltak som nevnt i § 18-1 første ledd finner sted, skal samlet fordeles på de arealer som ifølge § 18-6 er refusjonspliktig til enheten. Dersom terrengforholdene eller skifte av strøkets karakter langs strekningen eller andre særlige omstendigheter tilsier det, kan kommunen treffe vedtak om at fordelingen skal skje etter en annen enhet når det finnes påkrevet for å hindre en klart urimelig fordeling av utgiftene mellom de eiendommer som berøres av tiltaket.\n\nFor tiltak som nevnt i § 18-3 andre ledd første punktum er tiltaket slik det framgår av planen, en enhet.",
@@ -16022,7 +16208,7 @@
       "law": "pbl",
       "section": "18-5",
       "label": "pbl. § 18-5",
-      "title": "Prinsipper for fordeling",
+      "title": "Utgifter som kan kreves refundert",
       "chapter": "kap:pbl-18",
       "has_documents": false,
       "full_text": "Den refusjonsberettigede kan kreve tilbake samtlige utgifter som har vært nødvendige for å oppfylle de krav som er fastlagt i §§ 18-1 og 18-2.\n\nDersom veggrunnen erverves eller utføring skjer i større bredde, eller det legges ledninger med større diameter enn bestemt i § 18-1 første ledd bokstav a til c, refunderes utgifter for det omfanget det kan kreves refusjon for. Det samme gjelder ved opparbeiding av større hovedanlegg enn bestemt i § 18-1 første ledd bokstav d. Blir det som følge av den større bredde nødvendig å fjerne bygning eller anlegg, er erstatningsbeløpet samt rivings- og ryddingsutgifter ikke refusjonsberettiget.\n\nFor tiltak nevnt i § 18-3 andre ledd tredje punktum kan den refusjonsberettigede kreve tilbake samtlige utgifter som har vært nødvendige.",
@@ -16039,7 +16225,7 @@
       "law": "pbl",
       "section": "18-6",
       "label": "pbl. § 18-6",
-      "title": "Refusjonsvedtak",
+      "title": "Refusjonspliktig areal",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "Refusjon for tiltak som nevnt i § 18-3 første ledd belastes ubebygd areal som blir byggeklart etter §§ 18-1 og 18-2, enten tilknytningen til anlegget skjer direkte eller gjennom privat veg eller stikkledning. Som ubebygd areal regnes også ubebygd del av bebygd eiendom når den ubebygde del kan bebygges selvstendig. Det samme gjelder del av bebygd eiendom som ikke kan bebygges selvstendig, dersom eksisterende bebyggelse utgjør mindre enn 2/3 av tillatt utnytting.\n\nAreal med bebyggelse som etter kommunens skjønn er saneringsmoden eller som av andre grunner har en klart lavere verdi enn verdien av den tomt den beslaglegger, regnes også som ubebygd.\n\nRefusjon belastes også bebygd areal som har fått midlertidig utsettelse med å oppfylle forpliktelsene etter § 18-1, dersom forpliktelsene blir oppfylt gjennom tiltaket.\n\nRefusjon for tiltak som nevnt i § 18-3 andre ledd første punktum belastes de areal som de etter reguleringsplan skal tjene. For areal som er helt eller delvis bebygd, gjelder de samme regler som under første ledd.",
@@ -16059,13 +16245,10 @@
       "law": "pbl",
       "section": "18-7",
       "label": "pbl. § 18-7",
-      "title": "Klage",
+      "title": "Fordelingsfaktorene",
       "chapter": "kap:pbl-18",
       "has_documents": false,
       "full_text": "De utgifter som kan kreves refundert, fordeles mellom de refusjonspliktige areal med en halvpart på hver av faktorene tomteareal og tillatt utnytting. Hvor utnyttingen ikke er fastlagt i godkjent plan, avgjør kommunen antatt tillatt utnytting. Kommunestyret kan for hele eller del av kommunen fastsette et annet forhold mellom faktorene og at andre faktorer skal anvendes.\n\nRefusjonsbeløp som kan pålegges den enkelte eiendom, skal være begrenset til den verdiøkning som tiltaket antas å føre med seg for eiendommen. Dersom bestemmelsen i første punktum fører til at ikke alle utgifter ifølge § 18-5 blir dekket for en eller flere av eiendommene, kan refusjonskreditor kreve at udekkede beløp blir fordelt på de andre eiendommene i samsvar med reglene i første ledd. Det er et vilkår at hver av de eiendommer som blir pålagt tilleggsrefusjon, må antas å ha en verdiøkning som er minst like stor som summen av refusjonsbeløpene for eiendommen.",
-      "detected_concepts": [
-        "begrep:klage"
-      ],
       "detected_themes": [
         "infrastruktur-tilknytning"
       ]
@@ -16076,7 +16259,7 @@
       "law": "pbl",
       "section": "18-8",
       "label": "pbl. § 18-8",
-      "title": "Panterett",
+      "title": "Godkjenning av planer og foreløpig beregning av refusjon",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "Før tiltaket påbegynnes, skal tiltakshaver ha utarbeidet planer på kart og med kostnadsoverslag. Tiltakshaver skal angi hvilke eiendommer som kan få nytte av anlegget, hvilket areal de utgjør og sannsynlig utnyttelse på den enkelte eiendommen. Tiltakshaver skal utarbeide et forslag til fordeling av utgiftene i samsvar med § 18-7. Planer, overslag og forslag til fordeling oversendes berørte grunneiere og festere til uttalelse. De berørte avgir uttalelse til tiltakshaver innen 3 uker fra mottakelsen av materialet. Etter at uttalelsesfristen er utløpt, oversender tiltakshaver materialet til kommunen for avgjørelse.\n\nKommunen skal godkjenne planen for utførelsen, kostnadsoverslag og forslag til fordeling. Kommunen kan kreve innsendt bindende pristilbud for utføringen av tiltaket, eventuelt innhentet i anbudskonkurranse. Finner kommunen, når dette er påberopt av en berørt grunneier eller fester, at den ilagte andel av refusjonen overstiger verdiøkningen for eiendommen etter § 18-7 andre ledd, kan den foreta en skjønnsmessig reduksjon av refusjonskravet, eller la det bortfalle i sin helhet. Det reduserte beløp fordeles etter § 18-7 andre ledd andre punktum.\n\nRetten til å kreve refusjon faller bort dersom tiltaket påbegynnes før materialet etter første ledd er godkjent av kommunen, med mindre annet på forhånd blir bestemt av kommunen i det enkelte tilfelle av hensyn til tiltakets karakter og betydningen av framdrift.\n\nDepartementet kan gi forskrifter til utfylling av denne bestemmelsen, herunder nærmere krav til planer, kostnadsoverslag og pristilbud.",
@@ -16093,7 +16276,7 @@
       "law": "pbl",
       "section": "18-9",
       "label": "pbl. § 18-9",
-      "title": "Betaling av refusjon",
+      "title": "Fastsetting av refusjon",
       "chapter": "kap:pbl-18",
       "has_documents": true,
       "full_text": "Når tiltaket er fullført, skal tiltakshaver sette opp regnskap med nødvendige legitimasjoner. Private refusjonskreditorer sender regnskapet med legitimasjoner til kommunen for kontroll.\n\nKommunen skal foreta en foreløpig fastsettelse av det beløp som kan kreves refundert, og en fordeling på det refusjonspliktige areal. Ved fastsettelse skal godkjent bindende tilbud for utførelsen etter § 18-8 legges til grunn. Er det i stedet godkjent kostnadsoverslag for utførelsen, skal kostnadene ikke overstige det oppgitte beløp vesentlig, og i alle fall ikke med mer enn 15 prosent. Utkastet sendes de refusjonspliktige til uttalelse. Deretter treffes refusjonsvedtaket av kommunen. Vedtaket meddeles de berørte med opplysninger om søksmålsfristen etter § 18-12.",
@@ -23474,6 +23657,20 @@
       "content_path": "data/forarbeider/prop-110-l-2016-2017.md",
       "document_type": "prop-l",
       "parliament_session": "2016-2017"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — Endringer i plan- og bygningsloven og matrikkellova (nye virkemidler ved fortetting og transformasjon, grunneierfinansiering av infrastruktur mv.)",
+      "short_title": "Prop. 115 L (2024-2025)",
+      "summary": "Proposisjonen innfører nye virkemidler for fortetting og transformasjon i plan- og bygningsloven. Hovedgrep: (1) Nytt kapittel 12 A om grunneierfinansiering av infrastruktur — kommunen kan opprette hensynssoner der grunneiere betaler et fast kostnadsbidrag per kvm BRA til en felleskasse for infrastruktur, med varighet inntil 30 år. (2) Endringer i utbyggingsavtaler (kap. 17) — klarere rammer, forholdsmessighetskrav, ny § 17-5 om fravik og forskriftshjemmel. (3) Nye virkemidler for eiendomsendring — matrikkelomforming i matrikkellova. (4) Diverse: vindkraft/solkraft i statlig plan (§ 6-4), tomtestørrelse i kommuneplan (§ 11-9/11-11), «gravplasser» i § 11-7, ny § 16-3 om privat ekspropriasjon for kap. 12 A-infrastruktur. Endrer 48 PBL-paragrafer og 8 matrikkellov-paragrafer. Vedtatt 16. juni 2025, i kraft 1. juli 2025 (hovedsakelig).",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-06-16",
+      "status": "gjeldende",
+      "text_snippet": "Prop. 115 L 2024-2025 — Nye virkemidler ved fortetting og transformasjon Merk: Dette er et strukturert sammendrag basert på offentlig tilgjengelig informasjon hentet via websøk mars 2026. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/ og som PDFhttps://www.regjeringen.no/contentassets/7e4eba6a979541c09f33d0c4958fc630/no/pdfs/prp202420250115000dddpdfs.pdf. Vedtatt lov: Lov 2025-06-20-93 på Lovdatahttps://lovdata.no/dokument/NL/lov/2025-06-20-93. Bakgrunn Regjeringen har satt som mål å revitalisere boligbyggingen i Norge med en plan om å bygge 130 000 nye boliger innen 2030. Mye av denne utbyggingen forutsettes å skje gjennom fortetting og transformasjon i allerede utbygde områder. Departementet påpeker at fortetting, transformasjon og områdeutvikling ofte forutsetter store, langvarige og kostbare prosesser. Reglene i plan- og bygningsloven er i stor grad innrettet på utbygging på ubebygd mark og ikke tilpasset den kompleksiteten som oppstår når bebygde arealer skal omformes. Proposisjonen ble fremmet av Kommunal- og distriktsdepartementet 10. april 2025, og vedtatt av Stortinget 16. juni 2025 Lovvedtak 129, Innst. 450 L. Hovedinnhold 1. Nytt kapittel 12 A — Grunneierfinansiering av infrastruktur Det sentrale nye grepet er innføringen av et nytt kapittel 12 A i plan- og bygningsloven med 13 nye paragrafer §§ 12 A-1 til 12 A-13. § 12 A-1 — Bruk av hensynssoner med krav om grunneierfinansiering Kommunen kan i are [...] ringene er uvesentlige. Utbyggingsavtale kan ikke påklages - § 17-5 ny — Departementet kan samtykke til fravik fra §§ 17-3/17-4 der samfunnsmessige interesser tilsier det. Forskriftshjemmel for utbyggingsavtaler Kommunen kan ikke kombinere utbyggingsavtale med grunneierfinansiering kap. 12 A for samme område. Overgangsregel: Kommuner kan frem til 1. juli 2026 velge mellom nye og tidligere regler for utbyggingsavtaler. 5. Andre endringer - § 1-6 — Virkeområde: Referanse til § 12 A-13 - § 3-1 — Oppgaver og hensyn i planleggingen - § 4-2 — Planbeskrivelse og konsekvensutredning — tilknytning til § 11-8 a femte ledd - § 6-4 — Konsesjon til vindkraft- og solkraftanlegg på land kan ikke lenger vedtas som statlig plan - § 16-3 ny — Grunneiere/festere kan etter samtykke fra kommunestyret foreta ekspropriasjon til gjennomføring av infrastrukturtiltak i hensynssoner under kap. 12 A - § 16-5 — Ekspropriasjon — endring - § 18-1 — Opparbeidelsesplikt — endring - § 33-1 — Gebyr for arkeologiske undersøkelser 6. Endringer i matrikkellova - § 15 a ny — Matrikkelomforming: Samlet endring av eiendomsstrukturen i transformasjonsområder. Krever systemtilpasninger i matrikkelen og tinglysingssystemet før ikrafttredelse - §§ 17, 17 a, 18, 20, 22, 35 a, 46 — diverse endringer Ikrafttredelse - 1. juli 2025 — Hovedparten av endringene i PBL og matrikkellova - 1. januar 2026 — Matrikkellova § 18 tredje ledd, § 18 fjerde ledd, § 20 første ledd - Ubestemt — Matrikkellova § 15 a matrikkelomforming",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
     },
     {
       "id": "data:prop-122-l-2009-2010",
@@ -62565,6 +62762,214 @@
       ]
     },
     {
+      "id": "he:data:prop-115-l-2024-2025",
+      "document": "data:prop-115-l-2024-2025",
+      "sections": [
+        {
+          "id": "lov:pbl§1-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8a",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§4-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-4",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:reguleringsplan",
+        "tema:hensynssone",
+        "tema:infrastruktur-tilknytning",
+        "tema:dispensasjon",
+        "tema:rekkefolgekrav",
+        "tema:arealformaal",
+        "tema:grad-av-utnytting",
+        "tema:igangsettingstillatelse",
+        "tema:kommuneplan",
+        "tema:konsekvensutredning",
+        "tema:saksbehandling",
+        "tema:statlig-planlegging"
+      ],
+      "concepts": [
+        "begrep:bra",
+        "begrep:byggetillatelse",
+        "begrep:fortetting",
+        "begrep:klage",
+        "begrep:refusjon",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
       "id": "he:data:prop-122-l-2009-2010",
       "document": "data:prop-122-l-2009-2010",
       "sections": [
@@ -66322,7 +66727,7 @@
       "concepts": [
         "begrep:atkomst",
         "begrep:vannforsyning",
-        "begrep:tillatelse"
+        "begrep:avlop"
       ]
     },
     {
@@ -68466,9 +68871,7 @@
       "themes": [
         "reguleringsplan"
       ],
-      "concepts": [
-        "begrep:utbyggingsavtale"
-      ]
+      "concepts": []
     },
     {
       "id": "he:xref:pbl§16-4",
@@ -68480,11 +68883,10 @@
           "relation": "refererer"
         }
       ],
-      "themes": [
-        "saksbehandling"
-      ],
+      "themes": [],
       "concepts": [
-        "begrep:avlop"
+        "begrep:avlop",
+        "begrep:va-anlegg"
       ]
     },
     {
@@ -69426,9 +69828,7 @@
         }
       ],
       "themes": [],
-      "concepts": [
-        "begrep:klage"
-      ]
+      "concepts": []
     },
     {
       "id": "he:xref:pbl§18-10",
@@ -70349,6 +70749,7 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-4-21-ladepunkter",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:prop-99-l-2013-2014",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-10-2102-3",
@@ -70521,6 +70922,7 @@
     ],
     "lov:pbl§11-10": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-2137",
@@ -70531,6 +70933,7 @@
     ],
     "lov:pbl§11-11": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:t-2-09-plandelen",
       "dok:data:somb-2014-2809",
       "dok:data:somb-2019-994",
@@ -70576,6 +70979,7 @@
     ],
     "lov:pbl§11-5": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:t-2-09-plandelen",
       "dok:data:somb-2012-1175",
       "dok:data:somb-2012-956",
@@ -70618,6 +71022,7 @@
       "data:h-6-18-kystnaere-sjoomraader",
       "data:hr-2020-1869-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-1993-278",
       "data:rt-2004-1092",
       "data:rt-2007-257",
@@ -70643,6 +71048,7 @@
       "data:h-6-18-kystnaere-sjoomraader",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:prop-169-l-2020-2021",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
@@ -70652,10 +71058,14 @@
       "dok:data:somb-2015-2090",
       "dok:data:somb-2018-4757"
     ],
+    "lov:pbl§11-8a": [
+      "data:prop-115-l-2024-2025"
+    ],
     "lov:pbl§11-9": [
       "data:h-07-97-estetikk",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:prop-64-l-2020-2021",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
@@ -70692,6 +71102,7 @@
     "lov:pbl§12-1": [
       "data:hr-2015-1092-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2000-1066",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-",
@@ -70734,6 +71145,7 @@
       "data:lg-2019-140082",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:rt-2006-179",
       "data:rt-2007-281",
       "dok:data:somb-2016-36",
@@ -70746,6 +71158,7 @@
     "lov:pbl§12-11": [
       "data:lb-2017-95137",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2012-3160",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498",
@@ -70774,6 +71187,7 @@
       "data:lg-2019-140082",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:rt-2005-18",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2024-24-969",
@@ -70803,6 +71217,7 @@
     "lov:pbl§12-2": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "dok:data:sak10-id2548448",
       "dok:data:somb-2021-894"
     ],
@@ -70811,6 +71226,7 @@
       "data:lb-2017-95137",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:rt-2000-1066",
       "dok:data:kdd-2024-24-969",
       "dok:data:kdd-2024-24_969",
@@ -70877,6 +71293,7 @@
       "data:h-5-18-samfunnssikkerhet",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:prop-169-l-2020-2021",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-3856-2"
@@ -70888,6 +71305,7 @@
       "data:hr-2022-718-a",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:prop-64-l-2020-2021",
       "data:rt-2008-362",
       "data:rt-2011-228",
@@ -70935,6 +71353,45 @@
       "data:prop-110-l-2016-2017",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498"
+    ],
+    "lov:pbl§12A-1": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-10": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-11": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-12": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-13": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-2": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-3": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-4": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-5": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-6": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-7": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-8": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-9": [
+      "data:prop-115-l-2024-2025"
     ],
     "lov:pbl§13-1": [
       "data:ot-prp-32-2007-2008-plandelen",
@@ -71034,6 +71491,7 @@
       "data:h-14-02-ekspropriasjon",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2023-23-5906-2",
       "dok:data:sak10-id2978090",
       "dok:data:somb-2011-40",
@@ -71044,6 +71502,7 @@
     "lov:pbl§16-3": [
       "data:h-14-02-ekspropriasjon",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2021-21-5393-2"
     ],
     "lov:pbl§16-4": [
@@ -71053,6 +71512,7 @@
     ],
     "lov:pbl§16-5": [
       "data:h-14-02-ekspropriasjon",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:somb-2011-1557b",
@@ -71062,6 +71522,7 @@
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2021-21-3943",
       "dok:data:kdd-2021-21_3943"
@@ -71069,6 +71530,7 @@
     "lov:pbl§17-2": [
       "data:h-05-02-utbyggingsavtaler",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2015-15_3058-22",
       "dok:data:kdd-2017-17-1557-2",
@@ -71094,20 +71556,30 @@
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
     "lov:pbl§17-4": [
       "data:h-05-02-utbyggingsavtaler",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2009-2897"
     ],
     "lov:pbl§17-5": [
-      "data:h-05-02-utbyggingsavtaler"
+      "data:h-05-02-utbyggingsavtaler",
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§17-6": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§17-7": [
+      "data:prop-115-l-2024-2025"
     ],
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
       "data:hr-2024-2308-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2016-16-5378-3",
@@ -71126,6 +71598,9 @@
       "dok:data:somb-2012-2705",
       "dok:data:somb-2014-314",
       "dok:data:somb-2018-3058"
+    ],
+    "lov:pbl§18-13": [
+      "data:prop-115-l-2024-2025"
     ],
     "lov:pbl§18-2": [
       "data:h-01-06-opparbeidelse",
@@ -72760,6 +73235,7 @@
     ],
     "lov:pbl§3-1": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-1813-9",
       "dok:data:kdd-2024-24-969",
@@ -73145,6 +73621,7 @@
       "dok:data:kdd-2020-20-4795-3"
     ],
     "lov:pbl§33-1": [
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-4385-2",
       "dok:data:kdd-2015-15-1054-2",
@@ -73237,6 +73714,7 @@
     ],
     "lov:pbl§4-2": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2007-281",
       "dok:data:kdd-2012-12-1894-5",
       "dok:data:kdd-2014-14-1269-3",
@@ -73376,6 +73854,7 @@
     ],
     "lov:pbl§6-4": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2013-13-1705-2",
       "dok:data:kdd-2014-14-1967",

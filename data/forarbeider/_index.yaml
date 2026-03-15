@@ -135,6 +135,30 @@ documents:
       - tilsyn
       - soknadsplikt
 
+  - id: prop-115-l-2024-2025
+    title: "Prop. 115 L (2024-2025) — Nye virkemidler ved fortetting og transformasjon"
+    file: prop-115-l-2024-2025.md
+    status: ferdig
+    covers:
+      - pbl-kap1
+      - pbl-kap3
+      - pbl-kap4
+      - pbl-kap6
+      - pbl-kap11
+      - pbl-kap12
+      - pbl-kap16
+      - pbl-kap17
+      - pbl-kap18
+      - pbl-kap33
+    topics:
+      - utbyggingsavtale
+      - grunneierfinansiering
+      - fortetting
+      - hensynssone
+      - reguleringsplan
+      - kommuneplan
+      - ekspropriasjon
+
 planned:
   - id: nou-2003-24
     title: "NOU 2003:24 — Mer effektiv bygningslovgivning"

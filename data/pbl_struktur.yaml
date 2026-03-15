@@ -17,7 +17,7 @@ parts:
     chapters: [1, 2]
   2:
     title: Plandelen
-    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, "12A", 13, 14]
   3:
     title: Gjennomføring
     chapters: [15, 16, 17, 18, 19]
@@ -132,6 +132,7 @@ chapters:
       "11-6": Rettsvirkning av kommuneplanens arealdel
       "11-7": Arealformål i kommuneplanens arealdel
       "11-8": Hensynssoner
+      "11-8a": Hensynssone med strategi for utvikling av område
       "11-9": Generelle bestemmelser til kommuneplanens arealdel
       "11-10": Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4
       "11-11": Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
@@ -165,6 +166,23 @@ chapters:
       "12-17": Tilbaketrekking av sentral godkjenning for planforetak
       "12-18": Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg
 
+  "12A":
+    title: Krav om grunneierfinansiering av infrastruktur mv.
+    sections:
+      "12A-1": Bruk av hensynssoner med krav om grunneierfinansiering i arealplaner
+      "12A-2": Bestemmelser til hensynssone med krav om grunneierfinansiering
+      "12A-3": Forskuttering av utgifter til etablering av infrastruktur, frivillige bidrag
+      "12A-4": Forhåndsberegning av kostnader
+      "12A-5": Fastsettelse av kostnadsbidrag
+      "12A-6": Periodevis oppdatering av kostnadsbidrag
+      "12A-7": Forpliktelser ved ramme- og igangsettingstillatelse
+      "12A-8": Varighet og bortfall av hensynssone
+      "12A-9": Forholdet til opparbeidelsesplikten
+      "12A-10": Dispensasjonsforbud
+      "12A-11": Klage
+      "12A-12": Forskriftshjemmel
+      "12A-13": Grunneierfinansiert flytting av infrastruktur
+
   13:
     title: Midlertidig forbud mot tiltak
     sections:
@@ -196,14 +214,14 @@ chapters:
       "15-8": Refusjon
 
   16:
-    title: Utbyggingsavtale
+    title: Ekspropriasjon
     sections:
       "16-1": Definisjon
-      "16-2": Forutsetninger for bruk av utbyggingsavtaler
-      "16-3": Avtalens innhold
-      "16-4": Saksbehandling og offentlighet
-      "16-5": Klage
-      "16-6": Forskrift
+      "16-2": Ekspropriasjon til gjennomføring av reguleringsplan
+      "16-3": Ekspropriasjon uavhengig av reguleringsplan
+      "16-4": Ekspropriasjon til vann- og avløpsanlegg mv.
+      "16-5": Grunneiers og festers rett til ekspropriasjon til offentlig veg, avløps- og overvannsanlegg og fellesareal samt parkbelte i industriområde
+      "16-6": Tomtearrondering
       "16-7": Tidspunkt for ekspropriasjon
       "16-8": Forsøkstakst
       "16-9": Utvidelse av ekspropriasjon
@@ -212,30 +230,30 @@ chapters:
       "16-12": Skjønn
 
   17:
-    title: Opparbeidelsesplikt
+    title: Utbyggingsavtaler
     sections:
-      "17-1": Opparbeidelsesplikt for veg, vann- og avløpsanlegg
-      "17-2": Kommunens adgang til å stille krav om opparbeidelse av uteoppholdsareal
-      "17-3": Refusjon av opparbeidelseskostnader
-      "17-4": Krav ved opparbeidelse av privat parkerings-, avkjørsels- og snuareal
-      "17-5": Forskrift
+      "17-1": Adgangen til å inngå utbyggingsavtale
+      "17-2": Forutsigbarhetsvedtak om bruk av utbyggingsavtale
+      "17-3": Utbyggingsavtalens innhold
+      "17-4": Grunneiers eller utbyggers bidrag til infrastruktur
+      "17-5": Samtykke til å fravike reglene
       "17-6": Saksbehandling, offentlighet og klage
       "17-7": Forskrifter
 
   18:
     title: Fordeling av utgifter til veg, vann og avløp
     sections:
-      "18-1": Refusjonsenheten
-      "18-2": Refusjonsberettigede tiltak
-      "18-3": Refusjonsgrunnlaget
-      "18-4": Fastsettelse av refusjonsbeløpet
-      "18-5": Prinsipper for fordeling
-      "18-6": Refusjonsvedtak
-      "18-7": Klage
-      "18-8": Panterett
-      "18-9": Betaling av refusjon
-      "18-10": Foreløpig beregning av refusjonsandel
-      "18-11": Forskrift
+      "18-1": Krav til opparbeidelse av veg, hovedledning for vann og avløpsvann samt hovedanlegg for overvann
+      "18-2": Krav til opparbeidelse av fellesareal og av parkbelte i industriområde
+      "18-3": Refusjonsberettigede tiltak
+      "18-4": Refusjonsenheten
+      "18-5": Utgifter som kan kreves refundert
+      "18-6": Refusjonspliktig areal
+      "18-7": Fordelingsfaktorene
+      "18-8": Godkjenning av planer og foreløpig beregning av refusjon
+      "18-9": Fastsetting av refusjon
+      "18-10": Forfall og renteplikt
+      "18-11": Refusjonsdebitor. Panterett
       "18-12": Søksmål
       "18-13": Infrastruktur med krav om grunneierfinansiering
 

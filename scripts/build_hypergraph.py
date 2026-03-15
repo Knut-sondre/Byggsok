@@ -1808,7 +1808,11 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     section_count_enriched = 0
 
     for chap_num, chap_info in chapters.items():
-        chap_num_int = int(chap_num)
+        # Support non-integer chapter numbers like "12A"
+        try:
+            chap_num_key = int(chap_num)
+        except (ValueError, TypeError):
+            chap_num_key = chap_num
         chap_id = f"kap:{law_id}-{chap_num}"
         section_ids = []
 
@@ -1838,12 +1842,12 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
                 section_count_new += 1
 
         # Create chapter node
-        part_info = chapter_to_part.get(chap_num_int, {})
+        part_info = chapter_to_part.get(chap_num_key, {})
         nodes[chap_id] = {
             "id": chap_id,
             "type": "chapter",
             "law": law_id,
-            "chapter": chap_num_int,
+            "chapter": chap_num_key,
             "label": f"Kapittel {chap_num}",
             "title": chap_info["title"],
             "sections": sorted(section_ids),

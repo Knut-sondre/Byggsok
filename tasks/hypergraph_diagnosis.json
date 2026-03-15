@@ -2,41 +2,41 @@
   "generated": "2026-03-15",
   "hypergraph_generated": "2026-03-15",
   "hypergraph_stats": {
-    "total_nodes": 1507,
-    "hyperedges": 928,
+    "total_nodes": 1523,
+    "hyperedges": 929,
     "themes": 53,
     "concepts": 90
   },
   "summary": {
-    "total_sections": 489,
-    "orphaned": 138,
-    "orphaned_pct": 28.2,
-    "under_connected": 88,
-    "moderate": 81,
-    "well_covered": 182,
-    "orphaned_with_full_text": 138,
-    "orphaned_with_xrefs": 47,
+    "total_sections": 503,
+    "orphaned": 135,
+    "orphaned_pct": 26.8,
+    "under_connected": 105,
+    "moderate": 80,
+    "well_covered": 183,
+    "orphaned_with_full_text": 135,
+    "orphaned_with_xrefs": 46,
     "inconsistencies": 2,
-    "suggested_theme_count": 70,
-    "suggested_concept_count": 59
+    "suggested_theme_count": 69,
+    "suggested_concept_count": 56
   },
   "eckhoff": {
-    "avg_depth": 2.69,
-    "sections_with_3plus": 244,
-    "sections_with_3plus_pct": 49.9,
+    "avg_depth": 2.66,
+    "sections_with_3plus": 247,
+    "sections_with_3plus_pct": 49.1,
     "depth_distribution": {
       "0": 35,
-      "1": 97,
-      "2": 113,
-      "3": 83,
-      "4": 84,
-      "5": 55,
+      "1": 109,
+      "2": 112,
+      "3": 84,
+      "4": 85,
+      "5": 56,
       "6": 22
     },
     "type_coverage": {
-      "law_text": 265,
+      "law_text": 266,
       "regulation_text": 275,
-      "preparatory_work": 265,
+      "preparatory_work": 286,
       "court_ruling": 82,
       "document": 304,
       "circular": 124
@@ -44,12 +44,12 @@
   },
   "by_law": {
     "pbl": {
-      "total": 252,
-      "orphaned": 33,
-      "under_connected": 51,
-      "moderate": 52,
-      "well_covered": 116,
-      "coverage_pct": 86.9
+      "total": 266,
+      "orphaned": 30,
+      "under_connected": 68,
+      "moderate": 51,
+      "well_covered": 117,
+      "coverage_pct": 88.7
     },
     "sak10": {
       "total": 104,
@@ -180,7 +180,7 @@
     {
       "id": "lov:pbl§16-6",
       "label": "pbl. § 16-6",
-      "title": "Forskrift",
+      "title": "Tomtearrondering",
       "law": "pbl",
       "chapter": "16",
       "edge_count": 0,
@@ -214,33 +214,9 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§17-6",
-      "label": "pbl. § 17-6",
-      "title": "Saksbehandling, offentlighet og klage",
-      "law": "pbl",
-      "chapter": "17",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§17-7",
-      "label": "pbl. § 17-7",
-      "title": "Forskrifter",
-      "law": "pbl",
-      "chapter": "17",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:pbl§18-10",
       "label": "pbl. § 18-10",
-      "title": "Foreløpig beregning av refusjonsandel",
+      "title": "Forfall og renteplikt",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 0,
@@ -252,19 +228,7 @@
     {
       "id": "lov:pbl§18-11",
       "label": "pbl. § 18-11",
-      "title": "Forskrift",
-      "law": "pbl",
-      "chapter": "18",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§18-13",
-      "label": "pbl. § 18-13",
-      "title": "Infrastruktur med krav om grunneierfinansiering",
+      "title": "Refusjonsdebitor. Panterett",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 0,
@@ -276,7 +240,7 @@
     {
       "id": "lov:pbl§18-4",
       "label": "pbl. § 18-4",
-      "title": "Fastsettelse av refusjonsbeløpet",
+      "title": "Refusjonsenheten",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 0,
@@ -1788,6 +1752,18 @@
       "has_documents": true
     },
     {
+      "id": "lov:pbl§11-8a",
+      "label": "pbl. § 11-8a",
+      "title": "Hensynssone med strategi for utvikling av område",
+      "law": "pbl",
+      "chapter": "11",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§12-16",
       "label": "pbl. § 12-16",
       "title": "Sentral godkjenning for planforetak",
@@ -1809,6 +1785,162 @@
       "theme_count": 10,
       "concept_count": 8,
       "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-1",
+      "label": "pbl. § 12A-1",
+      "title": "Bruk av hensynssoner med krav om grunneierfinansiering i arealplaner",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-10",
+      "label": "pbl. § 12A-10",
+      "title": "Dispensasjonsforbud",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-11",
+      "label": "pbl. § 12A-11",
+      "title": "Klage",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-12",
+      "label": "pbl. § 12A-12",
+      "title": "Forskriftshjemmel",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-13",
+      "label": "pbl. § 12A-13",
+      "title": "Grunneierfinansiert flytting av infrastruktur",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-2",
+      "label": "pbl. § 12A-2",
+      "title": "Bestemmelser til hensynssone med krav om grunneierfinansiering",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-3",
+      "label": "pbl. § 12A-3",
+      "title": "Forskuttering av utgifter til etablering av infrastruktur, frivillige bidrag",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-4",
+      "label": "pbl. § 12A-4",
+      "title": "Forhåndsberegning av kostnader",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-5",
+      "label": "pbl. § 12A-5",
+      "title": "Fastsettelse av kostnadsbidrag",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-6",
+      "label": "pbl. § 12A-6",
+      "title": "Periodevis oppdatering av kostnadsbidrag",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-7",
+      "label": "pbl. § 12A-7",
+      "title": "Forpliktelser ved ramme- og igangsettingstillatelse",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-8",
+      "label": "pbl. § 12A-8",
+      "title": "Varighet og bortfall av hensynssone",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-9",
+      "label": "pbl. § 12A-9",
+      "title": "Forholdet til opparbeidelsesplikten",
+      "law": "pbl",
+      "chapter": "?",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": false,
       "has_documents": false
     },
     {
@@ -1910,12 +2042,36 @@
     {
       "id": "lov:pbl§17-5",
       "label": "pbl. § 17-5",
-      "title": "Forskrift",
+      "title": "Samtykke til å fravike reglene",
+      "law": "pbl",
+      "chapter": "17",
+      "edge_count": 2,
+      "theme_count": 13,
+      "concept_count": 7,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-6",
+      "label": "pbl. § 17-6",
+      "title": "Saksbehandling, offentlighet og klage",
       "law": "pbl",
       "chapter": "17",
       "edge_count": 1,
-      "theme_count": 3,
-      "concept_count": 3,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-7",
+      "label": "pbl. § 17-7",
+      "title": "Forskrifter",
+      "law": "pbl",
+      "chapter": "17",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1932,21 +2088,33 @@
       "has_documents": false
     },
     {
+      "id": "lov:pbl§18-13",
+      "label": "pbl. § 18-13",
+      "title": "Infrastruktur med krav om grunneierfinansiering",
+      "law": "pbl",
+      "chapter": "18",
+      "edge_count": 1,
+      "theme_count": 12,
+      "concept_count": 6,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§18-5",
       "label": "pbl. § 18-5",
-      "title": "Prinsipper for fordeling",
+      "title": "Utgifter som kan kreves refundert",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 1,
       "theme_count": 0,
-      "concept_count": 1,
+      "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
     },
     {
       "id": "lov:pbl§18-7",
       "label": "pbl. § 18-7",
-      "title": "Klage",
+      "title": "Fordelingsfaktorene",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 2,
@@ -1958,7 +2126,7 @@
     {
       "id": "lov:pbl§18-9",
       "label": "pbl. § 18-9",
-      "title": "Betaling av refusjon",
+      "title": "Fastsetting av refusjon",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 1,
@@ -3720,14 +3888,8 @@
     "lov:pbl§16-8": [
       "reguleringsplan"
     ],
-    "lov:pbl§17-6": [
-      "medvirkning"
-    ],
     "lov:pbl§18-10": [
       "midlertidige-tiltak"
-    ],
-    "lov:pbl§18-13": [
-      "infrastruktur-tilknytning"
     ],
     "lov:pbl§18-4": [
       "saksbehandling"
@@ -3874,6 +4036,9 @@
     "lov:pbl§14-6": [
       "konsekvensutredning"
     ],
+    "lov:pbl§17-6": [
+      "medvirkning"
+    ],
     "lov:pbl§29-7c": [
       "ulovlighetsoppfoelging"
     ],
@@ -3953,16 +4118,7 @@
     "lov:pbl§16-6": [
       "begrep:byggetillatelse"
     ],
-    "lov:pbl§17-6": [
-      "begrep:utbyggingsavtale"
-    ],
-    "lov:pbl§17-7": [
-      "begrep:utbyggingsavtale"
-    ],
     "lov:pbl§18-11": [
-      "begrep:refusjon"
-    ],
-    "lov:pbl§18-13": [
       "begrep:refusjon"
     ],
     "lov:pbl§2-4": [
