@@ -1928,6 +1928,67 @@ class HypergraphQuery:
                 confidence = min(channels, 3) * 0.5
                 fused_scores[dk] += base_boost * confidence
 
+        # ── §20-1 bokstav sub-node boosting ──
+        # When §20-1 is among classified sections and keywords are available,
+        # identify which bokstav sub-nodes match the query. Documents linked
+        # to matching sub-nodes get boosted; docs on gen sub-node always boosted.
+        # This reduces dilution from 173 docs to the relevant subset.
+        _PARENT_20_1 = "lov:pbl§20-1"
+        if _PARENT_20_1 in section_ids and keywords:
+            parent_node = self._nodes_by_id.get(_PARENT_20_1, {})
+            sub_node_ids_20_1 = parent_node.get("sub_nodes", [])
+            if sub_node_ids_20_1:
+                # Match keywords against sub-node keywords
+                kw_lower = {kw.lower() for kw in keywords}
+                matched_subs = set()
+                for sub_id in sub_node_ids_20_1:
+                    sub_node = self._nodes_by_id.get(sub_id, {})
+                    sub_kws = sub_node.get("keywords", [])
+                    bokstav = sub_node.get("bokstav", "")
+                    # Always include gen
+                    if bokstav == "gen":
+                        matched_subs.add(sub_id)
+                        continue
+                    # Check keyword overlap
+                    for skw in sub_kws:
+                        if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
+                            matched_subs.add(sub_id)
+                            break
+
+                if matched_subs and len(matched_subs) < len(sub_node_ids_20_1):
+                    # Build sets of doc dedup-keys per sub-node
+                    matched_docs = set()
+                    unmatched_only_docs = set()  # docs ONLY in non-matching subs
+                    for sub_id in sub_node_ids_20_1:
+                        sub_docs = {
+                            self._dedup_key(d)
+                            for d in self._paragraph_index.get(sub_id, [])
+                        }
+                        if sub_id in matched_subs:
+                            matched_docs.update(sub_docs)
+                        else:
+                            unmatched_only_docs.update(sub_docs)
+                    # Remove from unmatched any doc also in matched
+                    unmatched_only_docs -= matched_docs
+
+                    # Boost matched, mildly demote unmatched-only
+                    boosted = 0
+                    demoted = 0
+                    for dk in matched_docs:
+                        if dk in fused_scores:
+                            fused_scores[dk] *= 1.25  # Boost by 25%
+                            boosted += 1
+                    for dk in unmatched_only_docs:
+                        if dk in fused_scores:
+                            fused_scores[dk] *= 0.80  # Mild demotion
+                            demoted += 1
+
+                    logger.info(
+                        "§20-1 sub-node boost: %d matched subs, "
+                        "%d docs boosted, %d docs demoted",
+                        len(matched_subs), boosted, demoted,
+                    )
+
         # ── Multi-section overlap bonus ──
         # Documents linked to multiple queried sections via the paragraph index
         # get a mild multiplicative bonus. This helps with broad §§ (>100 docs)
