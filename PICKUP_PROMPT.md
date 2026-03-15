@@ -156,26 +156,53 @@ dokumenter om bruksendring (d), terrenginngrep (k), innhegning (h) etc.
 | m | Opprettelse grunneiendom, arealoverføring | Eiendom |
 | n | Hovedombygging | Stort tiltak |
 
-**Implementasjon:**
-1. Opprett sub-noder for tiltakstypene: `lov:pbl§20-1-a` til
-   `lov:pbl§20-1-n` (eller grupper av beslektede: a+b, d, e, g etc.)
-2. Klassifiser eksisterende 238 dokumenter til riktig tiltakstype
-   basert på tittel, law_sections og body-tekst
-3. Oppdater hyperedges: dokumenter kobles til spesifikk tiltakstype-node
-   i stedet for (eller i tillegg til) generell §20-1
+**Granuleringsgrad — må testes:**
+
+Riktig granuleringsgrad er ukjent. Test tre nivåer og mål effekt:
+
+#### Nivå 1: Bokstav-oppdeling (14 sub-noder)
+Følg lovens egen struktur: `lov:pbl§20-1-a` til `lov:pbl§20-1-n`.
+Enkel å implementere, klar juridisk forankring.
+238 docs → ~15-20 per bokstav (ujamnt, a dominerer).
+
+#### Nivå 2: Tiltakstype-ord (finere, ~20-25 sub-noder)
+Splitt bokstavene videre etter tiltakstypene som nevnes:
+- a → oppføring, tilbygging, påbygging, underbygging, plassering
+- d → bruksendring, vesentlig utvidelse, endring av drift
+- m → ny grunneiendom, anleggseiendom, arealoverføring
+
+Gir mer presise treff men krever mer klassifiseringsarbeid.
+
+#### Nivå 3: DiBK-tiltakskategorier (fineste, ~30-40 sub-noder)
+DiBK bruker egne tiltakskategorier i sine veiledninger og
+søknadsskjemaer som er mer detaljerte enn lovteksten.
+Research: Sjekk DiBK ByggSøk og veiledninger for offisielle
+tiltakskategorier og bruk disse som sub-noder.
+Mest granulert, men krever research inn i DiBK-systemet.
+
+**Test rekkefølge:** Start med nivå 1 (raskest å implementere),
+mål effekt, deretter vurder om finere granulering er nødvendig.
+
+**Implementasjon (felles for alle nivåer):**
+1. Definer sub-noder med tiltakstype-label og koblinger
+2. Klassifiser eksisterende 238 dokumenter til riktig sub-node
+   basert på tittel, law_sections og body-tekst (LLM-assistert)
+3. Oppdater hyperedges: dokumenter kobles til sub-node
+   i tillegg til generell §20-1
 4. Behold `lov:pbl§20-1` som overordnet node med kanter til sub-nodene
 5. Oppdater `resolve_question_broad()` til å ekspandere §20-1-søk
    til sub-noder når keywords gir tiltakstype-hint
 
-**Effekt:** Søk for "riving av garasje" treffer `lov:pbl§20-1-e` som
-har ~10-15 dokumenter i stedet for 238. somb-2022-6138 og andre
-riving-docs rangeres nå topp 5 i stedet for å drukne.
+**Effekt:** Søk for "riving av garasje" treffer `lov:pbl§20-1-e` (eller
+riving-sub-noden) som har ~10-15 dokumenter i stedet for 238.
+somb-2022-6138 og andre riving-docs rangeres nå topp 5.
 
 **Utover Case 67:** Tiltakstype-oppdelingen er verdifull for hele
-systemet — spørsmål om bruksendring treffer §20-1-d, terrenginngrep
-treffer §20-1-k etc. §20-1 forgreines inn i tiltakstyper som igjen
-er direkte koblet til kravene som stilles andre steder i PBL
-(f.eks. §29-4 avstandskrav → primært for §20-1-a oppføring).
+systemet — spørsmål om bruksendring treffer bruksendring-noden,
+terrenginngrep treffer terreng-noden etc. §20-1 forgreines inn i
+tiltakstyper som igjen er direkte koblet til kravene som stilles
+andre steder i PBL (f.eks. §29-4 avstandskrav → primært for
+oppføring/plassering, SAK10 §4-1 unntak → per tiltakstype).
 
 ---
 
