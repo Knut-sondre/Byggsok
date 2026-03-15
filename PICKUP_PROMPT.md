@@ -1,4 +1,4 @@
-# Pickup-prompt: B-dekning forarbeider → Gap-cases → Anvender-vekt (Sesjon 12)
+# Pickup-prompt: §20-1 Reklassifisering — gen → spesifikk bokstav (Sesjon 13)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,151 +10,179 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 11)
+## Hva er gjort (sesjon 12)
 
-Tre steg fullført i riktig rekkefølge:
+Tre steg fullført:
 
-1. **Fase A — Gold doc refresh:** 21 cases oppdatert med 22 nye
-   forarbeider gold docs (ot-prp-45: 9, ot-prp-32-plandelen: 8,
-   prop-99-l: 3, prop-122-l: 2, prop-110-l: 1). 41/103 cases har
-   nå forarbeider som gold docs.
+1. **B-dekning ot-prp-45 og ot-prp-32:** Sjekket og fikset manglende
+   §-headings. Begge har nå 100% B-dekning.
 
-2. **Fase B — forarbeid-til vekt 2 → 2.5:** eckhoff +0.017,
-   breadth +0.017, top5_diversity +0.012, recall +0.002.
-   3.0 testet → recall-regresjon, forkastet.
+2. **Anvender-vekt 1.8 → 2.5:** eckhoff +0.007, breadth +0.005.
+   Commit: `ab8afeb`.
 
-3. **Dataforbedring Prop. 99 L:** 8 manglende §-headings lagt til.
-   B-dekning 13% → 100%. recall +0.005.
+3. **Gap-cases:** Undersøkt cases 67, 6, 47, 89. Recall forbedret
+   etter gold doc refresh i sesjon 11.
 
-Branch: `claude/pickup-prompt-task-mcmgx`
+Branch: `claude/check-b-coverage-ot-prp-fJIoe` (merget)
 
 ### Nåværende metrikker
 
 | Metrikk | Verdi |
 |---------|-------|
-| eckhoff_score | 0.670 |
-| recall | 0.985 |
-| breadth | 0.794 |
-| top5_diversity | 0.556 |
-| mrr | 0.767 |
+| eckhoff_score | ~0.677 |
+| recall | ~0.985 |
+| breadth | ~0.799 |
+| mrr | ~0.767 |
 | forarbeid-til vekt | 2.5 |
-| anvender vekt | 1.8 |
+| anvender vekt | 2.5 |
 
 ---
 
-## STEG 1: B-dekning for ot-prp-45 og ot-prp-32-plandelen
+## OPPGAVE: Systematisk §20-1 reklassifisering
 
-### Bakgrunn
+### Problem
 
-Prop. 99 L hadde 13% B-dekning (manglende `### §`-headings).
-Ot-prp-45 (9 gold doc-cases) og ot-prp-32-plandelen (8 gold doc-
-cases) er de to mest refererte forarbeidene. Hvis de har tilsvarende
-hull, gir det stor innholdsgevinst å fikse dem.
+§20-1 (søknadspliktige tiltak) har 173 mappede dokumenter i
+`data/pbl_20_1_bokstav_mapping.yaml`. Av disse sitter **49 på
+bare `gen`** (generelt) uten spesifikk bokstav-tilordning.
 
-### Sjekk B-dekning
+Nåværende fordeling:
+
+| Bokstav | Docs | Beskrivelse |
+|---------|------|-------------|
+| gen | 54 (49 alene) | Generelle / ikke-klassifiserte |
+| d | 27 | Ny frittstående småbygning |
+| m | 29 | Eiendomsgrenser |
+| j | 19 | Mindre tiltak |
+| a:* | 30 | Oppføring/tilbygg/konstruksjon/anlegg/plassering |
+| f | 10 | Bruksendring |
+| k | 5 | Arkitektur-godkjenning |
+| l | 6 | Vegeiendeler, sluser |
+| b | 3 | Endring av bygning |
+| c | 3 | Delvis riving |
+| e | 2 | Riving |
+| g | 3 | Vesentlige virkninger |
+| h | 3 | Bruksendring bolig |
+| i | 1 | Skilt/reklame |
+| n | 2 | Hovedombygging |
+
+### Hvorfor dette er viktig
+
+§20-1 er den bredeste paragrafen i PBL med 173 docs. Søkemotoren
+bruker bokstav sub-node keyword-boosting (1.25× match, 0.80×
+demotion) for å filtrere relevante docs. Docs på `gen` får alltid
+boost — de unnslipper filtreringen, noe som diluterer presisjon.
+
+Case 67 (riving av garasje) hadde 0% recall nettopp fordi gold docs
+druknet i 173-doc-poolen (lessons learned 2026-03-15). Færre `gen`-
+docs betyr bedre filtrering for alle §20-1-spørsmål.
+
+### Metode
+
+For HVER av de 49 gen-only docs:
+
+1. **Les dokumentets innhold** (tittel, summary, conclusions, body)
+2. **Identifiser tiltakstypen** ut fra PBL §20-1 bokstav a-n:
+   - a: oppføring, tilbygging, påbygging, underbygging av bygning/konstruksjon/anlegg
+   - b: vesentlig endring/reparasjon av bygning
+   - c: fasadeendring
+   - d: ny frittstående/fastbygd småbygning (uthus, garasje, bod)
+   - e: riving av bygning/konstruksjon/anlegg
+   - f: bruksendring eller vesentlig utvidelse
+   - g: vesentlig terrenginngrep (endring/anlegg med vesentlige virkninger)
+   - h: bruksendring/oppdeling av boenhet
+   - i: skilt/reklame
+   - j: mindre tiltak på bebygd eiendom
+   - k: ombygging/endring med godkjenning
+   - l: vesentlig utvidelse/endring av VA
+   - m: opprettelse av ny grunneiendom/eiendomsendring
+   - n: hovedombygging
+   - **gen** — behold KUN for docs som genuint handler om §20-1
+     søknadspliktsystemet generelt (prosedyre, prosess, ikke tiltak)
+3. **For bokstav a**: velg sub-nivå (oppforing/tilbygg/konstruksjon/anlegg/plassering)
+4. **Oppdater** `data/pbl_20_1_bokstav_mapping.yaml`
+
+### Viktige klassifiseringsregler
+
+- Et dokument kan ha **flere bokstaver** (f.eks. [d, j] for
+  frittstående byggverk som også er mindre tiltak)
+- Fokuser på **hva tiltaket ER**, ikke konsekvenser/håndhevelse
+- Rundskriv og forarbeider som handler om §20-1-systemet generelt
+  (ot-prp-45, prop-99-l etc.) er korrekt som `gen`
+- HR-dommer og KDD-uttalelser som handler om et konkret tiltak
+  bør ALLTID ha spesifikk bokstav
+
+### Gjennomføring
+
+#### Steg 1: List gen-only docs med kontekst
 
 ```python
 from byggsok.hypergraph_query import HypergraphQuery
-import yaml
+import re
 
 hq = HypergraphQuery()
 
-for doc_id in ['ot-prp-45-2007-2008', 'ot-prp-32-2007-2008-plandelen']:
-    full = hq.read_full_content(f'data:{doc_id}')
-    # Les related fra frontmatter
-    with open(f'data/forarbeider/{doc_id}.md') as f:
-        text = f.read()
-    fm = text.split('---')[1]
-    meta = yaml.safe_load(fm)
-    related = [r for r in meta.get('related', [])
-               if r.startswith(('pbl-', 'sak10-', 'tek17-'))]
+with open('data/pbl_20_1_bokstav_mapping.yaml') as f:
+    text = f.read()
 
-    found = 0
-    missing = []
-    for s in related:
-        parts = s.split('-')
-        snum = '-'.join(parts[1:])
-        b = HypergraphQuery._extract_forarbeid_section(full, snum)
-        if b:
-            found += 1
-        else:
-            missing.append(snum)
+# Finn alle gen-only docs
+gen_docs = re.findall(r"'([^']+)': \[gen\]", text)
+print(f'Gen-only docs: {len(gen_docs)}\n')
 
-    pct = 100 * found / len(related) if related else 0
-    print(f'\n{doc_id}: {found}/{len(related)} ({pct:.0f}%)')
-    if missing:
-        print(f'  Mangler: {missing}')
+for doc_id in gen_docs:
+    node = hq.graph['nodes'].get(doc_id, {})
+    label = node.get('label', 'UKJENT')
+    source_type = node.get('source_type', '?')
+    conclusions = node.get('conclusions', [])
+    summary = node.get('summary', '')[:120]
+    print(f'--- {doc_id} [{source_type}] ---')
+    print(f'  {label}')
+    if summary:
+        print(f'  Summary: {summary}')
+    if conclusions:
+        print(f'  Conclusions: {conclusions[0][:100]}')
+    print()
 ```
 
-### Metode for manglende §§
+#### Steg 2: Klassifiser i batches
 
-Samme som Prop. 99 L: les filen, finn der §§ omtales i body-teksten,
-legg til `### § XX-Y — Tittel`-heading rett over avsnittet.
+Gå gjennom 10-15 docs om gangen. For hvert doc:
+- Les innholdet (bruk `hq.read_full_content(doc_id)` om nødvendig)
+- Bestem bokstav(er)
+- Logg beslutningen
 
-**Verifiser:** Kjør B-dekning-sjekken igjen etter endring.
+#### Steg 3: Oppdater mapping-filen
 
----
+Rediger `data/pbl_20_1_bokstav_mapping.yaml` med nye bokstaver.
+Behold YAML-formatet (Python dict literal med unquoted bokstaver).
 
-## STEG 2: Undersøk gap-cases
+#### Steg 4: Verifiser og mål
 
-### De 4 casene med lavest recall
+```bash
+# Rebuild hypergraf (sub-noder leses fra mapping)
+python scripts/build_hypergraph.py
 
-Fra sesjon 10: cases 67 (0.5), 6 (0.667), 47 (0.667), 89 (0.750).
-Sesjon 11 la til gold docs i case 6 og 47. Sjekk om recall er bedret.
-
-```python
-from byggsok.hypergraph_query import HypergraphQuery
-import sys
-sys.path.insert(0, 'tests')
-from test_broad_benchmark import ALL_CASES
-
-hq = HypergraphQuery()
-
-for ci in [67, 6, 47, 89]:
-    c = ALL_CASES[ci]
-    results = hq.resolve_question_broad(
-        section_ids=c.get('sections', []),
-        theme_ids=c.get('themes', []),
-        keywords=c.get('keywords', []),
-        limit=18,
-    )
-    gold_ids = set(c.get('gold_docs', []))
-    result_ids = {r['id'] for r in results}
-    found = gold_ids & result_ids
-    recall = len(found) / len(gold_ids) if gold_ids else 0
-    print(f'Case {ci}: recall={recall:.3f} ({len(found)}/{len(gold_ids)})')
-    for g in gold_ids - found:
-        print(f'  MANGLER: {g}')
-    for pos, r in enumerate(results[:5]):
-        marker = '★' if r['id'] in gold_ids else ' '
-        print(f'  {marker} {pos+1}. score={r["relevance_score"]:3d} {r["id"][:50]}')
+# Mål effekt
+python scripts/eckhoff_judge.py --no-review
 ```
 
-For cases med recall < 1.0: undersøk om manglende gold docs har
-feil §-koblinger (lessons learned: case 67 løst med gold doc-revisjon).
+**Forventet effekt:** Bedre presisjon for §20-1-søk, spesielt
+cases der sub-node boosting nå kan filtrere mer effektivt.
+Recall bør forbli stabil eller øke.
 
----
+#### Steg 5: Commit og baseline
 
-## STEG 3: Anvender-vekt eksperiment
+```bash
+# Separate commits
+git add data/pbl_20_1_bokstav_mapping.yaml
+git commit -m "Reklassifiser N gen-docs til spesifikke §20-1 bokstaver"
 
-### Bakgrunn
+python scripts/build_hypergraph.py
+git add hypergraph.json
+git commit -m "Rebuild hypergraf etter §20-1 reklassifisering"
 
-`forarbeid-til` 2 → 2.5 ga eckhoff +0.017. `anvender` (rettspraksis)
-er 1.8. Med 54 dommer som gold docs i mange cases, kan økning gi
-tilsvarende forbedring.
-
-### Eksperiment
-
-```python
-# I byggsok/hypergraph_query.py linje ~1477:
-"anvender": 2.0,  # Prøv opp fra 1.8
+python scripts/eckhoff_judge.py --set-baseline
 ```
-
-**Eksperiment-syklus:**
-1. `python scripts/eckhoff_judge.py --set-baseline`
-2. Endre anvender til 2.0
-3. `python scripts/eckhoff_judge.py --no-review`
-4. Forbedring? Commit. Regresjon? Revert. Prøv 2.2 hvis 2.0 ikke holder.
 
 ---
 
@@ -162,16 +190,20 @@ tilsvarende forbedring.
 
 | Fil | Innhold |
 |-----|---------|
-| `data/forarbeider/ot-prp-45-2007-2008.md` | Byggesaksdelen — sjekk B-dekning |
-| `data/forarbeider/ot-prp-32-2007-2008-plandelen.md` | Plandelen — sjekk B-dekning |
+| `data/pbl_20_1_bokstav_mapping.yaml` | Doc → bokstav mapping (173 docs) |
+| `scripts/build_hypergraph.py` | `inject_bokstav_subnodes()` linje ~1946 |
+| `byggsok/hypergraph_query.py` | Sub-node boosting linje ~2149 |
 | `tests/test_broad_benchmark.py` | 103 cases med gold docs |
 | `scripts/eckhoff_judge.py` | Evaluering |
-| `byggsok/hypergraph_query.py` | Relation weights (~linje 1477) |
+| `tasks/lessons.md` | Se §20-1 lessons (2026-03-15) |
 
 ## Regler
 
-1. **Dataforbedringer (B-dekning) trenger ikke rebuild** — verifiser med `_extract_forarbeid_section()`
-2. **Sett ny baseline** før hvert Fase B-eksperiment
-3. **ÉN endring per eksperiment** — aldri to vekter samtidig
-4. **Separate commits** for dataforbedringer og søkeendringer
+1. **Les dokumentet før du klassifiserer** — ikke gjett fra ID alene
+2. **Behold gen for genuint generelle docs** — mål er ~15-20 gen, ikke 0
+3. **Rebuild etter mapping-endring** — sub-noder genereres fra filen
+4. **Separate commits** for mapping-endring og rebuild
+5. **Sett baseline** etter rebuild, mål effekt med eckhoff_judge
+6. **Case 67 er strukturelt vanskelig** — ikke forvent mirakel der,
+   men færre gen-docs hjelper generelt
 ```
