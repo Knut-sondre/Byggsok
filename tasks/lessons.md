@@ -398,15 +398,17 @@ et korrekt signal.
 **Regel:** Når en endring du tror er korrekt gir regresjon, sjekk
 premissene dine før du antar at benchmarken er feil.
 
-## 2026-03-15: 54 rettspraksis har 0 hyperkanter
+## 2026-03-15: Rettspraksis-kanter — feilaktig rapportert som manglende
 
-**Problem:** Alle 54 rettspraksis-noder eksisterer i `_paragraph_index`
-men har 0 hyperkanter i grafen. Frontmatter har `related`-felt
-(f.eks. `related: [pbl-20-1, pbl-20-2]`) men `build_hypergraph.py`
-oppretter ikke kanter fra disse.
+**Opprinnelig funn (sesjon 13):** 54 rettspraksis ble rapportert med
+0 hyperkanter. Konklusjonen var at `build_hypergraph.py` ikke opprettet
+kanter fra `related`-felt.
 
-**Konsekvens:** Rettspraksis finnes via paragraph_index-søk men ikke via
-graf-traversering. Dette begrenser rettspraksis-dekning.
+**Korreksjon (sesjon 14):** Verifisering viste at `process_data_tree()`
+allerede prosesserer `data/rettspraksis/` og oppretter `anvender`-kanter
+fra både `related`-felt og §-refs i brødtekst. Alle 54/54 har kanter,
+88 unike §§ dekket.
 
-**Neste steg:** Fiks `build_hypergraph.py` til å opprette hyperkanter
-fra rettspraksis frontmatter `related`-felt.
+**Lesson:** Verifiser alltid påstander om manglende funksjonalitet mot
+faktisk kode og data. Kjør en enkel sjekk (`hypergraph.json` analyse)
+før du starter implementering av noe som kanskje allerede fungerer.

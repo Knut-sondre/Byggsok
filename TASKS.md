@@ -28,8 +28,10 @@
 
 > **Merk (2026-03-15, sesjon 13):** §20-1 reklassifisering: 16 gen→spesifikk + 6 korreksjoner.
 > Gen-only gikk fra 49→33. Viktig funn: PICKUP_PROMPT hadde feil §20-1 bokstavdefinisjoner
-> (d, f, g, k) — korrigert. 54 rettspraksis har 0 hyperkanter (strukturelt problem).
-> Neste: Rettspraksis-kanter fra frontmatter, videre gen-reklassifisering, DiBK-veiledere.
+> (d, f, g, k) — korrigert.
+> **Merk (sesjon 14):** Rettspraksis-kanter var allerede implementert via `process_data_tree()`.
+> Alle 54 dommer har hyperkanter (88 §§ dekket). Oppgave 3E markert ferdig.
+> Neste: Videre gen-reklassifisering, DiBK-veiledere.
 
 ### Eckhoff-dekning per kildenivå
 
@@ -61,7 +63,7 @@
 | 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-11 ferdig, eckhoff 0.529→0.670, recall 0.973→0.985) |
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 3d | §20-1 reklassifisering gen→spesifikk | ✅ Ferdig (49→33 gen-only, 6 korreksjoner, sesjon 13) |
-| 3e | Rettspraksis-kanter fra frontmatter | **Neste** (54 dommer med 0 hyperkanter) |
+| 3e | Rettspraksis-kanter fra frontmatter | ✅ Ferdig (allerede implementert via process_data_tree, 54/54 med kanter, 88 §§) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -130,20 +132,14 @@ Resultat: 33 → 13 frakoblet, 246/259 (95%) med lovkobling.
 De gjenstående 13 er genuint ikke-PBL-saker (naturforvaltning, motorvogn,
 eiendomsskatt osv.) og er korrekt uten PBL-tilknytning.
 
-#### 3E. Rettspraksis-kanter fra frontmatter [Høy prioritet — NESTE]
+#### 3E. Rettspraksis-kanter fra frontmatter ✅ FERDIG
 
-54 rettspraksis-noder har 0 hyperkanter i grafen. De eksisterer i
-`_paragraph_index` (og finnes via paragraph-ref-søk), men har ingen
-graf-kanter — selv om frontmatter har `related`-felt.
+Verifisert i sesjon 14: `process_data_tree()` prosesserer allerede
+`data/rettspraksis/` og oppretter `anvender`-hyperkanter fra:
+1. `related`-felt i frontmatter (via `_resolve_related_to_section_ids()`)
+2. §-referanser i brødtekst (via `_extract_document_section_refs()`)
 
-- **Problem**: `build_hypergraph.py` oppretter ikke kanter fra rettspraksis
-  `related`-felt. Dokumenter som `hr-2010-412-a` har `related: [pbl-20-1]`
-  men ingen hyperkant til `lov:pbl§20-1`.
-- **Effekt**: Rettspraksis finnes kun via paragraph_index, ikke graf-traversering.
-  Dette begrenser rettspraksis-dekning i søkeresultater.
-- **Metode**: Utvid `build_hypergraph.py` til å parse `related`-felt for
-  rettspraksis og opprette `tolker`/`anvender`-hyperkanter.
-- **Forventet**: Dramatisk forbedring av rettspraksis-dekning (58→100+ §§).
+Resultat: 54/54 rettspraksis med hyperkanter, 88 unike §§ dekket.
 
 #### 2H. Kryssreferanse-resolusjon [Middels prioritet]
 

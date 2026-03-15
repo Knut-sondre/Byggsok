@@ -26,9 +26,9 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 3. **Viktig funn — PICKUP_PROMPT hadde feil bokstavdefinisjoner.**
    d, f, g, k var alle feil. Korrigert (se under).
 
-4. **54 rettspraksis har 0 hyperkanter** — de finnes i paragraph_index
-   men har ingen graf-kanter, selv om frontmatter har `related`-felt.
-   Build-scriptet oppretter ikke kanter fra disse. Viktig for videre arbeid.
+4. **54 rettspraksis har hyperkanter** — verifisert i sesjon 14.
+   `process_data_tree()` oppretter `anvender`-kanter fra `related`-felt
+   og §-refs i brødtekst. 88 §§ dekket. Oppgave 3E ferdig.
 
 Branch: `claude/rewrite-pickup-prompt-20-1-GKLgn`
 
@@ -80,20 +80,10 @@ feil definisjoner for d, f, g og k.
 
 ## OPPGAVER (prioritert rekkefølge)
 
-### 1. Rettspraksis-kanter fra frontmatter [HØY PRIORITET]
+### 1. ~~Rettspraksis-kanter fra frontmatter~~ ✅ FERDIG
 
-54 rettspraksis-noder har 0 hyperkanter. De finnes i `_paragraph_index`
-men mangler graf-kanter. Frontmatter har `related`-felt (f.eks.
-`related: [pbl-20-1, pbl-20-2]`) som ikke brukes av `build_hypergraph.py`.
-
-**Oppgave:** Utvid `build_hypergraph.py` til å opprette `tolker`/`anvender`-
-hyperkanter fra rettspraksis `related`-felt. Forventet: 58→100+ §§ med
-rettspraksis-dekning.
-
-**Metode:**
-1. Finn hvor rettspraksis-noder opprettes i `build_hypergraph.py`
-2. Parse `related`-felt → opprett hyperkanter til `lov:pbl§X-Y`
-3. Rebuild og mål: Eckhoff-dybde og rettspraksis-dekning bør øke
+Verifisert sesjon 14: Allerede implementert via `process_data_tree()`.
+54/54 rettspraksis har `anvender`-hyperkanter, 88 §§ dekket.
 
 ### 2. Gjenstående gen-docs (33 stk)
 
@@ -139,6 +129,6 @@ For HVER gen-only doc:
    definisjoner. Hvis «korrekt» reklassifisering gir regresjon,
    sjekk om definisjonene dine er riktige, ikke bare gold docs.
 3. **Mål etter HVER batch** — ikke samle opp mange endringer.
-4. **Rettspraksis-kanter mangler** — 54 dommer uten hyperkanter er
-   et strukturelt problem som bør fikses i build_hypergraph.py.
+4. **Rettspraksis-kanter OK** — 54/54 dommer har hyperkanter via
+   `process_data_tree()`. Oppgave 3E verifisert ferdig i sesjon 14.
 ```

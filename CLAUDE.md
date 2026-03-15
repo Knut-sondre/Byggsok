@@ -428,7 +428,7 @@ fra alle 7 nivåer → helhetlig juridisk vurdering.
 | 1. Lovtekst | `law_text` | 36 | 265 | ✅ Via kapittel-ekspansjon |
 | 2. Forskriftstekst | `regulation_text` | 36 | 275 | ✅ Via kapittel-ekspansjon |
 | 3. Forarbeider | `preparatory_work` | 7 | 109 | ✅ Via kapittel-ekspansjon |
-| 4. Rettspraksis | `court_ruling` | 54 | 58 | **Moderat — trenger §-parsing** |
+| 4. Rettspraksis | `court_ruling` | 54 | 88 | ✅ Via related + §-parsing |
 | 5. Forvaltningspraksis (KDD) | `document` | 368 | ~264 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~180 | Bra |
 | 7. Rundskriv/veiledere | `circular` | 21 | 111 | Moderat |
@@ -486,8 +486,8 @@ Eckhoff-diversitetsinjeksjon
 | Tekst-søk utvidet til alle kildetyper | ✅ | court_ruling/circular søkbare |
 | 5 Eckhoff-benchmark-cases | ✅ | Recall 65%→80% (Ranked) |
 | Autonom eksperiment-loop | ❌ | Fase 2-3 |
-| Forarbeider §-parsing | ❌ | Fase 2 |
-| Rettspraksis §-parsing | ❌ | Fase 2 |
+| Forarbeider §-parsing | ✅ | Via process_data_tree() |
+| Rettspraksis §-parsing | ✅ | Via process_data_tree() (88 §§) |
 
 ### Sikkerhetsregler
 
@@ -518,10 +518,8 @@ Eckhoff-diversitetsinjeksjon
 1. ~~**Eckhoff-vekting i rangering**~~ ✅ Implementert
 2. ~~**Kapittel→§ ekspansjon**~~ ✅ Implementert (forarbeider 12→109 §§)
 3. ~~**Eckhoff-diversitetsinjeksjon**~~ ✅ Implementert
-4. **Rettspraksis §-parsing** — 54 dommer har tekst med §-refs.
-   Parse disse og opprett direkte hyperkanter. Mål: 58→100+ §§.
-5. **Forarbeider §-parsing** — 7 proposisjoner nevner spesifikke §§
-   i teksten. Parse og opprett §-nivå kanter (utover kapittel).
+4. ~~**Rettspraksis §-parsing**~~ ✅ Implementert (54/54 med kanter, 88 §§)
+5. ~~**Forarbeider §-parsing**~~ ✅ Implementert (§-refs + related-felt)
 6. **DiBK-veiledere** — Mangler helt. Høy praktisk vekt.
 7. **Kryssreferanse-resolusjon** — 55 §§ med refs i tekst uten kanter
 
