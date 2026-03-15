@@ -1958,7 +1958,7 @@ class HypergraphQuery:
                 if matched_subs and len(matched_subs) < len(sub_node_ids_20_1):
                     # Build sets of doc dedup-keys per sub-node
                     matched_docs = set()
-                    unmatched_docs = set()
+                    unmatched_only_docs = set()  # docs ONLY in non-matching subs
                     for sub_id in sub_node_ids_20_1:
                         sub_docs = {
                             self._dedup_key(d)
@@ -1967,19 +1967,26 @@ class HypergraphQuery:
                         if sub_id in matched_subs:
                             matched_docs.update(sub_docs)
                         else:
-                            unmatched_docs.update(sub_docs)
+                            unmatched_only_docs.update(sub_docs)
+                    # Remove from unmatched any doc also in matched
+                    unmatched_only_docs -= matched_docs
 
-                    # Docs in matched sub-nodes get boost (no demotion to avoid
-                    # recall regression — boost-only is safer)
+                    # Boost matched, mildly demote unmatched-only
                     boosted = 0
+                    demoted = 0
                     for dk in matched_docs:
                         if dk in fused_scores:
-                            fused_scores[dk] *= 1.20  # Boost by 20%
+                            fused_scores[dk] *= 1.25  # Boost by 25%
                             boosted += 1
+                    for dk in unmatched_only_docs:
+                        if dk in fused_scores:
+                            fused_scores[dk] *= 0.80  # Mild demotion
+                            demoted += 1
 
                     logger.info(
-                        "§20-1 sub-node boost: %d matched subs, %d docs boosted",
-                        len(matched_subs), boosted,
+                        "§20-1 sub-node boost: %d matched subs, "
+                        "%d docs boosted, %d docs demoted",
+                        len(matched_subs), boosted, demoted,
                     )
 
         # ── Multi-section overlap bonus ──
