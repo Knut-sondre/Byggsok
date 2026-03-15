@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-14",
+  "generated": "2026-03-15",
   "sources": [
     "kdd",
     "sak10",
@@ -65,7 +65,7 @@
     "hyperedges": 928,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 332
+    "paragraph_index_sections": 352
   },
   "nodes": [
     {
@@ -22972,7 +22972,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Dispensasjonsbestemmelsene Merk: Dette er et strukturert sammendrag av forarbeidene til plan- og bygningslovens kapittel 19 om dispensasjon. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/. Bakgrunn Ot.prp. nr. 32 2007-2008 er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008. Dispensasjonsbestemmelsene ble plassert her ikke i Ot.prp. nr. 45 om byggesaksdelen fordi de er felles for plan- og byggesaker. Drøftelsen finnes i punkt 5.7 generell diskusjon og punkt 6.19 spesialmerknader til §§ 19-1 til 19-4, s. 242-243. Lovforslaget bygger særlig på: - NOU 2003:14 — Bedre kommunal og regional planlegging Planlovutvalget — ønsket innstramming av dispensasjon fra planer og strandsonevernet - NOU 2003:24 — Mer effektiv bygningslovgivning Bygningslovutvalget - NOU 2005:12 — Mer effektiv bygningslovgivning II — noterte at eldre, utdaterte planer ofte nødvendiggjør dispensasjon Dispensasjonsbestemmelsene ble drøftet inngående fordi de erstatter den tidligere § 7 i plan- og bygningsloven av 1985, som hadde det vage kriteriet «særlige grunner». Proposisjonen representerer en innstramming av dispensasjonsadgangen. Overordnede hensyn Departementet la vekt på å finne en balanse mellom: 1. Fleksibilitet: Dispensasjon er nødvendig fordi lovregler og planer ikke kan forutse alle situasjoner. Rimelighets- og rettferdighetshensyn kan tale for unntak fra strenge regler. 2. Respekt [...] en understreker at det ved dispensasjon fra byggesaksreglene og de tekniske kravene, skal legges særlig vekt på disse hensynene. Dette er ment som en ekstra sikkerhetsventil mot å gi dispensasjoner som kan få alvorlige konsekvenser for personers liv og helse. Fjerde ledd opphevet i 2021 Det opprinnelige fjerde ledd stilte strengere krav ved dispensasjon fra planer, plankrav og strandsonevernet i § 1-8: Ved vurderingen av om det skal gis dispensasjon fra planer skal det legges særlig vekt på statlige og regionale rammer og mål. Denne bestemmelsen ble opphevet ved lovendringen i 2021 Prop. 169 L fordi departementet mente at hensynene var tilstrekkelig dekket av den nye formuleringen i første ledd om nasjonale og regionale interesser. Sentrale sitater Om dispensasjon som unntaksmekanisme «Dispensasjon er ment som en sikkerhetsventil i de tilfellene der det ikke er nødvendig med en full plan- eller byggesaksprosess for å fravike lovens eller planens bestemmelser. Ordningen forutsetter imidlertid at dispensasjoner skal vurderes konkret og individuelt.» Om fordel-/ulempevurderingen «De forhold som gjør seg gjeldende ved den konkrete dispensasjonsvurderingen, bør knyttes til de areal- og ressursdisponeringshensyn som har begrunnet den aktuelle bestemmelse.» Om plansystemets integritet «Det er viktig at dispensasjonsadgangen ikke brukes til å omgå eller uthule plansystemet. Der behovet for endret arealbruk er av et visst omfang, bør dette løses gjennom ordinær planbehandling.»",
+      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Dispensasjonsbestemmelsene Merk: Dette er et strukturert sammendrag av forarbeidene til plan- og bygningslovens kapittel 19 om dispensasjon. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/. § 19-1 — Søknad om dispensasjon Proposisjonen fastslår at dispensasjon krever grunngitt søknad fra tiltakshaver. Begrunnelseskravet er bevisst: det er søkeren som må godtgjøre at vilkårene for dispensasjon er oppfylt. Kommunen har ingen plikt til å vurdere dispensasjon av eget tiltak. Nabovarsling skal følge reglene i § 21-3, men proposisjonen presiserer at særskilt varsel er unødvendig når dispensasjonssøknad fremmes sammen med ordinær byggesøknad. Dette fordi nabovarselet i byggesaken da allerede dekker hensynet til naboenes interesser. Statlige og regionale myndigheter hvis saksområde blir direkte berørt, skal gis mulighet til å uttale seg før dispensasjon fra planer, plankrav og § 1-8. Departementet understreker at dette er en viktig prosessuell garanti for å ivareta nasjonale og regionale interesser: «Berørte regionale og statlige myndigheter skal gis mulighet til å uttale seg før dispensasjon gis fra planer, plankrav og forbudet i § 1-8. Uttalelsesretten er en viktig rettssikkerhetsgaranti.» Bakgrunn Ot.prp. nr. 32 2007-2008 er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008. Dispensasjonsbestemmelsene ble plassert her ikke i Ot.prp. nr. 45 om byggesaksdelen fordi [...] di departementet mente at hensynene var tilstrekkelig dekket av den nye formuleringen i første ledd om nasjonale og regionale interesser. Sentrale sitater Om dispensasjon som unntaksmekanisme «Dispensasjon er ment som en sikkerhetsventil i de tilfellene der det ikke er nødvendig med en full plan- eller byggesaksprosess for å fravike lovens eller planens bestemmelser. Ordningen forutsetter imidlertid at dispensasjoner skal vurderes konkret og individuelt.» Om fordel-/ulempevurderingen «De forhold som gjør seg gjeldende ved den konkrete dispensasjonsvurderingen, bør knyttes til de areal- og ressursdisponeringshensyn som har begrunnet den aktuelle bestemmelse.» Om kumulative vilkår «Vilkårene i andre ledd er kumulative. Det innebærer at begge vilkår må være oppfylt for at dispensasjon skal kunne gis. Selv om fordelene er klart større enn ulempene, kan dispensasjon ikke gis dersom hensynene bak bestemmelsen blir vesentlig tilsidesatt.» Om endringen fra rettstilstanden under § 7 «Lovforslaget har klarere rettslige kriterier som må være oppfylt for å kunne godkjenne en søknad om dispensasjon. Med slike kriterier som grunnlag for dispensasjonsvedtaket vil lovforslaget innebære en endring av rettstilstanden i forhold til den aktuelle dommen Rt. 2007 s. 257.» Om plansystemets integritet «Det er viktig at dispensasjonsadgangen ikke brukes til å omgå eller uthule plansystemet. Der behovet for endret arealbruk er av et visst omfang, bør dette løses gjennom ordinær planbehandling.»",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008-dispensasjon.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -22986,7 +22986,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/",
       "date": "2008-02-15",
       "status": "gjeldende",
-      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Plandelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/ og som PDFhttps://www.regjeringen.no/contentassets/feaa16f059aa4db2b6ba095abf47c924/no/pdfs/otp200720080032000dddpdfs.pdf. Dispensasjonsbestemmelsene kap. 19 er behandlet i ot-prp-32-2007-2008-dispensasjon.md. Bakgrunn Ot.prp. nr. 32 2007-2008 ble fremmet av Miljøverndepartementet 15. februar 2008 og er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008 LOV-2008-06-27-71. Plandelen trådte i kraft 1. juli 2009, ett år før byggesaksdelen. Proposisjonen bygger særlig på: - NOU 2003:14 — Bedre kommunal og regional planlegging etter plan- og bygningsloven Planlovutvalget, del I - NOU 2001:7 — Bedre kommunal og regional planlegging del II - Omfattende høringsrunder med kommuner, fylker, organisasjoner og fagmiljøer Planlovutvalget ble oppnevnt i 1998 og fikk i mandat å modernisere plandelen, styrke medvirkning, og klargjøre statlige og regionale interessers rolle i kommunal planlegging. Forholdet til Ot.prp. nr. 45 2007-2008 De to proposisjonene danner til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen kap. 1-19 | Byggesaksdelen kap. 20-32 | | Fremmet | 15. februar 2008 | 14. mars 2008 | | Ikrafttreden | 1. juli 2009 | [...] rer og klargjør KU-regelverket: «Hensikten med konsekvensutredning er å sikre at virkningene av planer og tiltak for miljø og samfunn klarlegges og tas hensyn til ved utarbeiding av planer og søknader om tillatelse.» Kravet om planprogram ved KU-pliktige planer sikrer at utredningsbehovet avklares tidlig og at berørte myndigheter og interesser involveres. --- Sentrale prinsipper Planens formelle status Kommuneplanens arealdel og reguleringsplan er juridisk bindende for nye tiltak. Proposisjonen presiserer hierarkiet: «Reguleringsplan setter de konkrete rammene for enkelt-tiltak. Kommuneplanens arealdel gir de overordnede rammene som reguleringsplaner skal forholde seg til. Statlige planretningslinjer og planbestemmelser setter nasjonale minimumskrav.» Innsigelse som statlig kontrollmekanisme Innsigelsessystemet ble videreført og klargjort. Staten og regional planmyndighet kan fremme innsigelse for å ivareta nasjonale og regionale interesser. Innsigelse hindrer planen fra å tre i kraft — uenighet avgjøres av departementet Kommunal- og distriktsdepartementet fra 2021, tidligere Miljøverndepartementet. Dispensasjon versus planendring Proposisjonen understreket at dispensasjon ikke er ment som alternativ til planendring ved vesentlige arealbruksendringer se ot-prp-32-2007-2008-dispensasjon.md: «Der behovet for endret arealbruk er av et visst omfang, bør dette løses gjennom ordinær planbehandling. Dispensasjonsadgangen skal ikke brukes til å omgå eller uthule plansystemet.»",
+      "text_snippet": "Ot.prp. nr. 32 2007-2008 — Plandelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id500508/ og som PDFhttps://www.regjeringen.no/contentassets/feaa16f059aa4db2b6ba095abf47c924/no/pdfs/otp200720080032000dddpdfs.pdf. Dispensasjonsbestemmelsene kap. 19 er behandlet i ot-prp-32-2007-2008-dispensasjon.md. Bakgrunn Ot.prp. nr. 32 2007-2008 ble fremmet av Miljøverndepartementet 15. februar 2008 og er den sentrale proposisjonen for plandelen av plan- og bygningsloven av 2008 LOV-2008-06-27-71. Plandelen trådte i kraft 1. juli 2009, ett år før byggesaksdelen. Proposisjonen bygger særlig på: - NOU 2003:14 — Bedre kommunal og regional planlegging etter plan- og bygningsloven Planlovutvalget, del I - NOU 2001:7 — Bedre kommunal og regional planlegging del II - Omfattende høringsrunder med kommuner, fylker, organisasjoner og fagmiljøer Planlovutvalget ble oppnevnt i 1998 og fikk i mandat å modernisere plandelen, styrke medvirkning, og klargjøre statlige og regionale interessers rolle i kommunal planlegging. Forholdet til Ot.prp. nr. 45 2007-2008 De to proposisjonene danner til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen kap. 1-19 | Byggesaksdelen kap. 20-32 | | Fremmet | 15. februar 2008 | 14. mars 2008 | | Ikrafttreden | 1. juli 2009 | [...] opparbeider veg, avkjørsel, hovedledning for vann og avløp, kan kreve sine utgifter refundert av de eiendommer som får nytte av tiltaket.» Refusjonsenheten § 18-1 avgrenser hvilke eiendommer som omfattes. Refusjonsgrunnlaget § 18-3 er nødvendige og rimelige kostnader — overdimensjonering ut over planens krav kan ikke belastes refusjonspliktige grunneiere. --- Sentrale prinsipper Planens formelle status Kommuneplanens arealdel og reguleringsplan er juridisk bindende for nye tiltak. Proposisjonen presiserer hierarkiet: «Reguleringsplan setter de konkrete rammene for enkelt-tiltak. Kommuneplanens arealdel gir de overordnede rammene som reguleringsplaner skal forholde seg til. Statlige planretningslinjer og planbestemmelser setter nasjonale minimumskrav.» Innsigelse som statlig kontrollmekanisme Innsigelsessystemet ble videreført og klargjort. Staten og regional planmyndighet kan fremme innsigelse for å ivareta nasjonale og regionale interesser. Innsigelse hindrer planen fra å tre i kraft — uenighet avgjøres av departementet Kommunal- og distriktsdepartementet fra 2021, tidligere Miljøverndepartementet. Dispensasjon versus planendring Proposisjonen understreket at dispensasjon ikke er ment som alternativ til planendring ved vesentlige arealbruksendringer se ot-prp-32-2007-2008-dispensasjon.md: «Der behovet for endret arealbruk er av et visst omfang, bør dette løses gjennom ordinær planbehandling. Dispensasjonsadgangen skal ikke brukes til å omgå eller uthule plansystemet.»",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008-plandelen.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -22996,11 +22996,11 @@
       "type": "preparatory_work",
       "label": "Ot.prp. nr. 45 (2007-2008) — Om lov om planlegging og byggesaksbehandling (byggesaksdelen)",
       "short_title": "Ot.prp. nr. 45 (2007-2008)",
-      "summary": "Hovedproposisjonen for byggesaksdelen av plan- og bygningsloven av 2008. Dekker søknadsplikt (kap. 20), saksbehandling (kap. 21), godkjenning av foretak (kap. 22-23), plassering og avstand (§ 29-4), infrastruktur (kap. 27), eksisterende byggverk (kap. 31) og ulovlighetsoppfølging (kap. 32). Proposisjonen bygger på NOU 2003:24 og NOU 2005:12 og representerer en modernisering og forenkling av byggesaksreglene.\n",
+      "summary": "Hovedproposisjonen for byggesaksdelen av plan- og bygningsloven av 2008. Dekker hele del 4 (kapittel 20-32): søknadssystemet (kap. 20), saksbehandling med tidsfrister og ferdigattest (kap. 21), godkjenning av foretak (kap. 22), ansvar og tiltaksklasser (kap. 23), kvalitetssikring og uavhengig kontroll (kap. 24), tilsyn (kap. 25), eiendomsdeling (kap. 26), infrastruktur (kap. 27), byggegrunn og naturfare (kap. 28), krav til tiltaket inkl. universell utforming, plassering/avstand, tekniske krav og energi (kap. 29), særskilte tiltak (kap. 30), eksisterende byggverk (kap. 31) og ulovlighetsoppfølging med tvangsmulkt og overtredelsesgebyr (kap. 32). Proposisjonen bygger på NOU 2003:24 og NOU 2005:12 og representerer en modernisering og forenkling av byggesaksreglene.\n",
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id506136/?ch=1",
       "date": "2008-03-14",
       "status": "gjeldende",
-      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id508535/. Bakgrunn Ot.prp. nr. 45 2007-2008 er den sentrale proposisjonen for byggesaksdelen av plan- og bygningsloven av 2008 del 4, kapittel 20-32. Proposisjonen ble fremmet av Miljøverndepartementet 14. mars 2008 og vedtatt av Stortinget 27. juni 2008. Loven trådte i kraft 1. juli 2010. Byggesaksdelen ble behandlet i en egen proposisjon, adskilt fra plandelen Ot.prp. nr. 32, fordi de to delene hadde forskjellig fremdrift i lovarbeidet. Dispensasjonsbestemmelsene kap. 19 ble plassert i Ot.prp. nr. 32 fordi de er felles for plan- og byggesaker. Utredningsgrunnlaget Proposisjonen bygger særlig på: - NOU 2003:24 — Mer effektiv bygningslovgivning Bygningslovutvalget, del I - NOU 2005:12 — Mer effektiv bygningslovgivning II Bygningslovutvalget, del II - Omfattende høringsrunder med kommuner, næringsliv, organisasjoner og fagmiljøer Bygningslovutvalget ble oppnevnt i 2002 med mandat om å foreslå tiltak for å effektivisere byggesaksbehandlingen, klargjøre ansvarsforhold og forenkle regelverket. Utvalgets forslag dannet grunnstammen i proposisjonen, men departementet avvek på flere punkter. Overordnede mål Departementet la vekt på fire hovedmål for den nye byggesakslovgivningen: 1. Forenkling: Enklere regler for enkle tiltak. Flere tiltak uten søknadsp [...] speiles i: - Tiltaksklasser 1-3 som differensierer krav - Unntak fra søknadsplikt for mindre tiltak - Forenklede prosedyrer for tiltak i samsvar med plan - Mulighet for unntak fra tekniske krav i eksisterende byggverk Ansvar og kontroll Proposisjonen bygger på prinsippet om at den som gjennomfører byggetiltak skal ha dokumenterte kvalifikasjoner og bære formelt ansvar: «Systemet med ansvarlige foretak skal sikre at tiltak planlegges, prosjekteres og utføres av kvalifiserte aktører. Foretaket — ikke enkeltpersoner — er ansvarlig overfor bygningsmyndighetene.» Rettssikkerhet Departementet la vekt på å styrke rettssikkerheten for alle parter: - Tidsfrister gir forutsigbarhet for tiltakshaver - Nabovarsling sikrer medvirkning fra berørte - Klagerett på byggetillatelser - Krav om begrunnelse for vedtak Forholdet mellom Ot.prp. nr. 32 og nr. 45 De to proposisjonene utgjør til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen del 2-3 + dispensasjon kap. 19 | Byggesaksdelen del 4, kap. 20-32 | | Fremmet | 29. februar 2008 | 14. mars 2008 | | Omfang | ~250 sider | ~400 sider | | Hovedtema | Arealplanlegging, strandsone, dispensasjon | Søknad, godkjenning, kontroll, sanksjoner | Dispensasjonsbestemmelsene kap. 19 ble behandlet i Ot.prp. nr. 32 fordi dispensasjon gjelder for hele loven, ikke bare byggesaker. Likevel er byggesaker den vanligste dispensasjonskonteksten i praksis.",
+      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen av plan- og bygningsloven Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/otprp-nr-45-2007-2008-/id506136/ og som PDFhttps://www.regjeringen.no/contentassets/ce5f1be372ad4586a53b314bfc4dc2c8/no/pdfs/otp200720080045000dddpdfs.pdf. Bakgrunn Ot.prp. nr. 45 2007-2008 er den sentrale proposisjonen for byggesaksdelen av plan- og bygningsloven av 2008 del 4, kapittel 20-32. Proposisjonen ble fremmet av Miljøverndepartementet 14. mars 2008 og vedtatt av Stortinget 27. juni 2008. Loven trådte i kraft 1. juli 2010. Byggesaksdelen ble behandlet i en egen proposisjon, adskilt fra plandelen Ot.prp. nr. 32, fordi de to delene hadde forskjellig fremdrift i lovarbeidet. Dispensasjonsbestemmelsene kap. 19 ble plassert i Ot.prp. nr. 32 fordi de er felles for plan- og byggesaker. Utredningsgrunnlaget Proposisjonen bygger særlig på: - NOU 2003:24 — Mer effektiv bygningslovgivning Bygningslovutvalget, del I - NOU 2005:12 — Mer effektiv bygningslovgivning II Bygningslovutvalget, del II - Omfattende høringsrunder med kommuner, næringsliv, organisasjoner og fagmiljøer Bygningslovutvalget ble oppnevnt i 2002 med mandat om å foreslå tiltak for å effektivisere byggesaksbehandlingen, klargjøre ansvarsforhold og forenkle regelverket. Utvalgets forslag dannet grunnstammen i proposisjonen, men departementet avvek på flere punkter. Overordnede mål Departementet la vekt på f [...] speiles i: - Tiltaksklasser 1-3 som differensierer krav - Unntak fra søknadsplikt for mindre tiltak - Forenklede prosedyrer for tiltak i samsvar med plan - Mulighet for unntak fra tekniske krav i eksisterende byggverk Ansvar og kontroll Proposisjonen bygger på prinsippet om at den som gjennomfører byggetiltak skal ha dokumenterte kvalifikasjoner og bære formelt ansvar: «Systemet med ansvarlige foretak skal sikre at tiltak planlegges, prosjekteres og utføres av kvalifiserte aktører. Foretaket — ikke enkeltpersoner — er ansvarlig overfor bygningsmyndighetene.» Rettssikkerhet Departementet la vekt på å styrke rettssikkerheten for alle parter: - Tidsfrister gir forutsigbarhet for tiltakshaver - Nabovarsling sikrer medvirkning fra berørte - Klagerett på byggetillatelser - Krav om begrunnelse for vedtak Forholdet mellom Ot.prp. nr. 32 og nr. 45 De to proposisjonene utgjør til sammen forarbeidene til hele plan- og bygningsloven av 2008: | | Ot.prp. nr. 32 2007-2008 | Ot.prp. nr. 45 2007-2008 | |---|---|---| | Dekker | Plandelen del 2-3 + dispensasjon kap. 19 | Byggesaksdelen del 4, kap. 20-32 | | Fremmet | 29. februar 2008 | 14. mars 2008 | | Omfang | ~250 sider | ~400 sider | | Hovedtema | Arealplanlegging, strandsone, dispensasjon | Søknad, godkjenning, kontroll, sanksjoner | Dispensasjonsbestemmelsene kap. 19 ble behandlet i Ot.prp. nr. 32 fordi dispensasjon gjelder for hele loven, ikke bare byggesaker. Likevel er byggesaker den vanligste dispensasjonskonteksten i praksis.",
       "content_path": "data/forarbeider/ot-prp-45-2007-2008.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -23010,11 +23010,11 @@
       "type": "preparatory_work",
       "label": "Prop. 110 L (2016-2017) — Endringer i plan- og bygningsloven m.m. (mer effektive planprosesser, enklere saksbehandling og konsekvensutredninger)",
       "short_title": "Prop. 110 L (2016-2017)",
-      "summary": "Proposisjonen om endringer i plan- og bygningsloven for mer effektive planprosesser og enklere saksbehandling, fremmet av Kommunal- og moderniseringsdepartementet. Sentrale endringer: (1) Utvidet adgang til forenklet planendring etter § 12-14 («i liten grad» erstatter «mindre endringer»); (2) Frivillig sentral godkjenning av foretak som lager private planforslag (§§ 12-16–12-17); (3) Obligatorisk regionalt planforum; (4) Jordvern eksplisitt i dispensasjonsbestemmelsen (§ 19-2); (5) Plikt til å vurdere vilkår ved dispensasjon (§ 19-2 fjerde ledd, opphevet 2021 av Prop. 169 L); (6) Bedre tilgang til opplysninger om infrastruktur i grunnen (§ 2-3). Trådte i kraft 1. juli 2017.\n",
+      "summary": "Proposisjonen om endringer i plan- og bygningsloven og matrikkellova for mer effektive planprosesser og enklere saksbehandling, fremmet av Kommunal- og moderniseringsdepartementet. Sentrale endringer: (1) Utvidet adgang til forenklet planendring etter § 12-14 («i liten grad» erstatter «mindre endringer»); (2) Frivillig sentral godkjenning av foretak som lager private planforslag (§§ 12-16–12-17); (3) Obligatorisk regionalt planforum (§ 5-3); (4) Jordvern eksplisitt i dispensasjonsbestemmelsen (§ 19-2); (5) Plikt til å vurdere vilkår ved dispensasjon (§ 19-2 fjerde ledd, opphevet 2021 av Prop. 169 L); (6) Bedre tilgang til opplysninger om infrastruktur i grunnen (§ 2-3); (7) Klarere fristregime for rammetillatelse og endringssøknader (§ 21-7); (8) Presisering av overvann-tidspunkt (§ 27-2); (9) Nye overtredelsesgebyrer for brudd på KU-regler (§§ 32-8a, 32-9); (10) KU-samordning med EU-direktiv for reguleringsplaner (§§ 12-2, 12-3). Trådte i kraft 1. juli 2017.\n",
       "source": "https://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2549350/",
       "date": "2017-06-16",
       "status": "gjeldende",
-      "text_snippet": "Prop. 110 L 2016-2017 — Effektive planprosesser og forenklinger Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2549350/ og som PDFhttps://www.regjeringen.no/contentassets/1c8dd16ac29149cd9c02a21280dda1de/no/pdfs/prp201620170110000dddpdfs.pdf. Bakgrunn Prop. 110 L 2016-2017 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringen Solbergs arbeid med å forenkle og effektivisere plan- og bygningsloven. Endringene ble vedtatt av Stortinget 16. juni 2017 og trådte i kraft 1. juli 2017 med unntak av § 2-3 om ledninger i grunnen. Proposisjonen berører tre hoveddeler av loven: 1. Plandelen — forenkling av planprosesser, ny godkjenningsordning 2. Dispensasjonsbestemmelsen — vilkårsbruk, jordvern 3. Fellesbestemmelser — infrastruktur i grunnen --- Del 1: Plandelen — Planprosessforenklinger § 2-3 — Infrastruktur i grunnen Et nytt element i proposisjonen er kravet om bedre tilgang til opplysninger om ledninger og annen infrastruktur i grunnen: «Den som har ansvar for ledninger og annen infrastruktur i grunnen, skal registrere og gjøre tilgjengelig for planmyndighetene informasjon om ledningenes plassering.» Formålet er å forebygge skader ved gravearbeider og gi planleggere bedre informasjon. Bestemmelsen ble iverksatt på et noe senere tidspunkt enn de øvrige lovendringene. Obligatorisk regionalt planforum Regionalt planforum ble gjort obligatorisk i [...] et og dyrkbar jord, blir vesentlig tilsidesatt.» Departementet presiserte at dette er en kodifisering av eksisterende rettspraksis — jordvernhensyn var allerede relevante etter de generelle vilkårene. Den eksplisitte nevningen skjerper imidlertid synligheten av jordvern som dispensasjonsskranke. --- Sammenstilling: Konsekvenser for planpraksis Hva endret seg i reguleringsplanprosessen? | Bestemmelse | Endring | Praktisk virkning | |-------------|---------|-------------------| | § 12-14 | «I liten grad» erstatter «mindre endringer» | Mer rom for planfaglig skjønn ved endring | | §§ 12-16–17 | Frivillig godkjenning for planforetak | Kvalitetsdokumentasjon for private planleggere | | § 12-8 | Klargjøring av oppstartsmøte | Tydeligere forventningsavklaring | | § 12-10 | 12-ukers frist presisert | Fristen starter ved komplett forslag | | Planforum | Obligatorisk | Konflikter avklares tidligere i prosessen | Forholdet til de to øvrige dispensasjonsproposisjonene | Tidspunkt | Proposisjon | Endring | |-----------|------------|---------| | 2008 | Ot.prp. nr. 32 2007-2008 | Opprinnelig § 19-2 med to kumulative vilkår | | 2017 | Prop. 110 L 2016-2017 | Vilkårsbruk + jordvern | | 2021 | Prop. 169 L 2020-2021 | Fjerde ledd oppheves, «samlet vurdering» fjernes, nasjonale/regionale interesser inn i første ledd | Samlet viser utviklingen en bevegelse mot mer fleksibilitet og forenkling, men med bevaring av den materielle terskelen for dispensasjon «klart større» fordeler vs. ulemper.",
+      "text_snippet": "Prop. 110 L 2016-2017 — Effektive planprosesser og forenklinger Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-110-l-20162017/id2549350/ og som PDFhttps://www.regjeringen.no/contentassets/1c8dd16ac29149cd9c02a21280dda1de/no/pdfs/prp201620170110000dddpdfs.pdf. Bakgrunn Prop. 110 L 2016-2017 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringen Solbergs arbeid med å forenkle og effektivisere plan- og bygningsloven. Endringene ble vedtatt av Stortinget 16. juni 2017 og trådte i kraft 1. juli 2017 med unntak av § 2-3 om ledninger i grunnen. Proposisjonen berører fem hoveddeler av loven: 1. Alminnelige bestemmelser — infrastruktur i grunnen § 2-3, regionalt planforum § 5-3 2. Plandelen — forenkling av planprosesser §§ 12-8, 12-9, 12-10, 12-14, ny godkjenningsordning §§ 12-16–12-17, KU-samordning §§ 12-2, 12-3 3. Gjennomføring — dispensasjonsbestemmelsen med vilkårsbruk og jordvern § 19-2 4. Byggesaksdelen — tidsfrister for rammetillatelse og endringssøknader § 21-7, overvann § 27-2 5. Håndhevingsregler — overtredelsesgebyr §§ 29-7c, 32-8, 32-8a, 32-9 --- Del 1: Plandelen — Planprosessforenklinger § 2-3 — Infrastruktur i grunnen Et nytt element i proposisjonen er kravet om bedre tilgang til opplysninger om ledninger og annen infrastruktur i grunnen: «Den som har ansvar for ledninger og annen infrastruktur i grunnen, skal registrere og gjøre tilgjengelig for [...] -----|---------|-------------------| | § 5-3 | Regionalt planforum obligatorisk | Konflikter avklares tidligere i prosessen | | § 12-2, 12-3 | KU-regler knyttet til reguleringsplaner | Samordning med EU-direktiv | | § 12-8 | Klargjøring av oppstartsmøte | Tydeligere forventningsavklaring | | § 12-9 | «Normalt samtidig» erstatter «senest samtidig» | Fleksibilitet for planprogramhøring | | § 12-10 | 12-ukers frist presisert | Fristen starter ved komplett forslag | | § 12-14 | «I liten grad» erstatter «mindre endringer» | Mer rom for planfaglig skjønn ved endring | | §§ 12-16–17 | Frivillig godkjenning for planforetak | Kvalitetsdokumentasjon for private planleggere | | § 21-7 | Rammetillatelse alltid 12 uker, endringssøknad 3 uker | Klarere fristregime | | § 27-2 | Overvann-tidspunkt presisert | Avklares ved rammetillatelse | | §§ 32-8a, 32-9 | Overtredelsesgebyr for KU-brudd | Maks kr 400 000, EU-krav | Forholdet til de to øvrige dispensasjonsproposisjonene | Tidspunkt | Proposisjon | Endring | |-----------|------------|---------| | 2008 | Ot.prp. nr. 32 2007-2008 | Opprinnelig § 19-2 med to kumulative vilkår | | 2017 | Prop. 110 L 2016-2017 | Vilkårsbruk + jordvern | | 2021 | Prop. 169 L 2020-2021 | Fjerde ledd oppheves, «samlet vurdering» fjernes, nasjonale/regionale interesser inn i første ledd | Samlet viser utviklingen en bevegelse mot mer fleksibilitet og forenkling, men med bevaring av den materielle terskelen for dispensasjon «klart større» fordeler vs. ulemper.",
       "content_path": "data/forarbeider/prop-110-l-2016-2017.md",
       "document_type": "prop-l",
       "parliament_session": "2016-2017"
@@ -23024,11 +23024,11 @@
       "type": "preparatory_work",
       "label": "Prop. 122 L (2009-2010) — Endringer i plan- og bygningsloven (byggesaksdelen)",
       "short_title": "Prop. 122 L (2009-2010)",
-      "summary": "Proposisjonen om justeringer i byggesaksdelen av plan- og bygningsloven før ikrafttredelse 1. juli 2010. Viktige endringer: Presiseringer i systemet for sentral godkjenning av foretak (kap. 22), justeringer i reglene om uavhengig kontroll (kap. 24), presisering av tiltaksklasser og ansvarsrett. Også endringer i reglene om ferdigattest og midlertidig brukstillatelse.\n",
+      "summary": "Justeringsproposisjon til byggesaksdelen av plan- og bygningsloven, fremmet kort før ikrafttredelse 1. juli 2010. Endringene er presiseringer av lovteksten vedtatt i Ot.prp. nr. 45 (2007-2008) og innebærer ingen realitetsendringer. Viktige temaer: (1) Forskriftshjemmel for unntak fra søknadsplikt for anleggsbrakker (§ 20-3), (2) unntak fra ansvarsrettskravet der dette er «klart unødvendig» (§ 20-4, punkt 2.9), (3) vilkår for midlertidige tiltak (§ 21-4), (4) ferdigattest som hovedregel med bagatellmessige avvik og overgangsbestemmelser (§ 21-10), (5) presisering av sentral godkjenning som frivillig ordning med presumsjon for kvalifikasjoner (kap. 22), (6) ansvarsrettssystemets fire roller og kvalifikasjonskrav (kap. 23), (7) obligatorisk uavhengig kontroll for bestemte fagområder og tiltaksklasser med utsatt ikrafttredelse til 2012 (kap. 24). Vedtatt som Lovvedtak 65 (2009-2010).\n",
       "source": "https://www.regjeringen.no/no/dokumenter/prop-122-l-2009-2010/id608729/",
       "date": "2010-05-28",
       "status": "gjeldende",
-      "text_snippet": "Prop. 122 L 2009-2010 — Justeringer i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop-122-l-2009-2010/id608729/. Bakgrunn Prop. 122 L 2009-2010 ble fremmet av Kommunal- og regionaldepartementet kort tid før den nye plan- og bygningsloven trådte i kraft 1. juli 2010. Proposisjonen inneholder justeringer og presiseringer i byggesaksdelen som ble nødvendige etter at Ot.prp. nr. 45 2007-2008 var vedtatt. Behovet for justeringene oppstod under arbeidet med forskriftene SAK10 og TEK10 og i dialog med kommuner og bransjeorganisasjoner om implementeringen av det nye regelverket. Sentral godkjenning — Kapittel 22 Presisering av ordningen Proposisjonen presiserte vilkårene for sentral godkjenning av foretak: «Sentral godkjenning er en frivillig ordning der foretak kan søke om å bli registrert i et sentralt register som dokumenterer at foretaket oppfyller kravene til kvalifikasjoner og system for kvalitetssikring.» Departementet klargjorde: - Sentral godkjenning er frivillig — foretak kan påta seg ansvar uten sentral godkjenning - Godkjenningen gir en presumsjon for at kvalifikasjonskravene er oppfylt - Kommunen kan fortsatt kontrollere kvalifikasjonene i tilsynet Godkjenningsområder Proposisjonen fastsatte at sentral godkjenning gis innenfor godkjenningsområder som er avgrenset etter: - Funksjon: Søker, prosjekterende, utførende, kontrollerende - Tiltaksklasse: 1, 2 eller 3 [...] arlig kontrollerende: Kontrollerer prosjektering og/eller utførelse «Ansvarsrettssystemet bygger på at de profesjonelle aktørene i byggeprosessen har et formelt ansvar overfor bygningsmyndighetene. Dette ansvaret er personlig for foretaket, ikke for den enkelte medarbeider.» Ferdigattest og midlertidig brukstillatelse Presisering av kravene Proposisjonen presiserte kravene til ferdigattest og midlertidig brukstillatelse: «Søknadspliktige tiltak skal ha ferdigattest før de kan tas i bruk. Midlertidig brukstillatelse kan gis når det gjenstår mindre vesentlig arbeid og det er sikkerhetsmessig forsvarlig å ta tiltaket i bruk.» Departementet understreket at ferdigattesten er et viktig dokument som bekrefter at tiltaket er oppført i samsvar med tillatelsen og gjeldende krav. Tidsfrister for ferdigattest Proposisjonen innførte presiseringer om at ferdigattest skal søkes innen rimelig tid etter at tiltaket er ferdigstilt. For eldre tiltak som manglet ferdigattest, ble det innført overgangsbestemmelser. Sammenheng med Ot.prp. nr. 45 Prop. 122 L 2009-2010 er en justeringsproposisjon som presiserer og supplerer Ot.prp. nr. 45 2007-2008. De to proposisjonene må leses i sammenheng: | | Ot.prp. nr. 45 2007-2008 | Prop. 122 L 2009-2010 | |---|---|---| | Rolle | Hovedproposisjon | Justeringsproposisjon | | Omfang | Hele byggesaksdelen kap. 20-32 | Godkjenning, kontroll, tiltaksklasser | | Vedtatt | Juni 2008 | Juni 2010 | | Formål | Ny byggesakslov | Presiseringer før ikrafttredelse |",
+      "text_snippet": "Prop. 122 L 2009-2010 — Justeringer i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop-122-l-2009-2010/id608729/. Bakgrunn Prop. 122 L 2009-2010 ble fremmet av Kommunal- og regionaldepartementet 7. mai 2010, kort tid før den nye plan- og bygningsloven trådte i kraft 1. juli 2010. Proposisjonen inneholder justeringer og presiseringer i byggesaksdelen som ble nødvendige etter at Ot.prp. nr. 45 2007-2008 var vedtatt. Endringene innebærer kun justeringer av opprinnelig lovtekst og ingen realitetsendringer. Behovet for justeringene oppstod under arbeidet med forskriftene SAK10 og TEK10 og i dialog med kommuner og bransjeorganisasjoner om implementeringen av det nye regelverket. Proposisjonen ble behandlet som Innst. 324 L 2009-2010 og vedtatt som Lovvedtak 65 2009-2010. Stortingets første og andre gangs behandling fant sted henholdsvis 10. og 14. juni 2010. Utsatt ikrafttredelse for enkelte bestemmelser Bestemmelsene om uavhengig kontroll fikk utsatt ikrafttredelse. § 23-7 første ledd annet punktum, § 24-1 første ledd annet punktum bokstav a og § 24-2 trådte i kraft 1. juli 2012, to år etter resten av byggesaksdelen. Søknadsplikt og unntak — Kapittel 20 Forskriftshjemmel for unntak § 20-3 Proposisjonen presiserte forskriftshjemmelen i § 20-3 tredje ledd, som gir departementet adgang til å unnta tiltak fra søknadsplikt etter § 20-1: «Departementet kan i forskrift unnta o [...] er hovedregelen. Bagatellmessige avvik For å gjøre ferdigattestkravet mer fleksibelt og unngå utstrakt bruk av midlertidig brukstillatelse, ble det i § 21-10 første ledd fjerde punktum presisert at kommunen kan utstede ferdigattest selv der det foreligger bagatellmessige avvik fra tillatelsen. Overgangsbestemmelser For eldre tiltak som manglet ferdigattest, ble det innført overgangsbestemmelser. Ferdigattest utstedes ikke for saker søkt før 1. januar 1998. For søknader mellom 1. januar 1998 og 30. juni 2010 med midlertidig brukstillatelse, kan kommunen utstede ferdigattest dersom vilkårene i SAK10 § 8-1 sjette ledd er oppfylt. Tilsyn — Kapittel 25 Tilsyn uavhengig av godkjenningsstatus § 25-1 Proposisjonen presiserte at kommunens tilsynsrett ikke begrenses av om foretaket har sentral godkjenning. Kommunen kan kontrollere foretakenes kvalifikasjoner gjennom tilsyn uavhengig av godkjenningsstatus. Sentral godkjenning gir kun en presumsjon, ikke en garanti, for at kvalifikasjonskravene er oppfylt. Sammenheng med Ot.prp. nr. 45 Prop. 122 L 2009-2010 er en justeringsproposisjon som presiserer og supplerer Ot.prp. nr. 45 2007-2008. De to proposisjonene må leses i sammenheng: | | Ot.prp. nr. 45 2007-2008 | Prop. 122 L 2009-2010 | |---|---|---| | Rolle | Hovedproposisjon | Justeringsproposisjon | | Omfang | Hele byggesaksdelen kap. 20-32 | Godkjenning, kontroll, tiltaksklasser | | Vedtatt | Juni 2008 | Juni 2010 | | Formål | Ny byggesakslov | Presiseringer før ikrafttredelse |",
       "content_path": "data/forarbeider/prop-122-l-2009-2010.md",
       "document_type": "prop-l",
       "parliament_session": "2009-2010"
@@ -23036,13 +23036,13 @@
     {
       "id": "data:prop-169-l-2020-2021",
       "type": "preparatory_work",
-      "label": "Prop. 169 L (2020-2021) — Endringer i plan- og bygningsloven m.m. (dispensasjon)",
+      "label": "Prop. 169 L (2020-2021) — Endringer i plan- og bygningsloven m.m. (regional plan, dispensasjon m.m.)",
       "short_title": "Prop. 169 L (2020-2021)",
-      "summary": "Proposisjonen om endring av dispensasjonsbestemmelsen i pbl. § 19-2. Tre sentrale endringer: «etter en samlet vurdering» fjernes fra andre ledd, fjerde ledd (strengere krav for planer) oppheves, og nasjonale/regionale interesser føyes til som skranke i første ledd. Formålet var forenkling og klargjøring, men endringene har reist tolkningsspørsmål.\n",
-      "source": "https://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2862625/",
+      "summary": "Proposisjonen endrer pbl. §§ 8-1, 12-6 og 19-2. Tre sentrale endringer i § 19-2: «etter en samlet vurdering» fjernes fra andre ledd, fjerde ledd (strengere krav for planer) oppheves, og nasjonale/regionale interesser føyes til som absolutt skranke i første ledd. I tillegg gis ny hjemmel for arealsoner i regional plan (§ 8-1) og forbud mot hensynssone med uendret reguleringsplan i detaljregulering (§ 12-6). Formålet var forenkling og klargjøring uten å senke dispensasjonsterskelen. Vilkårene i andre ledd er rettsanvendelsesskjønn; «kan»-skjønnet i første ledd er fritt skjønn. Ikrafttredelse 1. juli 2021 uten overgangsbestemmelser.\n",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2842884/",
       "date": "2021-04-16",
       "status": "gjeldende",
-      "text_snippet": "Prop. 169 L 2020-2021 — Endringer i dispensasjonsbestemmelsen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2862625/. Bakgrunn Regjeringen Solberg fremmet proposisjonen som del av arbeidet med å forenkle plan- og bygningsloven. Målet var å gjøre dispensasjonsbestemmelsen enklere å praktisere, uten å senke terskelen for dispensasjon i strid med nasjonale og regionale interesser. Endringene trådte i kraft 1. juli 2021 lov 18. juni 2021 nr. 120. De tre endringene 1. «Etter en samlet vurdering» fjernes andre ledd Før endringen lød § 19-2 andre ledd, andre setning: «I tillegg må fordelene ved å gi dispensasjon være klart større enn ulempene etter en samlet vurdering.» Etter endringen: «Fordelene ved å gi dispensasjon skal være klart større enn ulempene.» Departementets begrunnelse Departementet mente at formuleringen «etter en samlet vurdering» hadde skapt uklarhet om hvordan flere samtidige dispensasjoner skal behandles. Var det slik at fordeler fra én dispensasjon kunne «veies opp» mot ulemper fra en annen? Departementet ønsket å forenkle: «Departementet mener at fjerning av formuleringen 'etter en samlet vurdering' vil forenkle praktiseringen av bestemmelsen. De materielle kravene i bestemmelsen endres ikke.» Tolkningsspørsmålet som oppstod Fjerningen har imidlertid skapt et nytt tolkningsspørsmål: Skal fordeler og ulemper nå vurderes enkeltvis for hver dispens [...] orslaget ble ikke vedtatt. Den endelige loven beholdt «klart større», slik at innstrammingen fra 2008 ble videreført. Relevante fordeler er fortsatt begrenset Fra spesialmerknadene s. 55: «Fortsatt skal fordelene begrenses til forhold som ivaretar generelle areal- og ressursdisponeringshensyn. I tillegg kan spesielle sosialmedisinske, personlige og menneskelige hensyn påberopes, men det skal fortsatt føres en restriktiv praksis når det gjelder vektleggingen av disse.» Høringsnotatet hadde foreslått å utvide fordelsbegrepet slik at det ikke lenger var begrenset til areal- og ressursdisponeringshensyn. Denne utvidelsen ble heller ikke vedtatt. Departementets intensjon Departementet var tydelig på at endringene ikke var ment å senke terskelen for dispensasjon: «Endringene er ikke ment å endre den materielle dispensasjonsterskelen, men å forenkle bestemmelsen og gjøre den lettere å praktisere.» Høringsuttalelser Flere høringsinstanser uttrykte bekymring: - Sivilombudet advarte mot at fjerning av «samlet vurdering» kunne føre til at ulemper ved flere dispensasjoner underkommuniseres. - Statsforvalterne fryktet at opphevelsen av fjerde ledd ville svekke vernet av nasjonale og regionale interesser i praksis. - KS kommunesektorens organisasjon støttet forenklingen. - Advokatforeningen støttet å fjerne «klart» men dette ble ikke vedtatt. Trådte i kraft Endringene trådte i kraft 1. juli 2021 ved lov 18. juni 2021 nr. 120. Loven gjelder for søknader mottatt etter ikrafttredelsen.",
+      "text_snippet": "Prop. 169 L 2020-2021 — Endringer i plan- og bygningsloven m.m. regional plan, dispensasjon m.m. Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-169-l-20202021/id2842884/. Proposisjonens omfang Loven omfatter endringer i plan- og bygningsloven §§ 8-1, 12-6 og 19-2, samt to endringer av rettsteknisk art i matrikkellova §§ 34 og 38. Vedtatt som lov 18. juni 2021 nr. 130, etter Innst. 606 L 2020-2021 og Lovvedtak 150 2020-2021. Stortingets første og andre gangs behandling henholdsvis 4. og 7. juni 2021. Fremmet av Kommunal- og moderniseringsdepartementet. Bakgrunn Regjeringen Solberg fremmet proposisjonen som del av arbeidet med å forenkle plan- og bygningsloven. Målet var å gjøre dispensasjonsbestemmelsen enklere å praktisere, uten å senke terskelen for dispensasjon i strid med nasjonale og regionale interesser. Endringene trådte i kraft 1. juli 2021 lov 18. juni 2021 nr. 130. De tre endringene 1. «Etter en samlet vurdering» fjernes andre ledd Før endringen lød § 19-2 andre ledd, andre setning: «I tillegg må fordelene ved å gi dispensasjon være klart større enn ulempene etter en samlet vurdering.» Etter endringen: «Fordelene ved å gi dispensasjon skal være klart større enn ulempene.» Departementets begrunnelse Departementet mente at formuleringen «etter en samlet vurdering» hadde skapt uklarhet om hvordan flere samtidige dispensasjoner skal behandles. Var det slik at fordeler fra [...] rskrift om bruk av arealsoner i regionale planer med arealdimensjon. Nytt tredje ledd i § 8-1: «Departementet kan gi forskrift om arealsoner for regional plan.» En slik hjemmel vil gjøre det mulig å kreve at fremstilling av kart til regionale planer og regionale planbestemmelser skal følge gjeldende nasjonal fagstandard for slike planer. Dette styrker den rettslige forankringen av regionale planer som styringsverktøy. Endring i § 12-6 — Hensynssone i detaljregulering Proposisjonen inneholder forslag til endring i pbl. § 12-6 for å presisere at det i en detaljregulering ikke kan fastsettes hensynssoner hvor gjeldende reguleringsplan skal gjelde uendret, jf. § 11-8 tredje ledd bokstav f. Departementets begrunnelse: «Bruk av hensynssone om uendret bruk av reguleringsplan i reguleringsplan fører til at man får et uoversiktlig lappeteppe av planer som gjelder innenfor samme areal. Dette skaper store tekniske utfordringer når byggesaksbehandlingen skal forenkles ved hjelp av digitalisering og systemer med mer automatisk regelsjekk.» Nytt andre ledd i § 12-6 skal forhindre uklarhet om hvilke planer som er gjeldende og forenkle byggesaksbehandlingen. Ikrafttredelse og overgangsregler Endringene trådte i kraft 1. juli 2021 ved lov 18. juni 2021 nr. 130. Det ble ikke gitt overgangsbestemmelser. - For dispensasjonsvedtak § 19-2 er tidspunktet for dispensasjonsvedtaket avgjørende — ikke søknadstidspunktet. - For planvedtak § 12-6 er tidspunktet for kommunens planvedtak avgjørende.",
       "content_path": "data/forarbeider/prop-169-l-2020-2021.md",
       "document_type": "prop-l",
       "parliament_session": "2020-2021"
@@ -23056,7 +23056,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/prop.-64-l-20202021/id2814507/",
       "date": "2020-12-18",
       "status": "gjeldende",
-      "text_snippet": "Prop. 64 L 2020-2021 — Eksisterende byggverk Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-64-l-20202021/id2814507/. Bakgrunn Prop. 64 L 2020-2021 ble fremmet av Kommunal- og moderniseringsdepartementet for å reformere regelverket for tiltak på eksisterende byggverk. Proposisjonen adresserer et langvarig problem i byggesaksretten: Hvordan bør tekniske krav anvendes når det gjøres endringer i eldre bygninger som ble oppført etter andre standarder? Endringene trådte i kraft 1. januar 2023. Problemet Den tidligere § 31-2 hadde skapt betydelige tolkningsproblemer: «Erfaringene med gjeldende § 31-2 viser at bestemmelsen er vanskelig å praktisere, og at tolkningsutfordringene har ført til usikkerhet for både kommuner og tiltakshavere. Bestemmelsen har også bidratt til at lovlige tiltak på eksisterende byggverk har blitt unødvendig fordyret.» Hovedproblemet var at loven stilte alle tekniske krav ved ethvert søknadspliktig tiltak på eksisterende byggverk, uavhengig av om kravene var relevante for det konkrete tiltaket. En søknad om fasadeendring kunne dermed utløse krav om oppgradering av brannsikkerhet, energieffektivitet og tilgjengelighet i hele bygget. § 31-2 — Ny hovedregel om krav ved tiltak Konseptet «relevante krav» Den viktigste nyskapningen er innføringen av begrepet «relevante krav»: «Hovedregelen etter lovforslaget er at tiltak på eksisterende byggverk skal oppfylle de kr [...] vs. ulemper | Sikkerhet, helse, miljø | | Vilkår | Kan settes | Kan settes | Oppdeling til hybler Proposisjonen innførte også regler om oppdeling av boenheter til hybler: «Oppdeling av boenhet til hybler er søknadspliktig. Kommunen kan i arealplan fastsette bestemmelser om hyblifisering.» Bakgrunnen var bekymring for at storskala oppdeling av leiligheter til hybler i enkelte bydeler førte til: - Dårligere bomiljø støy, slitasje på fellesarealer - Press på teknisk infrastruktur - Endret befolkningssammensetning i nabolag Overgangsbestemmelser Endringene gjelder for søknader mottatt etter 1. januar 2023. For søknader mottatt før denne datoen gjelder den tidligere § 31-2. Betydning for byggesaksbehandlingen Proposisjonen representerer et paradigmeskifte i hvordan tekniske krav anvendes på eksisterende byggverk: 1. Fra «alle krav» til «relevante krav»: Kommunen kan ikke lenger stille krav som ikke har sammenheng med det konkrete tiltaket. 2. Forholdsmessighet som rettslig skranke: Kostnaden ved å oppfylle et krav må stå i rimelig forhold til nytten. 3. Egen unntakshjemmel: § 31-4 gir et enklere verktøy enn dispensasjon for å håndtere tekniske krav i eldre bygg. 4. Bedre forutsigbarhet: Tydeligere regler reduserer behovet for tolkningsuttalelser og dispensasjonssøknader. Departementet estimerte at endringene ville redusere kostnadene ved tiltak på eksisterende byggverk betydelig, og dermed stimulere til mer ombygging, oppgradering og gjenbruk av eksisterende bygningsmasse.",
+      "text_snippet": "Prop. 64 L 2020-2021 — Eksisterende byggverk Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-64-l-20202021/id2814507/. Bakgrunn Prop. 64 L 2020-2021 ble fremmet av Kommunal- og moderniseringsdepartementet for å reformere regelverket for tiltak på eksisterende byggverk. Proposisjonen adresserer et langvarig problem i byggesaksretten: Hvordan bør tekniske krav anvendes når det gjøres endringer i eldre bygninger som ble oppført etter andre standarder? Endringene trådte i kraft 1. januar 2023. Problemet Den tidligere § 31-2 hadde skapt betydelige tolkningsproblemer: «Erfaringene med gjeldende § 31-2 viser at bestemmelsen er vanskelig å praktisere, og at tolkningsutfordringene har ført til usikkerhet for både kommuner og tiltakshavere. Bestemmelsen har også bidratt til at lovlige tiltak på eksisterende byggverk har blitt unødvendig fordyret.» Hovedproblemet var at loven stilte alle tekniske krav ved ethvert søknadspliktig tiltak på eksisterende byggverk, uavhengig av om kravene var relevante for det konkrete tiltaket. En søknad om fasadeendring kunne dermed utløse krav om oppgradering av brannsikkerhet, energieffektivitet og tilgjengelighet i hele bygget. Ny struktur i kapittel 31 Proposisjonen omstrukturerte hele kapittel 31 i plan- og bygningsloven. Bestemmelsene ble delt opp og gitt mer avgrenset innhold, med nye overskrifter for bedre navigering. Departementet uttaler: «Selv om [...] ling av leiligheter til hybler i enkelte bydeler førte til: - Dårligere bomiljø støy, slitasje på fellesarealer - Press på teknisk infrastruktur - Endret befolkningssammensetning i nabolag Endring i matrikkellova Proposisjonen inneholder også en endring i matrikkellova som presiserer muligheten for direkte dialog med eier eller annen rettighetshaver til eiendom om opplysninger som er registrert i matrikkelen. Overgangsbestemmelser Endringene i plan- og bygningsloven kapittel 31 gjelder for søknader mottatt etter 1. januar 2023. For søknader mottatt før denne datoen gjelder den tidligere § 31-2. Endringene i eierseksjonsloven om hyblifisering trådte i kraft 1. juli 2021. Betydning for byggesaksbehandlingen Proposisjonen representerer et paradigmeskifte i hvordan tekniske krav anvendes på eksisterende byggverk: 1. Fra «alle krav» til «relevante krav»: Kommunen kan ikke lenger stille krav som ikke har sammenheng med det konkrete tiltaket. 2. Forholdsmessighet som rettslig skranke: Kostnaden ved å oppfylle et krav må stå i rimelig forhold til nytten. 3. Egen unntakshjemmel: § 31-4 gir et enklere verktøy enn dispensasjon for å håndtere tekniske krav i eldre bygg. 4. Bedre forutsigbarhet: Tydeligere regler reduserer behovet for tolkningsuttalelser og dispensasjonssøknader. Departementet estimerte at endringene ville redusere kostnadene ved tiltak på eksisterende byggverk betydelig, og dermed stimulere til mer ombygging, oppgradering og gjenbruk av eksisterende bygningsmasse.",
       "content_path": "data/forarbeider/prop-64-l-2020-2021.md",
       "document_type": "prop-l",
       "parliament_session": "2020-2021"
@@ -23066,11 +23066,11 @@
       "type": "preparatory_work",
       "label": "Prop. 99 L (2013-2014) — Endringer i plan- og bygningsloven (forenklinger i byggesaksdelen og oppheving av krav om lokal godkjenning av foretak)",
       "short_title": "Prop. 99 L (2013-2014)",
-      "summary": "Proposisjonen om forenklinger i byggesaksdelen av plan- og bygningsloven. De viktigste endringene: Utvidet unntak fra søknadsplikt i § 20-5 og SAK10 § 4-1 for garasjer, uthus og tilbygg inntil visse størrelses- grenser. Oppheving av krav om lokal godkjenning av foretak. Endringer i tidsfrister og nabovarsling. Trådte i kraft 1. juli 2015.\n",
+      "summary": "Proposisjonen om forenklinger i byggesaksdelen av plan- og bygningsloven. Endrer ca. 30 bestemmelser i PBL. Hovedgrep: (1) Utvidet unntak fra søknadsplikt i § 20-5/SAK10 § 4-1 for frittliggende bygning ≤50 m² og tilbygg ≤15 m². (2) Oppheving av lokal godkjenning — erstattet av egenerklæring (§ 23-1). (3) Presisering av privatrettslige forhold i § 21-6 (terskel «åpenbart», plikt «skal»). (4) Presiserte tidsfrister i § 21-7 (3/12 uker) med gebyrrefusjon. (5) Styrket tilsyn (§ 25-1) inntil 5 år etter ferdigattest. (6) § 1-6 presiserer at materielle krav gjelder også for søknadsfrie tiltak. Trådte i kraft 1. juli 2015 (byggesaksdelen) og 1. januar 2016 (godkjenningsordningen).",
       "source": "https://www.regjeringen.no/no/dokumenter/Prop-99-L-20132014/id759673/",
       "date": "2014-06-13",
       "status": "gjeldende",
-      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/Prop-99-L-20132014/id759673/. Bakgrunn Prop. 99 L 2013-2014 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringens arbeid med å forenkle byggesaksprosessene. Proposisjonen representerer den mest omfattende forenklingen av søknadsplikten siden den nye plan- og bygningsloven trådte i kraft i 2010. Endringene trådte i kraft 1. juli 2015, med tilhørende forskriftsendringer i SAK10. Bakgrunn for forenklingene Departementet viste til at byggesakssystemet var blitt for byråkratisk for mindre tiltak: «Erfaringen med den nye loven viser at søknadsplikten for små og enkle tiltak medfører en uforholdsmessig stor belastning for både tiltakshaver og kommune. De administrative kostnadene står ikke i forhold til den risikoen tiltakene representerer.» § 20-5 — Utvidet unntak fra søknadsplikt Nye unntak Proposisjonen utvidet unntakene fra søknadsplikt betydelig. De viktigste nye unntakene implementert i SAK10 § 4-1: Frittliggende bygning på bebygd eiendom ny SAK10 § 4-1 bokstav a «Frittliggende bygning på bebygd eiendom som ikke skal brukes til beboelse, og som verken har et samlet bruksareal BRA eller bebygd areal BYA på over 50 m².» Vilkår: - Mønehøyde maks 4,0 m og gesimshøyde maks 3,0 m - Bygget kan oppføres inntil 1,0 m fra nabogrense - Bygget må være i samsvar med plan - [...] direkte overfor kommunen egenerklæring - Kommunen kan kontrollere kvalifikasjonene i tilsynet Andre forenklinger Nabovarsling Proposisjonen forenklet nabovarslingsprosessen: - Nabovarsling kan skje elektronisk - Kvittering for nabovarsling forenkles - Fristen for nabomerknader er fortsatt 2 uker Tidsfrister Proposisjonen videreførte og presiserte tidsfristene for saksbehandling: - 3 uker for tiltak i samsvar med plan uten merknader - 12 uker for øvrige tiltak - Gebyrreduksjon ved fristoverskridelse Konsekvenser Departementet estimerte at endringene ville: - Fjerne søknadsplikten for ca. 18 000 tiltak per år garasjer, uthus, tilbygg - Spare tiltakshavere for ca. 600 millioner kroner årlig i søknadsgebyrer og prosjekteringskostnader - Frigjøre kommunal saksbehandlingskapasitet for mer komplekse saker Forholdet til SAK10 § 4-1 Lovendringen i § 20-5 er en rammebestemmelse — de konkrete unntakene er fastsatt i forskrift SAK10 § 4-1. Proposisjonen gir viktig tolkningsveiledning for forskriftsbestemmelsene: | Tiltak | Størrelse | Avstand nabogrense | Søknadsplikt | |--------|-----------|-------------------|--------------| | Garasje/uthus frittliggende | ≤ 50 m² | ≥ 1,0 m | Nei | | Tilbygg ikke varig opphold | ≤ 15 m² | Etter § 29-4 | Nei | | Terrasse lav | Inntil 1,0 m høyde | — | Nei | | Levegg | ≤ 1,8 m / ≤ 10 m lengde | ≥ 1,0 m | Nei | | Støttemur | ≤ 1,0 m / ≤ 1,5 m | ≥ 1,0 m / ≥ 4,0 m | Nei | Tabellen viser hovedkategoriene — de detaljerte vilkårene finnes i SAK10 § 4-1.",
+      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes på regjeringen.nohttps://www.regjeringen.no/no/dokumenter/Prop-99-L-20132014/id759673/. Bakgrunn Prop. 99 L 2013-2014 ble fremmet av Kommunal- og moderniseringsdepartementet som del av regjeringens arbeid med å forenkle byggesaksprosessene. Proposisjonen representerer den mest omfattende forenklingen av søknadsplikten siden den nye plan- og bygningsloven trådte i kraft i 2010. Endringene trådte i kraft 1. juli 2015, med tilhørende forskriftsendringer i SAK10. Bakgrunn for forenklingene Departementet viste til at byggesakssystemet var blitt for byråkratisk for mindre tiltak: «Erfaringen med den nye loven viser at søknadsplikten for små og enkle tiltak medfører en uforholdsmessig stor belastning for både tiltakshaver og kommune. De administrative kostnadene står ikke i forhold til den risikoen tiltakene representerer.» § 20-5 — Utvidet unntak fra søknadsplikt Nye unntak Proposisjonen utvidet unntakene fra søknadsplikt betydelig. De viktigste nye unntakene implementert i SAK10 § 4-1: Frittliggende bygning på bebygd eiendom ny SAK10 § 4-1 bokstav a «Frittliggende bygning på bebygd eiendom som ikke skal brukes til beboelse, og som verken har et samlet bruksareal BRA eller bebygd areal BYA på over 50 m².» Vilkår: - Mønehøyde maks 4,0 m og gesimshøyde maks 3,0 m - Bygget kan oppføres inntil 1,0 m fra nabogrense - Bygget må være i samsvar med plan - [...] | Størrelse | Avstand nabogrense | Søknadsplikt | |--------|-----------|-------------------|--------------| | Garasje/uthus frittliggende | ≤ 50 m² | ≥ 1,0 m | Nei | | Tilbygg ikke varig opphold | ≤ 15 m² | Etter § 29-4 | Nei | | Terrasse lav | Inntil 1,0 m høyde | — | Nei | | Levegg | ≤ 1,8 m / ≤ 10 m lengde | ≥ 1,0 m | Nei | | Støttemur | ≤ 1,0 m / ≤ 1,5 m | ≥ 1,0 m / ≥ 4,0 m | Nei | Tabellen viser hovedkategoriene — de detaljerte vilkårene finnes i SAK10 § 4-1. Oversikt over endrede bestemmelser Loven lov 20. juni 2014 nr. 52 endret følgende bestemmelser i PBL: | Bestemmelse | Endring | |-------------|---------| | § 1-6 | Nytt 2. og 3. ledd — materielle krav gjelder også søknadsfrie tiltak | | § 1-9 | Forholdet til forvaltningsloven — presisering | | § 19-2 | Dispensasjon — mindre endringer | | § 20-1 til § 20-6 | Søknadsplikt omstrukturert — utvidet unntak | | § 21-2 til § 21-4 | Søknadens innhold og vedlegg — forenkling | | § 21-6 | Privatrettslige forhold — «åpenbart»/«skal» | | § 21-7 til § 21-10 | Tidsfrister, bortfall og ferdigattest | | § 22-1, § 22-3, § 22-5 | Sentral godkjenning — ny ordning | | § 23-1, § 23-3, § 23-4 | Ansvarsrett — egenerklæring | | § 25-1 til § 25-3 | Tilsyn — presisert og styrket | | § 29-4, § 29-5 | Plassering og høyde — tilpasset unntak | | § 31-2, § 31-5 | Eksisterende byggverk — indirekte konsekvenser | Vedtaket bygger på Innst. 270 L 2013–2014 og Lovvedtak 93 2013–2014. Høringen ga 121 uttalelser fra næring og offentlige instanser.",
       "content_path": "data/forarbeider/prop-99-l-2013-2014.md",
       "document_type": "prop-l",
       "parliament_session": "2013-2014"
@@ -59858,7 +59858,15 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§21-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
           "relation": "utfyller"
         }
       ],
@@ -59867,12 +59875,16 @@
         "tema:strandsone",
         "tema:plankrav",
         "tema:saksbehandling",
-        "tema:medvirkning",
-        "tema:reguleringsplan"
+        "tema:reguleringsplan",
+        "tema:bruksendring",
+        "tema:medvirkning"
       ],
       "concepts": [
         "begrep:fordel-ulempe-vurdering",
+        "begrep:kumulering",
+        "begrep:midlertidig-dispensasjon",
         "begrep:tilgjengelighet",
+        "begrep:tillatelse",
         "begrep:vesentlig-endring"
       ]
     },
@@ -59885,11 +59897,35 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§1-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-5",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§1-6",
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§1-7",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§1-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-9",
           "relation": "forarbeid-til"
         },
         {
@@ -59909,7 +59945,35 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§11-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-4",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§11-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-6",
           "relation": "forarbeid-til"
         },
         {
@@ -59929,6 +59993,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-10",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§12-11",
           "relation": "forarbeid-til"
         },
@@ -59937,7 +60005,15 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-13",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-15",
           "relation": "forarbeid-til"
         },
         {
@@ -59946,6 +60022,10 @@
         },
         {
           "id": "lov:pbl§12-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-4",
           "relation": "forarbeid-til"
         },
         {
@@ -59965,7 +60045,83 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§13-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§13-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§13-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§13-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§14-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§14-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§14-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§15-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§15-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§15-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-1",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§17-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-3",
           "relation": "forarbeid-til"
         },
         {
@@ -59973,7 +60129,51 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§2-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§3-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§4-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§4-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§4-3",
           "relation": "forarbeid-til"
         },
         {
@@ -59981,7 +60181,103 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§5-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§7-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§7-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§9-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§9-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§9-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§9-4",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
           "relation": "utfyller"
         }
       ],
@@ -59989,24 +60285,36 @@
         "tema:reguleringsplan",
         "tema:strandsone",
         "tema:plankrav",
+        "tema:hensynssone",
         "tema:arealformaal",
         "tema:rekkefolgekrav",
-        "tema:dispensasjon",
-        "tema:grad-av-utnytting",
-        "tema:hensynssone",
+        "tema:saksbehandling",
+        "tema:universell-utforming",
+        "tema:naturfare",
+        "tema:overgangsbestemmelser",
+        "tema:fradeling",
         "tema:infrastruktur-tilknytning",
+        "tema:dispensasjon",
+        "tema:eksisterende-byggverk",
+        "tema:grad-av-utnytting",
         "tema:kommuneplan",
         "tema:konsekvensutredning",
         "tema:medvirkning",
         "tema:midlertidig-forbud",
-        "tema:universell-utforming"
+        "tema:statlig-planlegging"
       ],
       "concepts": [
+        "begrep:avkjoersel",
+        "begrep:avlop",
         "begrep:byggegrense",
         "begrep:byggetillatelse",
+        "begrep:enkeltvedtak",
         "begrep:klage",
+        "begrep:refusjon",
         "begrep:tillatelse",
         "begrep:utbyggingsavtale",
+        "begrep:uteoppholdsareal",
+        "begrep:va-anlegg",
         "begrep:vesentlig-endring"
       ]
     },
@@ -60023,6 +60331,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§20-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "forarbeid-til"
         },
@@ -60031,7 +60343,47 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§20-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-6",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-9",
           "relation": "forarbeid-til"
         },
         {
@@ -60043,6 +60395,18 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§22-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-5",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§23-1",
           "relation": "forarbeid-til"
         },
@@ -60051,7 +60415,47 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§23-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-8",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§24-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§24-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§25-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§25-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§26-1",
           "relation": "forarbeid-til"
         },
         {
@@ -60063,7 +60467,47 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§27-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§27-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§28-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§28-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§28-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-3",
           "relation": "forarbeid-til"
         },
         {
@@ -60071,7 +60515,83 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§29-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§30-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-1",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§31-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-9",
           "relation": "forarbeid-til"
         },
         {
@@ -60079,11 +60599,39 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§32-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-2",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§32-3",
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§32-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-7",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§32-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-9",
           "relation": "forarbeid-til"
         },
         {
@@ -60127,6 +60675,26 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
@@ -60139,15 +60707,19 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§6-1",
-          "relation": "utfyller"
-        },
-        {
           "id": "lov:sak10§6-2",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§13-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-2",
           "relation": "utfyller"
         },
         {
@@ -60175,11 +60747,47 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§14-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§14-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§14-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§15-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-4",
           "relation": "utfyller"
         },
         {
@@ -60207,7 +60815,127 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:tek17§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§14-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§13-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§17-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§8-2",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-7",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§9-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-12",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-13",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§10-2",
           "relation": "utfyller"
         },
         {
@@ -60225,33 +60953,55 @@
         "tema:ulovlighetsoppfoelging",
         "tema:infrastruktur-tilknytning",
         "tema:eksisterende-byggverk",
+        "tema:tilsyn",
+        "tema:ferdigattest",
+        "tema:midlertidig-brukstillatelse",
         "tema:bruksendring",
+        "tema:universell-utforming",
+        "tema:rammetillatelse",
+        "tema:igangsettingstillatelse",
+        "tema:bortfall-av-tillatelse",
+        "tema:naturfare",
+        "tema:grad-av-utnytting",
         "tema:dispensasjon",
+        "tema:hovedombygging",
         "tema:medvirkning",
+        "tema:midlertidig-forbud",
         "tema:midlertidige-tiltak",
+        "tema:reguleringsplan",
         "tema:strandsone"
       ],
       "concepts": [
         "begrep:atkomst",
         "begrep:avkjoersel",
         "begrep:avlop",
+        "begrep:bortfall-tillatelse",
+        "begrep:bya",
         "begrep:byggetillatelse",
+        "begrep:energikrav",
         "begrep:fasadeendring",
+        "begrep:flom",
+        "begrep:forhandskonferanse",
         "begrep:garasje",
         "begrep:klage",
         "begrep:kontroll",
+        "begrep:kvikkleire",
         "begrep:moenehoyde",
         "begrep:nabosamtykke",
         "begrep:overtredelsesgebyr",
         "begrep:paabygg",
         "begrep:parkering",
+        "begrep:ras",
         "begrep:riving",
+        "begrep:teknisk-installasjon",
         "begrep:tekniske-krav",
         "begrep:terrenginngrep",
+        "begrep:tilgjengelighet",
         "begrep:tillatelse",
         "begrep:tvangsmulkt",
         "begrep:va-anlegg",
         "begrep:vannforsyning",
+        "begrep:vedlikehold",
         "begrep:vesentlig-endring"
       ]
     },
@@ -60268,6 +61018,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-15",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§12-16",
           "relation": "forarbeid-til"
         },
@@ -60276,7 +61030,23 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12-2",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§12-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-6",
           "relation": "forarbeid-til"
         },
         {
@@ -60292,6 +61062,18 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§15-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§15-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-2",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§19-2",
           "relation": "forarbeid-til"
         },
@@ -60300,22 +61082,122 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§27-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-7c",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-8a",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§33-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§5-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§16-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-6",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§15-8",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§3-1",
           "relation": "utfyller"
         }
       ],
       "themes": [
+        "tema:arealformaal",
         "tema:dispensasjon",
+        "tema:hensynssone",
+        "tema:infrastruktur-tilknytning",
+        "tema:plankrav",
+        "tema:rammetillatelse",
         "tema:reguleringsplan",
         "tema:rekkefolgekrav",
         "tema:saksbehandling",
-        "tema:infrastruktur-tilknytning"
+        "tema:konsekvensutredning"
       ],
       "concepts": [
         "begrep:fordel-ulempe-vurdering",
         "begrep:forvaltningsrett",
         "begrep:hoveddel",
         "begrep:kumulering",
+        "begrep:overtredelsesgebyr",
+        "begrep:overvann",
+        "begrep:tillatelse",
         "begrep:utbyggingsavtale"
       ]
     },
@@ -60323,6 +61205,22 @@
       "id": "he:data:prop-122-l-2009-2010",
       "document": "data:prop-122-l-2009-2010",
       "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "forarbeid-til"
+        },
         {
           "id": "lov:pbl§21-4",
           "relation": "forarbeid-til"
@@ -60340,11 +61238,43 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§22-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-5",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§23-1",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§23-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-8",
           "relation": "forarbeid-til"
         },
         {
@@ -60356,7 +61286,15 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§25-1",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§2-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§8-1",
           "relation": "forarbeid-til"
         },
         {
@@ -60365,6 +61303,26 @@
         },
         {
           "id": "lov:tek17§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
           "relation": "utfyller"
         },
         {
@@ -60420,6 +61378,18 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§11-3",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§14-1",
           "relation": "utfyller"
         },
@@ -60440,7 +61410,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:pbl§20-1",
+          "id": "lov:sak10§15-1",
           "relation": "utfyller"
         },
         {
@@ -60458,13 +61428,17 @@
         "tema:ferdigattest",
         "tema:midlertidig-brukstillatelse",
         "tema:tilsyn",
-        "tema:overgangsbestemmelser",
-        "tema:soknadsplikt"
+        "tema:soknadsplikt",
+        "tema:saksbehandling",
+        "tema:bruksendring",
+        "tema:midlertidige-tiltak",
+        "tema:overgangsbestemmelser"
       ],
       "concepts": [
         "begrep:brannsikkerhet",
         "begrep:garasje",
         "begrep:kontroll",
+        "begrep:riving",
         "begrep:tillatelse",
         "begrep:vaatrom"
       ]
@@ -60482,11 +61456,31 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-6",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§19-1",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§8-1",
           "relation": "forarbeid-til"
         },
         {
@@ -60498,7 +61492,11 @@
         "tema:dispensasjon",
         "tema:strandsone",
         "tema:saksbehandling",
-        "tema:plankrav"
+        "tema:reguleringsplan",
+        "tema:hensynssone",
+        "tema:plankrav",
+        "tema:arealformaal",
+        "tema:overgangsbestemmelser"
       ],
       "concepts": [
         "begrep:fordel-ulempe-vurdering"
@@ -60509,6 +61507,14 @@
       "document": "data:prop-64-l-2020-2021",
       "sections": [
         {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§19-2",
           "relation": "forarbeid-til"
         },
@@ -60517,11 +61523,51 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§25-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§31-2",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§31-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§32-2",
           "relation": "forarbeid-til"
         },
         {
@@ -60541,6 +61587,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§19-5",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§1-2",
           "relation": "utfyller"
         }
@@ -60551,8 +61601,15 @@
         "tema:universell-utforming",
         "tema:overgangsbestemmelser",
         "tema:dispensasjon",
+        "tema:hovedombygging",
+        "tema:soknadsplikt",
+        "tema:tilsyn",
+        "tema:saksbehandling",
+        "tema:ulovlighetsoppfoelging",
+        "tema:igangsettingstillatelse",
         "tema:infrastruktur-tilknytning",
-        "tema:soknadsplikt"
+        "tema:kommuneplan",
+        "tema:reguleringsplan"
       ],
       "concepts": [
         "begrep:boenhet",
@@ -60560,11 +61617,16 @@
         "begrep:energikrav",
         "begrep:fasadeendring",
         "begrep:fordel-ulempe-vurdering",
+        "begrep:hybel",
         "begrep:oppdeling-boenhet",
         "begrep:parkering",
+        "begrep:riving",
         "begrep:tekniske-krav",
         "begrep:tilgjengelighet",
-        "begrep:uteoppholdsareal"
+        "begrep:tillatelse",
+        "begrep:uteoppholdsareal",
+        "begrep:va-anlegg",
+        "begrep:vesentlig-endring"
       ]
     },
     {
@@ -60572,7 +61634,31 @@
       "document": "data:prop-99-l-2013-2014",
       "sections": [
         {
+          "id": "lov:pbl§1-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-4",
           "relation": "forarbeid-til"
         },
         {
@@ -60580,7 +61666,39 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§20-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-6",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§21-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-9",
           "relation": "forarbeid-til"
         },
         {
@@ -60588,7 +61706,63 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§22-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§22-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§23-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§25-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§25-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§25-3",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§29-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§29-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-5",
           "relation": "forarbeid-til"
         },
         {
@@ -60616,11 +61790,39 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§3-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§8-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
           "relation": "utfyller"
         },
         {
@@ -60644,11 +61846,71 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:pbl§20-4",
+          "id": "lov:sak10§13-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§13-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§9-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§15-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§15-2",
           "relation": "utfyller"
         },
         {
           "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§11-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§10-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§13-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§14-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§1-2",
           "relation": "utfyller"
         }
       ],
@@ -60658,16 +61920,26 @@
         "tema:ansvarsrett",
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
-        "tema:tilsyn"
+        "tema:tilsyn",
+        "tema:dispensasjon",
+        "tema:eksisterende-byggverk",
+        "tema:ferdigattest",
+        "tema:kommuneplan",
+        "tema:rammetillatelse",
+        "tema:reguleringsplan",
+        "tema:tiltaksklasse"
       ],
       "concepts": [
         "begrep:bra",
         "begrep:bya",
         "begrep:fasadeendring",
+        "begrep:forvaltningsrett",
         "begrep:garasje",
         "begrep:gesimshojde",
+        "begrep:kontroll",
         "begrep:levegg",
         "begrep:moenehoyde",
+        "begrep:privatrettslig",
         "begrep:stottemur",
         "begrep:tekniske-krav"
       ]
@@ -67578,6 +68850,7 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§1-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2015-15-2054-3",
@@ -67595,6 +68868,7 @@
       "dok:data:somb-2022-1377"
     ],
     "lov:pbl§1-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2020-20-4414-3",
       "dok:data:kdd-2021-21-790-3",
@@ -67606,6 +68880,7 @@
       "dok:data:somb-2009-210"
     ],
     "lov:pbl§1-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2014-14-4385-2",
       "dok:data:kdd-2017-17-1253-25",
       "dok:data:kdd-2023-23-5218",
@@ -67628,6 +68903,7 @@
       "dok:data:somb-2025-171"
     ],
     "lov:pbl§1-5": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2020-20-157-2",
       "dok:data:kdd-2021-21-2860-2",
       "dok:data:somb-2017-3013",
@@ -67637,6 +68913,7 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-4-21-ladepunkter",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-99-l-2013-2014",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2011-11-1161-2",
@@ -67682,6 +68959,7 @@
       "dok:data:somb-2021-1831"
     ],
     "lov:pbl§1-7": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2012-1166",
       "dok:data:somb-2019-994"
     ],
@@ -67753,6 +69031,8 @@
     "lov:pbl§1-9": [
       "data:h-17-92-klage-utsatt-iverksetting",
       "data:h-20-95-samlerundskriv",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2021-21-1713-3",
@@ -67822,6 +69102,15 @@
       "dok:data:somb-2021-4879",
       "dok:data:somb-2021-894"
     ],
+    "lov:pbl§11-12": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
+    "lov:pbl§11-13": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
+    "lov:pbl§11-14": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
     "lov:pbl§11-15": [
       "dok:data:somb-2015-3565"
     ],
@@ -67835,15 +69124,18 @@
       "dok:data:somb-2024-1117"
     ],
     "lov:pbl§11-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2016-16-5523-2",
       "dok:data:sak10-id2609622",
       "dok:data:sak10-id2668777",
       "dok:data:sak10-id2668778"
     ],
     "lov:pbl§11-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:sak10-id2668777"
     ],
     "lov:pbl§11-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2015-1370"
     ],
     "lov:pbl§11-5": [
@@ -67859,6 +69151,7 @@
     "lov:pbl§11-6": [
       "data:hr-2020-1869-a",
       "data:lb-2019-43891",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-1993-278",
       "data:rt-2000-1066",
       "data:rt-2004-1092",
@@ -67914,6 +69207,7 @@
       "data:h-6-18-kystnaere-sjoomraader",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-169-l-2020-2021",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2021-21-2860-2",
@@ -67926,6 +69220,7 @@
       "data:h-07-97-estetikk",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-64-l-2020-2021",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2011-11-1161-2",
@@ -68001,6 +69296,7 @@
     ],
     "lov:pbl§12-10": [
       "data:lg-2019-140082",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "data:rt-2006-179",
       "data:rt-2007-281",
@@ -68035,6 +69331,7 @@
     ],
     "lov:pbl§12-13": [
       "data:hr-2021-1975-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2015-3504"
     ],
     "lov:pbl§12-14": [
@@ -68057,6 +69354,8 @@
       "dok:data:somb-2024-1117"
     ],
     "lov:pbl§12-15": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "dok:data:somb-2011-591"
     ],
     "lov:pbl§12-16": [
@@ -68067,6 +69366,7 @@
     ],
     "lov:pbl§12-2": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "dok:data:sak10-id2548448",
       "dok:data:somb-2021-894"
     ],
@@ -68088,6 +69388,8 @@
       "data:hr-2021-953-a",
       "data:hr-2022-718-a",
       "data:lg-2023-37886",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "data:rt-1998-416",
       "data:rt-2003-764",
       "data:rt-2005-18",
@@ -68125,6 +69427,7 @@
     "lov:pbl§12-5": [
       "data:h-6-18-kystnaere-sjoomraader",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "data:rt-1998-416",
       "data:rt-2010-1056",
       "dok:data:kdd-2015-15-1439-2",
@@ -68137,6 +69440,8 @@
     "lov:pbl§12-6": [
       "data:h-5-18-samfunnssikkerhet",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
+      "data:prop-169-l-2020-2021",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-3856-2"
     ],
@@ -68147,6 +69452,7 @@
       "data:hr-2022-718-a",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-64-l-2020-2021",
       "data:rt-2008-362",
       "data:rt-2011-228",
       "data:t-2-09-plandelen",
@@ -68189,11 +69495,13 @@
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-9": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498"
     ],
     "lov:pbl§13-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2002-683",
       "dok:data:kdd-2020-20-6272-4",
       "dok:data:kdd-2022-22-6460-3",
@@ -68212,32 +69520,43 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§13-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2002-683",
       "dok:data:sak10-id2609601"
     ],
     "lov:pbl§13-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2002-683",
       "dok:data:kdd-2023-23-412-3",
       "dok:data:somb-2012-606"
     ],
     "lov:pbl§13-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2022-22-6460-3"
     ],
     "lov:pbl§14-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2007-281"
     ],
     "lov:pbl§14-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2007-281",
       "dok:data:kdd-2016-16-1798-2"
     ],
     "lov:pbl§14-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2018-18-1449-2"
     ],
     "lov:pbl§14-6": [
       "dok:data:kdd-2016-16-1798-2"
     ],
+    "lov:pbl§15-1": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
     "lov:pbl§15-2": [
       "data:h-14-02-ekspropriasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "data:rt-1998-416",
       "data:rt-2003-764",
       "data:rt-2010-1056",
@@ -68245,6 +69564,8 @@
       "dok:data:somb-2011-870-2"
     ],
     "lov:pbl§15-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "dok:data:kdd-2024-24-2400-2"
     ],
     "lov:pbl§15-5": [
@@ -68259,6 +69580,7 @@
       "dok:data:kdd-2023-23-4688-3"
     ],
     "lov:pbl§16-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2013-13-1672-2",
       "dok:data:kdd-2014-14-6631-7",
       "dok:data:kdd-2014-14-7246-2",
@@ -68274,6 +69596,8 @@
     ],
     "lov:pbl§16-2": [
       "data:h-14-02-ekspropriasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
       "dok:data:kdd-2023-23-5906-2",
       "dok:data:sak10-id2978090",
       "dok:data:somb-2011-40",
@@ -68283,9 +69607,11 @@
     ],
     "lov:pbl§16-3": [
       "data:h-14-02-ekspropriasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2021-21-5393-2"
     ],
     "lov:pbl§16-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2023-23-5906-2",
       "dok:data:somb-2023-4816"
     ],
@@ -68299,6 +69625,7 @@
     "lov:pbl§17-1": [
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2021-21-3943",
       "dok:data:kdd-2021-21_3943"
@@ -68330,6 +69657,7 @@
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
@@ -68343,6 +69671,7 @@
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
       "data:hr-2024-2308-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2016-16-5378-3",
@@ -68371,6 +69700,7 @@
     "lov:pbl§18-3": [
       "data:h-01-06-opparbeidelse",
       "data:hr-2024-2308-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2023-23-2595-4",
       "dok:data:somb-2012-2705",
@@ -68444,6 +69774,7 @@
       "data:prop-110-l-2016-2017",
       "data:prop-169-l-2020-2021",
       "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
       "data:rt-1993-278",
       "data:rt-2007-257",
       "data:rt-2009-661",
@@ -68606,6 +69937,7 @@
     ],
     "lov:pbl§19-3": [
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
       "dok:data:kdd-2023-23-1487",
@@ -68616,6 +69948,7 @@
     ],
     "lov:pbl§19-4": [
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
       "dok:data:somb-2011-2256",
@@ -68623,6 +69956,7 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§2-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2014-14-7093-2",
       "dok:data:kdd-2018-18-1639-3",
@@ -68659,7 +69993,9 @@
       "data:lb-2020-19894",
       "data:le-2015-186577",
       "data:lf-2024-88140",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
       "data:prop-64-l-2020-2021",
       "data:prop-99-l-2013-2014",
       "data:rt-1983-1067",
@@ -68826,6 +70162,7 @@
       "data:h-20-95-samlerundskriv",
       "data:h-4-21-ladepunkter",
       "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "data:rt-2010-291",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2011-11-2417-2",
@@ -68919,6 +70256,9 @@
     ],
     "lov:pbl§20-3": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2011-11-814-2",
       "dok:data:kdd-2011-11-975-2",
@@ -68959,6 +70299,8 @@
     "lov:pbl§20-4": [
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2015-15-3470-2",
@@ -69048,6 +70390,7 @@
     ],
     "lov:pbl§20-6": [
       "data:hr-2022-234-a",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2017-17-1398-2",
       "dok:data:kdd-2018-18-5344-13",
       "dok:data:kdd-2019-19-1277-2",
@@ -69066,6 +70409,9 @@
       "dok:data:somb-2011-799, tidligere sak 2008-434",
       "dok:data:somb-2018-4757"
     ],
+    "lov:pbl§20-8": [
+      "data:ot-prp-45-2007-2008"
+    ],
     "lov:pbl§20-9": [
       "dok:data:kdd-2010-",
       "dok:data:kdd-2024-24-744",
@@ -69073,11 +70419,15 @@
     ],
     "lov:pbl§21-1": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2008-08-2303-11"
     ],
     "lov:pbl§21-10": [
       "data:h-1-10-byggesaksdelen",
       "data:lb-2009-6346",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2013-13-1162-2",
@@ -69118,6 +70468,8 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-13-03-tidsfrister",
       "data:h-13-04-tidsfrister-sanksjoner",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2012-12-5919",
       "dok:data:kdd-2012-12_5919",
       "dok:data:kdd-2014-14-1637",
@@ -69158,6 +70510,9 @@
     ],
     "lov:pbl§21-3": [
       "data:h-20-95-samlerundskriv",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2016-16-3679-2",
       "dok:data:kdd-2020-20-4288-3",
@@ -69174,7 +70529,9 @@
       "data:h-13-03-tidsfrister",
       "data:h-17-92-klage-utsatt-iverksetting",
       "data:hr-2025-1840-a",
+      "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2016-16-2279-2",
@@ -69232,6 +70589,7 @@
       "dok:data:somb-2024-284"
     ],
     "lov:pbl§21-5": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2016-16-3588-2",
@@ -69253,6 +70611,8 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-17-92-klage-utsatt-iverksetting",
       "data:h-20-95-samlerundskriv",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2010-10-3101-3",
       "dok:data:kdd-2012-12-994-2",
@@ -69281,6 +70641,7 @@
       "data:h-13-04-tidsfrister-sanksjoner",
       "data:h-6-17-lovendringer",
       "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2012-12-994-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -69334,6 +70695,8 @@
       "dok:data:somb-2025-171"
     ],
     "lov:pbl§21-8": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2016-16-2557-2",
       "dok:data:somb-2019-1262"
     ],
@@ -69342,6 +70705,8 @@
       "data:hr-2025-1840-a",
       "data:lb-2010-40764",
       "data:lg-2020-29681",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2015-15-3974-2",
       "dok:data:kdd-2017-17-4707-2",
@@ -69375,12 +70740,19 @@
       "data:prop-122-l-2009-2010"
     ],
     "lov:pbl§22-3": [
-      "data:prop-122-l-2009-2010"
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014"
     ],
     "lov:pbl§22-4": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2021-21-5393-2"
     ],
     "lov:pbl§22-5": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2023-23-5576-3",
       "dok:data:sak10-id2668777"
     ],
@@ -69391,6 +70763,7 @@
       "data:hr-2021-2201-a",
       "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "data:rt-2015-276",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2014-14-1269-3",
@@ -69423,6 +70796,9 @@
     "lov:pbl§23-3": [
       "data:h-1-10-byggesaksdelen",
       "data:hr-2020-312-a",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "data:rt-2015-276",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-752-2",
@@ -69435,23 +70811,37 @@
       "data:hr-2017-1834-a",
       "data:hr-2020-312-a",
       "data:hr-2021-2201-a",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2020-20-3746-4",
       "dok:data:kdd-2023-23-4688-3",
       "dok:data:sak10-id2548448"
     ],
     "lov:pbl§23-5": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:sak10-id2668778"
     ],
     "lov:pbl§23-6": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2016-16-3856-2"
     ],
     "lov:pbl§23-7": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2016-16-2279-2"
     ],
     "lov:pbl§23-8": [
       "data:hr-2020-312-a",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2016-16-1798-2",
       "dok:data:kdd-2023-23-3661-3",
       "dok:data:sak10-id2548448",
@@ -69469,10 +70859,14 @@
     ],
     "lov:pbl§24-2": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010"
     ],
     "lov:pbl§25-1": [
       "data:lb-2009-6346",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2014-14-5639-2",
       "dok:data:kdd-2022-22-1011-3",
       "dok:data:kdd-2023-23-4413-2",
@@ -69481,14 +70875,21 @@
       "dok:data:somb-2024-682"
     ],
     "lov:pbl§25-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2022-22-3218-4",
       "dok:data:kdd-2023-23-4688-3"
     ],
+    "lov:pbl§25-3": [
+      "data:prop-99-l-2013-2014"
+    ],
     "lov:pbl§25-4": [
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2023-23-5576-3"
     ],
     "lov:pbl§26-1": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-988-2",
       "dok:data:kdd-2014-14-1518-7",
@@ -69560,6 +70961,7 @@
     "lov:pbl§27-2": [
       "data:h-01-06-opparbeidelse",
       "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2016-16-1447-2",
       "dok:data:kdd-2017-17-1557-2",
@@ -69599,6 +71001,7 @@
     ],
     "lov:pbl§27-3": [
       "data:h-01-06-opparbeidelse",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-312-2",
       "dok:data:kdd-2025-25-386",
       "dok:data:kdd-2025-25_386",
@@ -69638,8 +71041,15 @@
       "dok:data:somb-2014-3195",
       "dok:data:somb-2020-4411"
     ],
+    "lov:pbl§27-5": [
+      "data:ot-prp-45-2007-2008"
+    ],
+    "lov:pbl§27-6": [
+      "data:ot-prp-45-2007-2008"
+    ],
     "lov:pbl§28-1": [
       "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-1637",
       "dok:data:kdd-2014-14_1637",
@@ -69667,6 +71077,7 @@
     ],
     "lov:pbl§28-2": [
       "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-45-2007-2008",
       "dok:data:somb-2007-450",
       "dok:data:somb-2007-506",
       "dok:data:somb-2010-108"
@@ -69679,6 +71090,7 @@
       "dok:data:kdd-2019-19-5053-3"
     ],
     "lov:pbl§28-7": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-1518-7",
       "dok:data:kdd-2019-19-5053-3",
@@ -69699,12 +71111,14 @@
     "lov:pbl§29-1": [
       "data:h-07-97-estetikk",
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2020-20-6671-4",
       "dok:data:kdd-2022-22-4185-2",
       "dok:data:sak10-id650376",
       "dok:data:somb-2015-561"
     ],
     "lov:pbl§29-10": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2017-17-549-2"
     ],
     "lov:pbl§29-11": [
@@ -69714,6 +71128,7 @@
     "lov:pbl§29-2": [
       "data:h-07-97-estetikk",
       "data:h-50-93-skilt-reklame",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2017-17-402-8",
@@ -69734,6 +71149,7 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§29-3": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:sak10-id2922478"
     ],
     "lov:pbl§29-4": [
@@ -69746,6 +71162,7 @@
       "data:lf-2012-071027",
       "data:lg-2023-37886",
       "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2010-10-2664-2",
@@ -69871,6 +71288,8 @@
     ],
     "lov:pbl§29-5": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2016-16-524-2",
       "dok:data:kdd-2018-18-5344-13",
       "dok:data:kdd-2022-22-3414-2",
@@ -69879,17 +71298,25 @@
       "dok:data:sak10-id2922478"
     ],
     "lov:pbl§29-6": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2017-17-2108-2",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2022-22-3414-2"
     ],
     "lov:pbl§29-7": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "dok:data:sak10-id2922478"
     ],
+    "lov:pbl§29-7c": [
+      "data:prop-110-l-2016-2017"
+    ],
     "lov:pbl§29-8": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2024-24-2400-2"
     ],
     "lov:pbl§29-9": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2017-17-2108-2",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2022-22-3414-2",
@@ -69909,6 +71336,7 @@
       "dok:data:somb-2022-1343"
     ],
     "lov:pbl§3-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2022-22-4566-6",
       "dok:data:sak10-id2917905",
       "dok:data:somb-2009-1608",
@@ -69921,6 +71349,7 @@
       "dok:data:somb-2024-284"
     ],
     "lov:pbl§3-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2022-22-4566-6",
       "dok:data:somb-2022-1377",
       "dok:data:somb-2022-3102",
@@ -69929,24 +71358,36 @@
       "dok:data:somb-2024-1708"
     ],
     "lov:pbl§3-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2022-22-4566-6"
     ],
     "lov:pbl§3-5": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:sak10-id2609622",
       "dok:data:somb-2015-947"
     ],
+    "lov:pbl§3-6": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
+    "lov:pbl§3-7": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
     "lov:pbl§30-1": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2020-20-2888-4",
       "dok:data:kdd-2020-20-3814-4"
     ],
     "lov:pbl§30-2": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2021-21-4613-2"
     ],
     "lov:pbl§30-3": [
-      "data:h-50-93-skilt-reklame"
+      "data:h-50-93-skilt-reklame",
+      "data:ot-prp-45-2007-2008"
     ],
     "lov:pbl§30-4": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2012-12-2853-2",
       "dok:data:kdd-2013-13-1178-2",
       "dok:data:kdd-2014-14-1799-1",
@@ -69964,6 +71405,7 @@
       "dok:data:somb-2017-839"
     ],
     "lov:pbl§30-5": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2011-11-1161-2",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-1518",
@@ -69980,6 +71422,7 @@
       "dok:data:somb-2017-760"
     ],
     "lov:pbl§30-6": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2015-15-5686-3",
       "dok:data:kdd-2016-16-1447-2",
@@ -69995,9 +71438,17 @@
     ],
     "lov:pbl§31-1": [
       "data:h-1-10-byggesaksdelen",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2023-23-5177",
       "dok:data:kdd-2023-23_5177",
       "dok:data:somb-2022-6138"
+    ],
+    "lov:pbl§31-10": [
+      "data:prop-64-l-2020-2021"
+    ],
+    "lov:pbl§31-12": [
+      "data:prop-64-l-2020-2021"
     ],
     "lov:pbl§31-14": [
       "dok:data:kdd-2023-23-5906-2"
@@ -70007,6 +71458,7 @@
       "data:lb-2020-19894",
       "data:ot-prp-45-2007-2008",
       "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2010-10-818-2",
@@ -70037,6 +71489,7 @@
       "dok:data:somb-2010-2416"
     ],
     "lov:pbl§31-3": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2013-13-1048-2",
       "dok:data:kdd-2015-15-1054-2",
       "dok:data:kdd-2018-18-5344-13",
@@ -70046,6 +71499,7 @@
       "dok:data:somb-2022-6138"
     ],
     "lov:pbl§31-4": [
+      "data:ot-prp-45-2007-2008",
       "data:prop-64-l-2020-2021",
       "dok:data:kdd-2019-19-5053-3",
       "dok:data:kdd-2022-22-7841-2",
@@ -70057,16 +71511,31 @@
       "dok:data:kdd-2024-24_744"
     ],
     "lov:pbl§31-5": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
       "dok:data:kdd-2013-13-1048-2",
       "dok:data:kdd-2017-17-3912-2",
       "dok:data:kdd-2018-18-3451-2"
     ],
     "lov:pbl§31-6": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2018-18-1639-3"
     ],
     "lov:pbl§31-7": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2019-19-5053-3"
+    ],
+    "lov:pbl§31-8": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021"
+    ],
+    "lov:pbl§31-9": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021"
     ],
     "lov:pbl§32-1": [
       "data:h-03-01-ulovlighetsoppfoelging",
@@ -70115,6 +71584,7 @@
     ],
     "lov:pbl§32-10": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:ot-prp-45-2007-2008",
       "data:rt-2002-209",
       "dok:data:kdd-2018-18-2402-6",
       "dok:data:kdd-2020-20-4795-3",
@@ -70122,6 +71592,8 @@
       "dok:data:sak10-id2978090"
     ],
     "lov:pbl§32-2": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
       "dok:data:kdd-2012-12-1894-5",
       "dok:data:kdd-2017-17-3005-2",
       "dok:data:kdd-2019-19-5102-2",
@@ -70160,6 +71632,7 @@
     ],
     "lov:pbl§32-4": [
       "data:h-03-01-ulovlighetsoppfoelging",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2017-17-3005-2",
       "dok:data:kdd-2017-17-4867-2",
       "dok:data:kdd-2019-19-2614-8",
@@ -70169,6 +71642,7 @@
     "lov:pbl§32-5": [
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:h-50-93-skilt-reklame",
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2015-15-1054-2",
@@ -70183,12 +71657,14 @@
       "dok:data:somb-2023-2570"
     ],
     "lov:pbl§32-6": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2020-20-6894-2",
       "dok:data:kdd-2023-23-5451",
       "dok:data:kdd-2023-23_5451"
     ],
     "lov:pbl§32-7": [
+      "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2022-22-3756-2"
     ],
     "lov:pbl§32-8": [
@@ -70197,6 +71673,7 @@
       "data:hr-2021-797-a",
       "data:lb-2016-76112",
       "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2013-13-1162-2",
@@ -70218,10 +71695,15 @@
       "dok:data:somb-2016-593",
       "dok:data:somb-2022-6138"
     ],
+    "lov:pbl§32-8a": [
+      "data:prop-110-l-2016-2017"
+    ],
     "lov:pbl§32-9": [
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:hr-2020-1353-a",
       "data:lf-2024-88140",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-110-l-2016-2017",
       "dok:data:kdd-2011-11-1426-3",
       "dok:data:kdd-2019-19-1856-8",
       "dok:data:kdd-2020-20-4795-3"
@@ -70254,6 +71736,7 @@
       "dok:data:somb-2022-4542"
     ],
     "lov:pbl§33-2": [
+      "data:prop-110-l-2016-2017",
       "dok:data:somb-2011-709"
     ],
     "lov:pbl§34-1": [
@@ -70274,6 +71757,7 @@
       "dok:data:kdd-2018-18-3451-2"
     ],
     "lov:pbl§4-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2011-11-814-2",
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2012-12-2853-2",
@@ -70316,6 +71800,7 @@
       "dok:data:somb-2022-5453"
     ],
     "lov:pbl§4-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2007-281",
       "dok:data:kdd-2012-12-1894-5",
       "dok:data:kdd-2014-14-1269-3",
@@ -70339,6 +71824,7 @@
     ],
     "lov:pbl§4-3": [
       "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2014-14-7246-2",
       "dok:data:kdd-2018-18-5344-13",
       "dok:data:kdd-2019-19-1277-2",
@@ -70362,6 +71848,7 @@
     ],
     "lov:pbl§5-2": [
       "data:lg-2019-140082",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2006-179",
       "dok:data:kdd-2015-15-5686-3",
       "dok:data:kdd-2018-18-2978-2",
@@ -70371,9 +71858,14 @@
       "dok:data:somb-2012-1067",
       "dok:data:somb-2022-1303"
     ],
+    "lov:pbl§5-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017"
+    ],
     "lov:pbl§5-4": [
       "data:h-2-14-dispensasjon",
       "data:hr-2021-1975-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-16-miljoforvaltningen",
       "dok:data:kdd-2010-",
       "dok:data:kdd-2015-15-3058-22",
@@ -70396,21 +71888,25 @@
     ],
     "lov:pbl§5-5": [
       "data:h-2-14-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-16-miljoforvaltningen",
       "dok:data:somb-2011-595",
       "dok:data:somb-2012-136"
     ],
     "lov:pbl§5-6": [
       "data:h-2-14-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-16-miljoforvaltningen",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§5-7": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2018-18-2978-2",
       "dok:data:kdd-2018-18-3013-2"
     ],
     "lov:pbl§6-1": [
       "data:hr-2021-1975-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "data:spr-strandsonen",
       "dok:data:kdd-2008-08-2303-11",
       "dok:data:kdd-2021-21-593-3",
@@ -70418,6 +71914,7 @@
     ],
     "lov:pbl§6-2": [
       "data:hr-2021-1975-a",
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2014-14_1967",
@@ -70434,6 +71931,7 @@
       "dok:data:somb-2023-5332"
     ],
     "lov:pbl§6-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2015-15-4556-2",
       "dok:data:kdd-2019-19-5689-3",
       "dok:data:kdd-2022-22-6331-4",
@@ -70441,6 +71939,7 @@
       "dok:data:sak10-id2626520"
     ],
     "lov:pbl§6-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2013-13-1705-2",
       "dok:data:kdd-2014-14-1967",
@@ -70458,6 +71957,7 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§7-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2016-16-2557-2",
       "dok:data:kdd-2016-16-2572-2",
       "dok:data:kdd-2016-16-3302-2",
@@ -70467,24 +71967,41 @@
       "dok:data:somb-2019-1262"
     ],
     "lov:pbl§7-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2016-16-3302-2"
     ],
+    "lov:pbl§8-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-169-l-2020-2021"
+    ],
     "lov:pbl§8-2": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2016-16-3856-2"
     ],
     "lov:pbl§8-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2015-561"
     ],
+    "lov:pbl§8-4": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
     "lov:pbl§8-5": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2025-samtykke-regional-planbestemmelse"
     ],
     "lov:pbl§9-1": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:somb-2007-1423"
     ],
+    "lov:pbl§9-2": [
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
     "lov:pbl§9-3": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2016-16-3679-2"
     ],
     "lov:pbl§9-4": [
+      "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2023-23-3661-3"
     ],
     "lov:pbl§9-5": [
@@ -70859,6 +72376,7 @@
       "dok:data:kdd-2022-22-1002-2"
     ],
     "lov:sak10§8-1": [
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2021-21-808-3",
       "dok:data:kdd-2023-23-1487",
@@ -71056,6 +72574,7 @@
       "dok:data:kdd-2023-23-5655-3"
     ],
     "lov:tek17§4-1": [
+      "data:prop-122-l-2009-2010",
       "dok:data:kdd-2016-16-2572-2",
       "dok:data:kdd-2016-16-3856-2",
       "dok:data:kdd-2019-19-1117-2",
