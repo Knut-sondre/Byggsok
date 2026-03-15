@@ -306,3 +306,35 @@ på samme branch, noe som gjør attribusjon vanskelig.
 og søke-endringer (vekter, scoring, kanaler) skal være separate
 commits med separate baselines. Mål søke-endringer mot GJELDENDE
 benchmark, ikke mot en som nettopp ble endret.
+
+## 2026-03-15: Forarbeider conclusions i BM25 — kuratert > fulltekst
+
+**Problem:** Full forarbeider-tekst i BM25 ga eckhoff +0.112 men MRR -0.148
+(bred vokabular → displaserer gold docs). Tema-berikelse ga bare +0.025.
+
+**Løsning:** Bruk `conclusions`-feltet fra frontmatter i BM25.
+Conclusions er 11-90 kuraterte juridiske konklusjoner per dokument,
+allerede filtrert for relevans. Resultat: eckhoff +0.041, recall +0.006.
+
+**Regel:** Kuratert innhold (conclusions, summary) gir bedre BM25-matching
+enn fulltekst for store dokumenter. Test mest restriktive variant først.
+Utvidelse til rettspraksis/rundskriv ga IKKE forbedring — bare forarbeider.
+
+## 2026-03-15: §20-1 riving (case 67) er et strukturelt søkeproblem
+
+**Problem:** somb-2022-6138 (riving av garasje) er rank ~35 blant 173 §20-1
+docs. Sub-node boost (1.25×), keyword-title-boost, sub-node-som-kanal,
+og sterkere boost (1.40×) — alle ble testet, ingen løste det uten regresjon.
+
+**Rotårsak:** Dokumentet er koblet til mange enforcement-§§ (§16-1, §20-2,
+§20-3, §20-4, §31-1, §31-3, §32-8) som diluterer graf-traverseringsscore.
+I en pool av 173 docs forsvinner den i støyen.
+
+**Lærdom:** Noen gold docs er genuint vanskelige å surface gjennom generell
+søkeoptimalisering. Når et dokument handler om en *konsekvens* av et tiltak
+(overtredelsesgebyr) snarere enn *definisjonen* av tiltaket, vil det alltid
+tape for dokumenter som direkte handler om søknadsplikt.
+
+**Regel:** Aksepter at enkelte gap-cases krever enten (a) gold doc-revisjon,
+(b) svært målrettet innhold-kobling, eller (c) accepts som strukturell
+begrensning. Ikke tving globale endringer som gir regresjon.

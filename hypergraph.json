@@ -27863,6 +27863,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-n",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -64517,7 +64521,7 @@
           "relation": "anvender"
         },
         {
-          "id": "lov:pbl§20-1-gen",
+          "id": "lov:pbl§20-1-d",
           "relation": "anvender"
         },
         {
@@ -64654,7 +64658,7 @@
           "relation": "anvender"
         },
         {
-          "id": "lov:pbl§20-1-gen",
+          "id": "lov:pbl§20-1-k",
           "relation": "anvender"
         },
         {
@@ -74338,9 +74342,7 @@
     "lov:pbl§20-1-gen": [
       "data:h-1-10-byggesaksdelen",
       "data:h-20-95-samlerundskriv",
-      "data:hr-2010-412-a",
       "data:hr-2015-1092-a",
-      "data:hr-2020-1353-a",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010",
@@ -74408,8 +74410,45 @@
     "lov:pbl§20-1-i": [
       "data:h-50-93-skilt-reklame"
     ],
+    "lov:pbl§20-1-d": [
+      "data:hr-2010-412-a",
+      "data:lf-2024-88140",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:kdd-2012-12_5919",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2016-16-603-2",
+      "dok:data:kdd-2017-17-3912-2",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-6544-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id2960496",
+      "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348",
+      "dok:data:sak10-id3017031"
+    ],
+    "lov:pbl§20-1-k": [
+      "data:hr-2020-1353-a",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:somb-2017-839"
+    ],
     "lov:pbl§20-1-n": [
-      "data:lb-2020-19894"
+      "data:lb-2020-19894",
+      "dok:data:kdd-2012-12-1270-3"
     ],
     "lov:pbl§20-1-a": [
       "data:le-2015-186577",
@@ -74455,34 +74494,6 @@
       "dok:data:kdd-2022-22-3796-3",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:sak10-id2989935"
-    ],
-    "lov:pbl§20-1-d": [
-      "data:lf-2024-88140",
-      "data:rt-1983-1067",
-      "data:rt-2010-291",
-      "dok:data:kdd-2012-12-1270-3",
-      "dok:data:kdd-2012-12-893-4",
-      "dok:data:kdd-2012-12_5919",
-      "dok:data:kdd-2014-14-7093-2",
-      "dok:data:kdd-2015-15-1439-2",
-      "dok:data:kdd-2016-16-4200-2",
-      "dok:data:kdd-2016-16-524-2",
-      "dok:data:kdd-2016-16-603-2",
-      "dok:data:kdd-2017-17-3912-2",
-      "dok:data:kdd-2018-18-1639-3",
-      "dok:data:kdd-2020-201011320eotkh_guh",
-      "dok:data:kdd-2022-22-1943-2",
-      "dok:data:kdd-2022-22-4570-2",
-      "dok:data:kdd-2022-22-6544-2",
-      "dok:data:kdd-2022-22-7365-2",
-      "dok:data:kdd-2023-23-2680-2",
-      "dok:data:kdd-2023-23-4274-3",
-      "dok:data:sak10-id2609374",
-      "dok:data:sak10-id2960496",
-      "dok:data:sak10-id2990009",
-      "dok:data:sak10-id3004551",
-      "dok:data:sak10-id3005348",
-      "dok:data:sak10-id3017031"
     ],
     "lov:pbl§20-1-m": [
       "data:prop-64-l-2020-2021",
@@ -74560,12 +74571,6 @@
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2015-15-3516-2",
       "dok:data:kdd-2021-21-4613-2"
-    ],
-    "lov:pbl§20-1-k": [
-      "dok:data:kdd-2015-15-1665",
-      "dok:data:kdd-2015-15-4970-2",
-      "dok:data:kdd-2015-15_1665",
-      "dok:data:somb-2017-839"
     ],
     "lov:pbl§20-1-c": [
       "dok:data:kdd-2016-16-4200-2",

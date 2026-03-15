@@ -16,13 +16,14 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Etter sesjon 5 (2026-03-15) | Mål |
-|---------|----------------------|-------------------|------------------------|------------------------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** (+0.40) | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** (196/489) | **38.9%** (190/489) | **38.9%** (190/489) | **49.9%** (244/489) | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** (+0.084) | ≥0.40 |
-| recall (judge, oppdatert gold) | **0.758** | **0.964** | **0.976** | **0.986** (+0.010) | ≥0.85 |
-| Broad recall (benchmark) | — | **96%** | **97.6%** | **98.6%** | ≥90% |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 (nå) | Mål |
+|---------|----------------------|-------------------|------------------------|----------|---------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** (+0.041) | ≥0.40 |
+| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** (+0.006) | ≥0.85 |
+| breadth | — | — | — | — | **0.791** | — |
+| mrr | — | — | — | — | **0.668** | — |
 
 > **Merk (2026-03-15):** Fase 3B sesjon 6 gjennomført. §20-1 bokstav-oppdeling
 > med 15 sub-noder (a-n + gen), 173 docs mappet, boost 1.25×/demotion 0.80×.
@@ -57,7 +58,7 @@
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
 | 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
 | 3a | Gold doc refresh (Fase 3A) | Gjenstår |
-| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-6 ferdig, eckhoff 0.529→0.619, recall 0.973→0.986) |
+| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-8 ferdig, eckhoff 0.529→0.659, recall 0.973→0.992) |
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 4 | Verifisering og merge | Gjenstår |
 
@@ -397,6 +398,8 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3B sesjon 4: forarbeider direkte §-koblinger (related 81→288, depth 2.29→2.69) | 2026-03-15 |
 | Fase 3B sesjon 5: gold doc refresh, limit→18, tema-BM25 (eckhoff 0.529→0.613) | 2026-03-15 |
 | Fase 3B sesjon 6: §20-1 bokstav-oppdeling (15 sub-noder, 173 docs, boost/demotion) | 2026-03-15 |
+| Fase 3B sesjon 7: §20-1 bokstav a sub-splitting (5 nivå-2 sub-noder) | 2026-03-15 |
+| Fase 3B sesjon 8: Forarbeider conclusions i BM25 (eckhoff +0.041), bokstav-reklassifisering | 2026-03-15 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
