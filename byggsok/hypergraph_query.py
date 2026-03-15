@@ -746,27 +746,30 @@ class HypergraphQuery:
             try:
                 fm = _yaml.safe_load(fm_match.group(1))
                 concs = fm.get("conclusions", [])
-                if concs:
-                    _eckhoff_conclusions[node["id"]] = " ".join(str(c) for c in concs)
+                if not concs:
+                    continue
+                _eckhoff_conclusions[node["id"]] = " ".join(str(c) for c in concs)
             except Exception:
                 pass
 
         docs: list[tuple[str, str]] = []
         for node_type in _BM25_TYPES:
             for node in self._nodes_by_type.get(node_type, []):
+                nid = node["id"]
                 label = node.get("label", "")
                 snippet = node.get("text_snippet", "")
                 full_text = self._get_search_text(node)
+
                 # Label repetition gives BM25 a natural term-frequency boost
                 # for label terms without manual field weights.
                 text = f"{label} {label} {label} {snippet} {full_text}"
                 # For Eckhoff sources, append conclusions for precise BM25 matching
-                if node["id"] in _eckhoff_conclusions:
-                    text = f"{text} {_eckhoff_conclusions[node['id']]}"
+                if nid in _eckhoff_conclusions:
+                    text = f"{text} {_eckhoff_conclusions[nid]}"
                 # For Eckhoff sources, append theme keywords to improve
                 # BM25 matching on topic-specific queries (e.g. "strandsone")
                 if node_type in _ECKHOFF_TYPES:
-                    edge = self._edges_by_doc.get(node["id"])
+                    edge = self._edges_by_doc.get(nid)
                     if edge:
                         theme_words = [t.replace("tema:", "").replace("-", " ")
                                        for t in edge.get("themes", [])]
@@ -774,7 +777,7 @@ class HypergraphQuery:
                             # Repeat themes 3× for meaningful TF contribution
                             theme_text = " ".join(theme_words * 3)
                             text = f"{text} {theme_text}"
-                docs.append((node["id"], text))
+                docs.append((nid, text))
         self._bm25_index.build(docs)
         logger.info("BM25-indeks bygget: %d dokumenter", self._bm25_index.size)
 
