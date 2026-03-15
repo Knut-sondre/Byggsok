@@ -646,6 +646,43 @@ Begrepet «bærekraftig utvikling» bygger på Brundtland-kommisjonens definisjo
 - Folkehelse og tilgjengelige friluftsmuligheter
 - Langsiktig ressurs- og arealforvaltning
 
+### § 1-2 — Lovens virkeområde
+
+Loven gjelder hele landet, inkludert sjøområder ut til én nautisk mil utenfor
+grunnlinjen. Sjøområder kan reguleres gjennom kommuneplanens arealdel og
+reguleringsplan.
+
+### § 1-3 — Tiltak som er unntatt fra loven
+
+Kongen kan bestemme at loven helt eller delvis ikke skal gjelde for visse tiltak.
+Unntakene er snevre og forutsetter særskilt begrunnelse knyttet til rikets
+sikkerhet eller lignende tungtveiende hensyn.
+
+### § 1-4 — Plan- og bygningsmyndighetenes oppgaver og andre myndigheters plikter
+
+Departementet presiserte at andre myndigheter har plikt til å delta i
+planleggingen og gi nødvendige opplysninger. Samordningsplikten er gjensidig —
+planmyndigheten kan ikke ignorere sektormyndighetenes innsigelser.
+
+### § 1-5 — Virkninger av planer
+
+Planer er bindende for nye tiltak — det gjelder et generelt plankrav. Tiltak i
+strid med plan kan ikke tillates uten dispensasjon etter kap. 19 eller
+planendring.
+
+### § 1-6 — Tiltak
+
+Tiltak etter loven omfatter oppføring, riving, endring, endret bruk og andre
+tiltak knyttet til bygninger, konstruksjoner og anlegg, samt terrenginngrep
+og opprettelse av ny grunneiendom. Begrepet er felles for plan- og
+byggesaksdelen.
+
+### § 1-7 — Felles behandling av plan- og byggesak
+
+Kommunen kan gi rammetillatelse samtidig med vedtak av reguleringsplan.
+Forutsetter at planprosessen og byggesaken er koordinert og at tiltaket er i
+samsvar med planen slik den vedtas.
+
 ### § 1-8 — Forbud mot tiltak i strandsonen
 
 Strandsonebestemmelsen er en av de mest praktisk viktige bestemmelsene i loven.
@@ -689,6 +726,12 @@ De særlige hensynene bak § 1-8 — friluftsliv, natur, landskap og allmenheten
 tilgang — er relevante i begge leddene av dispensasjonsvilkårene (se
 `ot-prp-32-2007-2008-dispensasjon.md`).
 
+### § 1-9 — Forholdet til forvaltningsloven og klage
+
+Forvaltningsloven gjelder for behandling av plansaker med de særregler som
+følger av PBL. Enkeltvedtak om planer kan påklages. Reguleringsplanvedtak kan
+påklages av enhver med rettslig klageinteresse.
+
 ---
 
 ## Kapittel 2 — Krav om kartgrunnlag og stedfestet informasjon
@@ -730,6 +773,41 @@ for arealavklaring:
 - Vedta kommunal planstrategi
 - Vedta kommuneplan (samfunnsdel og arealdel)
 - Vedta reguleringsplaner
+
+### § 3-2 — Ansvar og bistand i planleggingen
+
+Alle offentlige organer har rett og plikt til å delta i planleggingen når den
+berører deres saksfelt. Statlige og regionale organer skal stille nødvendig
+kunnskap til disposisjon.
+
+### § 3-3 — Kommunens planoppgaver og planleggingsmyndighet
+
+Kommunen skal ha en planfaglig kompetanse. Planleggingsmyndigheten kan delegeres
+til fast utvalg, men kommunestyret beholder vedtaksmyndighet for kommuneplan
+og reguleringsplan.
+
+### § 3-4 — Regionens planoppgaver
+
+Fylkeskommunen (nå regionalt nivå) har ansvar for regional planlegging. Regional
+planmyndighet skal veilede kommunene og kan fremme innsigelse til kommunale
+planer.
+
+### § 3-5 — Statens planoppgaver
+
+Staten kan gi planretningslinjer, statlige planbestemmelser og utarbeide statlig
+arealplan/reguleringsplan. Statlig plan er et ekstraordinært virkemiddel for
+nasjonalt viktige tiltak.
+
+### § 3-6 — Felles planleggingsoppgaver
+
+Departementet kan pålegge kommuner og regioner å samarbeide om planlegging.
+Felles planlegging kan organiseres etter kap. 9 om interkommunalt plansamarbeid.
+
+### § 3-7 — Overføring av planforberedelse til staten
+
+Departementet kan overføre planforberedelse til statlig eller regional myndighet
+der kommunen ikke oppfyller sitt planleggingsansvar. Vedtaksmyndigheten beholdes
+av kommunen med mindre statlig plan vedtas.
 
 ---
 
@@ -797,6 +875,41 @@ kan ikke alene definere hva som er tilstrekkelig medvirkning.
 Manglende medvirkning kan utgjøre en saksbehandlingsfeil som medfører
 ugyldighet av planen.
 
+### § 5-2 — Høring og offentlig ettersyn
+
+Planforslag skal legges ut til offentlig ettersyn med minst seks ukers frist.
+Alle har rett til å komme med merknader. Fristene er minimumsfrister.
+
+### § 5-3 — Regionalt planforum
+
+Regionalt planforum er en arena for samordning mellom kommune, region og stat
+i planspørsmål. Formålet er å klargjøre konflikter og samordningsbehov tidlig
+i planprosessen.
+
+### § 5-4 — Myndighet til å fremme innsigelse
+
+Berørte statlige og regionale organer, samt kommuner, kan fremme innsigelse til
+planforslag som er i strid med nasjonale eller vesentlige regionale interesser.
+Innsigelse hindrer planen fra å tre i kraft.
+
+### § 5-5 — Begrensning i adgangen til å fremme innsigelse
+
+Innsigelse kan ikke fremmes til forhold det tidligere er fremmet innsigelse til
+og som er avgjort, eller til forhold som det burde vært fremmet innsigelse til
+i tidligere planprosess. Endringen fra 1985-loven styrket kommunens stilling.
+
+### § 5-6 — Mekling og avgjørelse av departementet
+
+Ved uløst innsigelse foretas mekling hos statsforvalteren. Oppnås ikke enighet,
+avgjør departementet. Departementet kan endre planen i den utstrekning det er
+nødvendig av hensyn til nasjonale eller regionale interesser.
+
+### § 5-7 — Overføring av innsigelsesmyndighet til kommunen
+
+Departementet kan i forskrift overføre innsigelsesmyndighet til kommunen i
+nærmere angitte saker. Forutsetter at kommunen har tilstrekkelig kompetanse
+og at sakene ikke reiser nasjonale eller vesentlige regionale interesser.
+
 ---
 
 ## Kapittel 6 — Statlige planretningslinjer og planvedtak
@@ -846,12 +959,28 @@ motstykke til kommunal planstrategi:
 Planstrategien redegjør for viktige utviklingstrekk i regionen og avklarer
 hvilke planspørsmål som skal tas opp gjennom regional planlegging.
 
+### § 7-2 — Behandling av regional planstrategi
+
+Planstrategien sendes på høring til kommuner, statlige organer og organisasjoner
+med minst seks ukers frist. Vedtas av regionalt folkevalgt organ og legges
+frem for Kongen som kan gjøre endringer.
+
 ### § 8-1 og § 8-2 — Regional plan og virkning
 
 Regional plan skal legges til grunn for regionale organers virksomhet og
 for kommunal og statlig planlegging i regionen. Planen er ikke direkte
 juridisk bindende, men ved vesentlig avvik kan regional myndighet fremme
 innsigelse til kommunale planer.
+
+### § 8-3 — Utarbeiding av regional plan
+
+Regionalt organ har ansvaret for planprosessen. Statlige organer og kommuner
+plikter å delta. Planprogram skal utarbeides og sendes på høring.
+
+### § 8-4 — Vedtak av regional plan
+
+Regional plan vedtas av regionalt folkevalgt organ. Kommuner og statlige organer
+som er uenige kan bringe planen inn for departementet.
 
 ### § 8-5 — Regional planbestemmelse
 
@@ -926,6 +1055,24 @@ Kommuneplanen er kommunens overordnede styringsdokument og skal ivareta:
 
 Kommuneplanen består av en **samfunnsdel** og en **arealdel**.
 
+### § 11-2 — Kommuneplanens samfunnsdel
+
+Samfunnsdelen skal ta stilling til langsiktige utfordringer, mål og strategier
+for kommunesamfunnet. Skal ha handlingsdel med tiltak for gjennomføring.
+Samfunnsdelen gir ikke direkte rettsvirkninger for arealbruk.
+
+### § 11-3 — Virkning av kommuneplanens samfunnsdel
+
+Samfunnsdelen skal legges til grunn for kommunens egen virksomhet og for
+statlige og regionale organers virksomhet i kommunen. Bindende som
+retningslinje, ikke som arealplan.
+
+### § 11-4 — Revisjon av kommuneplanens samfunnsdel
+
+Kommunestyret skal vurdere revisjon av samfunnsdelen minst én gang per
+valgperiode. Kan videreføres uten endring dersom planstrategien konkluderer
+med at det ikke er behov for revisjon.
+
 ### § 11-5 — Kommuneplanens arealdel
 
 Arealdelen er rettslig bindende og skal angi:
@@ -938,6 +1085,12 @@ Arealdelen er rettslig bindende og skal angi:
 > utvidelse av eksisterende tiltak etter § 1-6. Det er forutsatt at
 > kommuneplanens arealdel skal utarbeides slik at det er mulig for den
 > enkelte å fastslå hvilke krav som stilles.»
+
+### § 11-6 — Rettsvirkning av kommuneplanens arealdel
+
+Nye tiltak eller utvidelse av eksisterende tiltak i strid med arealdelen kan
+ikke tillates uten dispensasjon. Arealdelen gir grunnlag for ekspropriasjon
+etter § 16-2.
 
 ### § 11-7 — Arealformål
 
@@ -1010,6 +1163,22 @@ samferdsel, grønnstruktur, forsvar).
 og til sjø og vassdrag (arealformål 6). Bestemmelser om spredt bolig-
 og næringsbebyggelse i LNFR-områder krever hjemmel i § 11-11.
 
+### § 11-12 — Behandling og vedtak av kommuneplanens arealdel
+
+Arealdelen følger ordinær planprosess med planprogram, offentlig ettersyn og
+behandling av merknader. Kommunestyret vedtar arealdelen.
+
+### § 11-13 — Innsigelse og vedtak av departementet
+
+Statlige og regionale organer kan fremme innsigelse til arealdelen. Ved uløst
+innsigelse avgjør departementet. Departementet kan endre planen.
+
+### § 11-14 — Endring og oppheving av kommuneplanens arealdel
+
+Endring følger ordinær planprosess, men mindre endringer kan vedtas etter
+forenklet prosess tilsvarende § 12-14. Kommunen utøver planfaglig skjønn om
+endringens omfang tilsier ordinær eller forenklet prosess.
+
 ---
 
 ## Kapittel 12 — Reguleringsplan
@@ -1064,6 +1233,12 @@ Private planforslag som ikke er fagkyndig utarbeidet kan avvises.
 **Forholdet til kommuneplanen**: Private forslag til detaljregulering
 må i utgangspunktet følge opp kommuneplanens arealdel. Forslag i strid
 med arealdelen kan kommunen avvise eller avslå.
+
+### § 12-4 — Rettsvirkning av reguleringsplan
+
+Reguleringsplan er bindende for nye tiltak. Tiltak i strid med planen kan ikke
+tillates uten dispensasjon. Eksisterende lovlig bruk kan fortsette, men
+vesentlig endring eller utvidelse krever samsvar med gjeldende plan.
 
 ### § 12-5 — Arealformål i reguleringsplan
 
@@ -1120,6 +1295,18 @@ organer og andre berørte offentlige organer, naboer, og eiere
 av eiendommer som er direkte berørt av planarbeidet, skal
 varsles spesielt.
 
+### § 12-9 — Behandling av planprogram for reguleringsplan
+
+For reguleringsplaner med vesentlige virkninger skal planprogram utarbeides og
+sendes på høring. Fastsettes av kommunen. Sikrer at utredningsbehovet avklares
+tidlig.
+
+### § 12-10 — Behandling av reguleringsplanforslag
+
+Planforslag legges ut til offentlig ettersyn med minst seks ukers frist.
+Kommunen tar stilling til merknader og innsigelser og fremmer innstilling til
+kommunestyret.
+
 ### § 12-11 — Behandling av private planforslag
 
 Når kommunen mottar et privat planforslag, skal den ta stilling
@@ -1151,6 +1338,11 @@ av enhver med rettslig klageinteresse.
 fremme innsigelse til reguleringsplan. Innsigelse hindrer planen fra å
 tre i kraft — konflikt avgjøres av departementet.
 
+### § 12-13 — Innsigelse og vedtak av departementet
+
+Innsigelsesreglene for reguleringsplan følger samme system som for
+kommuneplanens arealdel. Ved uløst innsigelse avgjør departementet.
+
 ### § 12-14 — Endring og oppheving av reguleringsplan
 
 Reguleringsplan kan endres etter to spor:
@@ -1167,6 +1359,12 @@ vedta planendring etter forenklet prosess når:
 Forenklet planendring krever **ikke** offentlig ettersyn, men
 **begrenset høring** av berørte myndigheter, eiere og festere av
 direkte berørte eiendommer. Uttalefrist settes normalt til 4 uker.
+
+### § 12-15 — Frist for vedtak av detaljregulering
+
+Departementet innførte en tidsfrist for å sikre fremdrift i planbehandlingen og
+forutsigbarhet for forslagsstiller. Reguleringsplanforslag som ikke er vedtatt
+innen fristen, faller bort.
 
 ---
 
@@ -1201,7 +1399,13 @@ gir normalt ikke erstatningsgrunnlag.
 
 ## Kapittel 14 — Konsekvensutredninger
 
-### KU-plikt for planer
+### § 14-1 — Formålet med konsekvensutredninger
+
+Konsekvensutredning (KU) skal sikre at virkningene av planer og tiltak for
+miljø og samfunn klarlegges og tas hensyn til. Integrert i planprosessen —
+ikke en separat prosess.
+
+### § 14-2 — Krav om konsekvensutredning
 
 Planer med vesentlige virkninger for miljø og samfunn kan være
 KU-pliktige. Proposisjonen viderefører og klargjør KU-regelverket:
@@ -1210,8 +1414,16 @@ KU-pliktige. Proposisjonen viderefører og klargjør KU-regelverket:
 > planer og tiltak for miljø og samfunn klarlegges og tas hensyn
 > til ved utarbeiding av planer og søknader om tillatelse.»
 
+Terskelen for KU-plikt følger av forskrift. Vurderingen av «vesentlige
+virkninger» er skjønnsmessig og skal ses i sammenheng med planprogrammet.
 Kravet om planprogram ved KU-pliktige planer sikrer at utredningsbehovet
 avklares tidlig og at berørte myndigheter og interesser involveres.
+
+### § 14-3 — Nærmere regler om konsekvensutredninger
+
+Kongen kan gi forskrift om hvilke planer og tiltak som er KU-pliktige, om
+innhold i utredninger og om behandling. KU-forskriften konkretiserer
+lovens krav.
 
 ---
 
@@ -1284,6 +1496,11 @@ reguleringsplan.
 Kommunen kan stille krav om opparbeidelse av lekeplasser og
 uteoppholdsarealer — et viktig virkemiddel for å ivareta barn og
 unges oppvekstvilkår i tråd med § 1-1.
+
+### § 17-3 — Refusjon av opparbeidelseskostnader
+
+Tiltakshaver som opparbeider fellesanlegg kan kreve at andre grunneiere som
+drar nytte av tiltaket, betaler sin forholdsmessige andel av kostnadene.
 
 ---
 
