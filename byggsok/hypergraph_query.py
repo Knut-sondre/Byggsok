@@ -1928,11 +1928,11 @@ class HypergraphQuery:
                 confidence = min(channels, 3) * 0.5
                 fused_scores[dk] += base_boost * confidence
 
-        # ── §20-1 bokstav sub-node boosting ──
+        # ── §20-1 bokstav sub-node boosting (level-1 + level-2) ──
         # When §20-1 is among classified sections and keywords are available,
         # identify which bokstav sub-nodes match the query. Documents linked
         # to matching sub-nodes get boosted; docs on gen sub-node always boosted.
-        # This reduces dilution from 173 docs to the relevant subset.
+        # Level-2: within bokstav a, further boost docs matching a-sub-category.
         _PARENT_20_1 = "lov:pbl§20-1"
         if _PARENT_20_1 in section_ids and keywords:
             parent_node = self._nodes_by_id.get(_PARENT_20_1, {})
@@ -1988,6 +1988,52 @@ class HypergraphQuery:
                         "%d docs boosted, %d docs demoted",
                         len(matched_subs), boosted, demoted,
                     )
+
+                # ── Level-2: bokstav a sub-category boosting ──
+                _A_NODE = "lov:pbl§20-1-a"
+                if _A_NODE in matched_subs:
+                    a_node = self._nodes_by_id.get(_A_NODE, {})
+                    a_sub_ids = a_node.get("sub_nodes", [])
+                    if a_sub_ids:
+                        matched_a_subs = set()
+                        for a_sub_id in a_sub_ids:
+                            a_sub_node = self._nodes_by_id.get(a_sub_id, {})
+                            a_sub_kws = a_sub_node.get("keywords", [])
+                            for skw in a_sub_kws:
+                                if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
+                                    matched_a_subs.add(a_sub_id)
+                                    break
+
+                        if matched_a_subs and len(matched_a_subs) < len(a_sub_ids):
+                            a_matched_docs = set()
+                            a_unmatched_docs = set()
+                            for a_sub_id in a_sub_ids:
+                                a_sub_docs = {
+                                    self._dedup_key(d)
+                                    for d in self._paragraph_index.get(a_sub_id, [])
+                                }
+                                if a_sub_id in matched_a_subs:
+                                    a_matched_docs.update(a_sub_docs)
+                                else:
+                                    a_unmatched_docs.update(a_sub_docs)
+                            a_unmatched_docs -= a_matched_docs
+
+                            a_boosted = 0
+                            a_demoted = 0
+                            for dk in a_matched_docs:
+                                if dk in fused_scores:
+                                    fused_scores[dk] *= 1.20  # Additional 20% boost
+                                    a_boosted += 1
+                            for dk in a_unmatched_docs:
+                                if dk in fused_scores:
+                                    fused_scores[dk] *= 0.85  # Mild demotion
+                                    a_demoted += 1
+
+                            logger.info(
+                                "§20-1-a level-2 boost: %d matched a-subs, "
+                                "%d docs boosted, %d docs demoted",
+                                len(matched_a_subs), a_boosted, a_demoted,
+                            )
 
         # ── Multi-section overlap bonus ──
         # Documents linked to multiple queried sections via the paragraph index

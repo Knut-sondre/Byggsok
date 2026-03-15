@@ -1904,6 +1904,44 @@ _BOKSTAV_KEYWORDS = {
     "gen": ["søknadsplikt", "tiltak", "byggesak"],
 }
 
+# Level-2 sub-nodes for bokstav a (from PBL §20-1 a text).
+# §20-1 a covers: "oppføring, tilbygging, påbygging, underbygging
+# og plassering av bygning, konstruksjon og anlegg".
+# Sub-categories follow the law text's object types (bygning/konstruksjon/anlegg)
+# plus tilbygg (modification) and plassering (temporary placement).
+_BOKSTAV_A_SUB_LABELS = {
+    "oppforing": "oppføring av bygning",
+    "tilbygg": "tilbygging, påbygging, underbygging",
+    "konstruksjon": "oppføring av konstruksjon (ikke bygning)",
+    "anlegg": "oppføring av anlegg",
+    "plassering": "plassering av bygning, konstruksjon eller anlegg",
+}
+
+_BOKSTAV_A_SUB_KEYWORDS = {
+    # Oppføring av bygning — nøkkelord for å skille bygning-docs fra
+    # konstruksjon/anlegg/plassering. Holdes smale for å unngå at
+    # bredt "bygning"-match aktiverer boost for aggressivt.
+    "oppforing": ["oppføring", "nybygg", "garasje", "bod", "uthus",
+                   "anneks", "sjøbod", "naust", "dome", "mikrohus",
+                   "driftsbygning", "bu"],
+    # Tilbygging, påbygging, underbygging — utvidelse av eksisterende bygning
+    "tilbygg": ["tilbygg", "påbygg", "underbygg", "utvidelse", "mesanin",
+                "innglassing", "tilbygging", "påbygging", "underbygging"],
+    # Konstruksjon (ikke bygning) — fysiske strukturer uten romfunksjon
+    "konstruksjon": ["konstruksjon", "mur", "støttemur", "gjerde",
+                     "brygge", "flytebrygge",
+                     "terrasse", "platting", "pergola", "levegg", "veranda",
+                     "trapp", "sherpatrapp", "moring", "bøye",
+                     "solcelle", "reingjerder", "hagestue"],
+    # Anlegg — infrastruktur og tekniske anlegg
+    "anlegg": ["anlegg", "vei", "veg", "parkering",
+               "vindkraftverk", "klatresti", "via ferrata"],
+    # Plassering — midlertidig oppstilling/oppankring
+    "plassering": ["plassering", "campingvogn", "container",
+                   "rigg", "lekter", "oppankring", "fortøyning",
+                   "birøkt", "bikasse"],
+}
+
 
 def inject_bokstav_subnodes(
     nodes: dict, hyperedges: list, paragraph_index: dict
@@ -1912,6 +1950,7 @@ def inject_bokstav_subnodes(
 
     Reads data/pbl_20_1_bokstav_mapping.yaml for doc→bokstav mapping.
     Creates sub-nodes (type=law_section_sub) for each bokstav.
+    For bokstav a, also creates level-2 sub-nodes (a:oppforing etc.).
     Adds sub-node section refs to document hyperedges.
     Updates paragraph_index with sub-node entries.
 
@@ -1941,7 +1980,7 @@ def inject_bokstav_subnodes(
     for edge in hyperedges:
         edges_by_doc[edge["document"]] = edge
 
-    # Create sub-nodes
+    # Create level-1 sub-nodes (bokstav a-n + gen)
     sub_node_ids = []
     for letter, label in _BOKSTAV_LABELS.items():
         sub_id = f"lov:pbl§20-1-{letter}"
@@ -1960,8 +1999,30 @@ def inject_bokstav_subnodes(
             "has_documents": False,  # Updated below
         }
 
-    # Update parent node with sub-node list
+    # Create level-2 sub-nodes for bokstav a
+    a_sub_node_ids = []
+    a_parent_id = "lov:pbl§20-1-a"
+    for sub_key, sub_label in _BOKSTAV_A_SUB_LABELS.items():
+        sub_id = f"lov:pbl§20-1-a-{sub_key}"
+        a_sub_node_ids.append(sub_id)
+        nodes[sub_id] = {
+            "id": sub_id,
+            "type": "law_section_sub",
+            "law": "pbl",
+            "section": "20-1",
+            "bokstav": "a",
+            "sub_category": sub_key,
+            "parent": a_parent_id,
+            "label": f"pbl. § 20-1 a — {sub_label}",
+            "title": sub_label,
+            "chapter": "kap:pbl-20",
+            "keywords": _BOKSTAV_A_SUB_KEYWORDS.get(sub_key, []),
+            "has_documents": False,
+        }
+
+    # Update parent nodes with sub-node lists
     parent_node["sub_nodes"] = sorted(sub_node_ids)
+    nodes[a_parent_id]["sub_nodes"] = sorted(a_sub_node_ids)
 
     # Link documents to sub-nodes
     edges_created = 0
@@ -1973,43 +2034,57 @@ def inject_bokstav_subnodes(
         if not edge:
             continue
 
-        for letter in letters:
-            sub_id = f"lov:pbl§20-1-{letter}"
-            if sub_id not in nodes:
-                continue
+        # Find relation type from parent section entry
+        relation = "tolker"  # default
+        for sec in edge.get("sections", []):
+            sec_id = sec["id"] if isinstance(sec, dict) else sec
+            if sec_id == parent_id:
+                relation = sec.get("relation", "tolker") if isinstance(sec, dict) else "tolker"
+                break
 
-            # Add sub-node to hyperedge sections (same relation as parent)
-            # Find the relation type from the parent section entry
-            relation = "tolker"  # default
-            for sec in edge.get("sections", []):
-                sec_id = sec["id"] if isinstance(sec, dict) else sec
-                if sec_id == parent_id:
-                    relation = sec.get("relation", "tolker") if isinstance(sec, dict) else "tolker"
-                    break
+        existing_ids = {(s["id"] if isinstance(s, dict) else s) for s in edge.get("sections", [])}
 
-            # Check if sub-node already in sections
-            existing_ids = {(s["id"] if isinstance(s, dict) else s) for s in edge.get("sections", [])}
-            if sub_id not in existing_ids:
-                edge["sections"].append({"id": sub_id, "relation": relation})
-                edges_created += 1
+        for letter_entry in letters:
+            letter_entry = str(letter_entry)
 
-            # Update paragraph_index
-            paragraph_index.setdefault(sub_id, [])
-            if doc_id not in paragraph_index[sub_id]:
-                paragraph_index[sub_id].append(doc_id)
+            # Parse "a:sub_category" format for level-2 sub-nodes
+            if ":" in letter_entry and letter_entry.startswith("a:"):
+                sub_cat = letter_entry.split(":", 1)[1]
+                # Link to both level-1 (bokstav a) and level-2 (a-sub_cat)
+                targets = [a_parent_id, f"lov:pbl§20-1-a-{sub_cat}"]
+            else:
+                targets = [f"lov:pbl§20-1-{letter_entry}"]
 
-            # Mark sub-node as having documents
-            nodes[sub_id]["has_documents"] = True
+            for sub_id in targets:
+                if sub_id not in nodes:
+                    continue
+
+                if sub_id not in existing_ids:
+                    edge["sections"].append({"id": sub_id, "relation": relation})
+                    existing_ids.add(sub_id)
+                    edges_created += 1
+
+                # Update paragraph_index
+                paragraph_index.setdefault(sub_id, [])
+                if doc_id not in paragraph_index[sub_id]:
+                    paragraph_index[sub_id].append(doc_id)
+
+                # Mark sub-node as having documents
+                nodes[sub_id]["has_documents"] = True
 
     # Sort paragraph_index entries
-    for sub_id in sub_node_ids:
+    all_sub_ids = sub_node_ids + a_sub_node_ids
+    for sub_id in all_sub_ids:
         if sub_id in paragraph_index:
             paragraph_index[sub_id] = sorted(set(paragraph_index[sub_id]))
 
     # Stats
     sub_with_docs = sum(1 for sid in sub_node_ids if nodes[sid].get("has_documents"))
+    a_sub_with_docs = sum(1 for sid in a_sub_node_ids if nodes[sid].get("has_documents"))
     print(f"  §20-1 bokstav sub-nodes: {len(sub_node_ids)} created, "
           f"{sub_with_docs} with documents, {edges_created} edges added")
+    print(f"  §20-1-a level-2 sub-nodes: {len(a_sub_node_ids)} created, "
+          f"{a_sub_with_docs} with documents")
 
     return edges_created
 
