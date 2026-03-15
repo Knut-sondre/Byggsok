@@ -25539,7 +25539,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-g",
+          "id": "lov:pbl§20-1-k",
           "relation": "tolker"
         },
         {
@@ -37599,7 +37599,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-f",
+          "id": "lov:pbl§20-1-d",
           "relation": "tolker"
         },
         {
@@ -38222,7 +38222,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-f",
+          "id": "lov:pbl§20-1-d",
           "relation": "tolker"
         },
         {
@@ -74445,14 +74445,12 @@
     ],
     "lov:pbl§20-1-f": [
       "data:h-4-21-ladepunkter",
-      "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2017-17-1398-2",
       "dok:data:kdd-2018-18-1556-2",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2019-19-2549-2",
       "dok:data:kdd-2022-22-1044-2",
       "dok:data:kdd-2022-22-5620-3",
-      "dok:data:kdd-2022-22-6880-2",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:sak10-id2959512",
       "dok:data:sak10-id650376"
@@ -74468,6 +74466,7 @@
       "dok:data:kdd-2012-12-1270-3",
       "dok:data:kdd-2012-12-893-4",
       "dok:data:kdd-2012-12_5919",
+      "dok:data:kdd-2014-14-6652-2",
       "dok:data:kdd-2014-14-7093-2",
       "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2016-16-4200-2",
@@ -74479,6 +74478,7 @@
       "dok:data:kdd-2022-22-1943-2",
       "dok:data:kdd-2022-22-4570-2",
       "dok:data:kdd-2022-22-6544-2",
+      "dok:data:kdd-2022-22-6880-2",
       "dok:data:kdd-2022-22-7365-2",
       "dok:data:kdd-2023-23-2680-2",
       "dok:data:kdd-2023-23-4274-3",
@@ -74546,6 +74546,7 @@
       "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-4970-2",
       "dok:data:kdd-2015-15_1665",
+      "dok:data:kdd-2017-17-1539-2",
       "dok:data:somb-2017-839"
     ],
     "lov:pbl§20-1-n": [
@@ -74650,12 +74651,6 @@
       "dok:data:kdd-2018-18-3013-2",
       "dok:data:kdd-2018-18-3480-3"
     ],
-    "lov:pbl§20-1-g": [
-      "dok:data:kdd-2017-17-1539-2",
-      "dok:data:kdd-2023-23-2680-2",
-      "dok:data:sak10-id2609374",
-      "dok:data:sak10-id3005348"
-    ],
     "lov:pbl§20-1-a-tilbygg": [
       "dok:data:kdd-2018-18-3013-2",
       "dok:data:kdd-2020-20-4715-3",
@@ -74678,6 +74673,11 @@
       "dok:data:kdd-2022-22-1025-2",
       "dok:data:somb-2009-767",
       "dok:data:somb-2010-108"
+    ],
+    "lov:pbl§20-1-g": [
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id3005348"
     ],
     "lov:pbl§20-1-e": [
       "dok:data:somb-2012-1175",
