@@ -17,6 +17,20 @@ Hypergrafen har 1507 noder (627 dokumenter, 489 §§, 20 §20-1 sub-noder,
 Benchmarken har 103 cases med 325 gold docs (auditert 2026-03-15).
 Alle Eckhoff-kilder er LLM-klassifisert med ratio decidendi §-koblinger.
 
+### Fase 3B sesjon 10 — B+C datafundament (ferdig)
+
+Alle 8 forarbeider-filer er manuelt gjennomgått og forbedret:
+
+| Dekning | Antall |
+|---------|--------|
+| Related §§ totalt | 275 |
+| Strategy C (conclusions) | 275/275 (100%) |
+| Strategy B (body ### §) | 206/275 (75%) |
+| B+C (begge) | 205 |
+| C-only (bare conclusion) | 70 (bevisst — indirekte berørte §§) |
+
+Branch: `claude/review-pickup-prompt-PjEWe` (2 commits)
+
 ### Fase 3B sesjon 9 — sammenligning av forarbeider-strategier
 
 Fire strategier for forarbeider-innholdsrelevans ble systematisk testet:
@@ -152,12 +166,12 @@ For HVERT eksperiment:
 
 | Fil | Innhold |
 |-----|---------|
-| byggsok/hypergraph_query.py | Søkemotor — `enrich_with_full_content()` (linje ~1144), `_extract_relevant_passages()` (linje ~1021), `_smart_tier1/tier2` (linje ~946) |
+| byggsok/hypergraph_query.py | Søkemotor — `enrich_with_full_content()` (linje ~1088), `_extract_relevant_passages()` (linje ~965), `_smart_tier1/tier2` (linje ~891/937) |
 | scripts/test_forarbeid_strategies.py | Sammenligner A/B/C/B+C innholdsrelevans (12 test-cases) |
 | scripts/eckhoff_judge.py | Evaluering (--set-baseline, limit=18) |
 | tests/test_broad_benchmark.py | 103 cases med gold docs |
 | data/forarbeider/ot-prp-45-2007-2008.md | Hovedforarbeid byggesaksdel (78 conclusions, `### §`-overskrifter) |
-| data/forarbeider/ot-prp-32-2007-2008-plandelen.md | Hovedforarbeid plandel (90 conclusions) |
+| data/forarbeider/ot-prp-32-2007-2008-plandelen.md | Hovedforarbeid plandel (90 conclusions, 79 `### §`-overskrifter) |
 | tasks/lessons.md | Lessons learned |
 
 ## Viktige detaljer om forarbeider-strukturen
@@ -180,6 +194,9 @@ Departementet videreførte hovedprinsippet om at...
 ...
 ```
 Hver `### §`-seksjon er 200-1500 tegn med proposisjonsteksten.
+
+**NB:** Noen filer bruker `## §` (ot-prp-32-dispensasjon, prop-64-l).
+Parseren MÅ matche både `## §` og `### §` heading-nivåer.
 
 ## Avhengigheter
 
