@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-03-15 (sesjon 10)
+> Sist oppdatert: 2026-03-15 (sesjon 11)
 > Formål: Konsolidert oversikt over alle aktive oppgaver.
 > Erstatter tidligere separate filer i `tasks/` (arkivert).
 
@@ -16,22 +16,20 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 (nå) | Mål |
-|---------|----------------------|-------------------|------------------------|----------|----------|----------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** (nøytralt) | ≥0.40 |
-| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** (nøytralt) | ≥0.85 |
-| breadth | — | — | — | — | **0.791** | **0.782** (nøytralt) | — |
-| mrr | — | — | — | — | **0.668** | **0.711** | — |
-| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | ≥95% |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 | Sesjon 11 (nå) | Mål |
+|---------|----------------------|-------------------|------------------------|----------|----------|-----------|----------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | **2.69** | ≥3.0 |
+| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | ≥55% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** | **0.670** | ≥0.40 |
+| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** | **0.985** | ≥0.85 |
+| breadth | — | — | — | — | **0.791** | **0.782** | **0.794** | — |
+| mrr | — | — | — | — | **0.668** | **0.711** | **0.767** | — |
+| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | **84%+** (Prop 99L fikset) | ≥95% |
 
-> **Merk (2026-03-15, sesjon 10):** B+C-strategi implementert i `enrich_with_full_content()`.
-> Forarbeider i søkeresultater viser nå §-spesifikt innhold (konklusjon + proposisjonstekst)
-> fremfor generiske head+tail-klipp. eckhoff/recall er nøytralt (B+C påvirker innholdsekstraksjon,
-> ikke rangering). Regex-bugfix (+15 body-passages, 79%→84% dekning).
-> Gjenstående gap: Prop. 99 L (13% B-dekning — mangler `### §`-headings i datafilen).
-> 4 gap-cases gjenstår: 67 (0.5), 6 (0.667), 47 (0.667), 89 (0.750).
+> **Merk (2026-03-15, sesjon 11):** Gold doc refresh (22 nye forarbeider gold docs i 21 cases),
+> forarbeid-til vekt 2→2.5 (eckhoff +0.017), Prop. 99 L B-dekning 13%→100% (8 §-headings).
+> 41/103 cases har nå forarbeider som gold docs. Neste: B-dekning for ot-prp-45/ot-prp-32,
+> gap-cases, anvender-vekt eksperiment.
 
 ### Eckhoff-dekning per kildenivå
 
@@ -59,8 +57,8 @@
 | 2e | Juster relation weights (anvender→1.8, forarbeid-til→2) | ✅ Allerede implementert |
 | 2f | LLM-klassifisering av 82 Eckhoff-kilder | ✅ Ferdig (eckhoff +0.193, recall +0.266) |
 | 2g | Sivilombudet-berikelse (42 frakoblet) | ✅ Ferdig (33→13 frakoblet, 95% dekning) |
-| 3a | Gold doc refresh (Fase 3A) | Gjenstår |
-| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-10 ferdig, eckhoff 0.529→0.656, recall 0.973→0.987) |
+| 3a | Gold doc refresh (Fase 3A) | ✅ Ferdig (22 forarbeider gold docs i 21 cases, sesjon 11) |
+| 3b | Søkeforbedringsloop (Fase 3B) | **Pågår** (sesjon 1-11 ferdig, eckhoff 0.529→0.670, recall 0.973→0.985) |
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 4 | Verifisering og merge | Gjenstår |
 
@@ -404,6 +402,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3B sesjon 8: Forarbeider conclusions i BM25 (eckhoff +0.041), bokstav-reklassifisering | 2026-03-15 |
 | Fase 3B sesjon 9: Sammenligning av forarbeider-strategier (A/B/C/B+C), A-strategi revertert | 2026-03-15 |
 | Fase 3B sesjon 10: B+C implementert i enrich_with_full_content(), regex-bugfix (+15 passages) | 2026-03-15 |
+| Fase 3A+B sesjon 11: Gold doc refresh (22 forarbeider), forarbeid-til 2→2.5, Prop 99L B-dekning | 2026-03-15 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
