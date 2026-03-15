@@ -1,4 +1,4 @@
-# Pickup-prompt: §20-1 Videre forbedring (Sesjon 14)
+# Pickup-prompt: Rettskildeinnhenting (Sesjon 15)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,43 +10,102 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 13)
+## Hva er gjort (sesjon 14)
 
-### §20-1 reklassifisering — gen → spesifikk bokstav
+### Rettskildeanalyse — nye kilder identifisert
 
-1. **16 gen-docs reklassifisert** til spesifikke bokstaver (a-n).
-   Gen-only gikk fra 49 → 33. Commit: `77bb2cd`.
+Research av tilgjengelige offentlige rettskilder for å forbedre
+Eckhoff-dekning. 6 kilder prioritert etter lavt arbeid først.
+Full analyse: research/rettskilder-analyse-2026-03-15.md
 
-2. **3 feil-klassifiseringer korrigert** basert på faktisk lovtekst:
-   - kdd-2014-14-6652-2: f→d (bruksendring er bokstav d)
-   - kdd-2017-17-1539-2: g→k (terrenginngrep er bokstav k)
-   - kdd-2022-22-6880-2: f→d (bruksendring eksisterende bygning)
-   Commit: `e3865de`.
+### Infrastruktur opprettet
 
-3. **Viktig funn — PICKUP_PROMPT hadde feil bokstavdefinisjoner.**
-   d, f, g, k var alle feil. Korrigert (se under).
-
-4. **54 rettspraksis har 0 hyperkanter** — de finnes i paragraph_index
-   men har ingen graf-kanter, selv om frontmatter har `related`-felt.
-   Build-scriptet oppretter ikke kanter fra disse. Viktig for videre arbeid.
-
-Branch: `claude/rewrite-pickup-prompt-20-1-GKLgn`
+- `data/incoming/` — mappe for rå ustrukturert data
+- `data/incoming/INNHENTINGSPROMPTER.md` — ferdige prompter per kilde
+- CLAUDE.md oppdatert med incoming-workflow
+- TASKS.md oppdatert med ny rettskildeseksjon
 
 ### Nåværende metrikker
 
 | Metrikk | Verdi |
 |---------|-------|
-| eckhoff_score | ~0.678 |
-| recall | ~0.988 |
-| breadth | ~0.806 |
-| mrr | ~0.772 |
+| Eckhoff snittdybde | 2.69 (mål: ≥3.0) |
+| §§ med ≥3 kildetyper | 49.9% (mål: ≥55%) |
+| eckhoff_score (judge) | ~0.677 |
+| recall | ~0.985 |
+
+---
+
+## OPPGAVER (prioritert rekkefølge)
+
+### 1. Hent Prop. 115 L (2024-2025) [LAVT ARBEID, HØY IMPACT]
+
+Nyeste lovendring i PBL, vedtatt juni 2025. 48 endrede paragrafer.
+Helt fraværende fra systemet — kritisk for gjeldende rett.
+
+Kilde: https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/
+
+**Oppgave:**
+1. Hent innholdsfortegnelse og alle kapitler fra regjeringen.no
+2. Lagre rå tekst i data/incoming/prop-115-l/ (ett kapittel per fil)
+3. Opprett _index.yaml med metadata og liste over berørte §§
+4. Strukturer til endelig format i data/forarbeider/
+5. Rebuild hypergraf og mål Eckhoff-delta
+
+Se fullstendig prompt i data/incoming/INNHENTINGSPROMPTER.md
+
+### 2. Hent KDD Lovkommentar til plandelen [LAVT-MIDDELS ARBEID]
+
+Gratis kommentarutgave fra KDD (2022), dekker alle ~150 plandel-§§.
+
+Kilde: https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/
+
+**Oppgave:**
+1. Hent kapittelvis fra regjeringen.no
+2. Lagre i data/incoming/lovkommentar-plandelen/
+3. Strukturer til data/lovkommentar/ (ny mappe)
+4. Rebuild og mål
+
+### 3. Hent nye KDD-uttalelser 2024-2025 [LAVT ARBEID]
+
+Estimert 30-60 nye uttalelser vi mangler.
+
+**Oppgave:**
+1. List uttalelser på regjeringen.no (PBL + SAK10 + TEK17)
+2. Sammenlign med eksisterende i data/tolkningsuttalelser/kdd/
+3. Hent manglende → data/incoming/kdd-2024-2025/
+4. Strukturer til data/tolkningsuttalelser/kdd/{tema}/
+
+### 4. Hent nye Sivilombudet-uttalelser 2024-2025 [LAVT ARBEID]
+
+Estimert 20-40 nye uttalelser.
+
+**Oppgave:**
+1. List uttalelser på sivilombudet.no
+2. Sammenlign med eksisterende
+3. Hent manglende → data/incoming/sivilombudet-2024-2025/
+4. Strukturer til data/tolkningsuttalelser/sivilombudet/
+
+### 5. Rettspraksis-kanter fra frontmatter [FRA FORRIGE SESJON]
+
+54 rettspraksis-noder har 0 hyperkanter. Frontmatter har `related`-felt
+som ikke brukes av build_hypergraph.py.
+
+**Oppgave:** Utvid build_hypergraph.py til å opprette kanter fra
+rettspraksis `related`-felt.
+
+### 6. DiBK TEK17/SAK10 veiledninger [MIDDELS ARBEID, VELDIG HØY IMPACT]
+
+Når lavt-arbeid-kilder er innhentet, gå videre med:
+- DiBK TEK17 veiledning (~133 §§)
+- DiBK SAK10 veiledning (~104 §§)
+OBS: dibk.no kan blokkere direkte fetch — PDF-alternativ finnes.
 
 ---
 
 ## KORREKTE §20-1 bokstavdefinisjoner (fra lovtekst)
 
-**VIKTIG**: Bruk ALLTID disse definisjonene. Tidligere sesjoner hadde
-feil definisjoner for d, f, g og k.
+**VIKTIG**: Bruk ALLTID disse definisjonene.
 
 | Bokstav | Tiltakstype |
 |---------|-------------|
@@ -64,59 +123,6 @@ feil definisjoner for d, f, g og k.
 | l | anlegg av veg, parkeringsplass og landingsplass |
 | m | opprettelse av ny grunneiendom, ny anleggseiendom eller nytt jordsameie, opprettelse av ny festegrunn for bortfeste som kan gjelde i mer enn 10 år, eller arealoverføring |
 | n | vesentlig endring av bygning, konstruksjon eller anlegg slik at det i det vesentlige blir som et nytt tiltak (hovedombygging) |
-| gen | Behold KUN for docs som genuint handler om §20-1 søknadspliktsystemet generelt (prosedyre, prosess, ikke tiltak) |
-
-### For bokstav a: sub-nivåer
-
-| Sub-nivå | Beskrivelse |
-|----------|-------------|
-| a:oppforing | Ny oppføring av bygning |
-| a:tilbygg | Tilbygging, påbygging, underbygging |
-| a:konstruksjon | Konstruksjon (bru, mur, dam etc.) |
-| a:anlegg | Anlegg (vei, kai etc.) |
-| a:plassering | Plassering av bygning/konstruksjon |
-
----
-
-## OPPGAVER (prioritert rekkefølge)
-
-### 1. Rettspraksis-kanter fra frontmatter [HØY PRIORITET]
-
-54 rettspraksis-noder har 0 hyperkanter. De finnes i `_paragraph_index`
-men mangler graf-kanter. Frontmatter har `related`-felt (f.eks.
-`related: [pbl-20-1, pbl-20-2]`) som ikke brukes av `build_hypergraph.py`.
-
-**Oppgave:** Utvid `build_hypergraph.py` til å opprette `tolker`/`anvender`-
-hyperkanter fra rettspraksis `related`-felt. Forventet: 58→100+ §§ med
-rettspraksis-dekning.
-
-**Metode:**
-1. Finn hvor rettspraksis-noder opprettes i `build_hypergraph.py`
-2. Parse `related`-felt → opprett hyperkanter til `lov:pbl§X-Y`
-3. Rebuild og mål: Eckhoff-dybde og rettspraksis-dekning bør øke
-
-### 2. Gjenstående gen-docs (33 stk)
-
-Det gjenstår 33 gen-only docs. Mange av disse er genuint generelle
-(ot-prp-45, prop-99-l, rundskriv). Mål: ~15-20 gen, ikke 0.
-
-### Metode for videre reklassifisering
-
-For HVER gen-only doc:
-
-1. **Les dokumentets innhold** (tittel, summary, conclusions, body)
-2. **Identifiser tiltakstypen** ut fra tabellen over
-3. **For bokstav a**: velg sub-nivå
-4. **Oppdater** `data/pbl_20_1_bokstav_mapping.yaml`
-5. **Rebuild og mål** — ingen endring uten positiv/nøytral metrikk
-
-### Klassifiseringsregler
-
-- Et dokument kan ha **flere bokstaver** (f.eks. [d, j])
-- Fokuser på **hva tiltaket ER**, ikke konsekvenser/håndhevelse
-- Rundskriv og forarbeider om §20-1-systemet generelt = `gen`
-- HR-dommer og KDD om konkret tiltak = ALLTID spesifikk bokstav
-- **Les dokumentet først** — ikke gjett fra ID alene
 
 ---
 
@@ -124,21 +130,23 @@ For HVER gen-only doc:
 
 | Fil | Innhold |
 |-----|---------|
+| `data/incoming/INNHENTINGSPROMPTER.md` | Fullstendige prompter per kilde |
+| `data/incoming/README.md` | Workflow for incoming-data |
+| `research/rettskilder-analyse-2026-03-15.md` | Full analyse av kilder |
 | `data/pbl_20_1_bokstav_mapping.yaml` | Doc → bokstav mapping (173 docs) |
-| `scripts/build_hypergraph.py` | `inject_bokstav_subnodes()` linje ~1946 |
-| `byggsok/hypergraph_query.py` | Sub-node boosting linje ~2149 |
-| `tests/test_broad_benchmark.py` | 103 cases med gold docs |
+| `scripts/build_hypergraph.py` | Bygger hypergraf |
 | `scripts/eckhoff_judge.py` | Evaluering |
-| `tasks/lessons.md` | Se §20-1 lessons (2026-03-15) |
+| `tasks/lessons.md` | Lessons learned |
 
-## Lessons learned (sesjon 13)
+## Lessons learned (sesjon 14)
 
-1. **Verifiser bokstavdefinisjoner mot faktisk lovtekst** — ikke stol
-   på hukommelse eller tidligere prompts. Les PBL §20-1 direkte.
-2. **Goodhart-effekt**: Optimering mot benchmark kan skjule feil
-   definisjoner. Hvis «korrekt» reklassifisering gir regresjon,
-   sjekk om definisjonene dine er riktige, ikke bare gold docs.
-3. **Mål etter HVER batch** — ikke samle opp mange endringer.
-4. **Rettspraksis-kanter mangler** — 54 dommer uten hyperkanter er
-   et strukturelt problem som bør fikses i build_hypergraph.py.
+1. **Lavt arbeid først** — prioriter kilder som er enkle å hente og
+   strukturere (regjeringen.no HTML) over kilder som krever scraping
+   (dibk.no med 403-blokkering).
+2. **incoming/ som mellomledd** — rå data hentes først, struktureres
+   etterpå. Unngår å miste data ved feil i struktureringen.
+3. **KDD Lovkommentar er en gullgruve** — gratis kommentarutgave som
+   syntetiserer flere Eckhoff-nivåer. Oversett i tidligere sesjoner.
+4. **Prop. 115 L mangler** — 48 PBL-§§ endret juni 2025, kritisk
+   for korrekte svar om gjeldende rett.
 ```

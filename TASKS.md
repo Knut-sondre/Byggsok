@@ -243,18 +243,82 @@ og separasjon av gold doc/søkeendringer.
 
 ---
 
+## Rettskildeinnhenting — Nye kilder (2026-03-15)
+
+> **Analyse:** `research/rettskilder-analyse-2026-03-15.md`
+> **Innhentingsprompter:** `data/incoming/INNHENTINGSPROMPTER.md`
+> **Rå data:** `data/incoming/{kilde}/`
+>
+> Workflow: Hent rå data → `data/incoming/` → strukturer → `data/` → rebuild hypergraf
+
+### Prioritet 1: Prop. 115 L (2024-2025) [Lavt arbeid, høy impact]
+
+Nyeste lovendring i PBL, vedtatt juni 2025. Endrer 48 paragrafer
+(fortetting, transformasjon, grunneierfinansiering). Helt fraværende.
+
+- **Kilde:** regjeringen.no (HTML, velstrukturert)
+- **Endelig plassering:** `data/forarbeider/`
+- **Status:** Ikke startet
+- **Impact:** +48 §§ med oppdaterte forarbeider for gjeldende rett
+
+### Prioritet 2: KDD Lovkommentar plandelen [Lavt-middels arbeid, høy impact]
+
+Gratis kommentarutgave fra KDD (2022) som dekker alle ~150 plandel-§§.
+Syntetiserer forarbeider, rettspraksis og tolkningsuttalelser.
+
+- **Kilde:** regjeringen.no (HTML, kapittelvis)
+- **Endelig plassering:** `data/lovkommentar/` (ny mappe)
+- **Status:** Ikke startet
+- **Impact:** +~150 §§ med rik, syntetisert lovtolkning
+
+### Prioritet 3: Nye KDD-uttalelser 2024-2025 [Lavt arbeid]
+
+Estimert 30-60 nye tolkningsuttalelser vi mangler.
+Dekker bl.a. § 19-2, §§ 27-1/27-2, § 12-14.
+
+- **Kilde:** regjeringen.no (kjent format)
+- **Endelig plassering:** `data/tolkningsuttalelser/kdd/{tema}/`
+- **Status:** Ikke startet
+- **Impact:** +30-60 dokumenter, oppdatert PBL-dekning
+
+### Prioritet 4: Nye Sivilombudet 2024-2025 [Lavt arbeid]
+
+Estimert 20-40 nye uttalelser om dispensasjon, ulovlighetsoppfølging,
+reguleringsplantolkning.
+
+- **Kilde:** sivilombudet.no (kjent format)
+- **Endelig plassering:** `data/tolkningsuttalelser/sivilombudet/`
+- **Status:** Ikke startet
+- **Impact:** +20-40 dokumenter
+
+### Prioritet 5: DiBK veiledning TEK17 [Middels arbeid, veldig høy impact]
+
+DiBK publiserer offisiell veiledning for alle 133 TEK17-paragrafer.
+Preaksepterte ytelser, forklaringer av funksjonskrav. Fritt tilgjengelig.
+
+- **Kilde:** dibk.no (HTML, forutsigbar URL) eller PDF via regjeringen.no
+- **Endelig plassering:** `data/veileder/tek17/` (ny mappe)
+- **Status:** Ikke startet
+- **OBS:** dibk.no kan blokkere direkte fetch (403) — PDF alternativ finnes
+- **Impact:** +133 §§ med ny kildetype → TEK17 dekning 51%→85%+
+
+### Prioritet 6: DiBK veiledning SAK10 [Middels arbeid, høy impact]
+
+Samme som TEK17, men for byggesaksforskriften. Dekker alle 104 §§.
+
+- **Kilde:** dibk.no (HTML) eller PDF
+- **Endelig plassering:** `data/veileder/sak10/` (ny mappe)
+- **Status:** Ikke startet
+- **Impact:** +104 §§ med ny kildetype → SAK10 dekning 61%→80%+
+
+### Samlet estimert effekt av alle 6 kilder
+
+- **Eckhoff snittdybde:** 2.69 → ~3.2-3.5 (mål: ≥3.0)
+- **§§ med ≥3 kildetyper:** 49.9% → ~65-70% (mål: ≥55%)
+
+---
+
 ## Innholdsutvidelse
-
-### DiBK-veiledere [Høy prioritet — mangler helt]
-
-DiBK publiserer offisielle veiledninger for alle TEK17-paragrafer.
-Disse er den viktigste manglende kildetypen.
-
-- **Nå**: 0 DiBK-veiledere i grafen
-- **Mål**: Veiledninger for TEK17 kap. 1-17
-- **Metode**: Web-scraping fra DiBK, strukturering med frontmatter
-- **Blocker**: Krever klargjøring av lisens/scraping-tilgang
-- **Research**: Se `research/05_dibk_veiledninger.md`
 
 ### DiBK tiltakskategorier — Langsiktig utbyggingsplan [Middels prioritet]
 
