@@ -140,6 +140,68 @@ def load_structure(filepath):
     return sections
 
 
+def get_tek17_subpart(section):
+    """Return the roman numeral sub-part for TEK17 sections in chapters 11-15.
+
+    Chapters 11, 12, 13, and 15 use sub-parts (i, ii, iii, ...) in their
+    DiBK URLs. Other chapters do not.
+    """
+    # Map section number to sub-part based on TEK17 regulation structure
+    TEK17_SUBPARTS = {
+        # Chapter 11: Sikkerhet ved brann
+        "11-1": "i", "11-2": "i", "11-3": "i",
+        "11-4": "ii", "11-5": "ii",
+        "11-6": "iii", "11-7": "iii", "11-8": "iii", "11-9": "iii", "11-10": "iii",
+        "11-11": "iv", "11-12": "iv", "11-13": "iv", "11-14": "iv", "11-15": "iv",
+        "11-16": "v", "11-17": "v",
+        # Chapter 12: Planløsning og bygningsdeler
+        "12-1": "i", "12-2": "i", "12-3": "i", "12-4": "i", "12-5": "i",
+        "12-6": "ii", "12-7": "ii", "12-8": "ii", "12-9": "ii",
+        "12-10": "ii", "12-11": "ii", "12-12": "ii",
+        "12-13": "iii", "12-14": "iii", "12-15": "iii",
+        "12-16": "iii", "12-17": "iii", "12-18": "iii",
+        # Chapter 13: Inneklima og helse
+        "13-1": "i", "13-2": "i", "13-3": "i",
+        "13-4": "ii",
+        "13-5": "iii",
+        "13-6": "iv",
+        "13-7": "v",
+        "13-8": "vi",
+        "13-9": "vii", "13-10": "vii", "13-11": "vii", "13-12": "vii",
+        "13-13": "vii", "13-14": "vii", "13-15": "vii",
+        "13-16": "viii",
+        # Chapter 15: Installasjoner og anlegg
+        "15-1": "i", "15-2": "i", "15-3": "i", "15-4": "i",
+        "15-5": "ii", "15-6": "ii", "15-7": "ii", "15-8": "ii",
+        "15-9": "iii", "15-10": "iii", "15-11": "iii",
+        "15-12": "iii", "15-13": "iii", "15-14": "iii", "15-15": "iii",
+    }
+    return TEK17_SUBPARTS.get(section)
+
+
+def get_sak10_part(chapter):
+    """Return the DiBK part number for a SAK10 chapter.
+
+    SAK10 has 5 parts on dibk.no:
+      Del 1: Kap 1 (Generelle bestemmelser)
+      Del 2: Kap 2-8 (Søknadsplikt, innhold i og behandling av søknader)
+      Del 3: Kap 9-13 (Kvalifikasjoner og ansvar)
+      Del 4: Kap 14-16 (Kontroll, tilsyn og overtredelsesgebyr)
+      Del 5: Kap 17-20 (Diverse bestemmelser)
+    """
+    chap_num = int(chapter)
+    if chap_num <= 1:
+        return 1
+    elif chap_num <= 8:
+        return 2
+    elif chap_num <= 13:
+        return 3
+    elif chap_num <= 16:
+        return 4
+    else:
+        return 5
+
+
 def build_url(regulation, chapter, section):
     """Build DiBK URL for a specific section."""
     config = DIBK_URLS[regulation]
@@ -147,19 +209,15 @@ def build_url(regulation, chapter, section):
 
     if regulation == "tek17":
         # TEK17: /regelverk/byggteknisk-forskrift-tek17/{kap}/{paragraf}
-        # Kap-nummer er første del av section (f.eks. "7" fra "7-2")
+        # Chapters 11, 12, 13, 15 have sub-parts: /{kap}/{sub-part}/{paragraf}
         chap = section.split("-")[0]
+        subpart = get_tek17_subpart(section)
+        if subpart:
+            return f"{base}/{chap}/{subpart}/{section}"
         return f"{base}/{chap}/{section}"
     elif regulation == "sak10":
         # SAK10: /regelverk/sak/{del}/{kapittel}/{paragraf}
-        # SAK10 har deler — del 1 (kap 1-3), del 2 (kap 4-5), del 3 (kap 6-16)
-        chap_num = int(chapter)
-        if chap_num <= 3:
-            part = 1
-        elif chap_num <= 5:
-            part = 2
-        else:
-            part = 3
+        part = get_sak10_part(chapter)
         return f"{base}/{part}/{chapter}/{section}"
 
     return None
