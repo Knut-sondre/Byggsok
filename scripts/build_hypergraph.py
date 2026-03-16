@@ -43,6 +43,7 @@ DATA_SCAN_DIRS = [
     DATA_DIR / "forarbeider",
     DATA_DIR / "rundskriv",
     DATA_DIR / "rettspraksis",
+    DATA_DIR / "veileder",      # DiBK-veiledninger TEK17 + SAK10
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
@@ -1245,6 +1246,8 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             elif fm_type == "forarbeid":
                 relation = "forarbeid-til"
             elif fm_type == "rundskriv":
+                relation = "veileder"
+            elif fm_type == "veiledning":
                 relation = "veileder"
             elif fm_type == "rettspraksis":
                 relation = "anvender"
