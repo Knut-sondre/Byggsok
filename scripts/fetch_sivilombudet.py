@@ -37,6 +37,24 @@ USER_AGENT = (
 )
 
 
+def is_utterance_url(href):
+    """Check if URL is an actual sivilombudet utterance (not navigation/pagination)."""
+    # Must contain /uttalelser/ followed by a slug
+    # e.g. /uttalelser/bygging-av-landbruksvei-.../
+    # NOT: /uttalelser/?page=2, /uttalelser/, /smj/uttalelser/...
+    if not href:
+        return False
+    # Skip samisk version
+    if "/smj/" in href:
+        return False
+    # Skip pagination and search links (contain ? or just /uttalelser/)
+    if "?" in href:
+        return False
+    # Must match pattern: /uttalelser/<slug>/ where slug has letters
+    m = re.search(r"/uttalelser/([a-z0-9][\w-]+)", href, re.IGNORECASE)
+    return bool(m)
+
+
 class LinkExtractor(HTMLParser):
     """Extract utterance links from sivilombudet.no search results."""
 
@@ -46,12 +64,13 @@ class LinkExtractor(HTMLParser):
         self.current_href = None
         self.current_text = []
         self.in_link = False
+        self.seen_urls = set()
 
     def handle_starttag(self, tag, attrs):
         if tag == "a":
             attrs_dict = dict(attrs)
             href = attrs_dict.get("href", "")
-            if href and "/uttalelser/" in href and href != "/uttalelser/":
+            if is_utterance_url(href):
                 self.in_link = True
                 self.current_href = href
                 self.current_text = []
@@ -59,9 +78,13 @@ class LinkExtractor(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "a" and self.in_link:
             title = " ".join(self.current_text).strip()
-            if title and self.current_href:
+            url = self.current_href
+            # Dedupliser og skip short/navigation titles
+            if (title and url and len(title) > 5
+                    and url not in self.seen_urls):
+                self.seen_urls.add(url)
                 self.links.append({
-                    "url": self.current_href,
+                    "url": url,
                     "title": title,
                 })
             self.in_link = False
@@ -111,10 +134,16 @@ class ContentExtractor(HTMLParser):
 
 def fetch_url(url, retries=3, delay=2):
     """Fetch URL with retries."""
+    if not url.startswith("http"):
+        url = "https://www.sivilombudet.no" + url
+    # Validate URL — skip if it contains non-ASCII or invalid chars
+    try:
+        url.encode("ascii")
+    except UnicodeEncodeError:
+        print(f"  Ugyldig URL (ikke-ASCII tegn): {url[:60]}")
+        return None
     for attempt in range(retries):
         try:
-            if not url.startswith("http"):
-                url = "https://www.sivilombudet.no" + url
             req = Request(url, headers={"User-Agent": USER_AGENT})
             with urlopen(req, timeout=30) as resp:
                 return resp.read().decode("utf-8", errors="replace")
@@ -194,6 +223,16 @@ def main():
         print(f"  Fant {len(parser.links)} lenker")
         all_links.extend(parser.links)
         time.sleep(args.delay)
+
+    # Dedupliser på tvers av sider
+    seen_urls = set()
+    deduped_links = []
+    for link in all_links:
+        url = link["url"].rstrip("/").lower()
+        if url not in seen_urls:
+            seen_urls.add(url)
+            deduped_links.append(link)
+    all_links = deduped_links
 
     # Steg 3: Filtrer nye
     new_links = []

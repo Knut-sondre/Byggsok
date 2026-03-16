@@ -37,6 +37,28 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 )
 
+# Generiske lov/forskrift-sider som IKKE er tolkningsuttalelser.
+# Disse dukker opp som navigasjonslenker på indekssidene.
+BLOCKED_URL_IDS = {
+    "id570450",   # Plan- og bygningsloven (2008)
+    "id173817",   # Plan- og bygningsloven (1985)
+    "id610559",   # Byggesaksforskriften (SAK10)
+    "id610558",   # Byggteknisk forskrift (TEK17)
+    "id449156",   # Forvaltningsloven
+    "id455530",   # Matrikkellova
+    "id171893",   # Forurensningsloven
+    "id455461",   # Tinglysingsloven
+    "id2582696",  # Eierseksjonsloven (2017)
+}
+
+
+def is_blocked_url(href):
+    """Check if URL is a generic law/regulation page, not a tolkningsuttalelse."""
+    for blocked_id in BLOCKED_URL_IDS:
+        if href.endswith(f"/{blocked_id}/") or href.endswith(f"/{blocked_id}"):
+            return True
+    return False
+
 
 class LinkExtractor(HTMLParser):
     """Extract links and titles from KDD index pages."""
@@ -47,12 +69,13 @@ class LinkExtractor(HTMLParser):
         self.current_href = None
         self.current_text = []
         self.in_link = False
+        self.seen_urls = set()
 
     def handle_starttag(self, tag, attrs):
         if tag == "a":
             attrs_dict = dict(attrs)
             href = attrs_dict.get("href", "")
-            if href and "/dokumenter/" in href:
+            if href and "/dokumenter/" in href and not is_blocked_url(href):
                 self.in_link = True
                 self.current_href = href
                 self.current_text = []
@@ -60,9 +83,12 @@ class LinkExtractor(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "a" and self.in_link:
             title = " ".join(self.current_text).strip()
-            if title and self.current_href:
+            url = self.current_href
+            # Dedupliser og filtrer
+            if title and url and url not in self.seen_urls:
+                self.seen_urls.add(url)
                 self.links.append({
-                    "url": self.current_href,
+                    "url": url,
                     "title": title,
                 })
             self.in_link = False
@@ -126,6 +152,14 @@ def fetch_url(url, retries=3, delay=2):
     return None
 
 
+def normalize_url(url):
+    """Normalize URL for comparison — strip trailing slash, lowercase."""
+    url = url.strip().strip("'\"")
+    if url.startswith("/"):
+        url = "https://www.regjeringen.no" + url
+    return url.rstrip("/").lower()
+
+
 def get_existing_ids():
     """Find IDs of existing KDD documents."""
     existing = set()
@@ -137,7 +171,7 @@ def get_existing_ids():
                     for line in f:
                         if line.startswith("source_url:"):
                             url = line.split(":", 1)[1].strip().strip("'\"")
-                            existing.add(url)
+                            existing.add(normalize_url(url))
                             break
                         if line == "---" and existing:
                             break
@@ -211,11 +245,15 @@ def main():
         all_links.extend(links)
         time.sleep(args.delay)
 
-    # Steg 3: Filtrer nye
+    # Steg 3: Filtrer nye (med normalisert URL-sammenligning)
     new_links = []
+    seen = set()
     for link in all_links:
-        full_url = link["url"] if link["url"].startswith("http") else f"https://www.regjeringen.no{link['url']}"
-        if args.all or full_url not in existing:
+        norm = normalize_url(link["url"])
+        if norm in seen:
+            continue  # Dedupliser på tvers av lov-indekser
+        seen.add(norm)
+        if args.all or norm not in existing:
             new_links.append(link)
 
     print(f"\nTotalt: {len(all_links)} lenker, {len(new_links)} nye")
