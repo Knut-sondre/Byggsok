@@ -908,10 +908,13 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
         sak10_primary_count + tek17_primary_count > 0
     )
 
-    # Guidance is ONLY loaded when forskrift is the primary source.
-    # When the question is about PBL (dispensasjon, strandsone, klage, etc.)
-    # with incidental SAK10/TEK17 references, guidance wastes token budget
-    # and displaces the PBL-text that actually matters.
+    # Guidance is loaded whenever any SAK10/TEK17 section is classified.
+    # It never displaces other text — if the entry (forskrift + guidance)
+    # exceeds max_chars, the fallback strips guidance and keeps the
+    # forskrift text. So guidance is always purely additive.
+    #
+    # When forskrift is primary, we increase max_chars to 20000 so that
+    # 3-4 sections can fit with full guidance text.
     if forskrift_primary:
         guidance_max = 5000  # ~1500 tokens per section
         max_chars = 20000   # larger budget to fit forskrift + guidance
@@ -919,19 +922,20 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
             f"Forskrift-primært spørsmål ({primary_law.upper()}). "
             f"Forskriftstekst + DiBK-veiledning er hovedkilden."
         )
+    elif has_forskrift:
+        guidance_max = 3000  # standard
+        max_chars = 12000
+        reason = (
+            f"Blandet spørsmål med forskrift-elementer. "
+            f"Veiledning inkluderes som supplement."
+        )
     else:
         guidance_max = 0
-        max_chars = 12000   # standard budget for PBL-focused questions
-        if has_forskrift:
-            reason = (
-                f"PBL-primært spørsmål med forskrift-referanser. "
-                f"Ingen veiledning — forskriftstekst inkluderes uten veiledning."
-            )
-        else:
-            reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
+        max_chars = 12000
+        reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
 
     return {
-        "include_guidance": forskrift_primary,
+        "include_guidance": has_forskrift,
         "guidance_max_chars": guidance_max,
         "max_chars": max_chars,
         "forskrift_primary": forskrift_primary,
