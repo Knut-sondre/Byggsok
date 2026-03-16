@@ -811,6 +811,129 @@ def parse_classification(text: str) -> list[str]:
     return _parse_response(text, valid_ids)
 
 
+# ---------------------------------------------------------------------------
+# Source-priority detection: when should SAK10/TEK17 dominate context?
+# ---------------------------------------------------------------------------
+
+# SAK10 chapters where the forskrift + veiledning is the definitive source.
+# These chapters contain detailed operative rules that rarely need
+# supplementary KDD-uttalelser to answer questions.
+_SAK10_PRIMARY_CHAPTERS: set[int] = {
+    2,   # søknadspliktige tiltak — detaljerte regler for hva som krever søknad
+    3,   # tiltak tiltakshaver kan forestå — hva du kan gjøre selv
+    4,   # unntak fra byggesaksbehandling — garasje, uthus, tilbygg, avstand
+    5,   # søknad og dokumentasjon — krav til innhold, nabovarsling
+    7,   # tidsfrister — 3-uker, 12-uker, beregning, oversittelse
+    8,   # ferdigstillelse — ferdigattest, midlertidig brukstillatelse
+    9,   # foretak og tiltaksklasser — inndeling, krav
+    11,  # utdanning og praksis — kvalifikasjonskrav per rolle
+    14,  # kontroll av tiltak — uavhengig kontroll, obligatorisk kontroll
+}
+
+# TEK17 chapters where forskrift + veiledning is definitive.
+# ALL TEK17 chapters are primary for their subject matter — TEK17 IS
+# the definitive source for technical building requirements.
+_TEK17_PRIMARY_CHAPTERS: set[int] = set(range(1, 19))  # kap 1-18
+
+
+def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
+    """Determine whether SAK10/TEK17 should dominate the context.
+
+    Analyzes classified section IDs and returns a recommendation for
+    how to configure the query — specifically whether to load DiBK
+    guidance and whether to increase the forskrift token budget.
+
+    Args:
+        section_ids: Classified sections like ["lov:sak10§4-1", "lov:pbl§20-5"]
+
+    Returns:
+        dict with keys:
+        - include_guidance: bool — load DiBK veiledning alongside forskrift
+        - guidance_max_chars: int — per-section char budget for guidance
+        - forskrift_primary: bool — SAK10/TEK17 is the primary source
+        - primary_law: str|None — "sak10", "tek17", or None
+        - reason: str — human-readable explanation
+    """
+    sak10_sections: list[str] = []
+    tek17_sections: list[str] = []
+    pbl_sections: list[str] = []
+    sak10_primary_count = 0
+    tek17_primary_count = 0
+
+    for sid in section_ids:
+        bare = sid.replace("lov:", "")
+        if "§" not in bare:
+            continue
+        law_id, sec_num = bare.split("§", 1)
+        # Extract chapter number from section (e.g. "4-1" → 4)
+        ch_match = re.match(r"(\d+)", sec_num)
+        if not ch_match:
+            continue
+        ch_num = int(ch_match.group(1))
+
+        if law_id == "sak10":
+            sak10_sections.append(sec_num)
+            if ch_num in _SAK10_PRIMARY_CHAPTERS:
+                sak10_primary_count += 1
+        elif law_id == "tek17":
+            tek17_sections.append(sec_num)
+            if ch_num in _TEK17_PRIMARY_CHAPTERS:
+                tek17_primary_count += 1
+        elif law_id == "pbl":
+            pbl_sections.append(sec_num)
+
+    total = len(section_ids)
+    forskrift_count = len(sak10_sections) + len(tek17_sections)
+
+    # Decision logic:
+    # 1. If majority of classified sections are in SAK10/TEK17 primary chapters
+    #    → forskrift is the primary source
+    # 2. If any SAK10/TEK17 sections are present → load guidance
+    # 3. Guidance char budget scales with how primary the forskrift is
+
+    has_forskrift = forskrift_count > 0
+    forskrift_majority = total > 0 and forskrift_count >= total * 0.5
+
+    # Determine which forskrift is primary
+    primary_law = None
+    if tek17_primary_count > sak10_primary_count:
+        primary_law = "tek17"
+    elif sak10_primary_count > 0:
+        primary_law = "sak10"
+    elif tek17_primary_count > 0:
+        primary_law = "tek17"
+
+    # If forskrift sections dominate, this is a forskrift-primary question
+    forskrift_primary = forskrift_majority and (
+        sak10_primary_count + tek17_primary_count > 0
+    )
+
+    # Guidance budget: more generous when forskrift is primary
+    if forskrift_primary:
+        guidance_max = 5000  # ~1500 tokens per section
+        reason = (
+            f"Forskrift-primært spørsmål ({primary_law.upper()}). "
+            f"Forskriftstekst + DiBK-veiledning er hovedkilden."
+        )
+    elif has_forskrift:
+        guidance_max = 3000  # standard
+        reason = (
+            f"Blandet spørsmål med forskrift-elementer. "
+            f"Veiledning inkluderes som supplement."
+        )
+    else:
+        guidance_max = 0
+        reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
+
+    return {
+        "include_guidance": has_forskrift,
+        "guidance_max_chars": guidance_max,
+        "forskrift_primary": forskrift_primary,
+        "primary_law": primary_law,
+        "reason": reason,
+    }
+
+
 def classify(
     question: str,
     *,

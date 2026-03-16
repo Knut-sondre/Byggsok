@@ -58,6 +58,7 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
        build_chapter_context, parse_chapters,
        build_section_detail, read_section_texts,
        parse_classification, theme_context, parse_themes,
+       classify_source_priority,
    )
    from byggsok.hypergraph_query import HypergraphQuery
 
@@ -75,20 +76,21 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    # Les section_detail og velg 1-8 spesifikke paragrafer.
    # Hver § vises med tittel, kryssreferanser og nøkkelord.
 
-   # Steg 3: Les full lovtekst for valgte §§ (~1000-2000 tokens)
-   # include_guidance=True henger DiBK-veiledning på SAK10/TEK17-§§
-   # slik at du får både forskriftskrav OG praktisk tolkning.
-   # PBL-§§ får aldri veiledning (kun SAK10/TEK17).
-   law_text = read_section_texts([
-       "lov:pbl§1-7", "lov:pbl§12-15", "lov:sak10§4-1"
-   ], include_guidance=True)
+   # Steg 2b: Bestem kildeprioritering
+   section_ids = parse_classification('["lov:sak10§4-1", "lov:pbl§20-5"]')
+   priority = classify_source_priority(section_ids)
+   # priority["forskrift_primary"] = True → forskrift + veiledning er hovedkilden
+   # priority["include_guidance"] = True → last DiBK-veiledning
+   # priority["guidance_max_chars"] = 3000-5000 avhengig av prioritet
 
-   # Les lovteksten — den gir deg den juridiske substansen
-   # du trenger for å svare presist. For SAK10/TEK17 inkluderer
-   # den også DiBK-veiledningen som forklarer kravene i praksis.
+   # Steg 3: Les full lovtekst for valgte §§ (~1000-4000 tokens)
+   law_text = read_section_texts(
+       section_ids,
+       include_guidance=priority["include_guidance"],
+       guidance_max_chars=priority["guidance_max_chars"],
+   )
 
    # Steg 4: Slå opp i hypergrafen med de klassifiserte §§
-   section_ids = parse_classification('["lov:pbl§1-7", "lov:pbl§12-15"]')
    theme_ids = parse_themes('["rammetillatelse", "reguleringsplan"]')
    hg = HypergraphQuery()
    results = hg.resolve_question_broad(
@@ -106,11 +108,17 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    kryssreferanser (§-refs fra lovteksten) og nøkkelord (f.eks.
    «vesentlige virkninger», «plankrav»). Her velger du spesifikke §§.
 
+   **Steg 2b** analyserer de klassifiserte §§ med
+   `classify_source_priority()` og avgjør om SAK10/TEK17 er
+   primærkilden. Når forskrift er primær, får veiledning større
+   token-budsjett (5000 tegn/§) og forskriftsteksten bør dominere
+   konteksten. Se «Forskrift-primær: Når SAK10/TEK17 dominerer» under.
+
    **Steg 3** leser selve lovteksten for de valgte §§. Med
-   `include_guidance=True` inkluderes også DiBK-veiledningen for
+   `include_guidance=True` inkluderes DiBK-veiledningen for
    SAK10/TEK17-§§ — dette gir forskriftskravet OG den praktiske
    tolkningen i ett steg. PBL-§§ får aldri veiledning.
-   Totalt token-budsjett: ≤5000.
+   Token-budsjett: ~1000-4000 avhengig av prioritet.
 
    **Steg 4** bruker `resolve_question_broad()` som før, med tre
    parallelle oppdagelseskanaler:
@@ -195,6 +203,61 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
    **VIKTIG:** Aldri utelat referansene. Brukeren trenger disse for å
    verifisere og gå videre med kildene selv.
+
+## Forskrift-primær: Når SAK10/TEK17 dominerer konteksten
+
+SAK10 og TEK17 er forskrifter med detaljerte operative regler. Når et
+spørsmål handler konkret om det disse forskriftene regulerer, er
+forskriftsteksten + DiBK-veiledning den definitive kilden. KDD-uttalelser
+og annen forvaltningspraksis er da supplement — ikke hovedkilde.
+
+`classify_source_priority()` oppdager dette automatisk, men du bør
+også forstå logikken for å gjøre gode vurderinger:
+
+### TEK17 er primærkilde når spørsmålet handler om:
+- **Tekniske krav**: brannkrav, energikrav, konstruksjonssikkerhet,
+  ventilasjon, lydkrav, fuktsikring, radon
+- **Planløsning og tilgjengelighet**: boenhet-krav, universell utforming,
+  trapp/balkong, bod/oppbevaring
+- **Beregning og måling**: BRA, BYA, grad av utnytting, etasjehøyde,
+  gesimshøyde, avstandsberegning
+- **Sikkerhet**: naturfare, flom, skred, sikkerhet ved brann
+- **Installasjoner**: vann, avløp, heis, elektro
+
+**NB**: TEK17 er IKKE relevant bare fordi PBL § 29-4 (avstand til
+nabogrense) nevnes. § 29-4 handler om plassering/avstand — dette er
+en PBL-vurdering. TEK17 er kun relevant for § 29-4 dersom spørsmålet
+gjelder *tekniske krav* (f.eks. brannmotstand mellom bygg).
+
+### SAK10 er primærkilde når spørsmålet handler om:
+- **Unntak fra søknadsplikt** (kap. 4): "Kan jeg bygge X uten å søke?",
+  garasje, uthus, tilbygg, levegg, terrenginngrep, avstandskrav for
+  unntatte tiltak
+- **Søknadskrav og prosess** (kap. 2, 5): hva som krever søknad,
+  søknadsdokumentasjon, nabovarsling, dispensasjon i søknad
+- **Tiltak uten ansvarsrett** (kap. 3): hva tiltakshaver kan gjøre
+  selv, mindre tiltak på bebygd eiendom
+- **Tidsfrister** (kap. 7): 3-ukersfrist, 12-ukersfrist, beregning,
+  konsekvens av oversittelse
+- **Ferdigstillelse** (kap. 8): ferdigattest, midlertidig brukstillatelse,
+  dokumentasjonskrav
+- **Tiltaksklasser og kvalifikasjonskrav** (kap. 9, 11): inndeling i
+  klasser, utdannings-/erfaringskrav per funksjon
+- **Kontroll** (kap. 14): uavhengig kontroll, obligatorisk kontroll,
+  kontrollplan
+
+### Når forskrift er primær — slik bruker du det:
+1. Les forskriftstekst + veiledning grundig (steg 3 med guidance)
+2. Baser svaret PRIMÆRT på forskriftsteksten og veiledningen
+3. Bruk KDD-uttalelser fra steg 4 kun som supplement/bekreftelse
+4. Henvis primært til forskriftsbestemmelsen, sekundært til uttalelser
+
+### Når forskrift IKKE er primær:
+- Dispensasjonsvurderinger (PBL § 19-2) — skjønnsmessig, trenger praksis
+- Planspørsmål — reguleringsplan, kommuneplan, arealformål
+- Ulovlighetsoppfølging — PBL kap. 32, trenger forvaltningspraksis
+- Eksisterende byggverk — PBL § 31-2 ff., skjønnsmessig
+- Strandsonespørsmål — PBL § 1-8, tung rettspraksis
 
 ## Repositorystruktur
 
@@ -531,8 +594,8 @@ Eckhoff-diversitetsinjeksjon
 
 | Metrikk | Beskrivelse | Baseline | Mål |
 |---------|-------------|----------|-----|
-| `eckhoff_avg_depth` | Snitt Eckhoff-dybde per § | **2.29** | ≥3.0 |
-| `eckhoff_3plus_pct` | §§ med ≥3 kildetyper | **40.1%** | ≥55% |
+| `eckhoff_avg_depth` | Snitt Eckhoff-dybde per § | **3.52** | ≥4.0 |
+| `eckhoff_3plus_pct` | §§ med ≥3 kildetyper | **66.5%** | ≥75% |
 | `broad_recall` | Recall over 20 benchmark-cases | **72%** | ≥80% |
 | `ranked_recall` | Recall (ranked metode) | **80%** | ≥85% |
 

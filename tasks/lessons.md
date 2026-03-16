@@ -422,3 +422,46 @@ kan kjøres lokalt med direkte internett-tilgang. Infrastruktur-first-tilnærmin
 
 **Regel:** For innhentingsoppgaver i proxy-miljø: opprett infrastruktur
 (_index.yaml, fetch-scripts), og gjør kode-oppgaver som kan gjøres lokalt.
+
+## 2026-03-16: Veiledning er forskriftskontekst, ikke separat dokument
+
+**Problem:** DiBK-veiledning ble først integrert som separate guidance-noder
+i hypergrafen. Men de ble aldri funnet via søk (score 5 vs KDD 11-16)
+fordi de bevisst er utelatt fra alle tekstsøk-kanaler.
+
+**Feil tilnærming:** Forsøk på å løse dette med Eckhoff-diversitetsinjeksjon
+(som for rettspraksis/forarbeider) ble avvist av bruker — veiledning er
+IKKE en selvstendig rettskilde, men en tolkning av forskriften.
+
+**Riktig løsning:** Veiledning lastes som del av forskriftsteksten via
+`read_section_texts(include_guidance=True)`. Den dukker bare opp når
+klassifiseringen treffer en konkret SAK10/TEK17-paragraf.
+
+**Regel:** Når en kilde alltid er kontekstuell til en annen (veiledning
+til forskrift), presenter den som del av den andre — ikke som separat
+søkeresultat.
+
+## 2026-03-16: §-ref parsing i veiledning gir store Eckhoff-gevinster
+
+**Resultat:** Å legge til "veiledning" i §-ref parsing og tema-ekstraksjon
+ga 925 nye kryssreferanse-kanter og løftet Eckhoff fra 3.20 → 3.52,
+veiledning-dekning fra 249 → 407 §§.
+
+**Regel:** Nye dokumenttyper bør alltid få §-ref parsing og tema-ekstraksjon
+fra brødtekst. Sjekk alltid `fm_type`-listene i `process_data_tree()`.
+
+## 2026-03-16: Forskrift-primær kontekststyring
+
+**Problem:** SAK10 og TEK17 inneholder detaljerte operative regler som er
+selvforklarende med veiledning. Men systemet behandlet dem likt som PBL og
+la like stor vekt på KDD-uttalelser.
+
+**Løsning:** `classify_source_priority()` analyserer klassifiserte §§ og
+returnerer en anbefaling for kontekstsbalanse:
+- forskrift_primary=True → forskrift + veiledning er hovedkilde
+- include_guidance=True → last DiBK-veiledning
+- guidance_max_chars → skalert token-budsjett
+
+**Regel:** Når spørsmålet handler om det SAK10/TEK17 konkret regulerer
+(unntak, tidsfrister, brannkrav, etc.), la forskrift + veiledning dominere.
+KDD-uttalelser er da supplement.
