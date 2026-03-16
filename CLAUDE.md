@@ -80,14 +80,18 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    section_ids = parse_classification('["lov:sak10§4-1", "lov:pbl§20-5"]')
    priority = classify_source_priority(section_ids)
    # priority["forskrift_primary"] = True → forskrift + veiledning er hovedkilden
-   # priority["include_guidance"] = True → last DiBK-veiledning
-   # priority["guidance_max_chars"] = 3000-5000 avhengig av prioritet
+   # priority["include_guidance"] = True → kun True når forskrift er primær
+   # priority["max_chars"] = 20000 (forskrift-primær) / 12000 (PBL-primær)
+   # priority["guidance_max_chars"] = 5000 per § (kun når primær)
 
-   # Steg 3: Les full lovtekst for valgte §§ (~1000-4000 tokens)
+   # Steg 3: Les full lovtekst for valgte §§
+   # Forskrift-primær: 20k tegn med veiledning (~5k tokens)
+   # PBL-primær: 12k tegn uten veiledning (~3k tokens)
    law_text = read_section_texts(
        section_ids,
        include_guidance=priority["include_guidance"],
        guidance_max_chars=priority["guidance_max_chars"],
+       max_chars=priority["max_chars"],
    )
 
    # Steg 4: Slå opp i hypergrafen med de klassifiserte §§

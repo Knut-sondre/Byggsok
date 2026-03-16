@@ -908,26 +908,32 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
         sak10_primary_count + tek17_primary_count > 0
     )
 
-    # Guidance budget: more generous when forskrift is primary
+    # Guidance is ONLY loaded when forskrift is the primary source.
+    # When the question is about PBL (dispensasjon, strandsone, klage, etc.)
+    # with incidental SAK10/TEK17 references, guidance wastes token budget
+    # and displaces the PBL-text that actually matters.
     if forskrift_primary:
         guidance_max = 5000  # ~1500 tokens per section
+        max_chars = 20000   # larger budget to fit forskrift + guidance
         reason = (
             f"Forskrift-primært spørsmål ({primary_law.upper()}). "
             f"Forskriftstekst + DiBK-veiledning er hovedkilden."
         )
-    elif has_forskrift:
-        guidance_max = 3000  # standard
-        reason = (
-            f"Blandet spørsmål med forskrift-elementer. "
-            f"Veiledning inkluderes som supplement."
-        )
     else:
         guidance_max = 0
-        reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
+        max_chars = 12000   # standard budget for PBL-focused questions
+        if has_forskrift:
+            reason = (
+                f"PBL-primært spørsmål med forskrift-referanser. "
+                f"Ingen veiledning — forskriftstekst inkluderes uten veiledning."
+            )
+        else:
+            reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
 
     return {
-        "include_guidance": has_forskrift,
+        "include_guidance": forskrift_primary,
         "guidance_max_chars": guidance_max,
+        "max_chars": max_chars,
         "forskrift_primary": forskrift_primary,
         "primary_law": primary_law,
         "reason": reason,
