@@ -140,6 +140,90 @@ def load_structure(filepath):
     return sections
 
 
+def get_tek17_subpart(section):
+    """Return the roman numeral sub-part for TEK17 sections in chapters 11-15.
+
+    Chapters 11, 12, 13, and 15 use sub-parts (i, ii, iii, ...) in their
+    DiBK URLs. Other chapters do not.
+    """
+    # Map section number to sub-part based on TEK17 regulation structure
+    TEK17_SUBPARTS = {
+        # Chapter 11: Sikkerhet ved brann
+        "11-1": "i", "11-2": "i", "11-3": "i",
+        "11-4": "ii", "11-5": "ii",
+        "11-6": "iii", "11-7": "iii", "11-8": "iii", "11-9": "iii", "11-10": "iii",
+        "11-11": "iv", "11-12": "iv", "11-13": "iv", "11-14": "iv", "11-15": "iv",
+        "11-16": "v", "11-17": "v",
+        # Chapter 12: Planløsning og bygningsdeler
+        # I: Generelle krav (§§ 12-1 to 12-3)
+        # II: Inngangsparti, sikkerhet, kommunikasjonsvei, rom (§§ 12-4 to 12-12)
+        # III: Bygningsdeler (§§ 12-13 to 12-18)
+        "12-1": "i", "12-2": "i", "12-3": "i",
+        "12-4": "ii", "12-5": "ii",
+        "12-6": "ii", "12-7": "ii", "12-8": "ii", "12-9": "ii",
+        "12-10": "ii", "12-11": "ii", "12-12": "ii",
+        "12-13": "iii", "12-14": "iii", "12-15": "iii",
+        "12-16": "iii", "12-17": "iii", "12-18": "iii",
+        # Chapter 13: Inneklima og helse
+        # I: Ventilasjon (§§ 13-1 to 13-3)
+        # II: Termisk inneklima (§ 13-4)
+        # III: Stråling (§ 13-5)
+        # IV: Lyd og vibrasjoner (§ 13-6)
+        # V: Lys og utsyn (§§ 13-7, 13-8)
+        # VI: Fukt (§§ 13-9 to 13-15)
+        # VII: Rengjøring (§ 13-16)
+        "13-1": "i", "13-2": "i", "13-3": "i",
+        "13-4": "ii",
+        "13-5": "iii",
+        "13-6": "iv",
+        "13-7": "v", "13-8": "v",
+        "13-9": "vi", "13-10": "vi", "13-11": "vi", "13-12": "vi",
+        "13-13": "vi", "13-14": "vi", "13-15": "vi",
+        "13-16": "vii",
+        # Chapter 15: Installasjoner og anlegg
+        # I: Varme- og kjøleanlegg (§§ 15-1 to 15-4)
+        # II: Innvendige vann- og avløpsinstallasjoner (§§ 15-5, 15-6)
+        # III: Utvendige vann- og avløpsanlegg (§§ 15-7, 15-8)
+        # IV: Løfteinnretninger (§§ 15-9 to 15-15)
+        "15-1": "i", "15-2": "i", "15-3": "i", "15-4": "i",
+        "15-5": "ii", "15-6": "ii",
+        "15-7": "iii", "15-8": "iii",
+        "15-9": "iv", "15-10": "iv", "15-11": "iv",
+        "15-12": "iv", "15-13": "iv", "15-14": "iv", "15-15": "iv",
+    }
+    return TEK17_SUBPARTS.get(section)
+
+
+def get_sak10_part(chapter):
+    """Return the DiBK part number for a SAK10 chapter.
+
+    SAK10 has 5 parts on dibk.no:
+      Del 1: Kap 1 (Generelle bestemmelser)
+      Del 2: Kap 2-8 (Søknadsplikt, innhold i og behandling av søknader)
+      Del 3: Kap 9-13 (Kvalifikasjoner og ansvar)
+      Del 4: Kap 14-16 (Kontroll, tilsyn og overtredelsesgebyr)
+      Del 5: Kap 17-20 (Diverse bestemmelser)
+    """
+    chap_num = int(chapter)
+    if chap_num <= 1:
+        return 1
+    elif chap_num <= 8:
+        return 2
+    elif chap_num <= 13:
+        return 3
+    elif chap_num <= 16:
+        return 4
+    else:
+        return 5
+
+
+## Known non-standard DiBK URLs (slug-based instead of number-based)
+SAK10_SPECIAL_URLS = {
+    "4-4": "https://www.dibk.no/regelverk/sak/2/4/-4-4.-unntak-for-nodvendige-sikringstiltak-etter-akutte-hendelser",
+    "16-4": "https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr",
+}
+
+
 def build_url(regulation, chapter, section):
     """Build DiBK URL for a specific section."""
     config = DIBK_URLS[regulation]
@@ -147,19 +231,18 @@ def build_url(regulation, chapter, section):
 
     if regulation == "tek17":
         # TEK17: /regelverk/byggteknisk-forskrift-tek17/{kap}/{paragraf}
-        # Kap-nummer er første del av section (f.eks. "7" fra "7-2")
+        # Chapters 11, 12, 13, 15 have sub-parts: /{kap}/{sub-part}/{paragraf}
         chap = section.split("-")[0]
+        subpart = get_tek17_subpart(section)
+        if subpart:
+            return f"{base}/{chap}/{subpart}/{section}"
         return f"{base}/{chap}/{section}"
     elif regulation == "sak10":
+        # Some SAK10 sections have non-standard slug-based URLs
+        if section in SAK10_SPECIAL_URLS:
+            return SAK10_SPECIAL_URLS[section]
         # SAK10: /regelverk/sak/{del}/{kapittel}/{paragraf}
-        # SAK10 har deler — del 1 (kap 1-3), del 2 (kap 4-5), del 3 (kap 6-16)
-        chap_num = int(chapter)
-        if chap_num <= 3:
-            part = 1
-        elif chap_num <= 5:
-            part = 2
-        else:
-            part = 3
+        part = get_sak10_part(chapter)
         return f"{base}/{part}/{chapter}/{section}"
 
     return None
