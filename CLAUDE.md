@@ -76,12 +76,16 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    # Hver § vises med tittel, kryssreferanser og nøkkelord.
 
    # Steg 3: Les full lovtekst for valgte §§ (~1000-2000 tokens)
+   # include_guidance=True henger DiBK-veiledning på SAK10/TEK17-§§
+   # slik at du får både forskriftskrav OG praktisk tolkning.
+   # PBL-§§ får aldri veiledning (kun SAK10/TEK17).
    law_text = read_section_texts([
-       "lov:pbl§1-7", "lov:pbl§12-15", "lov:pbl§12-4"
-   ])
+       "lov:pbl§1-7", "lov:pbl§12-15", "lov:sak10§4-1"
+   ], include_guidance=True)
 
    # Les lovteksten — den gir deg den juridiske substansen
-   # du trenger for å svare presist.
+   # du trenger for å svare presist. For SAK10/TEK17 inkluderer
+   # den også DiBK-veiledningen som forklarer kravene i praksis.
 
    # Steg 4: Slå opp i hypergrafen med de klassifiserte §§
    section_ids = parse_classification('["lov:pbl§1-7", "lov:pbl§12-15"]')
@@ -102,8 +106,11 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    kryssreferanser (§-refs fra lovteksten) og nøkkelord (f.eks.
    «vesentlige virkninger», «plankrav»). Her velger du spesifikke §§.
 
-   **Steg 3** leser selve lovteksten for de valgte §§. Dette gir deg
-   juridisk substans — ikke bare titler. Totalt token-budsjett: ≤5000.
+   **Steg 3** leser selve lovteksten for de valgte §§. Med
+   `include_guidance=True` inkluderes også DiBK-veiledningen for
+   SAK10/TEK17-§§ — dette gir forskriftskravet OG den praktiske
+   tolkningen i ett steg. PBL-§§ får aldri veiledning.
+   Totalt token-budsjett: ≤5000.
 
    **Steg 4** bruker `resolve_question_broad()` som før, med tre
    parallelle oppdagelseskanaler:

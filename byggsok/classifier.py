@@ -399,19 +399,58 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
     return "\n".join(lines)
 
 
+def _load_guidance_text(law_id: str, sec_num: str, max_chars: int = 3000) -> str:
+    """Load DiBK guidance text for a SAK10/TEK17 section.
+
+    Returns truncated guidance body, or empty string if not available.
+    Only relevant for SAK10 and TEK17 (not PBL).
+    """
+    if law_id not in ("sak10", "tek17"):
+        return ""
+    guidance_path = DATA_DIR / "veileder" / law_id / f"{law_id}-{sec_num}.md"
+    if not guidance_path.exists():
+        return ""
+    text = guidance_path.read_text(encoding="utf-8")
+    # Strip YAML frontmatter
+    parts = text.split("---", 2)
+    body = parts[2].strip() if len(parts) >= 3 else text
+    # Remove chapter header line (e.g. "Kapittel 4 Tiltak som...")
+    body = re.sub(r"^Kapittel \d+\S*\s.*\n+", "", body)
+    # Remove section header (already shown in regulation text)
+    body = re.sub(r"^##\s*§\s*\S+\..*\n+", "", body)
+    body = body.strip()
+    if not body:
+        return ""
+    if len(body) <= max_chars:
+        return body
+    # Truncate at sentence boundary near max_chars
+    cut = body[:max_chars].rfind(". ")
+    if cut > max_chars // 2:
+        return body[: cut + 1] + f"\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
+    return body[:max_chars] + f"…\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
+
+
 def read_section_texts(
     section_ids: list[str],
     *,
     max_chars: int = 12000,
+    include_guidance: bool = False,
+    guidance_max_chars: int = 3000,
 ) -> str:
     """Read full legal text for selected sections (stage 3).
 
     Reads from lovdata_cache and concatenates, respecting a character budget.
     Prioritises sections in the order given (most important first).
 
+    When include_guidance=True, appends DiBK guidance text for SAK10/TEK17
+    sections directly after the regulation text. This gives the reader both
+    the legal requirement and DiBK's official interpretation in one view.
+
     Args:
         section_ids: List like ["lov:pbl§1-7", "lov:pbl§12-15"]
         max_chars: Maximum total characters (default 12000 ≈ 3500 tokens)
+        include_guidance: Append DiBK guidance for SAK10/TEK17 sections
+        guidance_max_chars: Max chars per section's guidance text (default 3000)
 
     Returns:
         Formatted string with full legal text per section.
@@ -441,6 +480,13 @@ def read_section_texts(
             continue
 
         entry = f"§ {sec_num} {title} ({law_id.upper()}):\n{ft}"
+
+        # Append DiBK guidance for SAK10/TEK17 sections
+        if include_guidance:
+            guidance = _load_guidance_text(law_id, sec_num, guidance_max_chars)
+            if guidance:
+                entry += f"\n\n— DiBK veiledning til § {sec_num} —\n{guidance}"
+
         if chars_used + len(entry) > max_chars:
             # Try to fit a truncated version
             remaining = max_chars - chars_used - 100
