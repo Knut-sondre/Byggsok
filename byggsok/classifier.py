@@ -399,19 +399,58 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
     return "\n".join(lines)
 
 
+def _load_guidance_text(law_id: str, sec_num: str, max_chars: int = 3000) -> str:
+    """Load DiBK guidance text for a SAK10/TEK17 section.
+
+    Returns truncated guidance body, or empty string if not available.
+    Only relevant for SAK10 and TEK17 (not PBL).
+    """
+    if law_id not in ("sak10", "tek17"):
+        return ""
+    guidance_path = DATA_DIR / "veileder" / law_id / f"{law_id}-{sec_num}.md"
+    if not guidance_path.exists():
+        return ""
+    text = guidance_path.read_text(encoding="utf-8")
+    # Strip YAML frontmatter
+    parts = text.split("---", 2)
+    body = parts[2].strip() if len(parts) >= 3 else text
+    # Remove chapter header line (e.g. "Kapittel 4 Tiltak som...")
+    body = re.sub(r"^Kapittel \d+\S*\s.*\n+", "", body)
+    # Remove section header (already shown in regulation text)
+    body = re.sub(r"^##\s*§\s*\S+\..*\n+", "", body)
+    body = body.strip()
+    if not body:
+        return ""
+    if len(body) <= max_chars:
+        return body
+    # Truncate at sentence boundary near max_chars
+    cut = body[:max_chars].rfind(". ")
+    if cut > max_chars // 2:
+        return body[: cut + 1] + f"\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
+    return body[:max_chars] + f"…\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
+
+
 def read_section_texts(
     section_ids: list[str],
     *,
     max_chars: int = 12000,
+    include_guidance: bool = False,
+    guidance_max_chars: int = 3000,
 ) -> str:
     """Read full legal text for selected sections (stage 3).
 
     Reads from lovdata_cache and concatenates, respecting a character budget.
     Prioritises sections in the order given (most important first).
 
+    When include_guidance=True, appends DiBK guidance text for SAK10/TEK17
+    sections directly after the regulation text. This gives the reader both
+    the legal requirement and DiBK's official interpretation in one view.
+
     Args:
         section_ids: List like ["lov:pbl§1-7", "lov:pbl§12-15"]
         max_chars: Maximum total characters (default 12000 ≈ 3500 tokens)
+        include_guidance: Append DiBK guidance for SAK10/TEK17 sections
+        guidance_max_chars: Max chars per section's guidance text (default 3000)
 
     Returns:
         Formatted string with full legal text per section.
@@ -441,6 +480,13 @@ def read_section_texts(
             continue
 
         entry = f"§ {sec_num} {title} ({law_id.upper()}):\n{ft}"
+
+        # Append DiBK guidance for SAK10/TEK17 sections
+        if include_guidance:
+            guidance = _load_guidance_text(law_id, sec_num, guidance_max_chars)
+            if guidance:
+                entry += f"\n\n— DiBK veiledning til § {sec_num} —\n{guidance}"
+
         if chars_used + len(entry) > max_chars:
             # Try to fit a truncated version
             remaining = max_chars - chars_used - 100
@@ -763,6 +809,139 @@ def parse_classification(text: str) -> list[str]:
     """
     valid_ids = _valid_section_ids()
     return _parse_response(text, valid_ids)
+
+
+# ---------------------------------------------------------------------------
+# Source-priority detection: when should SAK10/TEK17 dominate context?
+# ---------------------------------------------------------------------------
+
+# SAK10 chapters where the forskrift + veiledning is the definitive source.
+# These chapters contain detailed operative rules that rarely need
+# supplementary KDD-uttalelser to answer questions.
+_SAK10_PRIMARY_CHAPTERS: set[int] = {
+    2,   # søknadspliktige tiltak — detaljerte regler for hva som krever søknad
+    3,   # tiltak tiltakshaver kan forestå — hva du kan gjøre selv
+    4,   # unntak fra byggesaksbehandling — garasje, uthus, tilbygg, avstand
+    5,   # søknad og dokumentasjon — krav til innhold, nabovarsling
+    7,   # tidsfrister — 3-uker, 12-uker, beregning, oversittelse
+    8,   # ferdigstillelse — ferdigattest, midlertidig brukstillatelse
+    9,   # foretak og tiltaksklasser — inndeling, krav
+    11,  # utdanning og praksis — kvalifikasjonskrav per rolle
+    14,  # kontroll av tiltak — uavhengig kontroll, obligatorisk kontroll
+}
+
+# TEK17 chapters where forskrift + veiledning is definitive.
+# ALL TEK17 chapters are primary for their subject matter — TEK17 IS
+# the definitive source for technical building requirements.
+_TEK17_PRIMARY_CHAPTERS: set[int] = set(range(1, 19))  # kap 1-18
+
+
+def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
+    """Determine whether SAK10/TEK17 should dominate the context.
+
+    Analyzes classified section IDs and returns a recommendation for
+    how to configure the query — specifically whether to load DiBK
+    guidance and whether to increase the forskrift token budget.
+
+    Args:
+        section_ids: Classified sections like ["lov:sak10§4-1", "lov:pbl§20-5"]
+
+    Returns:
+        dict with keys:
+        - include_guidance: bool — load DiBK veiledning alongside forskrift
+        - guidance_max_chars: int — per-section char budget for guidance
+        - forskrift_primary: bool — SAK10/TEK17 is the primary source
+        - primary_law: str|None — "sak10", "tek17", or None
+        - reason: str — human-readable explanation
+    """
+    sak10_sections: list[str] = []
+    tek17_sections: list[str] = []
+    pbl_sections: list[str] = []
+    sak10_primary_count = 0
+    tek17_primary_count = 0
+
+    for sid in section_ids:
+        bare = sid.replace("lov:", "")
+        if "§" not in bare:
+            continue
+        law_id, sec_num = bare.split("§", 1)
+        # Extract chapter number from section (e.g. "4-1" → 4)
+        ch_match = re.match(r"(\d+)", sec_num)
+        if not ch_match:
+            continue
+        ch_num = int(ch_match.group(1))
+
+        if law_id == "sak10":
+            sak10_sections.append(sec_num)
+            if ch_num in _SAK10_PRIMARY_CHAPTERS:
+                sak10_primary_count += 1
+        elif law_id == "tek17":
+            tek17_sections.append(sec_num)
+            if ch_num in _TEK17_PRIMARY_CHAPTERS:
+                tek17_primary_count += 1
+        elif law_id == "pbl":
+            pbl_sections.append(sec_num)
+
+    total = len(section_ids)
+    forskrift_count = len(sak10_sections) + len(tek17_sections)
+
+    # Decision logic:
+    # 1. If majority of classified sections are in SAK10/TEK17 primary chapters
+    #    → forskrift is the primary source
+    # 2. If any SAK10/TEK17 sections are present → load guidance
+    # 3. Guidance char budget scales with how primary the forskrift is
+
+    has_forskrift = forskrift_count > 0
+    forskrift_majority = total > 0 and forskrift_count >= total * 0.5
+
+    # Determine which forskrift is primary
+    primary_law = None
+    if tek17_primary_count > sak10_primary_count:
+        primary_law = "tek17"
+    elif sak10_primary_count > 0:
+        primary_law = "sak10"
+    elif tek17_primary_count > 0:
+        primary_law = "tek17"
+
+    # If forskrift sections dominate, this is a forskrift-primary question
+    forskrift_primary = forskrift_majority and (
+        sak10_primary_count + tek17_primary_count > 0
+    )
+
+    # Guidance is loaded whenever any SAK10/TEK17 section is classified.
+    # It never displaces other text — if the entry (forskrift + guidance)
+    # exceeds max_chars, the fallback strips guidance and keeps the
+    # forskrift text. So guidance is always purely additive.
+    #
+    # When forskrift is primary, we increase max_chars to 20000 so that
+    # 3-4 sections can fit with full guidance text.
+    if forskrift_primary:
+        guidance_max = 5000  # ~1500 tokens per section
+        max_chars = 20000   # larger budget to fit forskrift + guidance
+        reason = (
+            f"Forskrift-primært spørsmål ({primary_law.upper()}). "
+            f"Forskriftstekst + DiBK-veiledning er hovedkilden."
+        )
+    elif has_forskrift:
+        guidance_max = 3000  # standard
+        max_chars = 12000
+        reason = (
+            f"Blandet spørsmål med forskrift-elementer. "
+            f"Veiledning inkluderes som supplement."
+        )
+    else:
+        guidance_max = 0
+        max_chars = 12000
+        reason = "Kun PBL-spørsmål. Ingen veiledning relevant."
+
+    return {
+        "include_guidance": has_forskrift,
+        "guidance_max_chars": guidance_max,
+        "max_chars": max_chars,
+        "forskrift_primary": forskrift_primary,
+        "primary_law": primary_law,
+        "reason": reason,
+    }
 
 
 def classify(

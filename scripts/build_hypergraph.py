@@ -1225,8 +1225,8 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             related_refs = fm.get("related", [])
             section_ids = _resolve_related_to_section_ids(related_refs)
 
-            # Parse §-references from body text for rettspraksis and forarbeider
-            if fm_type in ("rettspraksis", "forarbeid"):
+            # Parse §-references from body text for rettspraksis, forarbeider and veiledning
+            if fm_type in ("rettspraksis", "forarbeid", "veiledning"):
                 text_refs = _extract_document_section_refs(body)
                 existing = set(section_ids)
                 added_from_text = 0
@@ -1298,10 +1298,10 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
 
             # Build theme node IDs from topics
             theme_ids_raw = []
-            if fm_type in ("rettspraksis", "rundskriv", "forarbeid"):
+            if fm_type in ("rettspraksis", "rundskriv", "forarbeid", "veiledning"):
                 seen_themes = set()
                 for topic in (fm.get("topics", []) or []):
-                    if fm_type in ("rundskriv", "forarbeid"):
+                    if fm_type in ("rundskriv", "forarbeid", "veiledning"):
                         tid = KDD_TOPIC_TO_THEME.get(topic)
                         if tid is None:
                             continue
