@@ -1,4 +1,4 @@
-# Pickup-prompt: Rettskildeinnhenting (Sesjon 15)
+# Pickup-prompt: DiBK-veiledning integrert (Sesjon 16)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,35 +10,78 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 14)
+## Hva er gjort (sesjon 15-16)
 
-### Rettskildeanalyse — nye kilder identifisert
+### DiBK-veiledninger integrert i hypergrafen
 
-Research av tilgjengelige offentlige rettskilder for å forbedre
-Eckhoff-dekning. 6 kilder prioritert etter lavt arbeid først.
-Full analyse: research/rettskilder-analyse-2026-03-15.md
+200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) er konvertert fra
+data/incoming/ til data/veileder/ og integrert i hypergrafen som
+ny kildetype "guidance". Veiledning er KUN tilgjengelig via
+graf-traversering fra konkrete §§ — ikke via tekstsøk (BM25/keyword/
+embedding). Dette sikrer at veiledning ikke flommer kontekst.
 
-### Infrastruktur opprettet
+### Eckhoff-løft
+
+| Metrikk | Før | Etter |
+|---------|-----|-------|
+| Eckhoff snittdybde | 2.69 | **3.20** |
+| §§ med ≥3 kildetyper | 49.9% | **59.5%** |
+| §§ med 0 kildetyper | 35 | **7** |
+| Veiledning-dekning | 0 §§ | **249 §§** |
+
+### Infrastruktur opprettet (sesjon 14)
 
 - `data/incoming/` — mappe for rå ustrukturert data
 - `data/incoming/INNHENTINGSPROMPTER.md` — ferdige prompter per kilde
-- CLAUDE.md oppdatert med incoming-workflow
-- TASKS.md oppdatert med ny rettskildeseksjon
+- `scripts/convert_dibk_guidance.py` — konverteringsskript for DiBK
 
-### Nåværende metrikker
+### Bug-fix: lookup_document() type guard
 
-| Metrikk | Verdi |
-|---------|-------|
-| Eckhoff snittdybde | 2.69 (mål: ≥3.0) |
-| §§ med ≥3 kildetyper | 49.9% (mål: ≥55%) |
-| eckhoff_score (judge) | ~0.677 |
-| recall | ~0.985 |
+Utvidet `lookup_document()` i hypergraph_query.py til å håndtere
+alle dokumenttyper (guidance, court_ruling, etc.) og data-tree ID-format.
 
 ---
 
 ## OPPGAVER (prioritert rekkefølge)
 
-### 1. Hent Prop. 115 L (2024-2025) [LAVT ARBEID, HØY IMPACT]
+### 1. §-referanse-parsing for veiledning [LAVT ARBEID, HØY IMPACT]
+
+Veiledningstekster refererer ofte til andre §§ (f.eks. SAK10 § 4-1
+nevner PBL § 20-5, § 29-4, § 30-4). Parsing av disse ville skapt
+~300-500 nye kryssreferanse-kanter i hypergrafen.
+
+**Oppgave:**
+1. I `scripts/build_hypergraph.py`, linje ~1228: legg til `"veiledning"`
+   i listen over typer som får §-referanse-parsing fra brødtekst:
+   `if fm_type in ("rettspraksis", "forarbeid", "veiledning"):`
+2. Rebuild hypergraf og mål antall nye kanter
+3. Sjekk at kryssreferansene er korrekte (stikkprøve 5 filer)
+
+### 2. Tema-ekstraksjon for veiledning [LAVT ARBEID, MIDDELS IMPACT]
+
+Veiledninger bør tagges med temaer (soknadsplikt, dispensasjon, etc.)
+for bedre graf-oppslag.
+
+**Oppgave:**
+1. I `scripts/build_hypergraph.py`, linje ~1298: legg til `"veiledning"`
+   i listen over typer som får tema-ekstraksjon:
+   `if fm_type in ("rettspraksis", "rundskriv", "forarbeid", "veiledning"):`
+2. Rebuild og sjekk at veiledninger får relevante temaer
+
+### 3. Hent manglende TEK17-veiledningsfiler [LAVT ARBEID]
+
+34 TEK17-filer mangler fra incoming (kap. 12-15 delvis):
+- tek17-12-12 til tek17-12-18 (7 filer)
+- tek17-13-1 til tek17-13-16 (16 filer)
+- tek17-14-1 til tek17-14-5 (5 filer)
+- tek17-15-1 til tek17-15-6 (6 filer)
+
+**Oppgave:**
+1. Hent manglende filer fra dibk.no
+2. Kjør convert_dibk_guidance.py på nytt
+3. Rebuild hypergraf
+
+### 4. Hent Prop. 115 L (2024-2025) [LAVT ARBEID, HØY IMPACT]
 
 Nyeste lovendring i PBL, vedtatt juni 2025. 48 endrede paragrafer.
 Helt fraværende fra systemet — kritisk for gjeldende rett.
@@ -54,52 +97,34 @@ Kilde: https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/
 
 Se fullstendig prompt i data/incoming/INNHENTINGSPROMPTER.md
 
-### 2. Hent KDD Lovkommentar til plandelen [LAVT-MIDDELS ARBEID]
+### 5. Hent KDD Lovkommentar til plandelen [LAVT-MIDDELS ARBEID]
 
 Gratis kommentarutgave fra KDD (2022), dekker alle ~150 plandel-§§.
 
 Kilde: https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/
 
-**Oppgave:**
-1. Hent kapittelvis fra regjeringen.no
-2. Lagre i data/incoming/lovkommentar-plandelen/
-3. Strukturer til data/lovkommentar/ (ny mappe)
-4. Rebuild og mål
-
-### 3. Hent nye KDD-uttalelser 2024-2025 [LAVT ARBEID]
+### 6. Hent nye KDD-uttalelser 2024-2025 [LAVT ARBEID]
 
 Estimert 30-60 nye uttalelser vi mangler.
 
-**Oppgave:**
-1. List uttalelser på regjeringen.no (PBL + SAK10 + TEK17)
-2. Sammenlign med eksisterende i data/tolkningsuttalelser/kdd/
-3. Hent manglende → data/incoming/kdd-2024-2025/
-4. Strukturer til data/tolkningsuttalelser/kdd/{tema}/
-
-### 4. Hent nye Sivilombudet-uttalelser 2024-2025 [LAVT ARBEID]
+### 7. Hent nye Sivilombudet-uttalelser 2024-2025 [LAVT ARBEID]
 
 Estimert 20-40 nye uttalelser.
 
-**Oppgave:**
-1. List uttalelser på sivilombudet.no
-2. Sammenlign med eksisterende
-3. Hent manglende → data/incoming/sivilombudet-2024-2025/
-4. Strukturer til data/tolkningsuttalelser/sivilombudet/
+---
 
-### 5. Rettspraksis-kanter fra frontmatter [FRA FORRIGE SESJON]
+## DiBK-veiledning: Arkitekturvalg
 
-54 rettspraksis-noder har 0 hyperkanter. Frontmatter har `related`-felt
-som ikke brukes av build_hypergraph.py.
+Viktig kontekst for fremtidige endringer:
 
-**Oppgave:** Utvid build_hypergraph.py til å opprette kanter fra
-rettspraksis `related`-felt.
-
-### 6. DiBK TEK17/SAK10 veiledninger [MIDDELS ARBEID, VELDIG HØY IMPACT]
-
-Når lavt-arbeid-kilder er innhentet, gå videre med:
-- DiBK TEK17 veiledning (~133 §§)
-- DiBK SAK10 veiledning (~104 §§)
-OBS: dibk.no kan blokkere direkte fetch — PDF-alternativ finnes.
+- **Kun graf-traversering**: Guidance er bevisst utelatt fra
+  `_SEARCHABLE_TYPES`, `_BM25_TYPES`, `_EMB_TYPES` i hypergraph_query.py
+- **Relasjon "veileder"**: Brukt for guidance → § kobling (vekt 1)
+- **Eckhoff-nivå**: guidance teller som eget Eckhoff-nivå i diagnose
+- **Ingen Eckhoff-boost/injeksjon**: Guidance er IKKE i `_ECKHOFF_BOOST`
+  eller `_ECKHOFF_TYPES` — dette er by design
+- **Hvis recall for tekniske spørsmål er dårlig**: Vurder å legge
+  guidance inn i BM25 med lav vekt for utvalgte kapitler (TEK17 5-7, 11)
 
 ---
 
@@ -130,23 +155,28 @@ OBS: dibk.no kan blokkere direkte fetch — PDF-alternativ finnes.
 
 | Fil | Innhold |
 |-----|---------|
+| `data/veileder/sak10/` | 101 strukturerte SAK10-veiledninger |
+| `data/veileder/tek17/` | 99 strukturerte TEK17-veiledninger |
+| `scripts/convert_dibk_guidance.py` | Konverterer incoming → veileder |
+| `scripts/build_hypergraph.py` | Bygger hypergraf (DATA_SCAN_DIRS inkl. veileder) |
+| `scripts/diagnose_hypergraph.py` | Eckhoff-metrikker (inkl. guidance-nivå) |
 | `data/incoming/INNHENTINGSPROMPTER.md` | Fullstendige prompter per kilde |
-| `data/incoming/README.md` | Workflow for incoming-data |
 | `research/rettskilder-analyse-2026-03-15.md` | Full analyse av kilder |
-| `data/pbl_20_1_bokstav_mapping.yaml` | Doc → bokstav mapping (173 docs) |
-| `scripts/build_hypergraph.py` | Bygger hypergraf |
 | `scripts/eckhoff_judge.py` | Evaluering |
 | `tasks/lessons.md` | Lessons learned |
 
-## Lessons learned (sesjon 14)
+## Lessons learned (sesjon 15-16)
 
-1. **Lavt arbeid først** — prioriter kilder som er enkle å hente og
-   strukturere (regjeringen.no HTML) over kilder som krever scraping
-   (dibk.no med 403-blokkering).
-2. **incoming/ som mellomledd** — rå data hentes først, struktureres
+1. **Graf-traversering er nok for veiledning** — DiBK-veiledning trenger
+   ikke tekstsøk. Graf-traversering fra klassifiserte §§ gir presis
+   oppdagelse uten kontekst-flood.
+2. **lookup_document() type guard** — Nye nodetyper MÅ legges til i
+   type-sjekker i query-laget (lookup_document, lookup_source). Ellers
+   blokkeres CLI og andre oppslag.
+3. **Eckhoff-effekten av veiledning er stor** — 200 filer løftet
+   snittdybden fra 2.69 til 3.20 (+0.51) og ≥3 fra 49.9% til 59.5%.
+4. **incoming/ som mellomledd** — rå data hentes først, struktureres
    etterpå. Unngår å miste data ved feil i struktureringen.
-3. **KDD Lovkommentar er en gullgruve** — gratis kommentarutgave som
-   syntetiserer flere Eckhoff-nivåer. Oversett i tidligere sesjoner.
-4. **Prop. 115 L mangler** — 48 PBL-§§ endret juni 2025, kritisk
-   for korrekte svar om gjeldende rett.
+5. **Prop. 115 L mangler fortsatt** — 48 PBL-§§ endret juni 2025,
+   kritisk for korrekte svar om gjeldende rett.
 ```

@@ -395,9 +395,16 @@ class HypergraphQuery:
         Supports legacy PBL IDs (e.g. "08_2303-11") by falling back to
         a reference-based reverse lookup when the direct ID is not found.
         """
+        _DOC_TYPES = {"document", "guidance", "court_ruling", "preparatory_work", "circular", "topic_guide"}
         doc_id = self._resolve_doc_id(doc_id) or doc_id
         node = self._nodes_by_id.get(doc_id)
-        if not node or node["type"] != "document":
+        # Fallback: data-tree docs use "data:" prefix, not "dok:"
+        if not node:
+            candidate = doc_id.replace("dok:", "data:", 1) if doc_id.startswith("dok:") else f"data:{doc_id}"
+            node = self._nodes_by_id.get(candidate)
+            if node:
+                doc_id = candidate
+        if not node or node.get("type") not in _DOC_TYPES:
             return None
 
         result = dict(node)

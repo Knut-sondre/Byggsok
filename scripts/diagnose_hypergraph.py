@@ -156,6 +156,7 @@ ECKHOFF_LEVELS = {
     "court_ruling": "rettspraksis",
     "document": "forvaltningspraksis",    # KDD + Sivilombudet
     "circular": "rundskriv",
+    "guidance": "veiledning",
 }
 
 
