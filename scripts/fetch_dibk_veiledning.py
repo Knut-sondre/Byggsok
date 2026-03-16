@@ -217,6 +217,13 @@ def get_sak10_part(chapter):
         return 5
 
 
+## Known non-standard DiBK URLs (slug-based instead of number-based)
+SAK10_SPECIAL_URLS = {
+    "4-4": "https://www.dibk.no/regelverk/sak/2/4/-4-4.-unntak-for-nodvendige-sikringstiltak-etter-akutte-hendelser",
+    "16-4": "https://www.dibk.no/regelverk/sak/4/16/-16-4-krav-til-innhold-i-varsel-om-overtredelsesgebyr",
+}
+
+
 def build_url(regulation, chapter, section):
     """Build DiBK URL for a specific section."""
     config = DIBK_URLS[regulation]
@@ -231,6 +238,9 @@ def build_url(regulation, chapter, section):
             return f"{base}/{chap}/{subpart}/{section}"
         return f"{base}/{chap}/{section}"
     elif regulation == "sak10":
+        # Some SAK10 sections have non-standard slug-based URLs
+        if section in SAK10_SPECIAL_URLS:
+            return SAK10_SPECIAL_URLS[section]
         # SAK10: /regelverk/sak/{del}/{kapittel}/{paragraf}
         part = get_sak10_part(chapter)
         return f"{base}/{part}/{chapter}/{section}"
