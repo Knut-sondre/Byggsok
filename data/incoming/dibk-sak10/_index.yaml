@@ -1,0 +1,421 @@
+# DiBK veiledning til SAK10
+# Hentet 2026-03-16
+regulation: sak10
+total_sections: 104
+fetched: 101
+failed: 3
+
+sections:
+  - section: "1-1"
+    title: "Formål"
+    file: sak10-1-1.md
+    status: fetched
+  - section: "1-2"
+    title: "Definisjoner"
+    file: sak10-1-2.md
+    status: fetched
+  - section: "1-3"
+    title: "Opplysningsplikt"
+    file: sak10-1-3.md
+    status: fetched
+  - section: "1-4"
+    title: "Virkeområdet for bestemmelser som omhandler utvalgte naturtyper"
+    file: sak10-1-4.md
+    status: fetched
+  - section: "2-1"
+    title: "Varig og tidsbestemt bruksendring"
+    file: sak10-2-1.md
+    status: fetched
+  - section: "2-2"
+    title: "Oppdeling av boenhet"
+    file: sak10-2-2.md
+    status: fetched
+  - section: "3-1"
+    title: "Mindre tiltak på bebygd eiendom"
+    file: sak10-3-1.md
+    status: fetched
+  - section: "3-2"
+    title: "Alminnelige driftsbygninger i landbruket"
+    file: sak10-3-2.md
+    status: fetched
+  - section: "4-1"
+    title: "Tiltak som ikke krever søknad og tillatelse"
+    file: sak10-4-1.md
+    status: fetched
+  - section: "4-2"
+    title: "Unntak for plassering av særskilt bygning, konstruksjon eller anlegg"
+    file: sak10-4-2.md
+    status: fetched
+  - section: "4-3"
+    title: "Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover"
+    file: sak10-4-3.md
+    status: fetched
+  - section: "4-4"
+    title: "Unntak for nødvendige sikringstiltak etter akutte hendelser"
+    file: sak10-4-4.md
+    status: fetched
+  - section: "5-1"
+    title: "Generelle krav til søknad, erklæring om ansvarsrett og dokumentasjon"
+    file: sak10-5-1.md
+    status: fetched
+  - section: "5-2"
+    title: "Varsel til naboer og gjenboere"
+    file: sak10-5-2.md
+    status: fetched
+  - section: "5-3"
+    title: "Gjennomføringsplan"
+    file: sak10-5-3.md
+    status: fetched
+  - section: "5-4"
+    title: "Opplysninger som skal gis ved søknad om tillatelse til tiltak"
+    file: sak10-5-4.md
+    status: fetched
+  - section: "5-5"
+    title: "Dokumentasjon som skal foreligge i tiltaket"
+    file: sak10-5-5.md
+    status: fetched
+  - section: "6-1"
+    title: "Forhåndskonferanse"
+    file: sak10-6-1.md
+    status: fetched
+  - section: "6-2"
+    title: "Den kommunale bygningsmyndighetens samordningsplikt"
+    file: sak10-6-2.md
+    status: fetched
+  - section: "6-3"
+    title: "Plassering av tiltak"
+    file: sak10-6-3.md
+    status: fetched
+  - section: "6-4"
+    title: "Rammetillatelse"
+    file: sak10-6-4.md
+    status: fetched
+  - section: "6-5"
+    title: "(Opphevet)"
+    file: sak10-6-5.md
+    status: fetched
+  - section: "6-6"
+    title: "Rapportering til andre myndigheter"
+    file: sak10-6-6.md
+    status: fetched
+  - section: "6-7"
+    title: "Mulighet for bruk av ansvarlige foretak i tiltak etter plan- og bygningsloven § 20-4"
+    file: sak10-6-7.md
+    status: fetched
+  - section: "6-8"
+    title: "Selvbygger"
+    file: sak10-6-8.md
+    status: fetched
+  - section: "6-9"
+    title: "Vedtak om å frata ansvarsrett"
+    file: sak10-6-9.md
+    status: fetched
+  - section: "7-1"
+    title: "Tidsfrister for kommunens og klageinstansens saksbehandling"
+    file: sak10-7-1.md
+    status: fetched
+  - section: "7-2"
+    title: "Beregning av tidsfrister"
+    file: sak10-7-2.md
+    status: fetched
+  - section: "7-3"
+    title: "Kommunens og klageinstansens adgang til ensidig fristforlengelse"
+    file: sak10-7-3.md
+    status: fetched
+  - section: "7-4"
+    title: "Tidsfrister ved søknad som kun gjelder dispensasjon"
+    file: sak10-7-4.md
+    status: fetched
+  - section: "7-5"
+    title: "Tidsfrist for statlige og regionale myndigheters saksbehandling"
+    file: sak10-7-5.md
+    status: fetched
+  - section: "7-6"
+    title: "Gebyrbortfall ved kommunens fristoverskridelse"
+    file: sak10-7-6.md
+    status: fetched
+  - section: "8-1"
+    title: "Ferdigstillelse av tiltak"
+    file: sak10-8-1.md
+    status: fetched
+  - section: "8-2"
+    title: "Overlevering av dokumentasjon for forvaltning, drift og vedlikehold"
+    file: sak10-8-2.md
+    status: fetched
+  - section: "9-1"
+    title: "Generelle krav"
+    file: sak10-9-1.md
+    status: fetched
+  - section: "9-2"
+    title: "Krav til foretak"
+    file: sak10-9-2.md
+    status: fetched
+  - section: "9-3"
+    title: "Fastsettelse av tiltaksklasser"
+    file: sak10-9-3.md
+    status: fetched
+  - section: "9-4"
+    title: "Oppdeling i tiltaksklasser"
+    file: sak10-9-4.md
+    status: fetched
+  - section: "10-1"
+    title: "Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven"
+    file: sak10-10-1.md
+    status: fetched
+  - section: "10-2"
+    title: "Dokumentasjon for oppfyllelse av kvalitetssikringsrutiner"
+    file: sak10-10-2.md
+    status: fetched
+  - section: "11-1"
+    title: "Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner"
+    file: sak10-11-1.md
+    status: fetched
+  - section: "11-2"
+    title: "Utdanningsnivåer"
+    file: sak10-11-2.md
+    status: fetched
+  - section: "11-3"
+    title: "Krav til utdanning og praksis"
+    file: sak10-11-3.md
+    status: fetched
+  - section: "11-4"
+    title: "Krav til praksis for de enkelte funksjonene"
+    file: sak10-11-4.md
+    status: fetched
+  - section: "11-5"
+    title: "Vurdering av utdanning og praksis"
+    file: sak10-11-5.md
+    status: fetched
+  - section: "12-1"
+    title: "Tiltakshavers ansvar"
+    file: sak10-12-1.md
+    status: fetched
+  - section: "12-2"
+    title: "Ansvarlig søkers ansvar"
+    file: sak10-12-2.md
+    status: fetched
+  - section: "12-3"
+    title: "Ansvarlig prosjekterendes ansvar"
+    file: sak10-12-3.md
+    status: fetched
+  - section: "12-4"
+    title: "Ansvarlig utførendes ansvar"
+    file: sak10-12-4.md
+    status: fetched
+  - section: "12-5"
+    title: "Ansvarlig kontrollerendes ansvar"
+    file: sak10-12-5.md
+    status: fetched
+  - section: "12-6"
+    title: "Særskilte bestemmelser om ansvar"
+    file: sak10-12-6.md
+    status: fetched
+  - section: "13-1"
+    title: "Organ for sentral godkjenning for ansvarsrett"
+    file: sak10-13-1.md
+    status: fetched
+  - section: "13-1a"
+    title: "Seriøsitetsvilkår for sentral godkjenning for ansvarsrett"
+    file: sak10-13-1a.md
+    status: fetched
+  - section: "13-1b"
+    title: "Tilleggsopplysninger for sentral godkjenning for ansvarsrett"
+    file: sak10-13-1b.md
+    status: fetched
+  - section: "13-2"
+    title: "Søknad om sentral godkjenning for ansvarsrett"
+    file: sak10-13-2.md
+    status: fetched
+  - section: "13-3"
+    title: "Saksbehandlingsfrist for søknad om sentral godkjenning for ansvarsrett"
+    file: sak10-13-3.md
+    status: fetched
+  - section: "13-4"
+    title: "Godkjenningens varighet - Endring og fornyelse"
+    file: sak10-13-4.md
+    status: fetched
+  - section: "13-5"
+    title: "Godkjenningsområder for sentral godkjenning av foretak"
+    file: sak10-13-5.md
+    status: fetched
+  - section: "13-6"
+    title: "Tilbaketrekking av sentral godkjenning for ansvarsrett"
+    file: sak10-13-6.md
+    status: fetched
+  - section: "13-6a"
+    title: "Bortfall av sentral godkjenning for ansvarsrett ved forhold i strid med § 13-1a"
+    file: sak10-13-6a.md
+    status: fetched
+  - section: "13-7"
+    title: "Overtredelsesgebyr ved brudd på reglene for sentral godkjenning"
+    file: sak10-13-7.md
+    status: fetched
+  - section: "13-8"
+    title: "Register over foretak med sentral godkjenning for ansvarsrett"
+    file: sak10-13-8.md
+    status: fetched
+  - section: "13-9"
+    title: "Gebyr for sentral godkjenning"
+    file: sak10-13-9.md
+    status: fetched
+  - section: "13-10"
+    title: "Klage. Klagenemnd"
+    file: sak10-13-10.md
+    status: fetched
+  - section: "14-1"
+    title: "Krav til uavhengighet for kontrollerende foretak"
+    file: sak10-14-1.md
+    status: fetched
+  - section: "14-2"
+    title: "Obligatoriske krav om uavhengig kontroll"
+    file: sak10-14-2.md
+    status: fetched
+  - section: "14-3"
+    title: "Krav om uavhengig kontroll etter kommunens vurdering"
+    file: sak10-14-3.md
+    status: fetched
+  - section: "14-4"
+    title: "Tidsavgrensede krav om uavhengig kontroll"
+    file: sak10-14-4.md
+    status: fetched
+  - section: "14-5"
+    title: "Unntak fra krav om obligatorisk uavhengig kontroll"
+    file: sak10-14-5.md
+    status: fetched
+  - section: "14-6"
+    title: "Gjennomføring av uavhengig kontroll etter § 14-2 første ledd og annen uavhengig kontroll i tiltaksklasse 1"
+    file: sak10-14-6.md
+    status: fetched
+  - section: "14-7"
+    title: "Gjennomføring av uavhengig kontroll i tiltaksklasse 2 og 3"
+    file: sak10-14-7.md
+    status: fetched
+  - section: "14-8"
+    title: "Sluttkontroll"
+    file: sak10-14-8.md
+    status: fetched
+  - section: "15-1"
+    title: "Strategi for tilsyn. Rapportering"
+    file: sak10-15-1.md
+    status: fetched
+  - section: "15-2"
+    title: "Tilsynsrapporter"
+    file: sak10-15-2.md
+    status: fetched
+  - section: "15-3"
+    title: "Tidsavgrensede krav om tilsyn"
+    file: sak10-15-3.md
+    status: fetched
+  - section: "16-1"
+    title: "Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse"
+    file: sak10-16-1.md
+    status: fetched
+  - section: "16-2"
+    title: "Utmåling av overtredelsesgebyr"
+    file: sak10-16-2.md
+    status: fetched
+  - section: "16-3"
+    title: "Kommunens varslingsplikt til påtalemyndigheten"
+    file: sak10-16-3.md
+    status: fetched
+  - section: "16-4"
+    title: "Krav til innhold i varsel om overtredelsesgebyr"
+    file: sak10-16-4.md
+    status: fetched
+  - section: "17-1"
+    title: "Planer på kart og dokumentasjon"
+    file: sak10-17-1.md
+    status: fetched
+  - section: "17-2"
+    title: "Kostnadsoverslag over refusjonsenheten"
+    file: sak10-17-2.md
+    status: fetched
+  - section: "17-3"
+    title: "Tekniske planer"
+    file: sak10-17-3.md
+    status: fetched
+  - section: "17-4"
+    title: "Forslag til fordeling av utgifter"
+    file: sak10-17-4.md
+    status: fetched
+  - section: "17-5"
+    title: "Berørte grunneiere og festere"
+    file: sak10-17-5.md
+    status: fetched
+  - section: "17-6"
+    title: "Kommunens godkjenning av planer og kostnadsoverslag"
+    file: sak10-17-6.md
+    status: fetched
+  - section: "17-7"
+    title: "Kommunens vedtak om foreløpig beregning av refusjon"
+    file: sak10-17-7.md
+    status: fetched
+  - section: "17-8"
+    title: "Anledning til uttalelse til gitt pristilbud. Anbudskonkurranse"
+    file: sak10-17-8.md
+    status: fetched
+  - section: "17-9"
+    title: "Tilleggsutligning"
+    file: sak10-17-9.md
+    status: fetched
+  - section: "17-10"
+    title: "Renter ved betaling i terminer"
+    file: sak10-17-10.md
+    status: fetched
+  - section: "18-1"
+    title: "(Opphevet)"
+    file: sak10-18-1.md
+    status: fetched
+  - section: "18-2"
+    title: "Unntak fra krav til saksbehandling og offentlighet for utbyggingsavtaler etter plan- og bygningsloven § 17-2 og § 17-4"
+    file: sak10-18-2.md
+    status: fetched
+  - section: "19-1"
+    title: "Formål"
+    file: sak10-19-1.md
+    status: fetched
+  - section: "19-2"
+    title: "Pålegg om dokumentasjon, forhåndskonferanse, tilsyn"
+    file: sak10-19-2.md
+    status: fetched
+  - section: "19-3"
+    title: "Bevaringsverdige bygninger"
+    file: sak10-19-3.md
+    status: fetched
+  - section: "19-4"
+    title: "Varsel om pålegg om sikring eller utbedring"
+    file: sak10-19-4.md
+    status: fetched
+  - section: "19-5"
+    title: "Pålegg om utbedring"
+    file: sak10-19-5.md
+    status: fetched
+  - section: "19-6"
+    title: "Pålegg om sikring"
+    file: sak10-19-6.md
+    status: fetched
+  - section: "20-1"
+    title: "Ikrafttreden"
+    file: sak10-20-1.md
+    status: fetched
+  - section: "20-2"
+    title: "Overgangsbestemmelser"
+    file: sak10-20-2.md
+    status: fetched
+  - section: "20-3"
+    title: "Overgangsbestemmelser for forskriftsendringer i kraft 1. januar 2016"
+    file: sak10-20-3.md
+    status: fetched
+  - section: "20-4"
+    title: "Overgangsregel ved Storbritannias uttreden fra Den Europeiske Union"
+    file: sak10-20-4.md
+    status: fetched
+  - section: "1-5"
+    title: "Byggesaksbestemmelsenes virkeområde for fartøy"
+    status: failed
+  - section: "14-9"
+    title: "(Opphevet)"
+    status: failed
+  - section: "14-10"
+    title: "(Opphevet)"
+    status: failed
