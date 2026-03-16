@@ -155,26 +155,41 @@ def get_tek17_subpart(section):
         "11-11": "iv", "11-12": "iv", "11-13": "iv", "11-14": "iv", "11-15": "iv",
         "11-16": "v", "11-17": "v",
         # Chapter 12: Planløsning og bygningsdeler
-        "12-1": "i", "12-2": "i", "12-3": "i", "12-4": "i", "12-5": "i",
+        # I: Generelle krav (§§ 12-1 to 12-3)
+        # II: Inngangsparti, sikkerhet, kommunikasjonsvei, rom (§§ 12-4 to 12-12)
+        # III: Bygningsdeler (§§ 12-13 to 12-18)
+        "12-1": "i", "12-2": "i", "12-3": "i",
+        "12-4": "ii", "12-5": "ii",
         "12-6": "ii", "12-7": "ii", "12-8": "ii", "12-9": "ii",
         "12-10": "ii", "12-11": "ii", "12-12": "ii",
         "12-13": "iii", "12-14": "iii", "12-15": "iii",
         "12-16": "iii", "12-17": "iii", "12-18": "iii",
         # Chapter 13: Inneklima og helse
+        # I: Ventilasjon (§§ 13-1 to 13-3)
+        # II: Termisk inneklima (§ 13-4)
+        # III: Stråling (§ 13-5)
+        # IV: Lyd og vibrasjoner (§ 13-6)
+        # V: Lys og utsyn (§§ 13-7, 13-8)
+        # VI: Fukt (§§ 13-9 to 13-15)
+        # VII: Rengjøring (§ 13-16)
         "13-1": "i", "13-2": "i", "13-3": "i",
         "13-4": "ii",
         "13-5": "iii",
         "13-6": "iv",
-        "13-7": "v",
-        "13-8": "vi",
-        "13-9": "vii", "13-10": "vii", "13-11": "vii", "13-12": "vii",
-        "13-13": "vii", "13-14": "vii", "13-15": "vii",
-        "13-16": "viii",
+        "13-7": "v", "13-8": "v",
+        "13-9": "vi", "13-10": "vi", "13-11": "vi", "13-12": "vi",
+        "13-13": "vi", "13-14": "vi", "13-15": "vi",
+        "13-16": "vii",
         # Chapter 15: Installasjoner og anlegg
+        # I: Varme- og kjøleanlegg (§§ 15-1 to 15-4)
+        # II: Innvendige vann- og avløpsinstallasjoner (§§ 15-5, 15-6)
+        # III: Utvendige vann- og avløpsanlegg (§§ 15-7, 15-8)
+        # IV: Løfteinnretninger (§§ 15-9 to 15-15)
         "15-1": "i", "15-2": "i", "15-3": "i", "15-4": "i",
-        "15-5": "ii", "15-6": "ii", "15-7": "ii", "15-8": "ii",
-        "15-9": "iii", "15-10": "iii", "15-11": "iii",
-        "15-12": "iii", "15-13": "iii", "15-14": "iii", "15-15": "iii",
+        "15-5": "ii", "15-6": "ii",
+        "15-7": "iii", "15-8": "iii",
+        "15-9": "iv", "15-10": "iv", "15-11": "iv",
+        "15-12": "iv", "15-13": "iv", "15-14": "iv", "15-15": "iv",
     }
     return TEK17_SUBPARTS.get(section)
 
