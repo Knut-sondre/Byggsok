@@ -1318,7 +1318,9 @@ class HypergraphQuery:
                 # else: keep existing text_snippet from hypergraph
             else:
                 # Tier 3: query-aware passage extraction (§ + keywords)
-                result.pop("text_snippet", None)
+                # Preserve text_snippet for guidance nodes (their content IS the value)
+                if result.get("type") != "guidance":
+                    result.pop("text_snippet", None)
                 if is_forarbeid and _section_nums:
                     c_only = self._build_forarbeid_c_only(result["id"], _section_nums)
                     if c_only:
@@ -1942,6 +1944,21 @@ class HypergraphQuery:
                     ", ".join(signal_sections[:5]),
                 )
 
+        # ── Sub-node expansion: include bokstav sub-node IDs for graph traversal ──
+        sub_node_expansion: list[str] = []
+        for sec_id in list(expanded_ids):
+            sec_node = self._nodes_by_id.get(sec_id, {})
+            for sub_id in sec_node.get("sub_nodes", []):
+                if sub_id not in expanded_ids:
+                    sub_node_expansion.append(sub_id)
+                    expanded_ids.append(sub_id)
+        if sub_node_expansion:
+            logger.info(
+                "Sub-node expansion: +%d bokstav-noder (%s)",
+                len(sub_node_expansion),
+                ", ".join(sub_node_expansion[:5]),
+            )
+
         # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
             expanded_ids, theme_ids, keywords=None, limit=999,
@@ -2153,20 +2170,21 @@ class HypergraphQuery:
                 confidence = min(channels, 3) * 0.5
                 fused_scores[dk] += base_boost * confidence
 
-        # ── §20-1 bokstav sub-node boosting (level-1 + level-2) ──
-        # When §20-1 is among classified sections and keywords are available,
-        # identify which bokstav sub-nodes match the query. Documents linked
-        # to matching sub-nodes get boosted; docs on gen sub-node always boosted.
-        # Level-2: within bokstav a, further boost docs matching a-sub-category.
-        _PARENT_20_1 = "lov:pbl§20-1"
-        if _PARENT_20_1 in section_ids and keywords:
-            parent_node = self._nodes_by_id.get(_PARENT_20_1, {})
-            sub_node_ids_20_1 = parent_node.get("sub_nodes", [])
-            if sub_node_ids_20_1:
+        # ── Bokstav sub-node boosting (generalized for all sections with sub_nodes) ──
+        # For any classified section that has sub_nodes, match keywords against
+        # sub-node keywords to boost relevant documents and demote irrelevant ones.
+        # Level-2: if a matched sub-node itself has sub_nodes, apply additional boost.
+        if keywords:
+            kw_lower = {kw.lower() for kw in keywords}
+            for parent_section_id in section_ids:
+                parent_node = self._nodes_by_id.get(parent_section_id, {})
+                sub_node_ids_list = parent_node.get("sub_nodes", [])
+                if not sub_node_ids_list:
+                    continue
+
                 # Match keywords against sub-node keywords
-                kw_lower = {kw.lower() for kw in keywords}
                 matched_subs = set()
-                for sub_id in sub_node_ids_20_1:
+                for sub_id in sub_node_ids_list:
                     sub_node = self._nodes_by_id.get(sub_id, {})
                     sub_kws = sub_node.get("keywords", [])
                     bokstav = sub_node.get("bokstav", "")
@@ -2180,11 +2198,11 @@ class HypergraphQuery:
                             matched_subs.add(sub_id)
                             break
 
-                if matched_subs and len(matched_subs) < len(sub_node_ids_20_1):
+                if matched_subs and len(matched_subs) < len(sub_node_ids_list):
                     # Build sets of doc dedup-keys per sub-node
                     matched_docs = set()
-                    unmatched_only_docs = set()  # docs ONLY in non-matching subs
-                    for sub_id in sub_node_ids_20_1:
+                    unmatched_only_docs = set()
+                    for sub_id in sub_node_ids_list:
                         sub_docs = {
                             self._dedup_key(d)
                             for d in self._paragraph_index.get(sub_id, [])
@@ -2193,7 +2211,6 @@ class HypergraphQuery:
                             matched_docs.update(sub_docs)
                         else:
                             unmatched_only_docs.update(sub_docs)
-                    # Remove from unmatched any doc also in matched
                     unmatched_only_docs -= matched_docs
 
                     # Boost matched, mildly demote unmatched-only
@@ -2201,64 +2218,66 @@ class HypergraphQuery:
                     demoted = 0
                     for dk in matched_docs:
                         if dk in fused_scores:
-                            fused_scores[dk] *= 1.25  # Boost by 25%
+                            fused_scores[dk] *= 1.25
                             boosted += 1
                     for dk in unmatched_only_docs:
                         if dk in fused_scores:
-                            fused_scores[dk] *= 0.80  # Mild demotion
+                            fused_scores[dk] *= 0.80
                             demoted += 1
 
                     logger.info(
-                        "§20-1 sub-node boost: %d matched subs, "
+                        "%s sub-node boost: %d matched subs, "
                         "%d docs boosted, %d docs demoted",
-                        len(matched_subs), boosted, demoted,
+                        parent_section_id, len(matched_subs), boosted, demoted,
                     )
 
-                # ── Level-2: bokstav a sub-category boosting ──
-                _A_NODE = "lov:pbl§20-1-a"
-                if _A_NODE in matched_subs:
-                    a_node = self._nodes_by_id.get(_A_NODE, {})
-                    a_sub_ids = a_node.get("sub_nodes", [])
-                    if a_sub_ids:
-                        matched_a_subs = set()
-                        for a_sub_id in a_sub_ids:
-                            a_sub_node = self._nodes_by_id.get(a_sub_id, {})
-                            a_sub_kws = a_sub_node.get("keywords", [])
-                            for skw in a_sub_kws:
-                                if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
-                                    matched_a_subs.add(a_sub_id)
-                                    break
+                # ── Level-2: sub-category boosting within matched sub-nodes ──
+                for matched_sub_id in matched_subs:
+                    level2_node = self._nodes_by_id.get(matched_sub_id, {})
+                    level2_sub_ids = level2_node.get("sub_nodes", [])
+                    if not level2_sub_ids:
+                        continue
 
-                        if matched_a_subs and len(matched_a_subs) < len(a_sub_ids):
-                            a_matched_docs = set()
-                            a_unmatched_docs = set()
-                            for a_sub_id in a_sub_ids:
-                                a_sub_docs = {
-                                    self._dedup_key(d)
-                                    for d in self._paragraph_index.get(a_sub_id, [])
-                                }
-                                if a_sub_id in matched_a_subs:
-                                    a_matched_docs.update(a_sub_docs)
-                                else:
-                                    a_unmatched_docs.update(a_sub_docs)
-                            a_unmatched_docs -= a_matched_docs
+                    matched_l2_subs = set()
+                    for l2_sub_id in level2_sub_ids:
+                        l2_node = self._nodes_by_id.get(l2_sub_id, {})
+                        l2_kws = l2_node.get("keywords", [])
+                        for skw in l2_kws:
+                            if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
+                                matched_l2_subs.add(l2_sub_id)
+                                break
 
-                            a_boosted = 0
-                            a_demoted = 0
-                            for dk in a_matched_docs:
-                                if dk in fused_scores:
-                                    fused_scores[dk] *= 1.20  # Additional 20% boost
-                                    a_boosted += 1
-                            for dk in a_unmatched_docs:
-                                if dk in fused_scores:
-                                    fused_scores[dk] *= 0.85  # Mild demotion
-                                    a_demoted += 1
+                    if matched_l2_subs and len(matched_l2_subs) < len(level2_sub_ids):
+                        l2_matched_docs = set()
+                        l2_unmatched_docs = set()
+                        for l2_sub_id in level2_sub_ids:
+                            l2_docs = {
+                                self._dedup_key(d)
+                                for d in self._paragraph_index.get(l2_sub_id, [])
+                            }
+                            if l2_sub_id in matched_l2_subs:
+                                l2_matched_docs.update(l2_docs)
+                            else:
+                                l2_unmatched_docs.update(l2_docs)
+                        l2_unmatched_docs -= l2_matched_docs
 
-                            logger.info(
-                                "§20-1-a level-2 boost: %d matched a-subs, "
-                                "%d docs boosted, %d docs demoted",
-                                len(matched_a_subs), a_boosted, a_demoted,
-                            )
+                        l2_boosted = 0
+                        l2_demoted = 0
+                        for dk in l2_matched_docs:
+                            if dk in fused_scores:
+                                fused_scores[dk] *= 1.20
+                                l2_boosted += 1
+                        for dk in l2_unmatched_docs:
+                            if dk in fused_scores:
+                                fused_scores[dk] *= 0.85
+                                l2_demoted += 1
+
+                        logger.info(
+                            "%s level-2 boost: %d matched l2-subs, "
+                            "%d docs boosted, %d docs demoted",
+                            matched_sub_id, len(matched_l2_subs),
+                            l2_boosted, l2_demoted,
+                        )
 
         # ── Multi-section overlap bonus ──
         # Documents linked to multiple queried sections via the paragraph index
@@ -2371,6 +2390,87 @@ class HypergraphQuery:
                     break
             top = top + eckhoff_injected
             top.sort(key=lambda d: d["relevance_score"], reverse=True)
+
+        # ── Guidance injection for bokstav sub-node matches ──
+        # When classified sections have bokstav sub-nodes with linked
+        # guidance documents, inject the most relevant ones. Guidance
+        # nodes rank low in general scoring (only 1 section link,
+        # "veileder" relation) but are highly authoritative.
+        #
+        # Strategy: If keyword-matching identified specific bokstav
+        # sub-nodes, inject guidance for those. Otherwise inject the
+        # intro/general guidance. Max 3 guidance nodes.
+        if not disable_injection:
+            guidance_candidates: list[dict] = []
+            for sec_id in section_ids:
+                sec_node = self._nodes_by_id.get(sec_id, {})
+                sub_ids = sec_node.get("sub_nodes", [])
+                if not sub_ids:
+                    continue
+
+                # Find which sub-nodes were keyword-matched (from boost step)
+                kw_matched_subs = set()
+                if keywords:
+                    kw_lower = {kw.lower() for kw in keywords}
+                    for sub_id in sub_ids:
+                        sub_node = self._nodes_by_id.get(sub_id, {})
+                        for skw in sub_node.get("keywords", []):
+                            if any(skw.lower() in kw or kw in skw.lower()
+                                   for kw in kw_lower):
+                                kw_matched_subs.add(sub_id)
+                                break
+
+                # Target sub-nodes: keyword-matched ones, or parent section
+                target_subs = kw_matched_subs if kw_matched_subs else set()
+                # Also always include parent (for intro guidance)
+                search_sections = target_subs | {sec_id}
+
+                # Extract the section's law+number for filtering
+                # e.g. "lov:sak10§4-1" → "sak10-4-1"
+                sec_key = sec_id.replace("lov:", "").replace("§", "-")
+
+                for search_sec in search_sections:
+                    for doc_id in self._paragraph_index.get(search_sec, []):
+                        dk = self._dedup_key(doc_id)
+                        if dk in top_ids:
+                            continue
+                        doc_node = self._nodes_by_id.get(doc_id)
+                        if not doc_node or doc_node.get("type") != "guidance":
+                            continue
+                        # Only inject guidance that belongs to this section
+                        if sec_key not in doc_id:
+                            continue
+                        entry = dict(doc_node)
+                        score = max(fused_scores.get(dk, 0), 15)
+                        # Boost guidance that matches keyword-targeted sub-nodes
+                        if search_sec in kw_matched_subs:
+                            score = max(score, 20)
+                        entry["relevance_score"] = score
+                        entry["matched_sections"] = [search_sec]
+                        entry["guidance_injected"] = True
+                        guidance_candidates.append(entry)
+                        top_ids.add(dk)
+
+            if guidance_candidates:
+                guidance_candidates.sort(
+                    key=lambda d: d["relevance_score"], reverse=True
+                )
+                guidance_injected = guidance_candidates[:3]
+                while len(top) + len(guidance_injected) > limit:
+                    for idx in range(len(top) - 1, -1, -1):
+                        if (top[idx].get("type") not in _ECKHOFF_TYPES
+                                and top[idx].get("type") != "guidance"):
+                            top.pop(idx)
+                            break
+                    else:
+                        break
+                top = top + guidance_injected
+                top.sort(key=lambda d: d["relevance_score"], reverse=True)
+                logger.info(
+                    "Guidance-injeksjon: %d veiledningsnoder injisert (%s)",
+                    len(guidance_injected),
+                    ", ".join(g["id"] for g in guidance_injected),
+                )
 
         # ── Post-cutoff BM25 relevance re-ranking ──
         # After gap cutoff and all injections are done, apply BM25 textual

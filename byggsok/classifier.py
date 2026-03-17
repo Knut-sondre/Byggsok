@@ -324,6 +324,36 @@ def _extract_legal_terms(text: str) -> list[str]:
     return terms[:5]
 
 
+# Bokstav sub-section hints shown in build_section_detail() for long sections.
+# Helps LLM/user understand what each bokstav covers without reading full text.
+_SECTION_BOKSTAV_HINTS: dict[str, dict[str, str]] = {
+    "pbl:20-1": {
+        "a": "oppføring, tilbygg, påbygg, plassering av bygning/konstruksjon/anlegg",
+        "b": "vesentlig endring eller reparasjon",
+        "c": "fasadeendring",
+        "d": "bruksendring, vesentlig utvidelse/endring av drift",
+        "e": "riving",
+        "f": "bygningstekniske installasjoner",
+        "g": "oppdeling/sammenføyning av bruksenheter",
+        "h": "innhegning mot veg",
+        "i": "skilt- og reklameinnretninger",
+        "j": "midlertidige tiltak",
+        "k": "vesentlig terrenginngrep",
+        "l": "veg, parkering, landingsplass",
+        "m": "eiendom/fradeling/matrikkel",
+        "n": "hovedombygging",
+    },
+    "sak10:4-1": {
+        "a": "frittliggende bygning ≤ 50 m² (garasje, bod, uthus)",
+        "b": "tilbygg ≤ 15 m²",
+        "c": "frittliggende byggverk jordbruk/skogbruk ≤ 15 m²",
+        "d": "terrasser ≤ 1,0 m høyde",
+        "e": "mindre tiltak i eksisterende byggverk (vegg, våtrom, ildsted)",
+        "f": "mindre tiltak utendørs (levegg, forstøtningsmur, antenne, graving)",
+    },
+}
+
+
 def build_section_detail(chapters: list[tuple[str, int]]) -> str:
     """Build enriched section list for selected chapters (stage 2, ~150 tok/kap).
 
@@ -394,6 +424,12 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
             if law_id == "pbl" and sec_num in pbl_sec_hints:
                 for hint in pbl_sec_hints[sec_num]:
                     lines.append(hint)
+
+            # Add bokstav sub-section hints for long sections
+            bokstav_info = _SECTION_BOKSTAV_HINTS.get(f"{law_id}:{sec_num}")
+            if bokstav_info:
+                for letter, desc in bokstav_info.items():
+                    lines.append(f"    {letter}) {desc}")
         lines.append("")
 
     return "\n".join(lines)

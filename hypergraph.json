@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-16",
+  "generated": "2026-03-17",
   "sources": [
     "kdd",
     "sak10",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 1707,
+    "total_nodes": 1734,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -48,13 +48,13 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 509,
+    "law_sections": 516,
     "law_sections_by_law": {
       "pbl": 272,
-      "sak10": 104,
+      "sak10": 111,
       "tek17": 133
     },
-    "law_sections_with_documents": 297,
+    "law_sections_with_documents": 304,
     "law_sections_without_documents": 212,
     "themes": 53,
     "concepts": 90,
@@ -62,10 +62,10 @@
     "regulation_texts": 36,
     "preparatory_works": 8,
     "circulars": 21,
-    "hyperedges": 1128,
+    "hyperedges": 1148,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 503
+    "paragraph_index_sections": 510
   },
   "nodes": [
     {
@@ -15406,15 +15406,213 @@
       "content_path": "data/veileder/sak10/sak10-3-2.md"
     },
     {
-      "id": "data:dibk-veil-sak10-4-1",
+      "id": "data:dibk-veil-sak10-4-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning til SAK10 § 4-1 — Tiltak som ikke krever søknad og tillatelse",
-      "short_title": "",
-      "summary": "",
+      "label": "DiBK veiledning SAK10 §4-1 a: Frittliggende bygning ≤ 50 m² (garasje, bod, uthus)",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 4 Tiltak som er unntatt fra byggesaksbehandling § 4-1. Tiltak som ikke krever søknad og tillatelse Innledning til veiledning § 4-1 Det er mye en kan bygge eller sette opp på egen grunn og i eget hus uten at en behøver å søke om tillatelse til det. Garasje, bod, levegger og antenner er eksempler på dette. Selv om du ikke trenger å søke om byggetillatelse, må du overholde forbud og krav i arealplaner for området du bor i, og det som står i loven og forskriftene. Kommunen kan også unnta andre mindre tiltak fra søknad. Kontakt din kommune for informasjon om dette. Bestemmelsen er gitt med hjemmel i pbl. § 20-5 andre og fjerde ledd. Pbl. § 20-5 unntar en del mindre tiltak fra krav om søknad og tillatelse. For disse tiltakene gjelder ikke bestemmelsene om saksbehandling og ansvarlige foretak. Unntakene gjelder bare for tiltak som omfattes av byggesaksbestemmelsene i loven, men som er for små til at det er nødvendig å søke om tillatelse før bygging. Kravene om obligatorisk kontroll i byggesaksforskriften kapittel 14 gjelder også for tiltak unntatt fra søknadsplikten etter pbl. § 20-5. Det følger av § 24-1 første ledd at kontroll skal gjennomføres av ansvarlig kontrollforetak. Pbl § 20-5 regulerer hovedgrupper av tiltak som er unntatt fra søknadsplikten. Nærmere spesifisering av hvilke tiltak som unntas fra søknadsbehandling etter pbl. § 20-5 første ledd bokstav a-e, er regulert i forskriften. Bruk av flere unntak samtidig Mange mindre tiltak som utgjør en større helhet må s [...] kelnummer Fyll inn kommune-, gårds- og bruksnummer, eventuelt festenummer og seksjonsnummer. c. Kart som viser omriss av tiltaket og avstand til bygning og nabogrense Bruk et kartutsnitt over eiendommen for å tegne inn bygningen eller tilbygget. Kart som kan brukes kan for eksempel være: - et situasjonskart fra kommunen - et kart fra kommunens nettside - et kartutsnitt fra www.seeiendom.kartverket.no Det er tilstrekkelig at følgende framgår av kartet: - omriss av den nye bygningen - minste avstand til nærmeste bygning på egen eiendom - avstand mellom det som er bygget og nærmeste nabogrense Kartet sendes til kommunen sammen med skjemaet. d. Tiltakets areal Oppgi bruksareal BRA, bebygd areal BYA og bruttoareal BTA for det som er bygget. Beregning av BRA følger av TEK17 § 5-4 og beregning av BYA følger av TEK17 § 5-2. Bruttoareal skal oppgis for hver etasje. Bruttoareal er areal fra utsiden av yttervegg og midt i delevegg, jf. NS 3940:2012. e. Bygningstype etter matrikkelen Oppgi bygningstype etter matrikkelen. Vanlige bygningstyper for bolig er: - garasje eller uthus til bolig - garasje eller uthus til fritidsbolig - fiskeri- eller landbruksbygning f. Hva rom i tilbygg skal brukes til Det er tilstrekkelig å angi om rom i det som er bygget skal være hoveddel eller tilleggsdel. Eksempler på rom som anses som hoveddel i bolig: - soverom - kjøkken - stue - bad/toalett/vaskerom - entré/vindfang Eksempler på rom som anses som tilleggsdel i bolig: - garasje - bod - teknisk rom",
+      "text_snippet": "a. Frittliggende bygning på bebygd eiendom som ikke skal brukes til beboelse, og som verken har et samlet bruksareal BRA eller bebygd areal BYA på over 50 m². Mønehøyden skal ikke være over 4,0 m og gesimshøyde ikke over 3,0 m. Høyde måles i forhold til ferdig planert terrengs gjennomsnittsnivå rundt bygningen. Bygningen kan oppføres i én etasje og kan ikke underbygges med kjeller. Tiltaket skal plasseres minst 1,0 m fra nabogrense og annen bygning på eiendommen. Bygningen må ikke plasseres over ledninger i grunnen. Veiledning til bokstav a Bestemmelsen gjelder unntak fra søknad for frittliggende bygning. Tiltakshaver har ansvar for nødvendige avklaringer etter første og andre ledd. Dette innebærer at følgende må avklares: - Bygning må ikke være i strid med gjeldende arealplan – jf. pbl. § 1-6 andre ledd. - Utnyttelsesgrad for tomten må ikke overskrides ved byggingen. - Avklaring må gjøres med andre myndigheter, for eksempel vei-, jernbane- og kulturminnemyndighet. Er dette oppfylt kan bygning oppføres uten å søke dersom - bygningen er frittliggende - bygningen plasseres på bebygd eiendom - verken bruksareal eller bebygd areal er over 50 m2 - bygningen ikke skal brukes til beboelse - mønehøyden ikke overstiger 4,0 meter - gesimshøyden ikke overstiger 3,0 meter - bygningen oppføres i en etasje og uten kjeller - bygningen ikke plasseres nærmere enn 1,0 meter fra nabogrensen - bygningen ikke plasseres nærmere enn 1,0 meter fra annen bygning på egen eiendom - bygningen ikke plass [...] grense. Dersom det er grunnlag for det, kan kommunen gi dispensasjon fra plan for å plassere bygningen 1,0 m fra grensen. Dersom dispensasjon innvilges, kan en utføre byggearbeid som er unntatt fra søknadsplikt etter pbl. § 20-5 og byggesaksforskriften § 4-1. Unntaket kan derimot ikke benyttes dersom bygningen skal plasseres nærmere nabogrense enn 1,0 m, selv om slik plassering ikke er i strid med arealplan. Bygningen kan oppføres i en etasje og kan ikke underbygges med kjeller Unntak fra søknadsplikten gjelder for frittliggende bygning i én etasje på bebygd eiendom og som ikke skal brukes til beboelse. Dette vil for eksempel være enkle konstruksjoner som uthus, garasje og annen bygning for oppbevaring av diverse utstyr. Hva som regnes som etasje reguleres i byggteknisk forskrift § 6-1. Bygningen må ikke plasseres over ledninger i grunnen Et vilkår for å kunne oppføre en bygning uten å søke bygningsmyndighetene er at bygningen ikke plasseres over vann- og avløpsledninger i grunnen. Det er derfor viktig at tiltakshaver skaffer seg oversikt over relevante regler og setter seg godt inn i kartgrunnlaget. Kvaliteten og påliteligheten av kartgrunnlaget vil kunne variere fra kommune til kommune. Ansvaret for at bygningen ikke plasseres over vann- og avløpsledninger vil imidlertid ligge hos tiltakshaver. Bygningen må ikke plasseres direkte over ledninger. Det anbefales at bygning plasseres med avstand til ledninger som gjør det mulig med vedlikehold og reparasjon av ledninger.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-b",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 b: Tilbygg ≤ 15 m²",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "b. Tilbygg som verken har et samlet bruksareal BRA eller bebygd areal BYA på over 15 m​2. Tilbygget må være understøttet. Tilbygget kan ikke overstige to etasjer eller plan på det eksisterende byggverket. Veiledning til bokstav b Bestemmelsen gjelder unntak fra søknad for mindre tilbygg. Et tilbygg er et bygg som settes opp inntil eksisterende bygg, og som er understøttet og har eget bæresystem. Unntaket omfatter ikke andre utvidelser som påbygging utvidelser som ikke har eget bæresystem, men blir bygd på tak eller hengende på en vegg eller underbygging kjeller. Du slipper å søke om å sette opp tilbygg så lenge tilbygget - ikke kommer i konflikt med planformål, plankart eller planbestemmelser om blant annet byggegrenser, avstandskrav og utnyttelsesgrad for eiendommen - har et bruksareal BRA eller bebygd areal BYA som ikke er over 15 m2 - knytter seg til maksimalt to etasjer eller plan på den eksisterende bygningen - er understøttet Tillatt bruk Bruken må være i samsvar med gjeldende planformål og kommunens arealplaner med bestemmelser for området. Er det ingen begrensninger i disse kan et tilbygg til bolig for eksempel inneholde kjøkken, stue, soverom eller våtrom. Et tilbygg etter unntaket kan ikke føre til at det godkjente formålet for bygningen blir endret. Det betyr at en bygning som kun har tilleggsdel fra før bare kan utvides med tilleggsdel. En garasje kan derfor utvides med en bod, men ikke med et soverom. Tilbygget kan ikke inneholde en egen selvstendig boenhet. Tilbygget kan heller ikke på annen måte føre til at det opprettes en ny boenhet uten søknad, jf. byggesaksforskriften § 2-2. Forholdet til plangrunnlag og avstand til nabogrense Tilbygget må plasseres etter plan- og bygningslovens regler om avstand. Dette innebærer at avstanden til nabogrensen må være minst 4,0 m dersom det ikke står noe annet i kommuneplanens arealdel eller reguleringsplanen for området. Det kan være strengere avstandskrav i kommunens arealplaner. Det er planen som bestemmer hvor langt unna det er lov å bygge mot for eksempel nabo, vei, jernbane, vassdrag eller flom- og skredutsatte områder. Eksempler på hva tilbygget kan være: forutsatt at tilbygget er i samsvar med arealplan - rom for beboelse og varig opphold, som kjøkken, stue, soverom eller våtrom - understøttet veranda - åpent overbygget inngangsparti - andre enkle takoverbygg med understøtting - søppelskur - ved- eller sykkelbod Eksempler på hva du ikke kan bygge etter denne bestemmelsen, men må søke om: - balkong - takterrasse - påbygg",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-c",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 c: Frittliggende byggverk jordbruk/skogbruk ≤ 15 m²",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "c. Frittliggende byggverk som er knyttet til drift av jordbruks, skogbruks- eller reindriftsområder, og som verken har et samlet bruksareal BRA eller bebygd areal BYA på over 15 m². Bygningen kan oppføres i én etasje og kan ikke underbygges med kjeller. Veiledning til første ledd bokstav c Bestemmelsen innebærer at byggverk på inntil 15m2, som oppføres i forbindelse med jordbruk, skogbruk og reindrift, som for eksempel reindriftshytter, skogskoier og gjeterhytter, unntas fra søknadsplikt. Det er en forutsetning at det kan konstateres tilknytning til jord-, skog- eller reindrift og bestemmelsen er ikke ment som en åpning for hyttebygging. Bygningen må være i samsvar med plan, men kan, i motsetning til unntakene i bokstav a og b, brukes til overnatting.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-d",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 d: Terrasser ≤ 1,0 m høyde",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "d. Terrasser som har en høyde på inntil 1,0 m fra eksisterende terreng, er forbundet med en bygning, og ikke stikker lenger ut fra bygningens fasadeliv enn 4,0 m. Slike terrasser kan ha et tilhørende rekkverk på inntil 1,2 m, men kan ikke være overbygde. Avstanden til nabogrensen skal være minst 1,0 m. Veiledning til bokstav d Bestemmelsen gjelder unntak fra søknad for terrasse som er forbundet med bygning. Du slipper å søke om å bygge dersom: - terrassen ikke kommer i konflikt med plankart eller planbestemmelser, blant annet byggegrenser, avstandskrav og utnyttelsesgrad - terrassen har en høyde på inntil 1,0 meter fra eksisterende terreng - terrassen er forbundet med en bygning - terrassen ikke stikker lenger ut fra bygningens fasadeliv enn 4,0 meter - rekkverk på terrassen ikke er høyere enn 1,2 meter - terrassen ikke er overbygd - avstanden til nabogrensen er minst 1,0 meter Terrasse som ikke på noe sted er høyere enn 0,5 meter over ferdig planert terreng, regnes ikke som et tiltak etter byggesaksdelen av loven. Dette betyr blant annet at avstandskrav og begrensning på størrelse angitt i denne bestemmelsen ikke gjelder for disse. Kommunen kan imidlertid ha planbestemmelser som regulerer om det er lov å bygge slike terrasser eller hvor store de kan være i areal. I innledningen til veiledningen for § 4-1, kan du lese mer om slike terrasser. Beregning av høyde og bebygd areal BYA Terrassen kan ha en høyde på inntil 1,0 meter. Høyden måles fra eksisterende terreng. Dette innebærer at terrassen ikke på noe punkt kan være høyere enn 1,0 meter fra eksisterende terreng. Terrassen kan ha et rekkverk på inntil 1,2 meter målt fra terrassegulvet. Terrassen skal tas med i beregningen av grad av utnytting. Dette betyr at den delen av terrassen som er mer enn 0,5 meter over det planerte terrengets gjennomsnittsnivå rundt konstruksjonen, skal medregnes i bebygd areal BYA. Avstand til nabogrense og planbestemmelser Terrassen skal ha en avstand til nabogrense på minst 1,0 meter. Unntaket kan ikke benyttes dersom terrassen plasseres nærmere enn 1,0 meter fra nabogrensen, selv om en slik plassering er i samsvar med planbestemmelser. Ofte må terrassen plasseres lenger fra nabogrensen, fordi planbestemmelsene i kommunen har strengere avstandskrav. Planbestemmelser kan for eksempel angi at avstand til nabogrense skal være på minst 4,0 m. Terrassen må da ha slik avstand til nabogrense. Terrassen kan ikke oppføres i strid med en tillatelse som er gitt tidligere. Den kan for eksempel ikke oppføres slik at eiendommen ikke lenger oppfyller kravet til parkering. I planbestemmelser kan kommunen angi et krav til minste uteoppholdsareal MUA, jf. TEK17 § 5-6. Kommunen kan bestemme at hele eller deler av terrasser som ikke er overbygde, kan regnes som uteoppholdsareal.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-e1",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 e1: Ikke-bærende vegg innenfor branncelle/lydområde",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "1. ikke-bærende vegg innenfor en branncelle eller et lydområde Veiledning til bokstav e nr. 1 Oppføring, flytting eller fjerning av lettvegger virker sjelden inn på omgivelsene og kan unntas fra byggesaksbehandling forutsatt at tiltaket ikke medfører vesentlige endringer i de forutsetninger for planløsning som er godkjent av kommunen. Brannsikring, nødvendig lys og ventilasjon mv. må opprettholdes. En vil f.eks. kunne dele opp et rom eller kontorlandskap i flere mindre rom uten at søknadsplikt inntrer, forutsatt at dette gjøres i samsvar med kravene i gjeldende regelverk. Med branncelle menes avgrenset del av en bygning hvor en brann i løpet av en fastsatt tid fritt kan utvikle seg uten å spre seg til andre deler av bygningen. Med lydområde brukerområde menes en del av bygningen som må beskyttes mot støy fra andre deler av bygningen og fra utendørs kilder. Et lydområde kan være et rom, eller en samling rom i en bygning som brukes til et bestemt formål, f.eks. en boenhet bolig, sykerom i sykehus/pleieinstitusjoner, gjesterom i overnattingsbygg, undervisningsrom mv.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-e2",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 e2: Reparasjon av bygningstekniske installasjoner",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "2. reparasjon av bygningstekniske installasjoner Veiledning til bokstav e nr. 2 Reparasjon av bygningstekniske installasjoner er unntatt søknadsplikt. Med reparasjon menes arbeid som er nødvendig for at installasjonen kan fungere som før. Oppgradering eller endring av bygningstekniske installasjoner vil fortsatt være søknadspliktig. Unntaket omfatter reparasjon av bygningstekniske installasjoner som for eksempel: - ventilasjonsanlegg, - vann- og avløpsinstallasjoner - brannvarslingsanlegg - sprinkleranlegg - ledesystemer - heis Unntaket omfatter reparasjon av alle typer installasjoner og er ikke begrenset til reparasjon av installasjoner innenfor én bruksenhet eller branncelle. Unntaket gjelder kun reparasjon av den bygningstekniske installasjonen og ikke arbeider som griper inn i eller påvirker eksisterende brann- eller lydskillekonstruksjon. For eksempel kan det gjøres reparasjoner på ventilasjonskanaler som går gjennom flere boenheter, men ikke utskifting av kanaler som gir behov for ny branntetting eller brannisolering. Reparasjon er ikke unntatt søknadsplikt dersom reparasjonen innebærer endring av den bygningstekniske installasjonen. For eksempel vil reparasjon av skorstein ikke være unntatt dersom det monteres nytt røykrør eller glidestøp. Selv om reparasjon er unntatt søknadsplikt, vil de materielle kravene i byggteknisk forskrift gjelde. For eksempel vil det ved reparasjon av heis gjelde krav om at visse sikkerhetskomponenter til heisen skal være typegodkjent og CE-merket.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-e3",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 e3: Installering/endring/reparasjon av våtrom",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "3. installering, endring og reparasjon av våtrom i eksisterende byggverk innenfor en bruksenhet eller branncelle Veiledning til bokstav e nr. 3 Våtrom Unntaket vil i utgangspunktet gjelde totalrehabilitering, utvidelse og nybygging av våtrom, f. eks. å ta i bruk et annet rom til bad. Dette kan utføres både i egen bolig eller fritidsbolig og i andre bygg f. eks. næringsbygg, så lenge arbeidet gjøres innenfor en branncelle eller bruksenhet. Unntaket vil også omfatte arbeid i leiligheter i blokker, bortsett fra der brannskiller brytes. Våtrom i driftsbygning vil også være unntatt. Anvendelsesområdet for unntaksbestemmelsen presiseres altså slik at grensen settes ved om brannskiller brytes. Unntaket omfatter etter dette bl.a: - Fullstendig ombygging av våtrom i eksisterende bygg innenfor en bruksenhet eller branncelle - Bygging av nytt våtrom i eksisterende bygg innenfor en bruksenhet eller branncelle - Bygging av våtrom i nytt tilbygg hvor verken samlet bruksareal eller bebygd areal for tilbygget er over 15 m2 og hvor tilbygget ikke skal brukes som selvstendig bruksenhet. - Ombygging og nybygging av flere våtrom i forskjellige bruksenheter f. eks. i blokker så lenge arbeidene ikke medfører at brannskille brytes Brannskille anses som brutt når konstruksjonens brannmotstand blir mindre enn minimumskravene i byggteknisk forskrift. Eksempler på arbeider som normalt ikke bryter brannskille er: - Fliser, panel og annen kledning som er lagt på en vegg i tillegg til gipsplater o.l. - Fl [...] . Intensjonen med nabovarsel er at berørte naboer skal få anledning til å ivareta sine interesser. Innvendige fysiske arbeider, som våtrom, berører normalt ikke naboers interesser, og medfører ikke krav om nabovarsel, jf. byggesaksforskriften § 5-2 siste ledd. Unntak fra søknadsplikt medfører at kommunene ikke blir orientert om arbeidet, og det vil ikke bli utstedt ferdigattest. Selv om våtromsarbeidet unntas fra søknadsplikten, vil de tekniske kravene som følger av forskrift om tekniske krav til byggverk gjelde fullt ut, og tiltakshaver har det fulle ansvar overfor kommunen dersom f. eks. brannskiller brytes eller andre regelverksbrudd skjer, også der feilen er gjort av foretakene han engasjerer. Kvaliteten ivaretas helt av tiltakshaver og hans medhjelpere, og tiltakshaver må forfølge sitt ansvar overfor dem på privatrettslig grunnlag. Med våtrom menes bad, dusjrom og vaskerom, det vil si rom hvor overflater på vegger og gulv jevnlig eller av og til blir utsatt for fritt vann vannsøl. Våtrom skal ha gulv med tilstrekkelig fall mot avløp sluk og egnet vanntett sjikt fuktsperre som beskytter konstruksjoner bak overflater på vegger og gulv, som jevnlig kan bli utsatt for fritt vann vannsøl, mot fukt. Se også veiledningen til byggteknisk forskrift § 13-15 for mer informasjon om krav til våtrom. Våtrom bygges ofte ved hjelp av moduler. Våtromsmoduler skal være godkjent som egne produkter, jf. pbl. § 29-7 og forskrift om omsetning og dokumentasjon av produkter til byggverk.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-e4",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 e4: Enkle installasjoner (solenergianlegg, vann/avløp)",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "4. installering og endring av enkle installasjoner i eksisterende byggverk innenfor en bruksenhet eller branncelle Veiledning til bokstav e nr. 4 Enkle installasjoner Ved vurdering av om en installasjon er enkel skal det legges vekt på installasjonens omfang, vanskelighetsgrad, faglige kvalifikasjoner som kreves og konsekvenser av eventuelle feil. Vurderingen må ta utgangspunkt i anleggets størrelse og ikke byggets størrelse. Dersom installasjonen forutsetter nye ledninger eller kanaler fra annen branncelle eller bruksenhet, er tiltaket søknadspliktig. Det gjelder f.eks. der man må trekke røropplegg eller kanaler fra annen branncelle eller bruksenhet. Ventilasjonsanlegg i enebolig innebærer såpass små arbeider at de må anses unntatt selv om anlegget er tilknyttet flere rom. Derimot vil store anlegg i større bygg kontorbygg, industribygg, sykehus, hoteller o.l. ikke anses som enkle bygningstekniske installasjoner og vil således være søknadspliktige etter pbl. § 20-2. Utskifting av oljekjel er en reparasjon av bygningsteknisk installasjon som i utgangspunktet omfattes av pbl. § 20-1 bokstav f. Utskifting av oljekjel vil imidlertid ofte være tiltak som ikke krever søknad og tillatelse etter pbl. § 20-3 bokstav d. Heis og rullende fortau regnes ikke som mindre tiltak og er ikke unntatt. Derimot kan løfteplattform være unntatt. Solenergianlegg, som solcelle- og solfangeranlegg, er å anse som bygningsteknisk installasjon og er søknadspliktig etter pbl. § 20-1 bokstav f. Installerin [...] ksenhet eller branncelle, vurderes som en enkel installasjon og er unntatt fra kravet om søknadsplikt. Særlig om enkle vann- og avløpsinstallasjoner Oppføring og endring av en vann- og avløpsinstallasjon er søknadspliktig etter pbl. § 20-1 og krever bruk av ansvarlige foretak dersom tiltaket ikke er å anse som en enkel installasjon. Med vann- og avløpsinstallasjoner menes innvendige vann- og avløpsledninger og alle bygningstekniske installasjoner som er tilknyttet, som sluk, toalett og lignende. Det omfatter også sprinkleranlegg som er en forlengelse av de ordinære vanninstallasjonene og utført med tilsvarende produkter som disse. Produkter som kobles på bygningens faste vanninstallasjoner, som oppvaskmaskin, isvannmaskin, kaffemaskin og lignende, anses ikke å være bygningstekniske installasjoner og reguleres ikke av plan- og bygningsloven. Plan- og bygningsloven får bare anvendelse for bygningens vanninstallasjon frem til tilkoblingspunktet for slike produkter. De fleste våtromsskader skyldes utettheter rundt gjennomføringer i gulv og vegg, manglende fall på gulv til sluk og mangelfull eller feil utført membran. Enkle installasjoner i eksisterende byggverk innenfor en bruksenhet/branncelle er unntatt fra krav om søknad og bruk av ansvarlige foretak. Innenfor en bruksenhet/branncelle vil alle sanitærinstallasjoner anses som enkle. Sanitærinstallasjoner som unntas vil eksempelvis være installering og endring av toalett, sluk, rør, vannstoppventil, varmtvannsbereder o.l.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-e5",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 e5: Installering/endring/reparasjon av ildsted",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "5. installering, endring og reparasjon av ildsted i eksisterende byggverk innenfor en bruksenhet eller branncelle. Veiledning til bokstav e nr. 5 Installering av ildsted unntas fra søknadsplikt på lik linje med andre enkle bygningstekniske installasjoner. Oppføring av skorstein er søknadspliktig. Installering av ildsted var siden 2000 unntatt søknad og melding. Ildsted har vært ansett som en enkel bygningsteknisk installasjon. I 2003 ble reglene skjerpet og unntaket ble gjort betinget av at arbeidet ble kontrollert av kvalifisert kontrollør, jf. SAK § 5 nr 2 bokstav d. Bakgrunnen for innskjerpingen var at feilmontering av ildsted kan gi store konsekvenser. Forarbeidene til ny plan- og bygningslov av 2008 gir klare føringer for at installering av ildsted skulle være søknadspliktig. Søknadsplikten ble imidlertid gitt utsatt iverksetting og den gamle saksbehandlingsforskriftens unntak for søknadsplikt ble gjort gjeldende frem til 1.7.2011. En grunn til dette var at varmeprodusentbransjen først våren 2010 ble bevisst innskjerpingen, og at det var ønskelig med en nærmere vurdering av reglene om installering av ovner. Installering, endring og reparasjon av enkle bygningstekniske installasjoner generelt er unntatt fra byggesaksbehandling. Av NOU 2005:12 Mer effektiv bygningslovgivning II nevnes ildsted som et eksempel på tiltak som vil falle inn under pbl. § 20-3 første ledd bokstav c – tiltak som ikke krever søknad eller melding, NOU 2005:12 side 494. Sentrale høringsinstanser som [...] 5-4 % av alle branner pr. år ca. 70 branner. Det finnes ikke statistikk for ildsteder alene. Det er et fåtall av disse som skyldes feil montering av ildsted. Feil bruk/uforsiktig bruk og feil som har oppstått i pipe eller ildsted over tid utgjør derimot en stor del av brannene. Det har ikke vært noen markant utvikling i brannstatistikken de senere år. Ikke krav om kvalifisert kontrollør Siden 2003 har unntaket for søknadsplikt vært betinget av at arbeidet ble kontrollert av kvalifisert kontrollør. Ansvar for bruk av kvalifisert kontrollør har ligget på tiltakshaver. Bygningsmyndigheten har ikke hatt mulighet til å følge opp hvorvidt kvalifisert kontrollør faktisk har vært benyttet fordi saken har vært unntatt søknadsplikt og bygningsmyndigheten er derfor ikke kjent med hvor det er montert ildsted. Bestemmelsen er ikke etterprøvbar og er derfor ikke et egnet virkemiddel for å sikre kvalitet i utførelsen. Kvalitet i utførelse er godt ivaretatt etter annet regelverk. Etter forskrift om brannforebyggende tiltak og tilsyn FOBTOT § 2-4 foreligger det en meldeplikt til feiervesenet ved installering av ildsted. Feiervesenet er tilsynsmyndighet for skorstein og ildsteder. Feieren skal under feiing og tilsyn vurdere forhold ved fyringsanlegget og har myndighet til å gi pålegg om retting m.m., jf. FOBTOT § 7-2 . Eventuell feilmontering skal avdekkes ved tilsyn. Det foreligger derfor mekanismer i dette regelverket som bidrar til å opprettholde sikkerheten ved slike installasjoner.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f1",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f1: Levegg ≤ 1,8m / ≤ 10m (≥ 1,0m fra nabogrense)",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "1. levegg skjermvegg med høyde inntil 1,8 m og lengde inntil 10,0 m. Leveggen kan være frittstående eller forbundet med bygning, og avstand til nabogrense skal ikke være mindre enn 1,0 m Veiledning til bokstav f nr. 1 Krav til levegg som er unntatt søknadsplikt: - lengde inntil 10,0 m - høyde inntil 1,8 m - minimum 1 m fra nabogrensen Leveggen kan være frittstående eller forbundet med en bygning, men unntaket gjelder ikke oppføring av flere levegger i kombinasjon. En levegg er en konstruksjon som har til formål å skjerme mot for eksempel vær, vind, lyd og innsyn. Det er ingen spesielle tekniske krav til levegger ut over kravene til konstruksjonssikkerhet, jf. for eksempel byggteknisk forskrift §§ 7-1, 10-1 og 10-2. Dette innebærer for eksempel å sørge for tilstrekkelig fundamentering og dimensjonering for vind. Høyden kan ikke på noe punkt overstige 1,8 m fra terreng.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f10",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f10: Intern veg og biloppstillingsplasser",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "10. intern veg på tomt og biloppstillingsplasser for tomtens bruk som ikke krever vesentlig terrenginngrep. Unntaket omfatter også anlegg av oppstillingsplass for landbruksmaskiner til bruk på landbrukseiendom. Avstand til nabogrense må være minst 1,0 m. Veiledning til bokstav f nr. 10 Interne veger og biloppstillingsplasser minimum 1,0 meter fra nabogrensen er unntatt søknadsplikt. Det er et vilkår at vegen eller biloppstillingsplassen skal være til eiendommens bruk. Med intern veg menes adkomstveg eller veg mellom forskjellige byggverk på eiendommen. For landbrukseiendommer er oppstillingsplasser for landbruksmaskiner til bruk på eiendommen også unntatt. Tiltakshaver har ansvar for at tiltaket utføres i samsvar med vilkårene i første ledd.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f2",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f2: Levegg ≤ 1,8m / ≤ 5m (inntil nabogrense)",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "2. levegg skjermvegg med høyde inntil 1,8 m og lengde inntil 5,0 m. Leveggen kan være frittstående eller forbundet med bygning og kan plasseres inntil nabogrense Veiledning til bokstav f nr. 2 Mindre levegger med lengde inntil 5 m og høyde inntil 1,8 m som ligger inntil nabogrense er unntatt søknadsplikt. Leveggen kan være frittstående eller forbundet med bygning, men unntaket gjelder ikke oppføring av flere levegger i kombinasjon. Levegg er en konstruksjon som har til formål å skjerme mot for eksempel vær, vind, lyd og innsyn. Det er ingen spesielle tekniske krav til levegger ut over kravene til konstruksjonssikkerhet, jf. eksempelvis byggteknisk forskrift §§ 7-1, 10-1 og 10-2. Dette innebærer for eksempel å sørge for tilstrekkelig fundamentering og dimensjonering for vind. Høyden kan ikke på noe punkt overstige 1,8 m fra terreng.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f3",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f3: Innhegning mot veg ≤ 1,5m",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "3. innhegning mot veg med inntil 1,5 m høyde Veiledning til bokstav f nr. 3 Unntaket er knyttet til pbl. § 20-2 som fastslår søknadsplikt for innhegning mot vei. Innhegning som ikke er mot vei er i utgangspunktet ikke søknadspliktig etter § 20-2. Unntaket gjelder ikke dersom innhegningen hindrer sikten i frisiktsone mot vei. Med mindre innhegning menes åpne, enkle og lette konstruksjoner som flettverksgjerde og andre gjerder som ikke er tette. Tette, tyngre gjerder, f.eks. skjermvegg eller der innhegning også er støyskjerm, vil være konstruksjoner som krever tillatelse. Vær oppmerksom på at planbestemmelser kan ha regler om innhegning som går foran reglene i byggesaksforskriften § 4-1.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f4",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f4: Skilt/reklameinnretning ≤ 3,0 m²",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "4. skilt- og reklameinnretning inntil 3,0 m2 som monteres flatt på vegg. Unntaket omfatter ikke montering av flere skilt- og reklameinnretninger på samme fasade Veiledning til bokstav f nr. 4 Med skilt menes virksomhets- og informasjonsskilt. Unntaket for skilt og reklameinnretning gjelder montering av ett enkelt tiltak. Monteres flere enheter samtidig på samme fasade, kommer unntaksbestemmelsen ikke til anvendelse. Tiltaket vil da være søknadspliktig etter pbl. §§ 20-2 eller 20-4. Oppføring av ytterligere ett skilt eller reklameinnretning på fasade som fra før har slike tiltak, kan unntas med mindre oppføringen kommer i konflikt med bestemmelsen i pbl. § 29-2 om visuelle kvaliteter. Unntaksbestemmelsen gjelder uavhengig av belysning. Belysning kan imidlertid være en faktor som får betydning i forhold til bestemmelsen i pbl. § 29-2. Dersom kommunen finner at tiltaket er i strid med § 29-2, kan det i ettertid gis pålegg om fjerning.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f5",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f5: Antenne/parabolantenne/småcellebasestasjon",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "5. småcellebasestasjoner med volum inntil 30 liter, jf. lov om elektronisk kommunikasjon § 1-5 nr. 32. Antennesystem med høyde inntil 5,0 m. Parabolantenne kan ha diameter inntil 1,2 m. Panelantenne plassert på vegg kan ha høyde inntil 2,0 m. Bestemmelsen omfatter ikke plassering av antennesystem som kan utgjøre fare for personsikkerhet eller når flere antennesystemer skal plasseres på samme sted eller på samme fasade Veiledning til bokstav f nr. 5 Småcellebasestasjoner Småcellebasestasjoner på inntil 30 liter kan oppføres uten krav om tillatelse. Det kan imidlertid kreves tillatelse for verneverdige bygg o.l, og av hensyn til offentlig og nasjonal sikkerhet. Det samme gjelder dersom oppføring av småcellebasestasjoner er i strid med arealplan. På offentlige og kommunale bygg er det en plikt til å gi tillatelse til oppføring av småcellebasestasjoner. Bakgrunnen for unntaket er ekomloven som trådte i kraft 1. januar 2025. Unntaket i byggesaksforskriften er en gjennomføring av ekomdirektivet artikkel 57 i norsk rett. Antenner Følgende antenner er unntatt søknadsplikt - antennesystem med høyde inntil 5,0 m - parabolantenne med diameter inntil 1,2 m - panelantenne plassert på en vegg med høyde inntil 2,0 m Unntaket for antennesystemer gjelder både frittstående antenner og antenner som er montert på byggverk. Unntaket gjelder kun ett antennesystem per fasade eller sted. Når antenner monteres på flere separate festeanordninger, er de å anse som flere antennesystemer, og er dermed ikke omfattet av unntaket. Mindre, frittstående bygninger med teknisk skap for styring av basestasjoner er ikke omfattet av unntaket. Plassering av antennen må ikke utgjøre en fare for personsikkerheten, i henhold til krav til helse, miljø og sikkerhet i plan- og bygningsloven. Eksempel på dette kan være ivaretakelse av konstruksjonssikkerhet. Forholdet til arealplan Unntak fra søknadsplikt forutsetter at oppføring av antennesystem ikke er i strid med plan. Plassering av antenner på taket av bygninger eller i eksisterende master vil normalt ikke være i strid med gjeldende reguleringsformål for området eller byggverket. Dette vil dermed ikke medføre behov for søknad om dispensasjon fra reguleringsplan. Infrastrukturen til et kommunikasjonsnett vil vanligvis ligge innenfor formål i plan som bolig, næring mv, med mindre det foreligger særlige hensyn i planen som bevaringsverdi eller lignende. Det er altså ikke nødvendig at basestasjoner er særskilt regulert. Det kan være krav i planen som gjør at oppføring ikke er unntatt fra søknadsplikten. Dette kan for eksempel være bevaringsverdi, særskilte krav om estetikk eller lignende.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f6",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f6: Forstøtningsmur",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "6. mindre forstøtningsmur på inntil 1,0 m høyde og avstand fra nabogrense på minst 1,0 m eller forstøtningsmur på inntil 1,5 m høyde og avstand fra nabogrense på minst 4,0 m Veiledning til bokstav f nr. 6 Enkelte mindre forstøtningsmurer er unntatt søknadsplikt. Mindre forstøtningsmurer inntil 1,0 m høyde må ligge minst 1,0 meter fra nabogrensen. Forstøtningsmurer på inntil 1,5 m høyde må ligge minst 4,0 meter fra nabogrensen. Muren må ikke hindre sikten i frisiktsoner mot veger.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f7",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f7: Fylling/planering av terreng",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "7. mindre fylling eller planering av terreng. Tiltaket må uansett ikke føre til mer enn 3,0 m avvik fra opprinnelig terrengnivå i spredtbygd strøk, eller 1,5 m avvik fra opprinnelig terrengnivå i tettbygd strøk. På eiendom for rekke- eller kjedehus o.l. med tett bebyggelse må avviket ikke være mer enn 0,5 m fra opprinnelig terrengnivå. Avstand fra fyllingsfoten til nabogrense må være minst 1,0 m Veiledning til bokstav f nr. 7 Enkelte mindre fyllinger og planering av terreng er unntatt søknadsplikt. Hva som anses som mindre, vil avhenge av tiltakets karakter og innvirkning på omgivelsene. Unntaket gjelder fylling/planering der høydeforskjellen i forhold til opprinnelig terreng er inntil - 3 m i spredtbygd strøk - 1,5 m i tettbygd strøk - 0,5 m på eiendom for rekke- og kjedehus og lignende i tett bebyggelse Beregningen av høydeforskjellen gjelder slik at terrengendringen ikke på noe punkt kan overstige den gitte høydebegrensning. Fyllingen/planeringen må starte minst 1 meter fra nabogrensen. Det er kun mindre fyllings- og planeringsarbeider som er omfattet av unntaksbestemmelsen. Arbeider som har et omfang i areal som gjør at de ikke kan betegnes som mindre, vil ikke være omfattet selv om de fastsatte grensene for avvik i forhold til opprinnelig terrengnivå ikke er overskredet.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f8",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f8: Graving for kabler",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "8. graving for kabler Veiledning til bokstav f nr. 8 Bestemmelsen gjør unntak for graving for kabler for elektrisitet, telesignaler, TV o.l. Dette gjelder ikke bare nye kabler, men også reparasjoner, utskiftinger og kapasitetsutvidelser. Tilhørende innretninger som f.eks. fordelerskap, forsterkere o.l. er så små tiltak at de er unntatt. Det er en forutsetning at tiltaket er mindre. Dette innebærer at graving av lengre kabelstrekninger kabler i utmark og høyfjell vil være søknadspliktig. Også kortere kabelstrekninger vil etter dette kunne omfattes av søknadsplikten.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-f9",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 f9: Lokal drenering, rør-/ledningsbrudd",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "9. lokal drenering, samt reparasjoner ved rør- og ledningsbrudd Veiledning til bokstav f nr. 9 Plassering av vann- og avløpsanlegg, herunder stikkledninger, er søknadspliktig etter pbl. § 20-2, jf. § 20-1 første ledd bokstav a og b. Unntak er gjort for lokal drenering som ikke er tilknyttet overvanns- og avløpsnett, samt reparasjoner på vann- og avløpsanlegg ved rør- og ledningsbrudd. Kommunal- og regionaldepartementet har i en prinsipputtalelse uttalt følgende: \"I situasjoner der en privat blir pålagt å sanere og omlegge eksisterende privat stikkledning, vil dette ikke være en ”reparasjon ved rør- og ledningsbrudd”. En slik omlegging er derfor ikke direkte unntatt fra søknadsplikten i plan- og bygningsloven.\"",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-intro",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 intro: Innledning — unntak fra søknadsplikt",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Kapittel 4 Tiltak som er unntatt fra byggesaksbehandling § 4-1. Tiltak som ikke krever søknad og tillatelse Innledning til veiledning § 4-1 Det er mye en kan bygge eller sette opp på egen grunn og i eget hus uten at en behøver å søke om tillatelse til det. Garasje, bod, levegger og antenner er eksempler på dette. Selv om du ikke trenger å søke om byggetillatelse, må du overholde forbud og krav i arealplaner for området du bor i, og det som står i loven og forskriftene. Kommunen kan også unnta andre mindre tiltak fra søknad. Kontakt din kommune for informasjon om dette. Bestemmelsen er gitt med hjemmel i pbl. § 20-5 andre og fjerde ledd. Pbl. § 20-5 unntar en del mindre tiltak fra krav om søknad og tillatelse. For disse tiltakene gjelder ikke bestemmelsene om saksbehandling og ansvarlige foretak. Unntakene gjelder bare for tiltak som omfattes av byggesaksbestemmelsene i loven, men som er for små til at det er nødvendig å søke om tillatelse før bygging. Kravene om obligatorisk kontroll i byggesaksforskriften kapittel 14 gjelder også for tiltak unntatt fra søknadsplikten etter pbl. § 20-5. Det følger av § 24-1 første ledd at kontroll skal gjennomføres av ansvarlig kontrollforetak. Pbl § 20-5 regulerer hovedgrupper av tiltak som er unntatt fra søknadsplikten. Nærmere spesifisering av hvilke tiltak som unntas fra søknadsbehandling etter pbl. § 20-5 første ledd bokstav a-e, er regulert i forskriften. Bruk av flere unntak samtidig Mange mindre tiltak som utgjør en større helhet må s [...] bebygde eiendommer selv om de ikke er landbrukseiendommer. Det kan etter pbl. § 1-8 annet ledd ikke bygges nærmere enn 100 meter fra strandlinjen med mindre kommuneplanens arealdel eller reguleringsplan bestemmer noe annet. Det må derfor normalt søkes om dispensasjon dersom en ønsker å bygge noe i disse områdene. Dersom det som skal bygges ikke er i samsvar med gjeldende planbestemmelser for området, kan det søkes dispensasjon etter pbl. §§ 19-1 og 19-2. Dersom dispensasjon innvilges vil det kunne utføres byggearbeid som er unntatt fra søknadsplikten. Tiltakshavers ansvar Tiltakshaver har ansvar for at tiltaket utføres i samsvar med plan- og bygningslovens bestemmelser, forskrifter, kommuneplanens arealdel, reguleringsplan og tillatelser. Tiltakshaver er bl.a. ansvarlig for avklaring av plangrunnlaget for tiltaket, bl.a. når det gjelder formål og utnyttelsesgrad. Det samme gjelder krav til byggeskikk etter pbl. §§ 29-1 og 29-2. Reguleringsplanen som gjelder for eiendommen kan også ha egne bestemmelser om byggeskikk. Bestemmelsen om tiltakshavers ansvar framgår også av pbl. § 20-5 siste ledd. Tiltaket må ikke komme i strid med annet regelverk, som for eksempel naturmangfoldloven og lov om kulturminner. Uten kommunal saksbehandling bortfaller også kommunens adgang til å kreve en annen plassering i medhold av pbl. § 29-4 første ledd, samt kommunens ansvar for å påse at tiltaket er i samsvar med relevante bestemmelser etter plan- og bygningslovgivningen og annet regelverk.",
+      "content_path": "data/veileder/sak10/sak10-4-1.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-4-1-ledd2-4",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §4-1 ledd2-4: Tiltakshavers ansvar og meldingsplikt (ledd 2-4)",
+      "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til andre ledd Du som tiltakshaver er den som har ansvaret for at tiltaket fyller vilkårene i første ledd. Det vil si at du selv må sjekke om det er forbud eller begrensninger i plan- og bygningsloven og bindende arealplaner, som er til hinder for å gjennomføre ønskede byggetiltak. Du har også ansvaret for at det du vil utføre på eiendommen ikke strider mot annet regelverk. Tiltak etter denne bestemmelsen kan ikke settes i gang før det er gitt nødvendig tillatelse eller samtykke fra berørte myndigheter. For tiltak unntatt etter første ledd bokstav a, b, c, d og f må plasseringen ikke komme i strid med veglovas bestemmelser om for eksempel avkjøring, frisiktsoner, avstand til veimidte, eller byggeforbudssonen etter jernbaneloven § 10. Veiledning til tredje ledd Dersom det du ønsker å gjøre forutsetter samtykke eller tillatelse fra andre myndigheter er det ditt ansvar å innhente dette. Andre myndigheter vil være de myndigheter kommunen har en koordinasjonsplikt med etter plan- og bygningsloven § 21-5 og byggesaksforskriften § 6-2. Dersom respektive myndigheter gir tillatelse etter sitt regelverk kan tiltakshaver bruke unntaket i forskriften. For tiltak etter første ledd bokstav a, b og c skal tiltakshaver melde fra til kommunen om tiltaket og plasseringen senest innen fire uker etter at det er ferdigstilt, slik at kommunen kan oppdatere kart- og matrikkeldata. Meldingen skal inneholde følgende opplysninger: - dato tiltaket ble ferdigstilt - matrikkelnummer, jf. matri [...] kelnummer Fyll inn kommune-, gårds- og bruksnummer, eventuelt festenummer og seksjonsnummer. c. Kart som viser omriss av tiltaket og avstand til bygning og nabogrense Bruk et kartutsnitt over eiendommen for å tegne inn bygningen eller tilbygget. Kart som kan brukes kan for eksempel være: - et situasjonskart fra kommunen - et kart fra kommunens nettside - et kartutsnitt fra www.seeiendom.kartverket.no Det er tilstrekkelig at følgende framgår av kartet: - omriss av den nye bygningen - minste avstand til nærmeste bygning på egen eiendom - avstand mellom det som er bygget og nærmeste nabogrense Kartet sendes til kommunen sammen med skjemaet. d. Tiltakets areal Oppgi bruksareal BRA, bebygd areal BYA og bruttoareal BTA for det som er bygget. Beregning av BRA følger av TEK17 § 5-4 og beregning av BYA følger av TEK17 § 5-2. Bruttoareal skal oppgis for hver etasje. Bruttoareal er areal fra utsiden av yttervegg og midt i delevegg, jf. NS 3940:2012. e. Bygningstype etter matrikkelen Oppgi bygningstype etter matrikkelen. Vanlige bygningstyper for bolig er: - garasje eller uthus til bolig - garasje eller uthus til fritidsbolig - fiskeri- eller landbruksbygning f. Hva rom i tilbygg skal brukes til Det er tilstrekkelig å angi om rom i det som er bygget skal være hoveddel eller tilleggsdel. Eksempler på rom som anses som hoveddel i bolig: - soverom - kjøkken - stue - bad/toalett/vaskerom - entré/vindfang Eksempler på rom som anses som tilleggsdel i bolig: - garasje - bod - teknisk rom",
       "content_path": "data/veileder/sak10/sak10-4-1.md"
     },
     {
@@ -22322,6 +22520,15 @@
       "title": "Tiltak som ikke krever søknad og tillatelse",
       "chapter": "kap:sak10-4",
       "has_documents": true,
+      "sub_nodes": [
+        "lov:sak10§4-1-a",
+        "lov:sak10§4-1-b",
+        "lov:sak10§4-1-c",
+        "lov:sak10§4-1-d",
+        "lov:sak10§4-1-e",
+        "lov:sak10§4-1-f",
+        "lov:sak10§4-1-gen"
+      ],
       "full_text": "Oppføring, endring, fjerning, riving og opparbeidelse av følgende tiltak er unntatt fra kravet om byggesaksbehandling, dersom tiltaket ikke er i strid med lovens bestemmelser med tilhørende forskrifter, kommuneplanens arealdel og reguleringsplan, tillatelser eller annet regelverk:Frittliggende bygning på bebygd eiendom som ikke skal brukes til beboelse, og som verken har et samlet bruksareal (BRA) eller bebygd areal (BYA) på over 50 m2. Mønehøyden skal ikke være over 4,0 m og gesimshøyde ikke over 3,0 m. Høyde måles i forhold til ferdig planert terrengs gjennomsnittsnivå rundt bygningen. Bygningen kan oppføres i én etasje og kan ikke underbygges med kjeller. Tiltaket skal plasseres minst 1,0 m fra nabogrense og annen bygning på eiendommen. Bygningen må ikke plasseres over ledninger i grunnen.Tilbygg som verken har et samlet bruksareal (BRA) eller bebygd areal (BYA) på over 15 m2. Tilbygget må være understøttet. Tilbygget kan ikke overstige to etasjer eller plan på det eksisterende byggverket.Frittliggende byggverk som er knyttet til drift av jordbruks, skogbruks- eller reindriftsområder, og som verken har et samlet bruksareal (BRA) eller bebygd areal (BYA) på over 15 m2. Bygningen kan oppføres i én etasje og kan ikke underbygges med kjeller.Terrasser som har en høyde på inntil 1,0 m fra eksisterende terreng, er forbundet med en bygning, og ikke stikker lenger ut fra bygningens fasadeliv enn 4,0 m. Slike terrasser kan ha et tilhørende rekkverk på inntil 1,2 m, men kan ikke være overbygde. Avstanden til nabogrensen skal være minst 1,0 m.Følgende mindre tiltak i eksisterende byggverk:ikke-bærende vegg innenfor en branncelle eller et lydområdereparasjon av bygningstekniske installasjonerinstallering, endring og reparasjon av våtrom i eksisterende byggverk innenfor en bruksenhet eller branncelleinstallering og endring av enkle installasjoner i eksisterende byggverk innenfor en bruksenhet eller branncelleinstallering, endring og reparasjon av ildsted i eksisterende byggverk innenfor en bruksenhet eller branncelle.Følgende mindre tiltak utendørs:Levegg (skjermvegg) med høyde inntil 1,8 m og lengde inntil 10,0 m. Leveggen kan være frittstående eller forbundet med bygning, og avstand til nabogrense skal ikke være mindre enn 1,0 mlevegg (skjermvegg) med høyde inntil 1,8 m og lengde inntil 5,0 m. Leveggen kan være frittstående eller forbundet med bygnings og kan plasseres inntil nabogrenseinnhegning mot veg inntil 1,5 m høydeskilt- og reklameinnretning inntil 3,0 m2 som monteres flatt på vegg. Unntaket omfatter ikke montering av flere skilt- og reklameinnretninger på samme fasadesmåcellebasestasjoner med volum inntil 30 liter, jf. lov om elektronisk kommunikasjon § 1-5 nr. 32. Antennesystem med høyde inntil 5,0 m. Parabolantenne kan ha diameter inntil 1,2 m. Panelantenne plassert på vegg kan ha høyde inntil 2,0 m. Bestemmelsen omfatter ikke plassering av antennesystem som kan utgjøre fare for personsikkerhet eller når flere antennesystemer skal plasseres på samme sted eller på samme fasademindre forstøtningsmur på inntil 1,0 m høyde og avstand fra nabogrense på minst 1,0 m eller forstøtningsmur på inntil 1,5 m høyde og avstand fra nabogrense på minst 4,0 mmindre fylling eller planering av terreng. Tiltaket må uansett ikke føre til mer enn 3,0 m avvik fra opprinnelig terrengnivå i spredtbygd strøk, eller 1,5 m avvik fra opprinnelig terrengnivå i tettbygd strøk. På eiendom for rekke- eller kjedehus o.l. med tett bebyggelse må avviket ikke være mer enn 0,5 m fra opprinnelig terrengnivå. Avstand fra fyllingsfoten til nabogrense må være minst 1,0 mgraving for kablerlokal drenering, samt reparasjoner ved rør- og ledningsbruddintern veg på tomt og biloppstillingsplasser for tomtens bruk som ikke krever vesentlig terrenginngrep. Unntaket omfatter også anlegg av oppstillingsplass for landbruksmaskiner til bruk på landbrukseiendom. Avstand til nabogrense må være minst 1,0 m.\n\nTiltakshaver har ansvar for at tiltaket utføres i samsvar med vilkårene i første ledd.\n\nTiltak etter denne bestemmelsen kan ikke settes i gang før det er gitt nødvendig tillatelse eller samtykke fra berørte myndigheter. For tiltak unntatt etter første ledd bokstav a, b, c, d og f må plasseringen ikke komme i strid med veglovas bestemmelser om for eksempel avkjøring, frisiktsoner, avstand til veimidte, eller byggeforbudssonen etter jernbaneloven § 10.\n\nFor tiltak etter første ledd bokstav a, b og c skal tiltakshaver melde fra til kommunen om tiltaket og plasseringen senest innen fire uker etter at det er ferdigstilt, slik at kommunen kan oppdatere kart- og matrikkeldata. Meldingen skal inneholde følgende opplysninger:dato tiltaket ble ferdigstiltmatrikkelnummer, jf. matrikkelloven § 3 første ledd bokstav c (kommune-, gårds- og bruksnummer, ev. festenummer og seksjonsnummer)kart over eiendommen som viser omriss av tiltaket med målte avstander til grenser og andre bygninger på eiendommentiltakets areal i bruksareal (BRA), bebygd areal (BYA) og bruttoareal (BTA) pr. etasjebygningstype etter matrikkelen for frittstående byggHva rommet/rommene i tilbygget skal brukes til.",
       "detected_themes": [
         "avstand-hovedregel",
@@ -25316,6 +25523,156 @@
       "has_documents": true
     },
     {
+      "id": "lov:sak10§4-1-a",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "a",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav a",
+      "title": "frittliggende bygning ≤ 50 m² (ikke beboelse)",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "frittliggende bygning",
+        "garasje",
+        "bod",
+        "uthus",
+        "anneks",
+        "naust",
+        "sjøbod",
+        "mikrohus",
+        "50 m2",
+        "50 m²",
+        "frittliggende",
+        "mønehøyde",
+        "gesimshøyde"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-b",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "b",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav b",
+      "title": "tilbygg ≤ 15 m²",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "tilbygg",
+        "15 m2",
+        "15 m²",
+        "understøttet"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-c",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "c",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav c",
+      "title": "frittliggende byggverk jordbruk/skogbruk ≤ 15 m²",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "jordbruk",
+        "skogbruk",
+        "reindrift",
+        "driftsbygning",
+        "landbruk"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-d",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "d",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav d",
+      "title": "terrasser ≤ 1,0 m høyde",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "terrasse",
+        "rekkverk",
+        "fasadeliv"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-e",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "e",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav e",
+      "title": "mindre tiltak i eksisterende byggverk",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "ikke-bærende vegg",
+        "våtrom",
+        "ildsted",
+        "branncelle",
+        "installasjon",
+        "reparasjon"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-f",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "f",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 bokstav f",
+      "title": "mindre tiltak utendørs",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "levegg",
+        "skjermvegg",
+        "innhegning",
+        "forstøtningsmur",
+        "antenne",
+        "parabolantenne",
+        "småcellebasestasjon",
+        "solcelle",
+        "solenergianlegg",
+        "graving",
+        "kabler",
+        "drenering",
+        "intern veg",
+        "biloppstillingsplass",
+        "skilt",
+        "reklame",
+        "fylling",
+        "planering"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§4-1-gen",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "4-1",
+      "bokstav": "gen",
+      "parent": "lov:sak10§4-1",
+      "label": "SAK10 § 4-1 (generell)",
+      "title": "generelt om unntak fra søknadsplikt (tverrgående)",
+      "chapter": "kap:sak10-4",
+      "keywords": [
+        "unntak",
+        "søknadsplikt",
+        "søknadsfritak"
+      ],
+      "has_documents": true
+    },
+    {
       "id": "data:nml-kap2-prinsipper",
       "type": "law_text",
       "label": "Alminnelige bestemmelser om bærekraftig bruk — naturmangfoldloven §§ 8-12",
@@ -26933,6 +27290,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -27669,6 +28030,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -27742,6 +28107,10 @@
         {
           "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -28298,6 +28667,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§5-4",
           "relation": "utfyller"
         },
@@ -28357,6 +28730,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -28464,6 +28841,14 @@
         {
           "id": "lov:pbl§20-1-f",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -28735,6 +29120,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28845,6 +29234,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -28934,6 +29327,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -29123,6 +29520,10 @@
         {
           "id": "lov:pbl§20-1-k",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -29397,6 +29798,10 @@
         },
         {
           "id": "lov:tek17§6-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -30440,6 +30845,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -30989,6 +31398,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -31358,6 +31771,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -31495,6 +31912,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -32088,6 +32509,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -32304,6 +32729,10 @@
         {
           "id": "lov:pbl§20-1-m",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -33486,6 +33915,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -34046,6 +34479,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -34162,6 +34599,10 @@
         {
           "id": "lov:pbl§20-1-c",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§19-1",
@@ -34600,6 +35041,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -34695,6 +35144,10 @@
         {
           "id": "lov:pbl§20-1-f",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -34797,6 +35250,10 @@
         },
         {
           "id": "lov:tek17§6-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -34989,6 +35446,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -35082,6 +35543,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -35166,6 +35635,10 @@
         {
           "id": "lov:pbl§20-1-a-konstruksjon",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -35273,6 +35746,10 @@
         {
           "id": "lov:pbl§20-1-d",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -35803,6 +36280,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -36132,6 +36613,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -36217,6 +36702,10 @@
         {
           "id": "lov:pbl§20-1-f",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -37254,6 +37743,18 @@
         },
         {
           "id": "lov:tek17§6-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -39253,6 +39754,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -39340,6 +39849,18 @@
         {
           "id": "lov:pbl§20-1-b",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-c",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§19-1",
@@ -39540,6 +40061,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -39735,6 +40260,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -39819,6 +40348,10 @@
         },
         {
           "id": "lov:tek17§6-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -40115,6 +40648,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -40339,6 +40876,10 @@
         {
           "id": "lov:pbl§20-1-b",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§19-1",
@@ -41701,6 +42242,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -41836,6 +42381,22 @@
         },
         {
           "id": "lov:tek17§6-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -42071,6 +42632,10 @@
         {
           "id": "lov:pbl§20-1-b",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§19-1",
@@ -43421,6 +43986,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-d",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -43767,6 +44336,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -44226,6 +44799,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -44667,6 +45244,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -44775,6 +45356,10 @@
         {
           "id": "lov:pbl§20-1-k",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -45080,6 +45665,10 @@
         {
           "id": "lov:pbl§20-1-b",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§19-1",
@@ -46243,6 +46832,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -46314,6 +46911,10 @@
         },
         {
           "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -46500,6 +47101,10 @@
         },
         {
           "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -47530,6 +48135,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -47785,6 +48394,10 @@
         },
         {
           "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -48112,6 +48725,10 @@
         },
         {
           "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -49548,6 +50165,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -49697,6 +50318,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
         },
@@ -49815,6 +50444,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-c",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
         },
@@ -49899,6 +50536,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -49971,6 +50612,14 @@
         {
           "id": "lov:pbl§20-1-f",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -50079,6 +50728,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -50166,6 +50819,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -50243,6 +50900,10 @@
         {
           "id": "lov:pbl§20-1-gen",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -50359,6 +51020,10 @@
         {
           "id": "lov:pbl§20-1-a-anlegg",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -50535,6 +51200,14 @@
         {
           "id": "lov:pbl§20-1-a-oppforing",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§2-1",
@@ -51069,6 +51742,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -51574,6 +52251,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
@@ -51803,6 +52484,10 @@
         },
         {
           "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -57804,6 +58489,10 @@
         },
         {
           "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
         {
@@ -64420,6 +65109,10 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -65563,6 +66256,22 @@
         },
         {
           "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§4-1-f",
           "relation": "forarbeid-til"
         },
         {
@@ -71943,6 +72652,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -72293,6 +73006,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "utfyller"
         },
@@ -72453,6 +73170,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§3-1",
           "relation": "utfyller"
         },
@@ -72514,298 +73235,6 @@
         "begrep:riving",
         "begrep:tillatelse",
         "begrep:vaatrom",
-        "begrep:vesentlig-endring"
-      ]
-    },
-    {
-      "id": "he:data:dibk-veil-sak10-4-1",
-      "document": "data:dibk-veil-sak10-4-1",
-      "sections": [
-        {
-          "id": "lov:pbl§1-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§1-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§1-8",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-11",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§19-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§19-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§2-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§20-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§20-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§20-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§21-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§24-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§29-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§29-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§29-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§29-7",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§30-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§30-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§32-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§4-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§5-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§7-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§7-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§14-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§2-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§4-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§4-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§5-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§6-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§6-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§11-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§12-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§12-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§13-15",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§5-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§5-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§5-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§6-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§6-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§6-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§19-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§2-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§3-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§3-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§14-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§5-4",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-4",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§21-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§21-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§22-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§5-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§3-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§10-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§10-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§1-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§29-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§31-13",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "tema:arealformaal",
-        "tema:avstand-hovedregel",
-        "tema:dispensasjon",
-        "tema:eksisterende-byggverk",
-        "tema:ferdigattest",
-        "tema:grad-av-utnytting",
-        "tema:hensynssone",
-        "tema:kommuneplan",
-        "tema:midlertidige-tiltak",
-        "tema:reguleringsplan",
-        "tema:saksbehandling",
-        "tema:soknadsplikt",
-        "tema:tilsyn",
-        "tema:ulovlighetsoppfoelging",
-        "tema:unntak-soknadsplikt"
-      ],
-      "concepts": [
-        "begrep:avlop",
-        "begrep:boenhet",
-        "begrep:bra",
-        "begrep:brannsikkerhet",
-        "begrep:brannskille",
-        "begrep:bya",
-        "begrep:byggegrense",
-        "begrep:byggetillatelse",
-        "begrep:campingvogn",
-        "begrep:fasadeendring",
-        "begrep:flom",
-        "begrep:garasje",
-        "begrep:gesimshojde",
-        "begrep:hoveddel",
-        "begrep:ildsted",
-        "begrep:klage",
-        "begrep:kontroll",
-        "begrep:levegg",
-        "begrep:moenehoyde",
-        "begrep:overtredelsesgebyr",
-        "begrep:paabygg",
-        "begrep:parkering",
-        "begrep:riving",
-        "begrep:solceller",
-        "begrep:tekniske-krav",
-        "begrep:terrenginngrep",
-        "begrep:tilgjengelighet",
-        "begrep:tillatelse",
-        "begrep:tilleggsdel",
-        "begrep:tiltaksbegrep",
-        "begrep:uteoppholdsareal",
-        "begrep:va-anlegg",
-        "begrep:vaatrom",
-        "begrep:vedlikehold",
         "begrep:vesentlig-endring"
       ]
     },
@@ -76669,6 +77098,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§2-1",
           "relation": "utfyller"
         },
@@ -77326,6 +77759,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -77391,6 +77828,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -77453,6 +77894,10 @@
         {
           "id": "lov:tek17§5-4",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:pbl§20-1",
@@ -77680,6 +78125,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -77747,6 +78196,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -77811,6 +78264,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:pbl§24-1",
@@ -78814,6 +79271,322 @@
         "begrep:riving",
         "begrep:tillatelse"
       ]
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-intro",
+      "document": "data:dibk-veil-sak10-4-1-intro",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-a",
+      "document": "data:dibk-veil-sak10-4-1-a",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-a",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-b",
+      "document": "data:dibk-veil-sak10-4-1-b",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-b",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-c",
+      "document": "data:dibk-veil-sak10-4-1-c",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-c",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-d",
+      "document": "data:dibk-veil-sak10-4-1-d",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-d",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-e1",
+      "document": "data:dibk-veil-sak10-4-1-e1",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-e2",
+      "document": "data:dibk-veil-sak10-4-1-e2",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-e3",
+      "document": "data:dibk-veil-sak10-4-1-e3",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-e4",
+      "document": "data:dibk-veil-sak10-4-1-e4",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-e5",
+      "document": "data:dibk-veil-sak10-4-1-e5",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-e",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f1",
+      "document": "data:dibk-veil-sak10-4-1-f1",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f2",
+      "document": "data:dibk-veil-sak10-4-1-f2",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f3",
+      "document": "data:dibk-veil-sak10-4-1-f3",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f4",
+      "document": "data:dibk-veil-sak10-4-1-f4",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f5",
+      "document": "data:dibk-veil-sak10-4-1-f5",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f6",
+      "document": "data:dibk-veil-sak10-4-1-f6",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f7",
+      "document": "data:dibk-veil-sak10-4-1-f7",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f8",
+      "document": "data:dibk-veil-sak10-4-1-f8",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f9",
+      "document": "data:dibk-veil-sak10-4-1-f9",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-f10",
+      "document": "data:dibk-veil-sak10-4-1-f10",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1-f",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-4-1-ledd2-4",
+      "document": "data:dibk-veil-sak10-4-1-ledd2-4",
+      "sections": [
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§29-4",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§6-3",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:tek17§5-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
     },
     {
       "id": "he:xref:pbl§12-1",
@@ -82973,7 +83746,6 @@
       "dok:data:somb-2025-171"
     ],
     "lov:pbl§1-5": [
-      "data:dibk-veil-sak10-4-1",
       "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2020-20-157-2",
       "dok:data:kdd-2021-21-2860-2",
@@ -82984,7 +83756,6 @@
       "data:dibk-veil-sak10-16-1",
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-3-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-sak10-4-3",
       "data:h-1-10-byggesaksdelen",
@@ -83042,7 +83813,6 @@
     ],
     "lov:pbl§1-8": [
       "data:dibk-veil-sak10-16-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-sak10-5-4",
       "data:dibk-veil-sak10-7-5",
@@ -83489,7 +84259,6 @@
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-11": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-1-2",
       "data:dibk-veil-tek17-12-11",
       "data:dibk-veil-tek17-12-7",
@@ -84162,7 +84931,6 @@
       "data:dibk-veil-sak10-19-1",
       "data:dibk-veil-sak10-19-3",
       "data:dibk-veil-sak10-19-6",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-4",
       "data:dibk-veil-sak10-7-1",
       "data:dibk-veil-sak10-7-4",
@@ -84203,7 +84971,6 @@
       "data:dibk-veil-sak10-19-2",
       "data:dibk-veil-sak10-19-5",
       "data:dibk-veil-sak10-19-6",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-7-1",
       "data:dibk-veil-sak10-7-4",
@@ -84453,7 +85220,6 @@
     ],
     "lov:pbl§2-4": [
       "data:dibk-veil-sak10-13-1a",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-12-9",
       "data:dibk-veil-tek17-2-4"
     ],
@@ -84464,7 +85230,6 @@
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-2-2",
       "data:dibk-veil-sak10-20-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-2",
       "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-6-6",
@@ -84653,7 +85418,6 @@
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-20-2",
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-sak10-4-3",
       "data:dibk-veil-sak10-4-4",
@@ -84766,7 +85530,6 @@
       "data:dibk-veil-sak10-16-1",
       "data:dibk-veil-sak10-20-3",
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-3",
       "data:dibk-veil-sak10-7-1",
       "data:dibk-veil-sak10-8-1",
@@ -84863,7 +85626,6 @@
     "lov:pbl§20-5": [
       "data:dibk-veil-sak10-12-1",
       "data:dibk-veil-sak10-3-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-sak10-4-3",
       "data:dibk-veil-sak10-5-3",
@@ -85157,7 +85919,6 @@
     ],
     "lov:pbl§21-5": [
       "data:dibk-veil-sak10-1-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-4",
       "data:dibk-veil-sak10-6-2",
       "data:dibk-veil-sak10-6-6",
@@ -85496,7 +86257,6 @@
       "data:dibk-veil-sak10-14-4",
       "data:dibk-veil-sak10-14-5",
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-3",
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
@@ -85779,7 +86539,6 @@
       "dok:data:kdd-2017-17-549-2"
     ],
     "lov:pbl§29-1": [
-      "data:dibk-veil-sak10-4-1",
       "data:h-07-97-estetikk",
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
@@ -85799,7 +86558,6 @@
       "dok:data:kdd-2023-23-412-3"
     ],
     "lov:pbl§29-2": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-3",
       "data:dibk-veil-tek17-18-1",
       "data:h-07-97-estetikk",
@@ -85833,7 +86591,6 @@
       "data:dibk-veil-sak10-12-3",
       "data:dibk-veil-sak10-16-1",
       "data:dibk-veil-sak10-3-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-4",
       "data:dibk-veil-sak10-6-3",
       "data:dibk-veil-sak10-7-5",
@@ -85999,7 +86756,6 @@
       "dok:data:kdd-2022-22-3414-2"
     ],
     "lov:pbl§29-7": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-3",
       "data:ot-prp-45-2007-2008",
       "data:prop-110-l-2016-2017",
@@ -86101,7 +86857,6 @@
       "data:ot-prp-45-2007-2008"
     ],
     "lov:pbl§30-4": [
-      "data:dibk-veil-sak10-4-1",
       "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2012-12-2853-2",
       "dok:data:kdd-2013-13-1178-2",
@@ -86120,7 +86875,6 @@
       "dok:data:somb-2017-839"
     ],
     "lov:pbl§30-5": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-sak10-5-4",
       "data:ot-prp-45-2007-2008",
@@ -86338,7 +87092,6 @@
       "dok:data:somb-2012-823"
     ],
     "lov:pbl§32-3": [
-      "data:dibk-veil-sak10-4-1",
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:h-50-93-skilt-reklame",
       "data:hr-2022-234-a",
@@ -86509,7 +87262,6 @@
     ],
     "lov:pbl§4-1": [
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-4-1",
       "data:dibk-veil-tek17-4-2",
       "data:ot-prp-32-2007-2008-plandelen",
@@ -86614,7 +87366,6 @@
       "dok:data:somb-2022-1303"
     ],
     "lov:pbl§5-2": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-2",
       "data:dibk-veil-tek17-5-2",
       "data:dibk-veil-tek17-5-3",
@@ -86773,7 +87524,6 @@
       "dok:data:somb-2020-4737"
     ],
     "lov:pbl§7-1": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-4",
       "data:dibk-veil-sak10-7-1",
       "data:dibk-veil-sak10-7-2",
@@ -86788,7 +87538,6 @@
       "dok:data:somb-2019-1262"
     ],
     "lov:pbl§7-2": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-7-2",
       "data:dibk-veil-tek17-7-2",
       "data:ot-prp-32-2007-2008-plandelen",
@@ -87043,7 +87792,6 @@
       "data:dibk-veil-sak10-12-1",
       "data:dibk-veil-sak10-13-5",
       "data:dibk-veil-sak10-14-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-10-2",
       "data:dibk-veil-tek17-11-1",
       "data:dibk-veil-tek17-11-4",
@@ -87207,7 +87955,6 @@
     ],
     "lov:sak10§2-2": [
       "data:dibk-veil-sak10-2-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-12-1",
       "data:dibk-veil-tek17-12-2",
       "dok:data:kdd-2016-16-524-2",
@@ -87273,7 +88020,6 @@
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-3-1",
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-5-2",
       "data:dibk-veil-tek17-5-3",
@@ -87349,10 +88095,11 @@
       "dok:data:somb-2011-2256",
       "dok:data:somb-2012-1852",
       "dok:data:somb-2017-839",
-      "dok:data:somb-2022-5706"
+      "dok:data:somb-2022-5706",
+      "data:dibk-veil-sak10-4-1-intro",
+      "data:dibk-veil-sak10-4-1-ledd2-4"
     ],
     "lov:sak10§4-2": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-4-2",
       "data:dibk-veil-tek17-7-4",
       "dok:data:kdd-2014-14-1269-3",
@@ -87394,7 +88141,6 @@
       "data:dibk-veil-sak10-5-1"
     ],
     "lov:sak10§5-2": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-5-2",
       "dok:data:somb-2018-4012"
     ],
@@ -87442,7 +88188,6 @@
     ],
     "lov:sak10§6-2": [
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-2",
       "dok:data:kdd-2011-11-1082-2",
       "dok:data:kdd-2011-11-975-2",
@@ -87459,7 +88204,6 @@
     "lov:sak10§6-3": [
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-3-1",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-3",
       "data:dibk-veil-tek17-6-1",
       "data:dibk-veil-tek17-6-2",
@@ -87737,7 +88481,6 @@
       "data:dibk-veil-sak10-12-1",
       "data:dibk-veil-sak10-13-5",
       "data:dibk-veil-sak10-14-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-11-6",
       "data:dibk-veil-tek17-6-3",
       "dok:data:kdd-2014-14-1518-6",
@@ -87758,7 +88501,6 @@
     "lov:tek17§12-1": [
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-2-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-12-1",
       "data:prop-122-l-2009-2010",
       "dok:data:kdd-2012-12-1270-3",
@@ -87789,7 +88531,6 @@
     "lov:tek17§12-2": [
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-2-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-12-2",
       "data:prop-122-l-2009-2010",
       "dok:data:kdd-2012-12-1270-3",
@@ -87846,7 +88587,6 @@
       "dok:data:kdd-2016-16-1798-2"
     ],
     "lov:tek17§13-15": [
-      "data:dibk-veil-sak10-4-1",
       "dok:data:sak10-id3004551"
     ],
     "lov:tek17§13-3": [
@@ -88041,7 +88781,6 @@
     ],
     "lov:tek17§5-2": [
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-5-2",
       "data:dibk-veil-tek17-5-3",
@@ -88110,7 +88849,6 @@
     ],
     "lov:tek17§5-4": [
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-5-4",
       "data:ot-prp-45-2007-2008",
@@ -88176,7 +88914,6 @@
       "data:dibk-veil-tek17-5-5"
     ],
     "lov:tek17§5-6": [
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-tek17-5-6"
     ],
     "lov:tek17§5-7": [
@@ -88195,7 +88932,6 @@
       "data:dibk-veil-sak10-2-1",
       "data:dibk-veil-sak10-3-1",
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-3",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-6-1",
@@ -88264,7 +89000,6 @@
     ],
     "lov:tek17§6-2": [
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-3",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-6-2",
@@ -88337,7 +89072,6 @@
     ],
     "lov:tek17§6-3": [
       "data:dibk-veil-sak10-3-2",
-      "data:dibk-veil-sak10-4-1",
       "data:dibk-veil-sak10-6-3",
       "data:dibk-veil-tek17-16-1",
       "data:dibk-veil-tek17-6-3",
@@ -88803,6 +89537,137 @@
     "lov:pbl§20-1-e": [
       "dok:data:somb-2012-1175",
       "dok:data:somb-2022-6138"
+    ],
+    "lov:sak10§4-1-gen": [
+      "data:dibk-veil-sak10-2-1",
+      "data:dibk-veil-sak10-3-1",
+      "data:dibk-veil-sak10-3-2",
+      "data:dibk-veil-tek17-16-1",
+      "data:dibk-veil-tek17-5-2",
+      "data:dibk-veil-tek17-5-3",
+      "data:dibk-veil-tek17-5-4",
+      "data:dibk-veil-tek17-6-1",
+      "data:dibk-veil-tek17-6-2",
+      "data:dibk-veil-tek17-6-3",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2010-",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-1967",
+      "dok:data:kdd-2014-14_1967",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-3246-2",
+      "dok:data:kdd-2015-15-3336-2",
+      "dok:data:kdd-2015-15-4556-2",
+      "dok:data:kdd-2015-15_1665",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:kdd-2020-20-6671-4",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2020-201011320eotkh_guh",
+      "dok:data:kdd-2021-21-593-3",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "dok:data:kdd-2023-23-4583-2",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2023-23_5028",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2024-24_2387",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2959989",
+      "dok:data:sak10-id3025750",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2012-1852",
+      "dok:data:somb-2017-839",
+      "dok:data:somb-2022-5706"
+    ],
+    "lov:sak10§4-1-a": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2016-16-2147-2",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id2917905",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077778",
+      "data:dibk-veil-sak10-4-1-a"
+    ],
+    "lov:sak10§4-1-f": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2011-11-814-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2024-24_3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id2989935",
+      "data:dibk-veil-sak10-4-1-f1",
+      "data:dibk-veil-sak10-4-1-f2",
+      "data:dibk-veil-sak10-4-1-f3",
+      "data:dibk-veil-sak10-4-1-f4",
+      "data:dibk-veil-sak10-4-1-f5",
+      "data:dibk-veil-sak10-4-1-f6",
+      "data:dibk-veil-sak10-4-1-f7",
+      "data:dibk-veil-sak10-4-1-f8",
+      "data:dibk-veil-sak10-4-1-f9",
+      "data:dibk-veil-sak10-4-1-f10"
+    ],
+    "lov:sak10§4-1-b": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id3077778",
+      "data:dibk-veil-sak10-4-1-b"
+    ],
+    "lov:sak10§4-1-d": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2026-id2979859",
+      "data:dibk-veil-sak10-4-1-d"
+    ],
+    "lov:sak10§4-1-c": [
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:sak10-id2917905",
+      "data:dibk-veil-sak10-4-1-c"
+    ],
+    "lov:sak10§4-1-e": [
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:sak10-id2959512",
+      "data:dibk-veil-sak10-4-1-e1",
+      "data:dibk-veil-sak10-4-1-e2",
+      "data:dibk-veil-sak10-4-1-e3",
+      "data:dibk-veil-sak10-4-1-e4",
+      "data:dibk-veil-sak10-4-1-e5"
     ]
   }
 }
