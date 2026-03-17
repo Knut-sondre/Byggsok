@@ -64,7 +64,7 @@
 | 3e | Rettspraksis-kanter fra frontmatter | ✅ Ferdig (54 dommer, snitt 4.2 §§/dom, 0 uten kanter) |
 | 3f | DiBK-veiledninger integrert | ✅ Ferdig (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) |
 | 3g | §4-1 bokstav-splitting + guidance-injeksjon | ✅ Ferdig (21 noder, sub-node expansion) |
-| 3h | TEK17 veiledning kap. 12-15 dekning | **Pågår** (34 filer mangler) |
+| 3h | TEK17 veiledning kap. 12-15 dekning | ✅ Ferdig (34 filer kopiert, verifisert) |
 | 3i | Veiledning-splitting for lange filer | Planlagt (16 filer, 4 strategier) |
 | 4 | Verifisering og merge | Gjenstår |
 
@@ -287,25 +287,26 @@ reguleringsplantolkning.
 - **Status:** Ikke startet
 - **Impact:** +20-40 dokumenter
 
-### Prioritet 5: DiBK veiledning TEK17 [Delvis ferdig — 34 mangler]
+### Prioritet 5: DiBK veiledning TEK17 ✅ FERDIG
 
 DiBK publiserer offisiell veiledning for alle 133 TEK17-paragrafer.
 
 - **Kilde:** dibk.no (HTML, forutsigbar URL) eller PDF via regjeringen.no
 - **Endelig plassering:** `data/veileder/tek17/`
-- **Status:** ✅ 99 av 133 filer integrert (sesjon 15-17).
-  **34 mangler:** Kap. 13 (16 stk), kap. 14 (5 stk), kap. 12 (7 stk), kap. 15 (6 stk).
-  Se PICKUP_PROMPT.md oppgave 1 for detaljer.
-- **Impact:** Resterende 34 filer → TEK17 guidance 99→133 (100%)
+- **Status:** ✅ 133/133 filer integrert. 34 manglende filer kopiert fra
+  kontrollsjekk og verifisert byte-for-byte (sesjon 20).
+- **Impact:** TEK17 guidance 100% komplett
 
-### Prioritet 6: DiBK veiledning SAK10 [Nesten ferdig]
+### Prioritet 6: DiBK veiledning SAK10 ✅ FERDIG
 
 Samme som TEK17, men for byggesaksforskriften.
 
 - **Kilde:** dibk.no (HTML) eller PDF
 - **Endelig plassering:** `data/veileder/sak10/`
-- **Status:** ✅ 101 av 104 filer integrert. 3 mangler (§1-5 fartøy, §14-9/§14-10 opphevet).
-  Effektivt komplett.
+- **Status:** ✅ 101/104 filer integrert og verifisert (sesjon 21).
+  Kontrollsjekk: alle 101 filer identiske (kun CRLF-forskjell).
+  3 mangler (§1-5 fartøy, §14-9/§14-10 opphevet) — forventet.
+  Effektivt 100% komplett.
 
 ### Samlet estimert effekt av gjenstående kilder
 
