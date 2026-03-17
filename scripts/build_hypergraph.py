@@ -2421,6 +2421,145 @@ _TEK17_1117_BOKSTAV_KEYWORDS = {
     "gen": ["redning", "slokkemannskap", "brannvesen", "§ 11-17"],
 }
 
+# ── Phase 4: SAK10 §7-1 Tidsfrister ──
+_SAK10_71_BOKSTAV_LABELS = {
+    "a": "forhåndskonferanse — 2 uker (5 dager ved skade)",
+    "b": "søknad midlertidig brukstillatelse — 3 uker",
+    "c": "klagesak kommunal forberedelse — 8 uker",
+    "d": "klagesak klageinstans — 12 uker",
+    "e": "utsatt iverksetting — 6 uker",
+    "f": "refusjon — godkjenning og fastsetting — 6 uker",
+    "gen": "generelt om tidsfrister for saksbehandling",
+}
+
+_SAK10_71_BOKSTAV_KEYWORDS = {
+    "a": ["forhåndskonferanse", "2 uker", "5 dager", "brann", "naturskade",
+          "ulykke", "akutt", "gjenoppbygging"],
+    "b": ["midlertidig brukstillatelse", "3 uker", "ferdigattest",
+          "gjenstående arbeid", "sikkerhet"],
+    "c": ["klagesak", "klage", "kommunal", "forberedelse", "8 uker",
+          "oversending", "fylkesmann", "politisk behandling"],
+    "d": ["klagesak", "klageinstans", "12 uker", "avgjøring",
+          "departement", "klagebehandling"],
+    "e": ["utsatt iverksetting", "oppsettende virkning", "6 uker",
+          "forvaltningsloven § 42"],
+    "f": ["refusjon", "godkjenning", "planer", "fastsetting", "6 uker",
+          "pbl § 18-8", "pbl § 18-9"],
+    "gen": ["tidsfrister", "saksbehandling", "frist", "§ 21-7", "§ 21-8",
+            "3 uker", "12 uker"],
+}
+
+# ── Phase 4: SAK10 §2-1 Bruksendring ──
+_SAK10_21_BOKSTAV_LABELS = {
+    "a": "bruk til annet enn tillatelse eller lovlig bruk",
+    "b": "endret bruk påvirker plan- og bygningslovens hensyn",
+    "c": "tilleggsdel til hoveddel eller omvendt",
+    "gen": "generelt om bruksendring og søknadsplikt",
+}
+
+_SAK10_21_BOKSTAV_KEYWORDS = {
+    "a": ["bruksendring", "lovlig bruk", "tillatelse", "tilrettelagt",
+          "naust", "hytte", "kjeller", "bod", "innredning"],
+    "b": ["omgivelser", "trafikk", "parkering", "brannsikkerhet",
+          "tekniske krav", "arealplan", "hensyn"],
+    "c": ["tilleggsdel", "hoveddel", "bod", "soverom", "garasje",
+          "bruksenhet", "brannsikring"],
+    "gen": ["bruksendring", "søknadsplikt", "varig", "tidsbestemt",
+            "§ 20-1", "§ 31-2", "§ 31-4"],
+}
+
+# ── Phase 4: SAK10 §3-1 Tiltak uten ansvarsrett ──
+_SAK10_31_BOKSTAV_LABELS = {
+    "a": "tilbygg ≤ 50 m² BRA/BYA",
+    "b": "frittliggende bygning ≤ 70 m² (ikke beboelse)",
+    "c": "bruksendring tilleggsdel ↔ hoveddel innenfor bruksenhet",
+    "d": "skilt-/reklameinnretning ≤ 6,5 m²",
+    "e": "frittliggende boligbygning ≤ 30 m² BRA",
+    "gen": "generelt om mindre tiltak på bebygd eiendom",
+}
+
+_SAK10_31_BOKSTAV_KEYWORDS = {
+    "a": ["tilbygg", "50 m2", "50 m²", "BRA", "BYA", "kjeller",
+          "næringseiendom", "driftsbygning"],
+    "b": ["frittliggende", "70 m2", "70 m²", "ikke beboelse", "garasje",
+          "verksted", "én etasje", "loft"],
+    "c": ["bruksendring", "tilleggsdel", "hoveddel", "bruksenhet",
+          "bod", "soverom"],
+    "d": ["skilt", "reklame", "6,5 m2", "6,5 m²", "vegg", "frittstående",
+          "personsikkerhet"],
+    "e": ["boligbygning", "30 m2", "30 m²", "boenhet", "4,5 m",
+          "én etasje", "uten kjeller", "pipe", "skorstein"],
+    "gen": ["mindre tiltak", "bebygd eiendom", "§ 20-4", "ansvarsrett",
+            "tiltakshaver"],
+}
+
+# ── Phase 4: SAK10 §4-2 Unntak midlertidige tiltak ──
+_SAK10_42_BOKSTAV_LABELS = {
+    "a": "bygninger/konstruksjoner på bygge-/anleggstomt",
+    "b": "campingvogn og vinteropplag fritidsbåt på bebygd eiendom",
+    "c": "campingvogn på campingplass",
+    "gen": "generelt om unntak for plassering av midlertidige tiltak",
+}
+
+_SAK10_42_BOKSTAV_KEYWORDS = {
+    "a": ["brakkerigger", "byggeplass", "anleggstomt", "byggearbeid",
+          "midlertidig", "2 år", "fjerning", "terrenginngrep", "deponi"],
+    "b": ["campingvogn", "fritidsbåt", "vinteropplag", "bebygd eiendom",
+          "boligeiendom", "fritidseiendom"],
+    "c": ["campingplass", "campingvogn", "§ 30-5"],
+    "gen": ["midlertidig tiltak", "plassering", "søknadsfritak", "§ 20-5",
+            "§ 30-5", "reguleringsplan"],
+}
+
+# ── Phase 4: SAK10 §14-2 Uavhengig kontroll ──
+_SAK10_142_BOKSTAV_LABELS = {
+    "a": "bygningsfysikk — energi, lufttetthet, fuktsikring",
+    "b": "konstruksjonssikkerhet — hovedbæresystem",
+    "c": "geoteknikk — kategori og pålitelighetsklasse",
+    "d": "brannsikkerhet — konsept og verifikasjon",
+    "gen": "generelt om obligatorisk uavhengig kontroll",
+}
+
+_SAK10_142_BOKSTAV_KEYWORDS = {
+    "a": ["bygningsfysikk", "energieffektivitet", "lufttetthet",
+          "fuktsikring", "byggfukt", "ventilasjon", "yttervegg", "tak"],
+    "b": ["konstruksjonssikkerhet", "hovedbæresystem", "stabilitet",
+          "lastantakelser", "materialegenskaper", "sammenbrudd"],
+    "c": ["geoteknikk", "geoteknisk kategori", "pålitelighetsklasse",
+          "grunnforhold", "byggeplass"],
+    "d": ["brannsikkerhet", "brannkonsept", "brannsikkerhetsstrategi",
+          "verifikasjon", "analyse", "NS 3901"],
+    "gen": ["uavhengig kontroll", "fuktsikring", "våtrom", "lufttetthet",
+            "bolig", "kontrollplan", "§ 24-1", "tiltaksklasse"],
+}
+
+# ── Phase 4: TEK17 §11-6 Brannspredning mellom byggverk ──
+_TEK17_116_BOKSTAV_LABELS = {
+    "ledd1": "formål — forebygging av brannspredning",
+    "ledd2": "lave byggverk — 8 m avstand",
+    "ledd3": "bruttoareal begrensning",
+    "ledd4": "høye byggverk — brannvegg",
+    "ledd5": "brannvegg — spesifikasjoner og krav",
+    "ledd6": "særlig stor brannfare — industri/lager",
+    "ledd7": "campingplasser — avstand og parseller",
+    "gen": "generelt om brannspredning mellom byggverk",
+}
+
+_TEK17_116_BOKSTAV_KEYWORDS = {
+    "ledd1": ["brannspredning", "forebygging", "sikkerhet", "husdyr"],
+    "ledd2": ["lave byggverk", "8 meter", "8,0 m", "gesimshøyde",
+              "mønehøyde", "9,0 meter", "branncellebegrensende"],
+    "ledd3": ["bruttoareal", "arealgrense", "brannseksjon", "brannvegg"],
+    "ledd4": ["høye byggverk", "brannvegg", "brannforløp"],
+    "ledd5": ["brannvegg", "brannmotstand", "REI", "A2-s1,d0",
+              "takkonstruksjon", "mekanisk", "ubrennbar"],
+    "ledd6": ["industri", "lagerbygning", "trelastopplag", "driftsbygning",
+              "brannenergi", "stor brannfare", "brakker"],
+    "ledd7": ["campingplass", "campingenhet", "4,0 meter", "parsell",
+              "branngate", "1200 m2", "75 m2", "bobil", "villavogn"],
+    "gen": ["brannspredning", "byggverk", "avstand", "§ 11-6"],
+}
+
 _BOKSTAV_CONFIGS = [
     {
         "parent_id": "lov:pbl§20-1",
@@ -2623,6 +2762,73 @@ _BOKSTAV_CONFIGS = [
         "sub_labels": {},
         "sub_keywords": {},
     },
+    # --- Phase 4: High impact (>10k tegn OG >5 docs) ---
+    {
+        "parent_id": "lov:sak10§7-1",
+        "law": "sak10",
+        "section": "7-1",
+        "chapter": "kap:sak10-7",
+        "mapping_file": "sak10_7_1_bokstav_mapping.yaml",
+        "labels": _SAK10_71_BOKSTAV_LABELS,
+        "keywords": _SAK10_71_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§2-1",
+        "law": "sak10",
+        "section": "2-1",
+        "chapter": "kap:sak10-2",
+        "mapping_file": "sak10_2_1_bokstav_mapping.yaml",
+        "labels": _SAK10_21_BOKSTAV_LABELS,
+        "keywords": _SAK10_21_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§3-1",
+        "law": "sak10",
+        "section": "3-1",
+        "chapter": "kap:sak10-3",
+        "mapping_file": "sak10_3_1_bokstav_mapping.yaml",
+        "labels": _SAK10_31_BOKSTAV_LABELS,
+        "keywords": _SAK10_31_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§4-2",
+        "law": "sak10",
+        "section": "4-2",
+        "chapter": "kap:sak10-4",
+        "mapping_file": "sak10_4_2_bokstav_mapping.yaml",
+        "labels": _SAK10_42_BOKSTAV_LABELS,
+        "keywords": _SAK10_42_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§14-2",
+        "law": "sak10",
+        "section": "14-2",
+        "chapter": "kap:sak10-14",
+        "mapping_file": "sak10_14_2_bokstav_mapping.yaml",
+        "labels": _SAK10_142_BOKSTAV_LABELS,
+        "keywords": _SAK10_142_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-6",
+        "law": "tek17",
+        "section": "11-6",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_6_bokstav_mapping.yaml",
+        "labels": _TEK17_116_BOKSTAV_LABELS,
+        "keywords": _TEK17_116_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
 ]
 
 
@@ -2672,9 +2878,11 @@ def _inject_single_bokstav_config(
             "section": section,
             "bokstav": letter,
             "parent": parent_id,
-            "label": (f"{law_abbrev} § {section} bokstav {letter}"
-                      if letter != "gen"
-                      else f"{law_abbrev} § {section} (generell)"),
+            "label": (f"{law_abbrev} § {section} (generell)"
+                      if letter == "gen"
+                      else f"{law_abbrev} § {section} {letter}"
+                      if letter.startswith("ledd")
+                      else f"{law_abbrev} § {section} bokstav {letter}"),
             "title": label,
             "chapter": chapter,
             "keywords": keywords.get(letter, []),
@@ -3435,6 +3643,98 @@ _VEILEDNING_SPLIT_CONFIGS = [
             "ledd6-f": "Sjette ledd bokstav f — rampe stigning",
             "ledd6-g": "Sjette ledd bokstav g — rampe håndlister",
             "ledd6-h": "Sjette ledd bokstav h — rampe markering",
+        },
+    },
+    # --- Phase 4: SAK10 §7-1 Tidsfrister ---
+    {
+        "parent_id": "lov:sak10§7-1",
+        "law": "sak10",
+        "section": "7-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/7/7-1",
+        "labels": {
+            "intro": "Innledning — tidsfrister for saksbehandling",
+            "a": "Forhåndskonferanse — 2 uker (5 dager ved skade)",
+            "b": "Midlertidig brukstillatelse — 3 uker",
+            "c": "Klagesak kommunal forberedelse — 8 uker",
+            "d": "Klagesak klageinstans — 12 uker",
+            "e": "Utsatt iverksetting — 6 uker",
+            "f": "Refusjon — godkjenning og fastsetting — 6 uker",
+        },
+    },
+    # --- Phase 4: SAK10 §2-1 Bruksendring ---
+    {
+        "parent_id": "lov:sak10§2-1",
+        "law": "sak10",
+        "section": "2-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/2/2-1",
+        "labels": {
+            "intro": "Innledning — varig og tidsbestemt bruksendring",
+            "a": "Bruk til annet enn tillatelse/lovlig bruk",
+            "b": "Endret bruk påvirker plan-/bygningslovens hensyn",
+            "c": "Tilleggsdel til hoveddel eller omvendt",
+        },
+    },
+    # --- Phase 4: SAK10 §3-1 Tiltak uten ansvarsrett ---
+    {
+        "parent_id": "lov:sak10§3-1",
+        "law": "sak10",
+        "section": "3-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/3/3-1",
+        "labels": {
+            "intro": "Innledning — mindre tiltak på bebygd eiendom",
+            "a": "Tilbygg ≤ 50 m² BRA/BYA",
+            "b": "Frittliggende bygning ≤ 70 m² (ikke beboelse)",
+            "c": "Bruksendring tilleggsdel ↔ hoveddel innenfor bruksenhet",
+            "d": "Skilt-/reklameinnretning ≤ 6,5 m²",
+            "e": "Frittliggende boligbygning ≤ 30 m² BRA",
+        },
+    },
+    # --- Phase 4: SAK10 §4-2 Unntak midlertidige tiltak ---
+    {
+        "parent_id": "lov:sak10§4-2",
+        "law": "sak10",
+        "section": "4-2",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/4/4-2",
+        "labels": {
+            "intro": "Innledning — unntak for plassering av midlertidige tiltak",
+            "a": "Bygninger/konstruksjoner på bygge-/anleggstomt",
+            "b": "Campingvogn/vinteropplag fritidsbåt — bebygd eiendom",
+            "c": "Campingvogn på campingplass",
+            "ledd2": "Andre ledd — materielle krav (§ 30-5)",
+        },
+    },
+    # --- Phase 4: SAK10 §14-2 Uavhengig kontroll ---
+    {
+        "parent_id": "lov:sak10§14-2",
+        "law": "sak10",
+        "section": "14-2",
+        "source_url": "https://www.dibk.no/regelverk/sak/4/14/14-2",
+        "labels": {
+            "intro": "Innledning — obligatorisk uavhengig kontroll",
+            "ledd1": "Første ledd — fuktsikring våtrom og lufttetthet",
+            "ledd2": "Andre ledd — kontroll tiltaksklasse 2 og 3",
+            "a": "Bygningsfysikk — energi, lufttetthet, fuktsikring",
+            "b": "Konstruksjonssikkerhet — hovedbæresystem",
+            "c": "Geoteknikk — kategori og pålitelighetsklasse",
+            "d": "Brannsikkerhet — konsept og verifikasjon",
+            "ledd3": "Tredje ledd — standarder og forenkling",
+            "ledd4": "Fjerde ledd — unntak boligbygning ≤ 30 m²",
+        },
+    },
+    # --- Phase 4: TEK17 §11-6 Brannspredning mellom byggverk ---
+    {
+        "parent_id": "lov:tek17§11-6",
+        "law": "tek17",
+        "section": "11-6",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
+        "labels": {
+            "ledd1": "Første ledd — formål, forebygging brannspredning",
+            "ledd2": "Andre ledd — lave byggverk, 8 m avstand",
+            "ledd3": "Tredje ledd — bruttoareal begrensning",
+            "ledd4": "Fjerde ledd — høye byggverk, brannvegg",
+            "ledd5": "Femte ledd — brannvegg spesifikasjoner",
+            "ledd6": "Sjette ledd — særlig stor brannfare",
+            "ledd7": "Sjuende ledd — campingplasser",
         },
     },
 ]

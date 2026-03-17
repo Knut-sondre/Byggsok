@@ -2,8 +2,8 @@
   "generated": "2026-03-17",
   "hypergraph_generated": "2026-03-17",
   "hypergraph_stats": {
-    "total_nodes": 2243,
-    "hyperedges": 1513,
+    "total_nodes": 2305,
+    "hyperedges": 1541,
     "themes": 53,
     "concepts": 90
   },
@@ -11,8 +11,8 @@
     "total_sections": 489,
     "orphaned": 45,
     "orphaned_pct": 9.2,
-    "under_connected": 127,
-    "moderate": 75,
+    "under_connected": 128,
+    "moderate": 74,
     "well_covered": 242,
     "orphaned_with_full_text": 45,
     "orphaned_with_xrefs": 9,
@@ -30,8 +30,8 @@
       "2": 107,
       "3": 97,
       "4": 76,
-      "5": 77,
-      "6": 54,
+      "5": 78,
+      "6": 53,
       "7": 19
     },
     "type_coverage": {
@@ -41,7 +41,7 @@
       "court_ruling": 82,
       "document": 304,
       "circular": 124,
-      "guidance": 391
+      "guidance": 390
     }
   },
   "by_law": {
@@ -56,8 +56,8 @@
     "sak10": {
       "total": 104,
       "orphaned": 2,
-      "under_connected": 45,
-      "moderate": 12,
+      "under_connected": 46,
+      "moderate": 11,
       "well_covered": 45,
       "coverage_pct": 98.1
     },
@@ -1512,6 +1512,18 @@
       "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-7",
+      "label": "SAK10 § 6-7",
+      "title": "Mulighet for bruk av ansvarlige foretak i tiltak etter plan- og bygningsloven § 20-4",
+      "law": "sak10",
+      "chapter": "6",
+      "edge_count": 2,
+      "theme_count": 7,
+      "concept_count": 7,
+      "has_full_text": true,
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-9",
