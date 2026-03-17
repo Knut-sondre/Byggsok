@@ -1,9 +1,9 @@
-{'dok:data:kdd-2014-14-1269-3': [a],
+{'dok:data:kdd-2014-14-1269-3': [gen],
   'dok:data:kdd-2014-14-5428-2': [gen],
   'dok:data:kdd-2017-17-5351-2': [b],
   'dok:data:kdd-2017-17_5351-2': [b],
   'dok:data:kdd-2018-18-1556-2': [a],
-  'dok:data:kdd-2021-21-5812-2': [b],
+  'dok:data:kdd-2021-21-5812-2': [b, c],
   'dok:data:kdd-2022-22-5989-2': [a],
   'dok:data:sak10-id2960743': [a],
-  'dok:data:sak10-id650376': [c]}
+  'dok:data:sak10-id650376': [b, c]}
