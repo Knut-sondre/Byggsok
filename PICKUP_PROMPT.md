@@ -1,4 +1,4 @@
-# Pickup-prompt: Veiledning-splitting for SAK10 §4-1 (Sesjon 18)
+# Pickup-prompt: Veiledning-splitting for lange forskrifter (Sesjon 19)
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -12,172 +12,197 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 
 ## Hva er gjort (sesjon 15-18)
 
-### Sesjon 15-17: DiBK-veiledninger + forskrift-primær kontekststyring
+### DiBK-veiledninger integrert (sesjon 15-17)
+200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert.
+925 kryssreferanse-kanter. classify_source_priority() avgjør når
+forskrift er primærkilde. Eckhoff snittdybde: 3.52.
 
-200 DiBK-veiledningsfiler integrert. 925 kryssreferanse-kanter.
-classify_source_priority() avgjør når SAK10/TEK17 er primærkilde.
-Eckhoff snittdybde: 3.52 (fra 2.69).
+### SAK10 §4-1 bokstav-splitting (sesjon 18)
+- Forskriften splittet i 7 bokstav-subseksjoner (a–f + gen)
+- 80 dokumenter klassifisert til bokstav via mapping-fil
+- Generalisert _BOKSTAV_CONFIGS system i build_hypergraph.py
+- **Veiledningen splittet i 21 per-bokstav dokumentnoder:**
+  - intro, a, b, c, d, e1-e5, f1-f10, ledd2-4
+  - Bokstav e: 5 sub-items (vegg, reparasjon, våtrom, installasjon, ildsted)
+  - Bokstav f: 10 sub-items (levegg, innhegning, skilt, antenne, etc.)
+- **Guidance-injeksjon i resolve_question_broad():**
+  - Sub-node expansion inkluderer bokstav-IDer i graf-traversering
+  - Injiserer de 3 mest relevante veiledningsnodene i resultater
+  - Keyword-matching styrer valg: garasje→a, terrasse→d, levegg→f1/f2
+  - text_snippet bevares for guidance i tier 3
+- Benchmark: 77% recall, Eckhoff 3.52 (uendret)
 
-### Sesjon 18: Bokstav-splitting av SAK10 §4-1
-
-SAK10 §4-1 er splittet i bokstav-subseksjoner (a–f + gen) i hypergrafen.
-80 dokumenter er klassifisert og koblet til riktige bokstav-sub-noder.
-Generalisert _BOKSTAV_CONFIGS-system i build_hypergraph.py, erstatter
-hardkodet §20-1-logikk. Keyword-boost i resolve_question_broad()
-generalisert for alle seksjoner med sub_nodes.
-
-**Problem identifisert**: Keyword-matching er for svak for
-veiledningsleveranse. 3 av 4 testspørsmål matchet ingen bokstav.
-DiBK-veiledningen (52k tegn) er truncated til 3k i graf-noden og
-5k via read_section_texts(). Bokstav-spesifikk veiledning når aldri
-LLM-konteksten.
+### Arkitektur for veiledning-splitting
+Mønsteret fra §4-1 kan gjenbrukes:
+1. `split_veiledning_41()` i build_hypergraph.py parser veiledningsfilen
+2. Erstatter én stor node med N mindre, hver koblet til riktig sub-node
+3. Guidance-injeksjon finner dem via graf-traversering
+4. Ingen endring i classifier.py — alt skjer i grafen
 
 ---
 
-## NESTE OPPGAVE: Splitt §4-1 veiledning i per-bokstav dokumentnoder
+## NESTE OPPGAVE: Veiledning-splitting for resten av TEK17/SAK10
 
 ### Problemet
+Kun SAK10 §4-1 har veiledning splittet i per-bokstav noder.
+Mange andre veiledningsfiler er 20-100k tegn og trunceres til 3k
+i hypergrafen. Bokstav-spesifikk veiledning når aldri LLM-konteksten.
 
-`data/veileder/sak10/sak10-4-1.md` er 52k tegn. I dag lages én
-graf-node `data:dibk-veil-sak10-4-1` med 3k tegn text_snippet.
-`read_section_texts()` leverer maks 5k tegn — kun innledningen.
-Veiledning for spesifikke bokstaver (a-f) kommer aldri inn i kontekst.
+### Analyse: Hva bør splittes?
 
-### Løsningen
+Selve forskriftsteksten er kort (kun 6 av 237 §§ > 3k tegn), men
+veiledningsfilene er enorme. Her er de 15 største:
 
-Splitt veiledningsfilen i per-bokstav dokumentnoder i hypergrafen.
-Nodene kobles til sine respektive bokstav-sub-noder. Graf-traversering
-finner dem automatisk — ingen endring i klassifiseringspipeline.
+| # | Veiledning | Tegn | Struktur | Bokstaver/seksjoner | Brukerverdi |
+|---|-----------|------|----------|-------------------|-------------|
+| 1 | SAK10 §13-5 | 101k | Flat (tabell) | Ingen klar | Lav (godkjenningsområder) |
+| 2 | SAK10 §4-1 | 52k | Bokstav+nummer | 21 noder | ✅ FERDIG |
+| 3 | TEK17 §7-3 | 29k | Headers (6 stk) | 6 deler | Middels (skred) |
+| 4 | SAK10 §16-1 | 28k | Bokstav (8 stk) | a-h | Middels (overtredelsesgebyr) |
+| 5 | SAK10 §4-3 | 27k | Bokstav (12 stk) | a-l | **HØY** (unntak fra krav) |
+| 6 | TEK17 §11-8 | 25k | Headers (38 stk) | 38 deler | Middels (brannceller) |
+| 7 | SAK10 §8-1 | 25k | Bokstav (5 stk) | a-e | HØY (ferdigattest) |
+| 8 | SAK10 §10-1 | 24k | Flat | Ingen klar | Lav (kvalitetssikring) |
+| 9 | SAK10 §5-4 | 21k | Bokstav (13 stk) | a-m | HØY (søknadsdokumentasjon) |
+| 10 | TEK17 §11-12 | 21k | Bokstav (5 stk) | a-e | Middels (brann/rømning) |
+| 11 | TEK17 §11-17 | 16k | Headers (16 stk) | 16 deler | Lav (brannmannskap) |
+| 12 | SAK10 §11-1 | 14k | Flat+bokstav | 3 deler | Middels (kvalifikasjonskrav) |
+| 13 | TEK17 §1-2 | 11k | Bokstav (17 stk) | a-q | Middels (forskrifts anvendelse) |
+| 14 | SAK10 §12-3 | 11k | Bokstav (8 stk) | a-h | Middels (prosjekterendes ansvar) |
+| 15 | TEK17 §12-6 | 10k | Bokstav (10 stk) | a-j | Middels (kommunikasjonsvei) |
 
-### Nye noder (18 stk)
+### Tre splitting-strategier
 
-| Node-ID | Kobles til | Linjer | ~Tegn |
-|---------|-----------|--------|-------|
-| data:dibk-veil-sak10-4-1-intro | lov:sak10§4-1 | 10-87 | ~13k |
-| data:dibk-veil-sak10-4-1-a | lov:sak10§4-1-a | 88-217 | ~5.4k |
-| data:dibk-veil-sak10-4-1-b | lov:sak10§4-1-b | 218-251 | ~2.6k |
-| data:dibk-veil-sak10-4-1-c | lov:sak10§4-1-c | 252-258 | ~0.8k |
-| data:dibk-veil-sak10-4-1-d | lov:sak10§4-1-d | 259-298 | ~2.6k |
-| data:dibk-veil-sak10-4-1-e1 | lov:sak10§4-1-e | 300-311 | ~1.5k |
-| data:dibk-veil-sak10-4-1-e2 | lov:sak10§4-1-e | 312-336 | ~2.5k |
-| data:dibk-veil-sak10-4-1-e3 | lov:sak10§4-1-e | 338-376 | ~4k |
-| data:dibk-veil-sak10-4-1-e4 | lov:sak10§4-1-e | 378-407 | ~3k |
-| data:dibk-veil-sak10-4-1-e5 | lov:sak10§4-1-e | 408-425 | ~2k |
-| data:dibk-veil-sak10-4-1-f1 | lov:sak10§4-1-f | 426-445 | ~1.5k |
-| data:dibk-veil-sak10-4-1-f2 | lov:sak10§4-1-f | 446-456 | ~0.8k |
-| data:dibk-veil-sak10-4-1-f3 | lov:sak10§4-1-f | 458-466 | ~0.7k |
-| data:dibk-veil-sak10-4-1-f4 | lov:sak10§4-1-f | 468-476 | ~0.7k |
-| data:dibk-veil-sak10-4-1-f5 | lov:sak10§4-1-f | 478-510 | ~2.5k |
-| data:dibk-veil-sak10-4-1-f6 | lov:sak10§4-1-f | 512-518 | ~0.5k |
-| data:dibk-veil-sak10-4-1-f7 | lov:sak10§4-1-f | 520-538 | ~1.5k |
-| data:dibk-veil-sak10-4-1-f8 | lov:sak10§4-1-f | 540-544 | ~0.5k |
-| data:dibk-veil-sak10-4-1-f9 | lov:sak10§4-1-f | 546-552 | ~0.5k |
-| data:dibk-veil-sak10-4-1-f10 | lov:sak10§4-1-f | 554-563 | ~0.7k |
+**Strategi A: Bokstav-splitting (som §4-1)**
+For §§ med bokstav-struktur i forskriften OG veiledningen.
+Parser "a. ", "b. " etc. som splittgrenser.
+Gjelder: SAK10 §4-3, §8-1, §5-4, §16-1, §12-3, §11-1
+          TEK17 §11-12, §1-2, §12-6
 
-Linjer 564-667 er "Veiledning til andre/tredje/fjerde ledd"
-(meldingsplikt etc.) — kobles til lov:sak10§4-1 (parent).
+**Strategi B: Header-splitting**
+For TEK17-§§ med ## headers i veiledningen.
+Parser "## " som splittgrenser.
+Gjelder: TEK17 §7-3, §11-8, §11-17
 
-### Sub-items innhold
+**Strategi C: Flat/tabell — IKKE splitt**
+For monolitiske filer uten klar intern struktur.
+Disse beholder eksisterende truncation-mekanisme.
+Gjelder: SAK10 §13-5 (101k tabell), §10-1 (24k)
 
-**Bokstav e — Mindre tiltak i eksisterende byggverk:**
-- e1: Ikke-bærende vegg innenfor branncelle/lydområde
-- e2: Reparasjon av bygningstekniske installasjoner
-- e3: Installering/endring/reparasjon av våtrom
-- e4: Enkle installasjoner (solenergianlegg, vann/avløp)
-- e5: Installering/endring/reparasjon av ildsted
+### Foreslått prioritering
 
-**Bokstav f — Mindre tiltak utendørs:**
-- f1: Levegg ≤ 1,8m / ≤ 10m (≥ 1,0m fra nabogrense)
-- f2: Levegg ≤ 1,8m / ≤ 5m (inntil nabogrense)
-- f3: Innhegning mot veg ≤ 1,5m
-- f4: Skilt/reklameinnretning ≤ 3,0 m²
-- f5: Antenne/parabolantenne/småcellebasestasjon
-- f6: Forstøtningsmur (≤ 1,0m + 1m avstand ELLER ≤ 1,5m + 4m avstand)
-- f7: Fylling/planering av terreng
-- f8: Graving for kabler
-- f9: Lokal drenering, rør-/ledningsbrudd
-- f10: Intern veg og biloppstillingsplasser
+**Fase 1: Høy brukerverdi + bokstav-struktur (3 stk)**
 
-### Implementasjon
+1. **SAK10 §4-3** (27k, 12 bokstaver) — Unntak fra krav i pbl.
+   Direkte relatert til §4-1 (hva du slipper å følge vs hva du
+   slipper å søke om). Svært vanlige brukerspørsmål.
 
-#### Steg 1: Oppdater build_hypergraph.py
+2. **SAK10 §8-1** (25k, 5 bokstaver) — Ferdigattest.
+   "Hva trenger jeg for ferdigattest?" er et vanlig spørsmål.
 
-Legg til funksjon `_split_veiledning_41()` som:
-1. Leser `data/veileder/sak10/sak10-4-1.md`
-2. Parser innholdet i seksjoner basert på bokstav-markører i teksten:
-   - Linje som starter med "a. Frittliggende" → start bokstav a
-   - Linje som starter med "b. Tilbygg" → start bokstav b
-   - osv. for c, d, e, f
-   - Innen e og f: nummererte items "1. ", "2. " etc.
-3. Erstatter den eksisterende noden `data:dibk-veil-sak10-4-1` med
-   18-20 mindre noder
-4. Kobler hver node til riktig bokstav-sub-node via hyperkant
-5. Intro-noden + ledd 2-4-noden kobles til parent lov:sak10§4-1
+3. **SAK10 §5-4** (21k, 13 bokstaver) — Søknadsdokumentasjon.
+   "Hva må søknaden inneholde?" er et kjernebrukerspørsmål.
 
-**Splitting-strategi**: Bruk regex på kildefilen. Markørene er
-tydelige: "a. Frittliggende bygning", "b. Tilbygg",
-"c. Frittliggende byggverk", "d. Terrasser", "e. Følgende",
-"f. Følgende". Innen e/f: "1. ikke-bærende", "2. reparasjon", etc.
+**Fase 2: Middels brukerverdi + bokstav/header (4 stk)**
 
-**Node-metadata**: Hver node får:
-- type: "guidance"
-- label: "DiBK veiledning til SAK10 §4-1 bokstav X: [kort beskrivelse]"
-- text_snippet: full tekst for den seksjonen (de fleste er < 5k tegn)
-- content_path: peker til original fil
-- source_url: https://www.dibk.no/regelverk/sak/2/4/4-1
+4. **SAK10 §16-1** (28k, 8 bokstaver) — Overtredelsesgebyr
+5. **TEK17 §11-12** (21k, 5 bokstaver) — Brann/rømning
+6. **TEK17 §7-3** (29k, 6 headers) — Sikkerhet mot skred
+7. **TEK17 §11-8** (25k, 38 headers) — Brannceller
 
-#### Steg 2: Oppdater bokstav-mapping
+**Fase 3: Lavere prioritet (6 stk)**
 
-Legg til de nye veiledning-IDene i `data/sak10_4_1_bokstav_mapping.yaml`
-slik at de kobles korrekt.
+8-13. TEK17 §1-2, §11-17, §12-6, SAK10 §12-3, §11-1 + evt. andre
 
-#### Steg 3: Rebuild + verifiser
+### Implementasjonsplan
 
-1. python scripts/build_hypergraph.py
-2. python scripts/diagnose_hypergraph.py
-3. Verifiser at nye noder finnes i hypergraph.json
-4. Test: "Kan jeg bygge garasje uten å søke?" → skal finne
-   data:dibk-veil-sak10-4-1-a via graf-traversering
-5. Test: "Trenger jeg søknad for levegg?" → skal finne
-   data:dibk-veil-sak10-4-1-f1 eller f2
+For HVER fil i fase 1-2:
 
-### Arkitekturgevinst
+**Steg 1: Kartlegg struktur**
+Les veiledningsfilen og identifiser splittgrenser:
+- Bokstav: "a. ", "b. " i forskriftsteksten + "Veiledning til bokstav X"
+- Nummer: "1. ", "2. " innenfor bokstaver (som §4-1 e/f)
+- Headers: "## " / "### " i veiledningen
 
-- Veiledning leveres via **graf-traversering**, ikke keyword-matching
-- Ingen endring i classifier.py — bokstav-sub-noder boostes allerede
-- Ingen endring i read_section_texts() — dette er supplementkilde
-- Riktig bokstav-veiledning (~1-5k tegn) erstatter truncated 3k blob
-- resolve_question_broad() finner veiledning som "tier 1 full_content"
+**Steg 2: Implementer splitting-funksjon**
+Lag `split_veiledning_{section}()` etter mønster fra `split_veiledning_41()`:
+- Parser veiledningsfilen i seksjoner
+- Erstatter én node med N mindre noder
+- Kobler hver node til riktig §-sub-node
+- Kjører ETTER inject_bokstav_subnodes()
 
-### Nøkkelfiler
+**Steg 3: Opprett bokstav-sub-noder (hvis ikke finnes)**
+Mange av disse §§ har IKKE bokstav-sub-noder i hypergrafen enda.
+Trenger ny _BOKSTAV_CONFIGS entry med:
+- Bokstav-labels og keywords
+- Mapping-fil for eksisterende dokumenter
 
-| Fil | Endring |
+**Steg 4: Rebuild + test**
+- python scripts/build_hypergraph.py
+- python scripts/diagnose_hypergraph.py
+- Test: "Hva trenger jeg for ferdigattest?" → bør finne §8-1 veiledning
+- Test: "Hva må søknaden inneholde?" → bør finne §5-4 veiledning
+
+### Generalisering av splitting-kode
+
+I stedet for én funksjon per §, lag et generalisert system:
+
+```python
+_VEILEDNING_SPLIT_CONFIGS = [
+    {
+        "file": "data/veileder/sak10/sak10-4-1.md",
+        "parent_id": "lov:sak10§4-1",
+        "strategy": "bokstav_nummer",  # bokstav med nummererte sub-items
+        "bokstav_patterns": {...},
+        "nummer_patterns": {"e": [...], "f": [...]},
+    },
+    {
+        "file": "data/veileder/sak10/sak10-4-3.md",
+        "parent_id": "lov:sak10§4-3",
+        "strategy": "bokstav",  # ren bokstav-splitting
+    },
+    {
+        "file": "data/veileder/tek17/tek17-7-3.md",
+        "parent_id": "lov:tek17§7-3",
+        "strategy": "headers",  # split på ## headers
+    },
+]
+```
+
+Generalisert `split_veiledning()` som dispatcher til riktig
+parsing-strategi basert på config. Unngår copy-paste av
+`split_veiledning_41()`-logikken.
+
+### Avhengigheter
+
+- Guidance-injeksjon i hypergraph_query.py er allerede generalisert
+  (fungerer for alle seksjoner med sub_nodes)
+- Sub-node expansion i resolve_question_broad() er generalisert
+- Eneste nødvendige endring PER seksjon:
+  1. Ny _BOKSTAV_CONFIGS entry (hvis sub-noder mangler)
+  2. Ny _VEILEDNING_SPLIT_CONFIGS entry
+  3. Evt. mapping-fil for eksisterende dokumenter
+
+### Suksesskriterier
+
+- [ ] Fase 1: §4-3, §8-1, §5-4 veiledning splittet og verifisert
+- [ ] Benchmark recall ≥ 77% (ingen regresjon)
+- [ ] Eckhoff snittdybde ≥ 3.52 (ingen regresjon)
+- [ ] "Hva trenger jeg for ferdigattest?" → §8-1 veiledning i resultater
+- [ ] "Hva må søknaden inneholde?" → §5-4 veiledning i resultater
+- [ ] Generalisert splitting-system (config-drevet, ikke copy-paste)
+
+---
+
+## Nøkkelfiler
+
+| Fil | Innhold |
 |-----|---------|
-| scripts/build_hypergraph.py | Ny _split_veiledning_41() + oppdater process_data_tree |
-| data/sak10_4_1_bokstav_mapping.yaml | Legg til veiledning-noder |
-| data/veileder/sak10/sak10-4-1.md | Uendret (leses og splittes runtime) |
-| byggsok/classifier.py | Uendret |
-| byggsok/hypergraph_query.py | Uendret |
-
----
-
-## Øvrige oppgaver (prioritert)
-
-### 1. Hent manglende TEK17-veiledningsfiler [LAVT ARBEID]
-34 TEK17-filer mangler (kap. 12-15).
-
-### 2. Hent Prop. 115 L (2024-2025) [LAVT ARBEID, HØY IMPACT]
-48 endrede PBL-§§. Kritisk for gjeldende rett.
-
-### 3. Hent KDD Lovkommentar plandelen [LAVT-MIDDELS ARBEID]
-~150 plandel-§§.
-
-### 4. Veiledning-splitting for andre store filer [MIDDELS ARBEID]
-Etter §4-1: vurder SAK10 §4-3, §13-5 (101k tegn!), TEK17 store filer.
-
-### 5. Nye KDD/Sivilombudet-uttalelser 2024-2025 [LAVT ARBEID]
-
----
+| scripts/build_hypergraph.py | split_veiledning_41() — mønster for splitting |
+| byggsok/hypergraph_query.py | Guidance-injeksjon (allerede generalisert) |
+| data/veileder/sak10/ | 101 veiledningsfiler |
+| data/veileder/tek17/ | 99 veiledningsfiler |
+| data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 
 ## Lessons learned (sesjon 15-18)
 
@@ -185,10 +210,12 @@ Etter §4-1: vurder SAK10 §4-3, §13-5 (101k tegn!), TEK17 store filer.
    for §§ med bokstav-struktur, ellers truncates den viktigste delen bort.
 2. **Keyword-matching er for svak alene** — 3/4 testspørsmål matchet
    ingen bokstav. Graf-traversering fra bokstav-noder er mer robust.
-3. **Per-bokstav veiledningsnoder løser leveranseproblemet** —
-   resolve_question_broad() finner dem via graf, ikke keywords.
-4. **Bokstav e og f har intern nummerert struktur** — Split disse i
-   sub-items (e1-e5, f1-f10) for presis matching.
-5. **classify_source_priority() funker** — korrekt identifiserer
-   SAK10/TEK17 som primærkilde for forskrifts-spørsmål.
+3. **Guidance-injeksjon løser leveranseproblemet** — injiserer de mest
+   relevante veiledningsnodene etter gap-cutoff.
+4. **Sub-node expansion er nødvendig** — uten den finner graf-traversering
+   ikke dokumenter koblet til bokstav-sub-noder.
+5. **Generalisering > copy-paste** — §4-1 ble implementert spesifikt,
+   men mønsteret bør generaliseres for 10+ veiledningsfiler.
+6. **Flat filer (§13-5, §10-1) bør IKKE splittes** — ingen klar
+   intern struktur, truncation-mekanismen er tilstrekkelig.
 ```
