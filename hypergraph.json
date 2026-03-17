@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2190,
+    "total_nodes": 2231,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -48,14 +48,14 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 701,
+    "law_sections": 742,
     "law_sections_by_law": {
       "pbl": 272,
-      "sak10": 220,
-      "tek17": 209
+      "sak10": 254,
+      "tek17": 216
     },
-    "law_sections_with_documents": 339,
-    "law_sections_without_documents": 362,
+    "law_sections_with_documents": 344,
+    "law_sections_without_documents": 398,
     "themes": 53,
     "concepts": 90,
     "law_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 1422,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 672
+    "paragraph_index_sections": 709
   },
   "nodes": [
     {
@@ -14824,7 +14824,7 @@
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-3",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 11 Krav til utdanning og praksis § 11-3. Krav til utdanning og praksis Innledning til veiledning § 11-3 Krav til kvalifikasjoner skal sikre at foretak som påtar seg ansvar i byggesaker er i stand til å gjennomføre prosjektet i samsvar med det bygningstekniske regelverket.Oppfyllelse av kvalifikasjonskravene er vilkår for ansvarsrett og sentral godkjenning for ansvarsrett. Kvalifikasjonskravene er gitt i byggesaksforskriften kapittel 9, 10 og 11. Kvalifikasjonskravene er i utgangspunktet de samme for ansvarsrett i byggesak og sentral godkjenning for ansvarsrett. Kravene retter seg mot foretakets organisasjon, kvalitetssikringsrutiner for ivaretakelse av plan- og bygningslovgivningen og de faglige kvalifikasjoner i foretaket. Foretaket må ha faglig ledelse som står i forhold til de oppgaver foretaket skal gjennomføre. For sentral godkjenning er det i tillegg til kvalifikasjonskrav også krav til oppfyllelse av seriøsitetsvilkår. Krav til faglig ledelses utdanning og praksis er gitt i denne bestemmelsen. Tiltaksklasse og funksjon er bestemmende for hvilke krav som stilles. Foretakets faglige ledelse skal oppfylle krav til relevant utdanning og praksis etter inndelingen i tiltaksklasser og funksjoner i tabellen nedenfor. Kravet til praksis gjelder etter endt utdanning. TiltaksklasseFunksjonUtdanningsnivå, jf. § 11-2Arbeidserfaring, antall år 1 Søker b c 4 1 Prosjekterende b c 4 1Utførendea2 1 Kontrollerende b c 4 2 Søker b c 6 2 Prosjekterende c d 10 6 2 Utførende b c 3 2 [...] ennå større grad for prosjekterende, er det fullt mulig å ha formell og reell innflytelse på arbeidet selv om prosjekteringsarbeider skjer helt andre steder enn der tiltaket er plassert. Det forutsettes imidlertid at det skal være enkelt å kommunisere med kommunen. Der foretakets faglige ledelse har tatt videreutdanning, skal hvert år med relevant praksis som er opparbeidet før videreutdanningen er avsluttet, godskrives med et 1/2 år ved søknad om sentral godkjenning. For praksiskandidater som har fag- eller svennebrev etter opplæringslova, skal hvert år med relevant praksis som er opparbeidet før fag- eller svennebrevet godskrives med et 1/2 år ved søknad om sentral godkjenning. Det samme gjelder der mesterbrev er innvilget etter forskrift om søknad om mesterbrev på bakgrunn av realkompetanse. Veiledning til andre og tredje ledd I andre og tredje ledd er det for søknad om sentral godkjenning gjort unntak fra hovedregelen i første ledd om at relevant praksis skal være opparbeidet etter endt utdanning. Hvert år med relevant praksis som er opparbeidet før endt videreutdanning, skal godskrives med ½ år for hvert hele år. Denne praksisen må være fra samme eller høyere tiltaksklasse som søknaden om sentral godkjenning gjelder. Tilsvarende gjelder der realkompetanse ligger til grunn for fag- eller svennebrev uten læreforhold og skole etter opplæringslova § 23-2, opplæringslova kapittel 7 eller mesterbrev etter forskrift om søknad om mesterbrev på bakgrunn av realkompetanse.",
+      "text_snippet": "Kapittel 11 Krav til utdanning og praksis § 11-3. Krav til utdanning og praksis Innledning til veiledning § 11-3 Krav til kvalifikasjoner skal sikre at foretak som påtar seg ansvar i byggesaker er i stand til å gjennomføre prosjektet i samsvar med det bygningstekniske regelverket.Oppfyllelse av kvalifikasjonskravene er vilkår for ansvarsrett og sentral godkjenning for ansvarsrett. Kvalifikasjonskravene er gitt i byggesaksforskriften kapittel 9, 10 og 11. Kvalifikasjonskravene er i utgangspunktet de samme for ansvarsrett i byggesak og sentral godkjenning for ansvarsrett. Kravene retter seg mot foretakets organisasjon, kvalitetssikringsrutiner for ivaretakelse av plan- og bygningslovgivningen og de faglige kvalifikasjoner i foretaket. Foretaket må ha faglig ledelse som står i forhold til de oppgaver foretaket skal gjennomføre. For sentral godkjenning er det i tillegg til kvalifikasjonskrav også krav til oppfyllelse av seriøsitetsvilkår. Krav til faglig ledelses utdanning og praksis er gitt i denne bestemmelsen. Tiltaksklasse og funksjon er bestemmende for hvilke krav som stilles. Foretakets faglige ledelse skal oppfylle krav til relevant utdanning og praksis etter inndelingen i tiltaksklasser og funksjoner i tabellen nedenfor. Kravet til praksis gjelder etter endt utdanning. | Tiltaksklasse | Funksjon | Utdanningsnivå, jf. § 11-2 | Arbeidserfaring, antall år | |---|---|---|---| | 1 | Søker | b | 4 | | 1 | Søker | c | 4 | | 1 | Prosjekterende | b | 4 | | 1 | Prosjekterende | c | [...] ennå større grad for prosjekterende, er det fullt mulig å ha formell og reell innflytelse på arbeidet selv om prosjekteringsarbeider skjer helt andre steder enn der tiltaket er plassert. Det forutsettes imidlertid at det skal være enkelt å kommunisere med kommunen. Der foretakets faglige ledelse har tatt videreutdanning, skal hvert år med relevant praksis som er opparbeidet før videreutdanningen er avsluttet, godskrives med et 1/2 år ved søknad om sentral godkjenning. For praksiskandidater som har fag- eller svennebrev etter opplæringslova, skal hvert år med relevant praksis som er opparbeidet før fag- eller svennebrevet godskrives med et 1/2 år ved søknad om sentral godkjenning. Det samme gjelder der mesterbrev er innvilget etter forskrift om søknad om mesterbrev på bakgrunn av realkompetanse. Veiledning til andre og tredje ledd I andre og tredje ledd er det for søknad om sentral godkjenning gjort unntak fra hovedregelen i første ledd om at relevant praksis skal være opparbeidet etter endt utdanning. Hvert år med relevant praksis som er opparbeidet før endt videreutdanning, skal godskrives med ½ år for hvert hele år. Denne praksisen må være fra samme eller høyere tiltaksklasse som søknaden om sentral godkjenning gjelder. Tilsvarende gjelder der realkompetanse ligger til grunn for fag- eller svennebrev uten læreforhold og skole etter opplæringslova § 23-2, opplæringslova kapittel 7 eller mesterbrev etter forskrift om søknad om mesterbrev på bakgrunn av realkompetanse.",
       "content_path": "data/veileder/sak10/sak10-11-3.md"
     },
     {
@@ -17750,7 +17750,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til fjerde ledd For varige og midlertidige konstruksjoner og anlegg er det en del bestemmelser i forskriften som kun gjelder så langt de passer. Unntaksbestemmelsen omfatter kravene i kapittel 8 Opparbeidet uteareal, kapittel 12 Planløsning og bygningsdeler i byggverk, kapittel 13 Inneklima og helse og kapittel 14 Energi. For øvrig gjelder forskriften for varige og midlertidige konstruksjoner og anlegg. § 1-2 tabell 1: Forskriftens anvendelse på konstruksjoner og anlegg Byggteknisk forskrift Konstruksjoner og anlegg. Permanente og midlertidige Gjelder fullt ut Kapittel 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16 og 18 Gjelder så langt de passer Kapittel 8, 12, 13 og 14 5 Forskriften gjelder for midlertidige bygninger, med unntak av kapittel 8, 12 og 13 som gjelder så langt de passer. I kapittel 14 gjelder kun § 14-3.",
+      "text_snippet": "Veiledning til fjerde ledd For varige og midlertidige konstruksjoner og anlegg er det en del bestemmelser i forskriften som kun gjelder så langt de passer. Unntaksbestemmelsen omfatter kravene i kapittel 8 Opparbeidet uteareal, kapittel 12 Planløsning og bygningsdeler i byggverk, kapittel 13 Inneklima og helse og kapittel 14 Energi. For øvrig gjelder forskriften for varige og midlertidige konstruksjoner og anlegg. § 1-2 tabell 1: Forskriftens anvendelse på konstruksjoner og anlegg | Byggteknisk forskrift | Konstruksjoner og anlegg. Permanente og midlertidige | |---|---| | Gjelder fullt ut | Kapittel 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16 og 18 | | Gjelder så langt de passer | Kapittel 8, 12, 13 og 14 | 5 Forskriften gjelder for midlertidige bygninger, med unntak av kapittel 8, 12 og 13 som gjelder så langt de passer. I kapittel 14 gjelder kun § 14-3.",
       "content_path": "data/veileder/tek17/tek17-1-2.md"
     },
     {
@@ -17760,7 +17760,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til femte ledd For midlertidige bygninger gjelder bestemmelsene i kapittel 8 Opparbeidet uteareal, kapittel 12 Planløsning og bygningsdeler i byggverk og kapittel 13 Inneklima og helse så langt de passer. I kapittel 14 gjelder kun § 14-3 for midlertidige bygninger. For øvrig gjelder forskriften. § 1-2 tabell 2: Forskriftens anvendelse for midlertidig bygninger Byggteknisk forskrift Midlertidige bygninger Gjelder fullt ut Kapittel 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16, 18 og § 14-3 Gjelder så langt de passer Kapittel 8, 12 og 13 6 I bygninger som oppføres som studentboliger av studentsamskipnader og studentboligstiftelser som har mottatt tilsagn om tilskudd til studentboliger etter forskrift 28. januar 2004 nr. 424 om tilskudd til studentboliger, a er det tilstrekkelig at 20 prosent av boenhetene oppfyller kravene til tilgjengelig boenhet i § 12-7 fjerde ledd, § 12-8 første ledd, § 12-11 tredje ledd og § 12-18 tredje ledd, og utforming av bad og toalett i § 12-9 første ledd b gjelder ikke krav om bod etter § 12-10 annet ledd c skal det for besøkende være likestilt tilgang til toalett som oppfyller § 12-9 første ledd i hver etasje i bygning med krav om heis.",
+      "text_snippet": "Veiledning til femte ledd For midlertidige bygninger gjelder bestemmelsene i kapittel 8 Opparbeidet uteareal, kapittel 12 Planløsning og bygningsdeler i byggverk og kapittel 13 Inneklima og helse så langt de passer. I kapittel 14 gjelder kun § 14-3 for midlertidige bygninger. For øvrig gjelder forskriften. § 1-2 tabell 2: Forskriftens anvendelse for midlertidig bygninger | Byggteknisk forskrift | Midlertidige bygninger | |---|---| | Gjelder fullt ut | Kapittel 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16, 18 og § 14-3 | | Gjelder så langt de passer | Kapittel 8, 12 og 13 | 6 I bygninger som oppføres som studentboliger av studentsamskipnader og studentboligstiftelser som har mottatt tilsagn om tilskudd til studentboliger etter forskrift 28. januar 2004 nr. 424 om tilskudd til studentboliger, a er det tilstrekkelig at 20 prosent av boenhetene oppfyller kravene til tilgjengelig boenhet i § 12-7 fjerde ledd, § 12-8 første ledd, § 12-11 tredje ledd og § 12-18 tredje ledd, og utforming av bad og toalett i § 12-9 første ledd b gjelder ikke krav om bod etter § 12-10 annet ledd c skal det for besøkende være likestilt tilgang til toalett som oppfyller § 12-9 første ledd i hver etasje i bygning med krav om heis.",
       "content_path": "data/veileder/tek17/tek17-1-2.md"
     },
     {
@@ -18092,7 +18092,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til annet ledd bokstav a Informasjon over høyttaler eller TV-skjerm kan gi opp til tre ganger bedre effekt enn alarmklokker. I store byggverk som for eksempel varehus, hoteller og trafikkterminaler hvor en må forutsette at de besøkende ikke har kjennskap til rømningsveiene, vil det derfor være behov for talevarsling, det vil si varsling av brann over høyttaleranlegg. For talevarsling vises til NS 3961:2016 Talevarslingsanlegg – Prosjektering, installasjon, idriftsettelse, drift og vedlikehold. I enkelte tilfeller kan det være nødvendig å vurdere avvik fra tabell 3, blant annet fordi spesielle miljøer kan påvirke eller begrense bruken av røykdetektorer. I byggverk med rom som har forskjellige bruksformål, er det de strengeste ytelsene som er bestemmende for hele byggverket eller en naturlig avgrenset del av byggverket, for eksempel en seksjon. Preaksepterte ytelser - Brannalarmanlegg må prosjekteres i samsvar med brannalarmkategorier som er angitt i tabell 3, med unntak som angitt nedenfor. - Det kan benyttes annen detektorteknologi i driftsmiljøer hvor dette er dokumentert å være bedre egnet. - Brannalarmanlegg må prosjekteres og utføres i samsvar med NS 3960:2019 og NS-EN 54-serien. - Detektorer i leiligheter i boligbygninger må dekke områdene kjøkken, stue og sone utenfor soverom. Dessuten må følgende være oppfylt: - Det må være minst én detektor per etasje. - Akustiske alarmorganer må plasseres slik at alarmstyrken er minst 60 dB i oppholdsrom og soverom når mel [...] yttes mobile løsninger som omfatter både vibrerende og optiske alarmorganer. - I bad og toalettrom som er universelt utformet, jf. § 12-9, må akustiske alarmorganer suppleres med optiske. - Rømningsveier trenger ikke ha optiske alarmorganer i tillegg til akustiske. - Branncelle over flere plan beregnet for flere enn 1 000 personer må ha talevarslingsanlegg. - Takterrasse beregnet for personopphold må ha utstyr for varsling av brann. - Brannalarmanlegg må ha alarmoverføring til nødmeldesentral, alarmstasjon, vaktselskap eller til sted lokalt i byggverket med personell som har ansvar for å iverksette aksjon i henhold til alarmorganisering. § 11-12 Tabell 3: Brannlarmkategori avhengig av risikoklasse med unntak som gitt under preaksepterte ytelser til annet ledd bokstav a og b. Risikoklasse Antall etasjer Brannalarmkategori 2 1 1 2 og flere 2 3 1 1 2 og flere 2 4 1 1 2 og flere 2 5 1 2 2 og flere 2 6 1 og flere 2 Brannalarmkategori 1: Optiske røykdetektorer i rømningsveier og fellesarealer. Brannalarmkategori 2: Heldekkende brannalarmanlegg med optiske røykdetektorer i alle områder. b I byggverk beregnet for få personer og byggverk av mindre størrelse kan det brukes røykvarslere dersom rømningsforholdene er særlig enkle og oversiktlige. Røykvarslere skal være tilknyttet strømforsyningen og ha batteri som reserveløsning. I branncelle med behov for flere røykvarslere skal varslerne være seriekoblet. I byggverk uten strømforsyning kan det benyttes batteridrevne røykvarslere.",
+      "text_snippet": "Veiledning til annet ledd bokstav a Informasjon over høyttaler eller TV-skjerm kan gi opp til tre ganger bedre effekt enn alarmklokker. I store byggverk som for eksempel varehus, hoteller og trafikkterminaler hvor en må forutsette at de besøkende ikke har kjennskap til rømningsveiene, vil det derfor være behov for talevarsling, det vil si varsling av brann over høyttaleranlegg. For talevarsling vises til NS 3961:2016 Talevarslingsanlegg – Prosjektering, installasjon, idriftsettelse, drift og vedlikehold. I enkelte tilfeller kan det være nødvendig å vurdere avvik fra tabell 3, blant annet fordi spesielle miljøer kan påvirke eller begrense bruken av røykdetektorer. I byggverk med rom som har forskjellige bruksformål, er det de strengeste ytelsene som er bestemmende for hele byggverket eller en naturlig avgrenset del av byggverket, for eksempel en seksjon. Preaksepterte ytelser - Brannalarmanlegg må prosjekteres i samsvar med brannalarmkategorier som er angitt i tabell 3, med unntak som angitt nedenfor. - Det kan benyttes annen detektorteknologi i driftsmiljøer hvor dette er dokumentert å være bedre egnet. - Brannalarmanlegg må prosjekteres og utføres i samsvar med NS 3960:2019 og NS-EN 54-serien. - Detektorer i leiligheter i boligbygninger må dekke områdene kjøkken, stue og sone utenfor soverom. Dessuten må følgende være oppfylt: - Det må være minst én detektor per etasje. - Akustiske alarmorganer må plasseres slik at alarmstyrken er minst 60 dB i oppholdsrom og soverom når mel [...] er universelt utformet, jf. § 12-9, må akustiske alarmorganer suppleres med optiske. - Rømningsveier trenger ikke ha optiske alarmorganer i tillegg til akustiske. - Branncelle over flere plan beregnet for flere enn 1 000 personer må ha talevarslingsanlegg. - Takterrasse beregnet for personopphold må ha utstyr for varsling av brann. - Brannalarmanlegg må ha alarmoverføring til nødmeldesentral, alarmstasjon, vaktselskap eller til sted lokalt i byggverket med personell som har ansvar for å iverksette aksjon i henhold til alarmorganisering. § 11-12 Tabell 3: Brannlarmkategori avhengig av risikoklasse med unntak som gitt under preaksepterte ytelser til annet ledd bokstav a og b. | Risikoklasse | Antall etasjer | Brannalarmkategori | |---|---|---| | 2 | 1 | 1 | | 2 | 2 og flere | 2 | | 3 | 1 | 1 | | 3 | 2 og flere | 2 | | 4 | 1 | 1 | | 4 | 2 og flere | 2 | | 5 | 1 | 2 | | 5 | 2 og flere | 2 | | 6 | 1 og flere | 2 | Brannalarmkategori 1: Optiske røykdetektorer i rømningsveier og fellesarealer. Brannalarmkategori 2: Heldekkende brannalarmanlegg med optiske røykdetektorer i alle områder. b I byggverk beregnet for få personer og byggverk av mindre størrelse kan det brukes røykvarslere dersom rømningsforholdene er særlig enkle og oversiktlige. Røykvarslere skal være tilknyttet strømforsyningen og ha batteri som reserveløsning. I branncelle med behov for flere røykvarslere skal varslerne være seriekoblet. I byggverk uten strømforsyning kan det benyttes batteridrevne røykvarslere.",
       "content_path": "data/veileder/tek17/tek17-11-12.md"
     },
     {
@@ -18282,7 +18282,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/11-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "§ 11-2. Risikoklasser Ut fra den trusselen en brann kan innebære for skade på liv og helse, skal byggverk eller ulike bruksområder i et byggverk plasseres i risikoklasser etter tabellen nedenfor. Risikoklassene skal legges til grunn for prosjekteringen og utførelsen for å sikre rømning og redning ved brann. Tabell: Risikoklasser Risikoklasser Byggverk kun beregnet for sporadisk personopphold Personer i byggverk kjenner rømningsforhold, herunder rømningsveier, og kan bringe seg selv i sikkerhet Byggverk beregnet for overnatting Forutsatt bruk av byggverk medfører liten brannfare 1 ja ja nei ja 2 ja/nei ja nei nei 3 nei ja nei ja 4 nei ja ja ja 5 nei nei nei ja 6 nei nei ja ja Veiledning til bestemmelsen Byggverk beregnet for sporadisk personopphold er byggverk der personer av og til oppholder seg i kortere tid. Dette kan for eksempel være lagerbygning, skur eller garasje uten faste arbeidsplasser. Med \"forutsatt bruk av byggverk medfører liten brannfare\" menes at byggverket ikke er beregnet for virksomhet og aktiviteter som lett kan medføre brann, for eksempel som del av industrielle prosesser. Risikoklassen bestemmes ut fra den virksomheten det bruksområdet som er forutsatt, og de forutsetningene menneskene i byggverket har for å bringe seg selv i sikkerhet ved brann. Risikoklassene gir grunnlag for å bestemme hvilke tiltak og ytelser som skal til for å sikre rømning og tilrettelegge for redning ved brann. Tiltak og ytelser knyttet til rømning og redning har også betydning fo [...] erket er tilrettelagt for rask og enkel rømning og redning. Vurderingen må være begrunnet og dokumentert. § 11-2 Tabell 1: Ulike virksomheter og tilhørende risikoklasse. Virksomhet Risikoklasse Arbeidsbrakke 1 Båtnaust 1 Carport 1 Flyhangar 1 Fryselager 1 Garasje og parkeringshus med én etasje 1 Sagbruk 1 Skur 1 Trelastopplag 1 Brannstasjon uten døgnbemanning 2 Driftsbygning med husdyrrom 2 Industri 2 Kantine beregnet for egne ansatte til og med 150 personer 2 Kjemisk fabrikk og kjemikalielager 2 Kontor 2 Laboratorium 2 Lager 2 Parkeringshus og garasje med to eller flere etasjer eller plan 2 Parkeringskjeller og garasje under terreng 2 Sprengstoffindustri 2 Trafo eller fordelingsstasjon 2 Barnehage 3 Skole 3 Barnehjem 4 Bolig 4 Boligbrakke 4 Brannstasjon med døgnbemanning 4 Fritidsbolig, inkl. selvbetjente hytter, campinghytter og campingenheter 4 Internat 4 Studentbolig 4 Forsamlingslokale 5 Idrettshall 5 Kantine beregnet for utleie eller for mer enn 150 personer 5 Kinolokale 5 Kirke 5 Kongressenter 5 Messelokale 5 Museum 5 Salgslokale 5 Teaterlokale 5 Trafikkterminal 5 Tribuneanlegg for mer enn 150 personer 5 Arrestlokaler og fengsel 6 Asylmottak og transittmottak 6 Bolig beregnet for personer med behov for heldøgns pleie og omsorg 6 Bolig spesielt tilrettelagt og beregnet for personer med funksjonsnedsettelse, inkl. alders- og seniorboliger 6 Feriekoloni og leirskole 6 Overnattingssted og hotell 6 Pleieinstitusjon 6 Sykehus og sykehjem 6 Turisthytte og vandrerhjem 6",
+      "text_snippet": "§ 11-2. Risikoklasser Ut fra den trusselen en brann kan innebære for skade på liv og helse, skal byggverk eller ulike bruksområder i et byggverk plasseres i risikoklasser etter tabellen nedenfor. Risikoklassene skal legges til grunn for prosjekteringen og utførelsen for å sikre rømning og redning ved brann. Tabell: Risikoklasser | Risikoklasse | Sporadisk personopphold | Personer kjenner rømningsforhold og kan bringe seg i sikkerhet | Beregnet for overnatting | Liten brannfare | |---|---|---|---|---| | 1 | Ja | Ja | Nei | Ja | | 2 | Ja/nei | Ja | Nei | Nei | | 3 | Nei | Ja | Nei | Ja | | 4 | Nei | Ja | Ja | Ja | | 5 | Nei | Nei | Nei | Ja | | 6 | Nei | Nei | Ja | Ja | Veiledning til bestemmelsen Byggverk beregnet for sporadisk personopphold er byggverk der personer av og til oppholder seg i kortere tid. Dette kan for eksempel være lagerbygning, skur eller garasje uten faste arbeidsplasser. Med \"forutsatt bruk av byggverk medfører liten brannfare\" menes at byggverket ikke er beregnet for virksomhet og aktiviteter som lett kan medføre brann, for eksempel som del av industrielle prosesser. Risikoklassen bestemmes ut fra den virksomheten det bruksområdet som er forutsatt, og de forutsetningene menneskene i byggverket har for å bringe seg selv i sikkerhet ved brann. Risikoklassene gir grunnlag for å bestemme hvilke tiltak og ytelser som skal til for å sikre rømning og tilrettelegge for redning ved brann. Tiltak og ytelser knyttet til rømning og redning har også betydning for vern [...] ngshus med én etasje | 1 | | Sagbruk | 1 | | Skur | 1 | | Trelastopplag | 1 | | Brannstasjon uten døgnbemanning | 2 | | Driftsbygning med husdyrrom | 2 | | Industri | 2 | | Kantine beregnet for egne ansatte til og med 150 personer | 2 | | Kjemisk fabrikk og kjemikalielager | 2 | | Kontor | 2 | | Laboratorium | 2 | | Lager | 2 | | Parkeringshus og garasje med to eller flere etasjer eller plan | 2 | | Parkeringskjeller og garasje under terreng | 2 | | Sprengstoffindustri | 2 | | Trafo eller fordelingsstasjon | 2 | | Barnehage | 3 | | Skole | 3 | | Barnehjem | 4 | | Bolig | 4 | | Boligbrakke | 4 | | Brannstasjon med døgnbemanning | 4 | | Fritidsbolig, inkl. selvbetjente hytter, campinghytter og campingenheter | 4 | | Internat | 4 | | Studentbolig | 4 | | Forsamlingslokale | 5 | | Idrettshall | 5 | | Kantine beregnet for utleie eller for mer enn 150 personer | 5 | | Kinolokale | 5 | | Kirke | 5 | | Kongressenter | 5 | | Messelokale | 5 | | Museum | 5 | | Salgslokale | 5 | | Teaterlokale | 5 | | Trafikkterminal | 5 | | Tribuneanlegg for mer enn 150 personer | 5 | | Arrestlokaler og fengsel | 6 | | Asylmottak og transittmottak | 6 | | Bolig beregnet for personer med behov for heldøgns pleie og omsorg | 6 | | Bolig spesielt tilrettelagt og beregnet for personer med funksjonsnedsettelse, inkl. alders- og seniorboliger | 6 | | Feriekoloni og leirskole | 6 | | Overnattingssted og hotell | 6 | | Pleieinstitusjon | 6 | | Sykehus og sykehjem | 6 | | Turisthytte og vandrerhjem | 6 |",
       "content_path": "data/veileder/tek17/tek17-11-2.md"
     },
     {
@@ -18294,7 +18294,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/i/11-3",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "§ 11-3. Brannklasser Ut fra den konsekvensen en brann kan innebære for skade på liv, helse, samfunnsmessige interesser og miljøet, skal byggverk eller ulike deler av et byggverk plasseres i brannklasser etter tabellen nedenfor. Brannklassene skal legges til grunn for prosjekteringen og utførelsen for å sikre byggverkets bæreevne mv. ved brann. Tabell: Brannklasser Brannklasse Konsekvens 1 Liten 2 Middels 3 Stor 4 Særlig stor Veiledning til bestemmelsen Konsekvensen ved brann er avhengig av den forutsatte bruken av byggverket risikoklasse og antall personer, byggverkets størrelse, planløsning, brannenergi mv. Direktoratet for byggkvalitet har ikke gitt preaksepterte ytelser for byggverk som plasseres i brannklasse 4. For slike byggverk vil behovet for beskyttelse vanligvis ikke være dekket av de preaksepterte ytelsene i denne veiledningen. Eksempler på slike byggverk er - byggverk med mer enn 16 etasjer - byggverk der brann kan utgjøre stor fare for vesentlige samfunnsinteresser for eksempel infrastruktur og telekommunikasjon - byggverk som i hovedsak ligger under terreng fjellhaller mv. - byggverk for kjemisk industri og miljøfarlig produksjon - byggverk hvor det lagres særlig brann-, helse- eller miljøfarlige stoffer. De preaksepterte ytelsene som er gitt i veiledningen kan likevel benyttes for byggverk i brannklasse 4 dersom ansvarlig prosjekterende dokumenterer at de er relevante og tilstrekkelige. Ved vurdering av behovet for sikkerhetstiltak ved brann må det blant annet [...] i nr. 3 til 7. - I byggverk for blandet bruk klassifiseres de enkelte delene i brannklasse ut fra den aktuelle bruken risikoklasse og byggverkets totale antall etasjer høyde. Underliggende etasje må ha brannklasse minst som overliggende etasje. - Boligbygning i risikoklasse 4 med tre etasjer, kan oppføres i brannklasse 1 når hver boenhet har utgang direkte til terreng, uten å måtte rømme via trapp eller trapperom til terreng. - Byggverk som benyttes til forsamlingslokale eller salgslokale som har høyst to etasjer og bruttoareal mindre enn 800 m2 per etasje, kan oppføres i brannklasse 1. - Overnattingsbygning i høyst to etasjer og med bruttoareal mindre enn 300 m2 i hver etasje, kan oppføres i brannklasse 1. - I overnattingsbygning i brannklasse 1 kan arealene ikke økes ved oppdeling med seksjoneringsvegg. Minste avstand mellom byggverk eller seksjoner i denne brannklassen er 6,0 m. Byggverk med minsteavstand kan forbindes med en mellombygning i brannklasse 2. - Boligbygning i risikoklasse 6 i to etasjer kan oppføres i brannklasse 1. - Byggverk hvor konsekvensen ved brann kan bli særlig stor for liv og helse, miljøet eller samfunnet generelt må plasseres i brannklasse 4, og sikkerheten ved brann må dokumenteres ved analyse. § 11-3 Tabell 1: Brannklasse BKL for byggverk. Risikoklasse Antall etasjer 1 2 3 og 4 5 eller flere 1 BKL 1 BKL 2 BKL 2 2 BKL 1 BKL 1 BKL 2 BKL 3 3 BKL 1 BKL 1 BKL 2 BKL 3 4 BKL 1 BKL 1 BKL 2 BKL 3 5 BKL 1 BKL 2 BKL 3 BKL 3 6 BKL 1 BKL 2 BKL 2 BKL 3",
+      "text_snippet": "§ 11-3. Brannklasser Ut fra den konsekvensen en brann kan innebære for skade på liv, helse, samfunnsmessige interesser og miljøet, skal byggverk eller ulike deler av et byggverk plasseres i brannklasser etter tabellen nedenfor. Brannklassene skal legges til grunn for prosjekteringen og utførelsen for å sikre byggverkets bæreevne mv. ved brann. Tabell: Brannklasser | Brannklasse | Konsekvens | |---|---| | 1 | Liten | | 2 | Middels | | 3 | Stor | | 4 | Særlig stor | Veiledning til bestemmelsen Konsekvensen ved brann er avhengig av den forutsatte bruken av byggverket risikoklasse og antall personer, byggverkets størrelse, planløsning, brannenergi mv. Direktoratet for byggkvalitet har ikke gitt preaksepterte ytelser for byggverk som plasseres i brannklasse 4. For slike byggverk vil behovet for beskyttelse vanligvis ikke være dekket av de preaksepterte ytelsene i denne veiledningen. Eksempler på slike byggverk er - byggverk med mer enn 16 etasjer - byggverk der brann kan utgjøre stor fare for vesentlige samfunnsinteresser for eksempel infrastruktur og telekommunikasjon - byggverk som i hovedsak ligger under terreng fjellhaller mv. - byggverk for kjemisk industri og miljøfarlig produksjon - byggverk hvor det lagres særlig brann-, helse- eller miljøfarlige stoffer. De preaksepterte ytelsene som er gitt i veiledningen kan likevel benyttes for byggverk i brannklasse 4 dersom ansvarlig prosjekterende dokumenterer at de er relevante og tilstrekkelige. Ved vurdering av behovet for sikker [...] oklasse og byggverkets totale antall etasjer høyde. Underliggende etasje må ha brannklasse minst som overliggende etasje. - Boligbygning i risikoklasse 4 med tre etasjer, kan oppføres i brannklasse 1 når hver boenhet har utgang direkte til terreng, uten å måtte rømme via trapp eller trapperom til terreng. - Byggverk som benyttes til forsamlingslokale eller salgslokale som har høyst to etasjer og bruttoareal mindre enn 800 m2 per etasje, kan oppføres i brannklasse 1. - Overnattingsbygning i høyst to etasjer og med bruttoareal mindre enn 300 m2 i hver etasje, kan oppføres i brannklasse 1. - I overnattingsbygning i brannklasse 1 kan arealene ikke økes ved oppdeling med seksjoneringsvegg. Minste avstand mellom byggverk eller seksjoner i denne brannklassen er 6,0 m. Byggverk med minsteavstand kan forbindes med en mellombygning i brannklasse 2. - Boligbygning i risikoklasse 6 i to etasjer kan oppføres i brannklasse 1. - Byggverk hvor konsekvensen ved brann kan bli særlig stor for liv og helse, miljøet eller samfunnet generelt må plasseres i brannklasse 4, og sikkerheten ved brann må dokumenteres ved analyse. § 11-3 Tabell 1: Brannklasse BKL for byggverk. | Risikoklasse | 1 etasje | 2 etasjer | 3 og 4 etasjer | 5 eller flere etasjer | |---|---|---|---|---| | 1 | — | BKL 1 | BKL 2 | BKL 2 | | 2 | BKL 1 | BKL 1 | BKL 2 | BKL 3 | | 3 | BKL 1 | BKL 1 | BKL 2 | BKL 3 | | 4 | BKL 1 | BKL 1 | BKL 2 | BKL 3 | | 5 | BKL 1 | BKL 2 | BKL 3 | BKL 3 | | 6 | BKL 1 | BKL 2 | BKL 2 | BKL 3 |",
       "content_path": "data/veileder/tek17/tek17-11-3.md"
     },
     {
@@ -18306,7 +18306,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/ii/11-4",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "§ 11-4. Bæreevne og stabilitet 1 Byggverk skal prosjekteres og utføres slik at byggverket som helhet, og de enkelte delene av byggverket, har tilfredsstillende sikkerhet med hensyn til bæreevne og stabilitet. Veiledning til første ledd Hovedformålet med å stille branntekniske krav til bærende konstruksjoner er å oppnå en tilstrekkelig bæreevne og stabilitet til å motstå en forventet brannpåkjenning slik at byggverket ikke styrter sammen under brann, men bevarer sin stabilitet og bæreevne i nødvendig tid for rømning, redning og slokking. Takkonstruksjon regnes som sekundært bærende bygningsdel når den ikke er en del av byggets hovedbæresystem, eller medvirker til å stabilisere dette. Preaksepterte ytelser - Brannmotstanden til bærende bygningsdeler i byggverk må være i samsvar med tabell 1 med unntak som gitt under hvert enkelt ledd. - Balkonger, utkragede bygningsdeler og lignende må ha forsvarlig innfesting for å hindre nedfall som kan skade rednings- og slokkemannskapene og deres materiell under førsteinnsatsen. Tyngre bygningsdeler, som for eksempel balkonger, må forankres i byggverkets hovedbæresystem. § 11-4 Tabell 1: Bærende bygningsdelers brannmotstand avhengig av brannklasse. Brannklasse Bygningsdel 1 2 3 Bærende hovedsystem R 30 B 30 R 60 B 60 R 90 A2-s1,d0 A 90 Sekundære, bærende bygningsdeler, etasjeskillere og takkonstruksjoner som ikke er del av hovedbæresystem eller stabiliserende R 30 B 30 R 60 B 60 R 60 A2-s1,d0 A 60 Trappeløp R 30 B 30 R 30 A2-s1,d0 A 30 Bære [...] rocode 1: Laster på konstruksjoner - Del 1-2: Allmenne laster - Laster på konstruksjoner ved brann. Preaksepterte ytelser - Bærende hovedsystem i byggverk i brannklasse 3 må ha brannmotstand i samsvar med tabell 1 med unntak som angitt i nr. 3. - Branncellebegrensende konstruksjoner i byggverk i brannklasse 3 må understøttes av bærende konstruksjoner med tilsvarende eller høyere brannmotstand. - Byggverk i brannklasse 3 med høyst 8 etasjer kan ha etasjeskillere med brannmotstand R 60 A2-s1,d0 A 60. 5 Sekundære konstruksjoner og konstruksjoner som bare er bærende for én etasje, eller for tak, skal dimensjoneres for å kunne opprettholde tilfredsstillende bæreevne og stabilitet i den tiden som er nødvendig for å rømme og redde personer og husdyr i og på byggverket. Veiledning til femte ledd Preaksepterte ytelser For byggverk i brannklasse 1, 2 og 3 gjelder: - Brannmotstand til bærende bygningsdeler i byggverk i brannklasse 1 og 2 må være som angitt i tredje ledd. - Brannmotstand til bærende bygningsdeler i byggverk i brannklasse 3 må være i samsvar med tabell 1 med unntak som angitt i nr. 3. - I byggverk i brannklasse 3 uten loft eller med loft som bare kan benyttes som lager, kan takkonstruksjon oppføres uten spesifisert brannmotstand, forutsatt at - takkonstruksjonen ikke har avgjørende betydning for byggverkets stabilitet i rømningsfasen, og - takkonstruksjon er skilt fra underliggende plan med branncellebegrensende bygningsdel dimensjonert for tosidig brannpåkjenning.",
+      "text_snippet": "§ 11-4. Bæreevne og stabilitet 1 Byggverk skal prosjekteres og utføres slik at byggverket som helhet, og de enkelte delene av byggverket, har tilfredsstillende sikkerhet med hensyn til bæreevne og stabilitet. Veiledning til første ledd Hovedformålet med å stille branntekniske krav til bærende konstruksjoner er å oppnå en tilstrekkelig bæreevne og stabilitet til å motstå en forventet brannpåkjenning slik at byggverket ikke styrter sammen under brann, men bevarer sin stabilitet og bæreevne i nødvendig tid for rømning, redning og slokking. Takkonstruksjon regnes som sekundært bærende bygningsdel når den ikke er en del av byggets hovedbæresystem, eller medvirker til å stabilisere dette. Preaksepterte ytelser - Brannmotstanden til bærende bygningsdeler i byggverk må være i samsvar med tabell 1 med unntak som gitt under hvert enkelt ledd. - Balkonger, utkragede bygningsdeler og lignende må ha forsvarlig innfesting for å hindre nedfall som kan skade rednings- og slokkemannskapene og deres materiell under førsteinnsatsen. Tyngre bygningsdeler, som for eksempel balkonger, må forankres i byggverkets hovedbæresystem. § 11-4 Tabell 1: Bærende bygningsdelers brannmotstand avhengig av brannklasse. | Bygningsdel | Brannklasse 1 | Brannklasse 2 | Brannklasse 3 | |---|---|---|---| | Bærende hovedsystem | R 30 B 30 | R 60 B 60 | R 90 A2-s1,d0 A 90 | | Sekundære, bærende bygningsdeler, etasjeskillere og takkonstruksjoner som ikke er del av hovedbæresystem eller stabiliserende | R 30 B 30 | R 60 [...] rocode 1: Laster på konstruksjoner - Del 1-2: Allmenne laster - Laster på konstruksjoner ved brann. Preaksepterte ytelser - Bærende hovedsystem i byggverk i brannklasse 3 må ha brannmotstand i samsvar med tabell 1 med unntak som angitt i nr. 3. - Branncellebegrensende konstruksjoner i byggverk i brannklasse 3 må understøttes av bærende konstruksjoner med tilsvarende eller høyere brannmotstand. - Byggverk i brannklasse 3 med høyst 8 etasjer kan ha etasjeskillere med brannmotstand R 60 A2-s1,d0 A 60. 5 Sekundære konstruksjoner og konstruksjoner som bare er bærende for én etasje, eller for tak, skal dimensjoneres for å kunne opprettholde tilfredsstillende bæreevne og stabilitet i den tiden som er nødvendig for å rømme og redde personer og husdyr i og på byggverket. Veiledning til femte ledd Preaksepterte ytelser For byggverk i brannklasse 1, 2 og 3 gjelder: - Brannmotstand til bærende bygningsdeler i byggverk i brannklasse 1 og 2 må være som angitt i tredje ledd. - Brannmotstand til bærende bygningsdeler i byggverk i brannklasse 3 må være i samsvar med tabell 1 med unntak som angitt i nr. 3. - I byggverk i brannklasse 3 uten loft eller med loft som bare kan benyttes som lager, kan takkonstruksjon oppføres uten spesifisert brannmotstand, forutsatt at - takkonstruksjonen ikke har avgjørende betydning for byggverkets stabilitet i rømningsfasen, og - takkonstruksjon er skilt fra underliggende plan med branncellebegrensende bygningsdel dimensjonert for tosidig brannpåkjenning.",
       "content_path": "data/veileder/tek17/tek17-11-4.md"
     },
     {
@@ -18368,7 +18368,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til femte ledd Spesifikk brannenergi i tabell 1 er brannenergi per m2 omhyllingsflate. Spesifikk brannenergi kan beregnes eller bestemmes på grunnlag av relevant anerkjent statistikk i samsvar med NS-EN 1991-1-2 Eurocode 1: Laster på konstruksjoner - Del 1-2: Allmenne laster - Laster på konstruksjoner ved brann. Preaksepterte ytelser - Takkonstruksjonen må ikke være kontinuerlig over brannveggen på en slik måte at en kollaps på den ene siden medfører reduksjon av konstruksjonens bæreevne og brannmotstand på den andre siden. - Konstruksjoner som ligger inntil brannveggen må kunne bevege seg fritt ved temperaturendringer uten at veggens branntekniske egenskaper reduseres. - Brannveggens avslutning mot tak og fasade, må være utformet og utført slik at brann ikke kan spre seg fra ett byggverk til et annet i den fastsatte brannmotstandstiden. Det oppnås størst sikkerhet mot brannspredning ved å føre brannveggen over takflaten og utenfor vegglivet. - Brannveggen må ha brannmotstand minst som angitt i tabell 1. - Brannveggen må i sin helhet bestå av materialer som tilfredsstiller klasse A2-s1,d0 ubrennbare og må kunne motstå mekanisk påkjenning. Isolasjonsmateriale som ikke tilfredsstiller klasse A2-s1,d0 kan likevel benyttes når det er dokumentert ved prøvning at materialet ikke blir involvert i brannen i den forutsatte brannmotstandstiden. - Dersom mekanisk motstandsevne M ikke er dokumentert ved prøvning, må brannveggen utføres i tunge materialer som mur, betong eller [...] m 0,5 meter over høyeste tilstøtende tak, med mindre taket har brannmotstand minst EI 60 A2-s1,d0 A 60, jf. figur 3. - Brannveggen må være slik utført at den blir stående selv om byggverket på den ene eller den andre siden raser sammen, jf. figur 4. Alternativt kan det bygges to uavhengige brannvegger eller byggverkets bæresystem kan dimensjoneres for brannmotstand tilsvarende brannvegg. § 11-6 Tabell 1: Brannveggens brannmotstand avhengig av spesifikk brannenergi. Spesifikk brannenergi MJ/m2 Brannveggens nødvendige brannmotstand Inntil 400 REI 120-M A2-s1,d0 A 120 400-600 REI 180-M A2-s1,d0 A 180 600-800 REI 240-M A2-s1,d0 A 240 § 11-6 Figur 3: Utforming av brannvegg over tak. Brannveggen føres minimum 0,5 meter over takflaten og må ha slik utførelse at brann ikke kan spre seg via tak eller gesimskasse. § 11-6 Figur 4: Brannveggen må være stabil i den forutsatte brannmotstandstiden selv om byggverket faller sammen på en side. Alternativ med tak som har brannmotstand minst EI 60 A2-s1, d0 A 60. Andre henvisninger - Anvisning 520.305 Brannvegger i trehusbebyggelse. Byggforskserien SINTEF. - Anvisning 520.306 Brann- og seksjoneringsvegger i større bygninger. Byggforskserien SINTEF. 6 Byggverk som medfører særlig stor sannsynlighet for spredning av brann, enten i seg selv eller ved virksomheten som er i dem, skal prosjekteres, utføres og sikres eller plasseres slik at den særlig store sannsynligheten for brannspredning til andre byggverk reduseres til et akseptabelt nivå.",
+      "text_snippet": "Veiledning til femte ledd Spesifikk brannenergi i tabell 1 er brannenergi per m2 omhyllingsflate. Spesifikk brannenergi kan beregnes eller bestemmes på grunnlag av relevant anerkjent statistikk i samsvar med NS-EN 1991-1-2 Eurocode 1: Laster på konstruksjoner - Del 1-2: Allmenne laster - Laster på konstruksjoner ved brann. Preaksepterte ytelser - Takkonstruksjonen må ikke være kontinuerlig over brannveggen på en slik måte at en kollaps på den ene siden medfører reduksjon av konstruksjonens bæreevne og brannmotstand på den andre siden. - Konstruksjoner som ligger inntil brannveggen må kunne bevege seg fritt ved temperaturendringer uten at veggens branntekniske egenskaper reduseres. - Brannveggens avslutning mot tak og fasade, må være utformet og utført slik at brann ikke kan spre seg fra ett byggverk til et annet i den fastsatte brannmotstandstiden. Det oppnås størst sikkerhet mot brannspredning ved å føre brannveggen over takflaten og utenfor vegglivet. - Brannveggen må ha brannmotstand minst som angitt i tabell 1. - Brannveggen må i sin helhet bestå av materialer som tilfredsstiller klasse A2-s1,d0 ubrennbare og må kunne motstå mekanisk påkjenning. Isolasjonsmateriale som ikke tilfredsstiller klasse A2-s1,d0 kan likevel benyttes når det er dokumentert ved prøvning at materialet ikke blir involvert i brannen i den forutsatte brannmotstandstiden. - Dersom mekanisk motstandsevne M ikke er dokumentert ved prøvning, må brannveggen utføres i tunge materialer som mur, betong eller [...] de tak, med mindre taket har brannmotstand minst EI 60 A2-s1,d0 A 60, jf. figur 3. - Brannveggen må være slik utført at den blir stående selv om byggverket på den ene eller den andre siden raser sammen, jf. figur 4. Alternativt kan det bygges to uavhengige brannvegger eller byggverkets bæresystem kan dimensjoneres for brannmotstand tilsvarende brannvegg. § 11-6 Tabell 1: Brannveggens brannmotstand avhengig av spesifikk brannenergi. | Spesifikk brannenergi MJ/m² | Brannveggens nødvendige brannmotstand | |---|---| | Inntil 400 | REI 120-M A2-s1,d0 A 120 | | 400–600 | REI 180-M A2-s1,d0 A 180 | | 600–800 | REI 240-M A2-s1,d0 A 240 | § 11-6 Figur 3: Utforming av brannvegg over tak. Brannveggen føres minimum 0,5 meter over takflaten og må ha slik utførelse at brann ikke kan spre seg via tak eller gesimskasse. § 11-6 Figur 4: Brannveggen må være stabil i den forutsatte brannmotstandstiden selv om byggverket faller sammen på en side. Alternativ med tak som har brannmotstand minst EI 60 A2-s1, d0 A 60. Andre henvisninger - Anvisning 520.305 Brannvegger i trehusbebyggelse. Byggforskserien SINTEF. - Anvisning 520.306 Brann- og seksjoneringsvegger i større bygninger. Byggforskserien SINTEF. 6 Byggverk som medfører særlig stor sannsynlighet for spredning av brann, enten i seg selv eller ved virksomheten som er i dem, skal prosjekteres, utføres og sikres eller plasseres slik at den særlig store sannsynligheten for brannspredning til andre byggverk reduseres til et akseptabelt nivå.",
       "content_path": "data/veileder/tek17/tek17-11-6.md"
     },
     {
@@ -18420,7 +18420,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "B. Branncellebegrensende vegg og etasjeskiller Preaksepterte ytelser - Branncellebegrensende vegg og etasjeskiller må ha brannmotstand i samsvar med tabell 1. § 11-8 Tabell 1: Brannmotstand til branncellebegrensende bygningsdeler. Brannklasse Bygningsdel 1 2 3 Branncellebegrensende bygningsdel - generelt EI 30 B 30 EI 60 B 60 EI 60 A2-s1,d0 A 60 Bygningsdel som omslutter trapperom, heissjakt og installasjonssjakter over flere plan EI 30 B 30 EI 60 B 60 EI 60 A2-s1,d0 A 60 Heismaskinrom EI 60 B 60 EI 60 B 60 EI 60 A2-s1,d0 A 60 Fyrrom for sentralvarmeanlegg eller varmluftsaggregat for fast brensel EI 60 B 60 EI 60 B 60 EI 60 A2-s1,d0 A 60 Fyrrom for sentralvarmeanlegg eller varmluftsaggregat for flytende og gassformig brensel Avhengig av innfyrt effekt, P, som følger: P < 50 kW- kun ytelse for kledning/overflate K 2 10 A2-s1,d0 K1-A K 2 10 A2-s1,d0 K1-A K 2 10 A2-s1,d0 K1-A 50 kW ≤ P ≤ 100 kW EI 30 B 30 EI 60 B 60 EI 60 A2-s1,d0 A 60 P 100 kW EI 60 A2-s1,d0 A 60 EI 60 A2-s1,d0 A 60 EI 60 A2-s1,d0 A 60",
+      "text_snippet": "B. Branncellebegrensende vegg og etasjeskiller Preaksepterte ytelser - Branncellebegrensende vegg og etasjeskiller må ha brannmotstand i samsvar med tabell 1. § 11-8 Tabell 1: Brannmotstand til branncellebegrensende bygningsdeler. | Bygningsdel | Brannklasse 1 | Brannklasse 2 | Brannklasse 3 | |---|---|---|---| | Branncellebegrensende bygningsdel - generelt | EI 30 B 30 | EI 60 B 60 | EI 60 A2-s1,d0 A 60 | | Bygningsdel som omslutter trapperom, heissjakt og installasjonssjakter over flere plan | EI 30 B 30 | EI 60 B 60 | EI 60 A2-s1,d0 A 60 | | Heismaskinrom | EI 60 B 60 | EI 60 B 60 | EI 60 A2-s1,d0 A 60 | | Fyrrom for sentralvarmeanlegg eller varmluftsaggregat for fast brensel | EI 60 B 60 | EI 60 B 60 | EI 60 A2-s1,d0 A 60 | | Fyrrom for flytende/gassformig brensel, P < 50 kW kun kledning/overflate | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | | Fyrrom for flytende/gassformig brensel, 50 kW ≤ P ≤ 100 kW | EI 30 B 30 | EI 60 B 60 | EI 60 A2-s1,d0 A 60 | | Fyrrom for flytende/gassformig brensel, P 100 kW | EI 60 A2-s1,d0 A 60 | EI 60 A2-s1,d0 A 60 | EI 60 A2-s1,d0 A 60 |",
       "content_path": "data/veileder/tek17/tek17-11-8.md"
     },
     {
@@ -18430,7 +18430,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "C. Dør og luke i branncellebegrensende bygningsdel Krav til åpningskraft for dører i atkomst- og rømningsveier er gitt i § 12-13. Preaksepterte ytelser - Dør og luke må ha samme brannmotstand som konstruksjonen den står i og ha klasse Sa, med unntak som angitt i nr. 2 og 3. - Dør i eller til rømningsvei i branncellebegrensende vegg kan ha brannmotstand EI2 30-Sa B 30 med mindre annet er angitt i tabell 2. - Dør som er klassifisert etter NS 3919:1997 B 30, A 60 osv. må ha anslag, terskel og tettelister på alle sider for å oppnå tilstrekkelig røyktetthet. Dette gjelder ikke dører og luker som er testet og oppfyller kriteriene for Sa-klassifisering etter NS-EN 1634-3:2004 inklusiv rettelsesblad AC:2006. - Dør fra boenhet til trapperom Tr 1, trenger ikke være selvlukkende. - Brannklassifisert dør til fyrrom må være selvlukkende. Der hvor det er forbindelse mellom rom for kjeler og andre arbeidslokaler, må dørene slå inn i kjelrommet. - Brannklassifisert dør som skal være selvlukkende C og ha dørautomatikk, må være klassifisert med slikt utstyr. - C-klasse C1–C5 velges ut fra forventede påkjenninger og ønsket levetid. § 11-8 Tabell 2: Brannmotstand til dør til og i rømningsvei. Brannklasse Dørplassering 1 2 og 3 Branncelle - trapperom Tr 1 EI2 30-CSa B 30 S EI2 30-CSa B 30 S Korridor - trapperom Tr 2 E 30-CSa F 30 S E 30-CSa F 30 S Mellomliggende rom - trapperom Tr 3 EI2 60-CSa B 60 S Garasje - brannsluse EI2 60-CSa B 60 S EI2 60-CSa B 60 S Branncelle - korridor EI2 30-Sa B 30 EI2 30-Sa B 30 Korridor - det fri i kombinasjon med trapperom Tr 3 EI2 30-Sa B 30",
+      "text_snippet": "C. Dør og luke i branncellebegrensende bygningsdel Krav til åpningskraft for dører i atkomst- og rømningsveier er gitt i § 12-13. Preaksepterte ytelser - Dør og luke må ha samme brannmotstand som konstruksjonen den står i og ha klasse Sa, med unntak som angitt i nr. 2 og 3. - Dør i eller til rømningsvei i branncellebegrensende vegg kan ha brannmotstand EI2 30-Sa B 30 med mindre annet er angitt i tabell 2. - Dør som er klassifisert etter NS 3919:1997 B 30, A 60 osv. må ha anslag, terskel og tettelister på alle sider for å oppnå tilstrekkelig røyktetthet. Dette gjelder ikke dører og luker som er testet og oppfyller kriteriene for Sa-klassifisering etter NS-EN 1634-3:2004 inklusiv rettelsesblad AC:2006. - Dør fra boenhet til trapperom Tr 1, trenger ikke være selvlukkende. - Brannklassifisert dør til fyrrom må være selvlukkende. Der hvor det er forbindelse mellom rom for kjeler og andre arbeidslokaler, må dørene slå inn i kjelrommet. - Brannklassifisert dør som skal være selvlukkende C og ha dørautomatikk, må være klassifisert med slikt utstyr. - C-klasse C1–C5 velges ut fra forventede påkjenninger og ønsket levetid. § 11-8 Tabell 2: Brannmotstand til dør til og i rømningsvei. | Dørplassering | Brannklasse 1 | Brannklasse 2 og 3 | |---|---|---| | Branncelle - trapperom Tr 1 | EI2 30-CSa B 30 S | EI2 30-CSa B 30 S | | Korridor - trapperom Tr 2 | E 30-CSa F 30 S | E 30-CSa F 30 S | | Mellomliggende rom - trapperom Tr 3 | — | EI2 60-CSa B 60 S | | Garasje - brannsluse | EI2 60-CSa B 60 S | EI2 60-CSa B 60 S | | Branncelle - korridor | EI2 30-Sa B 30 | EI2 30-Sa B 30 | | Korridor - det fri i kombinasjon med trapperom Tr 3 | — | EI2 30-Sa B 30 |",
       "content_path": "data/veileder/tek17/tek17-11-8.md"
     },
     {
@@ -18490,7 +18490,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "I. Forebygging av horisontal brannspredning via vinduer Preaksepterte ytelser - Branncellebegrensende konstruksjoner i et byggverk, eller mellom to lave byggverk, må utføres slik at det blir liten sannsynlighet for brannspredning via vinduer som ligger med liten innbyrdes avstand i innvendig hjørne, eller mellom vinduer i motstående fasader. - Vinduer må ha samme brannmotstand som veggen de står i, med unntak som gitt i tabell 3. For motstående parallelle yttervegger gjelder tabell 3 bare når vindusarealet ikke utgjør mer enn 1/3 av veggarealet. - Hvis byggverket eller byggverkene har automatisk sprinkleranlegg kan det benyttes vinduer uten spesifisert brannmotstand, med unntak for vinduer mot rømningsvei. - Hvis byggverket eller byggverkene har automatisk sprinkleranlegg kan vindu mot utvendig rømningsvei ha brannmotstand EW 30 i brannklasse 1 og EW 60 i brannklasse 2 og 3. - Enkeltvinduer i mindre rom i bolighus for eksempel i vaskerom, bad og soverom opp til 0,20 m² glassflate, kan være uten spesifisert brannmotstand når avstanden til uklassifisert bygningsdel er minimum 5 meter. § 11-8 Tabell 3: Nødvendig brannmotstand til vinduer i branncellebegrensende yttervegg for å begrense horisontal brannsmitte. Utforming av motstående vinduer i yttervegger Innbyrdes plassering Avstand L i meter mellom vinduer glassflater Nødvendig brannmotstand Vinduer i motstående parallelle yttervegger i BKL 1 L < 3,0 Ett vindu EI 30 eller begge EI 15 3,0 < L < 6,0 Ett vindu E 30 F 30 eller begge EI 15 L ≥ 6,0 Uspesifisert Vinduer i motstående parallelle yttervegger i BKL 2 og 3 L < 3,0 Ett vindu EI 60 eller begge EI 30 3,0 < L < 6,0 Ett vindu E 60 F 60 eller begge E 30 F 30 L ≥ 6,0 Uspesifisert Vinduer i innvendige hjørner i BKL 1 L < 2,0 Ett vindu EI 30 eller begge EI 15 2,0 < L < 4,0 Ett vindu E 30 F 30 eller begge EI 15 L ≥ 4,0 Uspesifisert Vinduer i innvendige hjørner i BKL 2 og 3 L < 2,0 Ett vindu EI 60 eller begge EI 30 2,0 < L < 4,0 Ett vindu E 60 F 60 eller begge E 30 F30 L ≥ 4,0 Uspesifisert",
+      "text_snippet": "I. Forebygging av horisontal brannspredning via vinduer Preaksepterte ytelser - Branncellebegrensende konstruksjoner i et byggverk, eller mellom to lave byggverk, må utføres slik at det blir liten sannsynlighet for brannspredning via vinduer som ligger med liten innbyrdes avstand i innvendig hjørne, eller mellom vinduer i motstående fasader. - Vinduer må ha samme brannmotstand som veggen de står i, med unntak som gitt i tabell 3. For motstående parallelle yttervegger gjelder tabell 3 bare når vindusarealet ikke utgjør mer enn 1/3 av veggarealet. - Hvis byggverket eller byggverkene har automatisk sprinkleranlegg kan det benyttes vinduer uten spesifisert brannmotstand, med unntak for vinduer mot rømningsvei. - Hvis byggverket eller byggverkene har automatisk sprinkleranlegg kan vindu mot utvendig rømningsvei ha brannmotstand EW 30 i brannklasse 1 og EW 60 i brannklasse 2 og 3. - Enkeltvinduer i mindre rom i bolighus for eksempel i vaskerom, bad og soverom opp til 0,20 m² glassflate, kan være uten spesifisert brannmotstand når avstanden til uklassifisert bygningsdel er minimum 5 meter. § 11-8 Tabell 3: Nødvendig brannmotstand til vinduer i branncellebegrensende yttervegg for å begrense horisontal brannsmitte. | Utforming | Avstand L meter | Nødvendig brannmotstand | |---|---|---| | Vinduer i motstående parallelle yttervegger i BKL 1 | | | | | L < 3,0 | Ett vindu EI 30 eller begge EI 15 | | | 3,0 < L < 6,0 | Ett vindu E 30 F 30 eller begge EI 15 | | | L ≥ 6,0 | Uspesifisert | | Vinduer i motstående parallelle yttervegger i BKL 2 og 3 | | | | | L < 3,0 | Ett vindu EI 60 eller begge EI 30 | | | 3,0 < L < 6,0 | Ett vindu E 60 F 60 eller begge E 30 F 30 | | | L ≥ 6,0 | Uspesifisert | | Vinduer i innvendige hjørner i BKL 1 | | | | | L < 2,0 | Ett vindu EI 30 eller begge EI 15 | | | 2,0 < L < 4,0 | Ett vindu E 30 F 30 eller begge EI 15 | | | L ≥ 4,0 | Uspesifisert | | Vinduer i innvendige hjørner i BKL 2 og 3 | | | | | L < 2,0 | Ett vindu EI 60 eller begge EI 30 | | | 2,0 < L < 4,0 | Ett vindu E 60 F 60 eller begge E 30 F 30 | | | L ≥ 4,0 | Uspesifisert |",
       "content_path": "data/veileder/tek17/tek17-11-8.md"
     },
     {
@@ -18590,7 +18590,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "P. Rom for lagring av brensel Preaksepterte ytelser - Rom for lagring av flytende brensel skal utføres som angitt i tabell 4. Rommet må være slik innrettet at brensel ikke kan renne ut av rommet eller inn i fyringsanlegget dersom tanken springer lekk. - Inntil 20 liter fyringsparafin eller lett fyringsolje kan oppbevares i boenhet på beholder som utgjør en del av godkjent varmeanlegg eller på tilknyttet veggtank. § 11-8 Tabell 4: Rom for lagring av flytende brensel. Type rom Maksimalt antall liter Type brensel Vegger/ etasjeskiller Overflate Dør Type tank Fyrrom, garasje inntil 50 m2 eller andre rom som ikke er beregnet på varig opphold 1650 Fyringsparafin Branncelle-begrensende B-s1,d0 In 1 EI2 30-CSa B 30 S 1 Ståltank 2 4000 Lett fyringsolje 4000 Fyringsparafin EI 60 A2-s1,d0 A 60 B-s1,d0 In 1 EI2 60-CSa B 60 S 1 Tankrom 10 000 Lett fyringsolje Branncelle-begrensende B-s1,d0 In 1 EI2 30-CSa B 30 S 10 000 Fyringsparafin EI 60 A2-s1,d0 A 60 B-s1,d0 In 1 EI2 60-CSa B 60 S 6000 Fyringsparafin + Lett fyringsolje EI 60 A2-s1,d0 A 60 B-s1,d0 In 1 EI2 60-CSa B 60 S Tank i brennbart materiale 3 4 1 Klasse C S – selvlukkende - gjelder ikke garasjeport 2 Dobbeltvegget tank, hvor den ytre beholderen er i stål, regnes som ståltank 3 Med brennbart materiale menes for eksempel GUP-tank og polyetylen-HD-tank 4 Tank i GUP eller polyetylen med dokumentert brannmotstand 30 minutter kan plasseres i branncellebegrensende tankrom EI 30",
+      "text_snippet": "P. Rom for lagring av brensel Preaksepterte ytelser - Rom for lagring av flytende brensel skal utføres som angitt i tabell 4. Rommet må være slik innrettet at brensel ikke kan renne ut av rommet eller inn i fyringsanlegget dersom tanken springer lekk. - Inntil 20 liter fyringsparafin eller lett fyringsolje kan oppbevares i boenhet på beholder som utgjør en del av godkjent varmeanlegg eller på tilknyttet veggtank. § 11-8 Tabell 4: Rom for lagring av flytende brensel. | Type rom | Maks liter | Type brensel | Vegger/etasjeskiller | Overflate | Dør | Type tank | |---|---|---|---|---|---|---| | Fyrrom, garasje ≤ 50 m² eller rom ikke beregnet på varig opphold | 1650 | Fyringsparafin | Branncellebegrensende | B-s1,d0 In 1 | EI2 30-CSa B 30 S ¹⁾ | Ståltank ²⁾ | | | 4000 | Lett fyringsolje | | | | | | | 4000 | Fyringsparafin | EI 60 A2-s1,d0 A 60 | B-s1,d0 In 1 | EI2 60-CSa B 60 S ¹⁾ | | | Tankrom | 10 000 | Lett fyringsolje | Branncellebegrensende | B-s1,d0 In 1 | EI2 30-CSa B 30 S | | | | 10 000 | Fyringsparafin | EI 60 A2-s1,d0 A 60 | B-s1,d0 In 1 | EI2 60-CSa B 60 S | | | | 6000 | Fyringsparafin + Lett fyringsolje | EI 60 A2-s1,d0 A 60 | B-s1,d0 In 1 | EI2 60-CSa B 60 S | Tank i brennbart materiale ³⁾ ⁴⁾ | ¹⁾ Klasse C S – selvlukkende - gjelder ikke garasjeport ²⁾ Dobbeltvegget tank, hvor den ytre beholderen er i stål, regnes som ståltank ³⁾ Med brennbart materiale menes for eksempel GUP-tank og polyetylen-HD-tank ⁴⁾ Tank i GUP eller polyetylen med dokumentert brannmotstand 30 minutter kan plasseres i branncellebegrensende tankrom EI 30",
       "content_path": "data/veileder/tek17/tek17-11-8.md"
     },
     {
@@ -18612,7 +18612,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "§ 11-9. Materialer og produkters egenskaper ved brann 1 Byggverk skal prosjekteres og utføres slik at det er liten sannsynlighet for at brann skal oppstå, utvikle og spre seg. Det skal tas hensyn til byggverkets bruk og den nødvendige tiden for rømning og redning. Veiledning til første ledd Brannteknisk klassifisering av materialer og produkter er beskrevet i veiledning til kapittel 11 Innledning. Bruken av innvendige og utvendige overflater og kledninger har betydning for utvikling og spredning av brann. Det er de innvendige, synlige overflatene som har størst betydning for personsikkerheten. Disse overflatene kan bli involvert tidlig i et brannforløp. Utvendige overflater på fasader og tak vil vanligvis bli involvert senere i et brannforløp, og kan bidra til brannspredning både mellom ulike deler av et byggverk og mellom ulike byggverk 2 Materialer og produkter skal ha egenskaper som ikke gir uakseptable bidrag til brannutviklingen. Det skal legges vekt på muligheten for antennelse, hastigheten av varmeavgivelse, røykproduksjon, utvikling av brennende dråper og tid til overtenning. Veiledning til annet ledd A. Generelt For at byggverk skal kunne rømmes raskt og uten fare for skade på de menneskene som oppholder seg i byggverket, er det viktig å velge produkter som bidrar til å forhindre eller redusere brann- og røykspredning tidlig i et brannforløp. Det er særlig viktig å hindre utvikling og spredning av brann og røyk i rømningsveier. Med overflate menes det ytterste tynne [...] ter i brannceller som er rømningsvei Overflater på vegger og i himling/tak B-s1,d0 In 1 B-s1,d0 In 1 B-s1,d0 In 1 Overflater på gulv Dfl-s1 G Dfl-s1 G Dfl-s1 G Utvendige overflater Overflater på ytterkledning D-s3,d0 Ut 2 B-s3,d0 Ut 1 B-s3,d0 Ut 1 Kledninger Kledning i branncelle inntil 200 m2 som ikke er rømningsvei K210 D-s2,d0 K2 K210 D-s2,d0 K2 K210 D-s2,d0 K2 Kledning i branncelle over 200 m2 som ikke er rømningsvei K210 D-s2,d0 K2 K210 B-s1,d0 K1 K210 B-s1,d0 K1 Kledning i branncelle som er rømningsvei K210 B-s1,d0 K1 K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A Kledning i sjakter og hulrom K210 B-s1,d0 K1 K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A § 11-9 Tabell 1B: Ytelser til overflater og kledninger for risikoklasse 6. Overflater og kledninger Brannklasse 1 2 3 Overflater i brannceller som ikke er rømningsvei Overflater på vegger og i himling/tak, og i sjakter og hulrom B-s1,d0 In 1 B-s1,d0 In 1 B-s1,d0 In 1 Overflater på gulv Dfl-s1 G Dfl-s1 G Dfl-s1 G Overflater i brannceller som er rømningsvei Overflater på vegger og i himling/tak B-s1,d0 In 1 B-s1,d0 In 1 B-s1,d0 In 1 Overflater på gulv D fl -s1 G D fl -s1 G D fl -s1 G Utvendige overflater Overflater på ytterkledning D-s3,d0 Ut 2 B-s3,d0 Ut 1 B-s3,d0 Ut 1 Kledninger Kledning i brannceller K210 B-s1,d0 K1 K210 B-s1,d0 K1 K210 B-s1,d0 K1 Kledninger i branncelle som er rømningsvei K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A Kledning i sjakter og hulrom K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A K210 A2-s1,d0 K1-A",
+      "text_snippet": "§ 11-9. Materialer og produkters egenskaper ved brann 1 Byggverk skal prosjekteres og utføres slik at det er liten sannsynlighet for at brann skal oppstå, utvikle og spre seg. Det skal tas hensyn til byggverkets bruk og den nødvendige tiden for rømning og redning. Veiledning til første ledd Brannteknisk klassifisering av materialer og produkter er beskrevet i veiledning til kapittel 11 Innledning. Bruken av innvendige og utvendige overflater og kledninger har betydning for utvikling og spredning av brann. Det er de innvendige, synlige overflatene som har størst betydning for personsikkerheten. Disse overflatene kan bli involvert tidlig i et brannforløp. Utvendige overflater på fasader og tak vil vanligvis bli involvert senere i et brannforløp, og kan bidra til brannspredning både mellom ulike deler av et byggverk og mellom ulike byggverk 2 Materialer og produkter skal ha egenskaper som ikke gir uakseptable bidrag til brannutviklingen. Det skal legges vekt på muligheten for antennelse, hastigheten av varmeavgivelse, røykproduksjon, utvikling av brennende dråper og tid til overtenning. Veiledning til annet ledd A. Generelt For at byggverk skal kunne rømmes raskt og uten fare for skade på de menneskene som oppholder seg i byggverket, er det viktig å velge produkter som bidrar til å forhindre eller redusere brann- og røykspredning tidlig i et brannforløp. Det er særlig viktig å hindre utvikling og spredning av brann og røyk i rømningsveier. Med overflate menes det ytterste tynne [...] eller som er rømningsvei | | | | | Vegger og himling/tak | B-s1,d0 In 1 | B-s1,d0 In 1 | B-s1,d0 In 1 | | Gulv | Dfl-s1 G | Dfl-s1 G | Dfl-s1 G | | Utvendige overflater | | | | | Ytterkledning | D-s3,d0 Ut 2 | B-s3,d0 Ut 1 | B-s3,d0 Ut 1 | | Kledninger | | | | | Branncelle ≤ 200 m² ikke rømningsvei | K₂10 D-s2,d0 K2 | K₂10 D-s2,d0 K2 | K₂10 D-s2,d0 K2 | | Branncelle 200 m² ikke rømningsvei | K₂10 D-s2,d0 K2 | K₂10 B-s1,d0 K1 | K₂10 B-s1,d0 K1 | | Branncelle som er rømningsvei | K₂10 B-s1,d0 K1 | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | | Sjakter og hulrom | K₂10 B-s1,d0 K1 | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | § 11-9 Tabell 1B: Ytelser til overflater og kledninger for risikoklasse 6. | Overflater og kledninger | BKL 1 | BKL 2 | BKL 3 | |---|---|---|---| | Overflater i brannceller som ikke er rømningsvei | | | | | Vegger, himling/tak, sjakter og hulrom | B-s1,d0 In 1 | B-s1,d0 In 1 | B-s1,d0 In 1 | | Gulv | Dfl-s1 G | Dfl-s1 G | Dfl-s1 G | | Overflater i brannceller som er rømningsvei | | | | | Vegger og himling/tak | B-s1,d0 In 1 | B-s1,d0 In 1 | B-s1,d0 In 1 | | Gulv | Dfl-s1 G | Dfl-s1 G | Dfl-s1 G | | Utvendige overflater | | | | | Ytterkledning | D-s3,d0 Ut 2 | B-s3,d0 Ut 1 | B-s3,d0 Ut 1 | | Kledninger | | | | | Brannceller | K₂10 B-s1,d0 K1 | K₂10 B-s1,d0 K1 | K₂10 B-s1,d0 K1 | | Branncelle som er rømningsvei | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | | Sjakter og hulrom | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A | K₂10 A2-s1,d0 K1-A |",
       "content_path": "data/veileder/tek17/tek17-11-9.md"
     },
     {
@@ -18994,7 +18994,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/16/16-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 16 Sikkerhetskontroll av heis § 16-2. Krav til sikkerhetskontrollør for utføring av periodisk sikkerhetskontroll 1 Periodisk sikkerhetskontroll kan utføres av a sikkerhetskontrollør tilsatt i kommunal heiskontrollordning b landsdekkende heiskontrollordning med bemyndigelse fra departementet c landsdekkende heiskontrollordning som utfører sikkerhetskontroll på midlertidig grunnlag d Direktoratet for byggkvalitet. Veiledning til første ledd Den som utfører periodisk sikkerhetskontroll skal ha personlig godkjenning og i tillegg være tilsatt i kontrollorganer som beskrevet i § 16-2 første ledd bokstav a til d. Oslo er den eneste kommunen med kommunal heiskontrollordning. Norsk Heiskontroll og Kiwa har bemyndigelse fra departementet. Det er også åpnet for at andre heiskontrollordninger kan utføre periodisk sikkerhetskontroll på midlertidig grunnlag. Betingelsene er at ordningen skal være landsdekkende og midlertidig. For øvrig henvises til § 16-4 for midlertidig utøvelse. For å være landsdekkende vil det være et vilkår at det reelt tilbys likeverdige tjenester over hele landet. For alle organer gjelder plikter og utøvelse av sikkerhetskontroll slik det går fram av § 16-1 første ledd bokstav b til f. For nærmere anvisning om utførelse av sikkerhetskontroll se NS-INSTA 500-2:2017 Periodisk sikkerhetskontroll på heiser, trappeheiser, løfteplattformer, rulletrapper og rullende fortau. Det vil også være nødvendig med et nært samarbeid med kommunen som har myndighet til å gi på [...] ifter for gjennomføring av sikkerhetskontroll kan kreves dekket av anleggseier, jf. pbl § 29-9. 2 Sikkerhetskontrollør skal godkjennes av Direktoratet for byggkvalitet. 3 Sikkerhetskontrollør skal minst ha utdanning og praktisk erfaring i samsvar med følgende tabell: Tabell: Kvalifikasjonskrav for sikkerhetskontrollør Alternativ Utdanning Praksis 1 Eksamen fra 3-årig ingeniørhøyskole, maskin- eller elektrolinje eller tilsvarende Minst 5 års relevant praksis fra montasje, vedlikehold og reparasjon av heisanlegg 2 Eksamen fra 2-årig teknisk fagskole, relevant faglinje eller tilsvarende Minst 5 års relevant praksis fra montasje, vedlikehold og reparasjon av heisanlegg 3 Fagbrev som heismontør Minst 5 års allsidig og relevant praksis etter bestått eksamen Veiledning til annet og tredje ledd Sikkerhetskontrollør skal etter søknad godkjennes av Direktoratet for byggkvalitet for en periode på 2 år. Kvalifikasjonskravene går fram av tabellen. Følgende forutsetninger legges til grunn ved fornyelse: - At søkeren har hatt fast stilling som sikkerhetskontrollør, eller ha vært ansatt i minst halv stilling, alternativt vært innleid i perioden. - At søkeren skal ha deltatt på etterutdanningskurs som arrangeres for sikkerhetskontrollører en gang i året 4 Godkjenning av sikkerhetskontrollør gis for 2 år og ved fornyelse vurderes blant annet følgende a om søker har arbeidet som sikkerhetskontrollør b om søker kan dokumentere oppdatert kunnskap om løfteinnretning og tilhørende regelverk.",
+      "text_snippet": "Kapittel 16 Sikkerhetskontroll av heis § 16-2. Krav til sikkerhetskontrollør for utføring av periodisk sikkerhetskontroll 1 Periodisk sikkerhetskontroll kan utføres av a sikkerhetskontrollør tilsatt i kommunal heiskontrollordning b landsdekkende heiskontrollordning med bemyndigelse fra departementet c landsdekkende heiskontrollordning som utfører sikkerhetskontroll på midlertidig grunnlag d Direktoratet for byggkvalitet. Veiledning til første ledd Den som utfører periodisk sikkerhetskontroll skal ha personlig godkjenning og i tillegg være tilsatt i kontrollorganer som beskrevet i § 16-2 første ledd bokstav a til d. Oslo er den eneste kommunen med kommunal heiskontrollordning. Norsk Heiskontroll og Kiwa har bemyndigelse fra departementet. Det er også åpnet for at andre heiskontrollordninger kan utføre periodisk sikkerhetskontroll på midlertidig grunnlag. Betingelsene er at ordningen skal være landsdekkende og midlertidig. For øvrig henvises til § 16-4 for midlertidig utøvelse. For å være landsdekkende vil det være et vilkår at det reelt tilbys likeverdige tjenester over hele landet. For alle organer gjelder plikter og utøvelse av sikkerhetskontroll slik det går fram av § 16-1 første ledd bokstav b til f. For nærmere anvisning om utførelse av sikkerhetskontroll se NS-INSTA 500-2:2017 Periodisk sikkerhetskontroll på heiser, trappeheiser, løfteplattformer, rulletrapper og rullende fortau. Det vil også være nødvendig med et nært samarbeid med kommunen som har myndighet til å gi på [...] kan kreves dekket av anleggseier, jf. pbl § 29-9. 2 Sikkerhetskontrollør skal godkjennes av Direktoratet for byggkvalitet. 3 Sikkerhetskontrollør skal minst ha utdanning og praktisk erfaring i samsvar med følgende tabell: Tabell: Kvalifikasjonskrav for sikkerhetskontrollør | Alternativ | Utdanning | Praksis | |---|---|---| | 1 | Eksamen fra 3-årig ingeniørhøyskole, maskin- eller elektrolinje eller tilsvarende | Minst 5 års relevant praksis fra montasje, vedlikehold og reparasjon av heisanlegg | | 2 | Eksamen fra 2-årig teknisk fagskole, relevant faglinje eller tilsvarende | Minst 5 års relevant praksis fra montasje, vedlikehold og reparasjon av heisanlegg | | 3 | Fagbrev som heismontør | Minst 5 års allsidig og relevant praksis etter bestått eksamen | Veiledning til annet og tredje ledd Sikkerhetskontrollør skal etter søknad godkjennes av Direktoratet for byggkvalitet for en periode på 2 år. Kvalifikasjonskravene går fram av tabellen. Følgende forutsetninger legges til grunn ved fornyelse: - At søkeren har hatt fast stilling som sikkerhetskontrollør, eller ha vært ansatt i minst halv stilling, alternativt vært innleid i perioden. - At søkeren skal ha deltatt på etterutdanningskurs som arrangeres for sikkerhetskontrollører en gang i året 4 Godkjenning av sikkerhetskontrollør gis for 2 år og ved fornyelse vurderes blant annet følgende a om søker har arbeidet som sikkerhetskontrollør b om søker kan dokumentere oppdatert kunnskap om løfteinnretning og tilhørende regelverk.",
       "content_path": "data/veileder/tek17/tek17-16-2.md"
     },
     {
@@ -19078,7 +19078,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/17/17-1",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 17 Klima og livsløp § 17-1. Klimagassregnskap fra materialer Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet. Tabell: Bygningsdeler Bygningsdel Bygningselement 215 216 Pelefundamentering Direkte fundamentering 22 Bæresystemer 23 Yttervegger 24 Innervegger 25 Dekker 26 Yttertak Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder. Veiledning til første ledd Klimagassregnskapet skal utarbeides og dokumenteres for det ferdige bygget ved oppføring og hovedombygging av boligblokk og yrkesbygning. Boligblokk er alle boliger som ikke er definert som småhus jf. § 1-3 Veiledning andre – definisjoner. Et klimagassbudsjett bør bli utarbeidet tidlig i prosjekteringsfasen og resultatene bør brukes aktivt for å redusere klimagassutslippet i prosjekteringsprosessen og utførelsesprosessen. Kravet til klimagassregnskap er basert på deler av Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Kravet i denne bestemmelsen omfatter ikke alle bygningsdeler og livsløpsmoduler som er oppgitt i standarden. Bygningsdeler skal som hovedregel inkluderes i regnskapet på to-siffernivå. For bygningsdel 21 er det bare krav til at pelefundamentering 215, og direkte fundamentering skal inkluderes 216. Biogent karbon fra for eksempel trebaserte produkter inngår ikke i regnskapet. I tillegg skal avfall fra byggeplassen inkluderes i regnskapet. Avfall fra byggeplassen rapporteres i modul A5 i NS3720:2018. Det skal brukes 50 års beregningsperiode levetid. Dette er den samme perioden som brukes i andre land i Norden og EU. Som dokumentasjon for klimagassregnskapet bør det benyttes tredjeparts godkjent, standardisert og livsløpsbasert dokumentasjon for klimagassutslipp, for eksempel en miljødeklarasjon EPD. Hvis det ikke finnes spesifikk dokumentasjon for den aktuelle produktgruppen, er det mulig å bruke generiske gjennomsnittlige klimagassverdier hentet fra ulike nasjonale databaser. Da skal disse verdiene gis et påslag på 25 prosent hvis det ikke allerede er gitt 25 prosent påslag i den aktuelle datakilden. Det er utarbeidet en egen temaveileder til hjelp for å oppfylle kravene om dokumentasjon av klimagassregnskap: \"Veileder for utarbeidelse av klimagassregnskap\".",
+      "text_snippet": "Kapittel 17 Klima og livsløp § 17-1. Klimagassregnskap fra materialer Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet. Tabell: Bygningsdeler | Bygningsdel | Bygningselement | |---|---| | 215 | Pelefundamentering | | 216 | Direkte fundamentering | | 22 | Bæresystemer | | 23 | Yttervegger | | 24 | Innervegger | | 25 | Dekker | | 26 | Yttertak | Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder. Veiledning til første ledd Klimagassregnskapet skal utarbeides og dokumenteres for det ferdige bygget ved oppføring og hovedombygging av boligblokk og yrkesbygning. Boligblokk er alle boliger som ikke er definert som småhus jf. § 1-3 Veiledning andre – definisjoner. Et klimagassbudsjett bør bli utarbeidet tidlig i prosjekteringsfasen og resultatene bør brukes aktivt for å redusere klimagassutslippet i prosjekteringsprosessen og utførelsesprosessen. Kravet til klimagassregnskap er basert på deler av Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Kravet i denne bestemmelsen omfatter ikke alle bygningsdeler og livsløpsmoduler som er oppgitt i standarden. Bygningsdeler skal som hovedregel inkluderes i regnskapet på to-siffernivå. For bygningsdel 21 er det bare krav til at pelefundamentering 215, og direkte fundamentering skal inkluderes 216. Biogent karbon fra for eksempel trebaserte produkter inngår ikke i regnskapet. I tillegg skal avfall fra byggeplassen inkluderes i regnskapet. Avfall fra byggeplassen rapporteres i modul A5 i NS3720:2018. Det skal brukes 50 års beregningsperiode levetid. Dette er den samme perioden som brukes i andre land i Norden og EU. Som dokumentasjon for klimagassregnskapet bør det benyttes tredjeparts godkjent, standardisert og livsløpsbasert dokumentasjon for klimagassutslipp, for eksempel en miljødeklarasjon EPD. Hvis det ikke finnes spesifikk dokumentasjon for den aktuelle produktgruppen, er det mulig å bruke generiske gjennomsnittlige klimagassverdier hentet fra ulike nasjonale databaser. Da skal disse verdiene gis et påslag på 25 prosent hvis det ikke allerede er gitt 25 prosent påslag i den aktuelle datakilden. Det er utarbeidet en egen temaveileder til hjelp for å oppfylle kravene om dokumentasjon av klimagassregnskap: \"Veileder for utarbeidelse av klimagassregnskap\".",
       "content_path": "data/veileder/tek17/tek17-17-1.md"
     },
     {
@@ -19386,7 +19386,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til første ledd Kravet gjelder for byggverk som er avgjørende for nasjonal eller regional beredskap og krisehåndtering. Dette kan for eksempel være regionsykehus, regionale eller nasjonale beredskapsinstitusjoner og lignende. Bestemmelsen innebærer at dersom konsekvensen av flom vil føre til at beredskapen svekkes, skal slike byggverk ikke plasseres i flomutsatt område. Bestemmelsen åpner likevel for at sikkerheten kan ivaretas gjennom sikringstiltak. Byggverk kan plasseres i flomutsatt område dersom det klart kan dokumenteres at sikringstiltak sikrer at en eventuell flom ikke vil svekke beredskapen. Det vil dermed være mulig å oppføre eller utvide for eksempel et regionsykehus i et flomutsatt område, forutsatt at det er mulig å gjennomføre sikringstiltak som innebærer at beredskapen ikke svekkes ved en eventuell flom. Formålet med særlige restriksjoner for nasjonale og regionale beredskapsinstitusjoner er å sikre at disse kan være operative dersom en alvorlig hendelse inntreffer. 2 For byggverk i flomutsatt område skal det fastsettes sikkerhetsklasse for flom etter tabellen under. Byggverk skal plasseres, dimensjoneres eller sikres mot flom slik at største nominelle årlige sannsynlighet i tabellen ikke overskrides. Dersom det er fare for liv, fastsettes sikkerhetsklasse som for skred, jf. § 7-3. Tabell: Sikkerhetsklasser for byggverk i flomutsatt område Sikkerhetsklasse for flomKonsekvensStørste nominelle årlige sannsynlighetF1liten1/20F2middels1/200F3stor1/1000",
+      "text_snippet": "Veiledning til første ledd Kravet gjelder for byggverk som er avgjørende for nasjonal eller regional beredskap og krisehåndtering. Dette kan for eksempel være regionsykehus, regionale eller nasjonale beredskapsinstitusjoner og lignende. Bestemmelsen innebærer at dersom konsekvensen av flom vil føre til at beredskapen svekkes, skal slike byggverk ikke plasseres i flomutsatt område. Bestemmelsen åpner likevel for at sikkerheten kan ivaretas gjennom sikringstiltak. Byggverk kan plasseres i flomutsatt område dersom det klart kan dokumenteres at sikringstiltak sikrer at en eventuell flom ikke vil svekke beredskapen. Det vil dermed være mulig å oppføre eller utvide for eksempel et regionsykehus i et flomutsatt område, forutsatt at det er mulig å gjennomføre sikringstiltak som innebærer at beredskapen ikke svekkes ved en eventuell flom. Formålet med særlige restriksjoner for nasjonale og regionale beredskapsinstitusjoner er å sikre at disse kan være operative dersom en alvorlig hendelse inntreffer. 2 For byggverk i flomutsatt område skal det fastsettes sikkerhetsklasse for flom etter tabellen under. Byggverk skal plasseres, dimensjoneres eller sikres mot flom slik at største nominelle årlige sannsynlighet i tabellen ikke overskrides. Dersom det er fare for liv, fastsettes sikkerhetsklasse som for skred, jf. § 7-3. Tabell: Sikkerhetsklasser for byggverk i flomutsatt område | Sikkerhetsklasse for flom | Konsekvens | Største nominelle årlige sannsynlighet | |---|---|---| | F1 | Liten | 1/20 | | F2 | Middels | 1/200 | | F3 | Stor | 1/1000 |",
       "content_path": "data/veileder/tek17/tek17-7-2.md"
     },
     {
@@ -19466,7 +19466,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til første ledd Kravet gjelder bare bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering. Dette kan være for eksempel regionsykehus, regional eller nasjonal beredskapsinstitusjon og lignende. Bestemmelsen innebærer at dersom konsekvensen av et skred eller sekundærvirkninger av skred vil føre til at beredskapen svekkes, skal slike bygninger ikke plasseres i skredfarlig område. Bestemmelsen åpner likevel for at sikkerheten kan ivaretas gjennom sikringstiltak. Bygningen kan plasseres i skredfarlig område når det klart kan dokumenteres at sikringstiltak sikrer at et eventuelt skred ikke vil svekke beredskapen. Hvis det ikke er mulig med tilstrekkelige sikringstiltak, må bygningen plasseres utenfor det skredfarlige området. Det vil dermed være mulig å oppføre eller utvide for eksempel et regionsykehus i et skredfarlig område, forutsatt at det er mulig å gjennomføre sikringstiltak som innebærer at beredskapen ikke svekkes ved et eventuelt skred. Formålet med særlige begrensninger for bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering, er å sikre at disse kan være operative dersom en alvorlig hendelse inntreffer. Se NVEs veileder Utredning av sikkerhet mot skred i bratt terreng for utredning av samlet skredfare for snøskred, sørpeskred, jordskred, flomskred, steinskred og steinsprang. Veilederen gir anvisning på uavhengig kvalitetssikring av utredning av skredfare for tiltak som omfattes av første ledd og tiltak som omfattes av sikkerhetsklasse S3. 2 For byggverk i skredfareområde skal det fastsettes sikkerhetsklasse for skred etter tabellen under. Byggverk og tilhørende uteareal skal plasseres, dimensjoneres eller sikres mot skred, herunder sekundærvirkninger av skred, slik at største nominelle årlige sannsynlighet i tabellen ikke overskrides. Tabell: Sikkerhetsklasser ved plassering av byggverk i skredfareområde Sikkerhetsklasse for skredKonsekvensStørste nominelle årlige sannsynlighetS1liten1/100S2middels1/1000S3stor1/5000 For områder med fare for kvikkleireskred skal det fastsettes et tilsvarende sikkerhetsnivå.",
+      "text_snippet": "Veiledning til første ledd Kravet gjelder bare bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering. Dette kan være for eksempel regionsykehus, regional eller nasjonal beredskapsinstitusjon og lignende. Bestemmelsen innebærer at dersom konsekvensen av et skred eller sekundærvirkninger av skred vil føre til at beredskapen svekkes, skal slike bygninger ikke plasseres i skredfarlig område. Bestemmelsen åpner likevel for at sikkerheten kan ivaretas gjennom sikringstiltak. Bygningen kan plasseres i skredfarlig område når det klart kan dokumenteres at sikringstiltak sikrer at et eventuelt skred ikke vil svekke beredskapen. Hvis det ikke er mulig med tilstrekkelige sikringstiltak, må bygningen plasseres utenfor det skredfarlige området. Det vil dermed være mulig å oppføre eller utvide for eksempel et regionsykehus i et skredfarlig område, forutsatt at det er mulig å gjennomføre sikringstiltak som innebærer at beredskapen ikke svekkes ved et eventuelt skred. Formålet med særlige begrensninger for bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering, er å sikre at disse kan være operative dersom en alvorlig hendelse inntreffer. Se NVEs veileder Utredning av sikkerhet mot skred i bratt terreng for utredning av samlet skredfare for snøskred, sørpeskred, jordskred, flomskred, steinskred og steinsprang. Veilederen gir anvisning på uavhengig kvalitetssikring av utredning av skredfare for tiltak som omfattes av første ledd og tiltak som omfattes av sikkerhetsklasse S3. 2 For byggverk i skredfareområde skal det fastsettes sikkerhetsklasse for skred etter tabellen under. Byggverk og tilhørende uteareal skal plasseres, dimensjoneres eller sikres mot skred, herunder sekundærvirkninger av skred, slik at største nominelle årlige sannsynlighet i tabellen ikke overskrides. Tabell: Sikkerhetsklasser ved plassering av byggverk i skredfareområde | Sikkerhetsklasse for skred | Konsekvens | Største nominelle årlige sannsynlighet | |---|---|---| | S1 | Liten | 1/100 | | S2 | Middels | 1/1000 | | S3 | Stor | 1/5000 | For områder med fare for kvikkleireskred skal det fastsettes et tilsvarende sikkerhetsnivå.",
       "content_path": "data/veileder/tek17/tek17-7-3.md"
     },
     {
@@ -19476,7 +19476,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Veiledning til annet ledd A. Generelt Sikkerhetsklasser for skred For byggverk i skredfareområde er det definert tre sikkerhetsklasser for skred, inndelt etter sannsynlighet for og konsekvens ved skred. Sikkerhetskravene i de tre klassene er satt ut i fra at sikkerheten skal ivaretas både for menneskeliv og for materielle verdier. I vurderingen av hvilken sikkerhetsklasse byggverket kommer i, må det tas hensyn til konsekvenser for liv, helse, økonomiske verdier og andre samfunnsmessige konsekvenser. Miljøkonsekvenser er omfattet av samfunnsmessige konsekvenser.. Når det skal vurderes hvilken sikkerhetsklasse et byggverk skal plasseres i må de angitte eksemplene i preaksepterte ytelser normalt legges til grunn. For byggverk som ikke er angitt under preaksepterte ytelser, må plasseringen i sikkerhetsklasse vurderes i det enkelte tilfelle ut fra konsekvensene ved skred. Dersom byggverket er sammenlignbart med et byggverk angitt under preaksepterte ytelser, må dette inngå i grunnlaget for vurderingen. Tilfredsstillende sikkerhet mot skred er angitt som en største nominell årlig sannsynlighet for skred. Sannsynligheten som er oppført i tabellen i forskriften, angir den årlige sannsynligheten for skredskader av betydning, det vil si skred med en intensitet som kan medføre fare for liv og helse eller større materielle skader. Dette innebærer at en for de fleste skredtyper kan redusere utløpsområdet i forhold til det maksimale utløpet til skred med den aktuelle sannsynligheten. Krave [...] 1.25, samt krav til robusthet Fcu ≥ 1.20. Ved lavere sikkerhet og/eller robusthet skal Fcφ og Fcu økes prosentvis i henhold til tabell 2 og figur 1. Kriterier for hva som kan regnes som skråninger utenfor influensområdet til tiltaket, fremgår av NVE Veileder 1/2019. Prosentvis forbedring kan bare oppnås ved bruk av topografiske endringer og/eller ved bruk av lette masser. Dersom man velger å bedre områdets stabilitet ved grunnforsterkning, må det oppnås sikkerhetsfaktor Fcu ≥ 1,4 og Fcφ ≥ 1,25 etter at sikringstiltaket er utført. Kravet til prosentvis forbedring gjelder for alle skredmekanismer som kan berøre tiltaket, og gjelder for alle potensielle glideflater som før tiltak har lavere sikkerhet enn kravet. Ved særlig stor kompleksitet, spesielt ugunstige grunnforhold, utfordrende topografi og stor konsekvens bør større forbedring vurderes. Vurderinger og utarbeidelse av dokumentasjon skal gjennomføres av foretak med geoteknisk kompetanse, se NVE Veileder 1/2019 for beskrivelse av nødvendig kompetanse. Kvalitetssikring gjennomføres av uavhengig foretak også for K3 lav faregrad. Tabell 2 Krav til forbedring av sikkerhetsfaktor TiltakskategoriLav faregradMiddels faregradHøy faregradK3Ikke forverringForbedringK4ForbedringForbedringVesentlig forbedring Figur 1 Krav til prosentvis forbedring av sikkerhetsfaktor, Fcu og Fcφ 3 Sikkerhetsklasse S1 omfatter også følgende tiltak der tiltaket har liten konsekvens for personsikkerhet og ikke omfatter etablering av ny bruksenhet:",
+      "text_snippet": "Veiledning til annet ledd A. Generelt Sikkerhetsklasser for skred For byggverk i skredfareområde er det definert tre sikkerhetsklasser for skred, inndelt etter sannsynlighet for og konsekvens ved skred. Sikkerhetskravene i de tre klassene er satt ut i fra at sikkerheten skal ivaretas både for menneskeliv og for materielle verdier. I vurderingen av hvilken sikkerhetsklasse byggverket kommer i, må det tas hensyn til konsekvenser for liv, helse, økonomiske verdier og andre samfunnsmessige konsekvenser. Miljøkonsekvenser er omfattet av samfunnsmessige konsekvenser.. Når det skal vurderes hvilken sikkerhetsklasse et byggverk skal plasseres i må de angitte eksemplene i preaksepterte ytelser normalt legges til grunn. For byggverk som ikke er angitt under preaksepterte ytelser, må plasseringen i sikkerhetsklasse vurderes i det enkelte tilfelle ut fra konsekvensene ved skred. Dersom byggverket er sammenlignbart med et byggverk angitt under preaksepterte ytelser, må dette inngå i grunnlaget for vurderingen. Tilfredsstillende sikkerhet mot skred er angitt som en største nominell årlig sannsynlighet for skred. Sannsynligheten som er oppført i tabellen i forskriften, angir den årlige sannsynligheten for skredskader av betydning, det vil si skred med en intensitet som kan medføre fare for liv og helse eller større materielle skader. Dette innebærer at en for de fleste skredtyper kan redusere utløpsområdet i forhold til det maksimale utløpet til skred med den aktuelle sannsynligheten. Krave [...] et og/eller robusthet skal Fcφ og Fcu økes prosentvis i henhold til tabell 2 og figur 1. Kriterier for hva som kan regnes som skråninger utenfor influensområdet til tiltaket, fremgår av NVE Veileder 1/2019. Prosentvis forbedring kan bare oppnås ved bruk av topografiske endringer og/eller ved bruk av lette masser. Dersom man velger å bedre områdets stabilitet ved grunnforsterkning, må det oppnås sikkerhetsfaktor Fcu ≥ 1,4 og Fcφ ≥ 1,25 etter at sikringstiltaket er utført. Kravet til prosentvis forbedring gjelder for alle skredmekanismer som kan berøre tiltaket, og gjelder for alle potensielle glideflater som før tiltak har lavere sikkerhet enn kravet. Ved særlig stor kompleksitet, spesielt ugunstige grunnforhold, utfordrende topografi og stor konsekvens bør større forbedring vurderes. Vurderinger og utarbeidelse av dokumentasjon skal gjennomføres av foretak med geoteknisk kompetanse, se NVE Veileder 1/2019 for beskrivelse av nødvendig kompetanse. Kvalitetssikring gjennomføres av uavhengig foretak også for K3 lav faregrad. Tabell 2 Krav til forbedring av sikkerhetsfaktor | Tiltakskategori | Lav faregrad | Middels faregrad | Høy faregrad | |---|---|---|---| | K3 | Ikke forverring | — | Forbedring | | K4 | Forbedring | Forbedring | Vesentlig forbedring | Figur 1 Krav til prosentvis forbedring av sikkerhetsfaktor, Fcu og Fcφ 3 Sikkerhetsklasse S1 omfatter også følgende tiltak der tiltaket har liten konsekvens for personsikkerhet og ikke omfatter etablering av ny bruksenhet:",
       "content_path": "data/veileder/tek17/tek17-7-3.md"
     },
     {
@@ -19698,7 +19698,7 @@
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/9/9-1",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 9 Ytre miljø § 9-1. Generelle krav til ytre miljø Byggverk skal prosjekteres, oppføres, driftes og rives på en måte som medfører minst mulig belastning på naturressurser og det ytre miljøet. Byggavfallet skal håndteres tilsvarende. Veiledning til bestemmelsen For å begrense belastningen på ytre miljø, er det viktig å vurdere miljøpåvirkningen ved oppføring og drift av bygget allerede tidlig i prosessen. På bakgrunn av denne vurderingen utarbeides miljømål. Miljømål og miljøtiltak må følges opp jevnlig i prosjektet, på lik linje med funksjonelle, tekniske og økonomiske hensyn. For å dokumentere at kravet er oppfylt, kan det utarbeides et miljøprogram som beskriver overordnede miljømål, og en miljøoppfølgingsplan som beskriver detaljerte tiltak. Dette bør gjøres i starten av prosessen. Omfanget av slike dokumenter må tilpasses prosjektets størrelse og kompleksitet. Nedenfor følger en oversikt over tema som er relevante for ytre miljø i byggeprosesser inndelingen er i henhold til NS 3466:2009. Noen av temaene omfattes også av andre kapitler i denne forskriften. Henvisning til paragrafer og kapitler står i parentes. Natur- og nærmiljø: - plante- og dyreliv, landskap § 9-4 og befolkning i området. Forurensning: - utslipp til luft § 9-10 og kapittel 14 - utslipp til grunn og vann § 9-3 - støy, støv og vibrasjoner kapittel 13. Ressursbruk: - energieffektivisering kapittel 14 - material- og produktvalg § 9-2 - avfallsminimering- og håndtering § 9-5 til og med § 9-9. Tabell 1 gir eksempler på miljøbelastninger innen miljøtemaene. § 9-1 Tabell 1: Eksempler på miljøbelastninger innen miljøtemaene. Miljøtema Eksempler på miljøbelastning Plante- og dyreliv, landskap Bygging i et område med verdifull eller truet natur som må ivaretas ved særskilte tiltak. Utslipp til luft Utslipp av CO2 fra fossilt brensel til oppvarming Partikkelutslipp fra vedovn Utslipp til grunn og vann Spredning av forurensede masser ved bygging på gammel industritomt Støy Uakseptable lydforhold på uteoppholdsareal Energieffektivisering Ressursbruk knyttet til energibruk i alle byggets livsløpstrinn Material- og produktvalg Spredning av helse- og miljøsfarlige stoffer Utarming av knappe råvareressurser Avfallsminimering- og håndtering Dårlig utnyttelse av råvareressurser Manglende sortering av byggavfall, som medfører spredning av helse- og miljøfarlige stoffer Materialer og produkter med lave miljøbelastninger knyttet til alle trinn i livsløpet bør velges. Det bør for eksempel velges produkter med energieffektiv og utslippsfattig fremstillingsprosess. Produkter laget av materialer som er eller kan gjenvinnes, bør foretrekkes. Det stilles krav til håndtering av avfall som oppstår ved byggearbeider, som for eksempel nybygg, rehabilitering og riving.",
+      "text_snippet": "Kapittel 9 Ytre miljø § 9-1. Generelle krav til ytre miljø Byggverk skal prosjekteres, oppføres, driftes og rives på en måte som medfører minst mulig belastning på naturressurser og det ytre miljøet. Byggavfallet skal håndteres tilsvarende. Veiledning til bestemmelsen For å begrense belastningen på ytre miljø, er det viktig å vurdere miljøpåvirkningen ved oppføring og drift av bygget allerede tidlig i prosessen. På bakgrunn av denne vurderingen utarbeides miljømål. Miljømål og miljøtiltak må følges opp jevnlig i prosjektet, på lik linje med funksjonelle, tekniske og økonomiske hensyn. For å dokumentere at kravet er oppfylt, kan det utarbeides et miljøprogram som beskriver overordnede miljømål, og en miljøoppfølgingsplan som beskriver detaljerte tiltak. Dette bør gjøres i starten av prosessen. Omfanget av slike dokumenter må tilpasses prosjektets størrelse og kompleksitet. Nedenfor følger en oversikt over tema som er relevante for ytre miljø i byggeprosesser inndelingen er i henhold til NS 3466:2009. Noen av temaene omfattes også av andre kapitler i denne forskriften. Henvisning til paragrafer og kapitler står i parentes. Natur- og nærmiljø: - plante- og dyreliv, landskap § 9-4 og befolkning i området. Forurensning: - utslipp til luft § 9-10 og kapittel 14 - utslipp til grunn og vann § 9-3 - støy, støv og vibrasjoner kapittel 13. Ressursbruk: - energieffektivisering kapittel 14 - material- og produktvalg § 9-2 - avfallsminimering- og håndtering § 9-5 til og med § 9-9. Tabell 1 gir eksempler på miljøbelastninger innen miljøtemaene. § 9-1 Tabell 1: Eksempler på miljøbelastninger innen miljøtemaene. | Miljøtema | Eksempler på miljøbelastning | |---|---| | Plante- og dyreliv, landskap | Bygging i et område med verdifull eller truet natur som må ivaretas ved særskilte tiltak. | | Utslipp til luft | Utslipp av CO2 fra fossilt brensel til oppvarming. Partikkelutslipp fra vedovn. | | Utslipp til grunn og vann | Spredning av forurensede masser ved bygging på gammel industritomt. | | Støy | Uakseptable lydforhold på uteoppholdsareal. | | Energieffektivisering | Ressursbruk knyttet til energibruk i alle byggets livsløpstrinn. | | Material- og produktvalg | Spredning av helse- og miljøsfarlige stoffer. Utarming av knappe råvareressurser. | | Avfallsminimering- og håndtering | Dårlig utnyttelse av råvareressurser. Manglende sortering av byggavfall, som medfører spredning av helse- og miljøfarlige stoffer. | Materialer og produkter med lave miljøbelastninger knyttet til alle trinn i livsløpet bør velges. Det bør for eksempel velges produkter med energieffektiv og utslippsfattig fremstillingsprosess. Produkter laget av materialer som er eller kan gjenvinnes, bør foretrekkes. Det stilles krav til håndtering av avfall som oppstår ved byggearbeider, som for eksempel nybygg, rehabilitering og riving.",
       "content_path": "data/veileder/tek17/tek17-9-1.md"
     },
     {
@@ -24147,6 +24147,23 @@
       "title": "Ansvarlig søkers ansvar",
       "chapter": "kap:sak10-12",
       "has_documents": true,
+      "sub_nodes": [
+        "lov:sak10§12-2-a",
+        "lov:sak10§12-2-b",
+        "lov:sak10§12-2-c",
+        "lov:sak10§12-2-d",
+        "lov:sak10§12-2-e",
+        "lov:sak10§12-2-f",
+        "lov:sak10§12-2-g",
+        "lov:sak10§12-2-gen",
+        "lov:sak10§12-2-h",
+        "lov:sak10§12-2-i",
+        "lov:sak10§12-2-j",
+        "lov:sak10§12-2-k",
+        "lov:sak10§12-2-l",
+        "lov:sak10§12-2-m",
+        "lov:sak10§12-2-n"
+      ],
       "full_text": "I tillegg til ansvar etter plan- og bygningsloven § 23-4 har ansvarlig søker ansvar forå delta i forhåndskonferanse der tiltakshaver ønsker detå varsle om planlagte tiltak til naboer og gjenboere, være mottaker av merknader og utarbeide redegjørelse for hvordan merknadene er håndtert, jf. plan- og bygningsloven § 21-2 og § 21-3at søknad om tillatelse, eventuelt rammetillatelse og igangsettingstillatelse, inneholder alle opplysninger som er nødvendig for å vise at tiltaket oppfyller krav gitt i eller med hjemmel i plan- og bygningsloven, jf. § 5-4, herunder tiltakets plassering, avklaring av behov for dispensasjon, utarbeiding og oppdatering av gjennomføringsplan og tilrettelegging for kontroll, og forslag til tiltaksklasser for fagområdene, jf. § 9-4 om tiltaksklasser og § 5-3 om gjennomføringsplanå identifisere og avklare ansvarsområdene for ansvarlige foretak, både ved rammetillatelse og igangsettingstillatelse, og sørge for at erklæringer om ansvarsrett er sendt inn. Ansvarlig søker har ansvar for at nødvendige underskrifter foreligger fra tiltakshaver og de ansvarlige foretak. Ansvarlig søker skal melde fra til kommunen ved mangler, endringer og opphør av ansvarsretterå påse at det blir utarbeidet avfallsplan, rapport fra miljøkartlegging, rapport fra ombrukskartlegging, sluttrapport for avfallshåndtering og innhentet dokumentasjon for faktisk disponering av avfallå påse at eventuelle sikringstiltak blir prosjektert og utført, jf. plan- og bygningsloven § 28-2å påse at de ansvarlige foretak blir samordnet der det er flere foretak og ansvaret for slik samordning ikke er særskilt angitt i gjennomføringsplanen eller erklæring om ansvarsrettå motta og videreformidle tillatelser, vilkår og pålegg til de ansvarlige foretak, og sende søknad ved søknadspliktige endringer i tiltaketå påse at nødvendig sluttkontroll blir gjennomført og innhente samsvarserklæringer fra ansvarlig prosjekterende og ansvarlig utførende, og kontrollerklæring fra kontrollerende for prosjektering og utførelseå søke om ferdigattest, jf. § 8-1å identifisere gjenstående arbeid, bekrefte at byggverket har tilfredsstillende sikkerhetsnivå, og å angi tidspunkt for ferdigstillelse dersom det søkes om midlertidig brukstillatelseå legge til rette for kommunalt tilsynå påse at dokumentasjon for forvaltning, drift og vedlikehold etter § 8-2 foreligger, og overlevere denne til eier mot kvittering.å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av byggematerialer, jf. byggteknisk forskrift § 17-1.",
       "detected_themes": [
         "ansvarsrett",
@@ -24412,6 +24429,16 @@
       "title": "Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "chapter": "kap:sak10-13",
       "has_documents": false,
+      "sub_nodes": [
+        "lov:sak10§13-6-a",
+        "lov:sak10§13-6-b",
+        "lov:sak10§13-6-c",
+        "lov:sak10§13-6-gen",
+        "lov:sak10§13-6-ledd2",
+        "lov:sak10§13-6-ledd3",
+        "lov:sak10§13-6-ledd4",
+        "lov:sak10§13-6-ledd5"
+      ],
       "full_text": "Sentral godkjenning for ansvarsrett skal trekkes tilbakeved alvorlige eller gjentatte overtredelser av plan- og bygningslovgivningennår foretaket ikke lenger oppfyller kravene til kvalifikasjoner for sentral godkjenning som følger av denne forskriftennår foretaket gjennom sin praksis viser at det ikke oppfyller de nødvendige kravene til pålitelighet og dugelighet for å være kvalifisert for sentral godkjenning.\n\nAlvorlig overtredelse kan omfatte forhold som kan føre til overtredelsesgebyr etter plan- og bygningsloven § 32-8 første ledd bokstav a til g og bokstav j, unnlatelse av å etterkomme særskilt pålegg eller forbud gitt i eller med hjemmel i plan- og bygningsloven og unnlatelse av å følge opp henvendelser som gjelder tilsyn. Manglende oppfyllelse av pålitelighet og dugelighet kan omfatte forhold som innsending av uriktige opplysninger, unnlatelse av å gi opplysninger av betydning for behandling av søknad, manglende overholdelse av plikten til å opplyse om ulovlige forhold etter § 12-6 fjerde ledd.\n\nVed vurdering av tilbaketrekking på grunnlag av overtredelse av krav gitt i eller med hjemmel i plan- og bygningsloven, og om ny godkjenning skal gis, skal det legges vekt på om feilen eller mangelen i tiltaket er rettet.\n\nVarsel om tilbaketrekking av sentral godkjenning for ansvarsrett skal sendes skriftlig til foretaket. Foretaket skal gis en frist på minst 2 uker fra varselet er sendt til å uttale seg.\n\nFør foretak kan få tilbake sentral godkjenning for ansvarsrett, skal det, i tillegg til det som fremgår av plan- og bygningsloven § 22-2 andre ledd, være dokumentert at det er foretatt gjennomgang av kvalitetssikringsrutiner og at nødvendige tiltak er iverksatt for å hindre gjentakelse av avvik fra krav gitt i eller med hjemmel i plan- og bygningsloven, samt at kvalitetssikringsrutinene er i bruk.",
       "detected_themes": [
         "ansvarsrett",
@@ -25547,6 +25574,19 @@
       "title": "Rammetillatelse",
       "chapter": "kap:sak10-6",
       "has_documents": true,
+      "sub_nodes": [
+        "lov:sak10§6-4-a",
+        "lov:sak10§6-4-b",
+        "lov:sak10§6-4-c",
+        "lov:sak10§6-4-d",
+        "lov:sak10§6-4-e",
+        "lov:sak10§6-4-f",
+        "lov:sak10§6-4-g",
+        "lov:sak10§6-4-gen",
+        "lov:sak10§6-4-h",
+        "lov:sak10§6-4-i",
+        "lov:sak10§6-4-ledd2"
+      ],
       "full_text": "Så langt det er relevant for tiltaket skal rammetillatelse omfattetiltakets art og formålstørrelse, antall bruksenheter og grad av utnyttingavklaring i forhold til plangrunnlagetform, plassering, parkeringsløsninger, uteoppholdsareal, visuell utformingsikkerhet mot fareforholdet til utvalgte naturtypersikkerhet for godkjent veg-, vann-, overvanns- og avløpsløsningbehovet for, og eventuelt søknad om, dispensasjonavklaring av forholdet til naboene.\n\nRammetillatelse kan i tillegg omfatte andre forhold.",
       "detected_themes": [
         "rammetillatelse",
@@ -27677,6 +27717,15 @@
       "title": "Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "chapter": "kap:tek17-7",
       "has_documents": false,
+      "sub_nodes": [
+        "lov:tek17§7-4-a",
+        "lov:tek17§7-4-b",
+        "lov:tek17§7-4-gen",
+        "lov:tek17§7-4-ledd1",
+        "lov:tek17§7-4-ledd2",
+        "lov:tek17§7-4-ledd3",
+        "lov:tek17§7-4-ledd4"
+      ],
       "full_text": "(1) Med unntak av bygninger som omfattes av § 7-3 første ledd, kan det tillates utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred, dersom følgende vilkår er oppfylt:Utbygging i fareområdet er avklart i arealplan. Gjennom planprosessen skal det være utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbygging er av avgjørende samfunnsmessig betydning. Gjennom planprosessen skal også mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres.Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem. Denne skal være basert på periodisk eller sanntids overvåking, varsling og evakuering. Varslingstiden skal ikke være kortere enn 72 timer og evakueringstiden skal være på maksimum 12 timer. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere.\n\n(2) Der utbygging er i samsvar med arealplan og kartlegging gjennomført etter at reguleringsplan er vedtatt, viser at sannsynligheten for fjellskred eller flodbølge som følge av fjellskred er 1/1000 eller mindre, kan utbygging tillates dersom følgende vilkår er oppfylt:Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem, basert på periodisk eller sanntids overvåking, varsling og evakuering,Faren for fjellskred eller flodbølge som følge av fjellskred er synliggjort i reguleringsplan gjennom forenklet planendring, jf. plan- og bygningsloven § 12-14 andre og tredje ledd,I planprosessen skal mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres,Det må utarbeides risiko- og sårbarhetsanalyse, jf. plan- og bygningsloven § 4-3, hvor det er utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbyggingen er av avgjørende samfunnsmessig betydning, ogDet er utarbeidet beredskapsplaner i det aktuelle området som ivaretar personsikkerheten og kommunens funksjoner- og tjenesteområder av betydning for liv og helse. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere.Berørte regionale og statlige myndigheter, skal få mulighet til å uttale seg.\n\n(4) Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon.",
       "detected_themes": [
         "dispensasjon",
@@ -28587,6 +28636,291 @@
       "has_documents": false
     },
     {
+      "id": "lov:sak10§12-2-a",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "a",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav a",
+      "title": "forhåndskonferanse — deltakelse",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "forhåndskonferanse",
+        "§ 6-1",
+        "avklaring"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-b",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "b",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav b",
+      "title": "nabovarsling — varsler og merknader",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "nabovarsel",
+        "nabomerknader",
+        "gjenboere",
+        "§ 21-2",
+        "§ 21-3"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-c",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "c",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav c",
+      "title": "søknadsdokumentasjon — nødvendige opplysninger",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "søknad",
+        "dokumentasjon",
+        "§ 5-4",
+        "gjennomføringsplan",
+        "tiltaksklasse",
+        "§ 9-4",
+        "§ 5-3"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-d",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "d",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav d",
+      "title": "ansvarsretter — identifisering og erklæringer",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "ansvarsrett",
+        "erklæring",
+        "underskrift",
+        "digital søknad",
+        "ansvarsområde"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-e",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "e",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav e",
+      "title": "avfallsplan — miljøkartlegging og ombruk",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "avfallsplan",
+        "miljøkartlegging",
+        "ombruk",
+        "sluttrapport",
+        "§ 9-6",
+        "§ 9-7",
+        "§ 9-9"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§12-2-f",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "f",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav f",
+      "title": "sikringstiltak — prosjektering og utførelse",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "sikringstiltak",
+        "§ 28-2",
+        "sikring",
+        "forbipasserende"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-g",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "g",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav g",
+      "title": "samordning — koordinering av foretak",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "samordning",
+        "koordinering",
+        "grensesnitt",
+        "foretak",
+        "gjennomføringsplan"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-gen",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "gen",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 (generell)",
+      "title": "generelt om ansvarlig søkers ansvar og koordineringsrolle",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "ansvarlig søker",
+        "koordinering",
+        "påse-ansvar",
+        "§ 23-4",
+        "§ 12-2"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§12-2-h",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "h",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav h",
+      "title": "videreformidling — tillatelser, vilkår og pålegg",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "videreformidle",
+        "tillatelse",
+        "vilkår",
+        "pålegg",
+        "endringssøknad"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-i",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "i",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav i",
+      "title": "sluttkontroll — samsvarserklæringer og kontrollerklæringer",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "sluttkontroll",
+        "samsvarserklæring",
+        "kontrollerklæring",
+        "§ 24-2"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-j",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "j",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav j",
+      "title": "ferdigattest — søknad og oppfølging",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "ferdigattest",
+        "§ 8-1",
+        "§ 21-10",
+        "5 år",
+        "§ 23-3"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-k",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "k",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav k",
+      "title": "midlertidig brukstillatelse — gjenstående arbeid",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "midlertidig brukstillatelse",
+        "gjenstående arbeid",
+        "sikkerhetsnivå",
+        "ferdigstillelse"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-l",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "l",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav l",
+      "title": "tilsyn — tilrettelegging for kommunalt tilsyn",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "tilsyn",
+        "tilrettelegging",
+        "dokumenter",
+        "møter"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-m",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "m",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav m",
+      "title": "FDV-dokumentasjon — forvaltning, drift og vedlikehold",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "FDV",
+        "forvaltning",
+        "drift",
+        "vedlikehold",
+        "§ 8-2",
+        "eier",
+        "kvittering"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§12-2-n",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "12-2",
+      "bokstav": "n",
+      "parent": "lov:sak10§12-2",
+      "label": "SAK10 § 12-2 bokstav n",
+      "title": "klimagassregnskap — byggematerialer",
+      "chapter": "kap:sak10-12",
+      "keywords": [
+        "klimagassregnskap",
+        "byggematerialer",
+        "§ 17-1",
+        "boligblokk",
+        "yrkesbygning"
+      ],
+      "has_documents": false
+    },
+    {
       "id": "lov:sak10§12-3-a",
       "type": "law_section_sub",
       "law": "sak10",
@@ -29126,6 +29460,162 @@
         "ansvarlig søker",
         "søkerfunksjon",
         "koordinering"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-a",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "a",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 bokstav a",
+      "title": "alvorlige eller gjentatte overtredelser",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "alvorlig overtredelse",
+        "gjentatte",
+        "feil",
+        "prosjektering",
+        "utførelse",
+        "kontroll",
+        "igangsetting"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-b",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "b",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 bokstav b",
+      "title": "manglende kvalifikasjoner",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "kvalifikasjoner",
+        "utdanning",
+        "praksis",
+        "rutiner",
+        "kvalifikasjonsmangler"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-c",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "c",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 bokstav c",
+      "title": "pålitelighet og dugelighet",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "pålitelighet",
+        "dugelighet",
+        "tillitsforhold",
+        "lojalitetsplikt",
+        "vilje",
+        "evne"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-gen",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "gen",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 (generell)",
+      "title": "generelt om tilbaketrekking av sentral godkjenning",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "sentral godkjenning",
+        "tilbaketrekking",
+        "§ 22-2",
+        "§ 13-6",
+        "sanksjon"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§13-6-ledd2",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "ledd2",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 ledd2",
+      "title": "alvorlige overtredelser — eksempler og presisering",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "overtredelsesgebyr",
+        "§ 32-8",
+        "kvalitetssikring",
+        "forfalskning",
+        "tilsyn",
+        "styringssystem"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-ledd3",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "ledd3",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 ledd3",
+      "title": "retting av feil — vektlegging",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "retting",
+        "feil rettet",
+        "kommunen",
+        "tilsyn",
+        "helhetsvurdering"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-ledd4",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "ledd4",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 ledd4",
+      "title": "varsel — frist og prosess",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "varsel",
+        "2 uker",
+        "uttale",
+        "forvaltningsloven",
+        "§ 16"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§13-6-ledd5",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "13-6",
+      "bokstav": "ledd5",
+      "parent": "lov:sak10§13-6",
+      "label": "SAK10 § 13-6 ledd5",
+      "title": "ny godkjenning — vilkår og dokumentasjon",
+      "chapter": "kap:sak10-13",
+      "keywords": [
+        "ny søknad",
+        "kvalitetssikringsrutiner",
+        "gjennomgang",
+        "avviksbehandling",
+        "dokumentasjon"
       ],
       "has_documents": false
     },
@@ -30330,6 +30820,226 @@
         "ansvarsrett",
         "erklæring",
         "ansvarlig foretak"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-a",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "a",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav a",
+      "title": "tiltakets art og formål",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "tiltakets art",
+        "formål",
+        "nybygg",
+        "tilbygg",
+        "garasje",
+        "næring",
+        "bolig",
+        "fritidsbolig"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-b",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "b",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav b",
+      "title": "størrelse, bruksenheter og utnyttingsgrad",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "størrelse",
+        "bruksenheter",
+        "utnyttingsgrad",
+        "BRA",
+        "bebygd areal",
+        "etasjer",
+        "kapittel 5",
+        "kapittel 6"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-c",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "c",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav c",
+      "title": "plangrunnlag — samsvar med arealplan",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "plangrunnlag",
+        "arealplan",
+        "reguleringsplan",
+        "formål",
+        "hensynssone",
+        "byggehøyde",
+        "byggegrense"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-d",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "d",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav d",
+      "title": "form, plassering, parkering og visuell utforming",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "plassering",
+        "parkering",
+        "uteoppholdsareal",
+        "fasade",
+        "visuell utforming",
+        "arkitektonisk"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-e",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "e",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav e",
+      "title": "sikkerhet mot fare",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "sikkerhet",
+        "fare",
+        "naturfare",
+        "sikringstiltak",
+        "grunnforhold"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-f",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "f",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav f",
+      "title": "utvalgte naturtyper — naturmangfoldloven",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "naturtype",
+        "naturmangfoldloven",
+        "hul eik",
+        "§ 9-4",
+        "konsekvensutredning",
+        "miljøvedtaksregisteret"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§6-4-g",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "g",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav g",
+      "title": "veg, vann, overvann og avløp",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "veg",
+        "vann",
+        "overvann",
+        "avløp",
+        "§ 18-1",
+        "nabogrunn",
+        "refusjon"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-gen",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "gen",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 (generell)",
+      "title": "generelt om rammetillatelse og trinnvis søknad",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "rammetillatelse",
+        "trinnvis søknad",
+        "ytre rammer",
+        "§ 21-2",
+        "§ 6-4"
+      ],
+      "has_documents": true
+    },
+    {
+      "id": "lov:sak10§6-4-h",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "h",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav h",
+      "title": "dispensasjon — behov og søknad",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "dispensasjon",
+        "§ 19-2",
+        "unntak",
+        "plan"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-i",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "i",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 bokstav i",
+      "title": "naboforhold — avklaring",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "nabo",
+        "gjenboer",
+        "nabovarsel",
+        "nabomerknader"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:sak10§6-4-ledd2",
+      "type": "law_section_sub",
+      "law": "sak10",
+      "section": "6-4",
+      "bokstav": "ledd2",
+      "parent": "lov:sak10§6-4",
+      "label": "SAK10 § 6-4 ledd2",
+      "title": "andre forhold — fleksibilitet i rammetillatelse",
+      "chapter": "kap:sak10-6",
+      "keywords": [
+        "andre forhold",
+        "igangsettingstillatelse",
+        "ansvarsrett",
+        "prosjektering",
+        "rammetillatelse",
+        "fleksibilitet"
       ],
       "has_documents": false
     },
@@ -31967,6 +32677,151 @@
       "has_documents": false
     },
     {
+      "id": "lov:tek17§7-4-a",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "a",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 bokstav a",
+      "title": "arealplan — alternative arealer og samfunnsmessig betydning",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "arealplan",
+        "planprosess",
+        "reguleringsplan",
+        "ROS-analyse",
+        "konsekvensutredning",
+        "samfunnsmessig betydning",
+        "alternative arealer",
+        "sikringstiltak"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-b",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "b",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 bokstav b",
+      "title": "beredskap — overvåking, varsling og evakuering",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "overvåking",
+        "varsling",
+        "evakuering",
+        "beredskap",
+        "72 timer",
+        "12 timer",
+        "NVE",
+        "sanntids",
+        "periodisk",
+        "tyfonanlegg",
+        "GPS",
+        "radar"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-gen",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "gen",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 (generell)",
+      "title": "generelt om unntak for fjellskred og flodbølge",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "fjellskred",
+        "flodbølge",
+        "naturfare",
+        "§ 7-4"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-ledd1",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "ledd1",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 ledd1",
+      "title": "vilkår for utbygging i fareområde — arealplan og beredskap",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "fjellskred",
+        "flodbølge",
+        "fareområde",
+        "utbygging",
+        "unntaksbestemmelse",
+        "§ 7-3"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-ledd2",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "ledd2",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 ledd2",
+      "title": "forenklet prosedyre — sannsynlighet ≤1/1000",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "1/1000",
+        "forenklet planendring",
+        "§ 12-14",
+        "beredskapsplan",
+        "kartlegging"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-ledd3",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "ledd3",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 ledd3",
+      "title": "mindre tilbygging av eksisterende byggverk",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "tilbygging",
+        "påbygging",
+        "underbygging",
+        "eksisterende",
+        "boenhet",
+        "mindre tiltak"
+      ],
+      "has_documents": false
+    },
+    {
+      "id": "lov:tek17§7-4-ledd4",
+      "type": "law_section_sub",
+      "law": "tek17",
+      "section": "7-4",
+      "bokstav": "ledd4",
+      "parent": "lov:tek17§7-4",
+      "label": "TEK17 § 7-4 ledd4",
+      "title": "midlertidige brakkerigger — bygge-/anleggsarbeid",
+      "chapter": "kap:tek17-7",
+      "keywords": [
+        "midlertidig",
+        "brakkerigger",
+        "bygge- og anleggsarbeid",
+        "lektere",
+        "flotell",
+        "§ 4-2"
+      ],
+      "has_documents": false
+    },
+    {
       "id": "data:nml-kap2-prinsipper",
       "type": "law_text",
       "label": "Alminnelige bestemmelser om bærekraftig bruk — naturmangfoldloven §§ 8-12",
@@ -32929,7 +33784,7 @@
       "source": "https://lovdata.no/dokument/SF/forskrift/2017-06-19-840/KAPITTEL_15",
       "date": "2023-07-01",
       "status": "gjeldende",
-      "text_snippet": "Kapittel 17. Klima og livsløp § 17-1. Klimagassregnskap fra materialer Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet.Tabell: BygningsdelerBygningsdelBygningselement215Pelefundamentering216Direkte fundamentering22Bæresystemer23Yttervegger24Innervegger25Dekker26Yttertak Merknader - Kapittel 17 er det første kravet i TEK17 som direkte adresserer bygningers klimafotavtrykk fra materialer, og markerer et vesentlig skifte i norsk bygningsregulering. - NS 3720 angir detaljert metode for klimagassberegninger, herunder systemgrenser, referanselevetider og beregningsregler for ulike materialkategorier. - Miljødeklarasjoner EPD etter NS-EN 15804 er den foretrukne datakilden, men generiske data kan benyttes der produsentspesifikke EPD-er mangler. ---",
+      "text_snippet": "Kapittel 17. Klima og livsløp § 17-1. Klimagassregnskap fra materialer Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet. Tabell: Bygningsdeler | Bygningsdel | Bygningselement | |---|---| | 215 | Pelefundamentering | | 216 | Direkte fundamentering | | 22 | Bæresystemer | | 23 | Yttervegger | | 24 | Innervegger | | 25 | Dekker | | 26 | Yttertak | Merknader - Kapittel 17 er det første kravet i TEK17 som direkte adresserer bygningers klimafotavtrykk fra materialer, og markerer et vesentlig skifte i norsk bygningsregulering. - NS 3720 angir detaljert metode for klimagassberegninger, herunder systemgrenser, referanselevetider og beregningsregler for ulike materialkategorier. - Miljødeklarasjoner EPD etter NS-EN 15804 er den foretrukne datakilden, men generiske data kan benyttes der produsentspesifikke EPD-er mangler. ---",
       "content_path": "data/forskrift/tek17/kap17-klima-livsloep.md",
       "chapter": "17"
     },
@@ -40260,6 +41115,10 @@
         },
         {
           "id": "lov:sak10§12-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§12-2-gen",
           "relation": "utfyller"
         },
         {
@@ -53972,6 +54831,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§6-4-gen",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:pbl§20-1",
           "relation": "utfyller"
         },
@@ -54171,6 +55034,10 @@
         },
         {
           "id": "lov:sak10§4-1-gen",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§6-4-gen",
           "relation": "utfyller"
         },
         {
@@ -56242,6 +57109,10 @@
         {
           "id": "lov:sak10§11-1-gen",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§12-2-gen",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§10-1",
@@ -77155,6 +78026,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§13-6-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§13-1",
           "relation": "utfyller"
         },
@@ -84077,6 +84952,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§6-4-f",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§7-1",
           "relation": "utfyller"
         },
@@ -84182,6 +85061,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:sak10§12-2-e",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:pbl§23-2",
           "relation": "utfyller"
         },
@@ -84246,6 +85129,10 @@
         },
         {
           "id": "lov:tek17§9-7",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§12-2-e",
           "relation": "veileder"
         },
         {
@@ -84332,6 +85219,10 @@
         },
         {
           "id": "lov:sak10§8-1-gen",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:sak10§12-2-e",
           "relation": "veileder"
         },
         {
@@ -87945,7 +88836,7 @@
       "document": "data:dibk-veil-tek17-7-4-ledd1",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-ledd1",
           "relation": "veileder"
         }
       ],
@@ -87957,7 +88848,7 @@
       "document": "data:dibk-veil-tek17-7-4-a",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-a",
           "relation": "veileder"
         }
       ],
@@ -87969,7 +88860,7 @@
       "document": "data:dibk-veil-tek17-7-4-b",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-b",
           "relation": "veileder"
         }
       ],
@@ -87981,7 +88872,7 @@
       "document": "data:dibk-veil-tek17-7-4-ledd2",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-ledd2",
           "relation": "veileder"
         }
       ],
@@ -87993,7 +88884,7 @@
       "document": "data:dibk-veil-tek17-7-4-ledd3",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-ledd3",
           "relation": "veileder"
         }
       ],
@@ -88005,7 +88896,7 @@
       "document": "data:dibk-veil-tek17-7-4-ledd4",
       "sections": [
         {
-          "id": "lov:tek17§7-4",
+          "id": "lov:tek17§7-4-ledd4",
           "relation": "veileder"
         }
       ],
@@ -88037,16 +88928,8 @@
       "document": "data:dibk-veil-sak10-12-2-a",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-a",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88057,16 +88940,8 @@
       "document": "data:dibk-veil-sak10-12-2-b",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-b",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88077,16 +88952,8 @@
       "document": "data:dibk-veil-sak10-12-2-c",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-c",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88097,16 +88964,8 @@
       "document": "data:dibk-veil-sak10-12-2-d",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-d",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88117,16 +88976,8 @@
       "document": "data:dibk-veil-sak10-12-2-e",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-e",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88137,16 +88988,8 @@
       "document": "data:dibk-veil-sak10-12-2-f",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-f",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88157,16 +89000,8 @@
       "document": "data:dibk-veil-sak10-12-2-g",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-g",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88177,16 +89012,8 @@
       "document": "data:dibk-veil-sak10-12-2-h",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-h",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88197,16 +89024,8 @@
       "document": "data:dibk-veil-sak10-12-2-i",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-i",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88217,16 +89036,8 @@
       "document": "data:dibk-veil-sak10-12-2-j",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-j",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88237,16 +89048,8 @@
       "document": "data:dibk-veil-sak10-12-2-k",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-k",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88257,16 +89060,8 @@
       "document": "data:dibk-veil-sak10-12-2-l",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-l",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88277,16 +89072,8 @@
       "document": "data:dibk-veil-sak10-12-2-m",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-m",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88297,16 +89084,8 @@
       "document": "data:dibk-veil-sak10-12-2-n",
       "sections": [
         {
-          "id": "lov:sak10§12-2",
+          "id": "lov:sak10§12-2-n",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88341,7 +89120,7 @@
       "document": "data:dibk-veil-sak10-6-4-a",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-a",
           "relation": "veileder"
         }
       ],
@@ -88353,7 +89132,7 @@
       "document": "data:dibk-veil-sak10-6-4-b",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-b",
           "relation": "veileder"
         }
       ],
@@ -88365,7 +89144,7 @@
       "document": "data:dibk-veil-sak10-6-4-c",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-c",
           "relation": "veileder"
         }
       ],
@@ -88377,7 +89156,7 @@
       "document": "data:dibk-veil-sak10-6-4-d",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-d",
           "relation": "veileder"
         }
       ],
@@ -88389,7 +89168,7 @@
       "document": "data:dibk-veil-sak10-6-4-e",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-e",
           "relation": "veileder"
         }
       ],
@@ -88401,7 +89180,7 @@
       "document": "data:dibk-veil-sak10-6-4-f",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-f",
           "relation": "veileder"
         }
       ],
@@ -88413,7 +89192,7 @@
       "document": "data:dibk-veil-sak10-6-4-g",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-g",
           "relation": "veileder"
         }
       ],
@@ -88425,7 +89204,7 @@
       "document": "data:dibk-veil-sak10-6-4-h",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-h",
           "relation": "veileder"
         }
       ],
@@ -88437,7 +89216,7 @@
       "document": "data:dibk-veil-sak10-6-4-i",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-i",
           "relation": "veileder"
         }
       ],
@@ -88449,7 +89228,7 @@
       "document": "data:dibk-veil-sak10-6-4-ledd2",
       "sections": [
         {
-          "id": "lov:sak10§6-4",
+          "id": "lov:sak10§6-4-ledd2",
           "relation": "veileder"
         }
       ],
@@ -88493,12 +89272,8 @@
       "document": "data:dibk-veil-sak10-13-6-ledd2",
       "sections": [
         {
-          "id": "lov:sak10§13-6",
+          "id": "lov:sak10§13-6-ledd2",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-2",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88509,12 +89284,8 @@
       "document": "data:dibk-veil-sak10-13-6-ledd3",
       "sections": [
         {
-          "id": "lov:sak10§13-6",
+          "id": "lov:sak10§13-6-ledd3",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-2",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88525,12 +89296,8 @@
       "document": "data:dibk-veil-sak10-13-6-ledd4",
       "sections": [
         {
-          "id": "lov:sak10§13-6",
+          "id": "lov:sak10§13-6-ledd4",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-2",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -88541,12 +89308,8 @@
       "document": "data:dibk-veil-sak10-13-6-ledd5",
       "sections": [
         {
-          "id": "lov:sak10§13-6",
+          "id": "lov:sak10§13-6-ledd5",
           "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-2",
-          "relation": "utfyller"
         }
       ],
       "themes": [],
@@ -96425,21 +97188,7 @@
       "data:dibk-veil-tek17-9-9",
       "dok:data:kdd-2016-16-3679-2",
       "dok:data:sak10-id2548448",
-      "data:dibk-veil-sak10-12-2-intro",
-      "data:dibk-veil-sak10-12-2-a",
-      "data:dibk-veil-sak10-12-2-b",
-      "data:dibk-veil-sak10-12-2-c",
-      "data:dibk-veil-sak10-12-2-d",
-      "data:dibk-veil-sak10-12-2-e",
-      "data:dibk-veil-sak10-12-2-f",
-      "data:dibk-veil-sak10-12-2-g",
-      "data:dibk-veil-sak10-12-2-h",
-      "data:dibk-veil-sak10-12-2-i",
-      "data:dibk-veil-sak10-12-2-j",
-      "data:dibk-veil-sak10-12-2-k",
-      "data:dibk-veil-sak10-12-2-l",
-      "data:dibk-veil-sak10-12-2-m",
-      "data:dibk-veil-sak10-12-2-n"
+      "data:dibk-veil-sak10-12-2-intro"
     ],
     "lov:sak10§12-3": [
       "data:dibk-veil-sak10-12-4",
@@ -96498,11 +97247,7 @@
     "lov:sak10§13-6": [
       "data:dibk-veil-sak10-1-3",
       "data:dibk-veil-sak10-13-6-intro",
-      "data:dibk-veil-sak10-13-6-ledd1",
-      "data:dibk-veil-sak10-13-6-ledd2",
-      "data:dibk-veil-sak10-13-6-ledd3",
-      "data:dibk-veil-sak10-13-6-ledd4",
-      "data:dibk-veil-sak10-13-6-ledd5"
+      "data:dibk-veil-sak10-13-6-ledd1"
     ],
     "lov:sak10§13-6a": [
       "data:dibk-veil-sak10-13-6a"
@@ -96948,17 +97693,7 @@
       "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2014-14_1967",
       "data:dibk-veil-sak10-6-4-intro",
-      "data:dibk-veil-sak10-6-4-ledd1",
-      "data:dibk-veil-sak10-6-4-a",
-      "data:dibk-veil-sak10-6-4-b",
-      "data:dibk-veil-sak10-6-4-c",
-      "data:dibk-veil-sak10-6-4-d",
-      "data:dibk-veil-sak10-6-4-e",
-      "data:dibk-veil-sak10-6-4-f",
-      "data:dibk-veil-sak10-6-4-g",
-      "data:dibk-veil-sak10-6-4-h",
-      "data:dibk-veil-sak10-6-4-i",
-      "data:dibk-veil-sak10-6-4-ledd2"
+      "data:dibk-veil-sak10-6-4-ledd1"
     ],
     "lov:sak10§6-5": [
       "data:dibk-veil-sak10-6-5"
@@ -97874,14 +98609,7 @@
       "dok:data:kdd-2015-15-3058-7",
       "data:dibk-veil-tek17-7-3-intro"
     ],
-    "lov:tek17§7-4": [
-      "data:dibk-veil-tek17-7-4-ledd1",
-      "data:dibk-veil-tek17-7-4-a",
-      "data:dibk-veil-tek17-7-4-b",
-      "data:dibk-veil-tek17-7-4-ledd2",
-      "data:dibk-veil-tek17-7-4-ledd3",
-      "data:dibk-veil-tek17-7-4-ledd4"
-    ],
+    "lov:tek17§7-4": [],
     "lov:tek17§8-1": [
       "data:dibk-veil-tek17-8-1"
     ],
@@ -98879,6 +99607,27 @@
       "dok:data:sak10-id3077778",
       "data:dibk-veil-tek17-11-6-ledd2"
     ],
+    "lov:sak10§12-2-e": [
+      "data:dibk-veil-tek17-9-6",
+      "data:dibk-veil-tek17-9-7",
+      "data:dibk-veil-tek17-9-9",
+      "data:dibk-veil-sak10-12-2-e"
+    ],
+    "lov:sak10§12-2-gen": [
+      "dok:data:kdd-2016-16-3679-2",
+      "dok:data:sak10-id2548448"
+    ],
+    "lov:sak10§6-4-f": [
+      "data:dibk-veil-tek17-9-4",
+      "data:dibk-veil-sak10-6-4-f"
+    ],
+    "lov:sak10§6-4-gen": [
+      "dok:data:kdd-2014-14-1967",
+      "dok:data:kdd-2014-14_1967"
+    ],
+    "lov:sak10§13-6-gen": [
+      "data:dibk-veil-sak10-1-3"
+    ],
     "lov:sak10§4-3-a": [
       "data:dibk-veil-sak10-4-3-a"
     ],
@@ -99277,6 +100026,102 @@
     ],
     "lov:tek17§11-6-ledd6": [
       "data:dibk-veil-tek17-11-6-ledd6"
+    ],
+    "lov:tek17§7-4-ledd1": [
+      "data:dibk-veil-tek17-7-4-ledd1"
+    ],
+    "lov:tek17§7-4-a": [
+      "data:dibk-veil-tek17-7-4-a"
+    ],
+    "lov:tek17§7-4-b": [
+      "data:dibk-veil-tek17-7-4-b"
+    ],
+    "lov:tek17§7-4-ledd2": [
+      "data:dibk-veil-tek17-7-4-ledd2"
+    ],
+    "lov:tek17§7-4-ledd3": [
+      "data:dibk-veil-tek17-7-4-ledd3"
+    ],
+    "lov:tek17§7-4-ledd4": [
+      "data:dibk-veil-tek17-7-4-ledd4"
+    ],
+    "lov:sak10§12-2-a": [
+      "data:dibk-veil-sak10-12-2-a"
+    ],
+    "lov:sak10§12-2-b": [
+      "data:dibk-veil-sak10-12-2-b"
+    ],
+    "lov:sak10§12-2-c": [
+      "data:dibk-veil-sak10-12-2-c"
+    ],
+    "lov:sak10§12-2-d": [
+      "data:dibk-veil-sak10-12-2-d"
+    ],
+    "lov:sak10§12-2-f": [
+      "data:dibk-veil-sak10-12-2-f"
+    ],
+    "lov:sak10§12-2-g": [
+      "data:dibk-veil-sak10-12-2-g"
+    ],
+    "lov:sak10§12-2-h": [
+      "data:dibk-veil-sak10-12-2-h"
+    ],
+    "lov:sak10§12-2-i": [
+      "data:dibk-veil-sak10-12-2-i"
+    ],
+    "lov:sak10§12-2-j": [
+      "data:dibk-veil-sak10-12-2-j"
+    ],
+    "lov:sak10§12-2-k": [
+      "data:dibk-veil-sak10-12-2-k"
+    ],
+    "lov:sak10§12-2-l": [
+      "data:dibk-veil-sak10-12-2-l"
+    ],
+    "lov:sak10§12-2-m": [
+      "data:dibk-veil-sak10-12-2-m"
+    ],
+    "lov:sak10§12-2-n": [
+      "data:dibk-veil-sak10-12-2-n"
+    ],
+    "lov:sak10§6-4-a": [
+      "data:dibk-veil-sak10-6-4-a"
+    ],
+    "lov:sak10§6-4-b": [
+      "data:dibk-veil-sak10-6-4-b"
+    ],
+    "lov:sak10§6-4-c": [
+      "data:dibk-veil-sak10-6-4-c"
+    ],
+    "lov:sak10§6-4-d": [
+      "data:dibk-veil-sak10-6-4-d"
+    ],
+    "lov:sak10§6-4-e": [
+      "data:dibk-veil-sak10-6-4-e"
+    ],
+    "lov:sak10§6-4-g": [
+      "data:dibk-veil-sak10-6-4-g"
+    ],
+    "lov:sak10§6-4-h": [
+      "data:dibk-veil-sak10-6-4-h"
+    ],
+    "lov:sak10§6-4-i": [
+      "data:dibk-veil-sak10-6-4-i"
+    ],
+    "lov:sak10§6-4-ledd2": [
+      "data:dibk-veil-sak10-6-4-ledd2"
+    ],
+    "lov:sak10§13-6-ledd2": [
+      "data:dibk-veil-sak10-13-6-ledd2"
+    ],
+    "lov:sak10§13-6-ledd3": [
+      "data:dibk-veil-sak10-13-6-ledd3"
+    ],
+    "lov:sak10§13-6-ledd4": [
+      "data:dibk-veil-sak10-13-6-ledd4"
+    ],
+    "lov:sak10§13-6-ledd5": [
+      "data:dibk-veil-sak10-13-6-ledd5"
     ]
   }
 }
