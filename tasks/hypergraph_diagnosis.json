@@ -2,36 +2,36 @@
   "generated": "2026-03-17",
   "hypergraph_generated": "2026-03-17",
   "hypergraph_stats": {
-    "total_nodes": 1734,
-    "hyperedges": 1148,
+    "total_nodes": 2243,
+    "hyperedges": 1513,
     "themes": 53,
     "concepts": 90
   },
   "summary": {
     "total_sections": 489,
-    "orphaned": 44,
-    "orphaned_pct": 9.0,
-    "under_connected": 122,
-    "moderate": 68,
-    "well_covered": 255,
-    "orphaned_with_full_text": 44,
+    "orphaned": 45,
+    "orphaned_pct": 9.2,
+    "under_connected": 127,
+    "moderate": 75,
+    "well_covered": 242,
+    "orphaned_with_full_text": 45,
     "orphaned_with_xrefs": 9,
-    "inconsistencies": 44,
-    "suggested_theme_count": 34,
-    "suggested_concept_count": 17
+    "inconsistencies": 45,
+    "suggested_theme_count": 35,
+    "suggested_concept_count": 18
   },
   "eckhoff": {
-    "avg_depth": 3.52,
-    "sections_with_3plus": 324,
-    "sections_with_3plus_pct": 66.3,
+    "avg_depth": 3.49,
+    "sections_with_3plus": 323,
+    "sections_with_3plus_pct": 66.1,
     "depth_distribution": {
       "0": 4,
-      "1": 54,
+      "1": 55,
       "2": 107,
-      "3": 93,
-      "4": 77,
-      "5": 79,
-      "6": 56,
+      "3": 97,
+      "4": 76,
+      "5": 77,
+      "6": 54,
       "7": 19
     },
     "type_coverage": {
@@ -41,33 +41,33 @@
       "court_ruling": 82,
       "document": 304,
       "circular": 124,
-      "guidance": 404
+      "guidance": 391
     }
   },
   "by_law": {
     "pbl": {
       "total": 252,
       "orphaned": 21,
-      "under_connected": 28,
-      "moderate": 39,
-      "well_covered": 164,
+      "under_connected": 33,
+      "moderate": 43,
+      "well_covered": 155,
       "coverage_pct": 91.7
     },
     "sak10": {
       "total": 104,
       "orphaned": 2,
-      "under_connected": 44,
-      "moderate": 13,
+      "under_connected": 45,
+      "moderate": 12,
       "well_covered": 45,
       "coverage_pct": 98.1
     },
     "tek17": {
       "total": 133,
-      "orphaned": 21,
-      "under_connected": 50,
-      "moderate": 16,
-      "well_covered": 46,
-      "coverage_pct": 84.2
+      "orphaned": 22,
+      "under_connected": 49,
+      "moderate": 20,
+      "well_covered": 42,
+      "coverage_pct": 83.5
     }
   },
   "orphaned_sections": [
@@ -420,6 +420,18 @@
       "has_documents": false
     },
     {
+      "id": "lov:tek17§12-6",
+      "label": "TEK17 § 12-6",
+      "title": "Kommunikasjonsvei",
+      "law": "tek17",
+      "chapter": "12",
+      "edge_count": 0,
+      "theme_count": 0,
+      "concept_count": 0,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:tek17§13-10",
       "label": "TEK17 § 13-10",
       "title": "Fukt fra grunnen",
@@ -602,6 +614,54 @@
   ],
   "under_connected_sections": [
     {
+      "id": "lov:pbl§11-14",
+      "label": "pbl. § 11-14",
+      "title": "Endring og oppheving av kommuneplanens arealdel",
+      "law": "pbl",
+      "chapter": "11",
+      "edge_count": 2,
+      "theme_count": 21,
+      "concept_count": 23,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-16",
+      "label": "pbl. § 12-16",
+      "title": "Sentral godkjenning for planforetak",
+      "law": "pbl",
+      "chapter": "12",
+      "edge_count": 2,
+      "theme_count": 11,
+      "concept_count": 12,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-17",
+      "label": "pbl. § 12-17",
+      "title": "Tilbaketrekking av sentral godkjenning for planforetak",
+      "law": "pbl",
+      "chapter": "12",
+      "edge_count": 2,
+      "theme_count": 10,
+      "concept_count": 10,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12-18",
+      "label": "pbl. § 12-18",
+      "title": "Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg",
+      "law": "pbl",
+      "chapter": "12",
+      "edge_count": 2,
+      "theme_count": 1,
+      "concept_count": 6,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§15-1",
       "label": "pbl. § 15-1",
       "title": "Grunneierens rett til å kreve innløsning ved kommuneplanens arealdel",
@@ -619,9 +679,9 @@
       "title": "Ekspropriasjon i andre tilfeller",
       "law": "pbl",
       "chapter": "15",
-      "edge_count": 2,
-      "theme_count": 7,
-      "concept_count": 15,
+      "edge_count": 1,
+      "theme_count": 6,
+      "concept_count": 7,
       "has_full_text": false,
       "has_documents": true
     },
@@ -826,6 +886,18 @@
       "edge_count": 2,
       "theme_count": 7,
       "concept_count": 4,
+      "has_full_text": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§29-11",
+      "label": "pbl. § 29-11",
+      "title": "Krav til tiltak som hindrer at tillatelse kan nyttes",
+      "law": "pbl",
+      "chapter": "29",
+      "edge_count": 2,
+      "theme_count": 9,
+      "concept_count": 15,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1418,6 +1490,18 @@
       "has_documents": true
     },
     {
+      "id": "lov:sak10§5-5",
+      "label": "SAK10 § 5-5",
+      "title": "Dokumentasjon som skal foreligge i tiltaket",
+      "law": "sak10",
+      "chapter": "5",
+      "edge_count": 2,
+      "theme_count": 5,
+      "concept_count": 9,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:sak10§6-5",
       "label": "SAK10 § 6-5",
       "title": "(Opphevet)",
@@ -1555,9 +1639,9 @@
       "title": "Tilrettelegging for manuell slokking",
       "law": "tek17",
       "chapter": "11",
-      "edge_count": 2,
-      "theme_count": 7,
-      "concept_count": 27,
+      "edge_count": 1,
+      "theme_count": 0,
+      "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1582,18 +1666,6 @@
       "edge_count": 1,
       "theme_count": 0,
       "concept_count": 4,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:tek17§11-8",
-      "label": "TEK17 § 11-8",
-      "title": "Brannceller",
-      "law": "tek17",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 0,
-      "concept_count": 10,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1668,18 +1740,6 @@
       "concept_count": 9,
       "has_full_text": true,
       "has_documents": true
-    },
-    {
-      "id": "lov:tek17§12-6",
-      "label": "TEK17 § 12-6",
-      "title": "Kommunikasjonsvei",
-      "law": "tek17",
-      "chapter": "12",
-      "edge_count": 1,
-      "theme_count": 1,
-      "concept_count": 3,
-      "has_full_text": true,
-      "has_documents": false
     },
     {
       "id": "lov:tek17§12-8",
@@ -1771,9 +1831,9 @@
       "title": "Fritt sikkerhetsrom for heis",
       "law": "tek17",
       "chapter": "15",
-      "edge_count": 2,
-      "theme_count": 7,
-      "concept_count": 28,
+      "edge_count": 1,
+      "theme_count": 1,
+      "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1920,6 +1980,18 @@
       "concept_count": 3,
       "has_full_text": true,
       "has_documents": false
+    },
+    {
+      "id": "lov:tek17§2-4",
+      "label": "TEK17 § 2-4",
+      "title": "Dokumentasjon av utførelsen",
+      "law": "tek17",
+      "chapter": "2",
+      "edge_count": 2,
+      "theme_count": 6,
+      "concept_count": 7,
+      "has_full_text": true,
+      "has_documents": true
     },
     {
       "id": "lov:tek17§5-3",
@@ -3035,6 +3107,9 @@
     "lov:tek17§12-18": [
       "universell-utforming"
     ],
+    "lov:tek17§12-6": [
+      "universell-utforming"
+    ],
     "lov:pbl§16-6": [
       "reguleringsplan",
       "saksbehandling"
@@ -3130,6 +3205,9 @@
       "begrep:vedlikehold"
     ],
     "lov:tek17§12-18": [
+      "begrep:boenhet"
+    ],
+    "lov:tek17§12-6": [
       "begrep:boenhet"
     ],
     "lov:tek17§13-12": [
@@ -3346,6 +3424,13 @@
     },
     {
       "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§11-16",
+      "label": "TEK17 § 11-16",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-5",
       "label": "TEK17 § 11-5",
       "edge_count": 1,
@@ -3355,13 +3440,6 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-7",
       "label": "TEK17 § 11-7",
-      "edge_count": 1,
-      "description": "1 edges but zero themes"
-    },
-    {
-      "type": "has_edges_but_no_themes",
-      "section": "lov:tek17§11-8",
-      "label": "TEK17 § 11-8",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },
@@ -3462,6 +3540,13 @@
       "label": "TEK17 § 9-10",
       "edge_count": 1,
       "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§11-8",
+      "label": "TEK17 § 11-8",
+      "edge_count": 19,
+      "description": "19 edges but zero themes"
     }
   ]
 }
