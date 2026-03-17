@@ -57,8 +57,8 @@ veiledningsfilene er enorme. Her er de 15 største:
 |---|-----------|------|----------|-------------------|-------------|
 | 1 | SAK10 §13-5 | 101k | Ledd (4 funksjoner) | søker/proj./utf./kontr. | Middels (godkjenningsområder) |
 | 2 | SAK10 §4-1 | 52k | Bokstav+nummer | 21 noder | ✅ FERDIG |
-| 3 | TEK17 §7-3 | 29k | Headers (6 stk) | 6 deler | Middels (skred) |
-| 4 | SAK10 §16-1 | 28k | Bokstav (8 stk) | a-h | Middels (overtredelsesgebyr) |
+| 3 | TEK17 §7-3 | 29k | Nummer (3 sikkerhetsklasser) | S1/S2/S3 | Middels (skred) |
+| 4 | SAK10 §16-1 | 28k | Nummer (21 stk i tiers) | 3 gebyr-tiers | Middels (overtredelsesgebyr) |
 | 5 | SAK10 §4-3 | 27k | Bokstav (12 stk) | a-l | **HØY** (unntak fra krav) |
 | 6 | TEK17 §11-8 | 25k | Headers (38 stk) | 38 deler | Middels (brannceller) |
 | 7 | SAK10 §8-1 | 25k | Bokstav (5 stk) | a-e | HØY (ferdigattest) |
@@ -70,21 +70,35 @@ veiledningsfilene er enorme. Her er de 15 største:
 | 13 | TEK17 §1-2 | 11k | Bokstav (17 stk) | a-q | Middels (forskrifts anvendelse) |
 | 14 | SAK10 §12-3 | 11k | Bokstav (8 stk) | a-h | Middels (prosjekterendes ansvar) |
 | 15 | TEK17 §12-6 | 10k | Bokstav (10 stk) | a-j | Middels (kommunikasjonsvei) |
+| 16 | TEK17 §7-2 | 14k | Nummer (3 sikkerhetsklasser) | S1/S2/S3 | Middels (flom) |
+| 17 | TEK17 §1-3 | 13k | Nummer (29 definisjoner) | 3 grupper | Middels (definisjoner) |
 
-### Tre splitting-strategier
+### Fire splitting-strategier
 
 **Strategi A: Bokstav-splitting (som §4-1)**
 For §§ med bokstav-struktur i forskriften OG veiledningen.
 Parser "a. ", "b. " etc. som splittgrenser.
-Gjelder: SAK10 §4-3, §8-1, §5-4, §16-1, §12-3, §11-1
+Gjelder: SAK10 §4-3, §8-1, §5-4, §10-1, §12-3, §11-1
           TEK17 §11-12, §1-2, §12-6
 
-**Strategi B: Header-splitting**
+**Strategi B: Nummer-splitting**
+For §§ med nummererte punkter (1., 2., 3. ...) som primærstruktur.
+Parser "1. ", "2. " etc. som splittgrenser. Brukes også som
+sekundærstruktur inne i bokstaver (som §4-1 e nr. 1-5, f nr. 1-10).
+Gjelder som primærstruktur:
+  SAK10 §16-1 (21 nummererte gebyr-punkter i tiers)
+  TEK17 §1-3 (29 definisjoner i 3 grupper)
+  TEK17 §7-3 (3 sikkerhetsklasser for skred)
+  TEK17 §7-2 (3 sikkerhetsklasser for flom)
+Gjelder som sekundærstruktur (inne i bokstav):
+  SAK10 §4-1 bokstav e (nr. 1-5), f (nr. 1-10) ← allerede implementert
+
+**Strategi C: Header-splitting**
 For TEK17-§§ med ## headers i veiledningen.
 Parser "## " som splittgrenser.
-Gjelder: TEK17 §7-3, §11-8, §11-17
+Gjelder: TEK17 §11-8, §11-17
 
-**Strategi C: Ledd-splitting**
+**Strategi D: Ledd-splitting**
 For §§ med tydelig ledd-struktur der hvert ledd dekker en funksjon.
 Parser "Sentral godkjenning ... funksjonen X" som splittgrenser.
 Gjelder: SAK10 §13-5 (4 funksjoner: søker, prosjekterende,
@@ -104,18 +118,20 @@ utførende, kontrollerende — hver med fagområde-lister)
 3. **SAK10 §5-4** (21k, 13 bokstaver) — Søknadsdokumentasjon.
    "Hva må søknaden inneholde?" er et kjernebrukerspørsmål.
 
-**Fase 2: Middels brukerverdi + bokstav/header/ledd (6 stk)**
+**Fase 2: Middels brukerverdi + alle strategier (8 stk)**
 
 4. **SAK10 §10-1** (24k, bokstav a-d + a-h) — Kvalitetssikring
-5. **SAK10 §16-1** (28k, 8 bokstaver) — Overtredelsesgebyr
-6. **SAK10 §13-5** (101k, 4 ledd/funksjoner) — Godkjenningsområder
-7. **TEK17 §11-12** (21k, 5 bokstaver) — Brann/rømning
-8. **TEK17 §7-3** (29k, 6 headers) — Sikkerhet mot skred
-9. **TEK17 §11-8** (25k, 38 headers) — Brannceller
+5. **SAK10 §16-1** (28k, nummer 21 stk) — Overtredelsesgebyr
+6. **SAK10 §13-5** (101k, ledd per funksjon) — Godkjenningsområder
+7. **TEK17 §11-12** (21k, bokstav a-e) — Brann/rømning
+8. **TEK17 §7-3** (29k, nummer S1/S2/S3) — Sikkerhet mot skred
+9. **TEK17 §7-2** (14k, nummer S1/S2/S3) — Sikkerhet mot flom
+10. **TEK17 §1-3** (13k, nummer 29 definisjoner) — Definisjoner
+11. **TEK17 §11-8** (25k, headers 38 stk) — Brannceller
 
 **Fase 3: Lavere prioritet (5 stk)**
 
-10-14. TEK17 §1-2, §11-17, §12-6, SAK10 §12-3, §11-1
+12-16. TEK17 §1-2, §11-17, §12-6, SAK10 §12-3, §11-1
 
 ### Implementasjonsplan
 
@@ -181,9 +197,29 @@ _VEILEDNING_SPLIT_CONFIGS = [
         ],
     },
     {
+        "file": "data/veileder/tek17/tek17-1-3.md",
+        "parent_id": "lov:tek17§1-3",
+        "strategy": "nummer",  # nummererte definisjoner (29 stk)
+    },
+    {
         "file": "data/veileder/tek17/tek17-7-3.md",
         "parent_id": "lov:tek17§7-3",
-        "strategy": "headers",  # split på ## headers
+        "strategy": "nummer",  # 3 sikkerhetsklasser S1/S2/S3
+    },
+    {
+        "file": "data/veileder/tek17/tek17-7-2.md",
+        "parent_id": "lov:tek17§7-2",
+        "strategy": "nummer",  # 3 sikkerhetsklasser for flom
+    },
+    {
+        "file": "data/veileder/sak10/sak10-16-1.md",
+        "parent_id": "lov:sak10§16-1",
+        "strategy": "nummer",  # 21 gebyr-punkter i tiers
+    },
+    {
+        "file": "data/veileder/tek17/tek17-11-8.md",
+        "parent_id": "lov:tek17§11-8",
+        "strategy": "headers",  # 38 header-seksjoner
     },
 ]
 ```
