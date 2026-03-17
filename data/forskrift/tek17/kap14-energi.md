@@ -59,7 +59,27 @@ related:
 
 ## § 14-2. Krav til energieffektivitet
 
-(1) Det totale netto energibehovet for bygningen skal ikke overstige energirammene i tabellen i bokstav a samtidig som kravene i § 14-3 oppfylles.Tabell: Energirammer BygningskategoriTotalt netto energibehov[kWh/m2 oppvarmet BRA per år]Småhus, samt fritidsbolig over 150 m2 oppvarmet BRA100 + 1600/m2 oppvarmet BRABoligblokk95Barnehage135Kontorbygning115Skolebygning110Universitet/høyskole125Sykehus225 (265)Sykehjem195 (230)Hotellbygning170Idrettsbygning145Forretningsbygning180Kulturbygning130Lett industri/verksteder140 (160)Kravene gitt i parentes gjelder for arealer der varmegjenvinning av ventilasjonsluft medfører risiko for spredning av forurensning eller smitte.
+(1) Det totale netto energibehovet for bygningen skal ikke overstige energirammene i tabellen i bokstav a samtidig som kravene i § 14-3 oppfylles.
+
+Tabell: Energirammer
+
+| Bygningskategori | Totalt netto energibehov [kWh/m² oppvarmet BRA per år] |
+|---|---|
+| Småhus, samt fritidsbolig over 150 m² oppvarmet BRA | 100 + 1600/m² oppvarmet BRA |
+| Boligblokk | 95 |
+| Barnehage | 135 |
+| Kontorbygning | 115 |
+| Skolebygning | 110 |
+| Universitet/høyskole | 125 |
+| Sykehus | 225 (265) |
+| Sykehjem | 195 (230) |
+| Hotellbygning | 170 |
+| Idrettsbygning | 145 |
+| Forretningsbygning | 180 |
+| Kulturbygning | 130 |
+| Lett industri/verksteder | 140 (160) |
+
+Kravene gitt i parentes gjelder for arealer der varmegjenvinning av ventilasjonsluft medfører risiko for spredning av forurensning eller smitte.
 
 (2) For boligbygning kan kravet til energieffektivitet som alternativ til første ledd, oppfylles ved å følge punktene 1-9 i tabellen. Energitiltakene kan fravikes forutsatt at bygningens varmetapstall ikke øker, samtidig som kravene i § 14-3 oppfylles.
 
@@ -81,7 +101,23 @@ related:
 
 ## § 14-3. Minimumsnivå for energieffektivitet
 
-(1) Følgende minimumsnivå skal alltid være oppfylt:Alle bygninger, unntatt boligbygning og fritidsbolig med laftede yttervegger, skal ha:Tabell: MinimumsnivåU-verdi yttervegg [W/(m2K)]U-verdi tak [W/(m2K)]U-verdi gulv på grunn og mot det fri [W/(m2K)]U-verdi vindu og dør, inkludert karm/ramme [W/(m2K)]Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time)≤ 0,22≤ 0,18≤ 0,18≤ 1,2≤ 1,5Boligbygning og fritidsbolig med laftede yttervegger skal ha:Tabell: MinimumsnivåDimensjon ytterveggU-verdi tak [W/(m2K)]U-verdi gulv på grunn og mot det fri [W/(m2K)]U-verdi vindu og dør, inkludert karm/ramme [W/(m2K)]Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time)≥ 6″ laft≤ 0,18≤ 0,18≤ 1,2≤ 6
+(1) Følgende minimumsnivå skal alltid være oppfylt:
+
+Alle bygninger, unntatt boligbygning og fritidsbolig med laftede yttervegger, skal ha:
+
+Tabell: Minimumsnivå
+
+| U-verdi yttervegg [W/(m²K)] | U-verdi tak [W/(m²K)] | U-verdi gulv på grunn og mot det fri [W/(m²K)] | U-verdi vindu og dør, inkl. karm/ramme [W/(m²K)] | Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time) |
+|---|---|---|---|---|
+| ≤ 0,22 | ≤ 0,18 | ≤ 0,18 | ≤ 1,2 | ≤ 1,5 |
+
+Boligbygning og fritidsbolig med laftede yttervegger skal ha:
+
+Tabell: Minimumsnivå (laftede yttervegger)
+
+| Dimensjon yttervegg | U-verdi tak [W/(m²K)] | U-verdi gulv på grunn og mot det fri [W/(m²K)] | U-verdi vindu og dør, inkl. karm/ramme [W/(m²K)] | Lekkasjetall ved 50 Pa trykkforskjell (luftveksling per time) |
+|---|---|---|---|---|
+| ≥ 6″ laft | ≤ 0,18 | ≤ 0,18 | ≤ 1,2 | ≤ 6 |
 
 (2) Rør, utstyr og kanaler som er knyttet til bygningens varmesystem skal isoleres. Isolasjonstykkelsen skal være økonomisk optimal beregnet etter norsk standard eller en likeverdig europeisk standard.
 

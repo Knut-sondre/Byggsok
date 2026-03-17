@@ -35,7 +35,19 @@ related:
 
 ## § 17-1. Klimagassregnskap fra materialer
 
-Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet.Tabell: BygningsdelerBygningsdel*Bygningselement215Pelefundamentering216Direkte fundamentering22Bæresystemer23Yttervegger24Innervegger25Dekker26Yttertak
+Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet.
+
+Tabell: Bygningsdeler
+
+| Bygningsdel* | Bygningselement |
+|---|---|
+| 215 | Pelefundamentering |
+| 216 | Direkte fundamentering |
+| 22 | Bæresystemer |
+| 23 | Yttervegger |
+| 24 | Innervegger |
+| 25 | Dekker |
+| 26 | Yttertak |
 
 ### Merknader
 
