@@ -29,6 +29,11 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 - 17 veiledningsfiler kartlagt for splitting
 - Detaljert plan i denne prompten (Oppgave 2)
 
+### TEK17 veiledning komplett (sesjon 20)
+- 34 manglende TEK17-filer (kap. 12-15) kopiert fra kontrollsjekk
+- Verifisert byte-for-byte identisk innhold (kun CRLF→LF konvertert)
+- `data/incoming/dibk-tek17/` nå 133/133 filer — komplett
+
 ### Nåværende nøkkeltall
 - Noder: 1734, Hyperkanter: 1148, Paragraph index: 510
 - Guidance-noder: 220 (herav 21 for §4-1, resten 1-per-seksjon)
@@ -38,85 +43,36 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 
 ---
 
-## OPPGAVE 1 (HØYEST PRIORITET): Dekk manglende TEK17-veiledning
+## OPPGAVE 1 (HØYEST PRIORITET): Verifiser og kompletér SAK10-veiledningsfiler
 
-### Problemet
-34 TEK17-paragrafer mangler veiledningsfiler. To hele kapitler (13, 14)
-har NULL dekning. Disse er kritiske tekniske krav (inneklima, energi)
-som brukere ofte spør om.
+### Bakgrunn
+TEK17-veiledning er nå komplett (133/133 filer). Vi oppdaget at
+34 filer manglet i `data/incoming/dibk-tek17/` — kopiert fra
+kontrollsjekk-mappen og verifisert byte-for-byte (sesjon 20).
 
-### Manglende filer per kapittel
+### Oppgave
+Gjør tilsvarende verifisering for SAK10-veiledning:
 
-**Kap. 13: Inneklima og helse — 16 av 16 mangler (100%)**
-§13-1 til §13-16. Dekker ventilasjon, termisk, radon, støy, lys,
-fukt, våtrom. Svært høy brukerverdi.
+1. **Last inn SAK10 kontrolldata**
+   Brukeren må først opprette `data/incoming/dibk-SAK10-kontrollsjekk/`
+   med uavhengig innhentet SAK10-veiledning (tilsvarende TEK17-kontrollsjekk).
 
-Mangler: tek17-13-1.md til tek17-13-16.md
+2. **Sammenlign mot dibk-sak10/**
+   - Tell filer i begge mapper
+   - Sjekk om filer mangler i `dibk-sak10/`
+   - Verifiser at felles filer har identisk innhold (ignorer CRLF/LF)
+   - Kopier eventuelle manglende filer, konverter til LF
 
-**Kap. 14: Energi — 5 av 5 mangler (100%)**
-§14-1 til §14-5. Dekker energikrav, energieffektivitet, energiforsyning.
-Høy brukerverdi.
-
-Mangler: tek17-14-1.md til tek17-14-5.md
-
-**Kap. 12: Planløsning — 7 av 18 mangler (38.9%)**
-§12-1 til §12-11 finnes. Mangler:
-- §12-12 (avfallssystem og kildesortering)
-- §12-13 (dør, port og lignende)
-- §12-14 (trapp)
-- §12-15 (utforming av rekkverk)
-- §12-16 (rampe)
-- §12-17 (vindu og andre glassfelt)
-- §12-18 (skilt, styrings- og betjeningspanel)
-
-**Kap. 15: Installasjoner — 6 av 15 mangler (40%)**
-§15-7 til §15-15 finnes. Mangler:
-- §15-1 (generelle krav til varme-/kjøleinstallasjoner)
-- §15-2 (sentralvarmeinstallasjon)
-- §15-3 (røykkanal og skorstein)
-- §15-4 (varmepumpe- og kuldeinstallasjon)
-- §15-5 (innvendig vanninstallasjon)
-- §15-6 (innvendig avløpsinstallasjon)
-
-### SAK10 — nesten komplett (3 mangler)
-- §1-5 (fartøy) — sjelden, lav prioritet
-- §14-9 og §14-10 — opphevet, irrelevant
-
-### Fremgangsmåte
-
-1. **Hent veiledning fra DiBK (dibk.no)**
-   Hver § har veiledning på forutsigbar URL:
-   `https://dibk.no/regelverk/byggteknisk-forskrift-tek17/{kap}/{paragraf}`
-
-   Bruk WebFetch eller manuell innhenting. Hvis dibk.no blokkerer (403),
-   prøv PDF-alternativ fra regjeringen.no.
-
-2. **Strukturer som markdown med YAML-frontmatter**
-   Følg mønsteret i eksisterende filer, f.eks. data/veileder/tek17/tek17-12-1.md:
-   ```yaml
-   ---
-   id: dibk-veil-tek17-13-1
-   title: "Veiledning til TEK17 § 13-1"
-   law: tek17
-   section: "13-1"
-   source: dibk.no
-   type: guidance
-   ---
-   ```
-
-3. **Rebuild hypergraf**
-   `python scripts/build_hypergraph.py` — plukker opp nye filer automatisk.
-
-4. **Verifiser**
-   `python scripts/diagnose_hypergraph.py` — sjekk at TEK17 guidance-dekning
-   øker fra 99/133 til 133/133.
+3. **Nåværende SAK10-status**
+   `data/incoming/dibk-sak10/` har 101 .md-filer.
+   SAK10 har 104 paragrafer totalt (ifølge sak10_struktur.yaml).
+   Kjente mangler: §1-5 (fartøy), §14-9, §14-10 (opphevet).
 
 ### Suksesskriterier
-- [ ] Alle 34 manglende TEK17-veiledningsfiler opprettet
-- [ ] Kap. 13 (16 filer) og kap. 14 (5 filer) er høyest prioritet
-- [ ] Kap. 12 (7 filer) og kap. 15 (6 filer) deretter
-- [ ] Rebuild bekrefter 133/133 TEK17 guidance-dekning
-- [ ] Eckhoff snittdybde ≥ 3.52 (ingen regresjon)
+- [ ] Kontrollsjekk-mappen er opprettet med uavhengig data
+- [ ] Alle filer verifisert — ingen innholdstap
+- [ ] Eventuelle manglende filer kopiert og LF-konvertert
+- [ ] Fjern kontrollsjekk-mappen når verifisering er ferdig
 
 ---
 
@@ -205,9 +161,87 @@ parsing-strategi basert på config.
 
 ---
 
-## OPPGAVE 3 (BAKGRUNN): Andre rettskilder
+## OPPGAVE 3: Strukturer alle forskriftsfiler med metadata
 
-Disse er lavere prioritet enn oppgave 1-2, men bør ikke glemmes:
+### Bakgrunn
+Etter at veiledningsfilene er komplett (oppgave 1) og splitting av
+lange filer er gjort (oppgave 2), må alle forskriftsfiler i
+`data/incoming/dibk-sak10/` og `data/incoming/dibk-tek17/` struktureres
+med rik metadata for optimal matching mot brukerspørsmål.
+
+### Oppgave
+Gå gjennom alle ~237 forskriftsfiler (101 SAK10 + 133 TEK17 + 3 manglende)
+og sørg for at hver fil har komplett og nyttig frontmatter.
+
+### Metadata per fil
+Hver fil skal ha YAML-frontmatter med minimum:
+
+```yaml
+---
+id: dibk-veil-tek17-13-1
+regulation: tek17          # tek17 eller sak10
+section: "13-1"
+title: "Generelle krav til ventilasjon"
+chapter: 13
+chapter_title: "Inneklima og helse"
+source_url: https://www.dibk.no/regelverk/...
+type: guidance
+status: structured         # not_structured → structured
+
+# Søkeoptimalisering:
+temaord:                   # Norske temaord som matcher brukerspørsmål
+  - ventilasjon
+  - inneklima
+  - luftkvalitet
+konsepter:                 # Juridiske/tekniske konsepter
+  - minstekrav til ventilasjon
+  - luftmengder
+  - avtrekk
+relaterte_paragrafer:      # Kryssreferanser fra veiledningsteksten
+  - tek17§13-2
+  - pbl§29-6
+brukerscenarier:           # Typiske spørsmål denne paragrafen besvarer
+  - "Hva er kravene til ventilasjon i bolig?"
+  - "Hvor mye ventilasjon trengs i et soverom?"
+---
+```
+
+### Hvorfor temaord og konsepter?
+- **Temaord**: Vanlige norske ord brukere søker med. Hjelper
+  classifier.py å matche spørsmål → riktig paragraf. F.eks. søker
+  folk "ventilasjon" ikke "TEK17 §13-2".
+- **Konsepter**: Mer presise fagtermer som disambiguerer mellom
+  paragrafer. F.eks. "minstekrav til ventilasjon" vs "avtrekk fra
+  kjøkken" peker til ulike §§.
+- **Brukerscenarier**: Eksempler på spørsmål. Kan brukes til å
+  forbedre klassifisereren og til testing.
+
+### Fremgangsmåte
+1. Les hver fil og identifiser innholdet
+2. Utled temaord fra veiledningsteksten (5-10 per fil)
+3. Utled konsepter fra forskriftskrav og veiledning (3-8 per fil)
+4. Kartlegg kryssreferanser (§-refs i teksten)
+5. Skriv 2-3 brukerscenarier basert på paragrafens innhold
+6. Oppdater frontmatter og sett status: structured
+
+### Prioritering
+1. TEK17 kap. 12-15 (nylig lagt til, mangler metadata)
+2. SAK10 kap. 4 (søknadsplikt — høyest brukertrafikk)
+3. SAK10 kap. 5, 8 (søknad, ferdigattest)
+4. Resten av SAK10 og TEK17
+
+### Suksesskriterier
+- [ ] Alle ~237 forskriftsfiler har status: structured
+- [ ] Alle filer har minst 5 temaord og 3 konsepter
+- [ ] Kryssreferanser kartlagt for alle filer
+- [ ] classifier.py oppdatert til å bruke temaord i matching
+- [ ] Benchmark recall ≥ 77% (ingen regresjon)
+
+---
+
+## OPPGAVE 4 (BAKGRUNN): Andre rettskilder
+
+Disse er lavere prioritet enn oppgave 1-3, men bør ikke glemmes:
 
 ### Prop. 115 L (2024-2025) — 48 endrede PBL-paragrafer
 Nyeste lovendring (vedtatt juni 2025). Helt fraværende.
@@ -229,7 +263,9 @@ Blokkert av proxy i cloud-miljø.
 | scripts/build_hypergraph.py | split_veiledning_41() — mønster for splitting |
 | byggsok/hypergraph_query.py | Guidance-injeksjon (allerede generalisert) |
 | data/veileder/sak10/ | 101 veiledningsfiler |
-| data/veileder/tek17/ | 99 veiledningsfiler (34 mangler!) |
+| data/veileder/tek17/ | 133 veiledningsfiler (komplett) |
+| data/incoming/dibk-tek17/ | 133 rå incoming-filer (komplett etter sesjon 20) |
+| data/incoming/dibk-sak10/ | 101 rå incoming-filer (verifisering gjenstår) |
 | data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 | data/tek17_struktur.yaml | Alle 133 TEK17-§§ med titler |
 
