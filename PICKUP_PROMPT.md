@@ -55,14 +55,14 @@ veiledningsfilene er enorme. Her er de 15 største:
 
 | # | Veiledning | Tegn | Struktur | Bokstaver/seksjoner | Brukerverdi |
 |---|-----------|------|----------|-------------------|-------------|
-| 1 | SAK10 §13-5 | 101k | Flat (tabell) | Ingen klar | Lav (godkjenningsområder) |
+| 1 | SAK10 §13-5 | 101k | Ledd (4 funksjoner) | søker/proj./utf./kontr. | Middels (godkjenningsområder) |
 | 2 | SAK10 §4-1 | 52k | Bokstav+nummer | 21 noder | ✅ FERDIG |
 | 3 | TEK17 §7-3 | 29k | Headers (6 stk) | 6 deler | Middels (skred) |
 | 4 | SAK10 §16-1 | 28k | Bokstav (8 stk) | a-h | Middels (overtredelsesgebyr) |
 | 5 | SAK10 §4-3 | 27k | Bokstav (12 stk) | a-l | **HØY** (unntak fra krav) |
 | 6 | TEK17 §11-8 | 25k | Headers (38 stk) | 38 deler | Middels (brannceller) |
 | 7 | SAK10 §8-1 | 25k | Bokstav (5 stk) | a-e | HØY (ferdigattest) |
-| 8 | SAK10 §10-1 | 24k | Flat | Ingen klar | Lav (kvalitetssikring) |
+| 8 | SAK10 §10-1 | 24k | Bokstav (a-d + a-h) | 1.ledd a-d, 2.ledd a-h | Middels (kvalitetssikring) |
 | 9 | SAK10 §5-4 | 21k | Bokstav (13 stk) | a-m | HØY (søknadsdokumentasjon) |
 | 10 | TEK17 §11-12 | 21k | Bokstav (5 stk) | a-e | Middels (brann/rømning) |
 | 11 | TEK17 §11-17 | 16k | Headers (16 stk) | 16 deler | Lav (brannmannskap) |
@@ -84,10 +84,11 @@ For TEK17-§§ med ## headers i veiledningen.
 Parser "## " som splittgrenser.
 Gjelder: TEK17 §7-3, §11-8, §11-17
 
-**Strategi C: Flat/tabell — IKKE splitt**
-For monolitiske filer uten klar intern struktur.
-Disse beholder eksisterende truncation-mekanisme.
-Gjelder: SAK10 §13-5 (101k tabell), §10-1 (24k)
+**Strategi C: Ledd-splitting**
+For §§ med tydelig ledd-struktur der hvert ledd dekker en funksjon.
+Parser "Sentral godkjenning ... funksjonen X" som splittgrenser.
+Gjelder: SAK10 §13-5 (4 funksjoner: søker, prosjekterende,
+utførende, kontrollerende — hver med fagområde-lister)
 
 ### Foreslått prioritering
 
@@ -103,16 +104,18 @@ Gjelder: SAK10 §13-5 (101k tabell), §10-1 (24k)
 3. **SAK10 §5-4** (21k, 13 bokstaver) — Søknadsdokumentasjon.
    "Hva må søknaden inneholde?" er et kjernebrukerspørsmål.
 
-**Fase 2: Middels brukerverdi + bokstav/header (4 stk)**
+**Fase 2: Middels brukerverdi + bokstav/header/ledd (6 stk)**
 
-4. **SAK10 §16-1** (28k, 8 bokstaver) — Overtredelsesgebyr
-5. **TEK17 §11-12** (21k, 5 bokstaver) — Brann/rømning
-6. **TEK17 §7-3** (29k, 6 headers) — Sikkerhet mot skred
-7. **TEK17 §11-8** (25k, 38 headers) — Brannceller
+4. **SAK10 §10-1** (24k, bokstav a-d + a-h) — Kvalitetssikring
+5. **SAK10 §16-1** (28k, 8 bokstaver) — Overtredelsesgebyr
+6. **SAK10 §13-5** (101k, 4 ledd/funksjoner) — Godkjenningsområder
+7. **TEK17 §11-12** (21k, 5 bokstaver) — Brann/rømning
+8. **TEK17 §7-3** (29k, 6 headers) — Sikkerhet mot skred
+9. **TEK17 §11-8** (25k, 38 headers) — Brannceller
 
-**Fase 3: Lavere prioritet (6 stk)**
+**Fase 3: Lavere prioritet (5 stk)**
 
-8-13. TEK17 §1-2, §11-17, §12-6, SAK10 §12-3, §11-1 + evt. andre
+10-14. TEK17 §1-2, §11-17, §12-6, SAK10 §12-3, §11-1
 
 ### Implementasjonsplan
 
@@ -160,6 +163,22 @@ _VEILEDNING_SPLIT_CONFIGS = [
         "file": "data/veileder/sak10/sak10-4-3.md",
         "parent_id": "lov:sak10§4-3",
         "strategy": "bokstav",  # ren bokstav-splitting
+    },
+    {
+        "file": "data/veileder/sak10/sak10-10-1.md",
+        "parent_id": "lov:sak10§10-1",
+        "strategy": "bokstav_ledd",  # bokstav per ledd (1.ledd a-d, 2.ledd a-h)
+    },
+    {
+        "file": "data/veileder/sak10/sak10-13-5.md",
+        "parent_id": "lov:sak10§13-5",
+        "strategy": "ledd",  # split per funksjon-ledd (søker/proj./utf./kontr.)
+        "ledd_patterns": [
+            ("soker", r"funksjonen søker"),
+            ("prosjekterende", r"funksjonen prosjekterende"),
+            ("utforende", r"funksjonen utførende"),
+            ("kontrollerende", r"funksjonen.*kontrollerende"),
+        ],
     },
     {
         "file": "data/veileder/tek17/tek17-7-3.md",
@@ -216,6 +235,10 @@ parsing-strategi basert på config. Unngår copy-paste av
    ikke dokumenter koblet til bokstav-sub-noder.
 5. **Generalisering > copy-paste** — §4-1 ble implementert spesifikt,
    men mønsteret bør generaliseres for 10+ veiledningsfiler.
-6. **Flat filer (§13-5, §10-1) bør IKKE splittes** — ingen klar
-   intern struktur, truncation-mekanismen er tilstrekkelig.
+6. **Sjekk alltid veiledningsfilen, ikke bare forskriftsteksten** —
+   §10-1 har bokstav a-d + a-h i veiledningen selv om forskriften
+   er kort. §13-5 (101k) har tydelig ledd-struktur per funksjon
+   (søker/prosjekterende/utførende/kontrollerende). Subagent-analyse
+   feilklassifiserte begge som "flat" fordi den bare målte
+   forskriftsteksten (2k/1.6k tegn), ikke veiledningsfilen.
 ```
