@@ -140,6 +140,37 @@ vs måleverdig areal. Bør splittes pga. svært høy brukerverdi.
 
 ---
 
+## OPPGAVE 1C (MEDIUM): Identifiser gjenværende utflatede tabeller
+
+### Bakgrunn
+I sesjon 23 ble ~30 utflatede tabeller i 15 TEK17-veiledningsfiler
+konvertert til ordentlig markdown pipe-format. Tabellene var opprinnelig
+flatet ut slik at hver celleverdi stod på sin egen linje — umulig å
+se hvilke verdier som hørte til hvilke kolonner/rader.
+
+### Hva som er fikset
+15 filer i `data/veileder/tek17/`: §§ 7-2, 7-3, 9-1, 11-2, 11-3, 11-4,
+11-6, 11-7, 11-8, 11-9, 11-12, 11-13, 16-1, 16-2, 17-1.
+
+### Gjenstående oppgave
+Gjør et grundig søk etter gjenværende utflatede tabeller:
+1. **Regex-søk** i alle filer under `data/` (ikke bare `data/veileder/`)
+   etter «Tabell», «tabell», «tabellen» osv.
+2. Sjekk treff mot om filen faktisk har pipe-tabeller (`|`) eller
+   utflatet innhold (celleverdier på separate linjer).
+3. Sjekk spesielt:
+   - `data/incoming/dibk-tek17/` — rå DiBK-innhentingsfiler
+   - `data/incoming/dibk-TEK17-kontrollsjekk/` — kontrollsjekk-filer
+   - `data/forskrift/` — forskriftstekster
+   - `data/veileder/sak10/` — SAK10-veiledninger (nesten alle sjekket,
+     men gjør grundig pass)
+4. For hver fil med utflatet tabell: noter filnavn, tabellnavn,
+   og antall kolonner/rader for å gjøre fiksen effektiv.
+
+**Mål**: Sikre at ALL tabelldata i repoet er leselig i markdown-format.
+
+---
+
 ## OPPGAVE 2: Strukturer alle forskriftsfiler med metadata
 
 ### Bakgrunn
