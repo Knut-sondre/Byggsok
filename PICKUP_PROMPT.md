@@ -140,34 +140,53 @@ vs måleverdig areal. Bør splittes pga. svært høy brukerverdi.
 
 ---
 
-## OPPGAVE 1C (MEDIUM): Identifiser gjenværende utflatede tabeller
+## OPPGAVE 1C (MEDIUM): Fiks gjenværende utflatede tabeller
 
 ### Bakgrunn
-I sesjon 23 ble ~30 utflatede tabeller i 15 TEK17-veiledningsfiler
-konvertert til ordentlig markdown pipe-format. Tabellene var opprinnelig
-flatet ut slik at hver celleverdi stod på sin egen linje — umulig å
-se hvilke verdier som hørte til hvilke kolonner/rader.
+I sesjon 23-24 ble utflatede tabeller konvertert til markdown pipe-format.
+Grundig regex-søk i sesjon 24 identifiserte alle gjenstående tilfeller.
+`dibk-TEK17-kontrollsjekk/` verifisert identisk med `dibk-tek17/` og slettet.
 
 ### Hva som er fikset
-15 filer i `data/veileder/tek17/`: §§ 7-2, 7-3, 9-1, 11-2, 11-3, 11-4,
-11-6, 11-7, 11-8, 11-9, 11-12, 11-13, 16-1, 16-2, 17-1.
+- 15 filer i `data/veileder/tek17/` (sesjon 23): §§ 7-2, 7-3, 9-1,
+  11-2, 11-3, 11-4, 11-6, 11-7, 11-8, 11-9, 11-12, 11-13, 16-1, 16-2, 17-1
+- 4 høy-prioritet filer (sesjon 24):
+  - `data/veileder/tek17/tek17-1-2.md` — 2 tabeller
+  - `data/veileder/sak10/sak10-11-3.md` — kvalifikasjonskrav-tabell
+  - `data/forskrift/tek17/kap14-energi.md` — 3 tabeller (energirammer + minimumsnivå)
+  - `data/forskrift/tek17/kap17-klima-livsloep.md` — bygningsdeler-tabell
 
-### Gjenstående oppgave
-Gjør et grundig søk etter gjenværende utflatede tabeller:
-1. **Regex-søk** i alle filer under `data/` (ikke bare `data/veileder/`)
-   etter «Tabell», «tabell», «tabellen» osv.
-2. Sjekk treff mot om filen faktisk har pipe-tabeller (`|`) eller
-   utflatet innhold (celleverdier på separate linjer).
-3. Sjekk spesielt:
-   - `data/incoming/dibk-tek17/` — rå DiBK-innhentingsfiler
-   - `data/incoming/dibk-TEK17-kontrollsjekk/` — kontrollsjekk-filer
-   - `data/forskrift/` — forskriftstekster
-   - `data/veileder/sak10/` — SAK10-veiledninger (nesten alle sjekket,
-     men gjør grundig pass)
-4. For hver fil med utflatet tabell: noter filnavn, tabellnavn,
-   og antall kolonner/rader for å gjøre fiksen effektiv.
+### Gjenstående: 23 filer i `data/incoming/dibk-tek17/`
+Rådata-filer med utflatede tabeller. Største først:
 
-**Mål**: Sikre at ALL tabelldata i repoet er leselig i markdown-format.
+| Fil | Tabeller | Linjer |
+|-----|----------|--------|
+| tek17-11-8.md | 4 (branncellebegrensning) | ~740 |
+| tek17-11-9.md | 2 (overflater/kledning) | ~330 |
+| tek17-11-12.md | 1 (brannalarmkategori) | ~330 |
+| tek17-11-2.md | 2 (risikoklasser) | ~315 |
+| tek17-7-3.md | 3 (sikkerhetsklasser) | ~320 |
+| tek17-11-13.md | 3 (fluktveislengde, trapperom, persontall) | ~270 |
+| tek17-11-7.md | 2 (brannseksjon, brannmotstand) | ~190 |
+| tek17-1-2.md | 2 (forskriftens anvendelse) | ~185 |
+| tek17-11-4.md | 1 (bærende bygningsdeler) | ~170 |
+| tek17-11-6.md | 1 (brannvegg) | ~170 |
+| tek17-12-17.md | 2 (sikkerhetsnivå) | ~160 |
+| tek17-11-3.md | 2 (brannklasser) | ~155 |
+| tek17-14-2.md | 2 (energiramme, energitiltak) | ~120 |
+| tek17-13-3.md | 2 (personbelastning, avtrekk) | ~110 |
+| tek17-16-1.md | 2 (ettersyn heis/rulletrapp) | ~95 |
+| tek17-9-1.md | 1 (miljøbelastninger) | ~85 |
+| tek17-13-2.md | 1 (avtrekksvolum) | ~82 |
+| tek17-14-5.md | 1 (energitiltak laftet) | ~80 |
+| tek17-16-2.md | 1 (kvalifikasjonskrav) | ~70 |
+| tek17-14-3.md | 1 (minimumsnivå) | ~65 |
+| tek17-13-4.md | 1 (operativ temperatur) | ~60 |
+| tek17-7-2.md | 1 (sikkerhetsklasser flom) | ~55 |
+| tek17-17-1.md | 1 (bygningsdeler) | ~40 |
+
+**Prioritet**: Lav — dette er rådata i incoming/, ikke brukt direkte
+av systemet. Fiks kun hvis incoming-filene skal struktureres videre.
 
 ---
 
