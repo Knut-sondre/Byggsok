@@ -2,8 +2,8 @@
   "generated": "2026-03-17",
   "hypergraph_generated": "2026-03-17",
   "hypergraph_stats": {
-    "total_nodes": 1714,
-    "hyperedges": 1128,
+    "total_nodes": 1734,
+    "hyperedges": 1148,
     "themes": 53,
     "concepts": 90
   },
@@ -12,8 +12,8 @@
     "orphaned": 44,
     "orphaned_pct": 9.0,
     "under_connected": 122,
-    "moderate": 67,
-    "well_covered": 256,
+    "moderate": 68,
+    "well_covered": 255,
     "orphaned_with_full_text": 44,
     "orphaned_with_xrefs": 9,
     "inconsistencies": 44,
@@ -22,17 +22,17 @@
   },
   "eckhoff": {
     "avg_depth": 3.52,
-    "sections_with_3plus": 325,
-    "sections_with_3plus_pct": 66.5,
+    "sections_with_3plus": 324,
+    "sections_with_3plus_pct": 66.3,
     "depth_distribution": {
       "0": 4,
       "1": 54,
-      "2": 106,
-      "3": 94,
-      "4": 76,
-      "5": 80,
-      "6": 55,
-      "7": 20
+      "2": 107,
+      "3": 93,
+      "4": 77,
+      "5": 79,
+      "6": 56,
+      "7": 19
     },
     "type_coverage": {
       "law_text": 265,
@@ -41,7 +41,7 @@
       "court_ruling": 82,
       "document": 304,
       "circular": 124,
-      "guidance": 407
+      "guidance": 404
     }
   },
   "by_law": {
@@ -49,8 +49,8 @@
       "total": 252,
       "orphaned": 21,
       "under_connected": 28,
-      "moderate": 38,
-      "well_covered": 165,
+      "moderate": 39,
+      "well_covered": 164,
       "coverage_pct": 91.7
     },
     "sak10": {
@@ -1723,9 +1723,9 @@
       "title": "Våtrom og rom med vanninstallasjoner",
       "law": "tek17",
       "chapter": "13",
-      "edge_count": 2,
-      "theme_count": 16,
-      "concept_count": 39,
+      "edge_count": 1,
+      "theme_count": 4,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1951,9 +1951,9 @@
       "title": "Minste uteoppholdsareal (MUA)",
       "law": "tek17",
       "chapter": "5",
-      "edge_count": 2,
-      "theme_count": 15,
-      "concept_count": 35,
+      "edge_count": 1,
+      "theme_count": 1,
+      "concept_count": 3,
       "has_full_text": true,
       "has_documents": false
     },

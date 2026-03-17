@@ -1318,7 +1318,9 @@ class HypergraphQuery:
                 # else: keep existing text_snippet from hypergraph
             else:
                 # Tier 3: query-aware passage extraction (§ + keywords)
-                result.pop("text_snippet", None)
+                # Preserve text_snippet for guidance nodes (their content IS the value)
+                if result.get("type") != "guidance":
+                    result.pop("text_snippet", None)
                 if is_forarbeid and _section_nums:
                     c_only = self._build_forarbeid_c_only(result["id"], _section_nums)
                     if c_only:
@@ -1942,6 +1944,21 @@ class HypergraphQuery:
                     ", ".join(signal_sections[:5]),
                 )
 
+        # ── Sub-node expansion: include bokstav sub-node IDs for graph traversal ──
+        sub_node_expansion: list[str] = []
+        for sec_id in list(expanded_ids):
+            sec_node = self._nodes_by_id.get(sec_id, {})
+            for sub_id in sec_node.get("sub_nodes", []):
+                if sub_id not in expanded_ids:
+                    sub_node_expansion.append(sub_id)
+                    expanded_ids.append(sub_id)
+        if sub_node_expansion:
+            logger.info(
+                "Sub-node expansion: +%d bokstav-noder (%s)",
+                len(sub_node_expansion),
+                ", ".join(sub_node_expansion[:5]),
+            )
+
         # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
             expanded_ids, theme_ids, keywords=None, limit=999,
@@ -2373,6 +2390,87 @@ class HypergraphQuery:
                     break
             top = top + eckhoff_injected
             top.sort(key=lambda d: d["relevance_score"], reverse=True)
+
+        # ── Guidance injection for bokstav sub-node matches ──
+        # When classified sections have bokstav sub-nodes with linked
+        # guidance documents, inject the most relevant ones. Guidance
+        # nodes rank low in general scoring (only 1 section link,
+        # "veileder" relation) but are highly authoritative.
+        #
+        # Strategy: If keyword-matching identified specific bokstav
+        # sub-nodes, inject guidance for those. Otherwise inject the
+        # intro/general guidance. Max 3 guidance nodes.
+        if not disable_injection:
+            guidance_candidates: list[dict] = []
+            for sec_id in section_ids:
+                sec_node = self._nodes_by_id.get(sec_id, {})
+                sub_ids = sec_node.get("sub_nodes", [])
+                if not sub_ids:
+                    continue
+
+                # Find which sub-nodes were keyword-matched (from boost step)
+                kw_matched_subs = set()
+                if keywords:
+                    kw_lower = {kw.lower() for kw in keywords}
+                    for sub_id in sub_ids:
+                        sub_node = self._nodes_by_id.get(sub_id, {})
+                        for skw in sub_node.get("keywords", []):
+                            if any(skw.lower() in kw or kw in skw.lower()
+                                   for kw in kw_lower):
+                                kw_matched_subs.add(sub_id)
+                                break
+
+                # Target sub-nodes: keyword-matched ones, or parent section
+                target_subs = kw_matched_subs if kw_matched_subs else set()
+                # Also always include parent (for intro guidance)
+                search_sections = target_subs | {sec_id}
+
+                # Extract the section's law+number for filtering
+                # e.g. "lov:sak10§4-1" → "sak10-4-1"
+                sec_key = sec_id.replace("lov:", "").replace("§", "-")
+
+                for search_sec in search_sections:
+                    for doc_id in self._paragraph_index.get(search_sec, []):
+                        dk = self._dedup_key(doc_id)
+                        if dk in top_ids:
+                            continue
+                        doc_node = self._nodes_by_id.get(doc_id)
+                        if not doc_node or doc_node.get("type") != "guidance":
+                            continue
+                        # Only inject guidance that belongs to this section
+                        if sec_key not in doc_id:
+                            continue
+                        entry = dict(doc_node)
+                        score = max(fused_scores.get(dk, 0), 15)
+                        # Boost guidance that matches keyword-targeted sub-nodes
+                        if search_sec in kw_matched_subs:
+                            score = max(score, 20)
+                        entry["relevance_score"] = score
+                        entry["matched_sections"] = [search_sec]
+                        entry["guidance_injected"] = True
+                        guidance_candidates.append(entry)
+                        top_ids.add(dk)
+
+            if guidance_candidates:
+                guidance_candidates.sort(
+                    key=lambda d: d["relevance_score"], reverse=True
+                )
+                guidance_injected = guidance_candidates[:3]
+                while len(top) + len(guidance_injected) > limit:
+                    for idx in range(len(top) - 1, -1, -1):
+                        if (top[idx].get("type") not in _ECKHOFF_TYPES
+                                and top[idx].get("type") != "guidance"):
+                            top.pop(idx)
+                            break
+                    else:
+                        break
+                top = top + guidance_injected
+                top.sort(key=lambda d: d["relevance_score"], reverse=True)
+                logger.info(
+                    "Guidance-injeksjon: %d veiledningsnoder injisert (%s)",
+                    len(guidance_injected),
+                    ", ".join(g["id"] for g in guidance_injected),
+                )
 
         # ── Post-cutoff BM25 relevance re-ranking ──
         # After gap cutoff and all injections are done, apply BM25 textual

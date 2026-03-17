@@ -2181,6 +2181,250 @@ def inject_bokstav_subnodes(
     return total_edges
 
 
+# --- Veiledning splitting for SAK10 §4-1 ---
+
+# Section boundary markers in sak10-4-1.md
+# Each entry: (bokstav_key, start_pattern, parent_sub_node)
+_VEIL_41_SECTIONS = [
+    # Main bokstav boundaries (detected by forskrift text lines)
+    ("intro", None, "lov:sak10§4-1"),  # From start to first bokstav
+    ("a", r"^a\.\s+Frittliggende bygning", "lov:sak10§4-1-a"),
+    ("b", r"^b\.\s+Tilbygg", "lov:sak10§4-1-b"),  # actually starts at "## Tillatt bruk" section
+    ("c", r"^c\.\s+Frittliggende byggverk", "lov:sak10§4-1-c"),
+    ("d", r"^d\.\s+Terrasser? ", "lov:sak10§4-1-d"),
+    ("e", r"^e\.\s+Følgende", "lov:sak10§4-1-e"),
+    ("f", r"^f\.\s+Følgende", "lov:sak10§4-1-f"),
+]
+
+# Sub-items within bokstav e and f
+_VEIL_41_E_ITEMS = [
+    ("e1", r"^1\.\s+ikke-bærende", "Ikke-bærende vegg innenfor branncelle/lydområde"),
+    ("e2", r"^2\.\s+reparasjon", "Reparasjon av bygningstekniske installasjoner"),
+    ("e3", r"^3\.\s+installering.*våtrom", "Installering/endring/reparasjon av våtrom"),
+    ("e4", r"^4\.\s+installering.*enkle", "Enkle installasjoner (solenergianlegg, vann/avløp)"),
+    ("e5", r"^5\.\s+installering.*ildsted", "Installering/endring/reparasjon av ildsted"),
+]
+
+_VEIL_41_F_ITEMS = [
+    ("f1", r"^1\.\s+levegg.*1,8.*10,0", "Levegg ≤ 1,8m / ≤ 10m (≥ 1,0m fra nabogrense)"),
+    ("f2", r"^2\.\s+levegg.*1,8.*5,0", "Levegg ≤ 1,8m / ≤ 5m (inntil nabogrense)"),
+    ("f3", r"^3\.\s+innhegning", "Innhegning mot veg ≤ 1,5m"),
+    ("f4", r"^4\.\s+skilt", "Skilt/reklameinnretning ≤ 3,0 m²"),
+    ("f5", r"^5\.\s+småcellebasestasjon", "Antenne/parabolantenne/småcellebasestasjon"),
+    ("f6", r"^6\.\s+mindre forstøtningsmur", "Forstøtningsmur"),
+    ("f7", r"^7\.\s+mindre fylling", "Fylling/planering av terreng"),
+    ("f8", r"^8\.\s+graving for kabler", "Graving for kabler"),
+    ("f9", r"^9\.\s+lokal drenering", "Lokal drenering, rør-/ledningsbrudd"),
+    ("f10", r"^10\.\s+intern veg", "Intern veg og biloppstillingsplasser"),
+]
+
+_VEIL_41_BOKSTAV_LABELS = {
+    "intro": "Innledning — unntak fra søknadsplikt",
+    "a": "Frittliggende bygning ≤ 50 m² (garasje, bod, uthus)",
+    "b": "Tilbygg ≤ 15 m²",
+    "c": "Frittliggende byggverk jordbruk/skogbruk ≤ 15 m²",
+    "d": "Terrasser ≤ 1,0 m høyde",
+    "e1": "Ikke-bærende vegg innenfor branncelle/lydområde",
+    "e2": "Reparasjon av bygningstekniske installasjoner",
+    "e3": "Installering/endring/reparasjon av våtrom",
+    "e4": "Enkle installasjoner (solenergianlegg, vann/avløp)",
+    "e5": "Installering/endring/reparasjon av ildsted",
+    "f1": "Levegg ≤ 1,8m / ≤ 10m (≥ 1,0m fra nabogrense)",
+    "f2": "Levegg ≤ 1,8m / ≤ 5m (inntil nabogrense)",
+    "f3": "Innhegning mot veg ≤ 1,5m",
+    "f4": "Skilt/reklameinnretning ≤ 3,0 m²",
+    "f5": "Antenne/parabolantenne/småcellebasestasjon",
+    "f6": "Forstøtningsmur",
+    "f7": "Fylling/planering av terreng",
+    "f8": "Graving for kabler",
+    "f9": "Lokal drenering, rør-/ledningsbrudd",
+    "f10": "Intern veg og biloppstillingsplasser",
+    "ledd2-4": "Tiltakshavers ansvar og meldingsplikt (ledd 2-4)",
+}
+
+
+def _find_line_index(lines: list[str], pattern: str, start: int = 0) -> int | None:
+    """Find the first line matching pattern (case-insensitive) from start index."""
+    pat = re.compile(pattern, re.IGNORECASE)
+    for i in range(start, len(lines)):
+        if pat.search(lines[i]):
+            return i
+    return None
+
+
+def split_veiledning_41(nodes: dict, hyperedges: list, paragraph_index: dict) -> int:
+    """Split the SAK10 §4-1 guidance file into per-bokstav document nodes.
+
+    Replaces the single data:dibk-veil-sak10-4-1 node with 18-20 smaller
+    nodes, each linked to the appropriate bokstav sub-node.
+
+    Returns the number of new guidance nodes created.
+    """
+    veil_path = DATA_DIR / "veileder" / "sak10" / "sak10-4-1.md"
+    if not veil_path.exists():
+        print("  WARN: sak10-4-1.md not found, skipping veiledning split",
+              file=sys.stderr)
+        return 0
+
+    original_id = "data:dibk-veil-sak10-4-1"
+    source_url = "https://www.dibk.no/regelverk/sak/2/4/4-1"
+    content_path = str(veil_path.relative_to(BASE_DIR))
+
+    # Read and parse the file
+    text = veil_path.read_text(encoding="utf-8")
+    fm_end = RE_FRONTMATTER_END.search(text, 4)
+    body = text[fm_end.end():] if fm_end else text
+    lines = body.split("\n")
+
+    # Find main bokstav boundaries
+    boundaries: list[tuple[str, int, str]] = []  # (key, line_idx, parent_node)
+
+    for key, pattern, parent in _VEIL_41_SECTIONS:
+        if pattern is None:
+            boundaries.append((key, 0, parent))
+            continue
+        idx = _find_line_index(lines, pattern)
+        if idx is not None:
+            boundaries.append((key, idx, parent))
+        else:
+            print(f"  WARN: Could not find boundary for bokstav {key} in sak10-4-1.md",
+                  file=sys.stderr)
+
+    # Sort by line index
+    boundaries.sort(key=lambda x: x[1])
+
+    # Find sub-items within e and f sections
+    e_start = None
+    f_start = None
+    e_end = None
+    f_end = None
+
+    for i, (key, idx, _) in enumerate(boundaries):
+        if key == "e":
+            e_start = idx
+            # e ends at start of f
+            for j in range(i + 1, len(boundaries)):
+                if boundaries[j][0] == "f":
+                    e_end = boundaries[j][1]
+                    break
+        elif key == "f":
+            f_start = idx
+            # f ends at "Veiledning til andre ledd" or end of file
+            ledd2_idx = _find_line_index(lines, r"^Veiledning til andre ledd", idx)
+            f_end = ledd2_idx if ledd2_idx else len(lines)
+
+    # Build sub-item boundaries for e
+    e_sub_boundaries: list[tuple[str, int, str]] = []
+    if e_start is not None and e_end is not None:
+        for key, pattern, label in _VEIL_41_E_ITEMS:
+            idx = _find_line_index(lines, pattern, e_start)
+            if idx is not None and idx < e_end:
+                e_sub_boundaries.append((key, idx, "lov:sak10§4-1-e"))
+        e_sub_boundaries.sort(key=lambda x: x[1])
+
+    # Build sub-item boundaries for f
+    f_sub_boundaries: list[tuple[str, int, str]] = []
+    if f_start is not None and f_end is not None:
+        for key, pattern, label in _VEIL_41_F_ITEMS:
+            idx = _find_line_index(lines, pattern, f_start)
+            if idx is not None and idx < f_end:
+                f_sub_boundaries.append((key, idx, "lov:sak10§4-1-f"))
+        f_sub_boundaries.sort(key=lambda x: x[1])
+
+    # Build all sections to extract
+    # Format: (node_key, start_line, end_line, parent_section_id)
+    sections_to_create: list[tuple[str, int, int, str]] = []
+
+    for i, (key, idx, parent) in enumerate(boundaries):
+        if key in ("e", "f"):
+            # These are split into sub-items, skip the parent range
+            continue
+        # End is start of next boundary
+        if i + 1 < len(boundaries):
+            end = boundaries[i + 1][1]
+        else:
+            end = len(lines)
+        sections_to_create.append((key, idx, end, parent))
+
+    # Add e sub-items
+    for i, (key, idx, parent) in enumerate(e_sub_boundaries):
+        if i + 1 < len(e_sub_boundaries):
+            end = e_sub_boundaries[i + 1][1]
+        else:
+            end = e_end or len(lines)
+        sections_to_create.append((key, idx, end, parent))
+
+    # Add f sub-items
+    for i, (key, idx, parent) in enumerate(f_sub_boundaries):
+        if i + 1 < len(f_sub_boundaries):
+            end = f_sub_boundaries[i + 1][1]
+        else:
+            end = f_end or len(lines)
+        sections_to_create.append((key, idx, end, parent))
+
+    # Add ledd 2-4 section (after f ends)
+    ledd2_idx = _find_line_index(lines, r"^Veiledning til andre ledd")
+    if ledd2_idx is not None:
+        sections_to_create.append(("ledd2-4", ledd2_idx, len(lines), "lov:sak10§4-1"))
+
+    # Remove original node, its hyperedge, and stale paragraph_index entries
+    if original_id in nodes:
+        del nodes[original_id]
+    original_edge_id = "he:data:dibk-veil-sak10-4-1"
+    hyperedges[:] = [e for e in hyperedges if e["id"] != original_edge_id]
+    for sec_id, doc_list in paragraph_index.items():
+        if original_id in doc_list:
+            doc_list.remove(original_id)
+
+    # Create new nodes and edges
+    created = 0
+    for key, start, end, parent_id in sections_to_create:
+        section_text = "\n".join(lines[start:end]).strip()
+        if not section_text:
+            continue
+
+        node_id = f"data:dibk-veil-sak10-4-1-{key}"
+        label_suffix = _VEIL_41_BOKSTAV_LABELS.get(key, key)
+        label = f"DiBK veiledning SAK10 §4-1 {key}: {label_suffix}"
+
+        # Clean text for snippet
+        clean = re.sub(r'[#*_\[\]()>`]', '', section_text)
+        clean = re.sub(r'\s+', ' ', clean).strip()
+        snippet = smart_snippet(clean)
+
+        nodes[node_id] = {
+            "id": node_id,
+            "type": "guidance",
+            "label": label,
+            "source": source_url,
+            "date": "2026-03-16",
+            "status": "",
+            "text_snippet": snippet,
+            "content_path": content_path,
+        }
+
+        # Create hyperedge linking to parent section
+        edge = {
+            "id": f"he:{node_id}",
+            "document": node_id,
+            "sections": [{"id": parent_id, "relation": "veileder"}],
+            "themes": [],
+            "concepts": [],
+        }
+        hyperedges.append(edge)
+
+        # Update paragraph index
+        if parent_id not in paragraph_index:
+            paragraph_index[parent_id] = []
+        paragraph_index[parent_id].append(node_id)
+
+        created += 1
+
+    print(f"  Veiledning §4-1 split: {created} guidance nodes created "
+          f"(replaced single node)")
+    return created
+
+
 def inject_lovdata_texts(nodes: dict):
     """Load Lovdata section texts and add full_text to law_section nodes.
 
@@ -2751,6 +2995,9 @@ def build_hypergraph():
 
     # --- §20-1 bokstav sub-nodes ---
     inject_bokstav_subnodes(nodes, hyperedges, paragraph_index)
+
+    # --- Split §4-1 veiledning into per-bokstav nodes ---
+    split_veiledning_41(nodes, hyperedges, paragraph_index)
 
     # --- Lovdata full_text injection ---
     inject_lovdata_texts(nodes)
