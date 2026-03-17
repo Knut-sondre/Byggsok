@@ -2878,9 +2878,11 @@ def _inject_single_bokstav_config(
             "section": section,
             "bokstav": letter,
             "parent": parent_id,
-            "label": (f"{law_abbrev} § {section} bokstav {letter}"
-                      if letter != "gen"
-                      else f"{law_abbrev} § {section} (generell)"),
+            "label": (f"{law_abbrev} § {section} (generell)"
+                      if letter == "gen"
+                      else f"{law_abbrev} § {section} {letter}"
+                      if letter.startswith("ledd")
+                      else f"{law_abbrev} § {section} bokstav {letter}"),
             "title": label,
             "chapter": chapter,
             "keywords": keywords.get(letter, []),
