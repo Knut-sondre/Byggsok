@@ -42,8 +42,15 @@ sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 42 filer konvertert til markdown pipe-format.
 dibk-TEK17-kontrollsjekk/ verifisert og slettet.
 
+### Fase 5+6 splitting ferdig (sesjon 25-26) ✅
+Fase 5: 4 store filer (>15k) splittet: tek17§7-4, sak10§12-2, sak10§6-4, sak10§13-6.
+Fase 6: 11 middels filer (8-14k) splittet: tek17§2-2, sak10§6-3, sak10§3-2,
+sak10§19-3, sak10§11-3, sak10§7-2, tek17§11-13, §11-9, §11-14, §15-8, §5-4.
+Spesialtilfelle tek17§5-4 (58 docs) splittet med bokstav a-c.
+Bugfix: _resolve_guidance_target() fikset for ledd-bokstav fallback.
+
 ### Nåværende nøkkeltall
-- Noder: ~2283, Hyperkanter: ~1477, Paragraph index: ~706
+- Noder: ~2343, Hyperkanter: ~1477, Paragraph index: ~780
 - Guidance-noder: 356 splittet + 190 usplittet = 546
 - Eckhoff snittdybde: 3.46
 - §§ med ≥3 kildetyper: 65.4%
@@ -80,7 +87,7 @@ Graftraversering finner dem ikke. Vurder om edges trengs.
 
 ---
 
-## OPPGAVE 1B (DELVIS GJORT): Veiledning-splitting
+## OPPGAVE 1B (FERDIG): Veiledning-splitting
 
 ### Fase 4: Høy impact — ✅ FERDIG (6/6)
 Alle splittet: sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
