@@ -4870,12 +4870,23 @@ def _resolve_guidance_target(
             return candidate
         return parent_id
 
-    # Ledd-bokstav combo (e.g., ledd2-a) → link to parent or gen
+    # Ledd-bokstav combo (e.g., ledd2-a, ledd4-b) → try multiple targets
     if key.startswith("ledd") and "-" in key:
+        # 1. Exact match (e.g., ledd2-a → lov:§X-ledd2-a)
         candidate = f"{parent_id}-{key}"
         if candidate in nodes:
             return candidate
-        # Try gen sub-node
+        # 2. Just the bokstav part (e.g., ledd2-a → lov:§X-a)
+        suffix = key.split("-", 1)[1]
+        bokstav_candidate = f"{parent_id}-{suffix}"
+        if bokstav_candidate in nodes:
+            return bokstav_candidate
+        # 3. Just the ledd part (e.g., ledd4-a → lov:§X-ledd4)
+        ledd_part = key.split("-", 1)[0]
+        ledd_candidate = f"{parent_id}-{ledd_part}"
+        if ledd_candidate in nodes:
+            return ledd_candidate
+        # 4. Fall back to gen
         gen_candidate = f"{parent_id}-gen"
         if gen_candidate in nodes:
             return gen_candidate

@@ -65,7 +65,7 @@
     "hyperedges": 1477,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
-    "paragraph_index_sections": 759
+    "paragraph_index_sections": 780
   },
   "nodes": [
     {
@@ -87275,7 +87275,7 @@
       "document": "data:dibk-veil-sak10-4-3-ledd2-a",
       "sections": [
         {
-          "id": "lov:sak10§4-3-gen",
+          "id": "lov:sak10§4-3-a",
           "relation": "veileder"
         }
       ],
@@ -87287,7 +87287,7 @@
       "document": "data:dibk-veil-sak10-4-3-ledd2-b",
       "sections": [
         {
-          "id": "lov:sak10§4-3-gen",
+          "id": "lov:sak10§4-3-b",
           "relation": "veileder"
         }
       ],
@@ -87299,7 +87299,7 @@
       "document": "data:dibk-veil-sak10-4-3-ledd2-c",
       "sections": [
         {
-          "id": "lov:sak10§4-3-gen",
+          "id": "lov:sak10§4-3-c",
           "relation": "veileder"
         }
       ],
@@ -87311,7 +87311,7 @@
       "document": "data:dibk-veil-sak10-4-3-ledd2-d",
       "sections": [
         {
-          "id": "lov:sak10§4-3-gen",
+          "id": "lov:sak10§4-3-d",
           "relation": "veileder"
         }
       ],
@@ -87483,7 +87483,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-a",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-a",
           "relation": "veileder"
         }
       ],
@@ -87495,7 +87495,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-b",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-b",
           "relation": "veileder"
         }
       ],
@@ -87507,7 +87507,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-c",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-c",
           "relation": "veileder"
         }
       ],
@@ -87519,7 +87519,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-d",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-d",
           "relation": "veileder"
         }
       ],
@@ -87531,7 +87531,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-e",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-e",
           "relation": "veileder"
         }
       ],
@@ -87543,7 +87543,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-f",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-f",
           "relation": "veileder"
         }
       ],
@@ -87555,7 +87555,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-g",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-g",
           "relation": "veileder"
         }
       ],
@@ -87567,7 +87567,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-h",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-h",
           "relation": "veileder"
         }
       ],
@@ -87579,7 +87579,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-i",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-i",
           "relation": "veileder"
         }
       ],
@@ -87591,7 +87591,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-j",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-j",
           "relation": "veileder"
         }
       ],
@@ -87603,7 +87603,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-k",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-k",
           "relation": "veileder"
         }
       ],
@@ -87615,7 +87615,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-l",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-l",
           "relation": "veileder"
         }
       ],
@@ -87627,7 +87627,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-m",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-m",
           "relation": "veileder"
         }
       ],
@@ -87639,7 +87639,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-n",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-n",
           "relation": "veileder"
         }
       ],
@@ -87651,7 +87651,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-o",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-o",
           "relation": "veileder"
         }
       ],
@@ -87663,7 +87663,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-p",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-p",
           "relation": "veileder"
         }
       ],
@@ -87675,7 +87675,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd3-q",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-q",
           "relation": "veileder"
         }
       ],
@@ -87703,7 +87703,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd4-a",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-a",
           "relation": "veileder"
         }
       ],
@@ -87715,7 +87715,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd4-b",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-b",
           "relation": "veileder"
         }
       ],
@@ -87727,7 +87727,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd4-c",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-c",
           "relation": "veileder"
         }
       ],
@@ -87739,7 +87739,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd4-d",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-d",
           "relation": "veileder"
         }
       ],
@@ -87751,7 +87751,7 @@
       "document": "data:dibk-veil-sak10-5-4-ledd4-e",
       "sections": [
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-e",
           "relation": "veileder"
         }
       ],
@@ -87859,7 +87859,7 @@
       "document": "data:dibk-veil-sak10-10-1-ledd2-a",
       "sections": [
         {
-          "id": "lov:sak10§10-1-gen",
+          "id": "lov:sak10§10-1-a",
           "relation": "veileder"
         }
       ],
@@ -87871,7 +87871,7 @@
       "document": "data:dibk-veil-sak10-10-1-ledd2-b",
       "sections": [
         {
-          "id": "lov:sak10§10-1-gen",
+          "id": "lov:sak10§10-1-b",
           "relation": "veileder"
         }
       ],
@@ -87883,7 +87883,7 @@
       "document": "data:dibk-veil-sak10-10-1-ledd2-c",
       "sections": [
         {
-          "id": "lov:sak10§10-1-gen",
+          "id": "lov:sak10§10-1-c",
           "relation": "veileder"
         }
       ],
@@ -87895,7 +87895,7 @@
       "document": "data:dibk-veil-sak10-10-1-ledd2-d",
       "sections": [
         {
-          "id": "lov:sak10§10-1-gen",
+          "id": "lov:sak10§10-1-d",
           "relation": "veileder"
         }
       ],
@@ -91571,7 +91571,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-a",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91583,7 +91583,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-b",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91595,7 +91595,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-c",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91607,7 +91607,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-d",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91619,7 +91619,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-e",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91631,7 +91631,7 @@
       "document": "data:dibk-veil-tek17-15-8-ledd4-f",
       "sections": [
         {
-          "id": "lov:tek17§15-8-gen",
+          "id": "lov:tek17§15-8-ledd4",
           "relation": "veileder"
         }
       ],
@@ -91679,7 +91679,7 @@
       "document": "data:dibk-veil-tek17-5-4-ledd2-a",
       "sections": [
         {
-          "id": "lov:tek17§5-4-gen",
+          "id": "lov:tek17§5-4-a",
           "relation": "veileder"
         }
       ],
@@ -91691,7 +91691,7 @@
       "document": "data:dibk-veil-tek17-5-4-ledd2-b",
       "sections": [
         {
-          "id": "lov:tek17§5-4-gen",
+          "id": "lov:tek17§5-4-b",
           "relation": "veileder"
         }
       ],
@@ -91703,7 +91703,7 @@
       "document": "data:dibk-veil-tek17-5-4-ledd2-c",
       "sections": [
         {
-          "id": "lov:tek17§5-4-gen",
+          "id": "lov:tek17§5-4-c",
           "relation": "veileder"
         }
       ],
@@ -101431,11 +101431,7 @@
       "dok:data:kdd-2024-24-1648",
       "dok:data:kdd-2024-24_1648",
       "dok:data:sak10-id2922478",
-      "dok:data:sak10-id2971041",
-      "data:dibk-veil-sak10-4-3-ledd2-a",
-      "data:dibk-veil-sak10-4-3-ledd2-b",
-      "data:dibk-veil-sak10-4-3-ledd2-c",
-      "data:dibk-veil-sak10-4-3-ledd2-d"
+      "dok:data:sak10-id2971041"
     ],
     "lov:sak10§8-1-gen": [
       "data:dibk-veil-sak10-12-4",
@@ -101512,29 +101508,7 @@
       "dok:data:kdd-2023-23-432-3",
       "dok:data:kdd-2023-23-5655-3",
       "dok:data:sak10-id650376",
-      "dok:data:somb-2015-561",
-      "data:dibk-veil-sak10-5-4-ledd3-a",
-      "data:dibk-veil-sak10-5-4-ledd3-b",
-      "data:dibk-veil-sak10-5-4-ledd3-c",
-      "data:dibk-veil-sak10-5-4-ledd3-d",
-      "data:dibk-veil-sak10-5-4-ledd3-e",
-      "data:dibk-veil-sak10-5-4-ledd3-f",
-      "data:dibk-veil-sak10-5-4-ledd3-g",
-      "data:dibk-veil-sak10-5-4-ledd3-h",
-      "data:dibk-veil-sak10-5-4-ledd3-i",
-      "data:dibk-veil-sak10-5-4-ledd3-j",
-      "data:dibk-veil-sak10-5-4-ledd3-k",
-      "data:dibk-veil-sak10-5-4-ledd3-l",
-      "data:dibk-veil-sak10-5-4-ledd3-m",
-      "data:dibk-veil-sak10-5-4-ledd3-n",
-      "data:dibk-veil-sak10-5-4-ledd3-o",
-      "data:dibk-veil-sak10-5-4-ledd3-p",
-      "data:dibk-veil-sak10-5-4-ledd3-q",
-      "data:dibk-veil-sak10-5-4-ledd4-a",
-      "data:dibk-veil-sak10-5-4-ledd4-b",
-      "data:dibk-veil-sak10-5-4-ledd4-c",
-      "data:dibk-veil-sak10-5-4-ledd4-d",
-      "data:dibk-veil-sak10-5-4-ledd4-e"
+      "dok:data:somb-2015-561"
     ],
     "lov:sak10§10-1-gen": [
       "data:dibk-veil-sak10-10-2",
@@ -101558,10 +101532,6 @@
       "dok:data:kdd-2023-23-5451",
       "dok:data:kdd-2023-23_5451",
       "dok:data:sak10-id2548448",
-      "data:dibk-veil-sak10-10-1-ledd2-a",
-      "data:dibk-veil-sak10-10-1-ledd2-b",
-      "data:dibk-veil-sak10-10-1-ledd2-c",
-      "data:dibk-veil-sak10-10-1-ledd2-d",
       "data:dibk-veil-sak10-10-1-ledd2-e",
       "data:dibk-veil-sak10-10-1-ledd2-f",
       "data:dibk-veil-sak10-10-1-ledd2-g",
@@ -102014,13 +101984,7 @@
       "dok:data:somb-2019-1262"
     ],
     "lov:tek17§15-8-gen": [
-      "dok:data:kdd-2023-23-4688-3",
-      "data:dibk-veil-tek17-15-8-ledd4-a",
-      "data:dibk-veil-tek17-15-8-ledd4-b",
-      "data:dibk-veil-tek17-15-8-ledd4-c",
-      "data:dibk-veil-tek17-15-8-ledd4-d",
-      "data:dibk-veil-tek17-15-8-ledd4-e",
-      "data:dibk-veil-tek17-15-8-ledd4-f"
+      "dok:data:kdd-2023-23-4688-3"
     ],
     "lov:tek17§5-4-gen": [
       "data:ot-prp-45-2007-2008",
@@ -102080,22 +102044,23 @@
       "dok:data:sak10-id3077778",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2017-839",
-      "dok:data:somb-2022-5706",
-      "data:dibk-veil-tek17-5-4-ledd2-a",
-      "data:dibk-veil-tek17-5-4-ledd2-b",
-      "data:dibk-veil-tek17-5-4-ledd2-c"
+      "dok:data:somb-2022-5706"
     ],
     "lov:sak10§4-3-a": [
-      "data:dibk-veil-sak10-4-3-a"
+      "data:dibk-veil-sak10-4-3-a",
+      "data:dibk-veil-sak10-4-3-ledd2-a"
     ],
     "lov:sak10§4-3-b": [
-      "data:dibk-veil-sak10-4-3-b"
+      "data:dibk-veil-sak10-4-3-b",
+      "data:dibk-veil-sak10-4-3-ledd2-b"
     ],
     "lov:sak10§4-3-c": [
-      "data:dibk-veil-sak10-4-3-c"
+      "data:dibk-veil-sak10-4-3-c",
+      "data:dibk-veil-sak10-4-3-ledd2-c"
     ],
     "lov:sak10§4-3-d": [
-      "data:dibk-veil-sak10-4-3-d"
+      "data:dibk-veil-sak10-4-3-d",
+      "data:dibk-veil-sak10-4-3-ledd2-d"
     ],
     "lov:sak10§4-3-e": [
       "data:dibk-veil-sak10-4-3-e"
@@ -102127,17 +102092,77 @@
     "lov:sak10§8-1-ledd6": [
       "data:dibk-veil-sak10-8-1-ledd6"
     ],
+    "lov:sak10§5-4-a": [
+      "data:dibk-veil-sak10-5-4-ledd3-a",
+      "data:dibk-veil-sak10-5-4-ledd4-a"
+    ],
+    "lov:sak10§5-4-b": [
+      "data:dibk-veil-sak10-5-4-ledd3-b",
+      "data:dibk-veil-sak10-5-4-ledd4-b"
+    ],
+    "lov:sak10§5-4-c": [
+      "data:dibk-veil-sak10-5-4-ledd3-c",
+      "data:dibk-veil-sak10-5-4-ledd4-c"
+    ],
+    "lov:sak10§5-4-d": [
+      "data:dibk-veil-sak10-5-4-ledd3-d",
+      "data:dibk-veil-sak10-5-4-ledd4-d"
+    ],
+    "lov:sak10§5-4-e": [
+      "data:dibk-veil-sak10-5-4-ledd3-e",
+      "data:dibk-veil-sak10-5-4-ledd4-e"
+    ],
+    "lov:sak10§5-4-f": [
+      "data:dibk-veil-sak10-5-4-ledd3-f"
+    ],
+    "lov:sak10§5-4-g": [
+      "data:dibk-veil-sak10-5-4-ledd3-g"
+    ],
+    "lov:sak10§5-4-h": [
+      "data:dibk-veil-sak10-5-4-ledd3-h"
+    ],
+    "lov:sak10§5-4-i": [
+      "data:dibk-veil-sak10-5-4-ledd3-i"
+    ],
+    "lov:sak10§5-4-j": [
+      "data:dibk-veil-sak10-5-4-ledd3-j"
+    ],
+    "lov:sak10§5-4-k": [
+      "data:dibk-veil-sak10-5-4-ledd3-k"
+    ],
+    "lov:sak10§5-4-l": [
+      "data:dibk-veil-sak10-5-4-ledd3-l"
+    ],
+    "lov:sak10§5-4-m": [
+      "data:dibk-veil-sak10-5-4-ledd3-m"
+    ],
+    "lov:sak10§5-4-n": [
+      "data:dibk-veil-sak10-5-4-ledd3-n"
+    ],
+    "lov:sak10§5-4-o": [
+      "data:dibk-veil-sak10-5-4-ledd3-o"
+    ],
+    "lov:sak10§5-4-p": [
+      "data:dibk-veil-sak10-5-4-ledd3-p"
+    ],
+    "lov:sak10§5-4-q": [
+      "data:dibk-veil-sak10-5-4-ledd3-q"
+    ],
     "lov:sak10§10-1-a": [
-      "data:dibk-veil-sak10-10-1-a"
+      "data:dibk-veil-sak10-10-1-a",
+      "data:dibk-veil-sak10-10-1-ledd2-a"
     ],
     "lov:sak10§10-1-b": [
-      "data:dibk-veil-sak10-10-1-b"
+      "data:dibk-veil-sak10-10-1-b",
+      "data:dibk-veil-sak10-10-1-ledd2-b"
     ],
     "lov:sak10§10-1-c": [
-      "data:dibk-veil-sak10-10-1-c"
+      "data:dibk-veil-sak10-10-1-c",
+      "data:dibk-veil-sak10-10-1-ledd2-c"
     ],
     "lov:sak10§10-1-d": [
-      "data:dibk-veil-sak10-10-1-d"
+      "data:dibk-veil-sak10-10-1-d",
+      "data:dibk-veil-sak10-10-1-ledd2-d"
     ],
     "lov:sak10§16-1-a": [
       "data:dibk-veil-sak10-16-1-a",
@@ -102697,6 +102722,14 @@
     "lov:tek17§15-8-ledd3": [
       "data:dibk-veil-tek17-15-8-ledd3"
     ],
+    "lov:tek17§15-8-ledd4": [
+      "data:dibk-veil-tek17-15-8-ledd4-a",
+      "data:dibk-veil-tek17-15-8-ledd4-b",
+      "data:dibk-veil-tek17-15-8-ledd4-c",
+      "data:dibk-veil-tek17-15-8-ledd4-d",
+      "data:dibk-veil-tek17-15-8-ledd4-e",
+      "data:dibk-veil-tek17-15-8-ledd4-f"
+    ],
     "lov:tek17§15-8-ledd5": [
       "data:dibk-veil-tek17-15-8-ledd5"
     ],
@@ -102705,6 +102738,15 @@
     ],
     "lov:tek17§5-4-ledd2": [
       "data:dibk-veil-tek17-5-4-ledd2"
+    ],
+    "lov:tek17§5-4-a": [
+      "data:dibk-veil-tek17-5-4-ledd2-a"
+    ],
+    "lov:tek17§5-4-b": [
+      "data:dibk-veil-tek17-5-4-ledd2-b"
+    ],
+    "lov:tek17§5-4-c": [
+      "data:dibk-veil-tek17-5-4-ledd2-c"
     ]
   }
 }
