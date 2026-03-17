@@ -2153,20 +2153,21 @@ class HypergraphQuery:
                 confidence = min(channels, 3) * 0.5
                 fused_scores[dk] += base_boost * confidence
 
-        # ── §20-1 bokstav sub-node boosting (level-1 + level-2) ──
-        # When §20-1 is among classified sections and keywords are available,
-        # identify which bokstav sub-nodes match the query. Documents linked
-        # to matching sub-nodes get boosted; docs on gen sub-node always boosted.
-        # Level-2: within bokstav a, further boost docs matching a-sub-category.
-        _PARENT_20_1 = "lov:pbl§20-1"
-        if _PARENT_20_1 in section_ids and keywords:
-            parent_node = self._nodes_by_id.get(_PARENT_20_1, {})
-            sub_node_ids_20_1 = parent_node.get("sub_nodes", [])
-            if sub_node_ids_20_1:
+        # ── Bokstav sub-node boosting (generalized for all sections with sub_nodes) ──
+        # For any classified section that has sub_nodes, match keywords against
+        # sub-node keywords to boost relevant documents and demote irrelevant ones.
+        # Level-2: if a matched sub-node itself has sub_nodes, apply additional boost.
+        if keywords:
+            kw_lower = {kw.lower() for kw in keywords}
+            for parent_section_id in section_ids:
+                parent_node = self._nodes_by_id.get(parent_section_id, {})
+                sub_node_ids_list = parent_node.get("sub_nodes", [])
+                if not sub_node_ids_list:
+                    continue
+
                 # Match keywords against sub-node keywords
-                kw_lower = {kw.lower() for kw in keywords}
                 matched_subs = set()
-                for sub_id in sub_node_ids_20_1:
+                for sub_id in sub_node_ids_list:
                     sub_node = self._nodes_by_id.get(sub_id, {})
                     sub_kws = sub_node.get("keywords", [])
                     bokstav = sub_node.get("bokstav", "")
@@ -2180,11 +2181,11 @@ class HypergraphQuery:
                             matched_subs.add(sub_id)
                             break
 
-                if matched_subs and len(matched_subs) < len(sub_node_ids_20_1):
+                if matched_subs and len(matched_subs) < len(sub_node_ids_list):
                     # Build sets of doc dedup-keys per sub-node
                     matched_docs = set()
-                    unmatched_only_docs = set()  # docs ONLY in non-matching subs
-                    for sub_id in sub_node_ids_20_1:
+                    unmatched_only_docs = set()
+                    for sub_id in sub_node_ids_list:
                         sub_docs = {
                             self._dedup_key(d)
                             for d in self._paragraph_index.get(sub_id, [])
@@ -2193,7 +2194,6 @@ class HypergraphQuery:
                             matched_docs.update(sub_docs)
                         else:
                             unmatched_only_docs.update(sub_docs)
-                    # Remove from unmatched any doc also in matched
                     unmatched_only_docs -= matched_docs
 
                     # Boost matched, mildly demote unmatched-only
@@ -2201,64 +2201,66 @@ class HypergraphQuery:
                     demoted = 0
                     for dk in matched_docs:
                         if dk in fused_scores:
-                            fused_scores[dk] *= 1.25  # Boost by 25%
+                            fused_scores[dk] *= 1.25
                             boosted += 1
                     for dk in unmatched_only_docs:
                         if dk in fused_scores:
-                            fused_scores[dk] *= 0.80  # Mild demotion
+                            fused_scores[dk] *= 0.80
                             demoted += 1
 
                     logger.info(
-                        "§20-1 sub-node boost: %d matched subs, "
+                        "%s sub-node boost: %d matched subs, "
                         "%d docs boosted, %d docs demoted",
-                        len(matched_subs), boosted, demoted,
+                        parent_section_id, len(matched_subs), boosted, demoted,
                     )
 
-                # ── Level-2: bokstav a sub-category boosting ──
-                _A_NODE = "lov:pbl§20-1-a"
-                if _A_NODE in matched_subs:
-                    a_node = self._nodes_by_id.get(_A_NODE, {})
-                    a_sub_ids = a_node.get("sub_nodes", [])
-                    if a_sub_ids:
-                        matched_a_subs = set()
-                        for a_sub_id in a_sub_ids:
-                            a_sub_node = self._nodes_by_id.get(a_sub_id, {})
-                            a_sub_kws = a_sub_node.get("keywords", [])
-                            for skw in a_sub_kws:
-                                if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
-                                    matched_a_subs.add(a_sub_id)
-                                    break
+                # ── Level-2: sub-category boosting within matched sub-nodes ──
+                for matched_sub_id in matched_subs:
+                    level2_node = self._nodes_by_id.get(matched_sub_id, {})
+                    level2_sub_ids = level2_node.get("sub_nodes", [])
+                    if not level2_sub_ids:
+                        continue
 
-                        if matched_a_subs and len(matched_a_subs) < len(a_sub_ids):
-                            a_matched_docs = set()
-                            a_unmatched_docs = set()
-                            for a_sub_id in a_sub_ids:
-                                a_sub_docs = {
-                                    self._dedup_key(d)
-                                    for d in self._paragraph_index.get(a_sub_id, [])
-                                }
-                                if a_sub_id in matched_a_subs:
-                                    a_matched_docs.update(a_sub_docs)
-                                else:
-                                    a_unmatched_docs.update(a_sub_docs)
-                            a_unmatched_docs -= a_matched_docs
+                    matched_l2_subs = set()
+                    for l2_sub_id in level2_sub_ids:
+                        l2_node = self._nodes_by_id.get(l2_sub_id, {})
+                        l2_kws = l2_node.get("keywords", [])
+                        for skw in l2_kws:
+                            if any(skw.lower() in kw or kw in skw.lower() for kw in kw_lower):
+                                matched_l2_subs.add(l2_sub_id)
+                                break
 
-                            a_boosted = 0
-                            a_demoted = 0
-                            for dk in a_matched_docs:
-                                if dk in fused_scores:
-                                    fused_scores[dk] *= 1.20  # Additional 20% boost
-                                    a_boosted += 1
-                            for dk in a_unmatched_docs:
-                                if dk in fused_scores:
-                                    fused_scores[dk] *= 0.85  # Mild demotion
-                                    a_demoted += 1
+                    if matched_l2_subs and len(matched_l2_subs) < len(level2_sub_ids):
+                        l2_matched_docs = set()
+                        l2_unmatched_docs = set()
+                        for l2_sub_id in level2_sub_ids:
+                            l2_docs = {
+                                self._dedup_key(d)
+                                for d in self._paragraph_index.get(l2_sub_id, [])
+                            }
+                            if l2_sub_id in matched_l2_subs:
+                                l2_matched_docs.update(l2_docs)
+                            else:
+                                l2_unmatched_docs.update(l2_docs)
+                        l2_unmatched_docs -= l2_matched_docs
 
-                            logger.info(
-                                "§20-1-a level-2 boost: %d matched a-subs, "
-                                "%d docs boosted, %d docs demoted",
-                                len(matched_a_subs), a_boosted, a_demoted,
-                            )
+                        l2_boosted = 0
+                        l2_demoted = 0
+                        for dk in l2_matched_docs:
+                            if dk in fused_scores:
+                                fused_scores[dk] *= 1.20
+                                l2_boosted += 1
+                        for dk in l2_unmatched_docs:
+                            if dk in fused_scores:
+                                fused_scores[dk] *= 0.85
+                                l2_demoted += 1
+
+                        logger.info(
+                            "%s level-2 boost: %d matched l2-subs, "
+                            "%d docs boosted, %d docs demoted",
+                            matched_sub_id, len(matched_l2_subs),
+                            l2_boosted, l2_demoted,
+                        )
 
         # ── Multi-section overlap bonus ──
         # Documents linked to multiple queried sections via the paragraph index

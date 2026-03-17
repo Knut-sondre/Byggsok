@@ -1862,6 +1862,7 @@ def inject_law_structure(structure: dict, nodes: dict, paragraph_index: dict):
     return chapter_count, section_count_new
 
 
+# ── PBL §20-1 bokstav labels/keywords ──
 _BOKSTAV_LABELS = {
     "a": "oppføring, tilbygg, påbygg, underbygg, plassering",
     "b": "vesentlig endring eller reparasjon",
@@ -1945,23 +1946,84 @@ _BOKSTAV_A_SUB_KEYWORDS = {
                    "birøkt", "bikasse"],
 }
 
+# ── SAK10 §4-1 bokstav labels/keywords ──
+_SAK10_41_BOKSTAV_LABELS = {
+    "a": "frittliggende bygning ≤ 50 m² (ikke beboelse)",
+    "b": "tilbygg ≤ 15 m²",
+    "c": "frittliggende byggverk jordbruk/skogbruk ≤ 15 m²",
+    "d": "terrasser ≤ 1,0 m høyde",
+    "e": "mindre tiltak i eksisterende byggverk",
+    "f": "mindre tiltak utendørs",
+    "gen": "generelt om unntak fra søknadsplikt (tverrgående)",
+}
 
-def inject_bokstav_subnodes(
-    nodes: dict, hyperedges: list, paragraph_index: dict
+_SAK10_41_BOKSTAV_KEYWORDS = {
+    "a": ["frittliggende bygning", "garasje", "bod", "uthus", "anneks",
+           "naust", "sjøbod", "mikrohus", "50 m2", "50 m²",
+           "frittliggende", "mønehøyde", "gesimshøyde"],
+    "b": ["tilbygg", "15 m2", "15 m²", "understøttet"],
+    "c": ["jordbruk", "skogbruk", "reindrift", "driftsbygning",
+           "landbruk"],
+    "d": ["terrasse", "rekkverk", "fasadeliv"],
+    "e": ["ikke-bærende vegg", "våtrom", "ildsted", "branncelle",
+           "installasjon", "reparasjon"],
+    "f": ["levegg", "skjermvegg", "innhegning", "forstøtningsmur",
+           "antenne", "parabolantenne", "småcellebasestasjon",
+           "solcelle", "solenergianlegg", "graving", "kabler",
+           "drenering", "intern veg", "biloppstillingsplass",
+           "skilt", "reklame", "fylling", "planering"],
+    "gen": ["unntak", "søknadsplikt", "søknadsfritak"],
+}
+
+# ── Generalized bokstav config per section ──
+# Each entry: (parent_id, law_id, section, chapter_id, mapping_file,
+#              labels, keywords, sub_labels, sub_keywords)
+_BOKSTAV_CONFIGS = [
+    {
+        "parent_id": "lov:pbl§20-1",
+        "law": "pbl",
+        "section": "20-1",
+        "chapter": "kap:pbl-20",
+        "mapping_file": "pbl_20_1_bokstav_mapping.yaml",
+        "labels": _BOKSTAV_LABELS,
+        "keywords": _BOKSTAV_KEYWORDS,
+        "sub_labels": {"a": _BOKSTAV_A_SUB_LABELS},
+        "sub_keywords": {"a": _BOKSTAV_A_SUB_KEYWORDS},
+    },
+    {
+        "parent_id": "lov:sak10§4-1",
+        "law": "sak10",
+        "section": "4-1",
+        "chapter": "kap:sak10-4",
+        "mapping_file": "sak10_4_1_bokstav_mapping.yaml",
+        "labels": _SAK10_41_BOKSTAV_LABELS,
+        "keywords": _SAK10_41_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+]
+
+
+def _inject_single_bokstav_config(
+    config: dict, nodes: dict, edges_by_doc: dict, paragraph_index: dict
 ) -> int:
-    """Create §20-1 bokstav sub-nodes and link documents to them.
-
-    Reads data/pbl_20_1_bokstav_mapping.yaml for doc→bokstav mapping.
-    Creates sub-nodes (type=law_section_sub) for each bokstav.
-    For bokstav a, also creates level-2 sub-nodes (a:oppforing etc.).
-    Adds sub-node section refs to document hyperedges.
-    Updates paragraph_index with sub-node entries.
+    """Inject bokstav sub-nodes for a single section config.
 
     Returns number of sub-node edges created.
     """
-    mapping_path = DATA_DIR / "pbl_20_1_bokstav_mapping.yaml"
+    parent_id = config["parent_id"]
+    law = config["law"]
+    section = config["section"]
+    chapter = config["chapter"]
+    labels = config["labels"]
+    keywords = config["keywords"]
+    sub_labels_map = config.get("sub_labels", {})
+    sub_keywords_map = config.get("sub_keywords", {})
+
+    # Load mapping file
+    mapping_path = DATA_DIR / config["mapping_file"]
     if not mapping_path.exists():
-        print("  WARN: pbl_20_1_bokstav_mapping.yaml not found, skipping §20-1 sub-nodes",
+        print(f"  WARN: {config['mapping_file']} not found, skipping {parent_id} sub-nodes",
               file=sys.stderr)
         return 0
 
@@ -1971,61 +2033,64 @@ def inject_bokstav_subnodes(
     if not mapping:
         return 0
 
-    parent_id = "lov:pbl§20-1"
     parent_node = nodes.get(parent_id)
     if not parent_node:
-        print("  WARN: lov:pbl§20-1 node not found, skipping sub-nodes",
+        print(f"  WARN: {parent_id} node not found, skipping sub-nodes",
               file=sys.stderr)
         return 0
 
-    # Build edges-by-doc index
-    edges_by_doc = {}
-    for edge in hyperedges:
-        edges_by_doc[edge["document"]] = edge
+    law_abbrev = {"pbl": "pbl.", "sak10": "SAK10", "tek17": "TEK17"}.get(law, law)
 
-    # Create level-1 sub-nodes (bokstav a-n + gen)
+    # Create level-1 sub-nodes
     sub_node_ids = []
-    for letter, label in _BOKSTAV_LABELS.items():
-        sub_id = f"lov:pbl§20-1-{letter}"
+    for letter, label in labels.items():
+        sub_id = f"{parent_id}-{letter}"
         sub_node_ids.append(sub_id)
         nodes[sub_id] = {
             "id": sub_id,
             "type": "law_section_sub",
-            "law": "pbl",
-            "section": "20-1",
+            "law": law,
+            "section": section,
             "bokstav": letter,
             "parent": parent_id,
-            "label": f"pbl. § 20-1 bokstav {letter}" if letter != "gen" else "pbl. § 20-1 (generell)",
+            "label": (f"{law_abbrev} § {section} bokstav {letter}"
+                      if letter != "gen"
+                      else f"{law_abbrev} § {section} (generell)"),
             "title": label,
-            "chapter": "kap:pbl-20",
-            "keywords": _BOKSTAV_KEYWORDS.get(letter, []),
-            "has_documents": False,  # Updated below
-        }
-
-    # Create level-2 sub-nodes for bokstav a
-    a_sub_node_ids = []
-    a_parent_id = "lov:pbl§20-1-a"
-    for sub_key, sub_label in _BOKSTAV_A_SUB_LABELS.items():
-        sub_id = f"lov:pbl§20-1-a-{sub_key}"
-        a_sub_node_ids.append(sub_id)
-        nodes[sub_id] = {
-            "id": sub_id,
-            "type": "law_section_sub",
-            "law": "pbl",
-            "section": "20-1",
-            "bokstav": "a",
-            "sub_category": sub_key,
-            "parent": a_parent_id,
-            "label": f"pbl. § 20-1 a — {sub_label}",
-            "title": sub_label,
-            "chapter": "kap:pbl-20",
-            "keywords": _BOKSTAV_A_SUB_KEYWORDS.get(sub_key, []),
+            "chapter": chapter,
+            "keywords": keywords.get(letter, []),
             "has_documents": False,
         }
 
-    # Update parent nodes with sub-node lists
+    # Create level-2 sub-nodes (e.g., bokstav a → a:oppforing, a:tilbygg)
+    all_level2_ids = []
+    for bokstav_key, sub_labels in sub_labels_map.items():
+        bokstav_parent_id = f"{parent_id}-{bokstav_key}"
+        level2_ids = []
+        sub_kws = sub_keywords_map.get(bokstav_key, {})
+        for sub_key, sub_label in sub_labels.items():
+            sub_id = f"{parent_id}-{bokstav_key}-{sub_key}"
+            level2_ids.append(sub_id)
+            all_level2_ids.append(sub_id)
+            nodes[sub_id] = {
+                "id": sub_id,
+                "type": "law_section_sub",
+                "law": law,
+                "section": section,
+                "bokstav": bokstav_key,
+                "sub_category": sub_key,
+                "parent": bokstav_parent_id,
+                "label": f"{law_abbrev} § {section} {bokstav_key} — {sub_label}",
+                "title": sub_label,
+                "chapter": chapter,
+                "keywords": sub_kws.get(sub_key, []),
+                "has_documents": False,
+            }
+        if bokstav_parent_id in nodes:
+            nodes[bokstav_parent_id]["sub_nodes"] = sorted(level2_ids)
+
+    # Update parent node with sub-node list
     parent_node["sub_nodes"] = sorted(sub_node_ids)
-    nodes[a_parent_id]["sub_nodes"] = sorted(a_sub_node_ids)
 
     # Link documents to sub-nodes
     edges_created = 0
@@ -2050,13 +2115,13 @@ def inject_bokstav_subnodes(
         for letter_entry in letters:
             letter_entry = str(letter_entry)
 
-            # Parse "a:sub_category" format for level-2 sub-nodes
-            if ":" in letter_entry and letter_entry.startswith("a:"):
-                sub_cat = letter_entry.split(":", 1)[1]
-                # Link to both level-1 (bokstav a) and level-2 (a-sub_cat)
-                targets = [a_parent_id, f"lov:pbl§20-1-a-{sub_cat}"]
+            # Parse "X:sub_category" format for level-2 sub-nodes
+            if ":" in letter_entry:
+                bokstav_key, sub_cat = letter_entry.split(":", 1)
+                bokstav_parent = f"{parent_id}-{bokstav_key}"
+                targets = [bokstav_parent, f"{parent_id}-{bokstav_key}-{sub_cat}"]
             else:
-                targets = [f"lov:pbl§20-1-{letter_entry}"]
+                targets = [f"{parent_id}-{letter_entry}"]
 
             for sub_id in targets:
                 if sub_id not in nodes:
@@ -2076,20 +2141,44 @@ def inject_bokstav_subnodes(
                 nodes[sub_id]["has_documents"] = True
 
     # Sort paragraph_index entries
-    all_sub_ids = sub_node_ids + a_sub_node_ids
-    for sub_id in all_sub_ids:
+    all_ids = sub_node_ids + all_level2_ids
+    for sub_id in all_ids:
         if sub_id in paragraph_index:
             paragraph_index[sub_id] = sorted(set(paragraph_index[sub_id]))
 
     # Stats
     sub_with_docs = sum(1 for sid in sub_node_ids if nodes[sid].get("has_documents"))
-    a_sub_with_docs = sum(1 for sid in a_sub_node_ids if nodes[sid].get("has_documents"))
-    print(f"  §20-1 bokstav sub-nodes: {len(sub_node_ids)} created, "
+    level2_with_docs = sum(1 for sid in all_level2_ids if nodes[sid].get("has_documents"))
+    section_label = f"§{section}"
+    print(f"  {section_label} bokstav sub-nodes: {len(sub_node_ids)} created, "
           f"{sub_with_docs} with documents, {edges_created} edges added")
-    print(f"  §20-1-a level-2 sub-nodes: {len(a_sub_node_ids)} created, "
-          f"{a_sub_with_docs} with documents")
+    if all_level2_ids:
+        print(f"  {section_label} level-2 sub-nodes: {len(all_level2_ids)} created, "
+              f"{level2_with_docs} with documents")
 
     return edges_created
+
+
+def inject_bokstav_subnodes(
+    nodes: dict, hyperedges: list, paragraph_index: dict
+) -> int:
+    """Create bokstav sub-nodes for all configured sections.
+
+    Iterates over _BOKSTAV_CONFIGS and creates sub-nodes for each.
+    Returns total number of sub-node edges created.
+    """
+    # Build edges-by-doc index (shared across configs)
+    edges_by_doc = {}
+    for edge in hyperedges:
+        edges_by_doc[edge["document"]] = edge
+
+    total_edges = 0
+    for config in _BOKSTAV_CONFIGS:
+        total_edges += _inject_single_bokstav_config(
+            config, nodes, edges_by_doc, paragraph_index
+        )
+
+    return total_edges
 
 
 def inject_lovdata_texts(nodes: dict):
