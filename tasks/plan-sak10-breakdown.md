@@ -1,4 +1,4 @@
-# Plan: SAK10 oppdeling etter ledd, bokstav og nummererte punkter
+# Plan: SAK10/TEK17 oppdeling etter ledd og bokstav
 
 > **Status**: Planlagt
 > **Branch**: `claude/plan-sak-10-breakdown-Mhyxl`
@@ -135,40 +135,17 @@ def _split_by_bokstav(text: str, config: dict) -> list[dict]:
     """
 ```
 
-### 4B. Nummer-splitting (`1.`, `2.`, `3.`, ...)
+### ~~4B. Nummer-splitting~~ (UTGÅR)
 
-**Brukes for:** §16-1 (primær), TEK17 §1-3, §7-3, §7-2
-
-**Mønster:**
-
-```markdown
-1. Søknad om tillatelse til tiltak ...
-
-2. Søknad om tillatelse til tiltak ...
-```
-
-**Splitting-strategi:**
-
-1. **Regex**: `^\d+\.\s+` (tall + punktum ved linjestart)
-2. **Kontekst**: Nummerpunkter er ofte underpunkter under en bokstav
-   (sekundær splitting), men for §16-1 er de primærstruktur
-3. **Nøkkel**: Bruk nummer som ID-suffiks: `lov:sak10§16-1-1`, `-2`, etc.
-
-**Utfordring:** Nummererte lister forekommer også i løpende tekst.
-Må filtrere på kontekst — kun nummererte punkter som representerer
-forskriftens struktur (ikke eksempler eller lister i veiledningen).
-
-**Løsning:**
-
-```python
-def _split_by_nummer(text: str, config: dict) -> list[dict]:
-    """Split på nummererte punkter.
-
-    Config:
-        min_items: int  (minimum antall for å gjenkjenne som struktur)
-        parent_bokstav: str | None  (hvis under en bokstav)
-    """
-```
+> **Konklusjon (2026-03-17):** Analyse av TEK17-filene viser at begge
+> forskrifter bruker **samme hierarki**: ledd → bokstav → (nummer).
+> Nummererte punkter i TEK17 (f.eks. sikkerhetsklasser F1/F2/F3 i §7-2)
+> er informasjonsinnhold i tabellform innenfor et ledd — ikke
+> hierarkiske strukturpunkter på linje med bokstaver.
+>
+> Nummer-splitting som egen strategi utgår. Nummererte underpunkter
+> innenfor en bokstav beholdes inline i bokstavens tekst-segment
+> (som allerede gjøres for §4-1 bokstav e og f).
 
 ### 4C. Header-splitting (`## `, `### `, `#### `)
 
@@ -294,7 +271,7 @@ _VEILEDNING_SPLIT_CONFIGS = [
     {
         "file": "data/veileder/sak10/sak10-16-1.md",
         "parent_id": "lov:sak10§16-1",
-        "strategy": "bokstav",    # Primær: bokstav a-h
+        "strategy": "bokstav",
         "pattern": "paren",
         "bokstaver": "a-h",
     },
@@ -308,7 +285,7 @@ _VEILEDNING_SPLIT_CONFIGS = [
             # ... etc
         ],
     },
-    # Fase 3: Lavere prioritet
+    # Fase 3a: Lavere prioritet SAK10
     {
         "file": "data/veileder/sak10/sak10-12-3.md",
         "parent_id": "lov:sak10§12-3",
@@ -321,7 +298,49 @@ _VEILEDNING_SPLIT_CONFIGS = [
         "parent_id": "lov:sak10§11-1",
         "strategy": "bokstav",
         "pattern": "paren",
-        "bokstaver": "a-c",       # 3 deler
+        "bokstaver": "a-c",
+    },
+    # Fase 3b: TEK17 — samme bokstav-parser som SAK10
+    {
+        "file": "data/veileder/tek17/tek17-1-2.md",
+        "parent_id": "lov:tek17§1-2",
+        "strategy": "bokstav",
+        "pattern": "paren",
+        "bokstaver": "a-q",
+    },
+    {
+        "file": "data/veileder/tek17/tek17-11-12.md",
+        "parent_id": "lov:tek17§11-12",
+        "strategy": "bokstav",
+        "pattern": "paren",
+        "bokstaver": "a-e",
+    },
+    {
+        "file": "data/veileder/tek17/tek17-12-6.md",
+        "parent_id": "lov:tek17§12-6",
+        "strategy": "bokstav",
+        "pattern": "paren",
+        "bokstaver": "a-j",
+    },
+    {
+        "file": "data/veileder/tek17/tek17-1-3.md",
+        "parent_id": "lov:tek17§1-3",
+        "strategy": "bokstav",
+        "pattern": "paren",
+        "bokstaver": "a-n",
+    },
+    # TEK17 unntak — header-splitting (ikke bokstav-struktur)
+    {
+        "file": "data/veileder/tek17/tek17-11-8.md",
+        "parent_id": "lov:tek17§11-8",
+        "strategy": "headers",
+        "level": 4,
+    },
+    {
+        "file": "data/veileder/tek17/tek17-11-17.md",
+        "parent_id": "lov:tek17§11-17",
+        "strategy": "headers",
+        "level": 4,
     },
 ]
 ```
@@ -342,8 +361,6 @@ def split_veiledning(config: dict, nodes: dict, edges: dict) -> None:
 
     if strategy == "bokstav":
         sections = _split_by_bokstav(text, config)
-    elif strategy == "nummer":
-        sections = _split_by_nummer(text, config)
     elif strategy == "headers":
         sections = _split_by_headers(text, config)
     elif strategy == "ledd":
@@ -460,12 +477,17 @@ dok:data:kdd-2023-23-5678-4:
 
 ### Fase 0: Infrastruktur (generalisert system)
 
+> **Forenklet**: Kun 3 strategier trengs — bokstav (SAK10+TEK17),
+> headers (TEK17 §11-8/§11-17) og ledd (SAK10 §13-5).
+> Nummer-splitting utgår som egen strategi.
+
 | # | Oppgave | Estimert arbeid |
 |---|---------|-----------------|
-| 0.1 | Implementer `_split_by_bokstav()` parser | Middels |
-| 0.2 | Implementer generalisert `split_veiledning()` dispatcher | Middels |
-| 0.3 | Oppdater `_load_guidance_text()` for sub-node-aware loading | Liten |
-| 0.4 | Test med §4-1 (verifiser at generalisert system matcher spesialkode) | Liten |
+| 0.1 | Implementer `_split_by_bokstav()` parser (felles SAK10+TEK17) | Middels |
+| 0.2 | Implementer `_split_by_headers()` parser (kun 2 TEK17-filer) | Liten |
+| 0.3 | Implementer generalisert `split_veiledning()` dispatcher | Middels |
+| 0.4 | Oppdater `_load_guidance_text()` for sub-node-aware loading | Liten |
+| 0.5 | Test med §4-1 (verifiser at generalisert system matcher spesialkode) | Liten |
 
 ### Fase 1: Høy brukerverdi (3 paragrafer)
 
@@ -493,21 +515,23 @@ dok:data:kdd-2023-23-5678-4:
 | 2.4 | SAK10 §12-3 | 11k | Bokstav | Ansvarsrett |
 | 2.5 | SAK10 §11-1 | 14k | Bokstav | Tiltaksklasser |
 
-### Fase 3: TEK17 (lavere prioritet for denne planen)
+### Fase 3: TEK17 (samme parser som SAK10)
 
-TEK17-filer bruker andre mønstre (headers, tabeller) og bør
-behandles separat. Nevnes her for fullstendighet:
+> **Forenklet (2026-03-17):** TEK17 bruker **samme hierarki** som SAK10:
+> ledd → bokstav. Den samme `_split_by_bokstav()`-parseren fungerer
+> for begge forskrifter. Kun §11-8 og §11-17 trenger header-splitting
+> som egen strategi (markdown-overskrifter, ikke bokstav-struktur).
 
-| # | Paragraf | Tegn | Strategi |
-|---|----------|------|----------|
-| 3.1 | TEK17 §11-8 | 25k | Headers (38 deler) |
-| 3.2 | TEK17 §11-12 | 21k | Bokstav a-e |
-| 3.3 | TEK17 §7-3 | 29k | Nummer S1/S2/S3 |
-| 3.4 | TEK17 §7-2 | 14k | Nummer S1/S2/S3 |
-| 3.5 | TEK17 §1-3 | 13k | Nummer (29 definisjoner) |
-| 3.6 | TEK17 §1-2 | 11k | Bokstav a-q |
-| 3.7 | TEK17 §11-17 | 16k | Headers (16 deler) |
-| 3.8 | TEK17 §12-6 | 10k | Bokstav a-j |
+| # | Paragraf | Tegn | Strategi | Merknad |
+|---|----------|------|----------|---------|
+| 3.1 | TEK17 §1-2 | 11k | Bokstav a-q | Samme parser som SAK10 |
+| 3.2 | TEK17 §11-12 | 21k | Bokstav a-e | Samme parser som SAK10 |
+| 3.3 | TEK17 §12-6 | 10k | Bokstav a-j | Samme parser som SAK10 |
+| 3.4 | TEK17 §1-3 | 13k | Bokstav a-n | Definisjoner, bokstav-struktur |
+| 3.5 | TEK17 §7-2 | 14k | Bokstav | Sikkerhetsklasser er tabelldata, ikke hierarki |
+| 3.6 | TEK17 §7-3 | 29k | Bokstav | Sikkerhetsklasser er tabelldata, ikke hierarki |
+| 3.7 | TEK17 §11-8 | 25k | Headers (38 deler) | Unntak — bruker markdown-overskrifter |
+| 3.8 | TEK17 §11-17 | 16k | Headers (16 deler) | Unntak — bruker markdown-overskrifter |
 
 ---
 
