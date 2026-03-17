@@ -3737,6 +3737,82 @@ _VEILEDNING_SPLIT_CONFIGS = [
             "ledd7": "Sjuende ledd — campingplasser",
         },
     },
+    # === Phase 5: Large files, few documents (>15k chars, 0-2 docs) ===
+    # --- TEK17 §7-4: Fjellskred/flodbølge unntaksbestemmelse (19.6k, 0 docs) ---
+    {
+        "parent_id": "lov:tek17§7-4",
+        "law": "tek17",
+        "section": "7-4",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+        "labels": {
+            "ledd1": "Første ledd — vilkår for utbygging i fareområde",
+            "a": "Bokstav a — arealplan, alternative areal, samfunnsmessig betydning",
+            "b": "Bokstav b — beredskapssystem, overvåking, varsling, evakuering",
+            "ledd2": "Andre ledd — forenklet prosedyre (≤1/1000 sannsynlighet)",
+            "ledd3": "Tredje ledd — mindre tilbygg/påbygg eksisterende byggverk",
+            "ledd4": "Fjerde ledd — midlertidige brakkerigger",
+        },
+    },
+    # --- SAK10 §12-2: Ansvarlig søkers ansvar (18.5k, 2 docs) ---
+    {
+        "parent_id": "lov:sak10§12-2",
+        "law": "sak10",
+        "section": "12-2",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+        "labels": {
+            "intro": "Innledning — ansvarlig søkers ansvar og koordinering",
+            "a": "Bokstav a — forhåndskonferanse",
+            "b": "Bokstav b — nabovarsling og merknader",
+            "c": "Bokstav c — søknadsdokumentasjon og gjennomføringsplan",
+            "d": "Bokstav d — ansvarsretter og underskrifter",
+            "e": "Bokstav e — avfallsplan og miljøkartlegging",
+            "f": "Bokstav f — sikringstiltak (§ 28-2)",
+            "g": "Bokstav g — samordning av foretak",
+            "h": "Bokstav h — videreformidle tillatelser/pålegg",
+            "i": "Bokstav i — sluttkontroll og samsvarserklæringer",
+            "j": "Bokstav j — ferdigattest (§ 8-1)",
+            "k": "Bokstav k — midlertidig brukstillatelse",
+            "l": "Bokstav l — tilrettelegging for tilsyn",
+            "m": "Bokstav m — FDV-dokumentasjon (§ 8-2)",
+            "n": "Bokstav n — klimagassregnskap (TEK17 § 17-1)",
+        },
+    },
+    # --- SAK10 §6-4: Rammetillatelse (17.1k, 2 docs) ---
+    {
+        "parent_id": "lov:sak10§6-4",
+        "law": "sak10",
+        "section": "6-4",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+        "labels": {
+            "intro": "Innledning — rammetillatelse, trinnvis søknad",
+            "ledd1": "Første ledd — minimumskrav for rammetillatelse",
+            "a": "Bokstav a — tiltakets art og formål",
+            "b": "Bokstav b — størrelse, bruksenheter, grad av utnytting",
+            "c": "Bokstav c — plangrunnlag",
+            "d": "Bokstav d — form, plassering, utforming",
+            "e": "Bokstav e — sikkerhet mot fare",
+            "f": "Bokstav f — utvalgte naturtyper",
+            "g": "Bokstav g — veg, vann, avløp",
+            "h": "Bokstav h — dispensasjon",
+            "i": "Bokstav i — naboforhold",
+            "ledd2": "Andre ledd — ytterligere forhold, ansvar ved rammetillatelse",
+        },
+    },
+    # --- SAK10 §13-6: Tilbaketrekking av sentral godkjenning (15.7k, 0 docs) ---
+    {
+        "parent_id": "lov:sak10§13-6",
+        "law": "sak10",
+        "section": "13-6",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+        "labels": {
+            "intro": "Innledning — tilbaketrekking av sentral godkjenning",
+            "ledd1": "Første ledd — grunnlag for tilbaketrekking (a-c)",
+            "ledd2": "Andre ledd — presisering av alvorlig overtredelse",
+            "ledd3": "Tredje ledd — vektlegging av retting",
+            "ledd4": "Fjerde ledd — varsel og frist",
+            "ledd5": "Femte ledd — vilkår for ny godkjenning",
+        },
+    },
 ]
 
 

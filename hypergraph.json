@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2305,
+    "total_nodes": 2340,
     "documents": 627,
     "documents_by_source": {
       "kdd": 368,
@@ -62,7 +62,7 @@
     "regulation_texts": 36,
     "preparatory_works": 8,
     "circulars": 21,
-    "hyperedges": 1541,
+    "hyperedges": 1576,
     "cross_refs_resolved": 124,
     "cross_refs_dropped": 149,
     "paragraph_index_sections": 653
@@ -14864,15 +14864,153 @@
       "content_path": "data/veileder/sak10/sak10-12-1.md"
     },
     {
-      "id": "data:dibk-veil-sak10-12-2",
+      "id": "data:dibk-veil-sak10-12-2-a",
       "type": "guidance",
-      "label": "DiBK veiledning til SAK10 § 12-2 — Ansvarlig søkers ansvar",
-      "short_title": "",
-      "summary": "",
+      "label": "DiBK veiledning SAK10 §12-2 a: Bokstav a — forhåndskonferanse",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 12 Ansvar § 12-2. Ansvarlig søkers ansvar Innledning til veiledning § 12-2 Ansvarlig søker er tiltakshavers representant overfor kommunen og skal stå for all kontakt mellom kommunen, foretakene og tiltakshaver. Ansvarlig søker har en administrativ oppgave og skal blant annet koordinere prosjektet og påse at ansvarsoppgavene til foretakene blir ivaretatt. Bestemmelsen angir også nærmere hvilke oppgaver ansvarlig søker har som for eksempel å sende nabovarsel, motta merknader og påse at søknader inneholder nødvendige opplysninger. Byggesaksforskriften § 12-2 er hjemlet i pbl. § 23-8 og supplerer pbl. § 23-4 om ansvarlig søker. Ansvaret til ansvarlig søker kan i utgangspunktet se likt ut med de andre foretakenes, og inneholde de samme ansvarsoppgavene, men her må man huske på at søkers ansvar for mange oppgaver er et ”påse-ansvar”, dvs. han skal påse at ansvarsoppgavene blir ivaretatt, men skal ikke utføre dem selv, og har ellers ikke noe ansvar for innholdet av oppgavene, bare at de blir ivaretatt. Forholdet mellom koordineringsansvaret til ansvarlig søker og det faglige ansvaret til ansvarlig prosjekterende og ansvarlig utførende er dermed at ansvarlig søker skal se til at hele tiltaket er belagt med ansvar, dvs. at alle behov for ansvarsretter er fylt opp med ansvarlige foretak, og at disse leverer erklæringer når arbeidet er utført, mens innholdet og gjennomføringen av arbeidet fullt og helt står for de ansvarliges egen regning. Det følger av pbl. § 23-4 at ansvarlig [...] de andre ansvarlige foretak, inkludert kontrollforetakene. m å påse at dokumentasjon for forvaltning, drift og vedlikehold etter § 8-2 foreligger, og overlevere denne til eier mot kvittering. Veiledning til første ledd bokstav m Bestemmelsen utdyper pbl. § 21-10 andre ledd, som omtaler tiltakshavers plikt til å påse at det utarbeides eller fremskaffes dokumentasjon som grunnlag for forvaltning, drift og vedlikehold. Det vil normalt være ansvarlig prosjekterende eller ansvarlig utførende som er ansvarlig for selve utarbeidelsen, men ansvarlig søker skal påse at denne dokumentasjonen foreligger og er fremlagt av de ansvarlige foretak innenfor sine arbeidsområder, jf. byggesaksforskriften § 8-2. Dette omfatter også den dokumentasjonen ansvarlig utførende skal fremskaffe der denne velger produkter. Ansvarlig søker sammenstiller denne dokumentasjonen, og overleverer den til tiltakets eier. Eieren vil normalt være tiltakshaver, men det er her brukt begrepet ”eier” for at dokumentasjonen skal få reell betydning for forvaltning, drift og vedlikehold. Overleveringen skal skje mot kvittering, og bekreftes på søknad om ferdigattest. n å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av byggematerialer, jf. byggteknisk forskrift § 17-1. Veiledning til første ledd bokstav n Bestemmelsen angir ansvarlig søkers ansvar for å påse at klimagassregnskapet blir utarbeidet og dokumentert for det ferdige bygget ved oppføring og hovedombygging av boligblokk og yrkesbygning.",
+      "text_snippet": "Veiledning til bokstav a Bestemmelsen oppstiller en plikt for ansvarlig søker til å delta i forhåndskonferanse hvor tiltakshaver ønsker dette. Samtidig innebærer bestemmelsen en klar oppfordring til ansvarlig søker om aktivt å ta del i forhåndskonferansen med den hensikt å avklare eventuelle uklarheter med kommunen. For øvrig henvises det til byggesaksforskriften § 6-1 om forhåndskonferanse. b å varsle om planlagte tiltak til naboer og gjenboere, være mottaker av merknader og utarbeide redegjørelse for hvordan merknadene er håndtert, jf. plan- og bygningsloven § 21-2 og § 21-3",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-b",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 b: Bokstav b — nabovarsling og merknader",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav b Bestemmelsen stadfester ansvarlig søkers plikt til å håndtere nabovarsler og nabomerknader for å sikre en ryddig håndtering av dokumentasjonen, jf. pbl. §§ 21-2 fjerde ledd og 21-3 første ledd. Bestemmelsen er en videreføring av tidligere pbl. § 94 nr. 3, men går noe lenger enn denne, i og med at nabomerknader nå bare skal sendes til ansvarlig søker, som skal motta dem og redegjøre overfor kommunen hvordan de er håndtert. Ansvarlig søker har dermed et ytterligere ansvar for den forberedende søknadsbehandlingen. Byggesaksforskriften § 12-2 bokstav b er ikke til hinder for at naboer selv kan sende kopi av nabomerknader til kommunen, se bl.a. § 12-1 andre ledd bokstav a, men kommunen skal ikke behandle dem særskilt på dette stadium, men vurdere dem i forhold til søkers redegjørelse. Det er tilstrekkelig at kravet til søknadsdokumentasjonen inneholder en oversikt over hvilke naboer og gjenboere som er varslet, en redegjørelse av nabomerknader og at eventuelle merknader vedlegges søknaden, jf. pbl. § 21-2 fjerde ledd og byggesaksforskriften § 5-4 tredje ledd bokstav n. Dersom nabomerknader medfører endringer i tiltaket og krever endringssøknad som påvirker naboforholdene, må ansvarlig søker påse at berørte naboer på nytt blir varslet. c at søknad om tillatelse, eventuelt rammetillatelse og igangsettingstillatelse, inneholder alle opplysninger som er nødvendig for å vise at tiltaket oppfyller krav gitt i eller med hjemmel i plan- og bygningsloven, jf. § 5-4, herunder tiltakets plassering, avklaring av behov for dispensasjon, utarbeiding og oppdatering av gjennomføringsplan og tilrettelegging for kontroll, og forslag til tiltaksklasser for fagområdene, jf. § 9-4 om tiltaksklasser og § 5-3 om gjennomføringsplan",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-c",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 c: Bokstav c — søknadsdokumentasjon og gjennomføringsplan",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav c Bestemmelsen regulerer ansvarlig søkers ansvar for den dokumentasjonen som skal sendes inn ved søknad om det aktuelle tiltaket, jf. byggesaksforskriften § 5-4. Det bemerkes at dette ansvaret begrenser seg til nødvendige opplysninger, og ikke for innholdet i opplysningene. Bestemmelsen er i hovedsak en videreføring av tidligere pbl. § 94 nr. 1. Bestemmelsen pålegger ansvarlig søker ansvar for utarbeiding og oppdatering av gjennomføringsplan, jf. byggesaksforskriften §§ 1-2 bokstav f og 5-3. Gjennomføringsplan er det viktigste ”samordningsdokumentet” overfor kommunen, der ansvarsfordeling og gjennomføring av oppgaver skal vises. Gjennomføringsplanen skal ajourføres gjennom tiltaket, og skal være grunnlag for søknad om ferdigattest. Tilrettelegging for kontroll innebærer at ansvarlig søker skal påse at samtlige kontrollområder og grensesnitt blir identifisert. d å identifisere og avklare ansvarsområdene for ansvarlige foretak, både ved rammetillatelse og igangsettingstillatelse, og sørge for at erklæringer om ansvarsrett er sendt inn. Ansvarlig søker har ansvar for at nødvendige underskrifter foreligger fra tiltakshaver og de ansvarlige foretak. Ansvarlig søker skal melde fra til kommunen ved mangler, endringer og opphør av ansvarsretter",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-d",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 d: Bokstav d — ansvarsretter og underskrifter",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav d Ansvarlig søker har ansvar for at alle nødvendige underskrifter foreligger, men det er bare ansvarlig søker som undertegner de søknader og dokumenter, herunder gjennomføringsplanen, som sendes til kommunen. I tillegg til at ansvarlig søker skal undertegne de søknader og dokumenter som sendes til kommunen, er han ansvarlig for at alle nødvendige underskrifter fra involverte foretak foreligger. En gjennomgang av innholdet i dokumentasjonen, faller utenfor ansvarlig søkers ansvar. Ved bruk av digitale søknadsløsninger vil søknad om tillatelser og ferdigattest undertegnes digitalt av ansvarlig søker, og ansvarlig søker innestår da for at andre nødvendige underskrifter foreligger hos ham, eksempelvis samsvars- og kontrollerklæringer. Dette gjelder også selve søknaden om tiltak, der ansvarlig søker innestår for tiltakshavers underskrift. e å påse at det blir utarbeidet avfallsplan, rapport fra miljøkartlegging, rapport fra ombrukskartlegging, sluttrapport for avfallshåndtering og innhentet dokumentasjon for faktisk disponering av avfall",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-e",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 e: Bokstav e — avfallsplan og miljøkartlegging",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav e Bestemmelsen pålegger ansvarlig søker å påse at det foreligger en plan for avfallshåndtering, rapport fra miljøkartleggingen og rapport fra ombrukskartleggingen. Bestemmelsen må ses i sammenheng med byggteknisk forskrift - § 9-6 Avfallsplan, - § 9-7 Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering og - § 9-9 Sluttrapport for faktisk disponering av avfall. ”Påse-ansvaret” til ansvarlig søker innebærer ansvar for å påse at det foreligger plan for avfallshåndtering, rapport fra miljøkartleggingen og rapport fra ombrukskartleggingen, mens den ansvarlig prosjekterende har ansvaret for eventuell nødvendig prosjektering, og den ansvarlig utførende for selve gjennomføringen. Ansvarlig søker har ansvar for å sjekke at krav til nødvendig sluttrapport for avfallshåndteringen og rapport fra miljøkartleggingen er ivaretatt, og krysse av for dette i søknaden om ferdigattest. f å påse at eventuelle sikringstiltak blir prosjektert og utført, jf. plan- og bygningsloven § 28-2",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-f",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 f: Bokstav f — sikringstiltak (§ 28-2)",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav f Bestemmelsen pålegger ansvarlig søker å påse at det foreligger en plan for eventuelle sikringstiltak, jf. pbl. § 28-2 , som bl.a. omfatter \"tiltak for å sikre mot at skade kan oppstå på person eller eiendom\". Ansvarlig søker skal kun se til at det foreligger plan. Det er tiltakshaver og/eller ansvarlig utførende og prosjekterende som har ansvaret for at bestemmelsen overholdes. Disse sikringstiltakene omfatter bare sikringstiltak av hensyn til omgivelsene. Dette vil bl.a. være sikring av forbipasserende mot fare under byggeprosessen, og framkommelighet for myke trafikanter og personer med nedsatt funksjonsevne. Bestemmelsen omfatter ikke sikring av arbeidstakernes sikkerhet, helse, miljø og arbeidsplasser. Disse fremgår av forskrift om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser byggherreforskriften av 1. januar 2010 § 17, som en del av arbeidsmiljølovgivningen, og ligger utenfor plan- og bygningslovens virkeområde. g å påse at de ansvarlige foretak blir samordnet der det er flere foretak og ansvaret for slik samordning ikke er særskilt angitt i gjennomføringsplanen eller erklæring om ansvarsrett",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-g",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 g: Bokstav g — samordning av foretak",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav g Bestemmelsen gir en særregel for de tilfeller hvor det er flere foretak i tiltaket og hvor det verken av gjennomføringsplan eller erklæringer om ansvarsrett fremgår hvem som har samordningsansvaret. Dette gjelder både prosjektering, utførelse og kontroll. I slike tilfeller ligger dette ansvaret til ansvarlig søker, men bare med hensyn til den administrative koordineringen av foretakene. Ansvarlig søker skal sikre at helhet, kontroll og grensesnitt er ivaretatt. Samordningsfunksjonen innebærer også å sørge for nødvendig informasjonsflyt mellom ansvarlig prosjekterende og ansvarlig utførende. Han er ansvarlig for at det foreligger ansvarsdekning og tilhørende erklæringer om ansvarsrett. Ansvarlig søker skal gi oversikt over ansvarsfordelingen i gjennomføringsplanen. Ansvarlig søker har ikke ansvar for at det faglige innholdet blir ivaretatt helhetlig eller tverrfaglig, jf. begrepet \"påse\". Dersom helhet eller tverrfaglighet mht. ivaretakelse av grensesnitt ikke fremgår av erklæringene om ansvarsrett til de enkelte ansvarlige foretak, bør ansvarlig søker gjøre tiltakshaver oppmerksom på dette, men han har ikke ansvar utover det. I slike tilfeller skal ansvarlig søker kun påse at slik samordning skjer. Det er det aktuelle foretakets plikt å ivareta grensesnitt mellom eget ansvarsområde og andres ansvarsområder. h å motta og videreformidle tillatelser, vilkår og pålegg til de ansvarlige foretak, og sende søknad ved søknadspliktige endringer i tiltaket",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-h",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 h: Bokstav h — videreformidle tillatelser/pålegg",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav h Bestemmelsen forskriftsfester praksis, og utdyper samordningsfunksjonen. Ansvarlig søker har samordningsansvaret i tiltaket, og skal sørge for at tillatelser og vilkår videreformidles til de andre ansvarlige. Dette omfatter også søknad om ferdigattest og midlertidig brukstillatelse, jf. henholdsvis veiledning til byggesaksforskriften § 12-2 bokstav j og k. Ferdigattest bør videreformidles til de ansvarlige foretak av hensyn til regelen i pbl. § 23-3 andre ledd om at det kan rettes pålegg til ansvarlige foretak i fem år etter at ferdigattest er utstedt. i å påse at nødvendig sluttkontroll blir gjennomført og innhente samsvarserklæringer fra ansvarlig prosjekterende og ansvarlig utførende, og kontrollerklæring fra kontrollerende for prosjektering og utførelse",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-i",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 i: Bokstav i — sluttkontroll og samsvarserklæringer",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav i Bestemmelsen angir ansvarlig søkers ansvar i ferdigstillelsesfasen. Ansvarlig søker skal påse at sluttkontroll blir gjennomført der det kreves slik kontroll jf. pbl. § 24-2 andre ledd. Kontrollen skal gjennomføres av et kontrollforetak i samsvar med tillatelsen og bestemmelser i eller med hjemmel i pbl. Videre skal ansvarlig søker motta kontrollerklæring fra ansvarlige kontrollforetak og samsvarserklæringer fra ansvarlige foretak. Denne dokumentasjonen skal ligge til grunn for søknad om ferdigattest og oppdatert gjennomføringsplan, men skal ikke sendes til kommunen med mindre kommunen krever det i forbindelse med tilsyn. j å søke om ferdigattest, jf. § 8-1",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-intro",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 intro: Innledning — ansvarlig søkers ansvar og koordinering",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Innledning til veiledning § 12-2 Ansvarlig søker er tiltakshavers representant overfor kommunen og skal stå for all kontakt mellom kommunen, foretakene og tiltakshaver. Ansvarlig søker har en administrativ oppgave og skal blant annet koordinere prosjektet og påse at ansvarsoppgavene til foretakene blir ivaretatt. Bestemmelsen angir også nærmere hvilke oppgaver ansvarlig søker har som for eksempel å sende nabovarsel, motta merknader og påse at søknader inneholder nødvendige opplysninger. Byggesaksforskriften § 12-2 er hjemlet i pbl. § 23-8 og supplerer pbl. § 23-4 om ansvarlig søker. Ansvaret til ansvarlig søker kan i utgangspunktet se likt ut med de andre foretakenes, og inneholde de samme ansvarsoppgavene, men her må man huske på at søkers ansvar for mange oppgaver er et ”påse-ansvar”, dvs. han skal påse at ansvarsoppgavene blir ivaretatt, men skal ikke utføre dem selv, og har ellers ikke noe ansvar for innholdet av oppgavene, bare at de blir ivaretatt. Forholdet mellom koordineringsansvaret til ansvarlig søker og det faglige ansvaret til ansvarlig prosjekterende og ansvarlig utførende er dermed at ansvarlig søker skal se til at hele tiltaket er belagt med ansvar, dvs. at alle behov for ansvarsretter er fylt opp med ansvarlige foretak, og at disse leverer erklæringer når arbeidet er utført, mens innholdet og gjennomføringen av arbeidet fullt og helt står for de ansvarliges egen regning. Det følger av pbl. § 23-4 at ansvarlig søker er tiltakshavers representant overfor kommun [...] e. Ansvarlig søker skal altså påse at ansvaret er tilstrekkelig koordinert, spesielt der koordineringen ikke fremgår av andre ansvarsretter. Det må presiseres at han ikke har noe faglig ansvar for koordineringen av prosjektering og utførelse, men skal likevel påse at ansvaret er dekkende. Byggesaksforskriften § 12-2 må også ses i sammenheng med pbl. § 23-3 andre ledd som fastslår at ansvarsrett formelt opphører ved utstedelse av ferdigattest. Kommunen kan likevel gi pålegg om retting til den ansvarlige i 5 år etter ferdigattest. Dette er egentlig ikke noen foreldelsesregel, men gir likevel en avklaring av hvor kommunen kan rette pålegg, og er lagt på linje med privatrettslige regler etter forbrukerlovgivningen. Denne 5-års-regelen korresponderer med en regel om at ansvarlige foretak skal oppbevare dokumentasjon i 5 år etter ferdigattest, og kommunen kan føre tilsyn i 5 år etter ferdigattest. Disse reglene har også til hensikt å øke etterspørselen etter ferdigattest, i tillegg til å gi klarere tidsmessig avgrensning av ansvarsretten. Selv om denne 5-års-regelen i utgangspunktet retter seg mot de faglig ansvarlige, dvs. ansvarlig prosjekterende og utførende, medfører den samtidig at ansvarlig søker vil fortsette å ha sin samordningsfunksjon i denne perioden, dvs. bl.a. å formidle pålegg videre i henhold til ansvarsfordelingen. I tillegg til ansvar etter plan- og bygningsloven § 23-4 har ansvarlig søker ansvar for a å delta i forhåndskonferanse der tiltakshaver ønsker det",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-j",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 j: Bokstav j — ferdigattest (§ 8-1)",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav j Søknadspliktige tiltak skal avsluttes med ferdigattest, jf. pbl. § 21-10 første ledd. Hvor det kan rettes pålegg mot ansvarlige foretak i fem år etter at ferdigattest er gitt, jf. pbl. § 23-3 andre ledd, skal pålegget normalt rettes til den som er ansvarlig for gjennomføring av pålegget. Der det er uklare ansvarsforhold, bør kommunen avklare med søker eller tiltakshaver hvem som er rette adressat for pålegg. Ansvarlig søker er ikke ansvarlig for at påleggene blir gjennomført, men vil ha som oppgave å finne ut hvilke foretak som har ansvar for gjennomføringen av pålegg. Tiltakshaver kan uansett være adressat for pålegg om retting, og har ansvar for at arbeidet inngår i kontraktene med foretaket. Det er imidlertid ansvarlig søker som i utgangspunktet skal ha oversikten over tiltaket, og dermed kan videreformidle påleggene. Ved søknad om ferdigattest skal alle samsvars- og kontrollerklæringer foreligge, og ansvarlig søker skal sluttføre gjennomføringsplanen, som skal vedlegges søknaden. I søknaden om ferdigattest skal det også fremgå at avfallshåndteringen er ivaretatt, og at dokumentasjon som grunnlag for forvaltning, drift og vedlikehold FDV er overlevert eier, jf. bokstav m. k å identifisere gjenstående arbeid, bekrefte at byggverket har tilfredsstillende sikkerhetsnivå, og å angi tidspunkt for ferdigstillelse dersom det søkes om midlertidig brukstillatelse",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-k",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 k: Bokstav k — midlertidig brukstillatelse",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav k Bestemmelsen gjelder ved søknad om midlertidig brukstillatelse og gir uttrykk for og presiserer samordningsfunksjonen og ansvarlig søkers plikt til å angi status på tiltakets utvikling i forhold til gjenstående arbeider, sikkerhet og tidspunkt for ferdigstillelse. I forhold til pbl. § 21-10 tredje ledd om midlertidig brukstillatelse og hvilke arbeider som gjenstår, er ansvarlig søkers ansvar det samme som for retting av pålegg mot ansvarlige foretak, jf. veiledning til byggesaksforskriften § 12-2 bokstav j. Ansvarlig søker er ikke ansvarlig for at gjenstående arbeider blir gjennomført, men det er ansvarlig søkers oppgave å identifisere hvilket eller hvilke foretak som er ansvarlig for gjennomføringen av gjenstående arbeider. Vilkår som kommunen stiller til midlertidig brukstillatelse, skal ansvarlig søker videreformidle til ansvarlig utførende. l å legge til rette for kommunalt tilsyn",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-l",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 l: Bokstav l — tilrettelegging for tilsyn",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til bokstav l Bestemmelsen angir ansvarlig søkers ansvar for å legge til rette for tilsyn. Hovedsakelig vil dette gjelde en redegjørelse for ansvarsforholdene i tiltaket, men også innkalling til møter og bistand til innhenting av dokumenter. Begrensningen er at det ikke er ansvarlig søkers plikt å påse at tilsynet faktisk finner sted. Ekstraarbeid som følge av denne funksjonen bør tas med i kontraktsgrunnlaget, både for ansvarlig søker og de andre ansvarlige foretak, inkludert kontrollforetakene. m å påse at dokumentasjon for forvaltning, drift og vedlikehold etter § 8-2 foreligger, og overlevere denne til eier mot kvittering.",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-m",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 m: Bokstav m — FDV-dokumentasjon (§ 8-2)",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav m Bestemmelsen utdyper pbl. § 21-10 andre ledd, som omtaler tiltakshavers plikt til å påse at det utarbeides eller fremskaffes dokumentasjon som grunnlag for forvaltning, drift og vedlikehold. Det vil normalt være ansvarlig prosjekterende eller ansvarlig utførende som er ansvarlig for selve utarbeidelsen, men ansvarlig søker skal påse at denne dokumentasjonen foreligger og er fremlagt av de ansvarlige foretak innenfor sine arbeidsområder, jf. byggesaksforskriften § 8-2. Dette omfatter også den dokumentasjonen ansvarlig utførende skal fremskaffe der denne velger produkter. Ansvarlig søker sammenstiller denne dokumentasjonen, og overleverer den til tiltakets eier. Eieren vil normalt være tiltakshaver, men det er her brukt begrepet ”eier” for at dokumentasjonen skal få reell betydning for forvaltning, drift og vedlikehold. Overleveringen skal skje mot kvittering, og bekreftes på søknad om ferdigattest. n å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av byggematerialer, jf. byggteknisk forskrift § 17-1.",
+      "content_path": "data/veileder/sak10/sak10-12-2.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-12-2-n",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §12-2 n: Bokstav n — klimagassregnskap (TEK17 § 17-1)",
+      "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav n Bestemmelsen angir ansvarlig søkers ansvar for å påse at klimagassregnskapet blir utarbeidet og dokumentert for det ferdige bygget ved oppføring og hovedombygging av boligblokk og yrkesbygning.",
       "content_path": "data/veileder/sak10/sak10-12-2.md"
     },
     {
@@ -16826,15 +16964,63 @@
       "content_path": "data/veileder/sak10/sak10-13-5.md"
     },
     {
-      "id": "data:dibk-veil-sak10-13-6",
+      "id": "data:dibk-veil-sak10-13-6-intro",
       "type": "guidance",
-      "label": "DiBK veiledning til SAK10 § 13-6 — Tilbaketrekking av sentral godkjenning for ansvarsrett",
-      "short_title": "",
-      "summary": "",
+      "label": "DiBK veiledning SAK10 §13-6 intro: Innledning — tilbaketrekking av sentral godkjenning",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 13 Sentral godkjenning for ansvarsrett § 13-6. Tilbaketrekking av sentral godkjenning for ansvarsrett Innledning til veiledning § 13-6 Et foretak vil få trukket tilbake sin sentrale godkjenning ved alvorlige eller gjentatte overtredelser av regelverket. En alvorlig overtredelse kan knytte seg til mangler eller feil i det utførte arbeidet, manglende kontrollrutiner eller unnlatelse av å følge opp pålegg fra bygningsmyndighetene. Tilbaketrekking kan også knytte seg til manglende pålitelighet og dugelighet, slik at tilliten til foretaket er svekket. Bestemmelsen med veiledning beskriver nærmere når vilkårene for tilbaketrekking er oppfylt. Bestemmelsen regulerer også vilkårene for å få tilbake den sentrale godkjenningen. Det følger av pbl. § 22-2 at sentral godkjenning for ansvarsrett skal trekkes tilbake ved alvorlige eller gjentatte overtredelser av bestemmelser eller tillatelser gitt i eller i medhold av plan- og bygningsloven. Sentral godkjenning skal også trekkes tilbake dersom godkjent foretak ikke lenger innehar de nødvendige kvalifikasjoner for å ha godkjenning for ansvarsrett. Før det treffes vedtak om tilbaketrekking, skal foretaket gis varsel med frist til å uttale seg. Når særlig formildende hensyn gjør seg gjeldende, kan tilbaketrekking av sentral godkjenning for ansvarsrett likevel utelates. Ved mindre alvorlige overtredelser kan det gis advarsel. Videre følger det av lovbestemmelsens andre ledd at tilbaketrekking av sentral godkjenning for ansvarsrett kan [...] mgangen må vise hvilke endringer som er foretatt basert på årsaken til overtredelsen. Gjennomgangen vil oftest baseres på et grundig dokumenttilsyn med foretak som søker om ny sentral godkjenning etter tilbaketrekking. Det må også synliggjøres hvilke tiltak som er gjennomført for å hindre gjentakelse av feilen. I tillegg til å foreta en avviksbehandling av de avvik som er avdekket må foretaket synliggjøre hvilke konkrete endringer som er gjort i foretakets kvalitetssikringsrutiner for å hindre gjentakelse av samme feil. Videre er det ikke tilstrekkelig at kvalitetssikringsrutinene som sådan er endret. Det må også dokumenteres at rutinene er i bruk. Det kreves ikke dokumentasjon fra utførte tiltak med nye rutiner, men det må kunne dokumenteres at nye rutiner er i bruk i et tiltak. Dette kan gjøres ved at endringen ikke bare implementeres i kvalitetssikringsrutinene, men også at endringen dokumenteres i relasjon til et konkret tiltak slik at kvalitetssikringen er i bruk etter at et avvik om eksempelvis identifisering av krav som fremgår av regulering eller tillatelse i et tiltak er lukket. I de tilfeller hvor andre momenter enn manglende eller mangelfulle kvalitetssikringsrutiner har vært avgjørende for tilbaketrekking av sentral godkjenning, slik som for eksempel manglende kvalifikasjoner eller manglende pålitelighet og dugelighet, skal det uansett dokumenteres at det forhold som forårsaket tilbaketrekking er rettet og at vilkårene for godkjenning for øvrig er tilstede.",
+      "text_snippet": "Innledning til veiledning § 13-6 Et foretak vil få trukket tilbake sin sentrale godkjenning ved alvorlige eller gjentatte overtredelser av regelverket. En alvorlig overtredelse kan knytte seg til mangler eller feil i det utførte arbeidet, manglende kontrollrutiner eller unnlatelse av å følge opp pålegg fra bygningsmyndighetene. Tilbaketrekking kan også knytte seg til manglende pålitelighet og dugelighet, slik at tilliten til foretaket er svekket. Bestemmelsen med veiledning beskriver nærmere når vilkårene for tilbaketrekking er oppfylt. Bestemmelsen regulerer også vilkårene for å få tilbake den sentrale godkjenningen. Det følger av pbl. § 22-2 at sentral godkjenning for ansvarsrett skal trekkes tilbake ved alvorlige eller gjentatte overtredelser av bestemmelser eller tillatelser gitt i eller i medhold av plan- og bygningsloven. Sentral godkjenning skal også trekkes tilbake dersom godkjent foretak ikke lenger innehar de nødvendige kvalifikasjoner for å ha godkjenning for ansvarsrett. Før det treffes vedtak om tilbaketrekking, skal foretaket gis varsel med frist til å uttale seg. Når særlig formildende hensyn gjør seg gjeldende, kan tilbaketrekking av sentral godkjenning for ansvarsrett likevel utelates. Ved mindre alvorlige overtredelser kan det gis advarsel. Videre følger det av lovbestemmelsens andre ledd at tilbaketrekking av sentral godkjenning for ansvarsrett kan skje inntil foretaket ved ny søknad kan dokumentere at det forhold som forårsaket tilbaketrekking er rettet og vilkårene for godkjenning for øvrig er til stede. At vilkårene for godkjenning for øvrig er til stede innebærer at foretaket oppfyller krav i forskriftens kapittel 9, 10 og 11. Med hjemmel i pbl. § 22-5 er blant annet vilkårene for tilbaketrekking av sentral godkjenning for ansvarsrett samt varigheten av tilbaketrekking nærmere presisert i byggesaksforskriften § 13-6. Før det treffes vedtak om tilbaketrekking av sentral godkjenning skal det foretas en forholdsmessighetsvurdering hvor det blant annet tas hensyn til konsekvensene av tilbaketrekking for foretaket opp mot type overtredelse. Byggesaksforskriften § 13-6 viderefører prinsippet om at sanksjonen må stå i rimelig forhold til ulovligheten, som er presisert i pbl. § 32-10 første ledd. Sentral godkjenning for ansvarsrett skal trekkes tilbake a ved alvorlige eller gjentatte overtredelser av plan- og bygningslovgivningen b når foretaket ikke lenger oppfyller kravene til kvalifikasjoner for sentral godkjenning som følger av denne forskriften c når foretaket gjennom sin praksis viser at det ikke oppfyller de nødvendige kravene til pålitelighet og dugelighet for å være kvalifisert for sentral godkjenning.",
+      "content_path": "data/veileder/sak10/sak10-13-6.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-13-6-ledd1",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §13-6 ledd1: Første ledd — grunnlag for tilbaketrekking (a-c)",
+      "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd Bestemmelsen supplerer pbl. § 22-2 første ledd. Tilbaketrekking av sentral godkjenning kan bygge på forskjellige grunnlag: Bokstav a Etter bokstav a skal sentral godkjenning trekkes tilbake ved alvorlige eller gjentatte overtredelser av tillatelser eller bestemmelser i plan- og bygningsloven. Med alvorlige overtredelser siktes det til overtredelser som er alvorlige på grunn av sin grovhet. Eksempler på alvorlige overtredelser kan være feil i prosjekteringen eller utførelsen som har vesentlig betydning for helse, miljø eller sikkerhet, fravær av kontroll eller svikt i kontrollen på viktige og kritiske arbeider, igangsetting av arbeider uten tillatelse eller unnlatelse av å følge opp henvendelser fra godkjenningsmyndigheten som gjelder tilsyn, se for øvrig bestemmelsens andre ledd. Flere feil eller mangler i samme sak som isolert sett ikke kan betegnes som alvorlige, kan samlet sett også vurderes som alvorlige i lovens forstand, og dermed begrunne tilbaketrekking av godkjenningen. Det er i seg selv alvorlig hvis et foretak stadig gjør feil, og særlig dersom det er de samme feilene som går igjen, jf. også merknadene til plan- og bygningsloven § 22-2 i Ot.prp. nr. 45 2007-2008. Bokstav b Etter bokstav b skal godkjenningen trekkes tilbake dersom foretaket ikke lenger oppfyller nødvendige kvalifikasjoner for å ha godkjenning. Dette alternativet dekker alle formelle krav som er eller vil bli stilt i byggesaksforskriften for å få sentral godkjenning, herund [...] eskrevet kan pålitelighet og dugelighet benyttes som grunnlag for tilbaketrekking av godkjenning/ansvarsrett for foretak som oppfyller de rent formelle kvalifikasjonene, men som har opptrådt på en måte som undergraver det nødvendige tillitsforholdet/lojalitetsplikten som må foreligge mellom foretak og myndighet, se bl.a. Ot.prp.nr. 45 2007-2008 kapittel 10.10.2. I de tilfeller hvor foretaket har gjennomført tiltaket på en måte som ikke er forenelig med hva man normalt kan forvente av foretaket ut i fra deres ansvar og kvalifikasjoner, kan dette anses som manglende pålitelighet og dugelighet. Brudd på annet regelverk Brudd på annet regelverk, så som kulturminneloven, forurensningsloven, arbeidsmiljøloven og lignende, kan ikke brukes som hjemmelsgrunnlag for tilbaketrekking av sentral godkjenning for ansvarsrett. Brudd på disse regelverkene kan derimot inngå i en helhetsvurdering. Alvorlig overtredelse kan omfatte forhold som kan føre til overtredelsesgebyr etter plan- og bygningsloven § 32-8 første ledd bokstav a til g og bokstav j, unnlatelse av å etterkomme særskilt pålegg eller forbud gitt i eller med hjemmel i plan- og bygningsloven og unnlatelse av å følge opp henvendelser som gjelder tilsyn. Manglende oppfyllelse av pålitelighet og dugelighet kan omfatte forhold som innsending av uriktige opplysninger, unnlatelse av å gi opplysninger av betydning for behandling av søknad, manglende overholdelse av plikten til å opplyse om ulovlige forhold etter § 12-6 fjerde ledd.",
+      "content_path": "data/veileder/sak10/sak10-13-6.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-13-6-ledd2",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §13-6 ledd2: Andre ledd — presisering av alvorlig overtredelse",
+      "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til andre ledd Bestemmelsen er en presisering av \"alvorlig overtredelse\". Hva som anses som alvorlig overtredelse er ikke uttømmende regulert i forskriften. På generelt grunnlag er det klart at overtredelser som er i strid med bestemmelser i eller i medhold av pbl. eller unnlatelser av å etterkomme særskilte pålegg eller forbud gitt i eller i medhold av pbl., anses som alvorlige. Alvorlige overtredelser kan for eksempel være: - feil i prosjekteringen eller utførelsen som har vesentlig betydning for helse, miljø eller sikkerhet - fravær av kvalitetssikring eller svikt i kvalitetssikringen - fravær av kontroll eller svikt i kontrollen - igangsetting av arbeid uten tillatelse - unnlatelse av å følge opp henvendelser som gjelder tilsyn - forfalskning av dokumentasjon - manglende eller mangelfullt kvalitetssystem Reglene er i stor grad en videreføring av det som gjaldt før 1. juli 2010, og det vises til Ot.prp. nr. 112 2001–2002 kapittel 8.4. Alvorlig overtredelse kan også være forhold det kan gis overtredelsesgebyr for, jf. pbl. § 32-8 bokstav a–g samt bokstav j samt unnlatelse av å etterkomme særskilt pålegg eller forbud gitt i eller i medhold av plan- og bygningsloven. Ovennevnte er eksempler, og er ikke ment å være uttømmende. Hva som må anses som alvorlig overtredelse av plan- og bygningslovgivningen vil bero på en konkret vurdering. Flere feil eller mangler både i samme sak eller andre pågående saker til foretaket, som isolert sett ikke kan betegnes som alvorlige, [...] r igjen. Bestemmelsen viser også til unnlatelse av å følge opp henvendelser som gjelder tilsyn. Dette må sees i sammenheng med § 13-1 andre ledd. Bestemmelsen gir Direktoratet for byggkvalitet og Klagenemnda for sentral godkjenning adgang til å kreve fremlagt dokumentasjon som nevnt i forskriften kapittel 9, 10, 11 og 13. En unnlatelse av å besvare en slik henvendelse eller en besvarelse uten dokumentasjon av etterspurt styringssystem vil i seg selv bli karakterisert som en alvorlig overtredelse. Andre ledd andre punktum omtaler forhold som kan omfattes av manglende oppfyllelse av pålitelighet og dugelighet. Hva som anses å omfattes av dette er ikke uttømmende regulert i forskriften. For eksempel kan følgende forhold omfattes: - å unnlate å gi opplysninger som kan være av betydning for godkjenningsordningens eller bygningsmyndighetenes avgjørelse av en søknad - å gi uriktige opplysninger til godkjenningsordningen eller bygningsmyndighetene - manglende overholdelse av plikten til å bruke rett kompetanse i tiltaket, jf. § 11-1 første ledd - manglende overholdelse av opplysningsplikten om ulovlige forhold, jf. § 12-6 fjerde ledd - mangel på fullgod gjennomføring av tiltak - brudd på sektorregelverk, se i den forbindelse Ot.prp. nr. 45 2007-2008 side 134. Ved vurdering av tilbaketrekking på grunnlag av overtredelse av krav gitt i eller med hjemmel i plan- og bygningsloven, og om ny godkjenning skal gis, skal det legges vekt på om feilen eller mangelen i tiltaket er rettet.",
+      "content_path": "data/veileder/sak10/sak10-13-6.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-13-6-ledd3",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §13-6 ledd3: Tredje ledd — vektlegging av retting",
+      "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til tredje ledd Etter at en overtredelse er registrert eller avdekket skal det vektlegges om en konkret feil eller mangel er rettet, jf. pbl. § 22-2 andre ledd. I utgangspunktet har Direktoratet for byggkvalitet alene ikke myndighet til å sanksjonere overfor foretak når feilen eller mangelen stammer direkte fra byggesaker. Det er eventuelt kommunen som gir ansvarlige foretak pålegg om retting. I slike tilfeller må direktoratet foreta en helhetsvurdering av feilen i byggesaken og foretakets etterlevelse av bestemmelser i eller i medhold av pbl., herunder foretakets manglende bruk av styringssystemet. For direktoratet er feilen i tiltaket et moment ved vurderingen av foretakets kvalifikasjoner. Ved vurderingen av om sentral godkjenning skal trekkes tilbake er direktoratet avhengig av å motta melding fra kommunen om at eventuelle rettinger er foretatt. Hvorvidt det er foretatt retting av foretaket i den aktuelle byggesaken er derfor ikke avgjørende, men inngår som ett av flere momenter som skal vektlegges ved spørsmål om tilbaketrekking. Bestemmelsen må også ses i sammenheng med pbl. § 22-2 første ledd fjerde punktum som fastsetter en \"sikkerhetsventil\" slik at man ikke vil være tvunget til å trekke tilbake den sentrale godkjenningen i alle tilfeller hvor regelverket kan komme til anvendelse. Uten en slik sikkerhetsventil vil det kunne oppstå situasjoner som kan oppfattes som støtende eller svært urimelig. Eksempler på slike situasjoner kan være der overtredelsen har skjedd gjennom svik hos en ansatt i foretaket som foretaket vanskelig eller umulig kunne forventes å gardere seg mot, og foretaket gjennom personalmessig virkemiddel har grepet fatt i problemet på en besluttsom måte. På den annen side bør det vurderes om svikten kunne vært unngått om foretaket med normal aktsomhet hadde tatt høyde for slike feil, f.eks. ved å ha gode rutiner beskrevet i sitt foretakssystem. Har foretaket ikke utvist normal aktsomhet, taler det for at godkjenningen likevel skal trekkes tilbake. Et annet eksempel er der svikten har skjedd i bare en av flere selvstendige organisatoriske enheter i foretaket og man ikke har holdepunkter for å anta at tilsvarende svikt vil oppstå andre steder. Det kan være tilfeller der foretaket for eksempel er delt opp geografisk med flere kontorer spredt rundt om i landet. I slike tilfeller vil det være grunn til å vurdere om det er ledelsen sentralt eller lokalt som har sviktet. Det vises for øvrig til Ot.prp. nr 112 2001–2002 pkt 8.4.5. Varsel om tilbaketrekking av sentral godkjenning for ansvarsrett skal sendes skriftlig til foretaket. Foretaket skal gis en frist på minst 2 uker fra varselet er sendt til å uttale seg.",
+      "content_path": "data/veileder/sak10/sak10-13-6.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-13-6-ledd4",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §13-6 ledd4: Fjerde ledd — varsel og frist",
+      "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til fjerde ledd Bestemmelsen utdyper pbl. § 22-2 første ledd tredje punktum om krav om varsel med frist til å uttale seg. Foretaket gis en frist på 2 uker fra varselet er sendt til å uttale seg. Forvaltningens varslingsplikt følger av lov av 10. februar 1967 om behandlingsmåten i forvaltningssaker forvaltningsloven § 16. Før foretak kan få tilbake sentral godkjenning for ansvarsrett, skal det, i tillegg til det som fremgår av plan- og bygningsloven § 22-2 andre ledd, være dokumentert at det er foretatt gjennomgang av kvalitetssikringsrutiner og at nødvendige tiltak er iverksatt for å hindre gjentakelse av avvik fra krav gitt i eller med hjemmel i plan- og bygningsloven, samt at kvalitetssikringsrutinene er i bruk.",
+      "content_path": "data/veileder/sak10/sak10-13-6.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-13-6-ledd5",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §13-6 ledd5: Femte ledd — vilkår for ny godkjenning",
+      "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til femte ledd Bestemmelsen presiserer vilkårene for å få tilbake sentral godkjenning, jf. pbl. § 22-2 andre ledd. Ved ny søknad om sentral godkjenning må foretaket kunne dokumentere at det er foretatt gjennomgang av kvalitetssikringsrutinene. Gjennomgangen må vise hvilke endringer som er foretatt basert på årsaken til overtredelsen. Gjennomgangen vil oftest baseres på et grundig dokumenttilsyn med foretak som søker om ny sentral godkjenning etter tilbaketrekking. Det må også synliggjøres hvilke tiltak som er gjennomført for å hindre gjentakelse av feilen. I tillegg til å foreta en avviksbehandling av de avvik som er avdekket må foretaket synliggjøre hvilke konkrete endringer som er gjort i foretakets kvalitetssikringsrutiner for å hindre gjentakelse av samme feil. Videre er det ikke tilstrekkelig at kvalitetssikringsrutinene som sådan er endret. Det må også dokumenteres at rutinene er i bruk. Det kreves ikke dokumentasjon fra utførte tiltak med nye rutiner, men det må kunne dokumenteres at nye rutiner er i bruk i et tiltak. Dette kan gjøres ved at endringen ikke bare implementeres i kvalitetssikringsrutinene, men også at endringen dokumenteres i relasjon til et konkret tiltak slik at kvalitetssikringen er i bruk etter at et avvik om eksempelvis identifisering av krav som fremgår av regulering eller tillatelse i et tiltak er lukket. I de tilfeller hvor andre momenter enn manglende eller mangelfulle kvalitetssikringsrutiner har vært avgjørende for tilbaketrekking av sentral godkjenning, slik som for eksempel manglende kvalifikasjoner eller manglende pålitelighet og dugelighet, skal det uansett dokumenteres at det forhold som forårsaket tilbaketrekking er rettet og at vilkårene for godkjenning for øvrig er tilstede.",
       "content_path": "data/veileder/sak10/sak10-13-6.md"
     },
     {
@@ -18566,15 +18752,123 @@
       "content_path": "data/veileder/sak10/sak10-6-3.md"
     },
     {
-      "id": "data:dibk-veil-sak10-6-4",
+      "id": "data:dibk-veil-sak10-6-4-a",
       "type": "guidance",
-      "label": "DiBK veiledning til SAK10 § 6-4 — Rammetillatelse",
-      "short_title": "",
-      "summary": "",
+      "label": "DiBK veiledning SAK10 §6-4 a: Bokstav a — tiltakets art og formål",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 6 Kommunens saksbehandling § 6-4. Rammetillatelse Innledning til veiledning § 6-4 En byggesøknad kan deles i to deler. Først sendes i så fall en søknad om rammetillatelse som angir de ytre rammene for byggeprosjektet. Etter forskriftsbestemmelsen er dette forhold som for eksempel hva slags tiltak det gjelder, størrelsen, fasader, forholdet til kommunal plan og avklaring i forhold til naboene. Når rammetillatelse er gitt og et fagområde er ferdig prosjektert, kan det søkes om igangsettingstillatelse for fagområdet. Bakgrunnen for denne fremgangsmåten er et ønske om fleksible byggesaker. Det er altså ikke nødvendig at all prosjektering og alle ansvarlige foretak er avklart før søknaden sendes til kommunen. Byggesaksforskriften § 6-4 har til hensikt å klargjøre grensene mellom saksbehandling/tilsyn og rammetillatelse/ igangsettingstillatelse. Bestemmelsen er hjemlet i pbl. § 21-2 syvende ledd. Det følger av pbl. § 21-2 femte ledd at igangsettingstillatelsen kan deles opp i henholdsvis søknad om rammetillatelse og igangsettingstillatelse såkalt trinnvis søknadsbehandling. Rammetillatelse kan gis for forhold som ikke kreves avklart før i igangsettingstillatelsen. I forbindelse med rammetillatelsen foretas det i hovedsak en avklaring av om tiltaket i det hele tatt kan realiseres på det aktuelle sted i forhold til gjeldende arealplaner eller fremtidig ønsket arealdisponering samt de ytre og innvendige rammer for tiltaket, så som plassering, grunnforhold, høyde, avstand til [...] arlig foretak. Dette kan tenkes i forbindelse med en arkitektkonkurranse, hvor det søkes om rammetillatelse på grunnlag av vinnerutkastet, men hvor det ikke er inngått avtale med noe prosjekteringsforetak. Det er imidlertid klart at også denne delen av prosjekteringen må omfattes av ansvarsretten for prosjektering før det gis igangsettingstillatelse. Det er ikke meningen at ”forprosjekteringen” skal unntas fra ansvarsbelegging. Et annet eksempel på prosjektering som skal underlegges ansvarsrett er utarbeidelse av brannkonsept. Dersom denne utarbeides og sendes inn i forbindelse med rammetillatelse, skal altså denne ansvarsbelegges. Muligheten for å vente med ansvarlige foretak til søknaden om igangsettingstillatelse, er en mulighet som er gitt tiltakshaver for å skape nødvendig tidsmessig fleksibilitet i overgangen mellom rammetillatelse og igangsettingstillatelse. Det er derfor anledning til å prosjektere på mer skissemessig grunnlag ved rammetillatelsessøknaden, først og fremst for å sikre overensstemmelse med plan, og utsette resten av prosjekteringen til igangsettingstillatelsen. Endring av forutsetninger Det kan tenkes at det etter at rammetillatelse er gitt, oppdages at alle de nødvendige forhold ikke er avklart i rammetillatelsen, for eksempel at det foreligger en ikke tidligere kjent fare. I så tilfelle må det på vanlig måte sendes inn søknad om endring av tiltaket. Den gitte rammetillatelsen faller i de aller fleste tilfeller ikke automatisk bort av den grunn.",
+      "text_snippet": "Veiledning til første ledd bokstav a I dette ligger det at rammetillatelse skal angi om det er nybygg, tilbygg, garasje/uthus med videre. Videre om det dreier seg om næring, bolig, fritidsbolig med videre. b størrelse, antall bruksenheter og grad av utnytting",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-b",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 b: Bokstav b — størrelse, bruksenheter, grad av utnytting",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav b Av tillatelse skal størrelsen på tiltaket fremgå, herunder bruks- eller bebygd areal samt antall etasjer på ny bebyggelse og eventuell eksisterende bebyggelse. - Beregnings- og måleregler fremgår av byggteknisk forskrift kapittel 6. - Regler for grad av utnytting er regulert i byggteknisk forskrift kapittel 5. c avklaring i forhold til plangrunnlaget",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-c",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 c: Bokstav c — plangrunnlag",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav c I arealplanene kan det finnes bestemmelser som regulerer utnyttelsen av arealer. Arealplaner er juridisk bindende for tiltak, og fastlegger arealbruken slik som formål, hensynssoner, utnyttelse, byggehøyder, avstander og byggegrenser. Tiltaket skal være i samsvar med plangrunnlaget. Det må derfor fremgå av tillatelsen at tiltaket er i samsvar plan. Hvis det er behov for dispensasjon fra plan, må dette foreligge for at det kan gis rammetillatelse, se bokstav h. d form, plassering, parkeringsløsninger, uteoppholdsareal, visuell utforming",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-d",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 d: Bokstav d — form, plassering, utforming",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav d Det kan i arealplaner eller kommunens egne retningslinjer være gitt bestemmelser om visuelle kvaliteter eller arkitektonisk utforming av tiltak. Av rammetillatelsen skal det fremgå om slike bestemmelser finnes og at disse bestemmelsene er ivaretatt. e sikkerhet mot fare",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-e",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 e: Bokstav e — sikkerhet mot fare",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav e For å tillate det omsøkte tiltaket er det tilstrekkelig at eventuell fare er identifisert, og at det kan gjennomføres sikringstiltak. Mer detaljert prosjektering av sikringstiltak kan i så fall vente til søknaden om igangsettingstillatelse. f forholdet til utvalgte naturtyper",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-f",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 f: Bokstav f — utvalgte naturtyper",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav f Dersom tiltaket berører utvalgte naturtyper fastsatt etter reglene i naturmangfoldloven, som ikke er vurdert etter lovens regler om konsekvensutredninger, skal konsekvensene utredes etter krav i byggteknisk forskrift § 9-4. Byggteknisk forskrift § 9-4 krever at det skal tas særskilt hensyn til forekomster av en utvalgt naturtype for å unngå forringelse av naturtypens utbredelse og forekomstens økologiske tilstand. Dette innebærer at hensynet til den utvalgte naturtypen skal veie tungt i kommunens skjønnsutøvelse. Dette innebærer likevel ikke at det i alle tilfeller skal ha avgjørende betydning. Det kan oppstå mål- og interessekonflikter, slik at hensynet til enkeltforekomster av en utvalgt naturtype i noen tilfeller må vike. Hensynet som skal tas, er at den beslutningen som kommunen treffer som bygningsmyndighet, ikke fører til forringelse av naturtypens utbredelse og forekomstenes økologiske tilstand. Ved vurderingen av om den utvalgte naturtypens utbredelse eller økologiske tilstand forringes, skal det legges vekt på forekomstens betydning for den samlede utbredelsen eller kvalitet av naturtypen, og om en tilsvarende forekomst kan etableres eller utvikles på et annet sted. Det skal blant annet vurderes hvor viktig den aktuelle forekomsten er i forhold til totalen av forekomster av naturtypen i kommunen, fylket eller landet som helhet. Med en naturtypes økologiske tilstand menes status og utvikling for funksjoner, struktur og produktivite [...] ler byggteknisk forskrift § 9-4 bokstav b krav til en vurdering av konsekvensene for utbredelsen og tilstanden til naturtypen. Dette skal være grunnlag for avveiningen nevnt over. Tiltakshaver har ansvaret for å få utarbeidet analysen, jf. prinsippet om at miljøpåvirker betaler. En slik analyse er ikke en full konsekvensutredning, men er begrenset til konsekvensene for naturtypen. Dersom analysen viser at et tiltak ikke har nevneverdige konsekvenser for den aktuelle forekomsten, behøver man ikke å gå videre for å se på konsekvensen av naturtypen totalt. Viser den første analysen derimot at forekomsten blir ødelagt eller forringet, blir neste trinn i analysen at man ser på hvilken betydning bortfallet av denne forekomsten har for naturtypen som helhet. Det kan ikke dispenseres fra saksbehandlingsregler, jf. plan- og bygningsloven § 19-2 andre ledd og det kan derfor ikke dispenseres fra kravet om konsekvensutredning. Kommunens beslutning om at konsekvensene for den utvalgte naturtypen er klarlagt, er ikke et enkeltvedtak som kan påklages. Kommunens endelige vedtak i saken kan påklages. Miljøorganisasjoner og andre med rettslig klageinteresse kan påklage vedtaket. Videre kan statlige myndigheter påklage vedtaket etter reglene i plan- og bygningsloven § 1-9. Dersom en kommune gir tillatelse til inngrep som berører en forekomst av en utvalgt naturtype, må kommunen registrere vedtaket i Miljøvedtaksregisteret. g sikkerhet for godkjent veg-, vann-, overvanns- og avløpsløsning",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-g",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 g: Bokstav g — veg, vann, avløp",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav g Det skal fremgå av rammetillatelsen at veiforbindelse med videre er sikret, herunder at bruk av nabogrunn er avklart, og at eventuell opparbeiding av offentlige veier og vann-, overvanns- og avløpsløsning, jf. pbl. § 18-1, også er tilfredsstillende avklart. Tekniske løsninger og dokumentasjon vedrørende refusjon må senest være avklart og utarbeidet i forbindelse med igangsettingstillatelsen. Se for øvrig Prop. 110 L 2016-2017 kapittel 4.9. h behovet for, og eventuelt søknad om, dispensasjon",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-h",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 h: Bokstav h — dispensasjon",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav h Det skal i rammetillatelsen opplyses om tiltaket krever dispensasjon fra bestemmelser gitt i eller i medhold av plan- og bygningsloven, og søknad om dispensasjon må følge søknad om rammetillatelse. i avklaring av forholdet til naboene.",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-i",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 i: Bokstav i — naboforhold",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav i Det skal fremgå av rammetillatelsen at forhold som berører naboer og gjenboere er avklart. Søker skal redegjøre for nabovarslingen og hvordan nabomerknader er ivaretatt. Rammetillatelse kan i tillegg omfatte andre forhold.",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-intro",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 intro: Innledning — rammetillatelse, trinnvis søknad",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Innledning til veiledning § 6-4 En byggesøknad kan deles i to deler. Først sendes i så fall en søknad om rammetillatelse som angir de ytre rammene for byggeprosjektet. Etter forskriftsbestemmelsen er dette forhold som for eksempel hva slags tiltak det gjelder, størrelsen, fasader, forholdet til kommunal plan og avklaring i forhold til naboene. Når rammetillatelse er gitt og et fagområde er ferdig prosjektert, kan det søkes om igangsettingstillatelse for fagområdet. Bakgrunnen for denne fremgangsmåten er et ønske om fleksible byggesaker. Det er altså ikke nødvendig at all prosjektering og alle ansvarlige foretak er avklart før søknaden sendes til kommunen. Byggesaksforskriften § 6-4 har til hensikt å klargjøre grensene mellom saksbehandling/tilsyn og rammetillatelse/ igangsettingstillatelse. Bestemmelsen er hjemlet i pbl. § 21-2 syvende ledd. Det følger av pbl. § 21-2 femte ledd at igangsettingstillatelsen kan deles opp i henholdsvis søknad om rammetillatelse og igangsettingstillatelse såkalt trinnvis søknadsbehandling. Rammetillatelse kan gis for forhold som ikke kreves avklart før i igangsettingstillatelsen. I forbindelse med rammetillatelsen foretas det i hovedsak en avklaring av om tiltaket i det hele tatt kan realiseres på det aktuelle sted i forhold til gjeldende arealplaner eller fremtidig ønsket arealdisponering samt de ytre og innvendige rammer for tiltaket, så som plassering, grunnforhold, høyde, avstand til nabogrenser, visuell utforming, grad av utnytting m.v. Kravet til opplysninger som skal gis ved søknad om rammetillatelse og igangsettingstillatelse er regulert i byggesaksforskriften § 5-4. Det vises til veiledning til denne bestemmelsen, og til Standard Norges Byggblankett 5174 Søknad om tillatelse til tiltak, og til Byggblankett 5175 Opplysninger om tiltakets ytre rammer og bygningsspesifikasjon. Så langt det er relevant for tiltaket skal rammetillatelse omfatte",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-ledd1",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 ledd1: Første ledd — minimumskrav for rammetillatelse",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd I første ledd angis minimumskrav for hva som skal avklares i rammetillatelsen. Det viktigste vurderingstemaet blir hvor man trekker skillet mellom hva som skal vurderes i rammetillatelsen og hva som kan tas i igangsettingstillatelse. Bestemmelsen klargjør hvilke forhold som er så viktige at kommunen skal vurdere dem tidlig i prosjektet. Forhold til naboene skal avklares i forbindelse med rammesøknad, for å avklare forholdet til omgivelsene, og også for å unngå ekstra klageomganger. Reglene skal sikre at rammetillatelsen i tilstrekkelig grad avklarer forholdet til omgivelsene. Det tas utgangspunkt i tiltakets ”ytre rammer”, slik at det som gjenstår til igangsettingstillatelse men som kan tas i rammetillatelsen er forhold tiltakshaversiden vurderer, og som kommunen kun etterprøver ved tilsyn. Bestemmelsen er systematisert slik at det som skal avklares ved rammetillatelse, er de forhold som kreves dokumentert ved søknad om rammetillatelse, jf. § 5-4 fjerde ledd bokstav a til e. Ved siden av detaljer om tiltaket som navn på tiltakshaver, kontaktinformasjon, adresse med videre, vil kravene til rammesøknaden være å få avklart såkalte ytre rammer. Det vises for øvrig til veiledningen til § 5-4 fjerde ledd. Bestemmelsen innebærer at de sider av tiltaket som ikke berører utseende, utnyttingsgrad, universell utforming eller oppfyllelsen av andre krav i plan, ikke behøver å dokumenteres ved søknad om rammetillatelse. Dette gjelder også indre forhold som rominndeling med videre. a tiltakets art og formål",
+      "content_path": "data/veileder/sak10/sak10-6-4.md"
+    },
+    {
+      "id": "data:dibk-veil-sak10-6-4-ledd2",
+      "type": "guidance",
+      "label": "DiBK veiledning SAK10 §6-4 ledd2: Andre ledd — ytterligere forhold, ansvar ved rammetillatelse",
+      "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til andre ledd Andre ledd åpner for at rammetillatelsen også kan gis for forhold som ikke kreves avklart før i igangsettingstillatelsen. Dette kan for eksempel være oversikt over ansvarsretter, vanligvis ansvarlig søker. Det presiseres for øvrig at ansvarlig søker ikke har ansvar for prosjektering i forbindelse med rammetillatelse med mindre han uttrykkelig har påtatt seg dette ansvaret ved erklæring om ansvarsrett. Dette ble presisert i forbindelse med lovrevisjonen i 1996, se punkt 4.5 i Ot prp. nr. 44 1995-96: ”…utformingen av § 93 b har gitt grunnlag for misforståelser når det gjelder ansvarsforholdet mellom tiltakshaver, ansvarlig søker og ansvarlig utførende. Dette er også blitt påpekt overfor departementet fra annet hold, og er bl.a. kommet til uttrykk i Karnov's kommenterte lovsamling. Misforståelsen går ut på at ansvarlig søker tillegges fullt ansvar for innholdet i søknaden og dokumentasjonen som følger den, mens det fremgår av forarbeidene Ot.prp.nr.39 1993-1994 s.39-40 at det er den ansvarlige prosjekterende som har direkte ansvar for sin del av arbeidet. Ansvarlig søker har ansvaret for at dokumentasjonen fremkommer og er samlet, og han skal være bygningsmyndighetenes adressat. Den ansvarlige søkers ansvar skal være avgrenset på samme måte som ansvaret til den ansvarlige samordner i utførelsesfasen. Dette fremgår av § 93 b nr. 1 første ledd, der det står at ansvarlig søker er ansvarlig for at oppfyllelsen av kravene i lov og forskrift er dokumentert, o [...] arlig foretak. Dette kan tenkes i forbindelse med en arkitektkonkurranse, hvor det søkes om rammetillatelse på grunnlag av vinnerutkastet, men hvor det ikke er inngått avtale med noe prosjekteringsforetak. Det er imidlertid klart at også denne delen av prosjekteringen må omfattes av ansvarsretten for prosjektering før det gis igangsettingstillatelse. Det er ikke meningen at ”forprosjekteringen” skal unntas fra ansvarsbelegging. Et annet eksempel på prosjektering som skal underlegges ansvarsrett er utarbeidelse av brannkonsept. Dersom denne utarbeides og sendes inn i forbindelse med rammetillatelse, skal altså denne ansvarsbelegges. Muligheten for å vente med ansvarlige foretak til søknaden om igangsettingstillatelse, er en mulighet som er gitt tiltakshaver for å skape nødvendig tidsmessig fleksibilitet i overgangen mellom rammetillatelse og igangsettingstillatelse. Det er derfor anledning til å prosjektere på mer skissemessig grunnlag ved rammetillatelsessøknaden, først og fremst for å sikre overensstemmelse med plan, og utsette resten av prosjekteringen til igangsettingstillatelsen. Endring av forutsetninger Det kan tenkes at det etter at rammetillatelse er gitt, oppdages at alle de nødvendige forhold ikke er avklart i rammetillatelsen, for eksempel at det foreligger en ikke tidligere kjent fare. I så tilfelle må det på vanlig måte sendes inn søknad om endring av tiltaket. Den gitte rammetillatelsen faller i de aller fleste tilfeller ikke automatisk bort av den grunn.",
       "content_path": "data/veileder/sak10/sak10-6-4.md"
     },
     {
@@ -20716,15 +21010,63 @@
       "content_path": "data/veileder/tek17/tek17-7-3.md"
     },
     {
-      "id": "data:dibk-veil-tek17-7-4",
+      "id": "data:dibk-veil-tek17-7-4-a",
       "type": "guidance",
-      "label": "DiBK veiledning til TEK17 § 7-4 — Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
-      "short_title": "",
-      "summary": "",
+      "label": "DiBK veiledning TEK17 §7-4 a: Bokstav a — arealplan, alternative areal, samfunnsmessig betydning",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-16",
       "status": "",
-      "text_snippet": "Kapittel 7 Sikkerhet mot naturpåkjenninger § 7-4. Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred 1 Med unntak av bygninger som omfattes av § 7-3 første ledd, kan det tillates utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred, dersom følgende vilkår er oppfylt: Veiledning til første ledd Bestemmelsen åpner for å tillate utbygging på visse vilkår i områder hvor det er fare for fjellskred og flodbølge som følge av fjellskred, selv om kravene til materiell sikkerhet etter § 7-3 annet ledd ikke er oppfylt. Bestemmelsen må sammenholdes med § 7-3 første ledd. Det vil si at den ikke kommer til anvendelse for bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering, dersom konsekvensen av skred eller sekundærvirkninger av skred vil føre til at beredskapen svekkes. Unntaket gjelder for områder som er utsatt for direkte treff av fjellskred, det vil si utløpsområdet for fjellskred. Unntaket omfatter også fareområder for alle typer flodbølger som følge av fjellskred, også flodbølger som følger av oppdemminger ikke neddemte områder oppstrøms. Bestemmelsen åpner for at byggverk som inngår i de tre sikkerhetsklassene for skred S1, S2 og S3 likevel kan plasseres i et fareområde selv om kravet til sikkerhet etter § 7-3 annet ledd ikke er oppfylt. Under forutsetning av at vilkårene i første ledd er oppfylt, vil det blant annet kunne oppføres hoteller, fabrikker, forretninger, rest [...] flodbølger som skyldes fjellskred, uten at dette utløser krav om plan, herunder ROS-analyser og konsekvensutredning, eller dispensasjon fra sikkerhetskravene i byggteknisk forskrift. Forutsetningen for anvendelsen av denne bestemmelsen er at det ikke opprettes flere boenheter. For eiendommer for andre formål enn bolig, innebærer regelen at tilbygg med videre ikke må føre til økt antall brukere. Dersom dette likevel skulle være tilfelle, må vilkårene i første ledd oppfylles. 4 Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon. Veiledning til fjerde ledd Bestemmelsen innebærer at unntaket i byggesaksforskriften § 4-2 første ledd bokstav a for midlertidige brakkerigger som er nødvendige for pågående bygge- og anleggsarbeid, også gjelder i områder utsatt for fjellskred eller flodbølge som følge av fjellskred. Bestemmelsen innebærer at disse tiltakene kan plasseres uten å følge vilkårene i første ledd bokstav a. Det er en ufravikelig forutsetning at hensynet til personsikkerheten er ivaretatt gjennom overvåking, varsling og evakuering i samsvar med kravene i første ledd bokstav b. Henvisninger - Temarettleiing om utbygging i fareområder DiBK",
+      "text_snippet": "Veiledning til første ledd bokstav a Utbygging i fareområder skal være avklart i en forutgående planprosess, det vil si i regional plan jf. plan- og bygningsloven § 8-1, kommuneplanens arealdel jf. plan- og bygningsloven § 11-5 eller i reguleringsplan/områderegulering jf. plan- og bygningsloven §§ 12-1 og 12-2. Det er ikke tilstrekkelig at utbyggingen er i samsvar med en eksisterende arealplan. Vilkårene som følger av bokstav a må være avklart i en arealplan. Dette sikrer at det tas hensyn til kunnskap om fare for fjellskred eller flodbølge som følge av fjellskred som blir kjent etter at arealplanen er vedtatt. Dersom skred- og flodbølgefaren var kjent før planen utarbeides, vil den bli tatt hensyn til gjennom den normale planprosessen. Dersom skredfaren derimot blir kjent i etterkant, vil bestemmelsen sikre at nødvendige utredninger gjennomføres, og at relevante fagmyndigheter får mulighet til å uttale seg og eventuelt komme med innsigelser. Planprosessen må omfatte nødvendige utredninger og nødvendige prosesser. Det innebærer blant annet å - belyse hva arealene skal benyttes til for å sikre at endringen er del av en helhetlig plan - utrede hvilken risiko man står overfor ROS-analyse, det vil si tydeliggjøre faren og konsekvensene ved fjellskred og flodbølge som skyldes fjellskred for ny, planlagt bebyggelse - utrede hvilke samfunnsmessige konsekvenser et byggeforbud vil ha konsekvensanalyse og sannsynliggjøre at disse er så vesentlige at unntak er nødvendig - dokumentere at [...] le tap ved en naturkatastrofe må vurderes opp mot positive konsekvenser for samfunnsutviklingen ved å tillate utbygging i de berørte områdene. Vilkåret vil kunne være oppfylt dersom en samfunnsøkonomisk kost-nytte-analyse tilsier at utbyggingen vil gi en betydelig gevinst i kommunen. Gjennom planprosessen skal også mulige fysiske sikringstiltak utredes. Det er viktig å vurdere muligheten for fysiske sikringsstiltak mot fjellskred og flodbølge som følge av fjellskred, slik at fareområdene og skadepotensialet kan reduseres både for eksisterende og framtidig bebyggelse. Mulige sikringsstiltak mot flodbølge kan blant annet være bølgebrytere i sjø eller på land som reduserer eller eliminerer flodbølgens skadepotensial. Terrengutforming vil også kunne sikre bebyggelse. Byggverk kan videre konstrueres og dimensjoneres slik at de tåler flodbølger. Det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak blir gjennomført. Det er kun krav om at sikringstiltakene faktisk opparbeides dersom utredningen kommer til at det vil være hensiktsmessig. b Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem. Denne skal være basert på periodisk eller sanntids overvåking, varsling og evakuering. Varslingstiden skal ikke være kortere enn 72 timer og evakueringstiden skal være på maksimum 12 timer. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere.",
+      "content_path": "data/veileder/tek17/tek17-7-4.md"
+    },
+    {
+      "id": "data:dibk-veil-tek17-7-4-b",
+      "type": "guidance",
+      "label": "DiBK veiledning TEK17 §7-4 b: Bokstav b — beredskapssystem, overvåking, varsling, evakuering",
+      "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd bokstav b Unntaket fra kravene til sikkerhet mot fjellskred og flodbølge som følger av fjellskred, omfatter fjellområder under kontinuerlig eller periodisk overvåking av Norges vassdrags- og energidirektorat NVE. Det er et absolutt vilkår at personsikkerheten er ivaretatt gjennom overvåking, varsling og evakuering. Det skal foreligge en operativ beredskap av høy kvalitet som kan redusere risikoen for at menneskeliv går tapt til et minimum. Det må finnes rutiner og et apparat for forsvarlig system for overvåking, varsling og evakuering. Det er mange forhold som må tas hensyn til i vurderingen av om dette vilkåret er til stede. Det stilles strenge krav til overvåkings- og beredskapssystemene. For kontinuerlig overvåking gjelder: - Det må være et apparat for døgnkontinuerlig overvåking av situasjonen, som for eksempel måling av bevegelse strekkstag, laser, GPS, radar og lignende.. Det må foreligge uavhengige måleinstrumenter og duplisert signaloverføring. Beredskapssystemet skal være basert på sanntids overvåking. - Det må være tilstrekkelig kompetanse for betjening av periodisk eller døgnkontinuerlig overvåking og tolking av resultatene. - Det må være tilstrekkelig bemanning og kompetanse for å ivareta et pålitelig system for overvåking, varsling og evakuering. - Det må være kontinuerlig drift av overvåkingssystemet, for eksempel teknisk tilsyn med sensorer, strømforsyning, kommunikasjon, signaloverføring mv. - Det må gjennomføres jevnlige varslings- [...] digheter. Endrede forutsetninger i bruken eller i brukergruppen kan medføre krav om bruksendring. 2 Der utbygging er i samsvar med arealplan og kartlegging gjennomført etter at reguleringsplan er vedtatt, viser at sannsynligheten for fjellskred eller flodbølge som følge av fjellskred er 1/1000 eller mindre, kan utbygging tillates dersom følgende vilkår er oppfylt: a Personsikkerheten er ivaretatt ved et forsvarlig beredskapssystem, basert på periodisk eller sanntids overvåking, varsling og evakuering, b Faren for fjellskred eller flodbølge som følge av fjellskred er synliggjort i reguleringsplan gjennom forenklet planendring, jf. plan- og bygningsloven § 12-14 andre og tredje ledd, c I planprosessen skal mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres, d Det må utarbeides risiko- og sårbarhetsanalyse, jf. plan- og bygningsloven § 4-3, hvor det er utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbyggingen er av avgjørende samfunnsmessig betydning, og e Det er utarbeidet beredskapsplaner i det aktuelle området som ivaretar personsikkerheten og kommunens funksjoner- og tjenesteområder av betydning for liv og helse. Av hensyn til sikkerheten for brukerne, skal det foretas en særskilt vurdering av behovet for restriksjoner for oppføring av bygninger som er vanskelige å evakuere. Berørte regionale og statlige myndigheter, skal få mulighet til å uttale seg.",
+      "content_path": "data/veileder/tek17/tek17-7-4.md"
+    },
+    {
+      "id": "data:dibk-veil-tek17-7-4-ledd1",
+      "type": "guidance",
+      "label": "DiBK veiledning TEK17 §7-4 ledd1: Første ledd — vilkår for utbygging i fareområde",
+      "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til første ledd Bestemmelsen åpner for å tillate utbygging på visse vilkår i områder hvor det er fare for fjellskred og flodbølge som følge av fjellskred, selv om kravene til materiell sikkerhet etter § 7-3 annet ledd ikke er oppfylt. Bestemmelsen må sammenholdes med § 7-3 første ledd. Det vil si at den ikke kommer til anvendelse for bygninger som er avgjørende for nasjonal eller regional beredskap og krisehåndtering, dersom konsekvensen av skred eller sekundærvirkninger av skred vil føre til at beredskapen svekkes. Unntaket gjelder for områder som er utsatt for direkte treff av fjellskred, det vil si utløpsområdet for fjellskred. Unntaket omfatter også fareområder for alle typer flodbølger som følge av fjellskred, også flodbølger som følger av oppdemminger ikke neddemte områder oppstrøms. Bestemmelsen åpner for at byggverk som inngår i de tre sikkerhetsklassene for skred S1, S2 og S3 likevel kan plasseres i et fareområde selv om kravet til sikkerhet etter § 7-3 annet ledd ikke er oppfylt. Under forutsetning av at vilkårene i første ledd er oppfylt, vil det blant annet kunne oppføres hoteller, fabrikker, forretninger, restauranter, leilighetskompleks, lagerbygg og dypvannskaier i slike fareområder. Bestemmelsen inneholder kumulative og ufravikelige vilkår i bokstav a og b som må være oppfylt for at § 7-4 første ledd skal kunne komme til anvendelse. a Utbygging i fareområdet er avklart i arealplan. Gjennom planprosessen skal det være utredet og sannsynliggjort at det ikke finnes alternative sikre byggearealer, og at utbygging er av avgjørende samfunnsmessig betydning. Gjennom planprosessen skal også mulige fysiske sikringstiltak utredes, og det skal stilles som vilkår for tillatelse at hensiktsmessige sikringstiltak gjennomføres.",
+      "content_path": "data/veileder/tek17/tek17-7-4.md"
+    },
+    {
+      "id": "data:dibk-veil-tek17-7-4-ledd2",
+      "type": "guidance",
+      "label": "DiBK veiledning TEK17 §7-4 ledd2: Andre ledd — forenklet prosedyre (≤1/1000 sannsynlighet)",
+      "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til andre ledd Bestemmelsen åpner for å tillate utbygging gjennom en enklere prosedyre dersom sannsynligheten for fjellskred eller flodbølge som følge av fjellskred er 1/1000 eller lavere per år. Prosedyren omfatter en forenklet planendring og beredskapsplan tilpasset faresituasjonen. Eksisterende reguleringsplan kan oppdateres gjennom forenklet planendring etter plan- og bygningsloven § 12-14 andre og tredje ledd. Fordelen med forenklet planendring er at prosessen kan gå raskere, blant annet fordi de ordinære kravene til høring og offentlig ettersyn med frist på seks uker ikke gjelder. Kravet til plan bidrar til sikkerhet ved at skred- og beredskapsmyndighetene gjennom planprosessen får anledning til å foreta vurderinger og uttale seg. Bestemmelsen setter ingen frist for uttalelse utover at denne må være rimelig. Det er lagt til grunn at en rimelig frist kan være to til tre uker. I tillegg skal det utarbeides helhetlig ROS-analyse og beredskapsplaner for evakuering tilpasset den konkrete faresituasjonen. Forenklet planendring gjelder kun reguleringsplan og ikke kommuneplanens arealdel eller kommunedelplan for areal. Bestemmelsen åpner for et mer fleksibelt arealplansystem som sikrer at oppdatert kunnskap innarbeides i kommunenes reguleringsplaner uten at det er nødvendig å gå gjennom hele planprosessen. En forenklet planendring der en reguleringsplan allerede foreligger, medfører ikke lempeligere krav til analyse og utredning. Det innebærer bare at det ikke er nødvendig å ta stilling til de delene av planprosessen som berører andre forhold enn naturfarer. Bestemmelsen har til hensikt å sikre bedre sammenheng mellom risiko og ressursbruk. Det er et vilkår at det utarbeides beredskapsplaner for det aktuelle området som ivaretar personsikkerheten og kommunens funksjoner av betydning for liv og helse. Bestemmelsen angir ikke konkrete krav til varslings- og evakueringstider. Det innebærer at det kan lages beredskapsplaner med andre varslings- og evakueringstider enn det som følger av første ledd bokstav b dersom den konkrete situasjonen tilsier at dette er forsvarlig. 3 Mindre tilbygging, påbygging eller underbygging av eksisterende byggverk kan tillates uten krav om plan og dispensasjon etter plan- og bygningsloven kapittel 19, så fremt utvidelsen ikke fører til økt fare for skade på liv og helse.",
+      "content_path": "data/veileder/tek17/tek17-7-4.md"
+    },
+    {
+      "id": "data:dibk-veil-tek17-7-4-ledd3",
+      "type": "guidance",
+      "label": "DiBK veiledning TEK17 §7-4 ledd3: Tredje ledd — mindre tilbygg/påbygg eksisterende byggverk",
+      "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til tredje ledd Bestemmelsen innebærer at det for eksisterende byggverk kan gis tillatelse til å gjennomføre mindre tiltak i områder med fare for fjellskred og flodbølger som skyldes fjellskred, uten at dette utløser krav om plan, herunder ROS-analyser og konsekvensutredning, eller dispensasjon fra sikkerhetskravene i byggteknisk forskrift. Forutsetningen for anvendelsen av denne bestemmelsen er at det ikke opprettes flere boenheter. For eiendommer for andre formål enn bolig, innebærer regelen at tilbygg med videre ikke må føre til økt antall brukere. Dersom dette likevel skulle være tilfelle, må vilkårene i første ledd oppfylles. 4 Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon.",
+      "content_path": "data/veileder/tek17/tek17-7-4.md"
+    },
+    {
+      "id": "data:dibk-veil-tek17-7-4-ledd4",
+      "type": "guidance",
+      "label": "DiBK veiledning TEK17 §7-4 ledd4: Fjerde ledd — midlertidige brakkerigger",
+      "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
+      "date": "2026-03-16",
+      "status": "",
+      "text_snippet": "Veiledning til fjerde ledd Bestemmelsen innebærer at unntaket i byggesaksforskriften § 4-2 første ledd bokstav a for midlertidige brakkerigger som er nødvendige for pågående bygge- og anleggsarbeid, også gjelder i områder utsatt for fjellskred eller flodbølge som følge av fjellskred. Bestemmelsen innebærer at disse tiltakene kan plasseres uten å følge vilkårene i første ledd bokstav a. Det er en ufravikelig forutsetning at hensynet til personsikkerheten er ivaretatt gjennom overvåking, varsling og evakuering i samsvar med kravene i første ledd bokstav b. Henvisninger - Temarettleiing om utbygging i fareområder DiBK",
       "content_path": "data/veileder/tek17/tek17-7-4.md"
     },
     {
@@ -78820,211 +79162,6 @@
       ]
     },
     {
-      "id": "he:data:dibk-veil-sak10-12-2",
-      "document": "data:dibk-veil-sak10-12-2",
-      "sections": [
-        {
-          "id": "lov:pbl§1-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§21-10",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§21-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§21-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§23-8",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§24-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§28-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§5-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§5-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§8-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§8-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§9-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§9-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§9-7",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§12-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§5-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§6-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§8-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§17-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§2-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§2-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§4-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§4-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§8-1-gen",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§5-4-gen",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§10-1-gen",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§11-1-gen",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§8-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§5-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§5-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§10-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§11-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§11-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§14-6",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§14-7",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§14-8",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§23-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§29-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§21-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§22-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§29-10",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett",
-        "tema:dispensasjon",
-        "tema:ferdigattest",
-        "tema:hovedombygging",
-        "tema:igangsettingstillatelse",
-        "tema:midlertidig-brukstillatelse",
-        "tema:rammetillatelse",
-        "tema:soknadsplikt",
-        "tema:tilsyn",
-        "tema:tiltaksklasse"
-      ],
-      "concepts": [
-        "begrep:avfallsplan",
-        "begrep:forhandskonferanse",
-        "begrep:gjennomfoeringsplan",
-        "begrep:tillatelse",
-        "begrep:vedlikehold"
-      ]
-    },
-    {
       "id": "he:data:dibk-veil-sak10-12-4",
       "document": "data:dibk-veil-sak10-12-4",
       "sections": [
@@ -79466,65 +79603,6 @@
         "tema:tiltaksklasse"
       ],
       "concepts": []
-    },
-    {
-      "id": "he:data:dibk-veil-sak10-13-6",
-      "document": "data:dibk-veil-sak10-13-6",
-      "sections": [
-        {
-          "id": "lov:pbl§11-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§13-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§22-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§32-10",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§32-8",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§13-6",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§16-1-gen",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§16-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§16-2",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett",
-        "tema:tilsyn"
-      ],
-      "concepts": [
-        "begrep:forvaltningsrett",
-        "begrep:overtredelsesgebyr",
-        "begrep:tillatelse"
-      ]
     },
     {
       "id": "he:data:dibk-veil-sak10-13-6a",
@@ -81646,116 +81724,6 @@
         "begrep:gesimshojde",
         "begrep:moenehoyde",
         "begrep:tillatelse"
-      ]
-    },
-    {
-      "id": "he:data:dibk-veil-sak10-6-4",
-      "document": "data:dibk-veil-sak10-6-4",
-      "sections": [
-        {
-          "id": "lov:pbl§1-9",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§18-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§19-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§20-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§21-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§5-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§6-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§5-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§6-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§2-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§2-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:tek17§9-4",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§5-4-gen",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§19-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§2-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§2-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§5-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§5-2",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§29-1",
-          "relation": "utfyller"
-        }
-      ],
-      "themes": [
-        "tema:ansvarsrett",
-        "tema:dispensasjon",
-        "tema:eksisterende-byggverk",
-        "tema:grad-av-utnytting",
-        "tema:hensynssone",
-        "tema:igangsettingstillatelse",
-        "tema:konsekvensutredning",
-        "tema:rammetillatelse",
-        "tema:reguleringsplan",
-        "tema:saksbehandling",
-        "tema:tilsyn",
-        "tema:universell-utforming"
-      ],
-      "concepts": [
-        "begrep:bya",
-        "begrep:byggegrense",
-        "begrep:enkeltvedtak",
-        "begrep:garasje",
-        "begrep:refusjon",
-        "begrep:tillatelse",
-        "begrep:uteoppholdsareal",
-        "begrep:utnyttingsgrad"
       ]
     },
     {
@@ -85185,69 +85153,6 @@
         "begrep:flom",
         "begrep:ras",
         "begrep:terrenginngrep"
-      ]
-    },
-    {
-      "id": "he:data:dibk-veil-tek17-7-4",
-      "document": "data:dibk-veil-tek17-7-4",
-      "sections": [
-        {
-          "id": "lov:pbl§11-5",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-14",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§12-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§4-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§4-3",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:pbl§8-1",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:sak10§4-2",
-          "relation": "veileder"
-        },
-        {
-          "id": "lov:tek17§7-4",
-          "relation": "veileder"
-        }
-      ],
-      "themes": [
-        "tema:bruksendring",
-        "tema:dispensasjon",
-        "tema:eksisterende-byggverk",
-        "tema:infrastruktur-tilknytning",
-        "tema:kommuneplan",
-        "tema:konsekvensutredning",
-        "tema:naturfare",
-        "tema:plankrav",
-        "tema:reguleringsplan",
-        "tema:saksbehandling",
-        "tema:tilsyn"
-      ],
-      "concepts": [
-        "begrep:boenhet",
-        "begrep:kumulering",
-        "begrep:paabygg",
-        "begrep:ras",
-        "begrep:tillatelse",
-        "begrep:vedlikehold"
       ]
     },
     {
@@ -91384,6 +91289,618 @@
       "concepts": []
     },
     {
+      "id": "he:data:dibk-veil-tek17-7-4-ledd1",
+      "document": "data:dibk-veil-tek17-7-4-ledd1",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-tek17-7-4-a",
+      "document": "data:dibk-veil-tek17-7-4-a",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-tek17-7-4-b",
+      "document": "data:dibk-veil-tek17-7-4-b",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-tek17-7-4-ledd2",
+      "document": "data:dibk-veil-tek17-7-4-ledd2",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-tek17-7-4-ledd3",
+      "document": "data:dibk-veil-tek17-7-4-ledd3",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-tek17-7-4-ledd4",
+      "document": "data:dibk-veil-tek17-7-4-ledd4",
+      "sections": [
+        {
+          "id": "lov:tek17§7-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-intro",
+      "document": "data:dibk-veil-sak10-12-2-intro",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-a",
+      "document": "data:dibk-veil-sak10-12-2-a",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-b",
+      "document": "data:dibk-veil-sak10-12-2-b",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-c",
+      "document": "data:dibk-veil-sak10-12-2-c",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-d",
+      "document": "data:dibk-veil-sak10-12-2-d",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-e",
+      "document": "data:dibk-veil-sak10-12-2-e",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-f",
+      "document": "data:dibk-veil-sak10-12-2-f",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-g",
+      "document": "data:dibk-veil-sak10-12-2-g",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-h",
+      "document": "data:dibk-veil-sak10-12-2-h",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-i",
+      "document": "data:dibk-veil-sak10-12-2-i",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-j",
+      "document": "data:dibk-veil-sak10-12-2-j",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-k",
+      "document": "data:dibk-veil-sak10-12-2-k",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-l",
+      "document": "data:dibk-veil-sak10-12-2-l",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-m",
+      "document": "data:dibk-veil-sak10-12-2-m",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-12-2-n",
+      "document": "data:dibk-veil-sak10-12-2-n",
+      "sections": [
+        {
+          "id": "lov:sak10§12-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§23-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§23-4",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-intro",
+      "document": "data:dibk-veil-sak10-6-4-intro",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-ledd1",
+      "document": "data:dibk-veil-sak10-6-4-ledd1",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-a",
+      "document": "data:dibk-veil-sak10-6-4-a",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-b",
+      "document": "data:dibk-veil-sak10-6-4-b",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-c",
+      "document": "data:dibk-veil-sak10-6-4-c",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-d",
+      "document": "data:dibk-veil-sak10-6-4-d",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-e",
+      "document": "data:dibk-veil-sak10-6-4-e",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-f",
+      "document": "data:dibk-veil-sak10-6-4-f",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-g",
+      "document": "data:dibk-veil-sak10-6-4-g",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-h",
+      "document": "data:dibk-veil-sak10-6-4-h",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-i",
+      "document": "data:dibk-veil-sak10-6-4-i",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-6-4-ledd2",
+      "document": "data:dibk-veil-sak10-6-4-ledd2",
+      "sections": [
+        {
+          "id": "lov:sak10§6-4",
+          "relation": "veileder"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-intro",
+      "document": "data:dibk-veil-sak10-13-6-intro",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-ledd1",
+      "document": "data:dibk-veil-sak10-13-6-ledd1",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-ledd2",
+      "document": "data:dibk-veil-sak10-13-6-ledd2",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-ledd3",
+      "document": "data:dibk-veil-sak10-13-6-ledd3",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-ledd4",
+      "document": "data:dibk-veil-sak10-13-6-ledd4",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:dibk-veil-sak10-13-6-ledd5",
+      "document": "data:dibk-veil-sak10-13-6-ledd5",
+      "sections": [
+        {
+          "id": "lov:sak10§13-6",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§22-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
       "id": "he:xref:pbl§12-1",
       "document": "lov:pbl§12-1",
       "type": "law_cross_reference",
@@ -95464,7 +95981,6 @@
     ],
     "lov:pbl§1-2": [
       "data:dibk-veil-sak10-1-2",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-tek17-12-11",
       "data:dibk-veil-tek17-12-2",
       "data:dibk-veil-tek17-12-7",
@@ -95657,7 +96173,6 @@
       "dok:data:somb-2024-5496"
     ],
     "lov:pbl§1-9": [
-      "data:dibk-veil-sak10-6-4",
       "data:h-17-92-klage-utsatt-iverksetting",
       "data:h-20-95-samlerundskriv",
       "data:ot-prp-32-2007-2008-plandelen",
@@ -95713,7 +96228,6 @@
     "lov:pbl§11-1": [
       "data:dibk-veil-sak10-11-3",
       "data:dibk-veil-sak10-11-5",
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-tek17-11-1",
       "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:sak10-id2609622",
@@ -95813,7 +96327,6 @@
       "data:dibk-veil-sak10-11-5",
       "data:dibk-veil-sak10-20-4",
       "data:dibk-veil-tek17-11-5",
-      "data:dibk-veil-tek17-7-4",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:t-2-09-plandelen",
       "dok:data:somb-2012-1175",
@@ -95943,9 +96456,7 @@
     ],
     "lov:pbl§12-1": [
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-tek17-12-1",
-      "data:dibk-veil-tek17-7-4",
       "data:hr-2015-1092-a",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2000-1066",
@@ -96039,7 +96550,6 @@
     "lov:pbl§12-14": [
       "data:dibk-veil-tek17-11-14",
       "data:dibk-veil-tek17-12-5",
-      "data:dibk-veil-tek17-7-4",
       "data:dibk-veil-tek17-8-9",
       "data:lg-2019-140082",
       "data:ot-prp-32-2007-2008-plandelen",
@@ -96078,11 +96588,9 @@
       "data:dibk-veil-tek17-12-4"
     ],
     "lov:pbl§12-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-tek17-12-2",
       "data:dibk-veil-tek17-12-3",
       "data:dibk-veil-tek17-12-9",
-      "data:dibk-veil-tek17-7-4",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
       "dok:data:sak10-id2548448",
@@ -96180,7 +96688,6 @@
       "data:dibk-veil-sak10-12-1",
       "data:dibk-veil-sak10-12-5",
       "data:dibk-veil-sak10-12-6",
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-19-3",
       "data:dibk-veil-sak10-4-4",
       "data:dibk-veil-tek17-11-14",
@@ -96261,7 +96768,6 @@
       "data:dibk-veil-sak10-13-1b",
       "data:dibk-veil-sak10-13-2",
       "data:dibk-veil-sak10-13-4",
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-13-6a",
       "data:dibk-veil-sak10-13-8",
       "data:ot-prp-32-2007-2008-plandelen",
@@ -96543,7 +97049,6 @@
       "data:dibk-veil-sak10-17-6",
       "data:dibk-veil-sak10-17-7",
       "data:dibk-veil-sak10-18-1",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-15-8",
       "data:dibk-veil-tek17-18-1",
       "data:h-01-06-opparbeidelse",
@@ -96665,7 +97170,6 @@
       "data:dibk-veil-sak10-19-2",
       "data:dibk-veil-sak10-19-5",
       "data:dibk-veil-sak10-19-6",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-7-4",
       "data:h-2-14-dispensasjon",
       "data:h-6-17-lovendringer",
@@ -96916,7 +97420,6 @@
       "data:dibk-veil-sak10-2-2",
       "data:dibk-veil-sak10-20-1",
       "data:dibk-veil-sak10-5-2",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-6-6",
       "data:dibk-veil-sak10-9-1",
       "data:dibk-veil-tek17-1-1",
@@ -97393,7 +97896,6 @@
       "dok:data:kdd-2008-08-2303-11"
     ],
     "lov:pbl§21-10": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:dibk-veil-sak10-15-1",
       "data:dibk-veil-sak10-8-2",
@@ -97439,10 +97941,8 @@
       "dok:data:somb-2011-237"
     ],
     "lov:pbl§21-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-1",
       "data:dibk-veil-sak10-5-5",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-7-2",
       "data:h-1-10-byggesaksdelen",
       "data:h-13-03-tidsfrister",
@@ -97488,7 +97988,6 @@
       "dok:data:somb-2018-4012"
     ],
     "lov:pbl§21-3": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-2",
       "data:h-20-95-samlerundskriv",
       "data:ot-prp-32-2007-2008-dispensasjon",
@@ -97740,7 +98239,6 @@
       "data:prop-99-l-2013-2014"
     ],
     "lov:pbl§22-2": [
-      "data:dibk-veil-sak10-13-6",
       "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010"
     ],
@@ -97766,7 +98264,6 @@
       "data:dibk-veil-sak10-13-1",
       "data:dibk-veil-sak10-13-3",
       "data:dibk-veil-sak10-13-4",
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-13-9",
       "data:dibk-veil-sak10-9-1",
       "data:dibk-veil-sak10-9-2",
@@ -97821,7 +98318,6 @@
       "data:dibk-veil-sak10-10-2",
       "data:dibk-veil-sak10-11-4",
       "data:dibk-veil-sak10-11-5",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:dibk-veil-sak10-12-6",
       "data:dibk-veil-sak10-15-2",
@@ -97841,7 +98337,6 @@
       "dok:data:sak10-id2548448"
     ],
     "lov:pbl§23-4": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-3",
       "data:hr-2017-1834-a",
       "data:hr-2020-312-a",
@@ -97879,7 +98374,6 @@
     "lov:pbl§23-8": [
       "data:dibk-veil-sak10-10-2",
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-6",
       "data:dibk-veil-sak10-6-8",
       "data:dibk-veil-sak10-6-9",
@@ -97909,7 +98403,6 @@
       "dok:data:kdd-2018-18-1449-2"
     ],
     "lov:pbl§24-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010"
@@ -98135,7 +98628,6 @@
       "dok:data:kdd-2023-23-5906-2"
     ],
     "lov:pbl§28-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:h-5-18-samfunnssikkerhet",
       "data:ot-prp-45-2007-2008",
@@ -98686,7 +99178,6 @@
       "dok:data:somb-2025-171"
     ],
     "lov:pbl§32-10": [
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-16-2",
       "data:h-03-01-ulovlighetsoppfoelging",
       "data:ot-prp-45-2007-2008",
@@ -98775,7 +99266,6 @@
       "dok:data:kdd-2022-22-3756-2"
     ],
     "lov:pbl§32-8": [
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-16-2",
       "data:dibk-veil-sak10-16-4",
       "data:dibk-veil-sak10-6-9",
@@ -98919,7 +99409,6 @@
     "lov:pbl§4-2": [
       "data:dibk-veil-sak10-12-1",
       "data:dibk-veil-tek17-4-2",
-      "data:dibk-veil-tek17-7-4",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:rt-2007-281",
       "dok:data:kdd-2012-12-1894-5",
@@ -98943,7 +99432,6 @@
       "dok:data:somb-2022-5453"
     ],
     "lov:pbl§4-3": [
-      "data:dibk-veil-tek17-7-4",
       "data:h-5-18-samfunnssikkerhet",
       "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2014-14-7246-2",
@@ -98991,7 +99479,6 @@
     "lov:pbl§5-3": [
       "data:dibk-veil-sak10-1-2",
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-3",
       "data:dibk-veil-sak10-5-5",
       "data:dibk-veil-tek17-5-3",
@@ -98999,9 +99486,7 @@
       "data:prop-110-l-2016-2017"
     ],
     "lov:pbl§5-4": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-2",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-sak10-7-2",
       "data:dibk-veil-tek17-5-4",
       "data:dibk-veil-tek17-5-5",
@@ -99101,7 +99586,6 @@
       "dok:data:sak10-id2626520"
     ],
     "lov:pbl§6-4": [
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-6-4",
       "data:ot-prp-32-2007-2008-plandelen",
       "dok:data:kdd-2011-11-2417-2",
@@ -99140,17 +99624,14 @@
     ],
     "lov:pbl§8-1": [
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-14-3",
       "data:dibk-veil-sak10-7-2",
-      "data:dibk-veil-tek17-7-4",
       "data:dibk-veil-tek17-8-1",
       "data:dibk-veil-tek17-8-4",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-169-l-2020-2021"
     ],
     "lov:pbl§8-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-8-2",
       "data:dibk-veil-tek17-8-2",
       "data:dibk-veil-tek17-8-9",
@@ -99199,7 +99680,6 @@
     ],
     "lov:pbl§9-4": [
       "data:dibk-veil-sak10-1-2",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-9-4",
       "data:dibk-veil-tek17-9-1",
       "data:dibk-veil-tek17-9-4",
@@ -99212,7 +99692,6 @@
       "dok:data:kdd-2024-24-2400-2"
     ],
     "lov:pbl§9-6": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-5",
       "data:dibk-veil-tek17-9-6",
       "data:dibk-veil-tek17-9-7",
@@ -99222,7 +99701,6 @@
       "dok:data:somb-2021-894"
     ],
     "lov:pbl§9-7": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-5",
       "data:dibk-veil-tek17-9-7",
       "dok:data:somb-2021-894"
@@ -99290,12 +99768,26 @@
       "dok:data:kdd-2016-16-1798-2"
     ],
     "lov:sak10§12-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-tek17-9-6",
       "data:dibk-veil-tek17-9-7",
       "data:dibk-veil-tek17-9-9",
       "dok:data:kdd-2016-16-3679-2",
-      "dok:data:sak10-id2548448"
+      "dok:data:sak10-id2548448",
+      "data:dibk-veil-sak10-12-2-intro",
+      "data:dibk-veil-sak10-12-2-a",
+      "data:dibk-veil-sak10-12-2-b",
+      "data:dibk-veil-sak10-12-2-c",
+      "data:dibk-veil-sak10-12-2-d",
+      "data:dibk-veil-sak10-12-2-e",
+      "data:dibk-veil-sak10-12-2-f",
+      "data:dibk-veil-sak10-12-2-g",
+      "data:dibk-veil-sak10-12-2-h",
+      "data:dibk-veil-sak10-12-2-i",
+      "data:dibk-veil-sak10-12-2-j",
+      "data:dibk-veil-sak10-12-2-k",
+      "data:dibk-veil-sak10-12-2-l",
+      "data:dibk-veil-sak10-12-2-m",
+      "data:dibk-veil-sak10-12-2-n"
     ],
     "lov:sak10§12-3": [
       "data:dibk-veil-sak10-12-4",
@@ -99481,7 +99973,12 @@
     ],
     "lov:sak10§13-6": [
       "data:dibk-veil-sak10-1-3",
-      "data:dibk-veil-sak10-13-6"
+      "data:dibk-veil-sak10-13-6-intro",
+      "data:dibk-veil-sak10-13-6-ledd1",
+      "data:dibk-veil-sak10-13-6-ledd2",
+      "data:dibk-veil-sak10-13-6-ledd3",
+      "data:dibk-veil-sak10-13-6-ledd4",
+      "data:dibk-veil-sak10-13-6-ledd5"
     ],
     "lov:sak10§13-6a": [
       "data:dibk-veil-sak10-13-6a"
@@ -99798,7 +100295,6 @@
       "data:dibk-veil-sak10-4-1-ledd2-4"
     ],
     "lov:sak10§4-2": [
-      "data:dibk-veil-tek17-7-4",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2017-17-5351-2",
@@ -99852,10 +100348,8 @@
       "data:dibk-veil-sak10-5-3"
     ],
     "lov:sak10§5-4": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-15-2",
       "data:dibk-veil-sak10-5-2",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-2-1",
       "data:dibk-veil-tek17-2-2",
       "data:dibk-veil-tek17-9-3",
@@ -99885,7 +100379,6 @@
       "data:dibk-veil-tek17-2-1"
     ],
     "lov:sak10§6-1": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-6-1",
       "dok:data:kdd-2008-08-2303-11"
     ],
@@ -99927,10 +100420,21 @@
       "dok:data:somb-2022-5706"
     ],
     "lov:sak10§6-4": [
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-9-4",
       "dok:data:kdd-2014-14-1967",
-      "dok:data:kdd-2014-14_1967"
+      "dok:data:kdd-2014-14_1967",
+      "data:dibk-veil-sak10-6-4-intro",
+      "data:dibk-veil-sak10-6-4-ledd1",
+      "data:dibk-veil-sak10-6-4-a",
+      "data:dibk-veil-sak10-6-4-b",
+      "data:dibk-veil-sak10-6-4-c",
+      "data:dibk-veil-sak10-6-4-d",
+      "data:dibk-veil-sak10-6-4-e",
+      "data:dibk-veil-sak10-6-4-f",
+      "data:dibk-veil-sak10-6-4-g",
+      "data:dibk-veil-sak10-6-4-h",
+      "data:dibk-veil-sak10-6-4-i",
+      "data:dibk-veil-sak10-6-4-ledd2"
     ],
     "lov:sak10§6-5": [
       "data:dibk-veil-sak10-6-5"
@@ -100025,7 +100529,6 @@
       "data:dibk-veil-sak10-8-1-intro"
     ],
     "lov:sak10§8-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-19-2",
       "data:dibk-veil-sak10-8-2",
       "data:dibk-veil-tek17-4-1",
@@ -100346,7 +100849,6 @@
       "data:dibk-veil-tek17-16-8"
     ],
     "lov:tek17§17-1": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-tek17-17-1"
     ],
     "lov:tek17§18-1": [
@@ -100356,12 +100858,10 @@
       "data:dibk-veil-tek17-18-2"
     ],
     "lov:tek17§2-1": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-15-2",
       "data:dibk-veil-sak10-3-2",
       "data:dibk-veil-sak10-5-2",
       "data:dibk-veil-sak10-5-5",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-2-1",
       "data:dibk-veil-tek17-9-3",
       "dok:data:kdd-2010-",
@@ -100384,11 +100884,9 @@
       "dok:data:somb-2017-2757"
     ],
     "lov:tek17§2-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:dibk-veil-sak10-15-2",
       "data:dibk-veil-sak10-5-2",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-2-2",
       "data:dibk-veil-tek17-9-3",
       "dok:data:kdd-2010-",
@@ -100421,7 +100919,6 @@
       "data:dibk-veil-tek17-3-1"
     ],
     "lov:tek17§4-1": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-5-5",
       "data:dibk-veil-sak10-8-2",
       "data:dibk-veil-tek17-4-1",
@@ -100453,7 +100950,6 @@
       "dok:data:somb-2025-171"
     ],
     "lov:tek17§4-2": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-19-2",
       "data:dibk-veil-sak10-8-2",
       "data:dibk-veil-tek17-4-2",
@@ -100855,7 +101351,12 @@
       "data:dibk-veil-tek17-7-3-intro"
     ],
     "lov:tek17§7-4": [
-      "data:dibk-veil-tek17-7-4"
+      "data:dibk-veil-tek17-7-4-ledd1",
+      "data:dibk-veil-tek17-7-4-a",
+      "data:dibk-veil-tek17-7-4-b",
+      "data:dibk-veil-tek17-7-4-ledd2",
+      "data:dibk-veil-tek17-7-4-ledd3",
+      "data:dibk-veil-tek17-7-4-ledd4"
     ],
     "lov:tek17§8-1": [
       "data:dibk-veil-tek17-8-1"
@@ -100907,7 +101408,6 @@
       "data:dibk-veil-tek17-9-3"
     ],
     "lov:tek17§9-4": [
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-9-4"
     ],
     "lov:tek17§9-5": [
@@ -101371,7 +101871,6 @@
       "data:dibk-veil-sak10-4-3-ledd2-d"
     ],
     "lov:sak10§8-1-gen": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:dibk-veil-sak10-15-1",
       "data:dibk-veil-sak10-5-5",
@@ -101420,10 +101919,8 @@
       "dok:data:somb-2011-237"
     ],
     "lov:sak10§5-4-gen": [
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-15-2",
       "data:dibk-veil-sak10-5-2",
-      "data:dibk-veil-sak10-6-4",
       "data:dibk-veil-tek17-2-1",
       "data:dibk-veil-tek17-2-2",
       "data:dibk-veil-tek17-9-3",
@@ -101477,7 +101974,6 @@
       "data:dibk-veil-sak10-10-2",
       "data:dibk-veil-sak10-11-4",
       "data:dibk-veil-sak10-11-5",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-4",
       "data:dibk-veil-sak10-12-6",
       "data:dibk-veil-sak10-15-2",
@@ -101506,7 +102002,6 @@
       "data:dibk-veil-sak10-10-1-ledd2-h"
     ],
     "lov:sak10§16-1-gen": [
-      "data:dibk-veil-sak10-13-6",
       "data:dibk-veil-sak10-16-2",
       "data:dibk-veil-sak10-16-4",
       "data:dibk-veil-sak10-6-9",
@@ -101634,7 +102129,6 @@
     "lov:sak10§11-1-gen": [
       "data:dibk-veil-sak10-10-2",
       "data:dibk-veil-sak10-12-1",
-      "data:dibk-veil-sak10-12-2",
       "data:dibk-veil-sak10-12-6",
       "data:dibk-veil-sak10-13-2",
       "data:dibk-veil-sak10-6-8",
