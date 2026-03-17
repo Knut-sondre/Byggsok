@@ -140,7 +140,7 @@ vs måleverdig areal. Bør splittes pga. svært høy brukerverdi.
 
 ---
 
-## OPPGAVE 1C (MEDIUM): Fiks gjenværende utflatede tabeller
+## OPPGAVE 1C (FERDIG): Utflatede tabeller konvertert ✅
 
 ### Bakgrunn
 I sesjon 23-24 ble utflatede tabeller konvertert til markdown pipe-format.
@@ -155,38 +155,11 @@ Grundig regex-søk i sesjon 24 identifiserte alle gjenstående tilfeller.
   - `data/veileder/sak10/sak10-11-3.md` — kvalifikasjonskrav-tabell
   - `data/forskrift/tek17/kap14-energi.md` — 3 tabeller (energirammer + minimumsnivå)
   - `data/forskrift/tek17/kap17-klima-livsloep.md` — bygningsdeler-tabell
-
-### Gjenstående: 23 filer i `data/incoming/dibk-tek17/`
-Rådata-filer med utflatede tabeller. Største først:
-
-| Fil | Tabeller | Linjer |
-|-----|----------|--------|
-| tek17-11-8.md | 4 (branncellebegrensning) | ~740 |
-| tek17-11-9.md | 2 (overflater/kledning) | ~330 |
-| tek17-11-12.md | 1 (brannalarmkategori) | ~330 |
-| tek17-11-2.md | 2 (risikoklasser) | ~315 |
-| tek17-7-3.md | 3 (sikkerhetsklasser) | ~320 |
-| tek17-11-13.md | 3 (fluktveislengde, trapperom, persontall) | ~270 |
-| tek17-11-7.md | 2 (brannseksjon, brannmotstand) | ~190 |
-| tek17-1-2.md | 2 (forskriftens anvendelse) | ~185 |
-| tek17-11-4.md | 1 (bærende bygningsdeler) | ~170 |
-| tek17-11-6.md | 1 (brannvegg) | ~170 |
-| tek17-12-17.md | 2 (sikkerhetsnivå) | ~160 |
-| tek17-11-3.md | 2 (brannklasser) | ~155 |
-| tek17-14-2.md | 2 (energiramme, energitiltak) | ~120 |
-| tek17-13-3.md | 2 (personbelastning, avtrekk) | ~110 |
-| tek17-16-1.md | 2 (ettersyn heis/rulletrapp) | ~95 |
-| tek17-9-1.md | 1 (miljøbelastninger) | ~85 |
-| tek17-13-2.md | 1 (avtrekksvolum) | ~82 |
-| tek17-14-5.md | 1 (energitiltak laftet) | ~80 |
-| tek17-16-2.md | 1 (kvalifikasjonskrav) | ~70 |
-| tek17-14-3.md | 1 (minimumsnivå) | ~65 |
-| tek17-13-4.md | 1 (operativ temperatur) | ~60 |
-| tek17-7-2.md | 1 (sikkerhetsklasser flom) | ~55 |
-| tek17-17-1.md | 1 (bygningsdeler) | ~40 |
-
-**Prioritet**: Lav — dette er rådata i incoming/, ikke brukt direkte
-av systemet. Fiks kun hvis incoming-filene skal struktureres videre.
+- **23 filer i `data/incoming/dibk-tek17/`** (sesjon 25): Alle 23
+  gjenstående filer konvertert. 16 filer brukte veileder-body som
+  referanse, 7 filer manuelt konvertert (tek17-12-17, tek17-14-2,
+  tek17-14-3, tek17-14-5, tek17-13-2, tek17-13-3, tek17-13-4).
+  Totalt 340 pipe-tabelllinjer på tvers av alle 23 filer.
 
 ---
 
