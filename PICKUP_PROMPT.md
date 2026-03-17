@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 23 — Veiledning-splitting fase 2
+# Pickup-prompt: Sesjon 26 — Splitting og klassifisering
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,7 +10,7 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 15-22)
+## Hva er gjort (sesjon 15-25)
 
 ### DiBK-veiledninger integrert (sesjon 15-17)
 200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert som
@@ -23,81 +23,69 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 - Veiledningen splittet i 21 per-bokstav dokumentnoder
 - Guidance-injeksjon i resolve_question_broad()
 
-### Generalisert splitting for 18 paragrafer (sesjon 19-22)
+### Generalisert splitting for 24+ paragrafer (sesjon 19-25)
 - Generalisert _BOKSTAV_CONFIGS-system i build_hypergraph.py
-- 178 sub-noder opprettet (PBL 1, SAK10 9, TEK17 8 paragrafer)
-- 395 veiledning-noder splittet fra 17 veiledningsfiler
-- Mapping-filer opprettet for alle 18 paragrafer
-- Benchmark: Broad 72%, Ranked 73%, Eckhoff 3.49
+- 24 bokstav-mapping-filer (14 SAK10, 9 TEK17, 1 PBL)
+- ~50 parent_id-entries i _BOKSTAV_CONFIGS
+- 299 av 491 DiBK guidance-noder splittet (61%)
+- Mapping-filer opprettet for alle konfigurerte paragrafer
+
+### §13-5 konsolidert (sesjon 23) ✅
+172 veiledningsnoder (per fagområde × tiltaksklasse) konsolidert
+til 22 noder (13 fagområde + 9 ledd-intro). Commit 80f8fb7.
+
+### Fase 4 splitting ferdig (sesjon 23-25) ✅
+Alle 6 høy-impact paragrafer splittet med bokstav-configs:
+sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
+
+### Utflatede tabeller konvertert (sesjon 23-25) ✅
+42 filer konvertert til markdown pipe-format.
+dibk-TEK17-kontrollsjekk/ verifisert og slettet.
 
 ### Nåværende nøkkeltall
-- Noder: 2243, Hyperkanter: 1513, Paragraph index: 623
-- Guidance-noder: 395 splittet + 182 usplittet = ~577
-- Eckhoff snittdybde: 3.49
-- §§ med ≥3 kildetyper: 66.1%
-- Benchmark: Broad 72%, Ranked 73%
+- Noder: ~2190, Hyperkanter: ~1422, Paragraph index: ~672
+- Guidance-noder: 299 splittet + 192 usplittet = 491
+- Eckhoff snittdybde: 3.52
+- §§ med ≥3 kildetyper: 66.5%
 
-### Gjenstående problemer fra verifisering (sesjon 22)
-1. **§13-5 har 172 veiledningsnoder** — for granulært (per fagområde ×
-   tiltaksklasse). Bør konsolideres til ~20 noder (per fagområde).
+### Gjenstående problemer
+1. ~~§13-5 har 172 veiledningsnoder~~ ✅ FERDIG (→22 noder)
 2. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
    sub-noder har kun veiledning, ingen reelle dokumenter.
 3. **SAK10 utenom §4-1 har mye `[gen]`** — De fleste dokumenter er
    mappet til `gen` istedenfor spesifikke bokstaver.
 4. **0 hyperkanter refererer sub-noder** — Koblinger kun via
    paragraph_index, ikke via edges. Sub-noder usynlige for graftraversering.
-5. **72 veiledningsfiler >5k tegn er ikke splittet** — 47% av innholdet
-   i disse filene er utilgjengelig pga. trunkering (se analyse under).
 
 ---
 
-## OPPGAVE 1A (GJENSTÅENDE): Fikse eksisterende splitting
+## OPPGAVE 1A (DELVIS GJORT): Fikse eksisterende splitting
 
-### §13-5: Konsolider fra 172 → ~20 noder
-172 veiledningsnoder (per fagområde × tiltaksklasse) er for granulært.
-Mange noder er 77-150 tegn. Konsolider til ~20 noder per fagområde.
+### §13-5: Konsolider fra 172 → ~20 noder ✅ FERDIG
+Konsolidert til 22 noder (commit 80f8fb7).
 
-### Dokumentklassifisering til bokstaver
+### Dokumentklassifisering til bokstaver — GJENSTÅR
 De fleste mapping-filer har alle docs mappet til `[gen]`. Prioritert:
-1. SAK10 §4-3 (14 docs, alle gen) — Unntak fra krav, høy brukerverdi
-2. SAK10 §8-1 (54 docs, mest gen) — Ferdigattest
-3. SAK10 §5-4 (15 docs, mest gen) — Søknadsdokumentasjon
-4. TEK17 §1-2 (13 docs, alle gen) — Virkeområde
-5. TEK17 §7-2/§7-3 (23 docs, alle gen) — Sikkerhetsklasser
+1. SAK10 §4-3 (18 docs, alle gen) — Unntak fra krav, høy brukerverdi
+2. SAK10 §8-1 (52 docs, alle gen) — Ferdigattest
+3. SAK10 §5-4 (32 docs, alle gen) — Søknadsdokumentasjon
+4. TEK17 §1-2 (55 docs, alle gen) — Virkeområde
+5. TEK17 §7-2/§7-3 (47 docs, alle gen) — Sikkerhetsklasser
 
-### Hyperkanter for sub-noder
+Totalt 204 dokumenter som trenger LLM-reklassifisering.
+
+### Hyperkanter for sub-noder — GJENSTÅR
 Sub-noder er kun i paragraph_index, ikke i hyperedges.
 Graftraversering finner dem ikke. Vurder om edges trengs.
 
 ---
 
-## OPPGAVE 1B: Veiledning-splitting for ytterligere paragrafer
+## OPPGAVE 1B (DELVIS GJORT): Veiledning-splitting
 
-### Kontekstbudsjett-analyse
-Veiledning leveres til LLM via to kanaler:
-- `read_section_texts()`: maks 5000 tegn/§ (forskrift-primær)
-- `resolve_question_broad()` Tier 1: maks 8000 tegn full_content
+### Fase 4: Høy impact — ✅ FERDIG (6/6)
+Alle splittet: sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 
-Filer >10k tegn mister >50% av innholdet. Splitting løser dette
-ved å gi hver sub-node sin egen 3-8k snippet.
-
-72 veiledningsfiler >5k er ikke splittet. Totalt 360k av 676k tegn
-tilgjengelig (53%). De 25 filene >10k mister tilsammen 208k tegn.
-
-### Prioritert kandidatliste (rangert etter impact = tapt innhold × doc-antall)
-
-**Fase 4: Høy impact (>10k tegn OG >5 dokumenter)**
-
-| # | § | Tegn | Docs | Tapt | Struktur | Tema |
-|---|---|------|------|------|----------|------|
-| 1 | sak10§7-1 | 12k | 18 | 7.2k | Bokstav a-f | Tidsfrister |
-| 2 | sak10§2-1 | 15.7k | 14 | 10.7k | Headers+bokstav a-c | Bruksendring |
-| 3 | sak10§3-1 | 10.6k | 11 | 5.6k | Bokstav a-e | Tiltak uten ansvar |
-| 4 | sak10§4-2 | 15.3k | 9 | 10.3k | Bokstav a-c | Unntak midlertidige |
-| 5 | sak10§14-2 | 12.6k | 6 | 7.6k | Bokstav a-d | Uavhengig kontroll |
-| 6 | tek17§11-6 | 11.5k | 5 | 6.5k | Headers | Rømningsvei |
-
-**Fase 5: Stor fil, få dokumenter (>15k tegn, 0-2 docs)**
+### Fase 5: Stor fil, få docs — GJENSTÅR (0/4)
 
 | # | § | Tegn | Docs | Tapt | Struktur | Tema |
 |---|---|------|------|------|----------|------|
@@ -106,7 +94,7 @@ tilgjengelig (53%). De 25 filene >10k mister tilsammen 208k tegn.
 | 9 | sak10§6-4 | 17.1k | 2 | 12.1k | Headers | Nabovarsel |
 | 10 | sak10§13-6 | 15.7k | 0 | 10.7k | Headers | Godkjenningsområder |
 
-**Fase 6: Middels impact (8-12k, moderat docs)**
+### Fase 6: Middels impact — GJENSTÅR (0/10)
 
 | # | § | Tegn | Docs | Tapt | Tema |
 |---|---|------|------|------|------|
@@ -126,16 +114,11 @@ Bare 9k tegn men 58 tilknyttede dokumenter — viktigste § for grad
 av utnytting (BRA/BYA). 14 headers gir presisjon for BRA vs BYA
 vs måleverdig areal. Bør splittes pga. svært høy brukerverdi.
 
-### Anbefalt terskel
-- **>10k tegn + >5 docs**: Alltid splitte (fase 4, 6 stk)
-- **>15k tegn**: Splitte uansett docs (fase 5, 4 stk)
-- **8-10k + mange docs**: Case-by-case (tek17§5-4, tek17§2-2, etc.)
-- **<8k**: Ikke verdt kompleksiteten — trunkering <40%
-
-### Totalt etter alle faser
-- Allerede splittet: 18 paragrafer (395 veiledningsnoder)
-- Fase 4-5: +10 paragrafer
-- Fase 6: +10 paragrafer (valgfritt)
+### Status oppsummert
+- Splittet: 24+ paragrafer (299/491 guidance-noder = 61%)
+- Fase 4: ✅ FERDIG (6/6)
+- Fase 5: GJENSTÅR (0/4)
+- Fase 6: GJENSTÅR (0/10)
 - **Mål: ~28-38 paragrafer splittet = full dekning av filer >10k**
 
 ---
