@@ -3489,15 +3489,66 @@ _VEILEDNING_SPLIT_CONFIGS = [
         },
     },
     # --- SAK10 §13-5: Godkjenningsområder ---
+    # Consolidate 172 per-tiltaksklasse nodes → ~22 per-fagområde nodes.
+    # Uses default veil_headers strategy (splits on "Veiledning til ..." headers)
+    # then merges via merge_keys: ledd2-X → X (single letter for sub-node),
+    # ledd3+ledd4 grouped into "utforende"/"kontrollerende" bulk nodes.
     {
         "parent_id": "lov:sak10§13-5",
         "law": "sak10",
         "section": "13-5",
         "source_url": "https://www.dibk.no/regelverk/sak/3/13/13-5",
-        "strategy": "headers",
-        "header_level": 4,
+        "merge_keys": {
+            "intro": "intro",
+            "ledd1": "soker",
+            # Ledd 2 (prosjekterende) — one node per fagområde (a-r)
+            "ledd2-a": "a", "ledd2-b": "b", "ledd2-c": "c", "ledd2-d": "d",
+            "ledd2-e": "e", "ledd2-f": "f", "ledd2-g": "g", "ledd2-h": "h",
+            "ledd2-i": "i", "ledd2-j": "j", "ledd2-k": "k", "ledd2-l": "l",
+            "ledd2-m": "m", "ledd2-n": "n", "ledd2-o": "o", "ledd2-p": "p",
+            "ledd2-q": "q", "ledd2-r": "r",
+            # Ledd 3 (utførende) — all 20 fagområder into one bulk node
+            "ledd3": "utforende",
+            "ledd3-a": "utforende", "ledd3-b": "utforende",
+            "ledd3-c": "utforende", "ledd3-d": "utforende",
+            "ledd3-e": "utforende", "ledd3-f": "utforende",
+            "ledd3-g": "utforende", "ledd3-h": "utforende",
+            "ledd3-i": "utforende", "ledd3-j": "utforende",
+            "ledd3-k": "utforende", "ledd3-l": "utforende",
+            "ledd3-m": "utforende", "ledd3-n": "utforende",
+            "ledd3-o": "utforende", "ledd3-p": "utforende",
+            "ledd3-q": "utforende", "ledd3-r": "utforende",
+            "ledd3-s": "utforende", "ledd3-t": "utforende",
+            # Ledd 4 (kontrollerende) — all 7 fagområder into one bulk node
+            "ledd4": "kontrollerende",
+            "ledd4-a": "kontrollerende", "ledd4-b": "kontrollerende",
+            "ledd4-c": "kontrollerende", "ledd4-d": "kontrollerende",
+            "ledd4-e": "kontrollerende", "ledd4-f": "kontrollerende",
+            "ledd4-g": "kontrollerende",
+        },
         "labels": {
             "intro": "Innledning — godkjenningsområder sentral godkjenning",
+            "soker": "Søker — tiltaksklasse 1-3",
+            "a": "Prosjekterende — a. Arkitektur",
+            "b": "Prosjekterende — b. Veg, utearealer og landskapsutforming",
+            "c": "Prosjekterende — c. Oppmålingsteknisk prosjektering",
+            "d": "Prosjekterende — d. Brannkonsept",
+            "e": "Prosjekterende — e. Geoteknikk",
+            "f": "Prosjekterende — f. Konstruksjonssikkerhet",
+            "g": "Prosjekterende — g. Bygningsfysikk",
+            "h": "Prosjekterende — h. Sanitærinstallasjoner",
+            "i": "Prosjekterende — i. Varme- og kuldeinstallasjoner",
+            "j": "Prosjekterende — j. Slukkeinstallasjoner",
+            "k": "Prosjekterende — k. Ventilasjon og klimainstallasjoner",
+            "l": "Prosjekterende — l. Vannforsynings- og avløpsanlegg",
+            "m": "Prosjekterende — m. Fjernvarmeanlegg",
+            "n": "Prosjekterende — n. Løfteinnretninger",
+            "o": "Prosjekterende — o. Lydforhold og vibrasjoner",
+            "p": "Prosjekterende — p. Miljøsanering",
+            "q": "Prosjekterende — q. Brannalarmanlegg",
+            "r": "Prosjekterende — r. Ledesystem",
+            "utforende": "Utførende — alle fagområder (a-t, tiltaksklasse 1-3)",
+            "kontrollerende": "Kontrollerende — alle fagområder (a-g, tiltaksklasse 1-3)",
         },
     },
     # --- TEK17 §1-2: Forskriftens anvendelse på særskilte tiltak ---
@@ -3899,6 +3950,27 @@ def split_veiledning_generalized(
             end = boundaries[i + 1][1] if i + 1 < len(boundaries) else len(lines)
             sections_to_create.append((key, idx, end))
 
+        # Merge sections if configured (e.g. §13-5: 49 veil sections → 22)
+        merge_keys = config.get("merge_keys")
+        if merge_keys:
+            from collections import OrderedDict
+            grouped: OrderedDict[str, list[str]] = OrderedDict()
+            for key, start, end in sections_to_create:
+                mkey = merge_keys.get(key, key)
+                if mkey not in grouped:
+                    grouped[mkey] = []
+                grouped[mkey].append("\n".join(lines[start:end]).strip())
+            # Replace sections_to_create with merged (key, text) pairs
+            section_entries: list[tuple[str, str]] = [
+                (mkey, "\n\n".join(texts))
+                for mkey, texts in grouped.items()
+            ]
+        else:
+            section_entries = [
+                (key, "\n".join(lines[start:end]).strip())
+                for key, start, end in sections_to_create
+            ]
+
         # Remove original guidance node and its hyperedge
         if original_id in nodes:
             del nodes[original_id]
@@ -3910,8 +3982,7 @@ def split_veiledning_generalized(
 
         # Create new guidance nodes
         created = 0
-        for key, start, end in sections_to_create:
-            section_text = "\n".join(lines[start:end]).strip()
+        for key, section_text in section_entries:
             if not section_text:
                 continue
 
@@ -4031,6 +4102,13 @@ def _resolve_guidance_target(
     - Anything else: fall back to parent
     """
     if key == "intro":
+        return parent_id
+
+    # Named sub-node key (e.g. "soker" → lov:sak10§13-5-soker)
+    if key in ("soker", "utforende", "kontrollerende"):
+        candidate = f"{parent_id}-{key}"
+        if candidate in nodes:
+            return candidate
         return parent_id
 
     # Single letter bokstav
