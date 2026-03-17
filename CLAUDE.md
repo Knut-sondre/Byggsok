@@ -31,8 +31,8 @@ Når du starter en ny sesjon, les alltid:
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 460 |
-| Hyperkanter | 927 |
+| Noder i hypergraf | 2 283 |
+| Hyperkanter | 1 477 |
 | Lovparagrafer dekket | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med dokumenter | 264 |
 | Lovparagrafer med full_text | 477 (av 489) |

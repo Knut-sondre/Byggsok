@@ -2,8 +2,8 @@
   "generated": "2026-03-17",
   "hypergraph_generated": "2026-03-17",
   "hypergraph_stats": {
-    "total_nodes": 2190,
-    "hyperedges": 1422,
+    "total_nodes": 2283,
+    "hyperedges": 1477,
     "themes": 53,
     "concepts": 90
   },
@@ -11,27 +11,27 @@
     "total_sections": 489,
     "orphaned": 45,
     "orphaned_pct": 9.2,
-    "under_connected": 128,
-    "moderate": 73,
-    "well_covered": 243,
+    "under_connected": 129,
+    "moderate": 70,
+    "well_covered": 245,
     "orphaned_with_full_text": 45,
     "orphaned_with_xrefs": 9,
-    "inconsistencies": 46,
+    "inconsistencies": 47,
     "suggested_theme_count": 35,
     "suggested_concept_count": 18
   },
   "eckhoff": {
-    "avg_depth": 3.48,
-    "sections_with_3plus": 323,
-    "sections_with_3plus_pct": 66.1,
+    "avg_depth": 3.46,
+    "sections_with_3plus": 320,
+    "sections_with_3plus_pct": 65.4,
     "depth_distribution": {
       "0": 4,
-      "1": 55,
-      "2": 107,
-      "3": 97,
-      "4": 77,
+      "1": 57,
+      "2": 108,
+      "3": 96,
+      "4": 76,
       "5": 78,
-      "6": 52,
+      "6": 51,
       "7": 19
     },
     "type_coverage": {
@@ -41,16 +41,16 @@
       "court_ruling": 82,
       "document": 304,
       "circular": 124,
-      "guidance": 388
+      "guidance": 379
     }
   },
   "by_law": {
     "pbl": {
       "total": 252,
       "orphaned": 21,
-      "under_connected": 33,
-      "moderate": 43,
-      "well_covered": 155,
+      "under_connected": 37,
+      "moderate": 40,
+      "well_covered": 154,
       "coverage_pct": 91.7
     },
     "sak10": {
@@ -64,9 +64,9 @@
     "tek17": {
       "total": 133,
       "orphaned": 22,
-      "under_connected": 49,
+      "under_connected": 46,
       "moderate": 20,
-      "well_covered": 42,
+      "well_covered": 45,
       "coverage_pct": 83.5
     }
   },
@@ -614,14 +614,26 @@
   ],
   "under_connected_sections": [
     {
+      "id": "lov:pbl§11-13",
+      "label": "pbl. § 11-13",
+      "title": "Innsigelse og vedtak av departementet",
+      "law": "pbl",
+      "chapter": "11",
+      "edge_count": 2,
+      "theme_count": 21,
+      "concept_count": 19,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
       "id": "lov:pbl§11-14",
       "label": "pbl. § 11-14",
       "title": "Endring og oppheving av kommuneplanens arealdel",
       "law": "pbl",
       "chapter": "11",
-      "edge_count": 2,
+      "edge_count": 1,
       "theme_count": 21,
-      "concept_count": 23,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": false
     },
@@ -830,6 +842,18 @@
       "has_documents": false
     },
     {
+      "id": "lov:pbl§18-9",
+      "label": "pbl. § 18-9",
+      "title": "Betaling av refusjon",
+      "law": "pbl",
+      "chapter": "18",
+      "edge_count": 2,
+      "theme_count": 3,
+      "concept_count": 6,
+      "has_full_text": true,
+      "has_documents": true
+    },
+    {
       "id": "lov:pbl§25-3",
       "label": "pbl. § 25-3",
       "title": "Departementets tilsyn",
@@ -852,6 +876,18 @@
       "concept_count": 33,
       "has_full_text": true,
       "has_documents": false
+    },
+    {
+      "id": "lov:pbl§28-10",
+      "label": "pbl. § 28-10",
+      "title": "Håndtering av overvann",
+      "law": "pbl",
+      "chapter": "28",
+      "edge_count": 2,
+      "theme_count": 8,
+      "concept_count": 8,
+      "has_full_text": true,
+      "has_documents": true
     },
     {
       "id": "lov:pbl§28-5",
@@ -1006,6 +1042,18 @@
       "edge_count": 1,
       "theme_count": 5,
       "concept_count": 2,
+      "has_full_text": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§7-2",
+      "label": "pbl. § 7-2",
+      "title": "Behandling av regional planstrategi",
+      "law": "pbl",
+      "chapter": "7",
+      "edge_count": 2,
+      "theme_count": 21,
+      "concept_count": 16,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1610,30 +1658,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:tek17§11-13",
-      "label": "TEK17 § 11-13",
-      "title": "Utgang fra branncelle",
-      "law": "tek17",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 0,
-      "concept_count": 6,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:tek17§11-14",
-      "label": "TEK17 § 11-14",
-      "title": "Rømningsvei",
-      "law": "tek17",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 1,
-      "concept_count": 7,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:tek17§11-15",
       "label": "TEK17 § 11-15",
       "title": "Tilrettelegging for redning av husdyr",
@@ -1673,18 +1697,6 @@
       "id": "lov:tek17§11-7",
       "label": "TEK17 § 11-7",
       "title": "Brannseksjoner",
-      "law": "tek17",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 0,
-      "concept_count": 4,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:tek17§11-9",
-      "label": "TEK17 § 11-9",
-      "title": "Materialer og produkters egenskaper ved brann",
       "law": "tek17",
       "chapter": "11",
       "edge_count": 1,
@@ -1783,9 +1795,9 @@
       "title": "Overvann",
       "law": "tek17",
       "chapter": "13",
-      "edge_count": 2,
-      "theme_count": 8,
-      "concept_count": 9,
+      "edge_count": 1,
+      "theme_count": 6,
+      "concept_count": 6,
       "has_full_text": true,
       "has_documents": false
     },
@@ -3422,13 +3434,6 @@
     },
     {
       "type": "has_edges_but_no_themes",
-      "section": "lov:tek17§11-13",
-      "label": "TEK17 § 11-13",
-      "edge_count": 1,
-      "description": "1 edges but zero themes"
-    },
-    {
-      "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-15",
       "label": "TEK17 § 11-15",
       "edge_count": 1,
@@ -3452,13 +3457,6 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-7",
       "label": "TEK17 § 11-7",
-      "edge_count": 1,
-      "description": "1 edges but zero themes"
-    },
-    {
-      "type": "has_edges_but_no_themes",
-      "section": "lov:tek17§11-9",
-      "label": "TEK17 § 11-9",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },
@@ -3555,10 +3553,31 @@
     },
     {
       "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§11-13",
+      "label": "TEK17 § 11-13",
+      "edge_count": 7,
+      "description": "7 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§11-14",
+      "label": "TEK17 § 11-14",
+      "edge_count": 7,
+      "description": "7 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-8",
       "label": "TEK17 § 11-8",
       "edge_count": 19,
       "description": "19 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§11-9",
+      "label": "TEK17 § 11-9",
+      "edge_count": 9,
+      "description": "9 edges but zero themes"
     },
     {
       "type": "has_edges_but_no_themes",
