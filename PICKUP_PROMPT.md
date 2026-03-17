@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 20 — Veiledningsdekning + splitting
+# Pickup-prompt: Sesjon 21 — Veiledning-splitting
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -10,7 +10,7 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 15-19)
+## Hva er gjort (sesjon 15-21)
 
 ### DiBK-veiledninger integrert (sesjon 15-17)
 200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert som
@@ -27,12 +27,18 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 ### Veiledning-splitting planlagt (sesjon 19)
 - Fire splitting-strategier identifisert (bokstav, nummer, headers, ledd)
 - 17 veiledningsfiler kartlagt for splitting
-- Detaljert plan i denne prompten (Oppgave 2)
+- Detaljert plan i denne prompten (Oppgave 1)
 
 ### TEK17 veiledning komplett (sesjon 20)
 - 34 manglende TEK17-filer (kap. 12-15) kopiert fra kontrollsjekk
 - Verifisert byte-for-byte identisk innhold (kun CRLF→LF konvertert)
 - `data/incoming/dibk-tek17/` nå 133/133 filer — komplett
+
+### SAK10 veiledning verifisert (sesjon 21)
+- 101 filer i dibk-sak10/ verifisert mot kontrollsjekk (alle identiske, kun CRLF-forskjell)
+- 3 manglende §§ forklart: §1-5 (fartøy), §14-9/§14-10 (opphevet)
+- 97 filer med substansielt veiledningsinnhold, 4 korrekt minimale (opphevet/ikke gitt)
+- Kontrollsjekk-mappen slettet etter verifisering
 
 ### Nåværende nøkkeltall
 - Noder: 1734, Hyperkanter: 1148, Paragraph index: 510
@@ -43,40 +49,7 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 
 ---
 
-## OPPGAVE 1 (HØYEST PRIORITET): Verifiser og kompletér SAK10-veiledningsfiler
-
-### Bakgrunn
-TEK17-veiledning er nå komplett (133/133 filer). Vi oppdaget at
-34 filer manglet i `data/incoming/dibk-tek17/` — kopiert fra
-kontrollsjekk-mappen og verifisert byte-for-byte (sesjon 20).
-
-### Oppgave
-Gjør tilsvarende verifisering for SAK10-veiledning:
-
-1. **Last inn SAK10 kontrolldata**
-   Brukeren må først opprette `data/incoming/dibk-SAK10-kontrollsjekk/`
-   med uavhengig innhentet SAK10-veiledning (tilsvarende TEK17-kontrollsjekk).
-
-2. **Sammenlign mot dibk-sak10/**
-   - Tell filer i begge mapper
-   - Sjekk om filer mangler i `dibk-sak10/`
-   - Verifiser at felles filer har identisk innhold (ignorer CRLF/LF)
-   - Kopier eventuelle manglende filer, konverter til LF
-
-3. **Nåværende SAK10-status**
-   `data/incoming/dibk-sak10/` har 101 .md-filer.
-   SAK10 har 104 paragrafer totalt (ifølge sak10_struktur.yaml).
-   Kjente mangler: §1-5 (fartøy), §14-9, §14-10 (opphevet).
-
-### Suksesskriterier
-- [ ] Kontrollsjekk-mappen er opprettet med uavhengig data
-- [ ] Alle filer verifisert — ingen innholdstap
-- [ ] Eventuelle manglende filer kopiert og LF-konvertert
-- [ ] Fjern kontrollsjekk-mappen når verifisering er ferdig
-
----
-
-## OPPGAVE 2 (NESTE PRIORITET): Veiledning-splitting for lange filer
+## OPPGAVE 1 (HØYEST PRIORITET): Veiledning-splitting for lange filer
 
 ### Problemet
 Kun SAK10 §4-1 har veiledning splittet i per-bokstav noder.
@@ -161,7 +134,7 @@ parsing-strategi basert på config.
 
 ---
 
-## OPPGAVE 3: Strukturer alle forskriftsfiler med metadata
+## OPPGAVE 2: Strukturer alle forskriftsfiler med metadata
 
 ### Bakgrunn
 Etter at veiledningsfilene er komplett (oppgave 1) og splitting av
@@ -239,7 +212,7 @@ brukerscenarier:           # Typiske spørsmål denne paragrafen besvarer
 
 ---
 
-## OPPGAVE 4 (BAKGRUNN): Andre rettskilder
+## OPPGAVE 3 (BAKGRUNN): Andre rettskilder
 
 Disse er lavere prioritet enn oppgave 1-3, men bør ikke glemmes:
 
@@ -264,8 +237,8 @@ Blokkert av proxy i cloud-miljø.
 | byggsok/hypergraph_query.py | Guidance-injeksjon (allerede generalisert) |
 | data/veileder/sak10/ | 101 veiledningsfiler |
 | data/veileder/tek17/ | 133 veiledningsfiler (komplett) |
-| data/incoming/dibk-tek17/ | 133 rå incoming-filer (komplett etter sesjon 20) |
-| data/incoming/dibk-sak10/ | 101 rå incoming-filer (verifisering gjenstår) |
+| data/incoming/dibk-tek17/ | 133 rå incoming-filer (komplett, verifisert sesjon 20) |
+| data/incoming/dibk-sak10/ | 101 rå incoming-filer (komplett, verifisert sesjon 21) |
 | data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 | data/tek17_struktur.yaml | Alle 133 TEK17-§§ med titler |
 
