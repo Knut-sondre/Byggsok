@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-03-15 (sesjon 13)
+> Sist oppdatert: 2026-03-17 (sesjon 19)
 > Formål: Konsolidert oversikt over alle aktive oppgaver.
 > Erstatter tidligere separate filer i `tasks/` (arkivert).
 
@@ -16,20 +16,20 @@
 
 ### Primærmetrikker
 
-| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 | Sesjon 11 | Sesjon 13 (nå) | Mål |
-|---------|----------------------|-------------------|------------------------|----------|----------|-----------|----------|----------------|-----|
-| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | **2.69** | **2.69** | ≥3.0 |
-| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | ≥55% |
-| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** | **0.670** | **0.677** | ≥0.40 |
-| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** | **0.985** | **0.985** | ≥0.85 |
-| breadth | — | — | — | — | **0.791** | **0.782** | **0.794** | **0.801** | — |
-| mrr | — | — | — | — | **0.668** | **0.711** | **0.767** | **0.772** | — |
-| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | **84%+** (Prop 99L fikset) | **84%+** | ≥95% |
+| Metrikk | Baseline (2026-03-13) | Etter LLM-klass. | Integrert (2026-03-14) | Sesjon 5 | Sesjon 8 | Sesjon 10 | Sesjon 11 | Sesjon 13 | Sesjon 19 (nå) | Mål |
+|---------|----------------------|-------------------|------------------------|----------|----------|-----------|----------|----------------|----------------|-----|
+| Eckhoff snitt-dybde per § | **2.29** | **2.28** | **2.29** | **2.69** | **2.69** | **2.69** | **2.69** | **2.69** | **3.52** | ≥4.0 |
+| §§ med ≥3 kildetyper | **40.1%** | **38.9%** | **38.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | **49.9%** | **66.5%** | ≥75% |
+| eckhoff_score (judge) | **0.289** | **0.501** | **0.489** | **0.613** | **0.659** | **0.656** | **0.670** | **0.677** | **0.677** | ≥0.40 |
+| recall (judge) | **0.758** | **0.964** | **0.976** | **0.986** | **0.992** | **0.987** | **0.985** | **0.985** | **0.985** | ≥0.85 |
+| breadth | — | — | — | — | **0.791** | **0.782** | **0.794** | **0.801** | **0.801** | — |
+| mrr | — | — | — | — | **0.668** | **0.711** | **0.767** | **0.772** | **0.772** | — |
+| B+C body-dekning | — | — | — | — | — | **84%** (196/233 §§) | **84%+** (Prop 99L fikset) | **84%+** | **84%+** | ≥95% |
 
-> **Merk (2026-03-15, sesjon 13):** §20-1 reklassifisering: 16 gen→spesifikk + 6 korreksjoner.
-> Gen-only gikk fra 49→33. Viktig funn: PICKUP_PROMPT hadde feil §20-1 bokstavdefinisjoner
-> (d, f, g, k) — korrigert. 54 rettspraksis har 0 hyperkanter (strukturelt problem).
-> Neste: Rettspraksis-kanter fra frontmatter, videre gen-reklassifisering, DiBK-veiledere.
+> **Merk (2026-03-17, sesjon 19):** DiBK-veiledninger integrert (200 filer, 101 SAK10 + 99 TEK17).
+> Eckhoff snittdybde 2.69→3.52, §§ med ≥3 kildetyper 49.9%→66.5%.
+> SAK10 §4-1 bokstav-splittet (21 per-bokstav guidance-noder).
+> 34 TEK17-veiledningsfiler mangler (kap. 13 helt, kap. 14 helt, deler av kap. 12+15).
 
 ### Eckhoff-dekning per kildenivå
 
@@ -37,12 +37,12 @@
 |----------------|------|--------|-----------|--------|
 | 1. Lovtekst | `law_text` | 36 | 265 | OK (via kap-ekspansjon) |
 | 2. Forskriftstekst | `regulation_text` | 36 | 275 | OK (via kap-ekspansjon) |
-| 3. Forarbeider | `preparatory_work` | 7 | 73 | ✅ LLM-klassifisert med presise §§ |
+| 3. Forarbeider | `preparatory_work` | 8 | 73 | ✅ LLM-klassifisert med presise §§ |
 | 4. Rettspraksis | `court_ruling` | 54 | 77 | ✅ LLM-klassifisert (ratio decidendi §§) |
 | 5. Forvaltningspraksis | `document` | 368 | ~301 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~246 | ✅ 95% dekning (13 frakoblet, alle ikke-PBL) |
 | 7. Rundskriv | `circular` | 21 | 124 | ✅ LLM-klassifisert med presise §§ |
-| 8. DiBK-veiledere | — | 0 | 0 | Mangler helt |
+| 8. DiBK-veiledere | `guidance` | 220 | ~475 | ✅ 200 filer (101 SAK10 + 99 TEK17), 34 TEK17 mangler |
 
 ### Implementeringsstatus
 
@@ -62,6 +62,10 @@
 | 3c | §20-1 bokstav-oppdeling | ✅ Ferdig (15 sub-noder, 173 docs mappet, boost/demotion) |
 | 3d | §20-1 reklassifisering gen→spesifikk | ✅ Ferdig (49→33 gen-only, 6 korreksjoner, sesjon 13) |
 | 3e | Rettspraksis-kanter fra frontmatter | ✅ Ferdig (54 dommer, snitt 4.2 §§/dom, 0 uten kanter) |
+| 3f | DiBK-veiledninger integrert | ✅ Ferdig (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) |
+| 3g | §4-1 bokstav-splitting + guidance-injeksjon | ✅ Ferdig (21 noder, sub-node expansion) |
+| 3h | TEK17 veiledning kap. 12-15 dekning | **Pågår** (34 filer mangler) |
+| 3i | Veiledning-splitting for lange filer | Planlagt (16 filer, 4 strategier) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)
@@ -283,30 +287,30 @@ reguleringsplantolkning.
 - **Status:** Ikke startet
 - **Impact:** +20-40 dokumenter
 
-### Prioritet 5: DiBK veiledning TEK17 [Middels arbeid, veldig høy impact]
+### Prioritet 5: DiBK veiledning TEK17 [Delvis ferdig — 34 mangler]
 
 DiBK publiserer offisiell veiledning for alle 133 TEK17-paragrafer.
-Preaksepterte ytelser, forklaringer av funksjonskrav. Fritt tilgjengelig.
 
 - **Kilde:** dibk.no (HTML, forutsigbar URL) eller PDF via regjeringen.no
-- **Endelig plassering:** `data/veileder/tek17/` (ny mappe)
-- **Status:** Ikke startet
-- **OBS:** dibk.no kan blokkere direkte fetch (403) — PDF alternativ finnes
-- **Impact:** +133 §§ med ny kildetype → TEK17 dekning 51%→85%+
+- **Endelig plassering:** `data/veileder/tek17/`
+- **Status:** ✅ 99 av 133 filer integrert (sesjon 15-17).
+  **34 mangler:** Kap. 13 (16 stk), kap. 14 (5 stk), kap. 12 (7 stk), kap. 15 (6 stk).
+  Se PICKUP_PROMPT.md oppgave 1 for detaljer.
+- **Impact:** Resterende 34 filer → TEK17 guidance 99→133 (100%)
 
-### Prioritet 6: DiBK veiledning SAK10 [Middels arbeid, høy impact]
+### Prioritet 6: DiBK veiledning SAK10 [Nesten ferdig]
 
-Samme som TEK17, men for byggesaksforskriften. Dekker alle 104 §§.
+Samme som TEK17, men for byggesaksforskriften.
 
 - **Kilde:** dibk.no (HTML) eller PDF
-- **Endelig plassering:** `data/veileder/sak10/` (ny mappe)
-- **Status:** Ikke startet
-- **Impact:** +104 §§ med ny kildetype → SAK10 dekning 61%→80%+
+- **Endelig plassering:** `data/veileder/sak10/`
+- **Status:** ✅ 101 av 104 filer integrert. 3 mangler (§1-5 fartøy, §14-9/§14-10 opphevet).
+  Effektivt komplett.
 
-### Samlet estimert effekt av alle 6 kilder
+### Samlet estimert effekt av gjenstående kilder
 
-- **Eckhoff snittdybde:** 2.69 → ~3.2-3.5 (mål: ≥3.0)
-- **§§ med ≥3 kildetyper:** 49.9% → ~65-70% (mål: ≥55%)
+- **Eckhoff snittdybde:** 3.52 → ~3.7-4.0 (mål: ≥4.0)
+- **§§ med ≥3 kildetyper:** 66.5% → ~72-78% (mål: ≥75%)
 
 ---
 
@@ -476,6 +480,8 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3B sesjon 9: Sammenligning av forarbeider-strategier (A/B/C/B+C), A-strategi revertert | 2026-03-15 |
 | Fase 3B sesjon 10: B+C implementert i enrich_with_full_content(), regex-bugfix (+15 passages) | 2026-03-15 |
 | Fase 3A+B sesjon 11: Gold doc refresh (22 forarbeider), forarbeid-til 2→2.5, Prop 99L B-dekning | 2026-03-15 |
+| DiBK-veiledninger (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) | 2026-03-17 |
+| SAK10 §4-1 bokstav-splitting (21 guidance-noder, guidance-injeksjon) | 2026-03-17 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
@@ -484,8 +490,9 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 502 |
-| Hyperkanter | 927 |
+| Noder i hypergraf | 1 734 |
+| Hyperkanter | 1 148 |
+| Paragraph index entries | 510 |
 | Lovparagrafer totalt | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med full_text | 477 (97.5%) |
 | Lovparagrafer med dokumenter | 268 (54.8%) |
@@ -493,11 +500,13 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | KDD-tolkningsuttalelser | 368 |
 | Sivilombudet-uttalelser | 259 |
 | Rettspraksis | 54 (HR 20, LG 16, RT 18) — 77 §§ dekket |
-| Forarbeider | 7 proposisjoner — 73 §§ dekket |
+| Forarbeider | 8 proposisjoner — 73 §§ dekket |
 | Rundskriv | 21 — 124 §§ dekket |
+| DiBK-veiledere | 220 noder (101 SAK10, 99 TEK17, 21 §4-1-split) |
 | Temaer | 53 |
-| Eckhoff snitt-dybde | **2.69** (opp fra 2.29) |
-| §§ med ≥3 kildetyper | **244 (49.9%)** (opp fra 196/40.1%) |
+| Eckhoff snitt-dybde | **3.52** (opp fra 2.29) |
+| §§ med ≥3 kildetyper | **66.5%** (opp fra 40.1%) |
+| Benchmark recall | **77%** (broad), **80%** (ranked) |
 
 ---
 
