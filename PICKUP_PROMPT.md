@@ -85,14 +85,14 @@ Graftraversering finner dem ikke. Vurder om edges trengs.
 ### Fase 4: Høy impact — ✅ FERDIG (6/6)
 Alle splittet: sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 
-### Fase 5: Stor fil, få docs — GJENSTÅR (0/4)
+### Fase 5: Stor fil, få docs — ✅ FERDIG (4/4)
 
 | # | § | Tegn | Docs | Tapt | Struktur | Tema |
 |---|---|------|------|------|----------|------|
-| 7 | tek17§7-4 | 19.6k | 0 | 14.6k | Headers | Brannklasser |
-| 8 | sak10§12-2 | 18.5k | 2 | 13.5k | Bokstav | Ansvarlig søker |
-| 9 | sak10§6-4 | 17.1k | 2 | 12.1k | Headers | Nabovarsel |
-| 10 | sak10§13-6 | 15.7k | 0 | 10.7k | Headers | Godkjenningsområder |
+| 7 | tek17§7-4 | 19.6k | 0 | 14.6k | Ledd+bokstav | Fjellskred/flodbølge |
+| 8 | sak10§12-2 | 18.5k | 2 | 13.5k | Bokstav a-n | Ansvarlig søker |
+| 9 | sak10§6-4 | 17.1k | 2 | 12.1k | Bokstav a-i | Rammetillatelse |
+| 10 | sak10§13-6 | 15.7k | 0 | 10.7k | Bokstav+ledd | Sentral godkjenning |
 
 ### Fase 6: Middels impact — GJENSTÅR (0/10)
 
