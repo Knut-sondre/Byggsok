@@ -351,6 +351,70 @@ _SECTION_BOKSTAV_HINTS: dict[str, dict[str, str]] = {
         "e": "mindre tiltak i eksisterende byggverk (vegg, våtrom, ildsted)",
         "f": "mindre tiltak utendørs (levegg, forstøtningsmur, antenne, graving)",
     },
+    "sak10:4-3": {
+        "a": "offentlige veganlegg (veglov)",
+        "b": "vannkraftanlegg/vassdrag (konsesjon)",
+        "c": "elektrisk energi/fjernvarme (energiloven)",
+        "d": "fornybar energi til havs (havenergilova)",
+        "e": "landbruksveier (skogbrukslova/jordlova)",
+        "f": "flytende akvakulturanlegg (akvakulturloven)",
+        "g": "steinbrudd/gruver/massetak (mineralloven)",
+        "h": "gjerder/anlegg reindrift (reindriftsloven)",
+    },
+    "sak10:8-1": {
+        "ledd1": "ferdigattest — generelle regler og unntak",
+        "ledd3": "midlertidig brukstillatelse — krav og prosess",
+        "ledd6": "ferdigattest for eldre byggesaker (1998-2010)",
+    },
+    "sak10:5-4": {
+        "a-d": "tiltakshaver, eiendom, art, størrelse",
+        "e-g": "plangrunnlag, universell utforming, naturfare",
+        "h-j": "konsekvensanalyse, minsteavstand, infrastruktur",
+        "k-q": "dispensasjon, tegninger, nabovarsel, ansvarsrett",
+    },
+    "sak10:16-1": {
+        "a": "tiltak uten tillatelse (gebyr 10k-200k kr)",
+        "b": "ulovlig bruk (gebyr 10k-200k kr)",
+        "c": "prosjektering/utførelse i strid (gebyr 10k-200k kr)",
+        "d-h": "foretak/kontroll/pålegg/plan/opplysninger (gebyr 10k-100k kr)",
+    },
+    "sak10:12-3": {
+        "a": "kvalitetssikre prosjektering, produktdokumentasjon",
+        "b": "situasjonsplan og situasjonskart",
+        "e": "koordinere grensesnitt mot andre prosjekterende",
+        "f": "gjennomføringsplan, kontroll, samsvarserklæring",
+    },
+    "tek17:1-2": {
+        "ledd1": "driftsbygninger landbruk — unntak kap. 8/12/13/14",
+        "ledd2": "fritidsbolig/liten bolig ≤30m² — unntak",
+        "ledd6": "studentboliger — unntak universell utforming",
+        "ledd8": "bruksendring tilleggsdel↔hoveddel — unntak",
+    },
+    "tek17:1-3": {
+        "a": "boenhet — definisjon",
+        "b": "byggverk — definisjon",
+        "l": "rom for varig opphold — definisjon",
+        "m": "trinnfri — definisjon (25mm terskel)",
+    },
+    "tek17:7-2": {
+        "ledd2": "sikkerhetsklasser F1/F2/F3 flom",
+        "ledd5": "sikringstiltak mot flom",
+    },
+    "tek17:7-3": {
+        "ledd2": "sikkerhetsklasser S1/S2/S3 skred + tiltakskategorier",
+        "ledd3": "sikringstiltak mot skred",
+    },
+    "tek17:11-12": {
+        "a-c": "brannslokkeanlegg (sprinkler, RK4, overbygd gård)",
+        "ledd2": "brannalarmanlegg",
+        "ledd3": "ledesystem rømning",
+    },
+    "tek17:12-6": {
+        "ledd3": "krav til trapp",
+        "ledd4": "krav til rampe",
+        "ledd5": "tilgjengelig boenhet (trinnfri, heis)",
+        "ledd6": "universell utforming (korridor, trapp, rampe)",
+    },
 }
 
 
@@ -435,11 +499,100 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
     return "\n".join(lines)
 
 
-def _load_guidance_text(law_id: str, sec_num: str, max_chars: int = 3000) -> str:
+_LEDD_WORDS = {
+    "første": 1, "andre": 2, "annet": 2, "tredje": 3, "fjerde": 4,
+    "femte": 5, "sjette": 6, "syvende": 7, "sjuende": 7, "åttende": 8,
+    "niende": 9,
+}
+
+_VEIL_HEADER_RE = re.compile(
+    r"^Veiledning til\s+"
+    r"(?:(første|andre|annet|tredje|fjerde|femte|sjette|syvende|sjuende|åttende|niende)\s+ledd\s*)?"
+    r"(?:bokstav\s+([a-z]))?"
+    r"(?:\s*nr\.\s*(\d+))?\s*$",
+    re.IGNORECASE,
+)
+_VEIL_BOKSTAV_RE = re.compile(
+    r"^Veiledning til\s+bokstav\s+([a-z])(?:\s*nr\.\s*(\d+))?\s*$",
+    re.IGNORECASE,
+)
+
+
+def _find_guidance_section(body: str, target_key: str) -> str | None:
+    """Extract a specific section from guidance text by its key.
+
+    Keys follow the same convention as build_hypergraph: "a", "ledd2",
+    "ledd2-a", "a-nr1", "intro", etc.
+
+    Returns the section text, or None if not found.
+    """
+    lines = body.split("\n")
+    boundaries: list[tuple[str, int]] = []
+
+    for i, line in enumerate(lines):
+        s = line.strip()
+
+        if s.startswith("Innledning til veiledning"):
+            boundaries.append(("intro", i))
+            continue
+
+        # "Veiledning til bestemmelsen" — general intro, treated as boundary
+        if re.match(r"^Veiledning til bestemmelsen\s*$", s, re.IGNORECASE):
+            boundaries.append(("intro", i))
+            continue
+
+        m = _VEIL_HEADER_RE.match(s)
+        if m:
+            ledd_word, bokstav, nr = m.group(1), m.group(2), m.group(3)
+            ledd_num = _LEDD_WORDS.get(ledd_word.lower()) if ledd_word else None
+
+            if bokstav:
+                key = f"ledd{ledd_num}-{bokstav}" if (ledd_num and ledd_num > 1) else bokstav
+                if nr:
+                    key += f"-nr{nr}"
+            elif ledd_num:
+                key = f"ledd{ledd_num}"
+            else:
+                continue
+            boundaries.append((key, i))
+            continue
+
+        m2 = _VEIL_BOKSTAV_RE.match(s)
+        if m2:
+            bokstav = m2.group(1)
+            nr = m2.group(2)
+            key = f"{bokstav}-nr{nr}" if nr else bokstav
+            boundaries.append((key, i))
+
+    if not boundaries:
+        return None
+
+    # Find the target section
+    for idx, (key, start_line) in enumerate(boundaries):
+        if key == target_key:
+            end_line = boundaries[idx + 1][1] if idx + 1 < len(boundaries) else len(lines)
+            section = "\n".join(lines[start_line:end_line]).strip()
+            return section
+
+    # For sub-item keys like "a-nr1", try to find within parent "a" section
+    if "-nr" in target_key:
+        parent = target_key.split("-nr")[0]
+        return _find_guidance_section(body, parent)
+
+    return None
+
+
+def _load_guidance_text(
+    law_id: str, sec_num: str, max_chars: int = 3000, bokstav: str = "",
+) -> str:
     """Load DiBK guidance text for a SAK10/TEK17 section.
 
     Returns truncated guidance body, or empty string if not available.
     Only relevant for SAK10 and TEK17 (not PBL).
+
+    When bokstav is provided (e.g. "a", "ledd2", "ledd3"), extracts only
+    the matching section from the veiledning file instead of returning
+    the full (truncated) text.
     """
     if law_id not in ("sak10", "tek17"):
         return ""
@@ -457,6 +610,13 @@ def _load_guidance_text(law_id: str, sec_num: str, max_chars: int = 3000) -> str
     body = body.strip()
     if not body:
         return ""
+
+    # Sub-node-aware: extract only the relevant section
+    if bokstav:
+        section = _find_guidance_section(body, bokstav)
+        if section:
+            body = section
+
     if len(body) <= max_chars:
         return body
     # Truncate at sentence boundary near max_chars
@@ -464,6 +624,29 @@ def _load_guidance_text(law_id: str, sec_num: str, max_chars: int = 3000) -> str
     if cut > max_chars // 2:
         return body[: cut + 1] + f"\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
     return body[:max_chars] + f"…\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
+
+
+# Pattern: section numbers are "X-Y" (e.g. "4-3", "8-1", "29-4")
+# Sub-node keys are appended: "4-3-a", "8-1-ledd3", "4-3-ledd2-a"
+_SEC_NUM_RE = re.compile(r"^(\d+-\d+)(?:-(.+))?$")
+
+
+def _split_section_subnode(sec_full: str) -> tuple[str, str]:
+    """Split a section identifier into base section and sub-node key.
+
+    Examples:
+        "4-3"       → ("4-3", "")
+        "4-3-a"     → ("4-3", "a")
+        "8-1-ledd3" → ("8-1", "ledd3")
+        "4-3-ledd2-a" → ("4-3", "ledd2-a")
+        "16-1-a-nr1" → ("16-1", "a-nr1")
+        "29-4"      → ("29-4", "")
+    """
+    m = _SEC_NUM_RE.match(sec_full)
+    if m:
+        return m.group(1), m.group(2) or ""
+    # Fallback: return as-is with no sub-node
+    return sec_full, ""
 
 
 def read_section_texts(
@@ -497,10 +680,16 @@ def read_section_texts(
 
     for sid in section_ids:
         # Parse "lov:pbl§1-7" → law_id="pbl", sec_num="1-7"
+        # Also handles sub-nodes: "lov:sak10§4-3-a" → sec_num="4-3", bokstav="a"
         bare = sid.replace("lov:", "")
         if "§" not in bare:
             continue
-        law_id, sec_num = bare.split("§", 1)
+        law_id, sec_full = bare.split("§", 1)
+
+        # Separate base section from sub-node key
+        # Pattern: "X-Y" (base) or "X-Y-key" (sub-node)
+        # Keys: single letter (a-z), "leddN", "leddN-a", "gen", etc.
+        sec_num, bokstav_key = _split_section_subnode(sec_full)
 
         if law_id not in caches:
             caches[law_id] = _load_lovdata_cache(law_id)
@@ -519,9 +708,12 @@ def read_section_texts(
 
         # Append DiBK guidance for SAK10/TEK17 sections
         if include_guidance:
-            guidance = _load_guidance_text(law_id, sec_num, guidance_max_chars)
+            guidance = _load_guidance_text(
+                law_id, sec_num, guidance_max_chars, bokstav=bokstav_key,
+            )
             if guidance:
-                entry += f"\n\n— DiBK veiledning til § {sec_num} —\n{guidance}"
+                label = f"§ {sec_num}" + (f" bokstav {bokstav_key}" if bokstav_key else "")
+                entry += f"\n\n— DiBK veiledning til {label} —\n{guidance}"
 
         if chars_used + len(entry) > max_chars:
             # Try to fit a truncated version

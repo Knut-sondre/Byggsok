@@ -1978,6 +1978,449 @@ _SAK10_41_BOKSTAV_KEYWORDS = {
 # ── Generalized bokstav config per section ──
 # Each entry: (parent_id, law_id, section, chapter_id, mapping_file,
 #              labels, keywords, sub_labels, sub_keywords)
+# ── SAK10 §4-3 bokstav labels/keywords ──
+_SAK10_43_BOKSTAV_LABELS = {
+    "a": "offentlige veganlegg (veglov)",
+    "b": "vannkraftanlegg/vassdrag (konsesjon)",
+    "c": "elektrisk energi/fjernvarme (energiloven)",
+    "d": "fornybar energi til havs (havenergilova)",
+    "e": "landbruksveier (skogbrukslova/jordlova)",
+    "f": "flytende akvakulturanlegg (akvakulturloven)",
+    "g": "steinbrudd/gruver/massetak (mineralloven)",
+    "h": "gjerder/anlegg reindrift (reindriftsloven)",
+    "gen": "generelt om unntak etter andre lover",
+}
+
+_SAK10_43_BOKSTAV_KEYWORDS = {
+    "a": ["veganlegg", "offentlig veg", "veglov", "reguleringsplan",
+          "Statens vegvesen", "fylkeskommune", "bru", "tunnel"],
+    "b": ["vannkraft", "vassdrag", "konsesjon", "vannfallrettighetsloven",
+          "vassdragsreguleringsloven", "vannressursloven"],
+    "c": ["elektrisk energi", "energiloven", "anleggskonsesjon", "fjernvarme",
+          "vindkraft", "trafostasjon", "kraftstasjon", "områdekonsesjon"],
+    "d": ["havenergi", "fornybar energi", "havenergilova", "til havs", "offshore"],
+    "e": ["landbruksvei", "skogbrukslova", "jordlova", "landbruksformål",
+          "landbruksveiforskriften"],
+    "f": ["akvakultur", "oppdrettsanlegg", "akvakulturloven", "flytende"],
+    "g": ["steinbrudd", "gruve", "massetak", "mineralloven", "knuseverk",
+          "sorteringsanlegg"],
+    "h": ["reindrift", "reindriftsloven", "reingjerder", "reindriftsanlegg"],
+    "gen": ["unntak", "andre lover", "dobbeltbehandling", "sektorlovgivning"],
+}
+
+# ── SAK10 §8-1 ledd labels/keywords ──
+_SAK10_81_BOKSTAV_LABELS = {
+    "ledd1": "ferdigattest — generelle regler og unntak",
+    "ledd2": "driftsfase dokumentasjon ved ferdigattest",
+    "ledd3": "midlertidig brukstillatelse — krav og prosess",
+    "ledd4": "gjennomføringsplan ved ferdigattest",
+    "ledd5": "justeringer — oppdaterte tegninger ved ferdigattest",
+    "ledd6": "ferdigattest for eldre byggesaker (1998-2010)",
+    "gen": "generelt om ferdigstillelse",
+}
+
+_SAK10_81_BOKSTAV_KEYWORDS = {
+    "ledd1": ["ferdigattest", "ferdigstillelse", "søknadspliktig tiltak",
+              "unntak ferdigattest", "eiendom", "skilt", "midlertidige"],
+    "ledd2": ["driftsfase", "FDV", "dokumentasjon", "overlevering", "eier"],
+    "ledd3": ["midlertidig brukstillatelse", "brukstillatelse", "gjenstående arbeid",
+              "sikkerhetsnivå", "14 dager", "bruk", "frist", "ferdigstillelse"],
+    "ledd4": ["gjennomføringsplan", "samsvarserklæring", "kontrollerklæring",
+              "avfallsplan", "sluttrapport", "kontroll"],
+    "ledd5": ["justeringer", "oppdatert situasjonsplan", "tegninger",
+              "plassering", "endringssøknad", "koordinater"],
+    "ledd6": ["eldre byggesaker", "1998", "2010", "ferdigattest eldre",
+              "midlertidig brukstillatelse eldre", "overgangsbestemmelse"],
+    "gen": ["ferdigstillelse", "ferdigattest", "midlertidig brukstillatelse"],
+}
+
+# ── SAK10 §5-4 bokstav labels/keywords ──
+_SAK10_54_BOKSTAV_LABELS = {
+    "a": "tiltakshaver",
+    "b": "eiendom og eksisterende bebyggelse",
+    "c": "beskrivelse av tiltakets art",
+    "d": "tiltakets størrelse og grad av utnytting",
+    "e": "forhold til plangrunnlaget og § 1-8",
+    "f": "universell utforming og arkitektonisk utforming",
+    "g": "sikkerhet mot natur-/miljøfare",
+    "h": "konsekvensanalyse (TEK17 § 9-4)",
+    "i": "minsteavstand til bebyggelse/kraftlinjer/veg/VA",
+    "j": "atkomst, vannforsyning, avløp, overvann, fjernvarme",
+    "k": "behov for dispensasjon",
+    "l": "forhåndskonferanse",
+    "m": "tegninger og situasjonsplan",
+    "n": "nabovarsling og nabomerknader",
+    "o": "forholdet til andre myndigheter",
+    "p": "gjennomføringsplan",
+    "q": "erklæringer om ansvarsrett",
+    "gen": "generelt om søknadsdokumentasjon",
+}
+
+_SAK10_54_BOKSTAV_KEYWORDS = {
+    "a": ["tiltakshaver", "kontaktinformasjon"],
+    "b": ["eiendom", "gårdsnummer", "bruksnummer", "bygningsnummer", "adresse"],
+    "c": ["tiltakets art", "bygningstype", "bruk", "formål"],
+    "d": ["størrelse", "grad av utnytting", "BRA", "BYA", "areal", "etasjer"],
+    "e": ["plangrunnlag", "reguleringsplan", "kommuneplan", "arealplan", "§ 1-8"],
+    "f": ["universell utforming", "arkitektonisk", "visuelle kvaliteter"],
+    "g": ["naturfare", "miljøfare", "sikkerhet", "ras", "skred", "flom"],
+    "h": ["konsekvensanalyse", "naturtype", "naturmangfoldsloven"],
+    "i": ["minsteavstand", "avstand", "bebyggelse", "kraftlinje", "veg",
+          "VA-ledning"],
+    "j": ["atkomst", "vannforsyning", "avløp", "overvann", "fjernvarme",
+          "infrastruktur"],
+    "k": ["dispensasjon", "fravike", "§ 19-1"],
+    "l": ["forhåndskonferanse"],
+    "m": ["tegninger", "situasjonsplan", "fasadetegning", "plantegning",
+          "målestokk"],
+    "n": ["nabovarsling", "nabovarsel", "nabomerknader", "gjenboer"],
+    "o": ["andre myndigheter", "Arbeidstilsynet", "samtykke"],
+    "p": ["gjennomføringsplan", "§ 5-3"],
+    "q": ["ansvarsrett", "erklæring", "ansvarlig foretak"],
+    "gen": ["søknad", "dokumentasjon", "søknadsdokumentasjon", "opplysninger"],
+}
+
+# ── SAK10 §10-1 bokstav labels/keywords ──
+_SAK10_101_BOKSTAV_LABELS = {
+    "a": "identifisere og dokumentere oppfyllelse av krav",
+    "b": "plikter og oppgaver etter ansvar/funksjon (kap. 12)",
+    "c": "styring av andre foretak (underleverandører)",
+    "d": "identifisere, behandle og lukke avvik",
+    "gen": "generelt om kvalitetssikringsrutiner",
+}
+
+_SAK10_101_BOKSTAV_KEYWORDS = {
+    "a": ["kvalitetssikring", "identifisere", "verifisere", "dokumentere",
+          "krav", "ansvarsområde"],
+    "b": ["plikter", "oppgaver", "ansvar", "funksjon", "søker",
+          "prosjekterende", "utførende", "kontrollerende"],
+    "c": ["underleverandør", "innleid foretak", "styring", "kompetanse",
+          "tilknyttede foretak"],
+    "d": ["avvik", "avviksbehandling", "lukke avvik", "retting",
+          "kvalitetssikring"],
+    "gen": ["kvalitetssikringsrutiner", "KS-rutiner", "foretak", "ansvarsrett",
+            "sentral godkjenning"],
+}
+
+# ── SAK10 §16-1 bokstav labels/keywords ──
+_SAK10_161_BOKSTAV_LABELS = {
+    "a": "tiltak uten tillatelse (10k/50k/200k kr)",
+    "b": "ulovlig bruk / manglende brukstillatelse (10k/50k/200k kr)",
+    "c": "prosjektering/utførelse i strid med regelverket (10k/50k/200k kr)",
+    "d": "tiltak uten ansvarlig foretak (10k/50k kr)",
+    "e": "uavhengig kontroll — svikt (10k/50k/200k kr)",
+    "f": "unnlatt å etterkomme skriftlig pålegg (10k/50k kr)",
+    "g": "i strid med plan (10k/100k kr)",
+    "h": "uriktige/villedende opplysninger (10k/50k/100k kr)",
+    "gen": "generelt om overtredelsesgebyr",
+}
+
+_SAK10_161_BOKSTAV_KEYWORDS = {
+    "a": ["uten tillatelse", "ulovlig bygging", "bygget uten å søke",
+          "manglende tillatelse"],
+    "b": ["ulovlig bruk", "bruksendring uten tillatelse", "manglende ferdigattest",
+          "manglende brukstillatelse"],
+    "c": ["prosjektering i strid", "utførelse i strid", "feil plassering",
+          "avvik fra plan"],
+    "d": ["uten ansvarlig foretak", "manglende ansvarsrett"],
+    "e": ["kontroll", "uavhengig kontroll", "kontrollsvikt"],
+    "f": ["pålegg", "skriftlig pålegg", "unnlatt å etterkomme"],
+    "g": ["planstrid", "reguleringsplan", "arealformål", "byggeforbud"],
+    "h": ["uriktige opplysninger", "villedende", "falske opplysninger",
+          "dokumentforfalskning"],
+    "gen": ["overtredelsesgebyr", "gebyr", "sanksjon", "bot", "§ 32-8"],
+}
+
+# ── SAK10 §12-3 bokstav labels/keywords ──
+_SAK10_123_BOKSTAV_LABELS = {
+    "a": "kvalitetssikre prosjektering (TEK17 kap. 2, produktdokumentasjon)",
+    "b": "utarbeide situasjonsplan, sjekke situasjonskart",
+    "c": "avfallsplan og miljøkartlegging",
+    "d": "varsle om sikringstiltak (§ 28-2)",
+    "e": "koordinere grensesnitt mot andre prosjekterende",
+    "f": "gjennomføringsplan, kontroll, samsvarserklæring",
+    "g": "underleverandør uten egen ansvarsrett",
+    "h": "melde endringer som medfører søknadsplikt",
+    "i": "FDV-dokumentasjon (TEK17 kap. 4)",
+    "j": "lukke avvik, kontrollmerknad",
+    "gen": "generelt om ansvarlig prosjekterendes ansvar",
+}
+
+_SAK10_123_BOKSTAV_KEYWORDS = {
+    "a": ["kvalitetssikring", "prosjektering", "produktdokumentasjon",
+          "TEK17 kapittel 2", "grunnlag for utførelse"],
+    "b": ["situasjonsplan", "situasjonskart", "plassering", "kartgrunnlag"],
+    "c": ["avfallsplan", "miljøkartlegging", "avfall", "§ 9-6", "§ 9-7"],
+    "d": ["sikringstiltak", "§ 28-2", "nabogrunn", "fare"],
+    "e": ["grensesnitt", "koordinering", "tverrfaglighet", "konsulent"],
+    "f": ["gjennomføringsplan", "samsvarserklæring", "kontroll", "tilrettelegge"],
+    "g": ["underleverandør", "underkonsulent", "ansvarsrett"],
+    "h": ["endring", "søknadsplikt", "ansvarsforhold"],
+    "i": ["FDV", "forvaltning", "drift", "vedlikehold", "TEK17 kapittel 4"],
+    "j": ["avvik", "kontrollmerknad", "lukke", "verifikasjon"],
+    "gen": ["ansvarlig prosjekterende", "prosjekteringsansvar", "§ 23-5"],
+}
+
+# ── SAK10 §11-1 ledd labels/keywords ──
+_SAK10_111_BOKSTAV_LABELS = {
+    "ledd1": "erklæring om ansvarsrett — kvalifikasjonskrav",
+    "ledd2": "sentral godkjenning — dokumentasjon (a-c)",
+    "ledd3": "kommunens vurdering av sentral godkjenning",
+    "gen": "generelt om kvalifikasjonskrav",
+}
+
+_SAK10_111_BOKSTAV_KEYWORDS = {
+    "ledd1": ["erklæring", "ansvarsrett", "faglig ledelse", "utdanning",
+              "praksis", "kvalifikasjoner", "personell"],
+    "ledd2": ["sentral godkjenning", "dokumentasjon", "vitnemål",
+              "referanseprosjekt", "arbeidsavtale", "fast ansatt"],
+    "ledd3": ["kommunen", "vurdering", "tilbaketrekking", "§ 6-9"],
+    "gen": ["kvalifikasjonskrav", "utdanning", "praksis", "faglig ledelse",
+            "kapittel 11"],
+}
+
+# ── SAK10 §13-5 fagområde labels/keywords ──
+_SAK10_135_BOKSTAV_LABELS = {
+    "soker": "søker — tiltaksklasse 1/2/3",
+    "a": "prosjekterende: arkitektur",
+    "b": "prosjekterende: veg/utearealer/landskap",
+    "c": "prosjekterende: oppmåling",
+    "d": "prosjekterende: brannkonsept",
+    "e": "prosjekterende: geoteknikk",
+    "f": "prosjekterende: konstruksjonssikkerhet",
+    "g": "prosjekterende: bygningsfysikk",
+    "h": "prosjekterende: sanitær",
+    "i": "prosjekterende: varme/kulde",
+    "j": "prosjekterende: slukke (sprinkler)",
+    "k": "prosjekterende: ventilasjon/klima",
+    "l": "prosjekterende: VA-anlegg",
+    "m": "prosjekterende: fjernvarme",
+    "n": "prosjekterende: løfteinnretninger (heis)",
+    "o": "prosjekterende: lyd/vibrasjoner",
+    "p": "prosjekterende: miljøsanering",
+    "q": "prosjekterende: brannalarm",
+    "r": "prosjekterende: ledesystem",
+    "gen": "generelt om godkjenningsområder",
+}
+
+_SAK10_135_BOKSTAV_KEYWORDS = {
+    "soker": ["ansvarlig søker", "søkerfunksjon", "koordinering"],
+    "a": ["arkitektur", "arkitekturprosjektering", "visuelle kvaliteter"],
+    "b": ["veg", "uteareal", "landskapsutforming", "uteområde"],
+    "c": ["oppmåling", "oppmålingsteknisk", "utstikking"],
+    "d": ["brannkonsept", "brannsikkerhet", "brannprosjektering"],
+    "e": ["geoteknikk", "grunnforhold", "fundamentering"],
+    "f": ["konstruksjonssikkerhet", "bæreevne", "stabilitet"],
+    "g": ["bygningsfysikk", "fukt", "energi", "isolasjon"],
+    "h": ["sanitær", "sanitærinstallasjon", "rørlegger"],
+    "i": ["varme", "kulde", "varmepumpe", "kjøling"],
+    "j": ["slukkeinstallasjon", "sprinkler", "slukkeanlegg"],
+    "k": ["ventilasjon", "klima", "luftbehandling"],
+    "l": ["vann", "avløp", "VA-anlegg", "vannforsyning"],
+    "m": ["fjernvarme", "fjernvarmeanlegg"],
+    "n": ["løfteinnretning", "heis", "løfteplattform"],
+    "o": ["lyd", "vibrasjon", "lydforhold", "akustikk"],
+    "p": ["miljøsanering", "forurensning", "miljøgifter"],
+    "q": ["brannalarm", "brannalarmanlegg", "deteksjon"],
+    "r": ["ledesystem", "merking", "rømning"],
+    "gen": ["godkjenningsområde", "sentral godkjenning", "fagområde",
+            "tiltaksklasse"],
+}
+
+
+# ── TEK17 §1-2 ledd labels/keywords ──
+_TEK17_12_BOKSTAV_LABELS = {
+    "ledd1": "driftsbygninger landbruk — krav a-g",
+    "ledd2": "fritidsbolig/liten bolig — krav a-g",
+    "ledd3": "husvære seterbruk/reindrift/skogsdrift",
+    "ledd4": "konstruksjoner og anlegg",
+    "ledd5": "midlertidige bygninger",
+    "ledd6": "studentboliger — unntak UU",
+    "ledd7": "andre studentboliger — tinglysingskrav",
+    "ledd8": "bruksendring tilleggsdel↔hoveddel",
+    "ledd9": "fritidsfartøy/husbåter",
+    "gen": "generelt om forskriftens anvendelse",
+}
+
+_TEK17_12_BOKSTAV_KEYWORDS = {
+    "ledd1": ["driftsbygning", "landbruk", "husdyr", "landbruksbygning"],
+    "ledd2": ["fritidsbolig", "boenhet", "30 m2", "liten bolig", "frittliggende"],
+    "ledd3": ["seter", "reindrift", "skogsdrift", "husvære"],
+    "ledd4": ["konstruksjon", "anlegg", "midlertidig", "permanent"],
+    "ledd5": ["midlertidig bygning", "brakke"],
+    "ledd6": ["studentbolig", "studentsamskipnad", "tilskudd", "universell utforming"],
+    "ledd7": ["studentbolig", "tinglysing", "utleie", "20 år"],
+    "ledd8": ["bruksendring", "tilleggsdel", "hoveddel", "boenhet"],
+    "ledd9": ["fritidsfartøy", "husbåt", "direktiv"],
+    "gen": ["forskriftens anvendelse", "unntak", "særskilte tiltak"],
+}
+
+# ── TEK17 §1-3 bokstav labels/keywords ──
+_TEK17_13_BOKSTAV_LABELS = {
+    "a": "boenhet — definisjon",
+    "b": "byggverk — definisjon",
+    "c": "funksjonskrav — definisjon",
+    "d": "gangatkomst — definisjon",
+    "e": "hovedfunksjoner — definisjon",
+    "f": "inngangsparti — definisjon",
+    "g": "likeverdige standarder — definisjon",
+    "h": "mellometasje — definisjon",
+    "i": "opparbeidet uteareal — definisjon",
+    "j": "preakseptert ytelse — definisjon",
+    "k": "produksjonsunderlag — definisjon",
+    "l": "rom for varig opphold — definisjon",
+    "m": "trinnfri — definisjon",
+    "n": "ytelse — definisjon",
+    "gen": "generelt om definisjoner",
+}
+
+_TEK17_13_BOKSTAV_KEYWORDS = {
+    "a": ["boenhet", "bruksenhet", "boligformål", "hovedfunksjoner"],
+    "b": ["byggverk", "bygning", "konstruksjon", "anlegg"],
+    "c": ["funksjonskrav", "overordnet formål", "oppgave"],
+    "d": ["gangatkomst", "gangvei", "parkering", "inngangsparti"],
+    "e": ["hovedfunksjoner", "stue", "kjøkken", "soverom", "bad", "toalett"],
+    "f": ["inngangsparti", "atkomstområde", "hovedinngangsdør"],
+    "g": ["likeverdige standarder", "fagområde", "kvalitet"],
+    "h": ["mellometasje", "mesanin", "åpen forbindelse"],
+    "i": ["opparbeidet uteareal", "atkomst", "parkeringsareal", "uteoppholdsareal"],
+    "j": ["preakseptert ytelse", "DiBK", "funksjonskrav"],
+    "k": ["produksjonsunderlag", "arbeidstegning", "spesifikasjon"],
+    "l": ["rom for varig opphold", "arbeidsrom", "publikumsrom"],
+    "m": ["trinnfri", "terskel", "nivåforskjell", "25 mm"],
+    "n": ["ytelse", "kvalitet", "kapasitet", "egenskap"],
+    "gen": ["definisjoner", "begreper", "TEK17 § 1-3"],
+}
+
+# ── TEK17 §7-2 ledd labels/keywords ──
+_TEK17_72_BOKSTAV_LABELS = {
+    "ledd1": "nasjonal beredskap — ikke i flomutsatt",
+    "ledd2": "sikkerhetsklasser F1/F2/F3",
+    "ledd3": "stormflo — sikkerhetsklasser",
+    "ledd4": "kartlegging og dokumentasjon",
+    "ledd5": "sikringstiltak mot flom",
+    "ledd5-a": "sikringstiltak — laveste gulvnivå",
+    "ledd5-b": "sikringstiltak — ingen vesentlig skade",
+    "gen": "generelt om flom og stormflo",
+}
+
+_TEK17_72_BOKSTAV_KEYWORDS = {
+    "ledd1": ["nasjonal beredskap", "krisehåndtering", "flomutsatt"],
+    "ledd2": ["sikkerhetsklasse", "F1", "F2", "F3", "flom", "gjentaksintervall"],
+    "ledd3": ["stormflo", "havnivåstigning", "sjø"],
+    "ledd4": ["kartlegging", "flomfare", "dokumentasjon", "NVE"],
+    "ledd5": ["sikringstiltak", "flomvern"],
+    "ledd5-a": ["gulvnivå", "laveste", "flomhøyde"],
+    "ledd5-b": ["vesentlig skade", "erosjon"],
+    "gen": ["flom", "stormflo", "sikkerhet", "naturfare", "§ 7-2"],
+}
+
+# ── TEK17 §7-3 ledd labels/keywords ──
+_TEK17_73_BOKSTAV_LABELS = {
+    "ledd1": "nasjonal beredskap — ikke i skredutsatt",
+    "ledd2": "sikkerhetsklasser S1/S2/S3 + tiltakskategorier",
+    "ledd3": "sikringstiltak mot skred",
+    "ledd3-a": "sikringstiltak — skredfare etter tiltak",
+    "ledd3-b": "sikringstiltak — bygning tåler skredlast",
+    "gen": "generelt om sikkerhet mot skred",
+}
+
+_TEK17_73_BOKSTAV_KEYWORDS = {
+    "ledd1": ["nasjonal beredskap", "krisehåndtering", "skredutsatt"],
+    "ledd2": ["sikkerhetsklasse", "S1", "S2", "S3", "skred", "tiltakskategori",
+              "kvikkleire", "områdeskred"],
+    "ledd3": ["sikringstiltak", "skredvern"],
+    "ledd3-a": ["skredfare", "restskredfare", "etter tiltak"],
+    "ledd3-b": ["skredlast", "dimensjonering", "bygning tåler"],
+    "gen": ["skred", "snøskred", "steinsprang", "jordskred", "sikkerhet", "§ 7-3"],
+}
+
+# ── TEK17 §11-8 lettered section labels/keywords ──
+_TEK17_118_BOKSTAV_LABELS = {
+    "ledd1": "oppdeling i brannceller — generelt",
+    "ledd2": "brannmotstand og areal-begrensninger",
+    "gen": "generelt om brannceller",
+}
+
+_TEK17_118_BOKSTAV_KEYWORDS = {
+    "ledd1": ["branncelle", "oppdeling", "brannenergi", "risikoklasse"],
+    "ledd2": ["brannmotstand", "areal", "brannseksjon", "sprinkler"],
+    "gen": ["branncelle", "branncellebegrensende", "§ 11-8"],
+}
+
+# ── TEK17 §11-12 bokstav labels/keywords ──
+_TEK17_1112_BOKSTAV_LABELS = {
+    "a": "brannslokkeanlegg RK4 med heis",
+    "b": "brannslokkeanlegg brannseksjon >1200m²",
+    "c": "brannslokkeanlegg overbygd gård",
+    "ledd2-a": "brannalarmanlegg — krav per brukstype",
+    "ledd2-b": "brannalarmanlegg — behovsmelding/varsling",
+    "ledd3": "ledesystem for rømning",
+    "ledd4": "slokkeutstyr (manuelt)",
+    "ledd5": "stigeledning",
+    "gen": "generelt om aktive tiltak rømning/redning",
+}
+
+_TEK17_1112_BOKSTAV_KEYWORDS = {
+    "a": ["brannslokkeanlegg", "sprinkler", "risikoklasse 4", "heis"],
+    "b": ["brannslokkeanlegg", "brannseksjon", "1200 m2", "sprinkler"],
+    "c": ["overbygd gård", "automatisk sprinkler"],
+    "ledd2-a": ["brannalarmanlegg", "risikoklasse", "detektor"],
+    "ledd2-b": ["varsling", "behovsmelding", "alarmorganisering"],
+    "ledd3": ["ledesystem", "rømning", "nødlys", "merking"],
+    "ledd4": ["slokkeutstyr", "brannslange", "pulverapparat"],
+    "ledd5": ["stigeledning", "vannforsyning", "brannvesen"],
+    "gen": ["aktive tiltak", "rømning", "redning", "brann", "§ 11-12"],
+}
+
+# ── TEK17 §12-6 ledd+bokstav labels/keywords ──
+_TEK17_126_BOKSTAV_LABELS = {
+    "ledd1": "sikker og brukbar ferdsel/transport",
+    "ledd2": "orientering og skilting",
+    "ledd3": "krav til trapp",
+    "ledd4": "krav til rampe",
+    "ledd5-a": "tilgjengelig boenhet — trinnfritt",
+    "ledd5-b": "tilgjengelig boenhet — heis",
+    "ledd6-b": "UU korridor — bredde/takhøyde",
+    "ledd6-c": "UU korridor — luminanskontrast",
+    "ledd6-d": "UU trapp — håndlister/kontrast",
+    "ledd6-e": "UU trapp — synlig/følbar markering",
+    "ledd6-f": "UU rampe — stigning/hvileplan",
+    "ledd6-g": "UU rampe — håndlister",
+    "ledd6-h": "UU rampe — markering",
+    "gen": "generelt om kommunikasjonsvei",
+}
+
+_TEK17_126_BOKSTAV_KEYWORDS = {
+    "ledd1": ["kommunikasjonsvei", "ferdsel", "transport", "sikkerhet"],
+    "ledd2": ["orientering", "skilting", "belysning"],
+    "ledd3": ["trapp", "trappetrinn", "rekkverk"],
+    "ledd4": ["rampe", "stigning", "rullestol"],
+    "ledd5-a": ["tilgjengelig boenhet", "trinnfri", "gangatkomst"],
+    "ledd5-b": ["heis", "tilgjengelig boenhet", "etasje"],
+    "ledd6-b": ["korridor", "bredde", "takhøyde", "universell utforming"],
+    "ledd6-c": ["luminanskontrast", "vegg", "gulv"],
+    "ledd6-d": ["trapp", "håndlist", "kontrast", "universell utforming"],
+    "ledd6-e": ["trapp", "markering", "synlig", "følbar"],
+    "ledd6-f": ["rampe", "stigning", "hvileplan"],
+    "ledd6-g": ["rampe", "håndlist"],
+    "ledd6-h": ["rampe", "markering"],
+    "gen": ["kommunikasjonsvei", "universell utforming", "tilgjengelighet", "§ 12-6"],
+}
+
+# ── TEK17 §11-17 lettered section labels/keywords ──
+_TEK17_1117_BOKSTAV_LABELS = {
+    "ledd1": "tilgjengelighet for brannvesen",
+    "ledd2": "stigeadkomst/høyderedskap",
+    "gen": "generelt om rednings- og slokkemannskap",
+}
+
+_TEK17_1117_BOKSTAV_KEYWORDS = {
+    "ledd1": ["brannvesen", "atkomst", "innsats", "slokkemannskap"],
+    "ledd2": ["stigeadkomst", "høyderedskap", "maskinstige"],
+    "gen": ["redning", "slokkemannskap", "brannvesen", "§ 11-17"],
+}
+
 _BOKSTAV_CONFIGS = [
     {
         "parent_id": "lov:pbl§20-1",
@@ -1998,6 +2441,185 @@ _BOKSTAV_CONFIGS = [
         "mapping_file": "sak10_4_1_bokstav_mapping.yaml",
         "labels": _SAK10_41_BOKSTAV_LABELS,
         "keywords": _SAK10_41_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    # --- Phase 1: High user value ---
+    {
+        "parent_id": "lov:sak10§4-3",
+        "law": "sak10",
+        "section": "4-3",
+        "chapter": "kap:sak10-4",
+        "mapping_file": "sak10_4_3_bokstav_mapping.yaml",
+        "labels": _SAK10_43_BOKSTAV_LABELS,
+        "keywords": _SAK10_43_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§8-1",
+        "law": "sak10",
+        "section": "8-1",
+        "chapter": "kap:sak10-8",
+        "mapping_file": "sak10_8_1_bokstav_mapping.yaml",
+        "labels": _SAK10_81_BOKSTAV_LABELS,
+        "keywords": _SAK10_81_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§5-4",
+        "law": "sak10",
+        "section": "5-4",
+        "chapter": "kap:sak10-5",
+        "mapping_file": "sak10_5_4_bokstav_mapping.yaml",
+        "labels": _SAK10_54_BOKSTAV_LABELS,
+        "keywords": _SAK10_54_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    # --- Phase 2: Medium user value ---
+    {
+        "parent_id": "lov:sak10§10-1",
+        "law": "sak10",
+        "section": "10-1",
+        "chapter": "kap:sak10-10",
+        "mapping_file": "sak10_10_1_bokstav_mapping.yaml",
+        "labels": _SAK10_101_BOKSTAV_LABELS,
+        "keywords": _SAK10_101_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§16-1",
+        "law": "sak10",
+        "section": "16-1",
+        "chapter": "kap:sak10-16",
+        "mapping_file": "sak10_16_1_bokstav_mapping.yaml",
+        "labels": _SAK10_161_BOKSTAV_LABELS,
+        "keywords": _SAK10_161_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§13-5",
+        "law": "sak10",
+        "section": "13-5",
+        "chapter": "kap:sak10-13",
+        "mapping_file": "sak10_13_5_bokstav_mapping.yaml",
+        "labels": _SAK10_135_BOKSTAV_LABELS,
+        "keywords": _SAK10_135_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§12-3",
+        "law": "sak10",
+        "section": "12-3",
+        "chapter": "kap:sak10-12",
+        "mapping_file": "sak10_12_3_bokstav_mapping.yaml",
+        "labels": _SAK10_123_BOKSTAV_LABELS,
+        "keywords": _SAK10_123_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§11-1",
+        "law": "sak10",
+        "section": "11-1",
+        "chapter": "kap:sak10-11",
+        "mapping_file": "sak10_11_1_bokstav_mapping.yaml",
+        "labels": _SAK10_111_BOKSTAV_LABELS,
+        "keywords": _SAK10_111_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    # --- TEK17 ---
+    {
+        "parent_id": "lov:tek17§1-2",
+        "law": "tek17",
+        "section": "1-2",
+        "chapter": "kap:tek17-1",
+        "mapping_file": "tek17_1_2_bokstav_mapping.yaml",
+        "labels": _TEK17_12_BOKSTAV_LABELS,
+        "keywords": _TEK17_12_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§1-3",
+        "law": "tek17",
+        "section": "1-3",
+        "chapter": "kap:tek17-1",
+        "mapping_file": "tek17_1_3_bokstav_mapping.yaml",
+        "labels": _TEK17_13_BOKSTAV_LABELS,
+        "keywords": _TEK17_13_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§7-2",
+        "law": "tek17",
+        "section": "7-2",
+        "chapter": "kap:tek17-7",
+        "mapping_file": "tek17_7_2_bokstav_mapping.yaml",
+        "labels": _TEK17_72_BOKSTAV_LABELS,
+        "keywords": _TEK17_72_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§7-3",
+        "law": "tek17",
+        "section": "7-3",
+        "chapter": "kap:tek17-7",
+        "mapping_file": "tek17_7_3_bokstav_mapping.yaml",
+        "labels": _TEK17_73_BOKSTAV_LABELS,
+        "keywords": _TEK17_73_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-8",
+        "law": "tek17",
+        "section": "11-8",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_8_bokstav_mapping.yaml",
+        "labels": _TEK17_118_BOKSTAV_LABELS,
+        "keywords": _TEK17_118_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-12",
+        "law": "tek17",
+        "section": "11-12",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_12_bokstav_mapping.yaml",
+        "labels": _TEK17_1112_BOKSTAV_LABELS,
+        "keywords": _TEK17_1112_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-17",
+        "law": "tek17",
+        "section": "11-17",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_17_bokstav_mapping.yaml",
+        "labels": _TEK17_1117_BOKSTAV_LABELS,
+        "keywords": _TEK17_1117_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§12-6",
+        "law": "tek17",
+        "section": "12-6",
+        "chapter": "kap:tek17-12",
+        "mapping_file": "tek17_12_6_bokstav_mapping.yaml",
+        "labels": _TEK17_126_BOKSTAV_LABELS,
+        "keywords": _TEK17_126_BOKSTAV_KEYWORDS,
         "sub_labels": {},
         "sub_keywords": {},
     },
@@ -2028,10 +2650,7 @@ def _inject_single_bokstav_config(
         return 0
 
     with open(mapping_path, "r", encoding="utf-8") as f:
-        mapping = yaml.safe_load(f)
-
-    if not mapping:
-        return 0
+        mapping = yaml.safe_load(f) or {}
 
     parent_node = nodes.get(parent_id)
     if not parent_node:
@@ -2423,6 +3042,656 @@ def split_veiledning_41(nodes: dict, hyperedges: list, paragraph_index: dict) ->
     print(f"  Veiledning §4-1 split: {created} guidance nodes created "
           f"(replaced single node)")
     return created
+
+
+# --- Generalized veiledning splitting for SAK10/TEK17 ---
+
+_LEDD_MAP = {
+    "første": 1, "andre": 2, "annet": 2, "tredje": 3, "fjerde": 4,
+    "femte": 5, "sjette": 6, "syvende": 7, "sjuende": 7, "åttende": 8,
+    "niende": 9,
+}
+
+
+def _find_veil_boundaries(lines: list[str]) -> list[tuple[str, int]]:
+    """Find all Veiledning/Innledning section boundaries in a veiledning file.
+
+    Returns list of (key, line_index) tuples. Key examples:
+    - "intro": Innledning section
+    - "ledd1": Veiledning til første ledd (no bokstav)
+    - "a": Veiledning til [any ledd] bokstav a (first-ledd assumed)
+    - "ledd2-a": Veiledning til andre ledd bokstav a
+    - "a-nr1": Veiledning til bokstav a nr. 1
+    """
+    boundaries: list[tuple[str, int]] = []
+
+    for i, line in enumerate(lines):
+        s = line.strip()
+
+        # Innledning section
+        if s.startswith("Innledning til veiledning"):
+            boundaries.append(("intro", i))
+            continue
+
+        # "Veiledning til bestemmelsen" — general intro
+        if re.match(r"^Veiledning til bestemmelsen\s*$", s, re.IGNORECASE):
+            boundaries.append(("intro", i))
+            continue
+
+        # "Veiledning til [Nth ledd] [bokstav X] [nr. N]"
+        m = re.match(
+            r"^Veiledning til\s+"
+            r"(?:(første|andre|annet|tredje|fjerde|femte|sjette|syvende|sjuende|åttende|niende)\s+ledd\s*)?"
+            r"(?:bokstav\s+([a-z]))?"
+            r"(?:\s*nr\.\s*(\d+))?\s*$",
+            s, re.IGNORECASE,
+        )
+        if not m:
+            # Also match "Veiledning til bokstav X [nr. N]" (no ledd prefix)
+            m2 = re.match(
+                r"^Veiledning til\s+bokstav\s+([a-z])(?:\s*nr\.\s*(\d+))?\s*$",
+                s, re.IGNORECASE,
+            )
+            if m2:
+                bokstav = m2.group(1)
+                nr = m2.group(2)
+                key = f"{bokstav}-nr{nr}" if nr else bokstav
+                boundaries.append((key, i))
+            continue
+
+        ledd_word, bokstav, nr = m.group(1), m.group(2), m.group(3)
+        ledd_num = _LEDD_MAP.get(ledd_word.lower()) if ledd_word else None
+
+        if bokstav:
+            # Bokstav in non-first ledd gets a "leddN-" prefix
+            if ledd_num and ledd_num > 1:
+                key = f"ledd{ledd_num}-{bokstav}"
+            else:
+                key = bokstav
+            if nr:
+                key += f"-nr{nr}"
+        elif ledd_num:
+            key = f"ledd{ledd_num}"
+        else:
+            continue
+
+        boundaries.append((key, i))
+
+    return boundaries
+
+
+# Veiledning split configs — per-paragraph instructions
+# Each entry describes how to split a veiledning file into per-section nodes.
+# "labels": maps section key → human-readable label for the guidance node
+# "key_to_subnode": maps section key → sub-node ID to link to
+#   (if omitted, derived automatically: single letter → {parent_id}-{letter},
+#    otherwise → {parent_id})
+_VEILEDNING_SPLIT_CONFIGS = [
+    # --- SAK10 §4-3: Unntak etter andre lover ---
+    {
+        "parent_id": "lov:sak10§4-3",
+        "law": "sak10",
+        "section": "4-3",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/4/4-3",
+        "labels": {
+            "intro": "Innledning — unntak for tiltak etter andre lover",
+            "ledd1": "Første ledd — omfang av unntak for bokstav a-h",
+            "a": "Offentlige veganlegg (veglov)",
+            "b": "Vannkraftanlegg/vassdrag",
+            "c": "Elektrisk energi/fjernvarme (energiloven)",
+            "d": "Fornybar energi til havs (havenergilova)",
+            "e": "Landbruksveier (skogbrukslova/jordlova)",
+            "f": "Flytende akvakulturanlegg (akvakulturloven)",
+            "g": "Steinbrudd/gruver/massetak (mineralloven)",
+            "h": "Gjerder/anlegg reindrift (reindriftsloven)",
+            "ledd2": "Andre ledd — delvis unntak",
+            "ledd2-a": "Bygninger/installasjoner til vannkraft/energi",
+            "ledd2-b": "Jernbaneanlegg (jernbaneloven)",
+            "ledd2-c": "Navigasjonsinnretninger",
+            "ledd2-d": "Moloer/dekningsverk i sjø",
+            "ledd3": "Brann- og eksplosjonsvernloven — unntak",
+            "ledd4": "Underretning til kommunen",
+        },
+    },
+    # --- SAK10 §8-1: Ferdigstillelse ---
+    {
+        "parent_id": "lov:sak10§8-1",
+        "law": "sak10",
+        "section": "8-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/8/8-1",
+        "labels": {
+            "intro": "Innledning — ferdigstillelse av tiltak",
+            "ledd1": "Første ledd — ferdigattest, unntak a-c",
+            "ledd2": "Andre ledd — driftsfase dokumentasjon",
+            "ledd3": "Tredje ledd — midlertidig brukstillatelse",
+            "ledd4": "Fjerde ledd — gjennomføringsplan",
+            "ledd5": "Femte ledd — justeringer, oppdaterte tegninger",
+            "ledd6": "Sjette ledd — ferdigattest eldre byggesaker (1998-2010)",
+        },
+    },
+    # --- SAK10 §5-4: Søknadsdokumentasjon ---
+    {
+        "parent_id": "lov:sak10§5-4",
+        "law": "sak10",
+        "section": "5-4",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/5/5-4",
+        "labels": {
+            "intro": "Innledning — søknadsopplysninger",
+            "ledd1": "Første ledd — generelt om krav til opplysninger",
+            "ledd2": "Andre ledd — midlertidige tiltak",
+            "a": "Tiltakshaver",
+            "b": "Eiendom og eksisterende bebyggelse",
+            "c": "Beskrivelse av tiltakets art",
+            "d": "Størrelse og grad av utnytting",
+            "e": "Plangrunnlag og § 1-8",
+            "f": "Universell utforming og arkitektonisk utforming",
+            "g": "Sikkerhet mot natur-/miljøfare",
+            "h": "Konsekvensanalyse (TEK17 § 9-4)",
+            "i": "Minsteavstand til bebyggelse/kraftlinjer/veg/VA",
+            "j": "Atkomst, vann, avløp, overvann, fjernvarme",
+            "k": "Dispensasjon",
+            "l": "Forhåndskonferanse",
+            "m": "Tegninger og situasjonsplan",
+            "n": "Nabovarsling og nabomerknader",
+            "o": "Andre myndigheter",
+            "p": "Gjennomføringsplan",
+            "q": "Erklæringer om ansvarsrett",
+            "ledd4": "Fjerde ledd — rammetillatelse unntak",
+            "ledd4-a": "Universell utforming ved rammetillatelse",
+            "ledd4-b": "Naturfare ved rammetillatelse",
+            "ledd4-c": "Infrastruktur ved rammetillatelse",
+            "ledd4-d": "Andre myndigheter ved rammetillatelse",
+            "ledd4-e": "Ansvarsrett ved rammetillatelse",
+        },
+    },
+    # --- SAK10 §10-1: Kvalitetssikringsrutiner ---
+    {
+        "parent_id": "lov:sak10§10-1",
+        "law": "sak10",
+        "section": "10-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/10/10-1",
+        "labels": {
+            "intro": "Innledning — kvalitetssikringsrutiner",
+            "ledd1": "Første ledd — KS-rutiner for ansvarsrett",
+            "a": "Identifisere og dokumentere oppfyllelse av krav",
+            "b": "Plikter og oppgaver etter ansvar/funksjon",
+            "c": "Styring av underleverandører",
+            "d": "Identifisere, behandle og lukke avvik",
+        },
+    },
+    # --- SAK10 §16-1: Overtredelsesgebyr ---
+    {
+        "parent_id": "lov:sak10§16-1",
+        "law": "sak10",
+        "section": "16-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/4/16/16-1",
+        "labels": {
+            "intro": "Innledning — overtredelsesgebyr",
+            "ledd1": "Første ledd — gebyrrammer",
+            "a": "Tiltak uten tillatelse",
+            "a-nr1": "Uten tillatelse, vesentlig i samsvar (10k kr)",
+            "a-nr2": "Uten tillatelse, ikke i samsvar (50k kr)",
+            "a-nr3": "Uten tillatelse, alvorlig skade (200k kr)",
+            "b": "Ulovlig bruk",
+            "b-nr1": "Ulovlig bruk, vesentlig i samsvar (10k kr)",
+            "b-nr2": "Ulovlig bruk, fare (50k kr)",
+            "b-nr3": "Ulovlig bruk, alvorlig skade (200k kr)",
+            "c": "Prosjektering/utførelse i strid",
+            "c-nr1": "Mindre avvik (10k kr)",
+            "c-nr2": "Avvik, fare (50k kr)",
+            "c-nr3": "Alvorlig avvik (200k kr)",
+            "d": "Tiltak uten ansvarlig foretak",
+            "e": "Uavhengig kontroll — svikt",
+            "f": "Unnlatt å etterkomme pålegg",
+            "g": "I strid med plan",
+            "h": "Uriktige/villedende opplysninger",
+        },
+    },
+    # --- SAK10 §12-3: Ansvarlig prosjekterendes ansvar ---
+    {
+        "parent_id": "lov:sak10§12-3",
+        "law": "sak10",
+        "section": "12-3",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/12/12-3",
+        "labels": {
+            "intro": "Innledning — ansvarlig prosjekterendes ansvar",
+            "a": "Kvalitetssikre prosjektering (TEK17 kap. 2)",
+            "b": "Situasjonsplan og situasjonskart",
+            "c": "Avfallsplan og miljøkartlegging",
+            "d": "Varsle om sikringstiltak (§ 28-2)",
+            "e": "Koordinere grensesnitt mot andre prosjekterende",
+            "f": "Gjennomføringsplan, kontroll, samsvarserklæring",
+            "g": "Underleverandør uten egen ansvarsrett",
+            "h": "Melde endringer som medfører søknadsplikt",
+            "i": "FDV-dokumentasjon (TEK17 kap. 4)",
+            "j": "Lukke avvik, kontrollmerknad",
+        },
+    },
+    # --- SAK10 §11-1: Kvalifikasjonskrav ---
+    {
+        "parent_id": "lov:sak10§11-1",
+        "law": "sak10",
+        "section": "11-1",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/11/11-1",
+        "labels": {
+            "intro": "Innledning — kvalifikasjonskrav",
+            "ledd1": "Første ledd — ansvarsrett, kvalifikasjonskrav",
+            "ledd2": "Andre ledd — sentral godkjenning, dokumentasjon a-c",
+            "ledd3": "Tredje ledd — kommunens vurdering",
+        },
+    },
+    # --- SAK10 §13-5: Godkjenningsområder ---
+    {
+        "parent_id": "lov:sak10§13-5",
+        "law": "sak10",
+        "section": "13-5",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/13/13-5",
+        "strategy": "headers",
+        "header_level": 4,
+        "labels": {
+            "intro": "Innledning — godkjenningsområder sentral godkjenning",
+        },
+    },
+    # --- TEK17 §1-2: Forskriftens anvendelse på særskilte tiltak ---
+    {
+        "parent_id": "lov:tek17§1-2",
+        "law": "tek17",
+        "section": "1-2",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
+        "labels": {
+            "intro": "Innledning — forskriftens anvendelse",
+            "ledd1": "Første ledd — driftsbygninger landbruk (a-g)",
+            "ledd2": "Andre ledd — fritidsbolig/liten bolig (a-g)",
+            "ledd3": "Tredje ledd — husvære seter/reindrift/skogsdrift",
+            "ledd4": "Fjerde ledd — konstruksjoner og anlegg",
+            "ledd5": "Femte ledd — midlertidige bygninger",
+            "ledd6": "Sjette ledd — studentboliger unntak",
+            "ledd7": "Sjuende ledd — andre studentboliger",
+            "ledd8": "Åttende ledd — bruksendring tilleggsdel↔hoveddel",
+            "ledd9": "Niende ledd — fritidsfartøy/husbåter",
+        },
+    },
+    # --- TEK17 §1-3: Definisjoner ---
+    {
+        "parent_id": "lov:tek17§1-3",
+        "law": "tek17",
+        "section": "1-3",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
+        "labels": {
+            "ledd1": "Første ledd — oversikt definisjoner",
+            "a": "Boenhet — definisjon",
+            "b": "Byggverk — definisjon",
+            "c": "Funksjonskrav — definisjon",
+            "d": "Gangatkomst — definisjon",
+            "e": "Hovedfunksjoner — definisjon",
+            "f": "Inngangsparti — definisjon",
+            "g": "Likeverdige standarder — definisjon",
+            "h": "Mellometasje — definisjon",
+            "i": "Opparbeidet uteareal — definisjon",
+            "j": "Preakseptert ytelse — definisjon",
+            "k": "Produksjonsunderlag — definisjon",
+            "l": "Rom for varig opphold — definisjon",
+            "m": "Trinnfri — definisjon",
+            "n": "Ytelse — definisjon",
+        },
+    },
+    # --- TEK17 §7-2: Sikkerhet mot flom og stormflo ---
+    {
+        "parent_id": "lov:tek17§7-2",
+        "law": "tek17",
+        "section": "7-2",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
+        "labels": {
+            "intro": "Innledning — flom og stormflo, sikkerhetsklasser",
+            "ledd1": "Første ledd — nasjonal beredskap",
+            "ledd2": "Andre ledd — sikkerhetsklasser F1/F2/F3",
+            "ledd3": "Tredje ledd — stormflo",
+            "ledd4": "Fjerde ledd — kartlegging/dokumentasjon",
+            "ledd5": "Femte ledd — sikringstiltak generelt",
+            "ledd5-a": "Femte ledd bokstav a — laveste gulvnivå",
+            "ledd5-b": "Femte ledd bokstav b — ingen vesentlig skade",
+        },
+    },
+    # --- TEK17 §7-3: Sikkerhet mot skred ---
+    {
+        "parent_id": "lov:tek17§7-3",
+        "law": "tek17",
+        "section": "7-3",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
+        "labels": {
+            "intro": "Innledning — skred, sikkerhetsklasser, kartlegging",
+            "ledd1": "Første ledd — nasjonal beredskap",
+            "ledd2": "Andre ledd — sikkerhetsklasser S1/S2/S3",
+            "ledd3": "Tredje ledd — sikringstiltak",
+            "ledd3-a": "Tredje ledd bokstav a — restskredfare",
+            "ledd3-b": "Tredje ledd bokstav b — bygning tåler skredlast",
+        },
+    },
+    # --- TEK17 §11-8: Brannceller (lettered headers) ---
+    {
+        "parent_id": "lov:tek17§11-8",
+        "law": "tek17",
+        "section": "11-8",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
+        "strategy": "headers",
+        "header_level": 2,
+        "header_filter": r"^[A-Z]\.",
+        "labels": {
+            "ledd1": "Første ledd — oppdeling i brannceller",
+            "ledd2": "Andre ledd — areal/brannmotstand",
+        },
+    },
+    # --- TEK17 §11-12: Tiltak rømning/redning ---
+    {
+        "parent_id": "lov:tek17§11-12",
+        "law": "tek17",
+        "section": "11-12",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
+        "labels": {
+            "intro": "Innledning — aktive tiltak og standarder",
+            "ledd1": "Første ledd — brannslokkeanlegg generelt",
+            "a": "Brannslokkeanlegg RK4 med heis",
+            "b": "Brannslokkeanlegg brannseksjon >1200m²",
+            "c": "Brannslokkeanlegg overbygd gård",
+            "ledd2": "Andre ledd — brannalarmanlegg",
+            "ledd2-a": "Brannalarm — krav per brukstype",
+            "ledd2-b": "Brannalarm — varsling/behovsmelding",
+            "ledd3": "Tredje ledd — ledesystem",
+            "ledd4": "Fjerde ledd — slokkeutstyr",
+            "ledd5": "Femte ledd — stigeledning",
+        },
+    },
+    # --- TEK17 §11-17: Tilrettelegging rednings-/slokkemannskap (lettered headers) ---
+    {
+        "parent_id": "lov:tek17§11-17",
+        "law": "tek17",
+        "section": "11-17",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
+        "strategy": "headers",
+        "header_level": 2,
+        "header_filter": r"^[A-Z]\.",
+        "labels": {
+            "ledd1": "Første ledd — tilgjengelighet brannvesen",
+            "ledd2": "Andre ledd — stigeadkomst",
+        },
+    },
+    # --- TEK17 §12-6: Kommunikasjonsvei ---
+    {
+        "parent_id": "lov:tek17§12-6",
+        "law": "tek17",
+        "section": "12-6",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
+        "labels": {
+            "ledd1": "Første ledd — sikker/brukbar ferdsel",
+            "ledd2": "Andre ledd — orientering/skilting",
+            "ledd3": "Tredje ledd — krav til trapp",
+            "ledd4": "Fjerde ledd — krav til rampe",
+            "ledd5-a": "Femte ledd bokstav a — trinnfritt",
+            "ledd5-b": "Femte ledd bokstav b — heis",
+            "ledd6-b": "Sjette ledd bokstav b — korridor bredde/takhøyde",
+            "ledd6-c": "Sjette ledd bokstav c — luminanskontrast",
+            "ledd6-d": "Sjette ledd bokstav d — håndlister trapp",
+            "ledd6-e": "Sjette ledd bokstav e — markering trapp",
+            "ledd6-f": "Sjette ledd bokstav f — rampe stigning",
+            "ledd6-g": "Sjette ledd bokstav g — rampe håndlister",
+            "ledd6-h": "Sjette ledd bokstav h — rampe markering",
+        },
+    },
+]
+
+
+def _merge_subitems(
+    boundaries: list[tuple[str, int]],
+    merge_keys: set[str] | None = None,
+) -> list[tuple[str, int]]:
+    """Merge sub-item boundaries (e.g., a-nr1, a-nr2) into parent bokstav.
+
+    For §16-1: "a-nr1", "a-nr2", "a-nr3" are sub-items of "a".
+    We keep only the parent "a" boundary and remove the sub-items.
+    The text from sub-items stays within the parent section.
+
+    If merge_keys is given, only those specific parent keys are merged.
+    """
+    if not merge_keys:
+        return boundaries
+
+    result = []
+    for key, idx in boundaries:
+        # Check if this is a sub-item (contains "-nr")
+        parent_key = key.split("-nr")[0] if "-nr" in key else None
+        if parent_key and parent_key in merge_keys:
+            continue  # Skip sub-item, it's part of the parent section
+        result.append((key, idx))
+    return result
+
+
+def split_veiledning_generalized(
+    nodes: dict, hyperedges: list, paragraph_index: dict
+) -> int:
+    """Split all configured veiledning files into per-section guidance nodes.
+
+    Uses _VEILEDNING_SPLIT_CONFIGS to split each file, creating smaller
+    guidance nodes linked to the appropriate law section sub-nodes.
+
+    Returns total number of new guidance nodes created.
+    """
+    total_created = 0
+
+    for config in _VEILEDNING_SPLIT_CONFIGS:
+        parent_id = config["parent_id"]
+        law = config["law"]
+        section = config["section"]
+        source_url = config.get("source_url", "")
+        labels = config.get("labels", {})
+        strategy = config.get("strategy", "veil_headers")
+
+        veil_path = DATA_DIR / "veileder" / law / f"{law}-{section}.md"
+        if not veil_path.exists():
+            print(f"  WARN: {veil_path.name} not found, skipping veiledning split",
+                  file=sys.stderr)
+            continue
+
+        original_id = f"data:dibk-veil-{law}-{section}"
+        content_path = str(veil_path.relative_to(BASE_DIR))
+
+        # Read and parse the file
+        text = veil_path.read_text(encoding="utf-8")
+        fm_end = RE_FRONTMATTER_END.search(text, 4)
+        body = text[fm_end.end():] if fm_end else text
+        lines = body.split("\n")
+
+        if strategy == "headers":
+            # Split on markdown headers (for §13-5, §11-8, §11-17 etc.)
+            level = config.get("header_level", 4)
+            header_filter = config.get("header_filter")
+            boundaries = _find_header_boundaries(lines, level, header_filter)
+        else:
+            # Default: split on "Veiledning til..." headers
+            boundaries = _find_veil_boundaries(lines)
+
+        if not boundaries:
+            print(f"  WARN: No boundaries found in {veil_path.name}, skipping",
+                  file=sys.stderr)
+            continue
+
+        # Sort by line index
+        boundaries.sort(key=lambda x: x[1])
+
+        # Build sections: (key, start_line, end_line)
+        sections_to_create: list[tuple[str, int, int]] = []
+        for i, (key, idx) in enumerate(boundaries):
+            end = boundaries[i + 1][1] if i + 1 < len(boundaries) else len(lines)
+            sections_to_create.append((key, idx, end))
+
+        # Remove original guidance node and its hyperedge
+        if original_id in nodes:
+            del nodes[original_id]
+        original_edge_id = f"he:{original_id}"
+        hyperedges[:] = [e for e in hyperedges if e["id"] != original_edge_id]
+        for sec_id, doc_list in paragraph_index.items():
+            if original_id in doc_list:
+                doc_list.remove(original_id)
+
+        # Create new guidance nodes
+        created = 0
+        for key, start, end in sections_to_create:
+            section_text = "\n".join(lines[start:end]).strip()
+            if not section_text:
+                continue
+
+            node_id = f"data:dibk-veil-{law}-{section}-{key}"
+            label_suffix = labels.get(key, key)
+            label = f"DiBK veiledning {law.upper()} §{section} {key}: {label_suffix}"
+
+            # Clean text for snippet
+            clean = re.sub(r'[#*_\[\]()>`]', '', section_text)
+            clean = re.sub(r'\s+', ' ', clean).strip()
+            snippet = smart_snippet(clean)
+
+            nodes[node_id] = {
+                "id": node_id,
+                "type": "guidance",
+                "label": label,
+                "source": source_url,
+                "date": "2026-03-16",
+                "status": "",
+                "text_snippet": snippet,
+                "content_path": content_path,
+            }
+
+            # Determine which sub-node to link to
+            target_id = _resolve_guidance_target(key, parent_id, nodes)
+
+            edge = {
+                "id": f"he:{node_id}",
+                "document": node_id,
+                "sections": [{"id": target_id, "relation": "veileder"}],
+                "themes": [],
+                "concepts": [],
+            }
+            hyperedges.append(edge)
+
+            # Update paragraph index
+            paragraph_index.setdefault(target_id, [])
+            paragraph_index[target_id].append(node_id)
+
+            created += 1
+
+        total_created += created
+        print(f"  Veiledning §{section} split: {created} guidance nodes created")
+
+    return total_created
+
+
+def _find_header_boundaries(
+    lines: list[str], level: int = 4, header_filter: str | None = None,
+) -> list[tuple[str, int]]:
+    """Find markdown header boundaries at a specific level.
+
+    For files like §13-5 that use #### headers instead of 'Veiledning til' pattern.
+
+    Args:
+        lines: File content split into lines.
+        level: Markdown header level (e.g. 4 for ####).
+        header_filter: Optional regex pattern the header text must match.
+            E.g. r'^[A-Z]\.' to match only lettered sections like "A. Generelt".
+    """
+    prefix = "#" * level + " "
+    boundaries: list[tuple[str, int]] = []
+    filter_re = re.compile(header_filter) if header_filter else None
+
+    # First add an intro boundary at the start
+    for i, line in enumerate(lines):
+        s = line.strip()
+        if s.startswith("Innledning til veiledning"):
+            boundaries.append(("intro", i))
+            break
+    else:
+        boundaries.append(("intro", 0))
+
+    # Also detect "Veiledning til ..." headers as boundaries
+    veil_boundaries = _find_veil_boundaries(lines)
+    boundaries.extend(veil_boundaries)
+
+    # Find headers at the specified level
+    for i, line in enumerate(lines):
+        s = line.strip()
+        if s.startswith(prefix) and not s.startswith("#" * (level + 1)):
+            # Extract header text and create a slug key
+            header_text = s[len(prefix):].strip()
+            # Apply filter if provided
+            if filter_re and not filter_re.match(header_text):
+                continue
+            # Create a short key from the header
+            key = _slugify_header(header_text)
+            if key and ("intro", i) not in boundaries:
+                boundaries.append((key, i))
+
+    return boundaries
+
+
+def _slugify_header(text: str) -> str:
+    """Create a short slug from a header text for use as a node key."""
+    # Remove common prefixes
+    text = re.sub(r'^(Ansvarlig\s+|Overordnet\s+)', '', text, flags=re.IGNORECASE)
+    # Take first 40 chars, lowercase, replace non-alnum with dash
+    slug = text[:40].lower().strip()
+    slug = re.sub(r'[^a-z0-9æøå]+', '-', slug)
+    slug = slug.strip('-')
+    return slug or "section"
+
+
+def _resolve_guidance_target(
+    key: str, parent_id: str, nodes: dict
+) -> str:
+    """Resolve which law section node a guidance section should link to.
+
+    Rules:
+    - Single letter (a-z): try {parent_id}-{letter}
+    - leddN: try {parent_id}-leddN
+    - intro: link to parent
+    - leddN-X: try {parent_id}-leddN-X, fall back to {parent_id}
+    - X-nrN: try {parent_id}-X (parent bokstav), fall back to parent
+    - Anything else: fall back to parent
+    """
+    if key == "intro":
+        return parent_id
+
+    # Single letter bokstav
+    if re.match(r'^[a-z]$', key):
+        candidate = f"{parent_id}-{key}"
+        if candidate in nodes:
+            return candidate
+        return parent_id
+
+    # Ledd-only key (e.g., ledd1, ledd2)
+    if re.match(r'^ledd\d+$', key):
+        candidate = f"{parent_id}-{key}"
+        if candidate in nodes:
+            return candidate
+        return parent_id
+
+    # Sub-item with nr (e.g., a-nr1) → link to parent bokstav
+    if "-nr" in key:
+        parent_letter = key.split("-nr")[0]
+        candidate = f"{parent_id}-{parent_letter}"
+        if candidate in nodes:
+            return candidate
+        return parent_id
+
+    # Ledd-bokstav combo (e.g., ledd2-a) → link to parent or gen
+    if key.startswith("ledd") and "-" in key:
+        candidate = f"{parent_id}-{key}"
+        if candidate in nodes:
+            return candidate
+        # Try gen sub-node
+        gen_candidate = f"{parent_id}-gen"
+        if gen_candidate in nodes:
+            return gen_candidate
+        return parent_id
+
+    # Slugified header key — link to parent
+    return parent_id
 
 
 def inject_lovdata_texts(nodes: dict):
@@ -2998,6 +4267,9 @@ def build_hypergraph():
 
     # --- Split §4-1 veiledning into per-bokstav nodes ---
     split_veiledning_41(nodes, hyperedges, paragraph_index)
+
+    # --- Generalized veiledning splitting (SAK10 §4-3, §8-1, §5-4, etc.) ---
+    split_veiledning_generalized(nodes, hyperedges, paragraph_index)
 
     # --- Lovdata full_text injection ---
     inject_lovdata_texts(nodes)
