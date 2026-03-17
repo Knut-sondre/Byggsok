@@ -65,7 +65,7 @@
 | 3f | DiBK-veiledninger integrert | ✅ Ferdig (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) |
 | 3g | §4-1 bokstav-splitting + guidance-injeksjon | ✅ Ferdig (21 noder, sub-node expansion) |
 | 3h | TEK17 veiledning kap. 12-15 dekning | ✅ Ferdig (34 filer kopiert, verifisert) |
-| 3i | Veiledning-splitting for lange filer | Planlagt (16 filer, 4 strategier) |
+| 3i | Veiledning-splitting for lange filer | ✅ Fase 4-6 ferdig (38 §§, 356/546 guidance splittet) |
 | 4 | Verifisering og merge | Gjenstår |
 
 ### Fase 2: Dekningsgap-lukking (prioritert)

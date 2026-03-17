@@ -2703,6 +2703,256 @@ _SAK10_136_BOKSTAV_KEYWORDS = {
             "§ 13-6", "sanksjon"],
 }
 
+# ── Phase 6: TEK17 §2-2 Dokumentasjon funksjonskrav ──
+_TEK17_22_BOKSTAV_LABELS = {
+    "ledd1": "ytelseskrav i forskriften skal oppfylles",
+    "ledd2": "dokumentasjon — preaksepterte ytelser eller analyse",
+    "ledd3": "analysemetode — egnethet, forutsetninger, sikkerhetsmarginer",
+    "ledd4": "samlet oversikt over ytelser for detaljprosjektering",
+    "gen": "generelt om dokumentasjon for funksjonskrav",
+}
+
+_TEK17_22_BOKSTAV_KEYWORDS = {
+    "ledd1": ["ytelseskrav", "forskrift", "dispensasjon", "avvik", "kommunen",
+              "tilgjengelig boenhet"],
+    "ledd2": ["preaksepterte ytelser", "analyse", "dokumentasjon", "fravik",
+              "likeverdig", "funksjonskrav"],
+    "ledd3": ["analysemetode", "komparativ analyse", "risikoanalyse", "brann",
+              "energi", "NS 3901", "SN-INSTA", "sikkerhetsmarginer"],
+    "ledd4": ["detaljprosjektering", "ytelser", "tekniske løsninger",
+              "tegninger", "oversikt"],
+    "gen": ["dokumentasjon", "funksjonskrav", "ytelseskrav", "preakseptert",
+            "analyse", "TEK17", "§ 2-2"],
+}
+
+# ── Phase 6: SAK10 §6-3 Plassering av tiltak ──
+_SAK10_63_BOKSTAV_LABELS = {
+    "a": "situasjonskart for eiendommer berørt av tiltaket",
+    "b": "toleransegrenser for plassering i situasjonsplan og mark",
+    "gen": "generelt om plassering, godkjenning, avstand, § 29-4",
+}
+
+_SAK10_63_BOKSTAV_KEYWORDS = {
+    "a": ["situasjonskart", "eiendom", "kart", "kartgrunnlag", "digital",
+          "geodata", "kart- og planforskriften", "situasjonsplan"],
+    "b": ["toleransegrense", "plassering", "avvik", "høydeplassering",
+          "utstikking", "justeringsadgang", "0,5 meter", "avstand"],
+    "gen": ["plassering", "§ 29-4", "avstand", "nabogrense", "godkjenning",
+            "høyde", "kommunen", "veilov"],
+}
+
+# ── Phase 6: SAK10 §3-2 Alminnelige driftsbygninger i landbruket ──
+_SAK10_32_BOKSTAV_LABELS = {
+    "ledd1": "definisjon — driftsbygning, landbruksdrift, 1000 m²",
+    "ledd2-a": "oppføring, plassering, endring, riving, bruksendring ≤ 1000 m²",
+    "ledd2-b": "tilbygg til driftsbygning, totalt ≤ 1000 m²",
+    "gen": "generelt om driftsbygninger, unntak fra ansvarsrett",
+}
+
+_SAK10_32_BOKSTAV_KEYWORDS = {
+    "ledd1": ["driftsbygning", "landbruk", "1000 m2", "1000 m²", "gårdbruk",
+              "husdyr", "seterdrift", "skogsdrift", "ansvarsrett", "§ 20-4"],
+    "ledd2-a": ["oppføring", "plassering", "riving", "bruksendring",
+                "1000 m2", "BRA", "driftsbygning", "landbruk"],
+    "ledd2-b": ["tilbygg", "totalareal", "1000 m2", "driftsbygning",
+                "50 m2", "§ 3-1 bokstav a"],
+    "gen": ["driftsbygning", "landbruk", "alminnelig", "§ 20-4", "§ 20-2",
+            "ansvarsrett", "tiltakshaver", "1000 m²"],
+}
+
+# ── Phase 6: SAK10 §19-3 Bevaringsverdige bygninger ──
+_SAK10_193_BOKSTAV_LABELS = {
+    "ledd1": "bygninger med bevaringsstatus i plan (a-d)",
+    "ledd2": "kriterier for bevaringsverdi (a-e): representativitet, autentisitet mv.",
+    "gen": "generelt om bevaringsverdige bygninger og pålegg om utbedring",
+}
+
+_SAK10_193_BOKSTAV_KEYWORDS = {
+    "ledd1": ["bevaringsstatus", "reguleringsplan", "hensynssone", "bevaring",
+              "kulturmiljø", "LNFR", "§ 12-6", "§ 11-8", "fredet"],
+    "ledd2": ["representativitet", "autentisitet", "arkitektonisk verdi",
+              "identitetsverdi", "kulturmiljø", "naturmiljø", "bevaringsverdi",
+              "kulturminneloven", "fylkeskommunen", "riksantikvaren"],
+    "gen": ["bevaringsverdig", "bevaring", "§ 31-4", "utbedring", "pålegg",
+            "kulturminne", "bygning", "§ 19-3"],
+}
+
+# ── Phase 6: SAK10 §11-3 Krav til utdanning og praksis ──
+_SAK10_113_BOKSTAV_LABELS = {
+    "ledd1": "tabell — utdanningsnivå og praksis per tiltaksklasse/funksjon",
+    "ledd2-3": "unntak — praksis før endt videreutdanning, realkompetanse",
+    "gen": "generelt om kvalifikasjonskrav, utdanning, praksis",
+}
+
+_SAK10_113_BOKSTAV_KEYWORDS = {
+    "ledd1": ["utdanning", "praksis", "tiltaksklasse", "funksjon", "søker",
+              "prosjekterende", "utførende", "kontrollerende", "§ 11-2",
+              "praksistid", "relevant", "sentral godkjenning"],
+    "ledd2-3": ["videreutdanning", "realkompetanse", "fag- eller svennebrev",
+                "mesterbrev", "godskrives", "halv tid", "opplæringslova"],
+    "gen": ["kvalifikasjonskrav", "utdanning", "praksis", "ansvarsrett",
+            "sentral godkjenning", "§ 11-3", "tiltaksklasse", "faglig ledelse"],
+}
+
+# ── Phase 6: SAK10 §7-2 Beregning av tidsfrister ──
+_SAK10_72_BOKSTAV_LABELS = {
+    "ledd1": "friststart ved mottak — retting og supplering forlenger",
+    "ledd2": "forhåndskonferanse — frist fra skriftlig redegjørelse",
+    "ledd3": "søknad — frist fra fullstendig søknad til vedtak sendt",
+    "ledd4": "klage — frist fra klagefristens utløp",
+    "ledd5": "klageinstans — frist fra klagen er mottatt",
+    "ledd6": "refusjon godkjenning — frist fra nødvendig materiale mottatt",
+    "ledd7": "refusjon fastsetting — frist fra uttalelsesfristens utløp",
+    "gen": "generelt om beregning av tidsfrister i byggesak",
+}
+
+_SAK10_72_BOKSTAV_KEYWORDS = {
+    "ledd1": ["friststart", "mottak", "fullstendig søknad", "retting",
+              "supplering", "forlengelse", "§ 21-7", "§ 21-2"],
+    "ledd2": ["forhåndskonferanse", "skriftlig redegjørelse", "skjema",
+              "forberedelse"],
+    "ledd3": ["søknad", "fullstendig", "vedtak", "sendt", "12 uker",
+              "gebyr", "§ 21-4"],
+    "ledd4": ["klage", "klagefrist", "8 uker", "kommunal", "forberedelse",
+              "oversending", "fylkesmann"],
+    "ledd5": ["klageinstans", "vedtak", "klagesak", "underinstans",
+              "forvaltningsloven § 33"],
+    "ledd6": ["refusjon", "godkjenning", "planer", "§ 18-8", "materiale",
+              "grunneiere", "kostnadsfordeling"],
+    "ledd7": ["refusjon", "fastsetting", "§ 18-9", "regnskap",
+              "uttalelsesfrist", "3 uker"],
+    "gen": ["tidsfrister", "beregning", "frist", "saksbehandling", "§ 7-2",
+            "byggesak"],
+}
+
+# ── Phase 6: TEK17 §11-13 Utgang fra branncelle ──
+_TEK17_1113_BOKSTAV_LABELS = {
+    "ledd1": "minst én utgang til sikkert sted eller to rømningsveier",
+    "ledd2": "RK4 ≤ 8 etasjer — ett trapperom med vindu/balkong",
+    "ledd3": "branncelle flere etasjer — utgang fra hver etasje",
+    "ledd4": "lave byggverk — rømningsvindu som alternativ",
+    "ledd5": "stort personantall — minst to utganger",
+    "ledd6": "sporadisk opphold — utgang via annen branncelle",
+    "ledd7": "dør til rømningsvei — bredde, åpning, låsesystem",
+    "gen": "generelt om utgang fra branncelle",
+}
+
+_TEK17_1113_BOKSTAV_KEYWORDS = {
+    "ledd1": ["utgang", "branncelle", "sikkert sted", "rømningsvei",
+              "trapperom", "to uavhengige", "avstand", "Tr1", "Tr2", "Tr3"],
+    "ledd2": ["risikoklasse 4", "bolig", "8 etasjer", "ett trapperom",
+              "vindu", "balkong", "slokkeanlegg", "heis"],
+    "ledd3": ["mellometasje", "flere etasjer", "rømningsvindu", "interntrapp",
+              "skrå takflate", "stige", "utvendig trapp"],
+    "ledd4": ["lave byggverk", "rømningsvindu", "én rømningsretning",
+              "risikoklasse 1", "risikoklasse 2", "risikoklasse 3"],
+    "ledd5": ["stort antall personer", "to utganger", "fri bredde",
+              "1 cm per person", "300 personer", "600 personer"],
+    "ledd6": ["sporadisk opphold", "lagerrom", "teknisk rom",
+              "gjennom annen branncelle"],
+    "ledd7": ["dør", "rømningsvei", "bredde", "høyde", "nøkkel", "låsesystem",
+              "panikkbeslag", "selvlukkende", "0,86 m", "1,16 m", "UPS"],
+    "gen": ["utgang", "branncelle", "rømning", "§ 11-13", "sikkert sted",
+            "trapperom", "rømningsvindu"],
+}
+
+# ── Phase 6: TEK17 §11-9 Materialer og produkters egenskaper ved brann ──
+_TEK17_119_BOKSTAV_LABELS = {
+    "ledd1": "liten sannsynlighet for brannoppståelse og -spredning",
+    "ledd2": "materialer — antennelse, varmeavgivelse, røyk, dråper",
+    "gen": "generelt om materialer og produkters brannegenskaper",
+}
+
+_TEK17_119_BOKSTAV_KEYWORDS = {
+    "ledd1": ["brann", "oppstå", "utvikle", "spre", "rømning", "redning",
+              "bruk", "prosjektere", "utføre"],
+    "ledd2": ["materialer", "produkter", "antennelse", "varmeavgivelse",
+              "røykproduksjon", "brennende dråper", "overtenning",
+              "innvendig overflate", "utvendig overflate", "kledning",
+              "isolasjon", "taktekning", "brannklasse", "sandwichelement"],
+    "gen": ["materialer", "brann", "overflater", "kledning", "isolasjon",
+            "§ 11-9", "brannklasse", "risikoklasse"],
+}
+
+# ── Phase 6: TEK17 §11-14 Rømningsvei ──
+_TEK17_1114_BOKSTAV_LABELS = {
+    "ledd1": "bredde, høyde, egen branncelle, avstand trapp/utgang",
+    "ledd2": "trapp over flere etasjer — skilt fra øvrig rømningsvei",
+    "ledd3": "to rømningsretninger — oppdeling mot røyk",
+    "ledd4": "hovedatkomst — tilrettelagt for sikker rømning",
+    "ledd5": "dør i rømningsvei — bredde, panikkbeslag, automatikk",
+    "ledd6": "overbygget gård/gate som rømningsvei — røykventilasjon",
+    "ledd7": "heis og rulletrapp kan ikke være rømningsvei",
+    "gen": "generelt om rømningsvei",
+}
+
+_TEK17_1114_BOKSTAV_KEYWORDS = {
+    "ledd1": ["rømningsvei", "bredde", "høyde", "branncelle", "avstand",
+              "15 meter", "30 meter", "trapperom", "svalgang", "altangang",
+              "1 cm per person", "0,86 m", "1,16 m"],
+    "ledd2": ["trapperom", "Tr1", "Tr2", "Tr3", "§ 11-8", "etasjer"],
+    "ledd3": ["rømningsretninger", "røyk", "branngasser", "oppdeling",
+              "E 30", "30 meter"],
+    "ledd4": ["hovedatkomst", "større personantall", "risikoklasse 5",
+              "sikker rømning"],
+    "ledd5": ["dør", "panikkbeslag", "NS-EN 1125", "skyvedør", "automatikk",
+              "strøm", "brannalarm", "risikoklasse 5", "risikoklasse 6"],
+    "ledd6": ["overbygget gård", "gate", "røykventilasjon", "branncelle",
+              "installasjon"],
+    "ledd7": ["heis", "rulletrapp", "fluktvei", "brannalarm", "rullebånd"],
+    "gen": ["rømningsvei", "rømning", "§ 11-14", "korridor", "trapp",
+            "svalgang", "dør"],
+}
+
+# ── Phase 6: TEK17 §15-8 Utvendig avløpsanlegg, overvann og drensvann ──
+_TEK17_158_BOKSTAV_LABELS = {
+    "ledd1": "overvann — infiltrasjon, fordrøyning, avledning, 100-års nedbør",
+    "ledd2": "drensvann — lokal håndtering, infiltrasjon",
+    "ledd3": "oversvømmelsesvern — overtrykk i avløpsledning, lukt",
+    "ledd4": "avløpsanlegg — krav a-f (dimensjonering, drift, tetthet)",
+    "ledd5": "ubrukt stikkledning — frakobling",
+    "gen": "generelt om utvendig avløp, overvann og drensvann",
+}
+
+_TEK17_158_BOKSTAV_KEYWORDS = {
+    "ledd1": ["overvann", "infiltrasjon", "fordrøyning", "avledning",
+              "100-års gjentaksintervall", "klimajustert", "IVF-kurve",
+              "treleddsstrategi", "nedbør"],
+    "ledd2": ["drensvann", "infiltrasjon", "lokal håndtering", "vannbalanse",
+              "vannressursloven"],
+    "ledd3": ["oversvømmelse", "overtrykk", "avløpsledning", "vannlås",
+              "lukt", "0,90 meter", "tilbakestrømningssikring"],
+    "ledd4": ["avløpsanlegg", "dimensjonering", "spillvann", "driftssikkerhet",
+              "inspeksjon", "rengjøring", "tetthet", "frostskader", "varerør"],
+    "ledd5": ["stikkledning", "frakobling", "hovedledning", "fremmedvann",
+              "§ 31-6"],
+    "gen": ["avløp", "overvann", "drensvann", "ledningsnett", "§ 15-8",
+            "VA", "vann", "avløpsanlegg"],
+}
+
+# ── Phase 6: TEK17 §5-4 Bruksareal (BRA) — special case 58 docs ──
+_TEK17_54_BOKSTAV_LABELS = {
+    "ledd1": "BRA for bebyggelse på tomt — m²-BRA i hele tall",
+    "ledd2": "beregning etter NS 3940 + parkeringsareal",
+    "a": "etasjehøyde over 3 m — horisontalplan for hver tredje meter",
+    "b": "bruksareal under terreng — planbestemmelser",
+    "c": "energiberegning — uten tillegg for tenkte plan",
+    "gen": "generelt om bruksareal, BRA, BYA, areaberegning",
+}
+
+_TEK17_54_BOKSTAV_KEYWORDS = {
+    "ledd1": ["BRA", "bruksareal", "tomt", "m2-BRA", "bebyggelse", "hele tall"],
+    "ledd2": ["NS 3940", "beregning", "parkeringsareal", "bruksenhet",
+              "etasje", "bygning", "åpent overbygd areal", "takutstikk",
+              "balkong", "veranda", "terrasse", "carport", "måleverdig"],
+    "a": ["etasjehøyde", "3 meter", "horisontalplan", "glassgård",
+          "stor romhøyde", "4,9 meter", "uinnredet"],
+    "b": ["under terreng", "planbestemmelser", "kjeller", "måleverdige plan"],
+    "c": ["energiberegning", "§ 14-1", "underlag"],
+    "gen": ["bruksareal", "BRA", "BYA", "areal", "grad av utnytting",
+            "§ 5-4", "NS 3940", "beregning", "måling"],
+}
+
 _BOKSTAV_CONFIGS = [
     {
         "parent_id": "lov:pbl§20-1",
@@ -2984,6 +3234,18 @@ _BOKSTAV_CONFIGS = [
         "sub_labels": {},
         "sub_keywords": {},
     },
+    # --- Phase 6: Medium impact (8-14k chars) ---
+    {
+        "parent_id": "lov:tek17§2-2",
+        "law": "tek17",
+        "section": "2-2",
+        "chapter": "kap:tek17-2",
+        "mapping_file": "tek17_2_2_bokstav_mapping.yaml",
+        "labels": _TEK17_22_BOKSTAV_LABELS,
+        "keywords": _TEK17_22_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
     {
         "parent_id": "lov:sak10§12-2",
         "law": "sak10",
@@ -3007,6 +3269,17 @@ _BOKSTAV_CONFIGS = [
         "sub_keywords": {},
     },
     {
+        "parent_id": "lov:sak10§6-3",
+        "law": "sak10",
+        "section": "6-3",
+        "chapter": "kap:sak10-6",
+        "mapping_file": "sak10_6_3_bokstav_mapping.yaml",
+        "labels": _SAK10_63_BOKSTAV_LABELS,
+        "keywords": _SAK10_63_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
         "parent_id": "lov:sak10§13-6",
         "law": "sak10",
         "section": "13-6",
@@ -3014,6 +3287,105 @@ _BOKSTAV_CONFIGS = [
         "mapping_file": "sak10_13_6_bokstav_mapping.yaml",
         "labels": _SAK10_136_BOKSTAV_LABELS,
         "keywords": _SAK10_136_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§3-2",
+        "law": "sak10",
+        "section": "3-2",
+        "chapter": "kap:sak10-3",
+        "mapping_file": "sak10_3_2_bokstav_mapping.yaml",
+        "labels": _SAK10_32_BOKSTAV_LABELS,
+        "keywords": _SAK10_32_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§19-3",
+        "law": "sak10",
+        "section": "19-3",
+        "chapter": "kap:sak10-19",
+        "mapping_file": "sak10_19_3_bokstav_mapping.yaml",
+        "labels": _SAK10_193_BOKSTAV_LABELS,
+        "keywords": _SAK10_193_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§11-3",
+        "law": "sak10",
+        "section": "11-3",
+        "chapter": "kap:sak10-11",
+        "mapping_file": "sak10_11_3_bokstav_mapping.yaml",
+        "labels": _SAK10_113_BOKSTAV_LABELS,
+        "keywords": _SAK10_113_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:sak10§7-2",
+        "law": "sak10",
+        "section": "7-2",
+        "chapter": "kap:sak10-7",
+        "mapping_file": "sak10_7_2_bokstav_mapping.yaml",
+        "labels": _SAK10_72_BOKSTAV_LABELS,
+        "keywords": _SAK10_72_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-13",
+        "law": "tek17",
+        "section": "11-13",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_13_bokstav_mapping.yaml",
+        "labels": _TEK17_1113_BOKSTAV_LABELS,
+        "keywords": _TEK17_1113_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-9",
+        "law": "tek17",
+        "section": "11-9",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_9_bokstav_mapping.yaml",
+        "labels": _TEK17_119_BOKSTAV_LABELS,
+        "keywords": _TEK17_119_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§11-14",
+        "law": "tek17",
+        "section": "11-14",
+        "chapter": "kap:tek17-11",
+        "mapping_file": "tek17_11_14_bokstav_mapping.yaml",
+        "labels": _TEK17_1114_BOKSTAV_LABELS,
+        "keywords": _TEK17_1114_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§15-8",
+        "law": "tek17",
+        "section": "15-8",
+        "chapter": "kap:tek17-15",
+        "mapping_file": "tek17_15_8_bokstav_mapping.yaml",
+        "labels": _TEK17_158_BOKSTAV_LABELS,
+        "keywords": _TEK17_158_BOKSTAV_KEYWORDS,
+        "sub_labels": {},
+        "sub_keywords": {},
+    },
+    {
+        "parent_id": "lov:tek17§5-4",
+        "law": "tek17",
+        "section": "5-4",
+        "chapter": "kap:tek17-5",
+        "mapping_file": "tek17_5_4_bokstav_mapping.yaml",
+        "labels": _TEK17_54_BOKSTAV_LABELS,
+        "keywords": _TEK17_54_BOKSTAV_KEYWORDS,
         "sub_labels": {},
         "sub_keywords": {},
     },
@@ -3472,6 +3844,20 @@ def _find_veil_boundaries(lines: list[str]) -> list[tuple[str, int]]:
         # "Veiledning til bestemmelsen" — general intro
         if re.match(r"^Veiledning til bestemmelsen\s*$", s, re.IGNORECASE):
             boundaries.append(("intro", i))
+            continue
+
+        # "Veiledning til Nth og Mth ledd" (compound, e.g. "andre og tredje ledd")
+        m_compound = re.match(
+            r"^Veiledning til\s+"
+            r"(første|andre|annet|tredje|fjerde|femte|sjette|syvende|sjuende|åttende|niende)\s+og\s+"
+            r"(første|andre|annet|tredje|fjerde|femte|sjette|syvende|sjuende|åttende|niende)\s+ledd\s*$",
+            s, re.IGNORECASE,
+        )
+        if m_compound:
+            n1 = _LEDD_MAP.get(m_compound.group(1).lower(), 0)
+            n2 = _LEDD_MAP.get(m_compound.group(2).lower(), 0)
+            key = f"ledd{n1}-{n2}"
+            boundaries.append((key, i))
             continue
 
         # "Veiledning til [Nth ledd] [bokstav X] [nr. N]"
@@ -4052,6 +4438,169 @@ _VEILEDNING_SPLIT_CONFIGS = [
             "ledd5": "Femte ledd — vilkår for ny godkjenning",
         },
     },
+    # === Phase 6: Medium impact (8-14k chars) ===
+    # --- TEK17 §2-2: Dokumentasjon funksjonskrav (10.4k, 16 docs) ---
+    {
+        "parent_id": "lov:tek17§2-2",
+        "law": "tek17",
+        "section": "2-2",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
+        "labels": {
+            "intro": "Innledning — funksjonskrav vs ytelseskrav",
+            "ledd1": "Første ledd — ytelseskrav skal oppfylles",
+            "ledd2": "Andre ledd — preaksepterte ytelser eller analyse",
+            "ledd3": "Tredje ledd — analysemetode, sikkerhetsmarginer",
+            "ledd4": "Fjerde ledd — samlet oversikt for detaljprosjektering",
+        },
+    },
+    # --- SAK10 §6-3: Plassering av tiltak (9.0k, 16 docs) ---
+    {
+        "parent_id": "lov:sak10§6-3",
+        "law": "sak10",
+        "section": "6-3",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/6/6-3",
+        "labels": {
+            "intro": "Innledning — plassering, godkjenning, avstand",
+            "ledd1": "Første ledd — kommunen godkjenner plassering, § 29-4",
+            "a": "Bokstav a — situasjonskart for eiendommer",
+            "b": "Bokstav b — toleransegrenser plassering",
+        },
+    },
+    # --- SAK10 §3-2: Alminnelige driftsbygninger (8.6k, 12 docs) ---
+    {
+        "parent_id": "lov:sak10§3-2",
+        "law": "sak10",
+        "section": "3-2",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/3/3-2",
+        "labels": {
+            "intro": "Innledning — driftsbygning, ansvarsrett, kontroll",
+            "ledd1": "Første ledd — definisjon driftsbygning, avgrensning",
+            "ledd2": "Andre ledd — arealgrense 1000 m² BRA",
+            "ledd2-a": "Oppføring, plassering, endring, riving ≤ 1000 m²",
+            "ledd2-b": "Tilbygg, totalt ≤ 1000 m²",
+        },
+    },
+    # --- SAK10 §19-3: Bevaringsverdige bygninger (8.3k, 10 docs) ---
+    {
+        "parent_id": "lov:sak10§19-3",
+        "law": "sak10",
+        "section": "19-3",
+        "source_url": "https://www.dibk.no/regelverk/sak/5/19/19-3",
+        "labels": {
+            "intro": "Innledning — bevaringsverdi og utbedringspålegg",
+            "ledd1": "Første ledd — bygninger med bevaringsstatus i plan (a-d)",
+            "ledd2": "Andre ledd — kriterier bevaringsverdi (a-e)",
+        },
+    },
+    # --- SAK10 §11-3: Krav til utdanning og praksis (8.9k, 4 docs) ---
+    {
+        "parent_id": "lov:sak10§11-3",
+        "law": "sak10",
+        "section": "11-3",
+        "source_url": "https://www.dibk.no/regelverk/sak/3/11/11-3",
+        "labels": {
+            "intro": "Innledning — kvalifikasjonskrav, tiltaksklasse",
+            "ledd1": "Første ledd — tabell utdanningsnivå/praksis",
+            "ledd2-3": "Andre og tredje ledd — videreutdanning, realkompetanse",
+        },
+    },
+    # --- SAK10 §7-2: Beregning av tidsfrister (11.8k, 3 docs) ---
+    {
+        "parent_id": "lov:sak10§7-2",
+        "law": "sak10",
+        "section": "7-2",
+        "source_url": "https://www.dibk.no/regelverk/sak/2/7/7-2",
+        "labels": {
+            "intro": "Innledning — fullstendig søknad, tidsfrister",
+            "ledd1": "Første ledd — friststart ved mottak, retting",
+            "ledd2": "Andre ledd — forhåndskonferanse frist",
+            "ledd3": "Tredje ledd — søknadsfrist, fullstendig søknad",
+            "ledd4": "Fjerde ledd — klagesak kommunal frist",
+            "ledd5": "Femte ledd — klageinstans frist",
+            "ledd6": "Sjette ledd — refusjon godkjenning § 18-8",
+            "ledd7": "Sjuende ledd — refusjon fastsetting § 18-9",
+        },
+    },
+    # --- TEK17 §11-13: Utgang fra branncelle (13.9k, 0 docs) ---
+    {
+        "parent_id": "lov:tek17§11-13",
+        "law": "tek17",
+        "section": "11-13",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
+        "labels": {
+            "ledd1": "Første ledd — utgang sikkert sted, to rømningsveier",
+            "ledd2": "Andre ledd — RK4 ≤ 8 etasjer, ett trapperom",
+            "ledd3": "Tredje ledd — branncelle flere etasjer, rømningsvindu",
+            "ledd4": "Fjerde ledd — lave byggverk, rømningsvindu alternativ",
+            "ledd5": "Femte ledd — stort antall personer, to utganger",
+            "ledd6": "Sjette ledd — sporadisk opphold, utgang via annen",
+            "ledd7": "Sjuende ledd — dør til rømningsvei, låsesystem",
+        },
+    },
+    # --- TEK17 §11-9: Materialer brannegenskaper (13.0k, 0 docs) ---
+    # Has ## A-F headers within annet ledd — use header strategy
+    {
+        "parent_id": "lov:tek17§11-9",
+        "law": "tek17",
+        "section": "11-9",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
+        "strategy": "headers",
+        "header_level": 2,
+        "header_filter": r"^[A-Z]\.",
+        "labels": {
+            "ledd1": "Første ledd — brannoppståelse og -spredning",
+            "ledd2": "Andre ledd — materialer antennelse/varmeavgivelse",
+        },
+    },
+    # --- TEK17 §11-14: Rømningsvei (12.3k, 0 docs) ---
+    {
+        "parent_id": "lov:tek17§11-14",
+        "law": "tek17",
+        "section": "11-14",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
+        "labels": {
+            "ledd1": "Første ledd — bredde, høyde, avstand, svalgang",
+            "ledd2": "Andre ledd — trapp over flere etasjer",
+            "ledd3": "Tredje ledd — to rømningsretninger, oppdeling",
+            "ledd4": "Fjerde ledd — hovedatkomst sikker rømning",
+            "ledd5": "Femte ledd — dør i rømningsvei, panikkbeslag",
+            "ledd6": "Sjette ledd — overbygget gård/gate, røykventilasjon",
+            "ledd7": "Sjuende ledd — heis og rulletrapp",
+        },
+    },
+    # --- TEK17 §15-8: Utvendig avløp, overvann, drensvann (12.7k, 1 doc) ---
+    {
+        "parent_id": "lov:tek17§15-8",
+        "law": "tek17",
+        "section": "15-8",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
+        "labels": {
+            "ledd1": "Første ledd — overvann, 100-års nedbør, treleddsstrategi",
+            "ledd2": "Andre ledd — drensvann, lokal håndtering",
+            "ledd3": "Tredje ledd — oversvømmelsesvern, overtrykk",
+            "ledd4-a": "Fjerde ledd bokstav a — dimensjonering avløpsvann",
+            "ledd4-b": "Fjerde ledd bokstav b — driftssikkerhet, vedlikehold",
+            "ledd4-c": "Fjerde ledd bokstav c — selvrensing, inspeksjon",
+            "ledd4-d": "Fjerde ledd bokstav d — belastning, kjemisk",
+            "ledd4-e": "Fjerde ledd bokstav e — frostskader",
+            "ledd4-f": "Fjerde ledd bokstav f — tetthet",
+            "ledd5": "Femte ledd — ubrukt stikkledning, frakobling",
+        },
+    },
+    # --- TEK17 §5-4: Bruksareal BRA (9.0k, 58 docs — special case) ---
+    {
+        "parent_id": "lov:tek17§5-4",
+        "law": "tek17",
+        "section": "5-4",
+        "source_url": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
+        "labels": {
+            "ledd1": "Første ledd — BRA for tomt, m²-BRA",
+            "ledd2": "Andre ledd — beregning NS 3940, parkeringsareal",
+            "ledd2-a": "Bokstav a — etasjehøyde over 3 m, tenkte plan",
+            "ledd2-b": "Bokstav b — bruksareal under terreng",
+            "ledd2-c": "Bokstav c — energiberegning, uten tenkte plan",
+        },
+    },
 ]
 
 
@@ -4321,12 +4870,23 @@ def _resolve_guidance_target(
             return candidate
         return parent_id
 
-    # Ledd-bokstav combo (e.g., ledd2-a) → link to parent or gen
+    # Ledd-bokstav combo (e.g., ledd2-a, ledd4-b) → try multiple targets
     if key.startswith("ledd") and "-" in key:
+        # 1. Exact match (e.g., ledd2-a → lov:§X-ledd2-a)
         candidate = f"{parent_id}-{key}"
         if candidate in nodes:
             return candidate
-        # Try gen sub-node
+        # 2. Just the bokstav part (e.g., ledd2-a → lov:§X-a)
+        suffix = key.split("-", 1)[1]
+        bokstav_candidate = f"{parent_id}-{suffix}"
+        if bokstav_candidate in nodes:
+            return bokstav_candidate
+        # 3. Just the ledd part (e.g., ledd4-a → lov:§X-ledd4)
+        ledd_part = key.split("-", 1)[0]
+        ledd_candidate = f"{parent_id}-{ledd_part}"
+        if ledd_candidate in nodes:
+            return ledd_candidate
+        # 4. Fall back to gen
         gen_candidate = f"{parent_id}-gen"
         if gen_candidate in nodes:
             return gen_candidate

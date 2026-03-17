@@ -43,10 +43,10 @@ sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 dibk-TEK17-kontrollsjekk/ verifisert og slettet.
 
 ### Nåværende nøkkeltall
-- Noder: ~2190, Hyperkanter: ~1422, Paragraph index: ~672
-- Guidance-noder: 299 splittet + 192 usplittet = 491
-- Eckhoff snittdybde: 3.52
-- §§ med ≥3 kildetyper: 66.5%
+- Noder: ~2283, Hyperkanter: ~1477, Paragraph index: ~706
+- Guidance-noder: 356 splittet + 190 usplittet = 546
+- Eckhoff snittdybde: 3.46
+- §§ med ≥3 kildetyper: 65.4%
 
 ### Gjenstående problemer
 1. ~~§13-5 har 172 veiledningsnoder~~ ✅ FERDIG (→22 noder)
@@ -94,7 +94,7 @@ Alle splittet: sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 | 9 | sak10§6-4 | 17.1k | 2 | 12.1k | Bokstav a-i | Rammetillatelse |
 | 10 | sak10§13-6 | 15.7k | 0 | 10.7k | Bokstav+ledd | Sentral godkjenning |
 
-### Fase 6: Middels impact — GJENSTÅR (0/10)
+### Fase 6: Middels impact — ✅ FERDIG (11/11, sesjon 26)
 
 | # | § | Tegn | Docs | Tapt | Tema |
 |---|---|------|------|------|------|
@@ -109,17 +109,15 @@ Alle splittet: sak10§7-1, §2-1, §3-1, §4-2, §14-2, tek17§11-6.
 | 19 | tek17§11-14 | 12.3k | 0 | 7.3k | Overflater og kledning |
 | 20 | tek17§15-8 | 12.7k | 1 | 7.7k | Strøm/installasjoner |
 
-**Spesialtilfelle: tek17§5-4 (9k, 58 docs)**
-Bare 9k tegn men 58 tilknyttede dokumenter — viktigste § for grad
-av utnytting (BRA/BYA). 14 headers gir presisjon for BRA vs BYA
-vs måleverdig areal. Bør splittes pga. svært høy brukerverdi.
+**Spesialtilfelle: tek17§5-4 (9k, 58 docs) ✅ SPLITTET**
+Splittet med bokstav a-c + ledd1/ledd2 sub-noder. 58 docs i mapping-fil.
 
 ### Status oppsummert
-- Splittet: 24+ paragrafer (299/491 guidance-noder = 61%)
+- Splittet: 38 paragrafer (356/546 guidance-noder = 65%)
 - Fase 4: ✅ FERDIG (6/6)
-- Fase 5: GJENSTÅR (0/4)
-- Fase 6: GJENSTÅR (0/10)
-- **Mål: ~28-38 paragrafer splittet = full dekning av filer >10k**
+- Fase 5: ✅ FERDIG (4/4)
+- Fase 6: ✅ FERDIG (11/11, inkl. tek17§5-4 special case)
+- **Mål: ~28-38 paragrafer splittet = ✅ OPPNÅDD**
 
 ---
 
