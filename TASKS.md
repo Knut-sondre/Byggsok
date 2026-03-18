@@ -512,6 +512,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | Fase 3A+B sesjon 11: Gold doc refresh (22 forarbeider), forarbeid-til 2→2.5, Prop 99L B-dekning | 2026-03-15 |
 | DiBK-veiledninger (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) | 2026-03-17 |
 | SAK10 §4-1 bokstav-splitting (21 guidance-noder, guidance-injeksjon) | 2026-03-17 |
+| Dokumentklassifisering 87 docs gen→bokstav (6 §§, classify script) | 2026-03-18 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
