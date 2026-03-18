@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 28 — Metadata-berikelse fase 2B+2C ferdig
+# Pickup-prompt: Sesjon 29 — Restrukturering av veiledningsfiler definert
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -77,9 +77,31 @@ sikrer at feltet faktisk brukes for grafkobling.
 
 ### PRIORITET 1: Restrukturering av veiledningsfiler → fil-per-sub-node
 
-**Status:** Ikke startet
+**Status:** Ikke startet — plan ferdig, pilot-kandidater valgt
 **Kontekst:** Sesjon 29 — analyse av sak10-4-1.md avdekket tre
 strukturproblemer som undergraver nytteverdien av veiledningsfilene.
+**Detaljert plan:** `.claude/plans/parallel-questing-salamander.md`
+
+#### Viktig funn: incoming er master-kilden
+
+`data/incoming/dibk-sak10/` (101 filer) og `data/incoming/dibk-tek17/`
+(133 filer) er den komplette rå-kilden. `data/veileder/` er ufullstendig:
+- **TEK17: 34 filer mangler** i veileder (kap. 12-15) som finnes i incoming
+- SAK10: Identisk antall, kun frontmatter-forskjell
+- Brødteksten er identisk mellom incoming og veileder (verifisert)
+
+**Strategi:** Incoming er master. Eksisterende veileder-filer slettes og
+erstattes med ny strukturert output. De 34 manglende TEK17-filene inkluderes.
+
+#### Pilot-kandidater (5 stk — start her)
+
+| # | Fil | Strategi | Hvorfor |
+|---|-----|----------|---------|
+| 1 | sak10-4-1 (670 linjer) | veil_headers + bokstav | Mest kompleks. 21 sub-noder. |
+| 2 | sak10-4-3 (311 linjer) | veil_headers + ledd-bokstav | `Veiledning til første ledd bokstav a` |
+| 3 | tek17-11-8 (289 linjer) | headers (A/B/C/D) | `## A. Generelt` markdown-overskrifter |
+| 4 | tek17-7-2 (184 linjer) | veil_headers + ledd | Tabeller med sikkerhetsklasser |
+| 5 | tek17-1-2 (176 linjer) | veil_headers + bokstav-i-ledd | Bokstaver innenfor ledd |
 
 #### Problemet
 
@@ -254,12 +276,14 @@ Gratis kommentarutgave. Blokkert av proxy i cloud-miljø.
 | byggsok/hypergraph_query.py | Guidance-injeksjon (generalisert) |
 | byggsok/classifier.py | _load_guidance_text() + read_section_texts() |
 | data/FRONTMATTER_TEMPLATES.md | Frontmatter-standard for alle dokumenttyper |
-| data/veileder/sak10/ | 101 veiledningsfiler |
-| data/veileder/tek17/ | 133 veiledningsfiler (komplett) |
+| data/incoming/dibk-sak10/ | 101 rå veiledningsfiler (MASTER) |
+| data/incoming/dibk-tek17/ | 133 rå veiledningsfiler (MASTER) |
+| data/veileder/sak10/ | 101 veiledningsfiler (ufullstendig kopi) |
+| data/veileder/tek17/ | 99 veiledningsfiler (mangler 34 fra kap. 12-15) |
 | data/*_bokstav_mapping.yaml | 18 mapping-filer for dok→bokstav |
 | data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 
-## Lessons learned (sesjon 15-28)
+## Lessons learned (sesjon 15-29)
 
 1. **Veiledning MÅ splittes per bokstav** for §§ med bokstav-struktur
 2. **Graf-traversering > keyword-matching** for å finne guidance
@@ -275,4 +299,10 @@ Gratis kommentarutgave. Blokkert av proxy i cloud-miljø.
 10. **Metadata-felt for veiledning påvirker ikke søk** — summary, concepts,
     topics i frontmatter brukes ikke av query engine. Bare `related` teller.
     Men for rettspraksis/forarbeider/rundskriv er `law_sections` reelt nyttig.
+11. **Incoming er master-kilden** — `data/incoming/` har den komplette rå-kilden.
+    `data/veileder/` er en ufullstendig kopi (TEK17 mangler 34 filer).
+    Splitter-scriptet skal lese fra incoming og skrive til veileder.
+12. **Kildefiler bør matche hypergrafens granularitet** — Når hypergrafen
+    har N sub-noder, bør det finnes N kildefiler. Filstrukturen definerer
+    splittingen, ikke regex-parsing.
 ```
