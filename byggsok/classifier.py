@@ -489,11 +489,12 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
                 for hint in pbl_sec_hints[sec_num]:
                     lines.append(hint)
 
-            # Add bokstav sub-section hints for long sections
+            # Add bokstav sub-section hints with selectable IDs
             bokstav_info = _SECTION_BOKSTAV_HINTS.get(f"{law_id}:{sec_num}")
             if bokstav_info:
                 for letter, desc in bokstav_info.items():
-                    lines.append(f"    {letter}) {desc}")
+                    sub_id = f"lov:{law_id}§{sec_num}-{letter}"
+                    lines.append(f"    {letter}) {desc}  → ID: {sub_id}")
         lines.append("")
 
     return "\n".join(lines)
@@ -913,13 +914,32 @@ def build_section_context() -> str:
 
 
 def _valid_section_ids() -> set[str]:
-    """Build a set of all valid section IDs from structure files."""
+    """Build a set of all valid section IDs from structure files.
+
+    Also includes bokstav sub-node IDs from the hypergraph (e.g.
+    ``lov:pbl§20-1-k``) so that classifiers can target specific
+    sub-paragraphs instead of only the parent paragraph.
+    """
     ids: set[str] = set()
     for law_id in ("pbl", "sak10", "tek17"):
         data = _load_structure(law_id)
         for ch in data.get("chapters", {}).values():
             for sec_num in ch.get("sections", {}):
                 ids.add(f"lov:{law_id}§{sec_num}")
+
+    # Add bokstav sub-node IDs from the hypergraph
+    hg_path = Path(__file__).resolve().parent.parent / "hypergraph.json"
+    if hg_path.exists():
+        try:
+            with open(hg_path, encoding="utf-8") as f:
+                hg = json.load(f)
+            for node in hg.get("nodes", []):
+                for sub_id in node.get("sub_nodes", []):
+                    if sub_id.startswith("lov:"):
+                        ids.add(sub_id)
+        except (json.JSONDecodeError, OSError):
+            pass  # graceful fallback — paragraph-level IDs still work
+
     return ids
 
 
@@ -953,7 +973,7 @@ def _parse_response(text: str, valid_ids: set[str]) -> list[str]:
         if sid in valid_ids and sid not in result:
             result.append(sid)
 
-    return result[:5]
+    return result[:8]
 
 
 VALID_THEMES = [
