@@ -1959,6 +1959,24 @@ class HypergraphQuery:
                 ", ".join(sub_node_expansion[:5]),
             )
 
+        # ── Parent expansion: bokstav sub-node → parent section ──
+        # When classifier selects e.g. lov:pbl§20-1-k, also include
+        # the parent lov:pbl§20-1 so docs linked at paragraph level
+        # are not missed.
+        parent_expansion: list[str] = []
+        for sec_id in list(expanded_ids):
+            sec_node = self._nodes_by_id.get(sec_id, {})
+            parent_id = sec_node.get("parent")
+            if parent_id and parent_id not in expanded_ids:
+                parent_expansion.append(parent_id)
+                expanded_ids.append(parent_id)
+        if parent_expansion:
+            logger.info(
+                "Parent expansion: +%d foreldre-§§ (%s)",
+                len(parent_expansion),
+                ", ".join(parent_expansion[:5]),
+            )
+
         # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
             expanded_ids, theme_ids, keywords=None, limit=999,

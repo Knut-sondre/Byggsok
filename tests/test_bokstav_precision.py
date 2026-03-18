@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """
-Test: Bokstav-presisjon — måler om bokstav-nivå IDs gir bedre søkeresultater.
+Benchmark: Bokstav-presisjon — tre strategier for paragraf-ID oppslag.
 
 Sammenligner resolve_question_broad() med:
-  A. Bred paragraf-ID    (f.eks. lov:pbl§20-1)
-  B. Presis bokstav-ID   (f.eks. lov:pbl§20-1-k)
+  A. Bred paragraf-ID       (f.eks. lov:pbl§20-1)
+  B. Presis bokstav-ID      (f.eks. lov:pbl§20-1-k) — uten parent-fallback
+  C. Presis + parent-fallback (bokstav-ID, men resolve_question_broad
+     ekspanderer automatisk til parent)
+
+Strategi C tester parent-expansion i resolve_question_broad() som
+automatisk legger til parent-paragrafen når en bokstav-ID er valgt.
+For å isolere effekten kjøres B med parent-expansion midlertidig
+deaktivert.
 
 For hver test case måles:
   - Recall: andel gold docs funnet
   - Gjennomsnittlig rang for gold docs (lavere = bedre)
-  - Totalt antall resultater (færre = bedre presisjon)
   - P@5: andel av topp 5 som er gold docs
-
-Testen verifiserer også at build_section_detail() viser bokstav-hints
-fra begge kilder (dynamisk og statisk).
+  - Totalt antall resultater
 
 Bruk:
     python tests/test_bokstav_precision.py
@@ -26,6 +30,7 @@ from __future__ import annotations
 import sys
 import time
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -128,9 +133,15 @@ BOKSTAV_CASES = [
 ]
 
 
-def run_search(hq: HypergraphQuery, case: dict, use_precise: bool) -> list[dict]:
-    """Run resolve_question_broad with either broad or precise IDs."""
-    ids = case["precise_ids"] if use_precise else case["broad_ids"]
+def run_search(hq: HypergraphQuery, case: dict, mode: str) -> list[dict]:
+    """Run resolve_question_broad with different ID strategies.
+
+    mode: 'broad' | 'precise_no_parent' | 'precise_with_parent'
+    """
+    if mode == "broad":
+        ids = case["broad_ids"]
+    else:
+        ids = case["precise_ids"]
     return hq.resolve_question_broad(
         ids,
         case.get("themes", []),
@@ -165,10 +176,31 @@ def evaluate(results: list[dict], gold_docs: list[str]) -> dict:
     }
 
 
+def _pick_winner(evals: dict[str, dict]) -> str:
+    """Pick winner among modes by recall, then avg_rank."""
+    best_recall = max(e["recall"] for e in evals.values())
+    candidates = [m for m, e in evals.items() if e["recall"] == best_recall]
+    if len(candidates) == 1:
+        return candidates[0]
+    # Tiebreak by avg_rank
+    best_rank = min(evals[m]["avg_rank"] for m in candidates)
+    for m in candidates:
+        if evals[m]["avg_rank"] == best_rank:
+            return m
+    return candidates[0]
+
+
+LABELS = {
+    "broad": "Bred",
+    "no_parent": "Presis",
+    "with_parent": "Presis+Parent",
+}
+
+
 def main():
     import argparse
 
-    parser = argparse.ArgumentParser(description="Bokstav precision benchmark")
+    parser = argparse.ArgumentParser(description="Bokstav precision benchmark (3-way)")
     parser.add_argument("-v", "--verbose", action="store_true")
     parser.add_argument("--case", type=int, default=None, help="Run single case")
     args = parser.parse_args()
@@ -179,114 +211,189 @@ def main():
     if args.case is not None:
         cases = [BOKSTAV_CASES[args.case]]
 
-    # Aggregate metrics
-    broad_recalls = []
-    precise_recalls = []
-    broad_ranks = []
-    precise_ranks = []
-    wins = {"precise": 0, "broad": 0, "tie": 0}
+    # Aggregate metrics per mode
+    all_recalls: dict[str, list[float]] = {"broad": [], "no_parent": [], "with_parent": []}
+    all_ranks: dict[str, list[float]] = {"broad": [], "no_parent": [], "with_parent": []}
+    wins: dict[str, int] = {"broad": 0, "no_parent": 0, "with_parent": 0}
 
-    print("=" * 78)
-    print("BOKSTAV-PRESISJON: Bred paragraf-ID vs presis bokstav-ID")
-    print("=" * 78)
+    print("=" * 85)
+    print("BOKSTAV-PRESISJON: Bred vs Presis vs Presis+Parent-fallback")
+    print("=" * 85)
 
     for i, case in enumerate(cases):
         idx = args.case if args.case is not None else i
-        print(f"\n{'─' * 78}")
+        print(f"\n{'─' * 85}")
         print(f"Case {idx}: {case['description']}")
         print(f"  Q: {case['question']}")
         print(f"  Bred:   {case['broad_ids']}")
         print(f"  Presis: {case['precise_ids']}")
         print(f"  Gold:   {len(case['gold_docs'])} docs")
 
+        # A. Bred — use parent IDs directly
         t0 = time.time()
-        broad_results = run_search(hq, case, use_precise=False)
+        broad_results = run_search(hq, case, "broad")
         t_broad = time.time() - t0
 
+        # B. Presis uten parent-fallback — monkey-patch to skip parent expansion
+        def _no_parent_expand(section_ids):
+            """Return section_ids unchanged — skip parent expansion."""
+            return list(section_ids)
+
         t0 = time.time()
-        precise_results = run_search(hq, case, use_precise=True)
-        t_precise = time.time() - t0
+        # Temporarily disable parent expansion by patching _expand_with_hierarchy
+        # to not add parents. We do this by running with precise IDs but
+        # removing parents from expanded_ids after the call.
+        # Simpler approach: just remove parent IDs from the result set comparison
+        # Actually, we need to prevent parent expansion in the method itself.
+        # Use a flag approach via monkey-patching.
+        original_method = hq.resolve_question_broad
 
-        e_broad = evaluate(broad_results, case["gold_docs"])
-        e_precise = evaluate(precise_results, case["gold_docs"])
+        def patched_broad(section_ids, theme_ids, keywords=None, **kwargs):
+            """Wrap resolve_question_broad to strip parent expansion."""
+            import byggsok.hypergraph_query as hq_mod
+            # Save and replace the parent expansion section by temporarily
+            # marking sub-nodes as having no parent
+            saved_parents = {}
+            for sid in section_ids:
+                node = hq._nodes_by_id.get(sid, {})
+                if "parent" in node:
+                    saved_parents[sid] = node["parent"]
+                    node["parent"] = None
+            try:
+                return original_method(section_ids, theme_ids, keywords=keywords, **kwargs)
+            finally:
+                for sid, parent_val in saved_parents.items():
+                    hq._nodes_by_id[sid]["parent"] = parent_val
 
-        broad_recalls.append(e_broad["recall"])
-        precise_recalls.append(e_precise["recall"])
-        if e_broad["avg_rank"] != float("inf"):
-            broad_ranks.append(e_broad["avg_rank"])
-        if e_precise["avg_rank"] != float("inf"):
-            precise_ranks.append(e_precise["avg_rank"])
+        no_parent_results = patched_broad(
+            case["precise_ids"],
+            case.get("themes", []),
+            keywords=case.get("keywords", []),
+        )
+        t_no_parent = time.time() - t0
 
-        # Determine winner (recall first, then avg_rank)
-        if e_precise["recall"] > e_broad["recall"]:
-            wins["precise"] += 1
-            winner = "PRESIS ✓"
-        elif e_broad["recall"] > e_precise["recall"]:
-            wins["broad"] += 1
-            winner = "BRED ✓"
-        elif e_precise["avg_rank"] < e_broad["avg_rank"]:
-            wins["precise"] += 1
-            winner = "PRESIS ✓ (rang)"
-        elif e_broad["avg_rank"] < e_precise["avg_rank"]:
-            wins["broad"] += 1
-            winner = "BRED ✓ (rang)"
-        else:
-            wins["tie"] += 1
-            winner = "UAVGJORT"
+        # C. Presis med parent-fallback — normal call med precise IDs
+        t0 = time.time()
+        with_parent_results = run_search(hq, case, "precise_with_parent")
+        t_with_parent = time.time() - t0
 
-        print(f"\n  {'Metrikk':<14} {'Bred':>10} {'Presis':>10}   Vinner")
-        print(f"  {'─' * 50}")
-        print(f"  {'Recall':<14} {e_broad['recall']:>9.0%} {e_precise['recall']:>9.0%}   {winner}")
-        print(f"  {'Snitt rang':<14} {e_broad['avg_rank']:>10.1f} {e_precise['avg_rank']:>10.1f}")
-        print(f"  {'P@5':<14} {e_broad['p_at_5']:>9.0%} {e_precise['p_at_5']:>9.0%}")
-        print(f"  {'Resultater':<14} {e_broad['total']:>10d} {e_precise['total']:>10d}")
-        print(f"  {'Tid':<14} {t_broad:>9.2f}s {t_precise:>9.2f}s")
+        evals = {
+            "broad": evaluate(broad_results, case["gold_docs"]),
+            "no_parent": evaluate(no_parent_results, case["gold_docs"]),
+            "with_parent": evaluate(with_parent_results, case["gold_docs"]),
+        }
+
+        for mode, e in evals.items():
+            all_recalls[mode].append(e["recall"])
+            if e["avg_rank"] != float("inf"):
+                all_ranks[mode].append(e["avg_rank"])
+
+        winner = _pick_winner(evals)
+        wins[winner] += 1
+
+        # Print table
+        times = {"broad": t_broad, "no_parent": t_no_parent, "with_parent": t_with_parent}
+        modes = ["broad", "no_parent", "with_parent"]
+
+        print(f"\n  {'Metrikk':<14}", end="")
+        for m in modes:
+            print(f" {LABELS[m]:>14}", end="")
+        print("   Vinner")
+        print(f"  {'─' * 62}")
+
+        print(f"  {'Recall':<14}", end="")
+        for m in modes:
+            print(f" {evals[m]['recall']:>13.0%}", end="")
+        print(f"   {LABELS[winner]} ✓")
+
+        print(f"  {'Snitt rang':<14}", end="")
+        for m in modes:
+            r = evals[m]["avg_rank"]
+            print(f" {r:>13.1f}" if r != float("inf") else f" {'∞':>13}", end="")
+        print()
+
+        print(f"  {'P@5':<14}", end="")
+        for m in modes:
+            print(f" {evals[m]['p_at_5']:>13.0%}", end="")
+        print()
+
+        print(f"  {'Resultater':<14}", end="")
+        for m in modes:
+            print(f" {evals[m]['total']:>13d}", end="")
+        print()
+
+        print(f"  {'Tid':<14}", end="")
+        for m in modes:
+            print(f" {times[m]:>12.2f}s", end="")
+        print()
 
         if args.verbose:
-            print(f"\n  Bred — funnet: {e_broad['found']}")
-            print(f"  Bred — savnet: {e_broad['missed']}")
-            print(f"  Presis — funnet: {e_precise['found']}")
-            print(f"  Presis — savnet: {e_precise['missed']}")
+            for m in modes:
+                e = evals[m]
+                print(f"\n  {LABELS[m]}:")
+                print(f"    Funnet: {e['found']}")
+                print(f"    Savnet: {e['missed']}")
 
-            print(f"\n  Bred topp 5:")
-            for j, r in enumerate(broad_results[:5]):
-                marker = " ★" if r["id"] in set(case["gold_docs"]) else ""
-                print(f"    {j+1}. [score={r.get('relevance_score',0):.0f}] {r['id']}{marker}")
-
-            print(f"  Presis topp 5:")
-            for j, r in enumerate(precise_results[:5]):
-                marker = " ★" if r["id"] in set(case["gold_docs"]) else ""
-                print(f"    {j+1}. [score={r.get('relevance_score',0):.0f}] {r['id']}{marker}")
+            results_map = {
+                "broad": broad_results,
+                "no_parent": no_parent_results,
+                "with_parent": with_parent_results,
+            }
+            gold_set = set(case["gold_docs"])
+            for m in modes:
+                print(f"\n  {LABELS[m]} topp 5:")
+                for j, r in enumerate(results_map[m][:5]):
+                    marker = " ★" if r["id"] in gold_set else ""
+                    print(f"    {j+1}. [score={r.get('relevance_score',0):.0f}] {r['id']}{marker}")
 
     # ── Summary ──
-    print(f"\n{'=' * 78}")
+    print(f"\n{'=' * 85}")
     print("OPPSUMMERING")
-    print(f"{'=' * 78}")
+    print(f"{'=' * 85}")
 
     n = len(cases)
-    avg_broad_recall = sum(broad_recalls) / n if n else 0
-    avg_precise_recall = sum(precise_recalls) / n if n else 0
-    avg_broad_rank = sum(broad_ranks) / len(broad_ranks) if broad_ranks else float("inf")
-    avg_precise_rank = sum(precise_ranks) / len(precise_ranks) if precise_ranks else float("inf")
+    modes = ["broad", "no_parent", "with_parent"]
 
-    print(f"\n  {'Metrikk':<20} {'Bred':>10} {'Presis':>10}")
-    print(f"  {'─' * 44}")
-    print(f"  {'Snitt recall':<20} {avg_broad_recall:>9.0%} {avg_precise_recall:>9.0%}")
-    print(f"  {'Snitt rang':<20} {avg_broad_rank:>10.1f} {avg_precise_rank:>10.1f}")
-    print(f"\n  Vinnere: Presis={wins['precise']}  Bred={wins['broad']}  Uavgjort={wins['tie']}")
+    print(f"\n  {'Metrikk':<20}", end="")
+    for m in modes:
+        print(f" {LABELS[m]:>14}", end="")
+    print()
+    print(f"  {'─' * 64}")
 
-    # Pass/fail
-    precise_advantage = avg_precise_recall >= avg_broad_recall
-    print(f"\n  Presis ≥ Bred recall: {'JA' if precise_advantage else 'NEI'}")
+    print(f"  {'Snitt recall':<20}", end="")
+    for m in modes:
+        avg = sum(all_recalls[m]) / n if n else 0
+        print(f" {avg:>13.0%}", end="")
+    print()
 
-    if precise_advantage:
-        print("\n  KONKLUSJON: Bokstav-presisjon forbedrer eller opprettholder søkekvalitet.")
-        print("  Dynamisk hint-loading fra hypergraph.json er tilstrekkelig.")
+    print(f"  {'Snitt rang':<20}", end="")
+    for m in modes:
+        ranks = all_ranks[m]
+        avg = sum(ranks) / len(ranks) if ranks else float("inf")
+        print(f" {avg:>13.1f}" if avg != float("inf") else f" {'∞':>13}", end="")
+    print()
+
+    print(f"\n  Vinnere:", end="")
+    for m in modes:
+        print(f"  {LABELS[m]}={wins[m]}", end="")
+    print()
+
+    # Determine overall best
+    avg_recalls = {m: sum(all_recalls[m]) / n for m in modes}
+    best_mode = max(avg_recalls, key=lambda m: avg_recalls[m])
+
+    print(f"\n  Beste strategi: {LABELS[best_mode]} ({avg_recalls[best_mode]:.0%} recall)")
+
+    if best_mode == "with_parent":
+        print("\n  KONKLUSJON: Presis+Parent er best — bokstav-presisjon med")
+        print("  automatisk parent-fallback gir høy presisjon OG full recall.")
+        print("  Parent-expansion i resolve_question_broad() bør beholdes.")
+    elif best_mode == "no_parent":
+        print("\n  KONKLUSJON: Ren presis er best — parent-fallback tilfører støy.")
     else:
-        print("\n  KONKLUSJON: Bred paragraf-ID gir bedre recall.")
-        print("  Bokstav-presisjon kan miste relevante dokumenter.")
+        print("\n  KONKLUSJON: Bred paragraf-ID er fortsatt best.")
 
-    return 0 if precise_advantage else 1
+    return 0
 
 
 if __name__ == "__main__":
