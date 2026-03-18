@@ -186,6 +186,41 @@ def extract_concepts(fm: dict, body: str) -> list[str]:
         "løyve": "tillatelse",
         "landbruksveg": "landbruksvei",
         "campingvogn": "campingvogn",
+        "erstatningsansvar": "erstatningsansvar",
+        "ugyldig": "ugyldighet",
+        "culpa": "culpa",
+        "forvaltningsvedtak": "forvaltningsvedtak",
+        "vilkårslæren": "vilkårslæren",
+        "legalitetsprinsippet": "legalitetsprinsippet",
+        "myndighetsmisbruk": "myndighetsmisbruk",
+        "kommuneplanens arealdel": "kommuneplanens arealdel",
+        "arealbruk": "arealbruk",
+        "grunneierbidrag": "grunneierbidrag",
+        "fortetting": "fortetting",
+        "transformasjon": "transformasjon",
+        "nabogrense": "nabogrense",
+        "tomtegrense": "tomtegrense",
+        "byggehøyde": "byggehøyde",
+        "planvedtak": "planvedtak",
+        "kommunalt selvstyre": "kommunalt selvstyre",
+        "rettsvirkning": "rettsvirkning",
+        "rettskraft": "rettskraft",
+        "gyldighet": "gyldighet",
+        "forholdsmessighet": "forholdsmessighet",
+        "inngrep": "inngrep",
+        "rådighetsinnskrenkning": "rådighetsinnskrenkning",
+        "eiendomsrett": "eiendomsrett",
+        "sanksjoner": "sanksjoner",
+        "pålegg": "pålegg",
+        "vedlikehold": "vedlikehold",
+        "ombygging": "ombygging",
+        "oppføring": "oppføring",
+        "hovedombygging": "hovedombygging",
+        "plassering": "plassering",
+        "terreng": "terreng",
+        "fylkesmann": "statsforvalter",
+        "naboprotest": "naboprotest",
+        "verneområde": "verneområde",
     }
 
     for term, concept in {**BUILDING_TERMS, **LEGAL_TERMS}.items():
@@ -252,12 +287,11 @@ def process_rettspraksis(path: Path, dry_run: bool = False) -> dict:
         fm["date"] = f"{date}-01-01"
         changes.append(f"date={fm['date']}")
 
-    # 3. Add concepts
+    # 3. Add concepts (always set field, even if empty)
     if "concepts" not in fm:
         concepts = extract_concepts(fm, body)
-        if concepts:
-            fm["concepts"] = concepts
-            changes.append(f"concepts={len(concepts)}")
+        fm["concepts"] = concepts if concepts else []
+        changes.append(f"concepts={len(fm['concepts'])}")
 
     # 4. Add enrichment flag
     if "llm_enriched" not in fm:
