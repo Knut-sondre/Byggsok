@@ -16,8 +16,8 @@
     "well_covered": 240,
     "orphaned_with_full_text": 48,
     "orphaned_with_xrefs": 11,
-    "inconsistencies": 39,
-    "suggested_theme_count": 35,
+    "inconsistencies": 44,
+    "suggested_theme_count": 36,
     "suggested_concept_count": 21
   },
   "eckhoff": {
@@ -692,7 +692,7 @@
       "law": "pbl",
       "chapter": "12",
       "edge_count": 2,
-      "theme_count": 11,
+      "theme_count": 10,
       "concept_count": 10,
       "has_full_text": true,
       "has_documents": false
@@ -1172,7 +1172,7 @@
       "law": "sak10",
       "chapter": "12",
       "edge_count": 2,
-      "theme_count": 7,
+      "theme_count": 6,
       "concept_count": 11,
       "has_full_text": true,
       "has_documents": true
@@ -1292,7 +1292,7 @@
       "law": "sak10",
       "chapter": "14",
       "edge_count": 1,
-      "theme_count": 3,
+      "theme_count": 2,
       "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
@@ -1304,7 +1304,7 @@
       "law": "sak10",
       "chapter": "14",
       "edge_count": 1,
-      "theme_count": 4,
+      "theme_count": 2,
       "concept_count": 3,
       "has_full_text": true,
       "has_documents": false
@@ -1328,7 +1328,7 @@
       "law": "sak10",
       "chapter": "16",
       "edge_count": 1,
-      "theme_count": 1,
+      "theme_count": 0,
       "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
@@ -1496,7 +1496,7 @@
       "law": "sak10",
       "chapter": "19",
       "edge_count": 1,
-      "theme_count": 1,
+      "theme_count": 0,
       "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
@@ -1520,7 +1520,7 @@
       "law": "sak10",
       "chapter": "19",
       "edge_count": 1,
-      "theme_count": 1,
+      "theme_count": 0,
       "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
@@ -1568,7 +1568,7 @@
       "law": "sak10",
       "chapter": "4",
       "edge_count": 2,
-      "theme_count": 11,
+      "theme_count": 10,
       "concept_count": 10,
       "has_full_text": true,
       "has_documents": true
@@ -1580,7 +1580,7 @@
       "law": "sak10",
       "chapter": "5",
       "edge_count": 2,
-      "theme_count": 7,
+      "theme_count": 5,
       "concept_count": 9,
       "has_full_text": true,
       "has_documents": false
@@ -1592,7 +1592,7 @@
       "law": "sak10",
       "chapter": "6",
       "edge_count": 1,
-      "theme_count": 2,
+      "theme_count": 1,
       "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
@@ -1748,7 +1748,7 @@
       "law": "tek17",
       "chapter": "12",
       "edge_count": 1,
-      "theme_count": 1,
+      "theme_count": 0,
       "concept_count": 7,
       "has_full_text": true,
       "has_documents": false
@@ -1796,7 +1796,7 @@
       "law": "tek17",
       "chapter": "12",
       "edge_count": 2,
-      "theme_count": 3,
+      "theme_count": 2,
       "concept_count": 9,
       "has_full_text": true,
       "has_documents": true
@@ -2048,7 +2048,7 @@
       "law": "tek17",
       "chapter": "2",
       "edge_count": 2,
-      "theme_count": 7,
+      "theme_count": 6,
       "concept_count": 7,
       "has_full_text": true,
       "has_documents": true
@@ -2120,7 +2120,7 @@
       "law": "tek17",
       "chapter": "8",
       "edge_count": 1,
-      "theme_count": 1,
+      "theme_count": 0,
       "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
@@ -2144,7 +2144,7 @@
       "law": "tek17",
       "chapter": "8",
       "edge_count": 1,
-      "theme_count": 2,
+      "theme_count": 1,
       "concept_count": 6,
       "has_full_text": true,
       "has_documents": false
@@ -3223,6 +3223,9 @@
     "lov:sak10§20-3": [
       "saksbehandling"
     ],
+    "lov:sak10§4-4": [
+      "infrastruktur-tilknytning"
+    ],
     "lov:sak10§6-9": [
       "ulovlighetsoppfoelging"
     ],
@@ -3364,6 +3367,13 @@
     },
     {
       "type": "has_edges_but_no_themes",
+      "section": "lov:sak10§16-4",
+      "label": "SAK10 § 16-4",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
       "section": "lov:sak10§17-10",
       "label": "SAK10 § 17-10",
       "edge_count": 1,
@@ -3441,6 +3451,20 @@
     },
     {
       "type": "has_edges_but_no_themes",
+      "section": "lov:sak10§19-4",
+      "label": "SAK10 § 19-4",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:sak10§19-6",
+      "label": "SAK10 § 19-6",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
       "section": "lov:tek17§10-3",
       "label": "TEK17 § 10-3",
       "edge_count": 1,
@@ -3485,6 +3509,13 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:tek17§11-7",
       "label": "TEK17 § 11-7",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§12-10",
+      "label": "TEK17 § 12-10",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },
@@ -3555,6 +3586,13 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:tek17§16-8",
       "label": "TEK17 § 16-8",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:tek17§8-10",
+      "label": "TEK17 § 8-10",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },

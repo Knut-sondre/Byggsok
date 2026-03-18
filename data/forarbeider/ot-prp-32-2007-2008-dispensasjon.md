@@ -3,13 +3,21 @@ id: ot-prp-32-2007-2008-dispensasjon
 type: forarbeid
 title: Ot.prp. nr. 32 (2007-2008) — Om dispensasjon (kapittel 19)
 short_title: Ot.prp. nr. 32 (2007-2008) kap. 19
-summary: 'Forarbeidene til plan- og bygningslovens dispensasjonsbestemmelser (kap. 19). Proposisjonen drøfter de to kumulative
-  vilkårene i § 19-2, «kan»-skjønnet, relevante fordeler og ulemper, forholdet til plansystemet, og skillet mellom dispensasjon
-  fra planer og fra tekniske krav.
-
-  '
+summary: >
+  Forarbeidene til plan- og bygningslovens dispensasjonsbestemmelser (kap. 19). Proposisjonen drøfter de to kumulative vilkårene i § 19-2, «kan»-skjønnet, relevante fordeler og ulemper, forholdet til plansystemet, og skillet mellom dispensasjon fra planer og fra tekniske krav.
 document_type: ot-prp
 parliament_session: 2007-2008
+law_sections:
+- pbl-19-1
+- pbl-19-2
+- pbl-19-3
+- pbl-19-4
+- pbl-1-1
+- pbl-1-8
+- pbl-21-3
+related:
+- prop-169-l-2020-2021
+- kdd-2024-dispensasjon-relevante-fordeler
 topics:
 - dispensasjon
 - fordel-ulempe-vurdering
@@ -18,64 +26,52 @@ topics:
 - saksbehandling
 - forvaltningsrett
 - reguleringsplan
-source_url: https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/
+concepts:
+- 100-metersbeltet
+- bruksendring
+- byggeforbud i strandsone
+- byggesak
+- fritt skjønn
+- kommunalt selvstyre
+- kommuneplan
+- medvirkning
+- nabovarsel
+- rettsanvendelsesskjønn
+- vesentlig tilsidesatt
+source_url: 'https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/'
 source_name: Regjeringen
 date: '2008-02-29'
 last_verified: '2026-02-20'
 status: gjeldende
-related:
-- pbl-19-1
-- pbl-19-2
-- pbl-19-3
-- pbl-19-4
-- pbl-1-1
-- pbl-1-8
-- pbl-21-3
-- prop-169-l-2020-2021
-- kdd-2024-dispensasjon-relevante-fordeler
 conclusions:
-- Dispensasjonsvilkårene i § 19-2 andre ledd er rettsanvendelsesskjønn som kan prøves fullt ut av domstolene — en bevisst
-  endring fra Rt. 2007 s. 257 (Trallfa-dommen) der hele § 7-vurderingen ble ansett som fritt skjønn.
-- 'Terskelen heves fra alminnelig interesseovervekt (gammel § 7) til kvalifisert interesseovervekt: fordelene må være «klart»
-  større enn ulempene. En marginal fordelsovervekt er ikke tilstrekkelig.'
-- Personlige hensyn (økonomi, helse, familie) er normalt irrelevante i dispensasjonsvurderingen; kun «helt spesielle sosialmedisinske»
-  hensyn kan unntaksvis tillegges vekt.
-- 'Hensynene bak bestemmelsen det dispenseres fra — og hensynene i § 1-1 — utgjør en absolutt skranke: de kan ikke bli «vesentlig
-  tilsidesatt». Vurderingen forutsetter konkret identifikasjon av hvilke hensyn som bærer.'
-- Selv om vilkårene er oppfylt har kommunen et fritt «kan»-skjønn om dispensasjon bør gis; dette skjønnet er kun begrenset
-  av de alminnelige forvaltningsrettslige krav til saklighet og forsvarlighet.
 - >
-  § 19-1 [søknadskrav]: Dispensasjon kan bare gis etter grunngitt søknad fra tiltakshaver. Naboer skal varsles
-  etter § 21-3, men særskilt varsel er unødvendig når dispensasjonssøknad fremmes sammen med byggesøknad.
-  Statlige og regionale myndigheter skal alltid høres ved dispensasjon fra planer, plankrav og § 1-8.
+  Dispensasjonsvilkårene i § 19-2 andre ledd er rettsanvendelsesskjønn som kan prøves fullt ut av domstolene — en bevisst endring fra Rt. 2007 s. 257 (Trallfa-dommen) der hele § 7-vurderingen ble ansett som fritt skjønn.
 - >
-  § 19-2 tredje ledd [helse, miljø, sikkerhet]: Ved dispensasjon fra lov og forskrift skal det legges
-  «særlig vekt» på konsekvensene for helse, miljø, jordvern, sikkerhet og tilgjengelighet. Bestemmelsen
-  er en ekstra sikkerhetsventil mot dispensasjoner med alvorlige konsekvenser for personers liv og helse.
+  Terskelen heves fra alminnelig interesseovervekt (gammel § 7) til kvalifisert interesseovervekt: fordelene må være «klart» større enn ulempene. En marginal fordelsovervekt er ikke tilstrekkelig.
 - >
-  § 19-2 fjerde ledd [opphevet 2021]: Det opprinnelige fjerde ledd krevde at det ved dispensasjon fra
-  planer, plankrav og § 1-8 skulle legges «særlig vekt på statlige og regionale rammer og mål». Bestemmelsen
-  ble opphevet ved Prop. 169 L (2020-2021) fordi hensynene ble innarbeidet i nye § 19-2 første ledd.
+  Personlige hensyn (økonomi, helse, familie) er normalt irrelevante i dispensasjonsvurderingen; kun «helt spesielle sosialmedisinske» hensyn kan unntaksvis tillegges vekt.
 - >
-  § 19-2 [dispensasjon fra planer vs. lov]: Terskelen for dispensasjon fra arealplaner er høyere enn
-  fra lov og forskrift, fordi planer bygger på brede demokratiske prosesser. Dispensasjon fra eldre,
-  utdaterte planer kan likevel gis lettere der reguleringsbestemmelsene motvirker hensiktsmessig utvikling.
+  Hensynene bak bestemmelsen det dispenseres fra — og hensynene i § 1-1 — utgjør en absolutt skranke: de kan ikke bli «vesentlig tilsidesatt». Vurderingen forutsetter konkret identifikasjon av hvilke hensyn som bærer.
 - >
-  § 19-3 [midlertidig dispensasjon]: Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid.
-  De materielle vilkårene i § 19-2 gjelder, men terskelen kan være noe lavere fordi tiltaket er reversibelt.
-  Søkeren må ved utløp fjerne eller endre det utførte uten utgift for kommunen.
+  Selv om vilkårene er oppfylt har kommunen et fritt «kan»-skjønn om dispensasjon bør gis; dette skjønnet er kun begrenset av de alminnelige forvaltningsrettslige krav til saklighet og forsvarlighet.
 - >
-  § 19-4 [dispensasjonsmyndighet]: Dispensasjonsmyndigheten tilligger kommunen som hovedregel. Kongen
-  kan i forskrift legge myndigheten midlertidig til regionalt eller statlig organ for å ivareta nasjonale
-  eller viktige regionale interesser i strandsonen eller fjellområder.
+  § 19-1 [søknadskrav]: Dispensasjon kan bare gis etter grunngitt søknad fra tiltakshaver. Naboer skal varsles etter § 21-3, men særskilt varsel er unødvendig når dispensasjonssøknad fremmes sammen med byggesøknad. Statlige og regionale myndigheter skal alltid høres ved dispensasjon fra planer, plankrav og § 1-8.
 - >
-  § 1-1 [formålsbestemmelsen som skranke]: Hensynene i formålsbestemmelsen § 1-1 utgjør en selvstendig
-  skranke ved dispensasjonsvurderingen — dispensasjon kan ikke gis dersom lovens overordnede formål om
-  bærekraftig utvikling og medvirkning settes vesentlig til side, uavhengig av den konkrete bestemmelsen.
+  § 19-2 tredje ledd [helse, miljø, sikkerhet]: Ved dispensasjon fra lov og forskrift skal det legges «særlig vekt» på konsekvensene for helse, miljø, jordvern, sikkerhet og tilgjengelighet. Bestemmelsen er en ekstra sikkerhetsventil mot dispensasjoner med alvorlige konsekvenser for personers liv og helse.
 - >
-  § 1-8 [strandsone]: Proposisjonen understreker at det opprinnelige fjerde ledd i § 19-2 stilte strengere
-  krav ved dispensasjon fra strandsonevernet i § 1-8. Etter opphevelsen av fjerde ledd i 2021 ivaretas
-  strandsonehensynet gjennom skranken om nasjonale og regionale interesser i § 19-2 første ledd.
+  § 19-2 fjerde ledd [opphevet 2021]: Det opprinnelige fjerde ledd krevde at det ved dispensasjon fra planer, plankrav og § 1-8 skulle legges «særlig vekt på statlige og regionale rammer og mål». Bestemmelsen ble opphevet ved Prop. 169 L (2020-2021) fordi hensynene ble innarbeidet i nye § 19-2 første ledd.
+- >
+  § 19-2 [dispensasjon fra planer vs. lov]: Terskelen for dispensasjon fra arealplaner er høyere enn fra lov og forskrift, fordi planer bygger på brede demokratiske prosesser. Dispensasjon fra eldre, utdaterte planer kan likevel gis lettere der reguleringsbestemmelsene motvirker hensiktsmessig utvikling.
+- >
+  § 19-3 [midlertidig dispensasjon]: Midlertidig dispensasjon kan gis tidsbestemt eller for ubestemt tid. De materielle vilkårene i § 19-2 gjelder, men terskelen kan være noe lavere fordi tiltaket er reversibelt. Søkeren må ved utløp fjerne eller endre det utførte uten utgift for kommunen.
+- >
+  § 19-4 [dispensasjonsmyndighet]: Dispensasjonsmyndigheten tilligger kommunen som hovedregel. Kongen kan i forskrift legge myndigheten midlertidig til regionalt eller statlig organ for å ivareta nasjonale eller viktige regionale interesser i strandsonen eller fjellområder.
+- >
+  § 1-1 [formålsbestemmelsen som skranke]: Hensynene i formålsbestemmelsen § 1-1 utgjør en selvstendig skranke ved dispensasjonsvurderingen — dispensasjon kan ikke gis dersom lovens overordnede formål om bærekraftig utvikling og medvirkning settes vesentlig til side, uavhengig av den konkrete bestemmelsen.
+- >
+  § 1-8 [strandsone]: Proposisjonen understreker at det opprinnelige fjerde ledd i § 19-2 stilte strengere krav ved dispensasjon fra strandsonevernet i § 1-8. Etter opphevelsen av fjerde ledd i 2021 ivaretas strandsonehensynet gjennom skranken om nasjonale og regionale interesser i § 19-2 første ledd.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Ot.prp. nr. 32 (2007-2008) — Dispensasjonsbestemmelsene

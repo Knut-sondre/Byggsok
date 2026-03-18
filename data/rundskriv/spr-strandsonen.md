@@ -3,35 +3,44 @@ id: spr-strandsonen
 type: rundskriv
 title: Statlige planretningslinjer for differensiert forvaltning av strandsonen langs sjøen
 short_title: SPR strandsonen
-summary: 'Statlige planretningslinjer som differensierer strandsoneforvaltningen etter press på arealene. Deler kysten i tre
-  soner med ulike føringer for plan- og dispensasjonspraksis. Sentral ved dispensasjon fra pbl. § 1-8 (byggeforbud i 100-metersbeltet)
-  og fra arealplaner i strandsonen.
-
-  '
+summary: >
+  Statlige planretningslinjer som differensierer strandsoneforvaltningen etter press på arealene. Deler kysten i tre soner med ulike føringer for plan- og dispensasjonspraksis. Sentral ved dispensasjon fra pbl. § 1-8 (byggeforbud i 100-metersbeltet) og fra arealplaner i strandsonen.
+law_sections:
+- pbl-1-8
+- pbl-19-1
+- pbl-19-2
+- pbl-11-8
+- pbl-6-1
+related: []
 topics:
 - strandsone
 - dispensasjon
 - statlig-planlegging
 - naturfare
 - medvirkning
-source_url: https://www.regjeringen.no/no/dokumenter/statlige-planretningslinjer-for- differensiert-forvaltning-av-strandsonen-langs-sjoen/id636763/
+concepts:
+- 100-metersbeltet
+- allmenne interesser
+- hensynssone
+- innsigelse
+- klage
+- kommuneplan
+- reguleringsplan
+source_url: >
+  https://www.regjeringen.no/no/dokumenter/statlige-planretningslinjer-for- differensiert-forvaltning-av-strandsonen-langs-sjoen/id636763/
 source_name: Regjeringen
 date: '2011-03-25'
 last_verified: '2026-02-20'
 status: gjeldende
-related:
-- pbl-1-8
-- pbl-19-1
-- pbl-19-2
-- pbl-11-8
-- pbl-6-1
 conclusions:
-- Dispensasjon fra § 1-8 (byggeforbud i 100-metersbeltet) krever at begge vilkårene i § 19-2 er oppfylt — jo høyere press
-  på arealene (sone 1), desto strengere dispensasjonspraksis.
-- Naturmangfoldlovens aktsomhetsprinsipper (§§ 8-12) skal alltid vurderes ved dispensasjon i strandsonen — kumulativ belastning
-  skal tillegges vekt.
-- Kommunene oppfordres til å løse strandsonebehovet gjennom plan (kommuneplan/reguleringsplan) fremfor enkeltvis dispensasjon
-  — gjentatte dispensasjoner i samme område bør utløse planendring.
+- >
+  Dispensasjon fra § 1-8 (byggeforbud i 100-metersbeltet) krever at begge vilkårene i § 19-2 er oppfylt — jo høyere press på arealene (sone 1), desto strengere dispensasjonspraksis.
+- >
+  Naturmangfoldlovens aktsomhetsprinsipper (§§ 8-12) skal alltid vurderes ved dispensasjon i strandsonen — kumulativ belastning skal tillegges vekt.
+- >
+  Kommunene oppfordres til å løse strandsonebehovet gjennom plan (kommuneplan/reguleringsplan) fremfor enkeltvis dispensasjon — gjentatte dispensasjoner i samme område bør utløse planendring.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Statlige planretningslinjer for differensiert forvaltning av strandsonen langs sjøen

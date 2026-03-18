@@ -3,20 +3,9 @@ id: h-03-01-ulovlighetsoppfoelging
 type: rundskriv
 title: Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven
 short_title: H-03/01 Ulovlighetsoppfølging
-summary: 'Virkemidler mot ulovligheter: pålegg om retting, tvangsmulkt, overtredelsesgebyr, straff, tilbaketrekking av ansvarsrett.
-  Forholdsmessighet og saksbehandlingskrav. Skrevet for pbl 1985 kap. XIX, men prinsipper videreført i pbl 2008 kap. 32.
-
-  '
-topics:
-- ulovlighetsoppfoelging
-- ansvarsrett
-- tilsyn
-source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-0301/id279074/
-source_name: Regjeringen
-date: '2001-01-01'
-last_verified: '2026-02-23'
-status: delvis_oppdatert
-related:
+summary: >
+  Virkemidler mot ulovligheter: pålegg om retting, tvangsmulkt, overtredelsesgebyr, straff, tilbaketrekking av ansvarsrett. Forholdsmessighet og saksbehandlingskrav. Skrevet for pbl 1985 kap. XIX, men prinsipper videreført i pbl 2008 kap. 32.
+law_sections:
 - pbl-32-1
 - pbl-32-3
 - pbl-32-4
@@ -24,13 +13,31 @@ related:
 - pbl-32-8
 - pbl-32-9
 - pbl-32-10
+related: []
+topics:
+- ulovlighetsoppfoelging
+- ansvarsrett
+- tilsyn
+concepts:
+- klage
+- overtredelsesgebyr
+- sentral godkjenning
+- tvangsmulkt
+- ulovlighetsoppfølging
+source_url: 'https://www.regjeringen.no/no/dokumenter/rundskriv-h-0301/id279074/'
+source_name: Regjeringen
+date: '2001-01-01'
+last_verified: '2026-02-23'
+status: delvis_oppdatert
 conclusions:
-- 'Forholdsmessighetsprinsippet er avgjørende ved valg av sanksjon: kommunen skal velge det mildeste virkemiddelet som er
-  tilstrekkelig (retting → tvangsmulkt → overtredelsesgebyr → straff).'
-- Overtredelsesgebyr etter § 32-8 er en administrativ sanksjon i EMK-forstand (straffetiltalte i konvensjonsrettslig forstand)
-  — skyldkrav gjelder.
-- Rundskrivet er fortsatt det mest detaljerte om ulovlighetsoppfølging og gjelder fullt ut for pbl 2008 kap. 32, som viderfører
-  prinsippene fra 1985-loven.
+- >
+  Forholdsmessighetsprinsippet er avgjørende ved valg av sanksjon: kommunen skal velge det mildeste virkemiddelet som er tilstrekkelig (retting → tvangsmulkt → overtredelsesgebyr → straff).
+- >
+  Overtredelsesgebyr etter § 32-8 er en administrativ sanksjon i EMK-forstand (straffetiltalte i konvensjonsrettslig forstand) — skyldkrav gjelder.
+- >
+  Rundskrivet er fortsatt det mest detaljerte om ulovlighetsoppfølging og gjelder fullt ut for pbl 2008 kap. 32, som viderfører prinsippene fra 1985-loven.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-03/01 — Reaksjoner mot ulovligheter etter plan- og bygningsloven

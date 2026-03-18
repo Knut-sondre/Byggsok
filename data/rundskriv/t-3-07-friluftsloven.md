@@ -3,31 +3,36 @@ id: t-3-07-friluftsloven
 type: rundskriv
 title: Rundskriv T-3/07 — Om lov om friluftslivet
 short_title: T-3/07 Friluftsloven
-summary: 'Veiledning om friluftslovens regler, med særlig fokus på friluftsliv i strandsonen. Viktig bakgrunn for § 1-8-vurderinger
-  og dispensasjonspraksis i kystnære områder. Erstatter T-6/97.
-
-  '
+summary: >
+  Veiledning om friluftslovens regler, med særlig fokus på friluftsliv i strandsonen. Viktig bakgrunn for § 1-8-vurderinger og dispensasjonspraksis i kystnære områder. Erstatter T-6/97.
+law_sections:
+- pbl-1-8
+- pbl-19-1
+- pbl-19-2
+related:
+- spr-strandsonen
 topics:
 - strandsone
 - dispensasjon
 - medvirkning
-source_url: https://www.regjeringen.no/globalassets/upload/md/vedlegg/rundskriv/t-3-07.pdf
+concepts:
+- 100-metersbeltet
+- byggeforbud i strandsone
+- reguleringsplan
+source_url: 'https://www.regjeringen.no/globalassets/upload/md/vedlegg/rundskriv/t-3-07.pdf'
 source_name: Regjeringen
 date: '2007-07-01'
 last_verified: '2026-02-23'
 status: gjeldende
-related:
-- pbl-1-8
-- pbl-19-1
-- pbl-19-2
-- spr-strandsonen
 conclusions:
-- Friluftsloven klargjør hvilke friluftsinteresser som er verneverdig i strandsonen — disse hensynene inngår direkte i vurderingen
-  av «nasjonale og regionale interesser» etter § 19-2 ved dispensasjon i 100-metersbeltet.
-- Bygging i strandsonen som hindrer allmennhetens ferdsel langs strandlinjen vil normalt stride mot friluftsloven og vil være
-  et relevant hensyn mot dispensasjon fra § 1-8.
-- Kommunen har selvstendig ansvar etter friluftsloven for å sikre allmennhetens tilgang til sjøen — dette ansvaret supplerer
-  og samvirker med byggeforbudet i pbl § 1-8.
+- >
+  Friluftsloven klargjør hvilke friluftsinteresser som er verneverdig i strandsonen — disse hensynene inngår direkte i vurderingen av «nasjonale og regionale interesser» etter § 19-2 ved dispensasjon i 100-metersbeltet.
+- >
+  Bygging i strandsonen som hindrer allmennhetens ferdsel langs strandlinjen vil normalt stride mot friluftsloven og vil være et relevant hensyn mot dispensasjon fra § 1-8.
+- >
+  Kommunen har selvstendig ansvar etter friluftsloven for å sikre allmennhetens tilgang til sjøen — dette ansvaret supplerer og samvirker med byggeforbudet i pbl § 1-8.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv T-3/07 — Om lov om friluftslivet

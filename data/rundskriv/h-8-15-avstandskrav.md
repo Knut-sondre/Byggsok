@@ -1,34 +1,50 @@
 ---
 id: h-8-15-avstandskrav
 type: rundskriv
-title: Rundskriv H-8/15 — Til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense
+title: >
+  Rundskriv H-8/15 — Til plan- og bygningsloven § 29-4. Byggverks plassering, høyde og avstand fra nabogrense
 short_title: H-8/15 Avstandskrav
-summary: 'Oppdatert redegjørelse for § 29-4 om 4-metersregelen, unntak ved nabosamtykke (3. ledd bokstav a) og kommunens godkjenning
-  av mindre byggverk inntil 50 m² (3. ledd bokstav b). Drøfter forholdet til arealplan, terrenginngrep og dispensasjon. Erstatter
-  H-18/90 av 1990.
-
-  '
+summary: >
+  Oppdatert redegjørelse for § 29-4 om 4-metersregelen, unntak ved nabosamtykke (3. ledd bokstav a) og kommunens godkjenning av mindre byggverk inntil 50 m² (3. ledd bokstav b). Drøfter forholdet til arealplan, terrenginngrep og dispensasjon. Erstatter H-18/90 av 1990.
+law_sections:
+- pbl-29-4
+- pbl-19-1
+- pbl-19-2
+related: []
 topics:
 - avstand-hovedregel
 - avstand-spesialtiltak
 - frittliggende-smaabygg
 - nabosamtykke-plassering
 - dispensasjon
-source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-til-plan--og-bygningsloven--29-4.-byggverks-plassering-hoyde-og-avstand-fra-nabogrense/id2425382/
+concepts:
+- 4-metersregel
+- avstandskrav
+- bruksareal
+- garasje
+- kommuneplan
+- mur
+- nabosamtykke
+- plankrav
+- reguleringsplan
+- søknadsplikt
+- tilbygg
+- uthus
+source_url: >
+  https://www.regjeringen.no/no/dokumenter/rundskriv-til-plan--og-bygningsloven--29-4.-byggverks-plassering-hoyde-og-avstand-fra-nabogrense/id2425382/
 source_name: Regjeringen
 date: '2015-06-01'
 last_verified: '2026-02-23'
 status: gjeldende
-related:
-- pbl-29-4
-- pbl-19-1
-- pbl-19-2
 conclusions:
-- 4-metersregelen i § 29-4 andre ledd gjelder hele byggverket, inkludert konstruksjoner under terreng — kjeller og grunnmur
-  telles med.
-- For byggverk over 8 meters høyde er avstandskravet minst H/2 (halvparten av byggets høyde), der H/2 overstiger 4 meter.
-- Unntak for frittliggende småbygg (3. ledd bokstav b) gjelder kun frittliggende byggverk ≤50 m² BRA — tilbygg til eksisterende
-  bygning faller utenfor unntaket.
+- >
+  4-metersregelen i § 29-4 andre ledd gjelder hele byggverket, inkludert konstruksjoner under terreng — kjeller og grunnmur telles med.
+- >
+  For byggverk over 8 meters høyde er avstandskravet minst H/2 (halvparten av byggets høyde), der H/2 overstiger 4 meter.
+- >
+  Unntak for frittliggende småbygg (3. ledd bokstav b) gjelder kun frittliggende byggverk ≤50 m² BRA — tilbygg til eksisterende bygning faller utenfor unntaket.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-8/15 — Byggverks plassering, høyde og avstand fra nabogrense

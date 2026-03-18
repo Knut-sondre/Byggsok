@@ -3,26 +3,32 @@ id: h-13-04-tidsfrister-sanksjoner
 type: rundskriv
 title: Rundskriv H-13/04 — Tidsfrister og sanksjoner i byggesaker
 short_title: H-13/04 Tidsfrister sanksjoner
-summary: '12-ukersfristen gjelder kun «rene» byggesaker i samsvar med plan. 25 % gebyrreduksjon per uke kommunen overskrider
-  fristen. Utfyller H-13/03.
-
-  '
+summary: >
+  12-ukersfristen gjelder kun «rene» byggesaker i samsvar med plan. 25 % gebyrreduksjon per uke kommunen overskrider fristen. Utfyller H-13/03.
+law_sections:
+- pbl-21-7
+- pbl-21-2
+related: []
 topics:
 - saksbehandling
 - gebyr
-source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-1304/id109347/
+concepts:
+- byggesak
+- dispensasjon
+source_url: 'https://www.regjeringen.no/no/dokumenter/rundskriv-h-1304/id109347/'
 source_name: Regjeringen
 date: '2004-07-01'
 last_verified: '2026-02-23'
 status: delvis_oppdatert
-related:
-- pbl-21-7
-- pbl-21-2
 conclusions:
-- 12-ukersfristen gjelder kun «rene» byggesaker i samsvar med gjeldende plan — saker som krever dispensasjon faller utenfor
-  fristen.
-- 25 % gebyrreduksjon per uke fristen overskrides er automatisk — søker trenger ikke å kreve den særskilt.
-- Kommunen kan ikke kreve gebyr etter langvarig fristoverskridelse — maksimumsregelen begrenser kommunens gebyrinnkreving.
+- >
+  12-ukersfristen gjelder kun «rene» byggesaker i samsvar med gjeldende plan — saker som krever dispensasjon faller utenfor fristen.
+- >
+  25 % gebyrreduksjon per uke fristen overskrides er automatisk — søker trenger ikke å kreve den særskilt.
+- >
+  Kommunen kan ikke kreve gebyr etter langvarig fristoverskridelse — maksimumsregelen begrenser kommunens gebyrinnkreving.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-13/04 — Tidsfrister og sanksjoner i byggesaker
