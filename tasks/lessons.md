@@ -465,3 +465,29 @@ returnerer en anbefaling for kontekstsbalanse:
 **Regel:** Når spørsmålet handler om det SAK10/TEK17 konkret regulerer
 (unntak, tidsfrister, brannkrav, etc.), la forskrift + veiledning dominere.
 KDD-uttalelser er da supplement.
+
+## 2026-03-18: Oppdater PICKUP_PROMPT.md etter hver oppgave
+
+**Problem:** PICKUP_PROMPT.md var utdatert etter Fase 2B+2C — den viste
+fortsatt Fase 2B og 2C som gjenstående, og manglet info om ferdig arbeid.
+
+**Regel:** Etter at en oppgave er ferdigstilt og committet, oppdater ALLTID
+PICKUP_PROMPT.md med: (1) hva som ble gjort, (2) oppdatert status for
+oppgaven, (3) nye nøkkeltall, (4) eventuelle lessons learned.
+
+## 2026-03-18: build_hypergraph.py må lese BÅDE law_sections og related
+
+**Problem:** Fase 2B splittet `related` → `law_sections` + `related` for
+rettspraksis/forarbeider/rundskriv. Men `process_data_tree()` linje 1225
+leste bare `fm.get("related")`, ikke `fm.get("law_sections")`. Dette ga
+Eckhoff-regresjon fra 3.46 til 3.15.
+
+**Løsning:** Endret til å merge begge felt med deduplisering:
+```python
+law_section_refs = fm.get("law_sections", []) or []
+related_refs = fm.get("related", []) or []
+all_refs = list(law_section_refs) + [r for r in related_refs if r not in law_section_refs]
+```
+
+**Regel:** Når du endrer frontmatter-feltstruktur, ALLTID sjekk at
+build_hypergraph.py og andre konsumenter leser de nye feltnavnene.

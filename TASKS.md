@@ -320,15 +320,12 @@ Samme som TEK17, men for byggesaksforskriften.
 > **Standardfil:** `data/FRONTMATTER_TEMPLATES.md`
 > **Mål:** Alle dokumenter har komplett, konsistent frontmatter
 > som muliggjør presis graftraversering og søk.
-> **Status:** Oppstartet sesjon 26
+> **Status:** Fase 2A-2C ferdig (sesjon 26-28). Fase 2D gjenstår.
 
 ### Bakgrunn
 
-Metadata-audit (sesjon 26) avdekker systematiske hull:
-- Veiledning (200 filer): bare 6 av 15 kjernefelt er utfylt
-- Rettspraksis/forarbeider/rundskriv: mangler `law_sections`, bruker kun `related`
-- Ingen dokumenttyper har `concepts`-felt
-- Datoformat varierer (bare årstall vs full ISO)
+Metadata-audit (sesjon 26) avdekket systematiske hull.
+Fase 2A-2C er nå ferdigstilt (sesjon 26-28).
 
 ### Frontmatter-standard
 
@@ -338,55 +335,23 @@ Se `data/FRONTMATTER_TEMPLATES.md` for komplett standard med:
 - Type-spesifikke felt
 - Kvalitetskrav og valideringsregler
 
-### Fase 2A: Veiledning TEK17 + SAK10 (200 filer) — START HER
+### Fase 2A: Veiledning TEK17 + SAK10 (200 filer) — ✅ FERDIG (sesjon 26-27)
 
-**Nåværende felt (6):** `id`, `type`, `title`, `source_url`, `date`, `related`
-**Manglende felt (8):** `short_title`, `summary`, `topics`, `concepts`,
-`source_name`, `last_verified`, `status`, `law_sections`
+Alle 200 filer beriket med 8 nye felt (`short_title`, `summary`, `topics`,
+`concepts`, `source_name`, `last_verified`, `status`, `law_sections`).
 
-**Metode:**
-1. Parse eksisterende body-tekst → ekstraher nøkkelord og §-refs
-2. Generer `summary` (2-4 setninger fra innholdet)
-3. Sett `topics` fra de ~53 definerte temaene
-4. Sett `concepts` fra fagtermer i teksten
-5. Kopier `related` → `law_sections` (veiledning er direkte kobling)
-6. Sett `source_name: DiBK`, `status: gjeldende`, `last_verified`
-7. Batch-oppdater med script
-8. Rebuild → mål Eckhoff-delta
+### Fase 2B: Rettspraksis (54 filer) — ✅ FERDIG (sesjon 28)
 
-**Prioritering innen veiledning:**
-1. SAK10 kap. 4 (søknadsplikt — høyest brukertrafikk)
-2. SAK10 kap. 5, 8 (søknad, ferdigattest)
-3. TEK17 kap. 11-12 (brann, planløsning)
-4. Resten av SAK10 og TEK17
+- `related` → `law_sections` (alle ratio decidendi §§)
+- `concepts` ekstrahert fra conclusions/body
+- 13 year-only datoer fikset til `YYYY-01-01`
+- Script: `scripts/enrich_metadata_2bc.py`
 
-**Status:** Ikke startet
+### Fase 2C: Forarbeider (8) + Rundskriv (21) — ✅ FERDIG (sesjon 28)
 
-### Fase 2B: Rettspraksis (54 filer)
-
-**Hull:**
-- Mangler `law_sections` (har bare `related`)
-- Mangler `concepts`
-- 13 filer har bare årstall som dato (trenger full ISO)
-
-**Metode:**
-1. Splitt `related` → `law_sections` (§§ fra ratio decidendi) + `related` (øvrige)
-2. Ekstraher `concepts` fra body-tekst
-3. Normaliser alle datoer til `YYYY-MM-DD`
-
-**Status:** Ikke startet
-
-### Fase 2C: Forarbeider (8 filer) + Rundskriv (21 filer)
-
-**Hull:**
-- Mangler `law_sections` — forarbeider har store `related`-lister (50-100 §§)
-- Mangler `concepts`
-
-**Metode:**
-1. Del `related` → `law_sections` (§§ som faktisk endres/reguleres) + `related` (§§ som bare nevnes)
-2. Ekstraher `concepts`
-
-**Status:** Ikke startet
+- Forarbeider: §-refs → `law_sections`, dok-refs → `related`, `concepts` lagt til
+- Rundskriv: §-refs → `law_sections`, `concepts` lagt til
+- Bugfix: `build_hypergraph.py` linje 1225 leser nå `law_sections` + `related`
 
 ### Fase 2D: KDD (368 filer) + Sivilombudet (259 filer)
 
