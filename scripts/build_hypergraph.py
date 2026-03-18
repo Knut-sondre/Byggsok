@@ -1221,9 +1221,11 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             clean_text = re.sub(r'\s+', ' ', clean_text).strip()
             text_snippet = smart_snippet(clean_text)
 
-            # Resolve related references to section/chapter IDs
-            related_refs = fm.get("related", [])
-            section_ids = _resolve_related_to_section_ids(related_refs)
+            # Resolve law_sections + related references to section/chapter IDs
+            law_section_refs = fm.get("law_sections", []) or []
+            related_refs = fm.get("related", []) or []
+            all_refs = list(law_section_refs) + [r for r in related_refs if r not in law_section_refs]
+            section_ids = _resolve_related_to_section_ids(all_refs)
 
             # Parse §-references from body text for rettspraksis, forarbeider and veiledning
             if fm_type in ("rettspraksis", "forarbeid", "veiledning"):

@@ -3,31 +3,43 @@ id: h-50-93-skilt-reklame
 type: rundskriv
 title: Rundskriv H-50/93 — Skilt og reklameinnretninger (§ 107)
 short_title: H-50/93 Skilt og reklame
-summary: 'Søknadsplikt, vedtekter og sanksjoner for skilt og reklame. Pbl 1985 § 107 er videreført i pbl 2008 § 30-3.
-
-  '
-topics:
-- estetikk
-- soknadsplikt
-- ulovlighetsoppfoelging
-- saksbehandling
-source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-5093/id107845/
-source_name: Regjeringen
-date: '1993-09-12'
-last_verified: '2026-02-23'
-status: delvis_oppdatert
-related:
+summary: >
+  Søknadsplikt, vedtekter og sanksjoner for skilt og reklame. Pbl 1985 § 107 er videreført i pbl 2008 § 30-3.
+law_sections:
 - pbl-30-3
 - pbl-29-2
 - pbl-20-1
 - pbl-32-3
 - pbl-32-5
+related: []
+topics:
+- estetikk
+- soknadsplikt
+- ulovlighetsoppfoelging
+- saksbehandling
+concepts:
+- kommuneplan
+- kulturminne
+- overtredelsesgebyr
+- reguleringsplan
+- reklame
+- strandsone
+- søknadsplikt
+- tvangsmulkt
+source_url: 'https://www.regjeringen.no/no/dokumenter/rundskriv-h-5093/id107845/'
+source_name: Regjeringen
+date: '1993-09-12'
+last_verified: '2026-02-23'
+status: delvis_oppdatert
 conclusions:
-- Skilt og reklameinnretninger er som hovedregel søknadspliktige etter § 20-1 jf. § 30-3 — kun helt underordnede skilt (adresseskilt,
-  navneskilt) er fritatt.
-- Kommunen kan vedta bindende bestemmelser om skilt og reklame i reguleringsplan — disse kan gi mer konkrete krav enn lovens
-  generelle estetikkregel i § 29-2.
-- Ulovlig oppsatte skilt kan pålegges fjernet (§ 32-3) og tvangsmulkt kan ilegges ved manglende etterlevelse (§ 32-5).
+- >
+  Skilt og reklameinnretninger er som hovedregel søknadspliktige etter § 20-1 jf. § 30-3 — kun helt underordnede skilt (adresseskilt, navneskilt) er fritatt.
+- >
+  Kommunen kan vedta bindende bestemmelser om skilt og reklame i reguleringsplan — disse kan gi mer konkrete krav enn lovens generelle estetikkregel i § 29-2.
+- >
+  Ulovlig oppsatte skilt kan pålegges fjernet (§ 32-3) og tvangsmulkt kan ilegges ved manglende etterlevelse (§ 32-5).
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-50/93 — Skilt og reklameinnretninger

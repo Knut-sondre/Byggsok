@@ -3,33 +3,40 @@ id: t-2-16-miljoforvaltningen
 type: rundskriv
 title: Rundskriv T-2/16 — Nasjonale og vesentlige regionale interesser på miljøområdet
 short_title: T-2/16 Miljøforvaltningen
-summary: 'Spesifiserer hvilke nasjonale og regionale miljøinteresser som utløser innsigelse. Biologisk mangfold, kulturminner,
-  friluftsliv, strandsone og landskap. Revidert 2021-02-17. Fra KLD, ikke KDD.
-
-  '
+summary: >
+  Spesifiserer hvilke nasjonale og regionale miljøinteresser som utløser innsigelse. Biologisk mangfold, kulturminner, friluftsliv, strandsone og landskap. Revidert 2021-02-17. Fra KLD, ikke KDD.
+law_sections:
+- pbl-5-4
+- pbl-5-5
+- pbl-5-6
+- pbl-1-8
+- pbl-19-2
+related:
+- spr-strandsonen
 topics:
 - innsigelse
 - strandsone
 - naturfare
 - statlig-planlegging
 - dispensasjon
-source_url: https://www.regjeringen.no/no/dokumenter/miljoforvaltningens-innsigelsespraksis/id2504971/
+concepts:
+- 100-metersbeltet
+- flom
+- kulturminne
+source_url: 'https://www.regjeringen.no/no/dokumenter/miljoforvaltningens-innsigelsespraksis/id2504971/'
 source_name: Regjeringen
 date: '2016-01-01'
 last_verified: '2026-02-23'
 status: gjeldende
-related:
-- pbl-5-4
-- pbl-5-5
-- pbl-5-6
-- pbl-1-8
-- pbl-19-2
-- spr-strandsonen
 conclusions:
-- Innsigelse fra miljøforvaltningen (Statsforvalter, Miljødirektoratet, Riksantikvaren, NVE) begrenses til saker der nasjonale
-  eller vesentlige regionale miljøinteresser er truet.
-- Strandsone i pressområder (100-metersbeltet langs sjøen, jf. § 1-8) er en prioritert innsigelsesgrunn for miljøforvaltningen.
-- Biologisk mangfold, kulturminner og friluftsliv er de tre hovedkategoriene for miljøforvaltningens innsigelseskompetanse.
+- >
+  Innsigelse fra miljøforvaltningen (Statsforvalter, Miljødirektoratet, Riksantikvaren, NVE) begrenses til saker der nasjonale eller vesentlige regionale miljøinteresser er truet.
+- >
+  Strandsone i pressområder (100-metersbeltet langs sjøen, jf. § 1-8) er en prioritert innsigelsesgrunn for miljøforvaltningen.
+- >
+  Biologisk mangfold, kulturminner og friluftsliv er de tre hovedkategoriene for miljøforvaltningens innsigelseskompetanse.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv T-2/16 — Nasjonale og vesentlige regionale interesser på miljøområdet

@@ -3,19 +3,9 @@ id: h-01-06-opparbeidelse
 type: rundskriv
 title: Rundskriv H-01/06 — Opparbeidingsreglene i plan- og bygningsloven § 67
 short_title: H-01/06 Opparbeidelse
-summary: 'Opparbeidingsregler for vei, vann og avløp. Vilkår for tilknytning, refusjonsregler og fordeling mellom kommunen
-  og tiltakshaver. Skrevet for pbl 1985 § 67, tilsvarer pbl 2008 §§ 18-1 og 27-1 til 27-4.
-
-  '
-topics:
-- infrastruktur-tilknytning
-- rekkefolgekrav
-source_url: https://www.regjeringen.no/no/dokumenter/rundskriv-h-0106/id109579/
-source_name: Regjeringen
-date: '2006-01-01'
-last_verified: '2026-02-23'
-status: delvis_oppdatert
-related:
+summary: >
+  Opparbeidingsregler for vei, vann og avløp. Vilkår for tilknytning, refusjonsregler og fordeling mellom kommunen og tiltakshaver. Skrevet for pbl 1985 § 67, tilsvarer pbl 2008 §§ 18-1 og 27-1 til 27-4.
+law_sections:
 - pbl-18-1
 - pbl-27-1
 - pbl-27-2
@@ -23,11 +13,30 @@ related:
 - pbl-27-4
 - pbl-18-2
 - pbl-18-3
+related: []
+topics:
+- infrastruktur-tilknytning
+- rekkefolgekrav
+concepts:
+- byggetillatelse
+- fordel-ulempe-vurdering
+- opparbeidelse
+- refusjon
+- reguleringsplan
+source_url: 'https://www.regjeringen.no/no/dokumenter/rundskriv-h-0106/id109579/'
+source_name: Regjeringen
+date: '2006-01-01'
+last_verified: '2026-02-23'
+status: delvis_oppdatert
 conclusions:
-- Opparbeidelseskravet i § 18-1 er et materiellt vilkår for byggetillatelse — kommunen kan ikke gi tillatelse før vei, vann
-  og avløp er sikret opparbeidet til og langs tomten.
-- Refusjonsreglene (§§ 18-2–18-3) fordeler kostnadene forholdsmessig etter nytte mellom eiendommer som nyter godt av tiltaket.
-- Prinsippene fra pbl 1985 § 67 er videreført uendret i pbl 2008 — eldre rettspraksis og forvaltningspraksis er fortsatt relevant.
+- >
+  Opparbeidelseskravet i § 18-1 er et materiellt vilkår for byggetillatelse — kommunen kan ikke gi tillatelse før vei, vann og avløp er sikret opparbeidet til og langs tomten.
+- >
+  Refusjonsreglene (§§ 18-2–18-3) fordeler kostnadene forholdsmessig etter nytte mellom eiendommer som nyter godt av tiltaket.
+- >
+  Prinsippene fra pbl 1985 § 67 er videreført uendret i pbl 2008 — eldre rettspraksis og forvaltningspraksis er fortsatt relevant.
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-01/06 — Opparbeidingsreglene i plan- og bygningsloven

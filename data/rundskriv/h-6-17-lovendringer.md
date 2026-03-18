@@ -3,29 +3,35 @@ id: h-6-17-lovendringer
 type: rundskriv
 title: Rundskriv H-6/17 — Ikrafttredelse av endringer i plan- og bygningsloven og matrikkellova
 short_title: H-6/17 Lovendringer 2017
-summary: 'Omtaler lovendringene vedtatt i 2017: tilføyelse av jordvern i dispensasjonsvilkåret (§ 19-2), presisering av tidsfrister
-  for rammetillatelse (§ 21-7), og presisering om overtredelsesgebyr.
-
-  '
+summary: >
+  Omtaler lovendringene vedtatt i 2017: tilføyelse av jordvern i dispensasjonsvilkåret (§ 19-2), presisering av tidsfrister for rammetillatelse (§ 21-7), og presisering om overtredelsesgebyr.
+law_sections:
+- pbl-19-2
+- pbl-21-7
+- pbl-32-8
+related: []
 topics:
 - dispensasjon
 - saksbehandling
 - ulovlighetsoppfoelging
-source_url: https://www.regjeringen.no/no/dokumenter/ikrafttredelse-av-endringer-i-plan--og-bygningsloven-og-matrikkellova/id2563841/
+concepts:
+- overtredelsesgebyr
+- rammetillatelse
+source_url: >
+  https://www.regjeringen.no/no/dokumenter/ikrafttredelse-av-endringer-i-plan--og-bygningsloven-og-matrikkellova/id2563841/
 source_name: Regjeringen
 date: '2017-07-01'
 last_verified: '2026-02-23'
 status: gjeldende
-related:
-- pbl-19-2
-- pbl-21-7
-- pbl-32-8
 conclusions:
-- Jordvern er ved lovendring 2017 tilføyd som et selvstendig og tungtveiende hensyn i dispensasjonsvurderingen etter § 19-2
-  — dyrka og dyrkbar jord skal tillegges særlig vekt ved dispensasjon fra planer.
-- 'Fristen for behandling av rammetillatelse etter § 21-7 er presisert: fristen beregnes fra komplett søknad om rammetillatelse,
-  ikke fra igangsettingstillatelse.'
-- Vilkårene for overtredelsesgebyr etter § 32-8 er tydeliggjort, særlig skyldkravet (forsett eller uaktsomhet).
+- >
+  Jordvern er ved lovendring 2017 tilføyd som et selvstendig og tungtveiende hensyn i dispensasjonsvurderingen etter § 19-2 — dyrka og dyrkbar jord skal tillegges særlig vekt ved dispensasjon fra planer.
+- >
+  Fristen for behandling av rammetillatelse etter § 21-7 er presisert: fristen beregnes fra komplett søknad om rammetillatelse, ikke fra igangsettingstillatelse.
+- >
+  Vilkårene for overtredelsesgebyr etter § 32-8 er tydeliggjort, særlig skyldkravet (forsett eller uaktsomhet).
+llm_enriched: true
+enrichment_version: 2
 ---
 
 # Rundskriv H-6/17 — Ikrafttredelse av endringer i plan- og bygningsloven og matrikkellova
