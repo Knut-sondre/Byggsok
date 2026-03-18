@@ -315,86 +315,22 @@ Samme som TEK17, men for byggesaksforskriften.
 
 ---
 
-## Metadata-berikelse for alle dokumenttyper [Høy prioritet]
+## Metadata-berikelse — ✅ AVKLART (sesjon 27)
 
-> **Standardfil:** `data/FRONTMATTER_TEMPLATES.md`
-> **Mål:** Alle dokumenter har komplett, konsistent frontmatter
-> som muliggjør presis graftraversering og søk.
-> **Status:** Oppstartet sesjon 26
+Analyse i sesjon 27 viste at feltene `summary`, `concepts`, `topics`,
+`law_sections`, `llm_enriched`, `enrichment_version` og `last_verified`
+**ikke påvirker søkekvalitet**:
 
-### Bakgrunn
+- Hypergrafen bruker `related` (ikke `law_sections`) for §-kobling
+- Regex-deteksjon i `_process_directory()` fanger themes/concepts fra body-tekst
+- `summary` lagres i node men leses aldri av query engine
 
-Metadata-audit (sesjon 26) avdekker systematiske hull:
-- Veiledning (200 filer): bare 6 av 15 kjernefelt er utfylt
-- Rettspraksis/forarbeider/rundskriv: mangler `law_sections`, bruker kun `related`
-- Ingen dokumenttyper har `concepts`-felt
-- Datoformat varierer (bare årstall vs full ISO)
+**Beslutning:** Feltene fjernet fra alle 200 veiledningsfiler. Rebuild ga
+identisk hypergraf (2343 noder, 1477 kanter). Minimal frontmatter-standard
+beholdt: `id`, `type`, `title`, `short_title`, `source_url`, `source_name`,
+`date`, `status`, `related`.
 
-### Frontmatter-standard
-
-Se `data/FRONTMATTER_TEMPLATES.md` for komplett standard med:
-- Kjernefelt (obligatoriske for alle typer)
-- Koblingsfelter (`law_sections` vs `related` — viktig distinksjon)
-- Type-spesifikke felt
-- Kvalitetskrav og valideringsregler
-
-### Fase 2A: Veiledning TEK17 + SAK10 (200 filer) — START HER
-
-**Nåværende felt (6):** `id`, `type`, `title`, `source_url`, `date`, `related`
-**Manglende felt (8):** `short_title`, `summary`, `topics`, `concepts`,
-`source_name`, `last_verified`, `status`, `law_sections`
-
-**Metode:**
-1. Parse eksisterende body-tekst → ekstraher nøkkelord og §-refs
-2. Generer `summary` (2-4 setninger fra innholdet)
-3. Sett `topics` fra de ~53 definerte temaene
-4. Sett `concepts` fra fagtermer i teksten
-5. Kopier `related` → `law_sections` (veiledning er direkte kobling)
-6. Sett `source_name: DiBK`, `status: gjeldende`, `last_verified`
-7. Batch-oppdater med script
-8. Rebuild → mål Eckhoff-delta
-
-**Prioritering innen veiledning:**
-1. SAK10 kap. 4 (søknadsplikt — høyest brukertrafikk)
-2. SAK10 kap. 5, 8 (søknad, ferdigattest)
-3. TEK17 kap. 11-12 (brann, planløsning)
-4. Resten av SAK10 og TEK17
-
-**Status:** Ikke startet
-
-### Fase 2B: Rettspraksis (54 filer)
-
-**Hull:**
-- Mangler `law_sections` (har bare `related`)
-- Mangler `concepts`
-- 13 filer har bare årstall som dato (trenger full ISO)
-
-**Metode:**
-1. Splitt `related` → `law_sections` (§§ fra ratio decidendi) + `related` (øvrige)
-2. Ekstraher `concepts` fra body-tekst
-3. Normaliser alle datoer til `YYYY-MM-DD`
-
-**Status:** Ikke startet
-
-### Fase 2C: Forarbeider (8 filer) + Rundskriv (21 filer)
-
-**Hull:**
-- Mangler `law_sections` — forarbeider har store `related`-lister (50-100 §§)
-- Mangler `concepts`
-
-**Metode:**
-1. Del `related` → `law_sections` (§§ som faktisk endres/reguleres) + `related` (§§ som bare nevnes)
-2. Ekstraher `concepts`
-
-**Status:** Ikke startet
-
-### Fase 2D: KDD (368 filer) + Sivilombudet (259 filer)
-
-**Hull:**
-- KDD: mangler `concepts`, datoformat varierer
-- Sivilombudet: best metadata, men review av `concepts`-dekning
-
-**Status:** Ikke startet
+Denne oppgaven er **lukket** — ikke gjenstående arbeid.
 
 ---
 
