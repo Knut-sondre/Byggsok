@@ -68,6 +68,29 @@
 | 3i | Veiledning-splitting for lange filer | ✅ Fase 4-6 ferdig (38 §§, 356/546 guidance splittet) |
 | 4 | Verifisering og merge | Gjenstår |
 
+### Fase 3j: Restrukturering av veiledningsfiler → fil-per-sub-node [HØY PRIORITET]
+
+**Status:** Ikke startet (definert sesjon 29)
+
+Kildefilene i `data/veileder/` er monolittiske (f.eks. sak10-4-1.md = 670
+linjer) med bestemmelse og veiledning blandet uten markering. Hypergrafen
+splitter ved build-time via regex, men kildefilene er ustrukturerte.
+
+**Mål:** Splitt ~23 store veiledningsfiler til ~300 separate filer som
+korresponderer 1:1 med hypergrafens sub-noder. Hver fil med blockquote
+for bestemmelsestekst og markdown-overskrifter for navigasjon.
+
+**Steg:**
+1. Splitter-script (`scripts/split_veileder_files.py`)
+2. Oppdater `build_hypergraph.py` til å lese fra undermapper
+3. Oppdater `classifier.py` for ny filstruktur
+4. Verifisering: rebuild + benchmark
+
+**Gevinst:** Navigerbar, vedlikeholdbar, maskinelt separerbar kilde.
+Eliminerer regex-parsing i build_hypergraph.py.
+
+Se PICKUP_PROMPT.md for detaljert plan.
+
 ### Fase 2: Dekningsgap-lukking (prioritert)
 
 #### 2A. Rettspraksis §-parsing ✅ FERDIG

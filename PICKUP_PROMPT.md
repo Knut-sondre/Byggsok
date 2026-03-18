@@ -75,6 +75,150 @@ sikrer at feltet faktisk brukes for grafkobling.
 
 ## GJENSTÅENDE OPPGAVER
 
+### PRIORITET 1: Restrukturering av veiledningsfiler → fil-per-sub-node
+
+**Status:** Ikke startet
+**Kontekst:** Sesjon 29 — analyse av sak10-4-1.md avdekket tre
+strukturproblemer som undergraver nytteverdien av veiledningsfilene.
+
+#### Problemet
+
+Veiledningsfilene i `data/veileder/sak10/` og `data/veileder/tek17/`
+er store samle-filer (f.eks. `sak10-4-1.md` = 670 linjer) som inneholder
+BÅDE forskriftstekst og veiledning for alle bokstaver/ledd i én fil.
+Hypergrafen splitter disse ved build-time via regex-parsing i
+`build_hypergraph.py`, men kildefilene er ustrukturerte.
+
+**Tre konkrete problemer:**
+
+1. **Ingen skille mellom bestemmelse og veiledning.** Forskriftsteksten
+   (f.eks. `a. Frittliggende bygning...`) og veiledningen
+   (`Veiledning til bokstav a`) er blandet i samme tekststrøm uten
+   noen markering. I sub-nodenes `text_snippet` i hypergrafen er alt
+   bare sammenhengende tekst. En leser eller et system kan ikke vite
+   hva som er lov/forskrift og hva som er DiBKs tolkning.
+
+2. **Bokstavene mangler overskrifter.** `a.`, `b.`, `c.` osv. starter
+   bare som vanlig tekst uten markdown-overskrifter (`###`).
+   `Veiledning til bokstav X` er også bare tekst, ikke en overskrift.
+   Dette gjør filen umulig å navigere maskinelt.
+
+3. **Kildefilene matcher ikke hypergrafens struktur.** Hypergrafen har
+   21 sub-noder for §4-1 (`data:dibk-veil-sak10-4-1-a` osv.), men
+   kildefilen er én monolittisk fil. Endringer i én bokstav krever
+   redigering av hele filen, og det er ingen 1:1-kobling mellom filer
+   og grafnoder.
+
+#### Løsningsforslag: Splitt til én fil per sub-node
+
+Splitt hver monolittisk veiledningsfil til separate filer som
+korresponderer med hypergrafens sub-noder:
+
+```
+data/veileder/sak10/sak10-4-1.md           ← SLETTES (erstattes)
+data/veileder/sak10/sak10-4-1/
+├── sak10-4-1-intro.md                      ← innledende veiledning
+├── sak10-4-1-ledd1.md                      ← veiledning til første ledd
+├── sak10-4-1-a.md                          ← bokstav a
+├── sak10-4-1-b.md                          ← bokstav b
+├── sak10-4-1-c.md                          ← bokstav c
+├── sak10-4-1-d.md                          ← bokstav d
+├── sak10-4-1-e1.md ... sak10-4-1-e5.md    ← bokstav e nr. 1-5
+├── sak10-4-1-f1.md ... sak10-4-1-f10.md   ← bokstav f nr. 1-10
+├── sak10-4-1-ledd2.md                      ← andre ledd
+├── sak10-4-1-ledd3.md                      ← tredje ledd
+└── sak10-4-1-ledd4.md                      ← fjerde ledd
+```
+
+**Hver fil skal ha tydelig intern struktur:**
+
+```markdown
+---
+id: dibk-veil-sak10-4-1-a
+type: veiledning
+title: DiBK veiledning SAK10 § 4-1 bokstav a — Frittliggende bygning
+parent: sak10-4-1
+source_url: 'https://www.dibk.no/regelverk/sak/2/4/4-1'
+source_name: DiBK
+date: '2026-03-16'
+status: gjeldende
+related:
+- sak10-4-1
+---
+
+## Bokstav a — Frittliggende bygning ≤ 50 m²
+
+### Bestemmelse
+
+> a. Frittliggende bygning på bebygd eiendom som ikke skal brukes til
+> beboelse, og som verken har et samlet bruksareal (BRA) eller bebygd
+> areal (BYA) på over 50 m². [...]
+
+### Veiledning
+
+Bestemmelsen gjelder unntak fra søknad for frittliggende bygning.
+Tiltakshaver har ansvar for nødvendige avklaringer [...]
+
+#### Begrensninger på størrelse og høyde
+[...]
+
+#### Avstand til nabogrense
+[...]
+```
+
+**Nøkkelelementer:**
+- `> blockquote` for forskriftsteksten → maskinelt skille bestemmelse/veiledning
+- Markdown-overskrifter (`##`, `###`) → navigerbar struktur
+- `parent`-felt i frontmatter → kobling til hovedparagrafen
+- 1:1 fil-til-node → `content_path` peker direkte til riktig fil
+
+#### Omfang
+
+| Forskrift | Paragrafer med splitting | Estimerte filer |
+|-----------|-------------------------|-----------------|
+| SAK10 | 14 paragrafer | ~180 filer |
+| TEK17 | 9 paragrafer | ~120 filer |
+| Usplittede (≤1 sub-node) | ~177 filer | 0 (beholder som-er) |
+| **Totalt** | **23 paragrafer** | **~300 nye filer** |
+
+Filer som ikke er splittet i hypergrafen (f.eks. `sak10-1-1.md` med
+bare én guidance-node) beholdes som-er, men bør få intern
+bestemmelse/veiledning-markering (blockquote).
+
+#### Implementasjonsplan
+
+1. **Skriv splitter-script** (`scripts/split_veileder_files.py`):
+   - Gjenbruk regex-logikken fra `split_veiledning_41()` og
+     `split_veiledning_generalized()` i build_hypergraph.py
+   - For hver sub-node: skriv fil med frontmatter + blockquote-bestemmelse
+     + veiledning
+   - Verifiser at antall filer matcher antall sub-noder i hypergrafen
+
+2. **Oppdater `build_hypergraph.py`**:
+   - Les fra undermappe (`sak10-4-1/sak10-4-1-a.md`) istedenfor
+     å parse én stor fil med regex
+   - Fjern `split_veiledning_41()`, `split_veiledning_generalized()`
+     og annen parsing-logikk — filstrukturen ER splittingen
+   - `content_path` peker til spesifikk fil
+
+3. **Oppdater `classifier.py`**:
+   - `_load_guidance_text()` leser direkte fra riktig fil
+   - Kan bruke blockquote til å separere bestemmelse fra veiledning
+
+4. **Verifiser**:
+   - Rebuild hypergraf → sammenlign node-IDer og text_snippets
+   - Kjør benchmark → ingen regresjon
+   - Sjekk at `read_section_texts(include_guidance=True)` fungerer
+
+#### Gevinster
+
+- **Navigerbar kilde**: Én fil per bokstav, lesbar og redigerbar
+- **Maskinelt skille**: Blockquote = bestemmelse, resten = veiledning
+- **Enklere vedlikehold**: Endre én bokstav uten å redigere 670-linjers fil
+- **Konsistens**: Kildefiler og hypergraf-noder er 1:1
+- **Eliminerer regex-parsing**: Ingen regex for å finne "Veiledning til"
+  — filstrukturen definerer splittingen
+
 ### Dokumentklassifisering til bokstaver
 De fleste mapping-filer har alle docs mappet til `[gen]`. Prioritert:
 1. SAK10 §4-3 (18 docs, alle gen) — Unntak fra krav
