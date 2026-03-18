@@ -21,23 +21,82 @@ men kildefilene er ustrukturerte. Tre problemer:
 erstattes med ny strukturert output fra splitter-scriptet. De 34 manglende TEK17-
 filene flyttes over i samme prosess — ingen separat kopiering nødvendig.
 
-## Paragrafer som allerede er splittet
+## Komplett liste: Paragrafer som skal splittes til undermapper
 
-### Veiledning-splitting (42 paragrafer med sub-noder i hypergrafen)
+**38 paragrafer** med ≥2 guidance-noder i hypergrafen → splittes til én fil per node.
+**162 paragrafer** med 1 node → beholdes som enkeltfil (men får bestemmelse/veiledning-markering).
+**34 TEK17-paragrafer** mangler helt i veileder → kopieres fra incoming med ny frontmatter.
 
-**SAK10 (22 stk):** §2-1, §3-1, §3-2, §4-1, §4-2, §4-3, §5-4, §6-3, §6-4, §7-1,
-§7-2, §8-1, §10-1, §11-1, §11-3, §12-2, §12-3, §13-5, §13-6, §14-2, §16-1, §19-3
+### SAK10 — 22 paragrafer → 236 filer
 
-**TEK17 (16 stk):** §1-2, §1-3, §2-2, §5-4, §7-2, §7-3, §7-4, §11-6, §11-8,
-§11-9, §11-12, §11-13, §11-14, §11-17, §12-6, §15-8
+| # | Paragraf | Noder | Linjer | Strategi | Sub-nøkler |
+|---|----------|-------|--------|----------|------------|
+| 1 | §2-1 | 4 | 100 | bokstav | a, b, c, intro |
+| 2 | §3-1 | 6 | 119 | bokstav | a, b, c, d, e, intro |
+| 3 | §3-2 | 5 | 74 | ledd | intro, ledd1, ledd2, ledd2-a, ledd2-b |
+| 4 | §4-1 | 21 | 666 | ledd+bokstav | a, b, c, d, e1-e5, f1-f10, ledd2-ledd4, intro |
+| 5 | §4-2 | 5 | 92 | ledd+bokstav | a, b, c, intro, ledd2 |
+| 6 | §4-3 | 17 | 196 | ledd+bokstav | a-h, intro, ledd1, ledd2, ledd2-a/b/c/d/e |
+| 7 | §5-4 | 26 | 232 | ledd | intro, ledd1-3, ledd3-a til ledd3-n |
+| 8 | §6-3 | 4 | 70 | ledd+bokstav | a, b, intro, ledd1 |
+| 9 | §6-4 | 12 | 148 | ledd+bokstav | a-i, intro, ledd1, ledd2 |
+| 10 | §7-1 | 7 | 106 | bokstav | a-f, intro |
+| 11 | §7-2 | 8 | 92 | ledd | intro, ledd1-ledd7 |
+| 12 | §8-1 | 7 | 206 | ledd | intro, ledd1-ledd6 |
+| 13 | §10-1 | 15 | 210 | ledd+bokstav | a-d, intro, ledd1-2, ledd2-a til ledd2-e, ledd3, ledd4 |
+| 14 | §11-1 | 4 | 106 | ledd | intro, ledd1-ledd3 |
+| 15 | §11-3 | 3 | 150 | ledd | intro, ledd1, ledd2-3 |
+| 16 | §12-2 | 15 | 136 | bokstav | a-m, intro |
+| 17 | §12-3 | 11 | 118 | bokstav | a-j, intro |
+| 18 | §13-5 | 22 | 1909 | bokstav (merge_keys) | a-r, intro, soker, utforende, kontrollerende |
+| 19 | §13-6 | 6 | 132 | ledd | intro, ledd1-ledd5 |
+| 20 | §14-2 | 5 | 120 | ledd | intro, ledd1-ledd4 |
+| 21 | §16-1 | 30 | 244 | bokstav+nr | a-f med nr1-nr3 for hver, intro, ledd1-ledd2 |
+| 22 | §19-3 | 3 | 74 | ledd | intro, ledd1, ledd2 |
 
-### Splittingsstrategier
+### TEK17 — 16 paragrafer → 148 filer
 
-| Strategi | Antall | Beskrivelse | Eksempel |
-|----------|--------|-------------|----------|
-| `veil_headers` (default) | 38 | Splittes på "Veiledning til..." markører | §4-1, §4-3, §7-2 |
-| `headers` | 4 | Splittes på markdown-overskrifter med bokstavfilter | §11-8, §11-9, §11-17 (TEK17, `## A.`, `## B.`) |
-| `merge_keys` | 1 | Konsoliderer 172→22 noder | §13-5 (SAK10) |
+| # | Paragraf | Noder | Linjer | Strategi | Sub-nøkler |
+|---|----------|-------|--------|----------|------------|
+| 1 | §1-2 | 10 | 171 | ledd | intro, ledd1-ledd9 |
+| 2 | §1-3 | 15 | 220 | ledd+bokstav | a-n, intro |
+| 3 | §2-2 | 5 | 164 | ledd | intro, ledd1-ledd4 |
+| 4 | §5-4 | 5 | 154 | ledd | ledd1, ledd2, ledd2-a/b/c |
+| 5 | §7-2 | 8 | 179 | ledd | intro, ledd1-5, ledd5-a, ledd5-b |
+| 6 | §7-3 | 6 | 284 | ledd | intro, ledd1-3, ledd3-a, ledd3-b |
+| 7 | §7-4 | 6 | 164 | ledd+bokstav | a, b, ledd1-ledd4 |
+| 8 | §11-6 | 7 | 157 | ledd | ledd1-ledd7 |
+| 9 | §11-8 | 20 | 468 | **headers** | A-T (a-generelt, b-branncellebegrensende..., etc.) |
+| 10 | §11-9 | 9 | 179 | **headers** | A-F + intro, ledd1, ledd2 |
+| 11 | §11-12 | 11 | 285 | ledd+bokstav | a-c, intro, ledd1-5, ledd2-a/b |
+| 12 | §11-13 | 7 | 205 | ledd | ledd1-ledd7 |
+| 13 | §11-14 | 7 | 162 | ledd | ledd1-ledd7 |
+| 14 | §11-17 | 9 | 208 | **headers** | A-E + intro, ledd1-ledd3 |
+| 15 | §12-6 | 13 | 190 | ledd | ledd1-6 med sub-bokstaver (ledd5-a/b, ledd6-b til ledd6-g) |
+| 16 | §15-8 | 10 | 204 | ledd | ledd1-5, ledd4-a til ledd4-f |
+
+### TEK17 — 34 paragrafer mangler (kun i incoming)
+
+Disse finnes i `data/incoming/dibk-tek17/` men ikke i `data/veileder/tek17/`:
+
+§12-12, §12-13, §12-14, §12-15, §12-16, §12-17, §12-18,
+§13-1 til §13-16, §14-1 til §14-5, §15-1 til §15-6
+
+→ Kopieres med ny frontmatter og bestemmelse/veiledning-markering.
+
+### Usplittede paragrafer (1 node → enkeltfil)
+
+- SAK10: **79 paragrafer** (beholder som enkeltstående .md-filer)
+- TEK17: **83 paragrafer** (beholder som enkeltstående .md-filer)
+
+### Totaloversikt
+
+| Type | SAK10 | TEK17 | Sum |
+|------|-------|-------|-----|
+| Undermapper (splittet) | 236 filer | 148 filer | **384** |
+| Enkeltfiler (usplittet) | 79 | 83 | **162** |
+| Nye fra incoming | 0 | 34 | **34** |
+| **Totalt** | **315** | **265** | **580** |
 
 ## Pilot-kandidater (5 stk — dekker alle strategier)
 
