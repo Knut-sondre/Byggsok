@@ -1,0 +1,21 @@
+## Bestemmelse
+
+> Der det kreves gjennomføringsplan, jf. § 5-3, skal denne vedlegges søknad om ferdigattest og midlertidig brukstillatelse. Der det kreves avfallsplan eller rapport fra miljøkartlegging,  jf. byggteknisk forskrift § 9-6 og § 9-7, skal sluttrapport som dokumenterer faktisk disponering av avfallet vedlegges søknad om ferdigattest.
+
+## Veiledning
+
+For alle søknadspliktige tiltak der det er ansvarlige foretak eller krav om kontroll, skal søker utarbeide og oppdatere en gjennomføringsplan på grunnlag av samsvarserklæringer for prosjektering og utførelse, og kontrollerklæringer og sluttrapport fra kontrollerende i de tilfeller det er krav om kontroll. Søker skal signere gjennomføringsplanen, og denne signeringen er søkers erklæring på at han har utført sine oppgaver i overensstemmelse med krav og vilkår gitt i eller i medhold av plan- og bygningsloven.
+
+Unntatt fra kravet om gjennomføringsplan er de tiltak der det ikke kreves kontroll eller ansvarlige foretak. I disse tilfellene er det tilstrekkelig med en bekreftelse fra tiltakshavers side om at tiltaket er gjennomført i overensstemmelse med plan- og bygningsloven, planer, tillatelser og vilkår i tillatelser.
+
+I samsvarserklæringen skal prosjekterende skriftlig bekrefte at han har utført prosjekteringen innenfor sitt ansvarsområde i overensstemmelse med krav og tillatelser gitt i eller i medhold av plan- og bygningsloven, særskilte krav og vilkår i tillatelsen. Ansvarlig utførende skal i samsvarserklæringen skriftlig bekrefte at han har utført arbeidet på grunnlag av og i samsvar med prosjekteringen, og i samsvar med krav eller tillatelser til utførelsen gitt i eller i medhold av plan- og bygningsloven. Dette gjøres i overensstemmelse med foretakenes kvalitetssikringsrutiner. Der det er krav om kontroll, skal kontrollerende utarbeide kontrollerklæring som bekrefter at kontrollområdet er kontrollert og i overensstemmelse med krav og tillatelser gitt i eller i medhold av plan- og bygningsloven. Kontrollerende skal også utarbeide en sluttrapport, jf. § 14-8 andre ledd, som skal inneholde en oppsummering av kontrollarbeidet med en kort beskrivelse av hva som er kontrollert, hvilke avvik som er funnet og at disse er lukket.
+
+Samsvarserklæringer, kontrollerklæringer og sluttrapport skal oversendes søker, som skal oppdatere gjennomføringsplanen i samsvar med erklæringene før søknad om ferdigattest eller midlertidig brukstillatelse sendes til kommunen. Gjennomføringsplanen skal følge som vedlegg til søknad om ferdigattest. Samsvarserklæringene og kontrollerklæringene skal ligge hos ansvarlig søker som en del av dokumentasjonsgrunnlaget for tiltaket.
+
+Der det etter byggteknisk forskrift §§ 9-6 og 9-7 skal utarbeides avfallsplan, eventuelt med rapport fra miljøkartleggingen, skal sluttrapporten med kvitteringer for deponi mv. som dokumenterer faktisk disponering av avfallet sendes kommunen sammen med søknad om ferdigattest, jf. også byggteknisk forskrift § 9-9. Sluttrapporten skal redegjøre for avfallet som er disponert på søknadstidspunktet.
+
+Videre skal det ved sluttrapportering gjøres rede for eventuelt gjenstående avfall, og hvordan dette skal håndteres. Det forutsettes at det meste av avfallet er håndtert i tråd med kravene i byggteknisk forskrift, og at det kun er en liten del av avfallet som gjenstår. Det bør i all hovedsak kun gjenstå å håndtere avfall fra innredningsarbeider og arbeider som etter avtale med kommunen sluttføres og dokumenteres etter at søknad om ferdigattest er sendt. Alt avfall fra eventuell riving og miljøsanering skal være disponert og dokumentert før ferdigattest gis.
+
+Kommunen gir ferdigattest på grunnlag av ovennevnte rapportering. Endelig sluttrapport som også omfatter disponering av eventuelt gjenstående/resterende avfall skal ikke sendes inn til kommunen, men den skal være tilgjengelig for kommunen ved eventuelt tilsyn.
+
+Dersom det er foretatt justeringer i forhold til tillatelsen som ikke krever endringssøknad, skal søker senest ved søknad om ferdigattest eller midlertidig brukstillatelse sende oppdatert situasjonsplan, tegninger og dokumentasjon om tiltakets plassering slik den er utført. Dokumentasjon om tiltakets plassering skal enten skje ved innmålte koordinatverdier eller ved inntegning på tidligere godkjent situasjonsplan.

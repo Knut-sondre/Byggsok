@@ -1,0 +1,540 @@
+# DiBK veiledning til TEK17
+# Hentet 2026-03-16
+regulation: tek17
+total_sections: 133
+fetched: 133
+failed: 0
+
+sections:
+  - section: "1-1"
+    title: "Formål"
+    file: tek17-1-1.md
+    status: fetched
+  - section: "1-2"
+    title: "Forskriftens anvendelse på særskilte tiltak"
+    file: tek17-1-2.md
+    status: fetched
+  - section: "1-3"
+    title: "Definisjoner"
+    file: tek17-1-3.md
+    status: fetched
+  - section: "2-1"
+    title: "Dokumentasjon for oppfyllelse av krav. Generelt"
+    file: tek17-2-1.md
+    status: fetched
+  - section: "2-2"
+    title: "Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering"
+    file: tek17-2-2.md
+    status: fetched
+  - section: "2-3"
+    title: "Dokumentasjon for oppfyllelse av ytelser. Produksjonsunderlag"
+    file: tek17-2-3.md
+    status: fetched
+  - section: "2-4"
+    title: "Dokumentasjon av utførelsen"
+    file: tek17-2-4.md
+    status: fetched
+  - section: "3-1"
+    title: "Dokumentasjon av byggevarer"
+    file: tek17-3-1.md
+    status: fetched
+  - section: "4-1"
+    title: "Dokumentasjon for driftsfasen"
+    file: tek17-4-1.md
+    status: fetched
+  - section: "4-2"
+    title: "Oppbevaring av dokumentasjon for driftsfasen"
+    file: tek17-4-2.md
+    status: fetched
+  - section: "5-1"
+    title: "Fastsetting av grad av utnytting"
+    file: tek17-5-1.md
+    status: fetched
+  - section: "5-2"
+    title: "Bebygd areal (BYA)"
+    file: tek17-5-2.md
+    status: fetched
+  - section: "5-3"
+    title: "Prosent bebygd areal (%‑BYA)"
+    file: tek17-5-3.md
+    status: fetched
+  - section: "5-4"
+    title: "Bruksareal (BRA)"
+    file: tek17-5-4.md
+    status: fetched
+  - section: "5-5"
+    title: "Prosent bruksareal (%‑BRA)"
+    file: tek17-5-5.md
+    status: fetched
+  - section: "5-6"
+    title: "Minste uteoppholdsareal (MUA)"
+    file: tek17-5-6.md
+    status: fetched
+  - section: "5-7"
+    title: "Parkeringsareal"
+    file: tek17-5-7.md
+    status: fetched
+  - section: "5-8"
+    title: "Tomt"
+    file: tek17-5-8.md
+    status: fetched
+  - section: "5-9"
+    title: "Bygningers høyde"
+    file: tek17-5-9.md
+    status: fetched
+  - section: "6-1"
+    title: "Etasjeantall"
+    file: tek17-6-1.md
+    status: fetched
+  - section: "6-2"
+    title: "Høyde"
+    file: tek17-6-2.md
+    status: fetched
+  - section: "6-3"
+    title: "Avstand"
+    file: tek17-6-3.md
+    status: fetched
+  - section: "6-4"
+    title: "Areal"
+    file: tek17-6-4.md
+    status: fetched
+  - section: "6-5"
+    title: "Frittliggende bygning"
+    file: tek17-6-5.md
+    status: fetched
+  - section: "7-1"
+    title: "Generelle krav om sikkerhet mot naturpåkjenninger"
+    file: tek17-7-1.md
+    status: fetched
+  - section: "7-2"
+    title: "Sikkerhet mot flom og stormflo"
+    file: tek17-7-2.md
+    status: fetched
+  - section: "7-3"
+    title: "Sikkerhet mot skred"
+    file: tek17-7-3.md
+    status: fetched
+  - section: "7-4"
+    title: "Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred"
+    file: tek17-7-4.md
+    status: fetched
+  - section: "8-1"
+    title: "Opparbeidet uteareal"
+    file: tek17-8-1.md
+    status: fetched
+  - section: "8-2"
+    title: "Opparbeidet uteareal med krav om universell utforming"
+    file: tek17-8-2.md
+    status: fetched
+  - section: "8-3"
+    title: "Uteoppholdsareal"
+    file: tek17-8-3.md
+    status: fetched
+  - section: "8-4"
+    title: "Generelle krav til gangatkomst og ganglinjer"
+    file: tek17-8-4.md
+    status: fetched
+  - section: "8-5"
+    title: "Gangatkomst til bygning med boenhet"
+    file: tek17-8-5.md
+    status: fetched
+  - section: "8-6"
+    title: "Gangatkomst til byggverk med krav om universell utforming"
+    file: tek17-8-6.md
+    status: fetched
+  - section: "8-7"
+    title: "Gangatkomst til uteoppholdsareal med krav om universell utforming"
+    file: tek17-8-7.md
+    status: fetched
+  - section: "8-8"
+    title: "Parkeringsplass, annet oppstillingsareal og kjøreatkomst"
+    file: tek17-8-8.md
+    status: fetched
+  - section: "8-9"
+    title: "Trapp i uteareal"
+    file: tek17-8-9.md
+    status: fetched
+  - section: "8-10"
+    title: "Plassering av byggverk (opphevet)"
+    file: tek17-8-10.md
+    status: fetched
+  - section: "9-1"
+    title: "Generelle krav til ytre miljø"
+    file: tek17-9-1.md
+    status: fetched
+  - section: "9-2"
+    title: "Helse- og miljøfarlige stoffer"
+    file: tek17-9-2.md
+    status: fetched
+  - section: "9-3"
+    title: "Forurensning i grunnen"
+    file: tek17-9-3.md
+    status: fetched
+  - section: "9-4"
+    title: "Utvalgte naturtyper"
+    file: tek17-9-4.md
+    status: fetched
+  - section: "9-5"
+    title: "Byggavfall og ombruk"
+    file: tek17-9-5.md
+    status: fetched
+  - section: "9-6"
+    title: "Avfallsplan"
+    file: tek17-9-6.md
+    status: fetched
+  - section: "9-7"
+    title: "Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering"
+    file: tek17-9-7.md
+    status: fetched
+  - section: "9-8"
+    title: "Avfallssortering"
+    file: tek17-9-8.md
+    status: fetched
+  - section: "9-9"
+    title: "Sluttrapport for faktisk disponering av avfall"
+    file: tek17-9-9.md
+    status: fetched
+  - section: "9-10"
+    title: "Utslippskrav til vedovner"
+    file: tek17-9-10.md
+    status: fetched
+  - section: "10-1"
+    title: "Personlig og materiell sikkerhet"
+    file: tek17-10-1.md
+    status: fetched
+  - section: "10-2"
+    title: "Konstruksjonssikkerhet"
+    file: tek17-10-2.md
+    status: fetched
+  - section: "10-3"
+    title: "Nedfall fra og sammenstøt med byggverk"
+    file: tek17-10-3.md
+    status: fetched
+  - section: "11-1"
+    title: "Sikkerhet ved brann"
+    file: tek17-11-1.md
+    status: fetched
+  - section: "11-2"
+    title: "Risikoklasser"
+    file: tek17-11-2.md
+    status: fetched
+  - section: "11-3"
+    title: "Brannklasser"
+    file: tek17-11-3.md
+    status: fetched
+  - section: "11-4"
+    title: "Bæreevne og stabilitet"
+    file: tek17-11-4.md
+    status: fetched
+  - section: "11-5"
+    title: "Sikkerhet ved eksplosjon"
+    file: tek17-11-5.md
+    status: fetched
+  - section: "11-6"
+    title: "Tiltak mot brannspredning mellom byggverk"
+    file: tek17-11-6.md
+    status: fetched
+  - section: "11-7"
+    title: "Brannseksjoner"
+    file: tek17-11-7.md
+    status: fetched
+  - section: "11-8"
+    title: "Brannceller"
+    file: tek17-11-8.md
+    status: fetched
+  - section: "11-9"
+    title: "Materialer og produkters egenskaper ved brann"
+    file: tek17-11-9.md
+    status: fetched
+  - section: "11-10"
+    title: "Tekniske installasjoner"
+    file: tek17-11-10.md
+    status: fetched
+  - section: "11-11"
+    title: "Generelle krav om rømning og redning"
+    file: tek17-11-11.md
+    status: fetched
+  - section: "11-12"
+    title: "Tiltak for å påvirke rømnings- og redningstider"
+    file: tek17-11-12.md
+    status: fetched
+  - section: "11-13"
+    title: "Utgang fra branncelle"
+    file: tek17-11-13.md
+    status: fetched
+  - section: "11-14"
+    title: "Rømningsvei"
+    file: tek17-11-14.md
+    status: fetched
+  - section: "11-15"
+    title: "Tilrettelegging for redning av husdyr"
+    file: tek17-11-15.md
+    status: fetched
+  - section: "11-16"
+    title: "Tilrettelegging for manuell slokking"
+    file: tek17-11-16.md
+    status: fetched
+  - section: "11-17"
+    title: "Tilrettelegging for rednings- og slokkemannskap"
+    file: tek17-11-17.md
+    status: fetched
+  - section: "12-1"
+    title: "Krav til planløsning og universell utforming av byggverk"
+    file: tek17-12-1.md
+    status: fetched
+  - section: "12-2"
+    title: "Krav om tilgjengelig boenhet"
+    file: tek17-12-2.md
+    status: fetched
+  - section: "12-3"
+    title: "Krav om heis i byggverk"
+    file: tek17-12-3.md
+    status: fetched
+  - section: "12-4"
+    title: "Inngangsparti"
+    file: tek17-12-4.md
+    status: fetched
+  - section: "12-5"
+    title: "Sikkerhet i bruk"
+    file: tek17-12-5.md
+    status: fetched
+  - section: "12-6"
+    title: "Kommunikasjonsvei"
+    file: tek17-12-6.md
+    status: fetched
+  - section: "12-7"
+    title: "Krav til utforming av rom og annet oppholdsareal"
+    file: tek17-12-7.md
+    status: fetched
+  - section: "12-8"
+    title: "Entré og garderobe"
+    file: tek17-12-8.md
+    status: fetched
+  - section: "12-9"
+    title: "Bad og toalett"
+    file: tek17-12-9.md
+    status: fetched
+  - section: "12-10"
+    title: "Bod og oppbevaringsplass"
+    file: tek17-12-10.md
+    status: fetched
+  - section: "12-11"
+    title: "Balkong, terrasse og lignende"
+    file: tek17-12-11.md
+    status: fetched
+  - section: "12-12"
+    title: "Avfallssystem og kildesortering"
+    file: tek17-12-12.md
+    status: fetched
+  - section: "12-13"
+    title: "Dør, port og lignende"
+    file: tek17-12-13.md
+    status: fetched
+  - section: "12-14"
+    title: "Trapp"
+    file: tek17-12-14.md
+    status: fetched
+  - section: "12-15"
+    title: "Utforming av rekkverk"
+    file: tek17-12-15.md
+    status: fetched
+  - section: "12-16"
+    title: "Rampe"
+    file: tek17-12-16.md
+    status: fetched
+  - section: "12-17"
+    title: "Vindu og andre glassfelt"
+    file: tek17-12-17.md
+    status: fetched
+  - section: "12-18"
+    title: "Skilt, styrings- og betjeningspanel, håndtak, armaturer og lignende"
+    file: tek17-12-18.md
+    status: fetched
+  - section: "13-1"
+    title: "Generelle krav til ventilasjon"
+    file: tek17-13-1.md
+    status: fetched
+  - section: "13-2"
+    title: "Ventilasjon i boligbygning"
+    file: tek17-13-2.md
+    status: fetched
+  - section: "13-3"
+    title: "Ventilasjon i byggverk for publikum og arbeidsbygning"
+    file: tek17-13-3.md
+    status: fetched
+  - section: "13-4"
+    title: "Termisk inneklima"
+    file: tek17-13-4.md
+    status: fetched
+  - section: "13-5"
+    title: "Radon"
+    file: tek17-13-5.md
+    status: fetched
+  - section: "13-6"
+    title: "Lyd og vibrasjoner"
+    file: tek17-13-6.md
+    status: fetched
+  - section: "13-7"
+    title: "Lys"
+    file: tek17-13-7.md
+    status: fetched
+  - section: "13-8"
+    title: "Utsyn"
+    file: tek17-13-8.md
+    status: fetched
+  - section: "13-9"
+    title: "Generelle krav om fukt"
+    file: tek17-13-9.md
+    status: fetched
+  - section: "13-10"
+    title: "Fukt fra grunnen"
+    file: tek17-13-10.md
+    status: fetched
+  - section: "13-11"
+    title: "Overvann"
+    file: tek17-13-11.md
+    status: fetched
+  - section: "13-12"
+    title: "Nedbør"
+    file: tek17-13-12.md
+    status: fetched
+  - section: "13-13"
+    title: "Fukt fra inneluft"
+    file: tek17-13-13.md
+    status: fetched
+  - section: "13-14"
+    title: "Byggfukt"
+    file: tek17-13-14.md
+    status: fetched
+  - section: "13-15"
+    title: "Våtrom og rom med vanninstallasjoner"
+    file: tek17-13-15.md
+    status: fetched
+  - section: "13-16"
+    title: "Rengjøring før bygningen tas i bruk"
+    file: tek17-13-16.md
+    status: fetched
+  - section: "14-1"
+    title: "Generelle krav"
+    file: tek17-14-1.md
+    status: fetched
+  - section: "14-2"
+    title: "Krav til energieffektivitet"
+    file: tek17-14-2.md
+    status: fetched
+  - section: "14-3"
+    title: "Minimumsnivå for energieffektivitet"
+    file: tek17-14-3.md
+    status: fetched
+  - section: "14-4"
+    title: "Krav til løsninger for energiforsyning"
+    file: tek17-14-4.md
+    status: fetched
+  - section: "14-5"
+    title: "Unntak og krav til særskilte tiltak"
+    file: tek17-14-5.md
+    status: fetched
+  - section: "15-1"
+    title: "Generelle krav til varme- og kjøleinstallasjoner"
+    file: tek17-15-1.md
+    status: fetched
+  - section: "15-2"
+    title: "Sentralvarmeinstallasjon"
+    file: tek17-15-2.md
+    status: fetched
+  - section: "15-3"
+    title: "Røykkanal og skorstein"
+    file: tek17-15-3.md
+    status: fetched
+  - section: "15-4"
+    title: "Varmepumpe- og kuldeinstallasjon"
+    file: tek17-15-4.md
+    status: fetched
+  - section: "15-5"
+    title: "Innvendig vanninstallasjon"
+    file: tek17-15-5.md
+    status: fetched
+  - section: "15-6"
+    title: "Innvendig avløpsinstallasjon"
+    file: tek17-15-6.md
+    status: fetched
+  - section: "15-7"
+    title: "Utvendig vannforsyningsanlegg med ledningsnett"
+    file: tek17-15-7.md
+    status: fetched
+  - section: "15-8"
+    title: "Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann"
+    file: tek17-15-8.md
+    status: fetched
+  - section: "15-9"
+    title: "Heiser"
+    file: tek17-15-9.md
+    status: fetched
+  - section: "15-10"
+    title: "Rom og sjakt for heis"
+    file: tek17-15-10.md
+    status: fetched
+  - section: "15-11"
+    title: "Fritt sikkerhetsrom for heis"
+    file: tek17-15-11.md
+    status: fetched
+  - section: "15-12"
+    title: "Løfteplattformer"
+    file: tek17-15-12.md
+    status: fetched
+  - section: "15-13"
+    title: "Rulletrapp og rullende fortau"
+    file: tek17-15-13.md
+    status: fetched
+  - section: "15-14"
+    title: "Trappeheiser"
+    file: tek17-15-14.md
+    status: fetched
+  - section: "15-15"
+    title: "Sammenhengen mellom løfteinnretninger og harmoniserte standarder"
+    file: tek17-15-15.md
+    status: fetched
+  - section: "16-1"
+    title: "Løfteinnretninger. Administrative bestemmelser"
+    file: tek17-16-1.md
+    status: fetched
+  - section: "16-2"
+    title: "Krav til sikkerhetskontrollør for utføring av periodisk sikkerhetskontroll"
+    file: tek17-16-2.md
+    status: fetched
+  - section: "16-3"
+    title: "Vilkår for å få godkjenning som sikkerhetskontrollør for heis for personer med yrkeskvalifikasjoner fra annen EØS-stat"
+    file: tek17-16-3.md
+    status: fetched
+  - section: "16-4"
+    title: "Midlertidig utøvelse av sikkerhetskontroll"
+    file: tek17-16-4.md
+    status: fetched
+  - section: "16-5"
+    title: "Språkkrav"
+    file: tek17-16-5.md
+    status: fetched
+  - section: "16-6"
+    title: "Installasjonsregister"
+    file: tek17-16-6.md
+    status: fetched
+  - section: "16-7"
+    title: "Administrativt samarbeid"
+    file: tek17-16-7.md
+    status: fetched
+  - section: "16-8"
+    title: "Prisregulering"
+    file: tek17-16-8.md
+    status: fetched
+  - section: "17-1"
+    title: "Klimagassregnskap fra materialer"
+    file: tek17-17-1.md
+    status: fetched
+  - section: "18-1"
+    title: "Ikrafttredelse"
+    file: tek17-18-1.md
+    status: fetched
+  - section: "18-2"
+    title: "Overgangsbestemmelser"
+    file: tek17-18-2.md
+    status: fetched
