@@ -475,6 +475,25 @@ fortsatt Fase 2B og 2C som gjenstående, og manglet info om ferdig arbeid.
 PICKUP_PROMPT.md med: (1) hva som ble gjort, (2) oppdatert status for
 oppgaven, (3) nye nøkkeltall, (4) eventuelle lessons learned.
 
+## 2026-03-18: Kildefiler bør matche hypergrafens granularitet
+
+**Problem:** Veiledningsfilene i `data/veileder/` er monolittiske (én fil
+per paragraf, f.eks. 670 linjer for sak10-4-1.md), men hypergrafen har
+21 sub-noder for samme paragraf. Splittingen skjer via regex i
+`build_hypergraph.py` ved build-time. Tre konsekvenser:
+
+1. Bestemmelse og veiledning er blandet i sub-nodenes `text_snippet`
+   uten markering — en leser kan ikke vite hva som er forskrift vs. tolkning
+2. Bokstavene mangler markdown-overskrifter — filen er flat tekst
+3. Endringer i én bokstav krever redigering av hele filen
+
+**Regel:** Når hypergrafen splitter en kilde i N sub-noder, bør
+kildefilene reflektere denne splittingen (1 fil per node). La
+filstrukturen definere splittingen — ikke regex-parsing.
+
+**Tillegg:** Bruk `> blockquote` for forskriftstekst slik at bestemmelse
+og veiledning kan skilles maskinelt.
+
 ## 2026-03-18: build_hypergraph.py må lese BÅDE law_sections og related
 
 **Problem:** Fase 2B splittet `related` → `law_sections` + `related` for
