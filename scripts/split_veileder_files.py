@@ -852,7 +852,7 @@ def split_generic_veil(
                 j -= 1
                 continue
             # Check if this line looks like bestemmelsestekst
-            if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ])', line):
+            if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ]|For\s+(tiltak|anlegg|eksisterende)\s)', line):
                 trail_start = j
                 j -= 1
             else:
@@ -860,11 +860,19 @@ def split_generic_veil(
         # Only strip if the block starts with a clear regulation marker
         if trail_start < len(raw_veil_lines):
             first_trail = raw_veil_lines[trail_start].strip()
-            if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ])', first_trail):
+            if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ]|For\s+(tiltak|anlegg|eksisterende)\s)', first_trail):
                 # Also strip preceding blank lines
                 while trail_start > 0 and not raw_veil_lines[trail_start - 1].strip():
                     trail_start -= 1
                 raw_veil_lines = raw_veil_lines[:trail_start]
+
+        # Strip trailing empty markdown headers (artifacts like "##\n")
+        while raw_veil_lines:
+            last = raw_veil_lines[-1].strip()
+            if not last or re.match(r'^#{1,6}\s*$', last):
+                raw_veil_lines.pop()
+            else:
+                break
 
         # For header-strategy sections, strip the duplicate header line
         if strategy == "headers" and raw_veil_lines:
@@ -907,7 +915,7 @@ def split_generic_veil(
                 if line.startswith("- "):
                     break
                 is_reg = bool(re.match(
-                    r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ])',
+                    r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ]|For\s+(tiltak|anlegg|eksisterende)\s)',
                     line
                 ))
                 if is_reg:
@@ -925,7 +933,7 @@ def split_generic_veil(
             # Verify the block starts with a regulation pattern
             if candidate_lines:
                 first = candidate_lines[0].strip()
-                if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ]|For tiltak |Oppføring)', first):
+                if re.match(r'^(\(\d+\)\s|[a-z]\)\s|[a-z]\.\s+[A-ZÆØÅ]|For\s+(tiltak|anlegg|eksisterende)\s|Oppføring)', first):
                     bestemmelse_from_file = "\n".join(candidate_lines).strip()
                 elif found_regulation:
                     # We found regulation lines but the block starts with

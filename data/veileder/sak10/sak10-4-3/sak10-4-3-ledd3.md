@@ -13,6 +13,10 @@ related:
 
 ## Brann- og eksplosjonsvernloven — unntak
 
+### Bestemmelse
+
+> For anlegg og konstruksjoner som anlegges etter bestemmelser gitt i eller med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) gjelder ikke reglene i plan- og bygningsloven kapitlene 22 (Godkjenning av foretak for ansvarsrett), 23 (Ansvar i byggesaker), 24 (Kvalitetssikring og kontroll med prosjektering og utførelse av tiltak) og 25 (Tilsyn). Unntakene omfatter også utbedring, utskiftning og reparasjon av slike anlegg og konstruksjoner, men ikke grunn- og terrengarbeider, herunder fundamentering. Øvrige regler gjelder så langt de passer.
+
 ### Veiledning
 
 Anlegg og konstruksjoner, herunder tanker, rørsystem og andre innretninger som omfattes av lov av 14. juni 2002 nr. 20 om vern mot brann og eksplosjon av ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) er unntatt fra reglene om godkjenning, ansvar, kvalitetssikring og kontroll, samt tilsyn i plan- og bygningsloven, men ikke fra søknadsplikt og saksbehandlingsreglene ellers, lovens kap. 20-21.

@@ -76,5 +76,3 @@ Trapperom som er rømningsvei, utføres som Tr 1, Tr 2 eller Tr 3 tilpasset ulik
 3) Dør fra mellomliggende rom til trapperom:
 
 - EI 2 60-CS a [B 60 S, med anslag og tettelist på alle sider]
-
-##
