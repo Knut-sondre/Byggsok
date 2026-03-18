@@ -1,22 +1,10 @@
-{'data:h-1-10-byggesaksdelen': [gen], 'data:lb-2020-19894': [gen], 'data:ot-prp-45-2007-2008': [
-    gen], 'data:prop-64-l-2020-2021': [gen], 'data:prop-99-l-2013-2014': [gen], 'dok:data:kdd-2010-': [
-    gen], 'dok:data:kdd-2010-10-2102-3': [gen], 'dok:data:kdd-2010-10-818-2': [gen],
-  'dok:data:kdd-2011-11-1161-2': [gen], 'dok:data:kdd-2014-14-1269-3': [gen], 'dok:data:kdd-2014-14-1518': [
-    gen], 'dok:data:kdd-2014-14-6652-2': [gen], 'dok:data:kdd-2014-14_1518': [gen],
-  'dok:data:kdd-2015-15-1439-2': [gen], 'dok:data:kdd-2015-15-3058-7': [gen], 'dok:data:kdd-2015-15-5579-2': [
-    gen], 'dok:data:kdd-2015-15-5686-3': [gen], 'dok:data:kdd-2016-16-4200-2': [gen],
-  'dok:data:kdd-2017-17-1530-2': [gen], 'dok:data:kdd-2017-17-5351-2': [gen], 'dok:data:kdd-2017-17_5351-2': [
-    gen], 'dok:data:kdd-2018-18-1556-2': [gen], 'dok:data:kdd-2018-18-3055-2': [gen],
-  'dok:data:kdd-2018-18-947-2': [gen], 'dok:data:kdd-2020-20-157-2': [gen], 'dok:data:kdd-2020-20-4715-3': [
-    gen], 'dok:data:kdd-2021-21-4304-2': [gen], 'dok:data:kdd-2021-21-4861-2': [gen],
-  'dok:data:kdd-2021-21-5812-2': [gen], 'dok:data:kdd-2022-22-1943-2': [gen], 'dok:data:kdd-2022-22-4185-2': [
-    gen], 'dok:data:kdd-2022-22-4570-2': [gen], 'dok:data:kdd-2022-22-5989-2': [gen],
-  'dok:data:kdd-2022-22-6544-2': [gen], 'dok:data:kdd-2022-22-6880-2': [gen], 'dok:data:kdd-2023-23-1848': [
-    gen], 'dok:data:kdd-2023-23-2527': [gen], 'dok:data:kdd-2023-23-2680-2': [gen],
-  'dok:data:kdd-2023-23-4274-3': [gen], 'dok:data:kdd-2023-23-4597-2': [gen], 'dok:data:kdd-2023-23-5591-2': [
-    gen], 'dok:data:kdd-2023-23_1848': [gen], 'dok:data:kdd-2023-23_2527': [gen],
-  'dok:data:kdd-2024-24-2555': [gen], 'dok:data:kdd-2024-24_2555': [gen], 'dok:data:sak10-id2609601': [
-    gen], 'dok:data:sak10-id2917905': [gen], 'dok:data:sak10-id2960743': [gen], 'dok:data:sak10-id3077778': [
-    gen], 'dok:data:somb-2009-1336': [gen], 'dok:data:somb-2009-1939': [gen], 'dok:data:somb-2010-2416': [
-    gen], 'dok:data:somb-2017-2757': [gen], 'dok:data:somb-2017-760': [gen], 'lov:pbl§12-4': [
-    gen]}
+{'data:h-1-10-byggesaksdelen': [gen], 'data:lb-2020-19894': [gen], 'data:ot-prp-45-2007-2008': [gen], 'data:prop-64-l-2020-2021': [gen], 'data:prop-99-l-2013-2014': [ledd2], 'dok:data:kdd-2010-': [gen],
+  'dok:data:kdd-2010-10-2102-3': [gen], 'dok:data:kdd-2010-10-818-2': [gen], 'dok:data:kdd-2011-11-1161-2': [ledd4], 'dok:data:kdd-2014-14-1269-3': [ledd5], 'dok:data:kdd-2014-14-1518': [ledd5], 'dok:data:kdd-2014-14-6652-2': [
+    gen], 'dok:data:kdd-2014-14_1518': [ledd5], 'dok:data:kdd-2015-15-1439-2': [gen], 'dok:data:kdd-2015-15-3058-7': [gen], 'dok:data:kdd-2015-15-5579-2': [gen], 'dok:data:kdd-2015-15-5686-3': [ledd2],
+  'dok:data:kdd-2016-16-4200-2': [ledd4], 'dok:data:kdd-2017-17-1530-2': [gen], 'dok:data:kdd-2017-17-5351-2': [ledd5], 'dok:data:kdd-2017-17_5351-2': [ledd5], 'dok:data:kdd-2018-18-1556-2': [ledd5], 'dok:data:kdd-2018-18-3055-2': [
+    gen], 'dok:data:kdd-2018-18-947-2': [gen], 'dok:data:kdd-2020-20-157-2': [ledd9], 'dok:data:kdd-2020-20-4715-3': [gen], 'dok:data:kdd-2021-21-4304-2': [ledd5, ledd4], 'dok:data:kdd-2021-21-4861-2': [
+    gen], 'dok:data:kdd-2021-21-5812-2': [gen], 'dok:data:kdd-2022-22-1943-2': [gen], 'dok:data:kdd-2022-22-4185-2': [gen], 'dok:data:kdd-2022-22-4570-2': [gen], 'dok:data:kdd-2022-22-5989-2': [ledd5],
+  'dok:data:kdd-2022-22-6544-2': [gen], 'dok:data:kdd-2022-22-6880-2': [gen], 'dok:data:kdd-2023-23-1848': [ledd2], 'dok:data:kdd-2023-23-2527': [gen], 'dok:data:kdd-2023-23-2680-2': [gen], 'dok:data:kdd-2023-23-4274-3': [
+    ledd8], 'dok:data:kdd-2023-23-4597-2': [gen], 'dok:data:kdd-2023-23-5591-2': [gen], 'dok:data:kdd-2023-23_1848': [ledd2], 'dok:data:kdd-2023-23_2527': [gen], 'dok:data:kdd-2024-24-2555': [ledd5], 'dok:data:kdd-2024-24_2555': [
+    ledd5], 'dok:data:sak10-id2609601': [gen], 'dok:data:sak10-id2917905': [ledd1], 'dok:data:sak10-id2960743': [gen], 'dok:data:sak10-id3077778': [gen], 'dok:data:somb-2009-1336': [gen], 'dok:data:somb-2009-1939': [
+    gen], 'dok:data:somb-2010-2416': [gen], 'dok:data:somb-2017-2757': [ledd1], 'dok:data:somb-2017-760': [gen], 'lov:pbl§12-4': [gen]}
