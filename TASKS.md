@@ -315,51 +315,32 @@ Samme som TEK17, men for byggesaksforskriften.
 
 ---
 
-## Metadata-berikelse for alle dokumenttyper [Høy prioritet]
+## Metadata-berikelse
 
-> **Standardfil:** `data/FRONTMATTER_TEMPLATES.md`
-> **Mål:** Alle dokumenter har komplett, konsistent frontmatter
-> som muliggjør presis graftraversering og søk.
-> **Status:** Fase 2A-2C ferdig (sesjon 26-28). Fase 2D gjenstår.
+### Veiledning (Fase 2A) — ✅ AVKLART (sesjon 27)
 
-### Bakgrunn
+Analyse viste at ekstra frontmatter-felt (`summary`, `concepts`, `topics`,
+`law_sections`, `llm_enriched`) **ikke påvirker søkekvalitet** for veiledning:
 
-Metadata-audit (sesjon 26) avdekket systematiske hull.
-Fase 2A-2C er nå ferdigstilt (sesjon 26-28).
+- Hypergrafen bruker `related` (ikke `law_sections`) for §-kobling
+- Regex-deteksjon i `_process_directory()` fanger themes/concepts fra body-tekst
+- `summary` lagres i node men leses aldri av query engine
 
-### Frontmatter-standard
+Feltene fjernet fra alle 200 veiledningsfiler. Minimal standard beholdt:
+`id`, `type`, `title`, `short_title`, `source_url`, `source_name`,
+`date`, `status`, `related`.
 
-Se `data/FRONTMATTER_TEMPLATES.md` for komplett standard med:
-- Kjernefelt (obligatoriske for alle typer)
-- Koblingsfelter (`law_sections` vs `related` — viktig distinksjon)
-- Type-spesifikke felt
-- Kvalitetskrav og valideringsregler
+### Rettspraksis, forarbeider, rundskriv (Fase 2B+2C) — ✅ FERDIG (sesjon 28)
 
-### Fase 2A: Veiledning TEK17 + SAK10 (200 filer) — ✅ FERDIG (sesjon 26-27)
+For disse typene er `law_sections` reelt nyttig — splittet fra `related`:
 
-Alle 200 filer beriket med 8 nye felt (`short_title`, `summary`, `topics`,
-`concepts`, `source_name`, `last_verified`, `status`, `law_sections`).
-
-### Fase 2B: Rettspraksis (54 filer) — ✅ FERDIG (sesjon 28)
-
-- `related` → `law_sections` (alle ratio decidendi §§)
-- `concepts` ekstrahert fra conclusions/body
-- 13 year-only datoer fikset til `YYYY-01-01`
+- **54 rettspraksis**: `related` → `law_sections` (ratio decidendi §§),
+  `concepts` lagt til, 13 year-only datoer fikset
+- **8 forarbeider**: §-refs → `law_sections`, dok-refs → `related`, `concepts` lagt til
+- **21 rundskriv**: §-refs → `law_sections`, `concepts` lagt til
+- **Bugfix**: `build_hypergraph.py` linje 1225 leser nå `law_sections` + `related`
+  (tidligere bare `related`, noe som ga Eckhoff-regresjon 3.46→3.15)
 - Script: `scripts/enrich_metadata_2bc.py`
-
-### Fase 2C: Forarbeider (8) + Rundskriv (21) — ✅ FERDIG (sesjon 28)
-
-- Forarbeider: §-refs → `law_sections`, dok-refs → `related`, `concepts` lagt til
-- Rundskriv: §-refs → `law_sections`, `concepts` lagt til
-- Bugfix: `build_hypergraph.py` linje 1225 leser nå `law_sections` + `related`
-
-### Fase 2D: KDD (368 filer) + Sivilombudet (259 filer)
-
-**Hull:**
-- KDD: mangler `concepts`, datoformat varierer
-- Sivilombudet: best metadata, men review av `concepts`-dekning
-
-**Status:** Ikke startet
 
 ---
 

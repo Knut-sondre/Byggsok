@@ -10,7 +10,7 @@
 Vi jobber med Byggsok — en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 15-27)
+## Hva er gjort (sesjon 15-28)
 
 ### DiBK-veiledninger integrert (sesjon 15-17)
 200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert som
@@ -33,10 +33,13 @@ classify_source_priority() avgjør når forskrift er primærkilde.
 172 veiledningsnoder → 22 noder. 38 paragrafer splittet totalt.
 42 utflatede tabeller konvertert til markdown pipe-format.
 
-### Metadata-berikelse Fase 2A (sesjon 26-27) ✅
-200 veiledningsfiler (TEK17 + SAK10) beriket med frontmatter:
-short_title, summary, topics, concepts, source_name, last_verified,
-status, law_sections. Standardisert i data/FRONTMATTER_TEMPLATES.md.
+### Metadata-berikelse veiledning — AVKLART (sesjon 26-27)
+Analyse viste at ekstra frontmatter-felt (summary, concepts, topics,
+law_sections, llm_enriched) IKKE påvirker søkekvalitet for veiledning.
+Hypergrafen bruker `related` for kobling, og regex-deteksjon fanger
+themes/concepts fra body-tekst. Feltene ble fjernet fra 200 veiledningsfiler.
+Minimal standard: id, type, title, short_title, source_url, source_name,
+date, status, related.
 
 ### Metadata-berikelse Fase 2B+2C (sesjon 28) ✅
 83 filer beriket med `law_sections`, `concepts`, datofikser:
@@ -48,6 +51,10 @@ status, law_sections. Standardisert i data/FRONTMATTER_TEMPLATES.md.
 - **Bugfix**: build_hypergraph.py leser nå `law_sections` + `related`
   for rettspraksis/forarbeider/rundskriv (linje 1225-1228)
 - Script: `scripts/enrich_metadata_2bc.py`
+
+**NB:** For rettspraksis/forarbeider/rundskriv er `law_sections`-splitting
+reelt nyttig — i motsetning til veiledning. Bugfixen i build_hypergraph.py
+sikrer at feltet faktisk brukes for grafkobling.
 
 ### Nåværende nøkkeltall
 - Noder: 2343, Hyperkanter: 1477, Paragraph index: 780
@@ -66,9 +73,9 @@ status, law_sections. Standardisert i data/FRONTMATTER_TEMPLATES.md.
 
 ---
 
-## OPPGAVE 1A (DELVIS GJORT): Fikse eksisterende splitting
+## GJENSTÅENDE OPPGAVER
 
-### Dokumentklassifisering til bokstaver — GJENSTÅR
+### Dokumentklassifisering til bokstaver
 De fleste mapping-filer har alle docs mappet til `[gen]`. Prioritert:
 1. SAK10 §4-3 (18 docs, alle gen) — Unntak fra krav
 2. SAK10 §8-1 (52 docs, alle gen) — Ferdigattest
@@ -78,23 +85,10 @@ De fleste mapping-filer har alle docs mappet til `[gen]`. Prioritert:
 
 Totalt 204 dokumenter som trenger LLM-reklassifisering.
 
-### Hyperkanter for sub-noder — GJENSTÅR
+### Hyperkanter for sub-noder
 Sub-noder er kun i paragraph_index, ikke i hyperedges.
 
----
-
-## OPPGAVE 2: Metadata-berikelse — STATUS
-
-| Fase | Filer | Status |
-|------|-------|--------|
-| 2A: Veiledning TEK17+SAK10 | 200 | ✅ FERDIG (sesjon 26-27) |
-| 2B: Rettspraksis | 54 | ✅ FERDIG (sesjon 28) |
-| 2C: Forarbeider + Rundskriv | 29 | ✅ FERDIG (sesjon 28) |
-| 2D: KDD + Sivilombudet | 627 | GJENSTÅR — mangler `concepts`, datoformat |
-
----
-
-## OPPGAVE 3 (BAKGRUNN): Andre rettskilder
+### Andre rettskilder
 
 ### Prop. 115 L (2024-2025) — 48 endrede PBL-paragrafer
 Nyeste lovendring (vedtatt juni 2025). Helt fraværende.
@@ -118,6 +112,8 @@ Gratis kommentarutgave. Blokkert av proxy i cloud-miljø.
 | data/FRONTMATTER_TEMPLATES.md | Frontmatter-standard for alle dokumenttyper |
 | data/veileder/sak10/ | 101 veiledningsfiler |
 | data/veileder/tek17/ | 133 veiledningsfiler (komplett) |
+| data/*_bokstav_mapping.yaml | 18 mapping-filer for dok→bokstav |
+| data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 
 ## Lessons learned (sesjon 15-28)
 
@@ -132,4 +128,7 @@ Gratis kommentarutgave. Blokkert av proxy i cloud-miljø.
 9. **build_hypergraph.py må lese BÅDE `law_sections` og `related`** —
    Fase 2B avdekket at process_data_tree() bare leste `related`,
    noe som ga Eckhoff-regresjon (3.46→3.15) til bugfixen ble lagt inn.
+10. **Metadata-felt for veiledning påvirker ikke søk** — summary, concepts,
+    topics i frontmatter brukes ikke av query engine. Bare `related` teller.
+    Men for rettspraksis/forarbeider/rundskriv er `law_sections` reelt nyttig.
 ```
