@@ -315,22 +315,32 @@ Samme som TEK17, men for byggesaksforskriften.
 
 ---
 
-## Metadata-berikelse — ✅ AVKLART (sesjon 27)
+## Metadata-berikelse
 
-Analyse i sesjon 27 viste at feltene `summary`, `concepts`, `topics`,
-`law_sections`, `llm_enriched`, `enrichment_version` og `last_verified`
-**ikke påvirker søkekvalitet**:
+### Veiledning (Fase 2A) — ✅ AVKLART (sesjon 27)
+
+Analyse viste at ekstra frontmatter-felt (`summary`, `concepts`, `topics`,
+`law_sections`, `llm_enriched`) **ikke påvirker søkekvalitet** for veiledning:
 
 - Hypergrafen bruker `related` (ikke `law_sections`) for §-kobling
 - Regex-deteksjon i `_process_directory()` fanger themes/concepts fra body-tekst
 - `summary` lagres i node men leses aldri av query engine
 
-**Beslutning:** Feltene fjernet fra alle 200 veiledningsfiler. Rebuild ga
-identisk hypergraf (2343 noder, 1477 kanter). Minimal frontmatter-standard
-beholdt: `id`, `type`, `title`, `short_title`, `source_url`, `source_name`,
+Feltene fjernet fra alle 200 veiledningsfiler. Minimal standard beholdt:
+`id`, `type`, `title`, `short_title`, `source_url`, `source_name`,
 `date`, `status`, `related`.
 
-Denne oppgaven er **lukket** — ikke gjenstående arbeid.
+### Rettspraksis, forarbeider, rundskriv (Fase 2B+2C) — ✅ FERDIG (sesjon 28)
+
+For disse typene er `law_sections` reelt nyttig — splittet fra `related`:
+
+- **54 rettspraksis**: `related` → `law_sections` (ratio decidendi §§),
+  `concepts` lagt til, 13 year-only datoer fikset
+- **8 forarbeider**: §-refs → `law_sections`, dok-refs → `related`, `concepts` lagt til
+- **21 rundskriv**: §-refs → `law_sections`, `concepts` lagt til
+- **Bugfix**: `build_hypergraph.py` linje 1225 leser nå `law_sections` + `related`
+  (tidligere bare `related`, noe som ga Eckhoff-regresjon 3.46→3.15)
+- Script: `scripts/enrich_metadata_2bc.py`
 
 ---
 
