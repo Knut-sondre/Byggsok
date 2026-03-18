@@ -489,11 +489,24 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
                 for hint in pbl_sec_hints[sec_num]:
                     lines.append(hint)
 
-            # Add bokstav sub-section hints for long sections
-            bokstav_info = _SECTION_BOKSTAV_HINTS.get(f"{law_id}:{sec_num}")
-            if bokstav_info:
-                for letter, desc in bokstav_info.items():
-                    lines.append(f"    {letter}) {desc}")
+            # Add bokstav sub-section hints with selectable IDs
+            # Dynamic: from hypergraph sub-nodes (covers all 39 sections)
+            section_id = f"lov:{law_id}§{sec_num}"
+            dyn_hints = _load_bokstav_hints().get(section_id, [])
+            if dyn_hints:
+                for bokstav, title, sub_id in dyn_hints:
+                    lines.append(f"    {bokstav}) {title}  → ID: {sub_id}")
+            else:
+                # Fallback: static hints for sections not yet in hypergraph
+                bokstav_info = _SECTION_BOKSTAV_HINTS.get(
+                    f"{law_id}:{sec_num}"
+                )
+                if bokstav_info:
+                    for letter, desc in bokstav_info.items():
+                        sub_id_s = f"lov:{law_id}§{sec_num}-{letter}"
+                        lines.append(
+                            f"    {letter}) {desc}  → ID: {sub_id_s}"
+                        )
         lines.append("")
 
     return "\n".join(lines)
@@ -776,6 +789,57 @@ def _load_hierarchy() -> dict | None:
         return None
 
 
+_HYPERGRAPH_CACHE: dict | None = None
+
+
+def _load_hypergraph() -> dict | None:
+    """Load and cache hypergraph.json.  Returns None on failure."""
+    global _HYPERGRAPH_CACHE
+    if _HYPERGRAPH_CACHE is not None:
+        return _HYPERGRAPH_CACHE
+    hg_path = Path(__file__).resolve().parent.parent / "hypergraph.json"
+    if not hg_path.exists():
+        return None
+    try:
+        with open(hg_path, encoding="utf-8") as f:
+            _HYPERGRAPH_CACHE = json.load(f)
+        return _HYPERGRAPH_CACHE
+    except (json.JSONDecodeError, OSError):
+        return None
+
+
+def _load_bokstav_hints() -> dict[str, list[tuple[str, str, str]]]:
+    """Build bokstav hints from hypergraph sub-nodes.
+
+    Returns:
+        {section_id: [(bokstav, title, sub_node_id), ...]}
+        e.g. {"lov:pbl§20-1": [("a", "oppføring, tilbygg, ...", "lov:pbl§20-1-a"), ...]}
+    """
+    hg = _load_hypergraph()
+    if not hg:
+        return {}
+
+    nodes_by_id = {n["id"]: n for n in hg.get("nodes", [])}
+    result: dict[str, list[tuple[str, str, str]]] = {}
+
+    for node in hg["nodes"]:
+        subs = node.get("sub_nodes", [])
+        if not subs or node.get("type") != "law_section":
+            continue
+        nid = node["id"]
+        entries = []
+        for sub_id in subs:
+            sub = nodes_by_id.get(sub_id, {})
+            bokstav = sub.get("bokstav", "")
+            title = sub.get("title", sub.get("label", ""))
+            if bokstav and title:
+                entries.append((bokstav, title, sub_id))
+        if entries:
+            result[nid] = entries
+
+    return result
+
+
 def _build_hierarchy_indexes(hierarchy: dict) -> tuple[dict, dict, dict]:
     """Build lookup tables from the hierarchy data.
 
@@ -913,13 +977,27 @@ def build_section_context() -> str:
 
 
 def _valid_section_ids() -> set[str]:
-    """Build a set of all valid section IDs from structure files."""
+    """Build a set of all valid section IDs from structure files.
+
+    Also includes bokstav sub-node IDs from the hypergraph (e.g.
+    ``lov:pbl§20-1-k``) so that classifiers can target specific
+    sub-paragraphs instead of only the parent paragraph.
+    """
     ids: set[str] = set()
     for law_id in ("pbl", "sak10", "tek17"):
         data = _load_structure(law_id)
         for ch in data.get("chapters", {}).values():
             for sec_num in ch.get("sections", {}):
                 ids.add(f"lov:{law_id}§{sec_num}")
+
+    # Add bokstav sub-node IDs from the hypergraph
+    hg = _load_hypergraph()
+    if hg:
+        for node in hg.get("nodes", []):
+            for sub_id in node.get("sub_nodes", []):
+                if sub_id.startswith("lov:"):
+                    ids.add(sub_id)
+
     return ids
 
 
@@ -953,7 +1031,7 @@ def _parse_response(text: str, valid_ids: set[str]) -> list[str]:
         if sid in valid_ids and sid not in result:
             result.append(sid)
 
-    return result[:5]
+    return result[:8]
 
 
 VALID_THEMES = [

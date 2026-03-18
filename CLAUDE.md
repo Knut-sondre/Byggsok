@@ -82,11 +82,14 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    # Steg 2: Hent berikede §§ for valgte kapitler (~500-800 tokens)
    section_detail = build_section_detail([("pbl", 1), ("pbl", 12)])
 
-   # Les section_detail og velg 1-8 spesifikke paragrafer.
-   # Hver § vises med tittel, kryssreferanser og nøkkelord.
+   # Les section_detail og velg 1-8 spesifikke paragrafer ELLER
+   # bokstav-undernoder. For brede §§ som §20-1 og SAK10 §4-1 vises
+   # bokstaver med valgbare IDer (f.eks. lov:pbl§20-1-k for
+   # terrenginngrep). BRUK ALLTID bokstav-ID når spørsmålet passer
+   # en spesifikk bokstav — dette gir mye bedre presisjon i søket.
 
    # Steg 2b: Bestem kildeprioritering
-   section_ids = parse_classification('["lov:sak10§4-1", "lov:pbl§20-5"]')
+   section_ids = parse_classification('["lov:pbl§20-1-k", "lov:sak10§4-1-f"]')
    priority = classify_source_priority(section_ids)
    # priority["forskrift_primary"] = True → forskrift + veiledning er hovedkilden
    # priority["include_guidance"] = True → kun True når forskrift er primær
@@ -119,7 +122,13 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
    **Steg 2** viser alle §§ i de valgte kapitlene med titler,
    kryssreferanser (§-refs fra lovteksten) og nøkkelord (f.eks.
-   «vesentlige virkninger», «plankrav»). Her velger du spesifikke §§.
+   «vesentlige virkninger», «plankrav»). For brede paragrafer
+   (§ 20-1, SAK10 § 4-1 m.fl.) vises også bokstav-undernoder
+   med valgbare IDer. **Foretrekk alltid bokstav-ID** fremfor
+   hele paragrafen når spørsmålet passer en spesifikk bokstav.
+   F.eks. `lov:pbl§20-1-k` (terrenginngrep) istedenfor `lov:pbl§20-1`
+   (alle søknadspliktige tiltak). Dette reduserer kandidatpoolen
+   dramatisk (f.eks. 7 dokumenter vs. 257).
 
    **Steg 2b** analyserer de klassifiserte §§ med
    `classify_source_priority()` og avgjør om SAK10/TEK17 er

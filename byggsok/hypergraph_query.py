@@ -1959,6 +1959,7 @@ class HypergraphQuery:
                 ", ".join(sub_node_expansion[:5]),
             )
 
+
         # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
             expanded_ids, theme_ids, keywords=None, limit=999,
