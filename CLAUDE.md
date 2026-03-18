@@ -27,6 +27,15 @@ Når du starter en ny sesjon, les alltid:
    sesjon med riktig kontekst. Brukes ved sesjonsbytte.
 3. **`tasks/lessons.md`** — Lessons learned. Unngå kjente feil.
 
+### Avslutning — oppdater ALLTID disse filene etter utført arbeid
+
+Etter at en oppgave er ferdigstilt og committet, oppdater ALLTID:
+
+1. **`PICKUP_PROMPT.md`** — Oppdater med: hva som ble gjort, ny status,
+   oppdaterte nøkkeltall, nye lessons learned.
+2. **`TASKS.md`** — Marker oppgaven som ferdig, oppdater metrikker.
+3. **`tasks/lessons.md`** — Legg til nye lessons learned hvis relevant.
+
 ### Nøkkeltall
 
 | Metrikk | Verdi |
