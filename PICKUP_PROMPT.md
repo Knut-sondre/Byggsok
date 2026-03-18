@@ -56,12 +56,19 @@ date, status, related.
 reelt nyttig — i motsetning til veiledning. Bugfixen i build_hypergraph.py
 sikrer at feltet faktisk brukes for grafkobling.
 
+### Dokumentklassifisering av 87 gen→bokstav (sesjon 29)
+- 87 docs reklassifisert fra [gen] til spesifikke bokstaver i 6 target-filer
+- classify_gen_to_bokstav.py med tiered keywords (strong/normal/weak)
+- Manuell verifisering av edge cases (hr-2022-234-a, DiBK-veiledninger)
+- Eckhoff 3.52→3.46 (forventet presisjon-vs-bredde trade-off)
+
 ### Nåværende nøkkeltall
 - Noder: 2343, Hyperkanter: 1477, Paragraph index: 780
 - Guidance-noder: 356 splittet + 190 usplittet = 546
 - Eckhoff snittdybde: 3.46
 - §§ med ≥3 kildetyper: 65.4%
 - §§ med 6 kildetyper: 51, med 7 kildetyper: 19
+- Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
 
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
@@ -75,15 +82,18 @@ sikrer at feltet faktisk brukes for grafkobling.
 
 ## GJENSTÅENDE OPPGAVER
 
-### Dokumentklassifisering til bokstaver
-De fleste mapping-filer har alle docs mappet til `[gen]`. Prioritert:
-1. SAK10 §4-3 (18 docs, alle gen) — Unntak fra krav
-2. SAK10 §8-1 (52 docs, alle gen) — Ferdigattest
-3. SAK10 §5-4 (32 docs, alle gen) — Søknadsdokumentasjon
-4. TEK17 §1-2 (55 docs, alle gen) — Virkeområde
-5. TEK17 §7-2/§7-3 (47 docs, alle gen) — Sikkerhetsklasser
+### Dokumentklassifisering til bokstaver ✅ Delvis ferdig (sesjon 29)
+87 av 204 docs reklassifisert fra [gen] til spesifikke bokstaver:
+- SAK10 §4-3: 13 spesifikke (vindkraft→c, reindrift→h, veganlegg→a)
+- SAK10 §8-1: 31 spesifikke (ferdigattest→ledd1, brukstillatelse→ledd3)
+- SAK10 §5-4: 21 spesifikke (nabovarsling→n, naturfare→g, vann/avløp→j)
+- TEK17 §1-2: 20 spesifikke (midlertidige→ledd5, fritidsbolig→ledd2)
+- TEK17 §7-2: 0 spesifikke (alle genuint gen — for brede §28-1-docs)
+- TEK17 §7-3: 2 spesifikke (kvikkleire→ledd2)
 
-Totalt 204 dokumenter som trenger LLM-reklassifisering.
+117 docs beholdt som gen (genuint tverrgående eller for brede).
+Script: `scripts/classify_gen_to_bokstav.py`
+Gjenstår: 501 gen-docs i 39 mapping-filer totalt (inkl. andre §§).
 
 ### Hyperkanter for sub-noder
 Sub-noder er kun i paragraph_index, ikke i hyperedges.

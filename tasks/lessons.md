@@ -491,3 +491,35 @@ all_refs = list(law_section_refs) + [r for r in related_refs if r not in law_sec
 
 **Regel:** Når du endrer frontmatter-feltstruktur, ALLTID sjekk at
 build_hypergraph.py og andre konsumenter leser de nye feltnavnene.
+
+## 2026-03-18: Generiske keywords gir falske klassifiseringer
+
+**Problem:** Første versjon av classify_gen_to_bokstav.py brukte keywords som
+"vei", "bru", "tunnel", "konsesjon", "avstand", "eiendom", "konstruksjon" som
+matchet mange norske juridiske tekster uavhengig av kontekst. SAK10 §4-3 fikk
+18/18 docs klassifisert — alle feil, fordi "veg" (vei) forekommer i de fleste
+byggesaksdokumenter.
+
+**Løsning:** Tiered keyword system med strong (3.0), normal (1.5), weak (0.5)
+vekter og minimum score-threshold per seksjon. Eksempel:
+- Strong: "veglov", "statens vegvesen" → spesifikke for §4-3(a)
+- Weak: "vei", "tunnel" → bare supplement til sterkere signaler
+- Threshold §4-3: 4.0 (høy, fordi sektorlovgivning krever presisjon)
+
+**Regel:** Ved keyword-klassifisering, bruk tiered keywords. Generiske ord
+(under 6 tegn, eller vanlige juridiske termer) bør bare være weak (0.5).
+Klassifiser konservativt — gen er bedre enn feil bokstav.
+
+## 2026-03-18: Gen→bokstav gir liten Eckhoff-regresjon — forventet
+
+**Problem:** Reklassifisering fra gen til spesifikke bokstaver ga Eckhoff
+3.52→3.46 (-0.06). Gen-docs er koblet til parent + alle sub-noder, mens
+spesifikke docs bare kobles til 1-2 sub-noder.
+
+**Årsak:** Eckhoff-dybde måler "hvor mange kildetyper dekker hver §". Når et
+dokument flyttes fra gen (dekker 5+ sub-noder) til en spesifikk bokstav
+(dekker 1 sub-node), mister de andre sub-nodene en kildetype.
+
+**Regel:** Aksepter liten Eckhoff-regresjon ved presisjonsforbedringer.
+Søkekvalitet (finne riktig doc for spesifikt spørsmål) er viktigere enn
+bred dekning per §.
