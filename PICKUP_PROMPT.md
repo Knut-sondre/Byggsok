@@ -70,6 +70,16 @@ sikrer at feltet faktisk brukes for grafkobling.
 - §§ med 6 kildetyper: 51, med 7 kildetyper: 19
 - Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
 
+### Bokstav-nivå klassifisering i classifier.py (sesjon 30)
+- Dynamisk bokstav-hints fra hypergraph.json (erstatter statisk dict)
+- `_valid_section_ids()` inkluderer sub-node IDs (§20-1-k etc.)
+- `build_section_detail()` viser bokstav-valg med IDs
+- Benchmark: `tests/test_bokstav_precision.py` — 6 cases, 3 strategier
+  - Presis (bokstav-ID) vinner 4/6 cases, 46% recall vs bred 33%
+  - Parent-fallback vinner 0/6, tilfører støy — revertert
+  - Case 2 (garasje) og 4 (riving): bred vinner pga docs koblet til
+    parent, ikke sub-node. **RE-TEST NÅR hypergraf-koblinger er fikset**
+
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
    sub-noder har kun veiledning, ingen reelle dokumenter.
@@ -77,6 +87,11 @@ sikrer at feltet faktisk brukes for grafkobling.
    mappet til `gen` istedenfor spesifikke bokstaver.
 3. **0 hyperkanter refererer sub-noder** — Koblinger kun via
    paragraph_index, ikke via edges.
+4. **Bokstav-presisjon blokkert av manglende sub-node-koblinger** —
+   DiBK-veiledning §4-1-a er koblet til §4-1 (parent), ikke §4-1-a.
+   Riving-docs koblet til §20-1, ikke §20-1-e. Når disse fikses,
+   re-kjør `python tests/test_bokstav_precision.py -v` for å
+   verifisere at presis+parent kan droppes permanent.
 
 ---
 

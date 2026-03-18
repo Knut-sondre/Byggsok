@@ -430,6 +430,19 @@ kategorien. Kan delvis automatiseres via `law_sections` → tema-inferens.
 
 ## Søk og rangering
 
+### Bokstav-presisjon re-test [Etter sub-node-koblinger er fikset]
+
+Benchmark `tests/test_bokstav_precision.py` viser at presis bokstav-ID
+(§20-1-k) slår bred (§20-1) i 4/6 cases (46% vs 33% recall). Men case
+2 (garasje) og 4 (riving) taper fordi docs er koblet til parent, ikke
+sub-node. Parent-fallback i resolve_question_broad() testet og forkastet
+(vinner 0/6, tilfører støy).
+
+- [ ] Fiks hypergraf-koblinger: DiBK §4-1-a → sub-node, riving-docs → §20-1-e
+- [ ] Re-kjør `python tests/test_bokstav_precision.py -v`
+- [ ] Hvis presis vinner 6/6: fjern statisk `_SECTION_BOKSTAV_HINTS` fra classifier.py
+- [ ] Vurder om parent-fallback trengs etter koblings-fiks
+
 ### Rettskildehierarki i query-engine [Middels prioritet]
 
 Klassifisereren har hierarki-hint (SAK10/TEK17 → PBL), men
@@ -513,6 +526,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | DiBK-veiledninger (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) | 2026-03-17 |
 | SAK10 §4-1 bokstav-splitting (21 guidance-noder, guidance-injeksjon) | 2026-03-17 |
 | Dokumentklassifisering 87 docs gen→bokstav (6 §§, classify script) | 2026-03-18 |
+| Bokstav-nivå klassifisering i classifier.py (dynamisk hints, benchmark) | 2026-03-18 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
 ---
