@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 26 — Splitting og klassifisering
+# Pickup-prompt: Sesjon 27 — Metadata-berikelse
 
 > Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -151,23 +151,26 @@ Grundig regex-søk i sesjon 24 identifiserte alle gjenstående tilfeller.
 
 ---
 
-## OPPGAVE 2: Strukturer alle forskriftsfiler med metadata
+## OPPGAVE 2: Metadata-berikelse for alle dokumenttyper
 
-### Bakgrunn
-Etter at veiledningsfilene er komplett og splitting av
-lange filer er gjort, bør forskriftsfiler i
-`data/incoming/dibk-sak10/` og `data/incoming/dibk-tek17/` struktureres
-med rik metadata for optimal matching mot brukerspørsmål.
+> **Standardfil:** `data/FRONTMATTER_TEMPLATES.md`
+> **Status:** Oppstartet sesjon 26
 
-### Metadata per fil
-Hver fil skal ha YAML-frontmatter med minimum:
-temaord (5-10), konsepter (3-8), relaterte_paragrafer, brukerscenarier (2-3).
+### Metadata-hull identifisert (sesjon 26)
+- Veiledning (200 filer): bare 6 av 15 felt utfylt — mangler summary, topics, concepts, law_sections m.fl.
+- Rettspraksis (54): mangler `law_sections` (kun `related`), `concepts`, 13 datoer bare årstall
+- Forarbeider (8): mangler `law_sections`, `concepts`
+- Rundskriv (21): mangler `law_sections`, `concepts`
+- KDD (368): mangler `concepts`, varierende datoformat
+- Sivilombudet (259): best metadata, trenger review
 
-### Prioritering
-1. TEK17 kap. 12-15 (nylig lagt til, mangler metadata)
-2. SAK10 kap. 4 (søknadsplikt — høyest brukertrafikk)
-3. SAK10 kap. 5, 8 (søknad, ferdigattest)
-4. Resten av SAK10 og TEK17
+### Prioritert rekkefølge
+1. **Fase 2A:** Veiledning TEK17 + SAK10 (200 filer) — START HER
+   - Legg til: `short_title`, `summary`, `topics`, `concepts`, `source_name`, `last_verified`, `status`, `law_sections`
+   - Prioriter: SAK10 kap. 4 → kap. 5, 8 → TEK17 kap. 11-12 → resten
+2. **Fase 2B:** Rettspraksis (54 filer) — splitt `related` → `law_sections` + `related`
+3. **Fase 2C:** Forarbeider + Rundskriv (29 filer)
+4. **Fase 2D:** KDD + Sivilombudet (627 filer)
 
 ---
 
