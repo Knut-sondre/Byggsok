@@ -34,24 +34,24 @@ filene flyttes over i samme prosess — ingen separat kopiering nødvendig.
 | 1 | §2-1 | 4 | 100 | bokstav | a, b, c, intro |
 | 2 | §3-1 | 6 | 119 | bokstav | a, b, c, d, e, intro |
 | 3 | §3-2 | 5 | 74 | ledd | intro, ledd1, ledd2, ledd2-a, ledd2-b |
-| 4 | §4-1 | 21 | 666 | ledd+bokstav | a, b, c, d, e1-e5, f1-f10, ledd2-ledd4, intro |
+| 4 | §4-1 | 21 | 666 | ledd+bokstav | intro, a-d, e1-e5, f1-f10, ledd2-4 (sammenslått) |
 | 5 | §4-2 | 5 | 92 | ledd+bokstav | a, b, c, intro, ledd2 |
-| 6 | §4-3 | 17 | 196 | ledd+bokstav | a-h, intro, ledd1, ledd2, ledd2-a/b/c/d/e |
-| 7 | §5-4 | 26 | 232 | ledd | intro, ledd1-3, ledd3-a til ledd3-n |
+| 6 | §4-3 | 17 | 196 | ledd+bokstav | intro, ledd1, a-h, ledd2, ledd2-a/b/c/d, ledd3, ledd4 |
+| 7 | §5-4 | 26 | 232 | ledd | intro, ledd1-2, ledd3-a til ledd3-q (17), ledd4, ledd4-a til ledd4-e |
 | 8 | §6-3 | 4 | 70 | ledd+bokstav | a, b, intro, ledd1 |
 | 9 | §6-4 | 12 | 148 | ledd+bokstav | a-i, intro, ledd1, ledd2 |
 | 10 | §7-1 | 7 | 106 | bokstav | a-f, intro |
 | 11 | §7-2 | 8 | 92 | ledd | intro, ledd1-ledd7 |
 | 12 | §8-1 | 7 | 206 | ledd | intro, ledd1-ledd6 |
-| 13 | §10-1 | 15 | 210 | ledd+bokstav | a-d, intro, ledd1-2, ledd2-a til ledd2-e, ledd3, ledd4 |
+| 13 | §10-1 | 15 | 210 | ledd+bokstav | intro, ledd1, a-d, ledd2, ledd2-a til ledd2-h |
 | 14 | §11-1 | 4 | 106 | ledd | intro, ledd1-ledd3 |
 | 15 | §11-3 | 3 | 150 | ledd | intro, ledd1, ledd2-3 |
-| 16 | §12-2 | 15 | 136 | bokstav | a-m, intro |
+| 16 | §12-2 | 15 | 136 | bokstav | intro, a-l, m, n |
 | 17 | §12-3 | 11 | 118 | bokstav | a-j, intro |
 | 18 | §13-5 | 22 | 1909 | bokstav (merge_keys) | a-r, intro, soker, utforende, kontrollerende |
 | 19 | §13-6 | 6 | 132 | ledd | intro, ledd1-ledd5 |
 | 20 | §14-2 | 5 | 120 | ledd | intro, ledd1-ledd4 |
-| 21 | §16-1 | 30 | 244 | bokstav+nr | a-f med nr1-nr3 for hver, intro, ledd1-ledd2 |
+| 21 | §16-1 | 30 | 244 | bokstav+nr | intro, ledd1, a + a-nr1/2/3, b + b-nr1/2/3, c + c-nr1/2/3, d + d-nr1/2, e + e-nr1/2/3, f + f-nr1/2, g + g-nr1/2, h, ledd2, ledd3 |
 | 22 | §19-3 | 3 | 74 | ledd | intro, ledd1, ledd2 |
 
 ### TEK17 — 16 paragrafer → 148 filer
