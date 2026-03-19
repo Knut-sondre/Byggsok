@@ -371,3 +371,15 @@ kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
 2. **LLM-berikelse** — Full KDD-gjennomgang med LLM (~$2-3, høy impact)
 3. **L10+L11** — Kryssreferanse-kanter (middels effort)
 4. **Embedding-evaluering** — Kvalitetssjekk (avgjør behov for L1)
+
+### Case 8: Unntak fra krav om ansvarsrett
+- **Spørsmål**: «Kan det søkes om unntak fra krav om ansvarsrett?»
+- **Klassifisert til**: PBL §23-8, §20-3, §20-4, §23-3, SAK10 §6-8, §3-1, §3-2
+- **Kandidatpool**: Moderat (§20-3 og §20-4 har overskuelig antall docs)
+- **Topp-resultater**: Prop. 122 L (score=102), H-1/10 (score=87), diverse KDD-uttalelser om søknadsplikt og sentral godkjenning
+- **Mangler**: Ingen dedikert KDD-uttalelse om «unntak fra ansvarsrett» funnet. Prop. 122 L var hovedkilden med eksplisitt omtale av «klart unødvendig»-terskelen.
+- **Reformulering 1**: «selvbygger egen bolig» → SAK10 §6-8 dekket via lovtekst, ingen egen tolkningsuttalelse funnet
+- **Reformulering 2**: «fritak ansvarlige foretak» → Ingen nye treff
+- **Vurdering**: Systemet presterte godt. Prop. 122 L (forarbeid) med score=102 var korrekt rangert som viktigste kilde. SAK10 §6-8 lovtekst ble korrekt inkludert i steg 3. Mangler evt. DiBK-veiledning til SAK10 §6-8 (R8).
+- **Rotårsaker**: R8 (DiBK-veiledning ikke indeksert)
+- **Tiltak**: Ingen akutte. DiBK-veiledning SAK10 kap 6 ville berike selvbygger-svaret.
