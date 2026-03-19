@@ -315,6 +315,24 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 **Fremvoksende mønstre:**
 
 1. **R7 er systematisk (3/5 cases).** Dokumenter tagges med primærkonteksten
+
+## Konsolidering (foreløpig — 4 cases)
+
+**Hyppigste rotårsaker etter 4 cases:**
+
+| Rotårsak | Forekomst | Cases |
+|----------|-----------|-------|
+| R7 (Undertaging av law_sections) | 3/4 | Case 1, 3, 5 |
+| R2 (Brede §§ oversvømmer) | 2/4 | Case 3, 4 |
+| R1 (Vokabularmismatch) | 2/4 | Case 1, 3 |
+| R3 (Ingen multi-query) | 2/4 | Case 1, 3 |
+| R10+R12 (Kryssreferanse/rettsinstitutt-gap) | 2/4 | Case 4, 5 |
+| R11 (For bred tema-tag) | 1/4 | Case 4 |
+| R9 (Feil §-klassifisering) | 1/4 | Case 4 |
+
+**Fremvoksende mønstre:**
+
+1. **R7 er systematisk (3/4 cases).** Dokumenter tagges med primærkonteksten
    (den § de «handler om») men mangler sekundærkonteksten (relaterte §§ de
    diskuterer i brødteksten). Løsning L6 (§-ref-parsing for KDD-docs) er
    den høyest prioriterte enkelttiltak.
@@ -329,6 +347,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
    signal-word-ekspansjon legger til flere brede §§ som oversvømmer poolen.
 
 3. **R10 og R12 er to sider av samme problem (2/5 cases).** Case 4 viste
+2. **R10 og R12 er to sider av samme problem (2/4 cases).** Case 4 viste
    manglende kanter mellom §§ 31-2↔31-3↔32-3 (intra-lovs kryssrefs).
    Case 5 viste manglende ekspansjon fra § 12-7 til kap. 17 (inter-institutt).
    Begge kan løses med en generell mekanisme som bruker lovtekstens
@@ -352,3 +371,16 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 2. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste dataproblemet
 3. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
 4. **L1** (multi-query) — adresserer R1+R3, billig å implementere
+3. **R1+R3 er et vokabularproblem (2/4 cases).** Case 1 og 3 viser at
+   BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
+   er billig og adresserer begge.
+
+**Prioriterte løsninger:**
+1. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste problemet
+2. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
+3. **L1** (multi-query) — adresserer R1+R3, billig å implementere
+
+## Konsolidering
+
+> Fylles ut etter 5-10 eksperimenter. Identifiser de 2-3 vanligste rotårsakene
+> og prioriter løsninger som adresserer flest cases.
