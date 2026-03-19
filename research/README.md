@@ -13,6 +13,8 @@ med kilder fra **Lag 2** (tolkningsstøtte) og **Lag 3** (dybde) i kildehierarki
 | 4 | [Rundskriv](04_rundskriv.md) | Rundskriv fra KDD/KMD | Høy |
 | 5 | [DiBK-veiledninger](05_dibk_veiledninger.md) | Veiledninger til TEK17 og SAK10 | Høy |
 | 6 | [Forarbeider](06_forarbeider.md) | Lovforarbeider til nøkkelbestemmelser | Middels |
+| 7 | [Hypergraf-forbedringer](07_hypergraf-forbedringer.md) | Forbedringspunkter etter søketest | Middels |
+| 8 | [Signal-word-dilution](08_signal-word-dilution.md) | Rangeringsproblem i resolve_question_broad() | Høy |
 
 ## Integrasjonsstrategi
 

@@ -33,6 +33,9 @@ Dette er et **vokabularmismatch-problem** forsterket av **brede paragrafer**.
 | R10 | **Kryssreferanse-gap** | Spørsmål krysser paragrafgrenser (§31-2/§31-3/§32-3/§12-4), men grafen mangler kanter mellom samspillende §§ | Middels |
 | R11 | **For bred tema-tag** | Temaer som «ulovlighetsoppfoelging» fanger alt fra tvangsmulkt til saksbehandlingsfrister — ingen granularitet | Middels |
 | R12 | **Manglende rettsinstitutt-ekspansjon** | Juridisk koblede rettsinstitutt (rekkefølgekrav↔utbyggingsavtale, unntak↔dispensasjon) ekspanderes ikke automatisk i klassifiseringen. Kryssreferanser i lovtekst fanges ikke. | Høy |
+| R13 | **Signal-word-ekspansjon blåser opp søkeseksjoner** | Signal-words fra keywords legger til generiske SAK10-§§ (§2-1, §4-1, §4-2) i søkesettet. Dokumenter koblet til disse brede §§ får kunstig høy overlap-score og fortrenger spesialiserte dokumenter. | Høy |
+| R14 | **Flat seksjonsvekting i overlap-scoring** | Overlap-formelen (`overlap * 3`) skiller ikke mellom brukerens klassifiserte §§ og §§ lagt til av signal-word-ekspansjon eller sub-node-ekspansjon. Et treff på en generisk SAK10-§ gir like mye som et treff på kjerneseksjonen. | Høy |
+| R15 | **Aggressiv sub-node-ekspansjon** | Brede §§ (TEK17 §1-2, SAK10 §4-1) ekspanderes til 20-37 sub-noder inkl. irrelevante ledd/bokstaver. Dokumenter som treffer *et vilkårlig* ledd får overlap-score. | Middels |
 
 ## Eksperiment-logg
 
@@ -197,6 +200,81 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 
 ---
 
+### Case 6: Bruksendring næring→bolig i 1930-tallsbygg — TEK17-krav og §31-4-unntak
+
+- **Spørsmål**: «Ved bruksendring fra næring til bolig i et bygg fra 1930-tallet, hvilke TEK17-krav utløses fullt ut, hvilke kan fravikes etter § 31-4, og hvem har bevisbyrden for at fravik er forsvarlig?»
+- **Klassifisert til**: PBL § 31-2, § 31-4, TEK17 § 1-2, § 11-1, § 12-1, § 13-1, § 14-1
+- **Temaer**: bruksendring, eksisterende-byggverk
+- **Keywords**: bruksendring, næring til bolig, TEK17, eksisterende byggverk, 31-4, unntak, forsvarlig, 1930
+- **Kandidatpool**: 7 input-seksjoner → **51 søkeseksjoner** etter ekspansjon
+- **Funnet i første søk**: 18 resultater — dominert av støy (husvogner, knuseverk, lektere)
+- **Funnet ved manuell reformulering**: 7 ekstra genuint relevante via `hq.search(section='31-2')`
+
+- **Seksjonsekspansjon (kjerneproblem)**:
+
+  | Ekspansjonstype | Antall | Eksempler |
+  |-----------------|--------|-----------|
+  | Input (klassifisert) | 7 | pbl§31-2, pbl§31-4, tek17§1-2, §11-1, §12-1, §13-1, §14-1 |
+  | Hierarki-ekspansjon | 1 | sak10§19-3 |
+  | Signal-words fra keywords | 6 | sak10§2-1, §2-2, §4-1, §4-2, §4-3, sak10§19-3-gen |
+  | Sub-node-ekspansjon (tek17§1-2) | 37 | tek17§1-2-gen, -ledd1 ... -ledd9, etc. |
+
+- **Bommede dokumenter**:
+
+  | Dokument | Hvorfor bommet | Rotårsak(er) |
+  |----------|---------------|--------------|
+  | KDD 23/2527 (slokkeanlegg ved boenheter på loft) | Treffer 6 kjerneseksjoner (§31-2, §31-4, tek17§1-2, §11-1, §13-1, §14-1) men graph_score=67. Taper mot husvogn (score=90) som treffer 5 signal-word-seksjoner + 2 kjerneseksjoner. | R13, R14 |
+  | KDD 23/4274-3 (underbygging, TEK17 §1-2(8)) | Svært relevant — TEK17 §1-2(8) gjelder IKKE næring→bolig. Drukner i 51-seksjons-poolen. | R13, R2 |
+  | KDD 22/1943-2 (bruksendring eldre bygning) | Eksakt scenario. Graph_score=78 men utilstrekkelig mot signal-word-inflerte docs. | R13, R14 |
+  | KDD 14/6652-2 (uforholdsmessige kostnader §31-2(4)) | Detaljert om forsvarlighetsvurdering og bevisbyrde. Score=60, langt under cutoff. | R13, R2 |
+  | KDD 23/4597-2 (nye dispensasjoner ved bruksendring) | Bruksendring hele bygget → alle krav gjelder. Score=33. | R2 |
+
+- **Støydokumenter i topp (feilrangerte)**:
+
+  | Dokument | Hvorfor irrelevant | Graph score | RRF-rang |
+  |----------|--------------------|-------------|----------|
+  | KDD 17/5351-2 (husvogn på tomt) | Midlertidige tiltak, ikke bruksendring | 90 | **#1** |
+  | KDD 18/1556-2 (knuseverk) | Midlertidige anlegg | 90 | **#2** |
+  | KDD 22/5620-3 (avvikling av heis) | Tilgjengelighet, ikke konvertering | 50 | **#3** |
+  | KDD 14/1269-3 (midlertidig bygning) | Generelt om midlertidighet | 90 | **#4** |
+
+- **Rotårsaksanalyse**:
+
+  **Nytt mønster — algoritmisk dilution (R13+R14+R15):**
+
+  De 5 bommede casene (1-5) hadde alle **data-problemer** (feil tagging, manglende
+  kanter, vokabularmismatch). Case 6 avdekker et **algoritmisk problem**: dokumentene
+  ER korrekt tagget i hypergrafen, men `resolve_question_ranked()` rangerer dem feil
+  fordi:
+
+  1. **R13:** Signal-words fra keywords («bruksendring» → sak10§2-1/§2-2/§4-1/§4-2)
+     legger til 6 generiske SAK10-§§ i søkesettet. Disse §§ har hundrevis av
+     tilknyttede dokumenter. Husvogn-dokumentet treffer 5 av disse signal-word-
+     seksjonene (det nevner §2-1, §4-1, §4-2 i generelle søknadsplikt-diskusjoner)
+     og får overlap=10, mens slokkeanlegg-dokumentet treffer 6 *kjerneseksjoner*
+     men bare overlap=7 fordi det ikke nevner SAK10-§§.
+
+  2. **R14:** Overlap-formelen `overlap * 3 + relation * 2 + theme * 5` gir like
+     mye for et treff på sak10§4-2 (anleggsbrakker) som for pbl§31-4 (kjernen i
+     brukerens spørsmål). Resultat: graph_score 90 (husvogn) vs 67 (slokkeanlegg).
+
+  3. **R15:** TEK17 §1-2 ekspanderes til 37 sub-noder. Midlertidig-dokumentet treffer
+     tek17§1-2-ledd5 (midlertidige bygninger) — irrelevant for næring→bolig.
+
+  **Sammenheng med R2 (brede §§):** R13 *forsterker* R2. Uten signal-word-ekspansjon
+  ville kandidatpoolen vært ~7 §§ med kanskje 50-80 docs. Med signal-word-ekspansjon
+  blir den 51 §§ med 200+ docs. R2 alene er et dataproblem (for mange docs per §).
+  R13+R14 er et algoritmeproblem (feil vekting av ekspanderte vs. klassifiserte §§).
+
+- **Reformuleringer som traff**:
+  1. `hq.search(section='31-2', text='bruksendring')` → KDD 22/1943-2, 23/2527, 14/6652-2
+  2. `hq.search(section='31-4')` → KDD 23/2680-2, 23/4274-3
+  3. `hq.search(text='uforholdsmessige kostnader')` → KDD 14/6652-2 direkte
+
+- **Se**: `research/08_signal-word-dilution.md` for detaljert scorer-analyse.
+
+---
+
 *Legg til nye cases under her etter hvert eksperiment.*
 
 ## Mulige løsninger (hypoteser å teste)
@@ -214,6 +292,29 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 | L9 | **Granulære tema-tags for ulovlighetsoppfølging** — splitt `ulovlighetsoppfoelging` i sub-temaer | R11 | Middels | Middels |
 | L10 | **Kryssreferanse-kanter §31-2 ↔ §31-3 ↔ §32-3** — eksplisitte kanter mellom samspillende §§ | R10 | Lav | Middels |
 | L11 | **Rettsinstitutt-ekspansjon** — bruk kryssreferanser i lovtekst (§ 12-7 → kap. 17) til automatisk §-ekspansjon i klassifiseringen | R12 | Middels | Høy |
+| L12 | **Seksjonstiering i overlap-scoring** — vekt input-§§ 3×, hierarki 2×, signal-words 1×, sub-nodes 1.5× | R13, R14 | Lav | Høy |
+| L13 | **Signal-words som egen RRF-kanal** — flytt signal-word-seksjoner ut av grafkanalen og inn i en separat RRF-kanal med lavere vekt | R13, R14 | Lav | Høy |
+| L14 | **Begrenset sub-node-ekspansjon** — ekspander sub-noder kun for seksjoner brukeren eksplisitt har valgt (f.eks. tek17§1-2-ledd8), ikke for alle input-seksjoner | R15 | Lav | Middels |
+
+## Konsolidering (foreløpig — 5 cases)
+
+**Hyppigste rotårsaker etter 5 cases:**
+
+| Rotårsak | Forekomst | Cases |
+|----------|-----------|-------|
+| R7 (Undertaging av law_sections) | 3/5 | Case 1, 3, 5 |
+| R2 (Brede §§ oversvømmer) | 3/5 | Case 3, 4, 6 |
+| R13+R14 (Signal-word-dilution + flat vekting) | 1/5 | Case 6 |
+| R1 (Vokabularmismatch) | 2/5 | Case 1, 3 |
+| R3 (Ingen multi-query) | 2/5 | Case 1, 3 |
+| R10+R12 (Kryssreferanse/rettsinstitutt-gap) | 2/5 | Case 4, 5 |
+| R15 (Aggressiv sub-node-ekspansjon) | 1/5 | Case 6 |
+| R11 (For bred tema-tag) | 1/5 | Case 4 |
+| R9 (Feil §-klassifisering) | 1/5 | Case 4 |
+
+**Fremvoksende mønstre:**
+
+1. **R7 er systematisk (3/5 cases).** Dokumenter tagges med primærkonteksten
 
 ## Konsolidering (foreløpig — 4 cases)
 
@@ -236,6 +337,16 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
    diskuterer i brødteksten). Løsning L6 (§-ref-parsing for KDD-docs) er
    den høyest prioriterte enkelttiltak.
 
+2. **R13+R14 er et nytt algoritmisk problem (Case 6).** Til forskjell fra
+   R1-R12 som alle er data-/tagging-problemer, er R13+R14 et **scoringsproblem**:
+   korrekt taggede dokumenter rangeres feil fordi signal-word-ekspanderte
+   seksjoner vektes likt som brukerens klassifiserte seksjoner.
+   7 input-§§ → 51 søke-§§, der generiske SAK10-§§ (§2-1, §4-1, §4-2)
+   favoriserer irrelevante dokumenter (husvogner, knuseverk) over relevante
+   (slokkeanlegg, eldre bygninger). **R2 forsterkes dramatisk av R13** —
+   signal-word-ekspansjon legger til flere brede §§ som oversvømmer poolen.
+
+3. **R10 og R12 er to sider av samme problem (2/5 cases).** Case 4 viste
 2. **R10 og R12 er to sider av samme problem (2/4 cases).** Case 4 viste
    manglende kanter mellom §§ 31-2↔31-3↔32-3 (intra-lovs kryssrefs).
    Case 5 viste manglende ekspansjon fra § 12-7 til kap. 17 (inter-institutt).
@@ -243,6 +354,23 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
    «jf. §»-referanser til å opprette kanter. L10 og L11 bør implementeres
    sammen.
 
+4. **R1+R3 er et vokabularproblem (2/5 cases).** Case 1 og 3 viser at
+   BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
+   er billig og adresserer begge.
+
+**To kategorier av problemer:**
+
+| Kategori | Rotårsaker | Løsninger | Cases |
+|----------|------------|-----------|-------|
+| **Dataproblemer** (manglende kanter/tags) | R7, R10, R12 | L6, L10, L11 | 1, 3, 4, 5 |
+| **Algoritmeproblemer** (feil scoring/ekspansjon) | R2, R13, R14, R15 | L4, L12, L13, L14 | 3, 4, 6 |
+| **Vokabularproblemer** (BM25-begrensning) | R1, R3, R4 | L1, L2, L5 | 1, 3 |
+
+**Prioriterte løsninger:**
+1. **L12/L13** (seksjonstiering eller signal-words som egen kanal) — adresserer R13+R14, nytt høy-impact algoritmeproblem. Lav kostnad, høy forventet effekt.
+2. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste dataproblemet
+3. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
+4. **L1** (multi-query) — adresserer R1+R3, billig å implementere
 3. **R1+R3 er et vokabularproblem (2/4 cases).** Case 1 og 3 viser at
    BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
    er billig og adresserer begge.
