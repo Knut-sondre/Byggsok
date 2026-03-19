@@ -251,3 +251,8 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 1. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste problemet
 2. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
 3. **L1** (multi-query) — adresserer R1+R3, billig å implementere
+
+## Konsolidering
+
+> Fylles ut etter 5-10 eksperimenter. Identifiser de 2-3 vanligste rotårsakene
+> og prioriter løsninger som adresserer flest cases.
