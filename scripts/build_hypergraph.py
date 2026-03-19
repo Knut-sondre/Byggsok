@@ -5350,9 +5350,8 @@ _MANUAL_CONCEPT_PATCHES = {
     "dok:data:kdd-2022-22-1459-4": ["tillatelse"],
     "dok:data:kdd-2022-22-3006": ["tiltaksbegrep", "byggegrense"],
     "dok:data:kdd-2022-22-675-2": [],  # nabovarsling is absorbed into theme
-    "dok:data:kdd-2023-dispensasjon-vindkraft": ["fordel-ulempe-vurdering"],
+    "dok:data:kdd-2021-21-790-3": ["fordel-ulempe-vurdering"],
     "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan": ["enkeltvedtak", "fordel-ulempe-vurdering"],
-    "dok:data:kdd-2022-22_3006": ["tiltaksbegrep", "byggegrense"],
     "dok:data:sak10-id2609622": ["forvaltningsrett"],
     "dok:data:sak10-id2971041": ["tiltaksbegrep", "grensejustering"],
     "dok:data:sak10-id2959989": ["tillatelse"],
