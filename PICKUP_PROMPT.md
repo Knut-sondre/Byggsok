@@ -345,10 +345,10 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 
 ## Lessons learned (sesjon 15-31)
 
-1. Veiledning MÅ splittes per bokstav for §§ med bokstav-struktur
+1. Veiledning kan måtte splittes per bokstav for §§ med bokstav-struktur
 2. Graf-traversering > keyword-matching for å finne guidance
 3. Guidance-injeksjon løser leveranse (etter gap-cutoff)
-4. Sub-node expansion nødvendig for graf-traversering
+4. Sub-node expansion kan være nødvendig for graf-traversering
 5. Dekningsgap først, splitting etterpå - fyll hull før splitting
 6. For granulær splitting gir støy - Hold ~5-30 noder per §
 7. Dokumentklassifisering er like viktig som splitting
