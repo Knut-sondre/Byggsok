@@ -296,7 +296,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 | L13 | **Signal-words som egen RRF-kanal** — flytt signal-word-seksjoner ut av grafkanalen og inn i en separat RRF-kanal med lavere vekt | R13, R14 | Lav | Høy |
 | L14 | **Begrenset sub-node-ekspansjon** — ekspander sub-noder kun for seksjoner brukeren eksplisitt har valgt (f.eks. tek17§1-2-ledd8), ikke for alle input-seksjoner | R15 | Lav | Middels |
 
-## Konsolidering (foreløpig — 5 cases)
+## Konsolidering (5 cases, sesjon 31)
 
 **Hyppigste rotårsaker etter 5 cases:**
 
@@ -312,75 +312,62 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 | R11 (For bred tema-tag) | 1/5 | Case 4 |
 | R9 (Feil §-klassifisering) | 1/5 | Case 4 |
 
-**Fremvoksende mønstre:**
+### Tre problemklasser
 
-1. **R7 er systematisk (3/5 cases).** Dokumenter tagges med primærkonteksten
+| Kategori | Rotårsaker | Løsninger | Cases | Tradeoff-risiko |
+|----------|------------|-----------|-------|-----------------|
+| **Dataproblemer** (manglende kanter/tags) | R7, R10, R12 | L6 (LLM-berikelse), L10+L11 | 1, 3, 4, 5 | Lav — ren forbedring |
+| **Algoritmeproblemer** (feil scoring/ekspansjon) | R2, R13, R14, R15 | L12 (seksjonstiering) | 3, 4, 6 | Lav-middels — krever benchmark |
+| **Vokabularproblemer** (BM25-begrensning) | R1, R3, R4 | L5 (embedding-eval), evt. L1 | 1, 3 | Middels — multi-query kan gi støy |
 
-## Konsolidering (foreløpig — 4 cases)
+### Analyse av hvert tiltak
 
-**Hyppigste rotårsaker etter 4 cases:**
+**1. L12 (Seksjonstiering) — ANBEFALT SOM FØRSTE TILTAK**
 
-| Rotårsak | Forekomst | Cases |
-|----------|-----------|-------|
-| R7 (Undertaging av law_sections) | 3/4 | Case 1, 3, 5 |
-| R2 (Brede §§ oversvømmer) | 2/4 | Case 3, 4 |
-| R1 (Vokabularmismatch) | 2/4 | Case 1, 3 |
-| R3 (Ingen multi-query) | 2/4 | Case 1, 3 |
-| R10+R12 (Kryssreferanse/rettsinstitutt-gap) | 2/4 | Case 4, 5 |
-| R11 (For bred tema-tag) | 1/4 | Case 4 |
-| R9 (Feil §-klassifisering) | 1/4 | Case 4 |
+Vekt brukerens input-§§ 3×, hierarki 2×, signal-words 1×, sub-nodes 1.5×.
+Bevarer recall (ingen docs fjernes fra pool), bare re-vekter scoring.
+Case 6: husvogn (5 signal-word-treff × 1 = 5) vs slokkeanlegg
+(6 kjernetreff × 3 = 18). Riktig dokument vinner. Nesten ingen
+tradeoff-risiko, men MÅ benchmarkes mot 20 testcases.
 
-**Fremvoksende mønstre:**
+**2. LLM-berikelse av KDD-docs — SLÅTT SAMMEN MED FULL GJENNOMGANG**
 
-1. **R7 er systematisk (3/4 cases).** Dokumenter tagges med primærkonteksten
-   (den § de «handler om») men mangler sekundærkonteksten (relaterte §§ de
-   diskuterer i brødteksten). Løsning L6 (§-ref-parsing for KDD-docs) er
-   den høyest prioriterte enkelttiltak.
+LLM (ikke regex) over 627 KDD-docs. Identifiserer substansielle
+§-referanser, konsepter, kryssfelt. Kan kombineres med annen
+kvalitetskontroll i samme pass. Estimert kostnad ~2-3M tokens Haiku.
+Ren forbedring — bedre tagging gir bedre graftraversering uten
+å introdusere støy (LLM skiller substansiell diskusjon fra tilfeldig omtale).
 
-2. **R13+R14 er et nytt algoritmisk problem (Case 6).** Til forskjell fra
-   R1-R12 som alle er data-/tagging-problemer, er R13+R14 et **scoringsproblem**:
-   korrekt taggede dokumenter rangeres feil fordi signal-word-ekspanderte
-   seksjoner vektes likt som brukerens klassifiserte seksjoner.
-   7 input-§§ → 51 søke-§§, der generiske SAK10-§§ (§2-1, §4-1, §4-2)
-   favoriserer irrelevante dokumenter (husvogner, knuseverk) over relevante
-   (slokkeanlegg, eldre bygninger). **R2 forsterkes dramatisk av R13** —
-   signal-word-ekspansjon legger til flere brede §§ som oversvømmer poolen.
+**3. L10+L11 (Kryssreferanser + rettsinstitutt) — ETTER L12 OG L6**
 
-3. **R10 og R12 er to sider av samme problem (2/5 cases).** Case 4 viste
-2. **R10 og R12 er to sider av samme problem (2/4 cases).** Case 4 viste
-   manglende kanter mellom §§ 31-2↔31-3↔32-3 (intra-lovs kryssrefs).
-   Case 5 viste manglende ekspansjon fra § 12-7 til kap. 17 (inter-institutt).
-   Begge kan løses med en generell mekanisme som bruker lovtekstens
-   «jf. §»-referanser til å opprette kanter. L10 og L11 bør implementeres
-   sammen.
+Delvis implementert (2H: 146 law_cross_reference-kanter). Gjenstår:
+rettsinstitutt-par-tabell (§12-7↔kap.17, §31-2↔§31-3↔§32-3).
+Lav risiko — koblingene eksisterer i lovteksten.
 
-4. **R1+R3 er et vokabularproblem (2/5 cases).** Case 1 og 3 viser at
-   BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
-   er billig og adresserer begge.
+**4. Embedding-evaluering — KVALITETSSJEKK FØR MULTI-QUERY**
 
-**To kategorier av problemer:**
+Verifiser Channel 5 kvalitet: 50-100 norsk-juridiske synonym-par,
+mål cosine-similarity. Hvis >0.7: embedding-søk løser R1 uten
+multi-query (L1). Hvis <0.4: vurder modellbytte. Avgjør om L1
+(multi-query) trengs eller om embeddings allerede dekker behovet.
+Unngår risikoen for at multi-query gir ekstra støy.
 
-| Kategori | Rotårsaker | Løsninger | Cases |
-|----------|------------|-----------|-------|
-| **Dataproblemer** (manglende kanter/tags) | R7, R10, R12 | L6, L10, L11 | 1, 3, 4, 5 |
-| **Algoritmeproblemer** (feil scoring/ekspansjon) | R2, R13, R14, R15 | L4, L12, L13, L14 | 3, 4, 6 |
-| **Vokabularproblemer** (BM25-begrensning) | R1, R3, R4 | L1, L2, L5 | 1, 3 |
+### Fellesmønster: Sammensatte spørsmål krysser perspektiver
 
-**Prioriterte løsninger:**
-1. **L12/L13** (seksjonstiering eller signal-words som egen kanal) — adresserer R13+R14, nytt høy-impact algoritmeproblem. Lav kostnad, høy forventet effekt.
-2. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste dataproblemet
-3. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
-4. **L1** (multi-query) — adresserer R1+R3, billig å implementere
-3. **R1+R3 er et vokabularproblem (2/4 cases).** Case 1 og 3 viser at
-   BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
-   er billig og adresserer begge.
+Det dypeste mønsteret i alle 5 cases: **systemet gjør ett søk med
+ett perspektiv, mens juridiske spørsmål krysser flere rettsinstitutt.**
+De mest verdifulle dokumentene er *kryssfelt-dokumenter* som behandler
+skjæringspunktet (unntak+dispensasjon, rekkefølgekrav+utbyggingsavtale).
+Disse er sjeldne, vanskelige å tagge, og drukner i brede §§-pools.
 
-**Prioriterte løsninger:**
-1. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste problemet
-2. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
-3. **L1** (multi-query) — adresserer R1+R3, billig å implementere
+L12 + LLM-berikelse adresserer dette fra to sider: L12 sørger for at
+dokumenter som treffer *flere* av brukerens kjerneseksjoner rangeres
+høyere (via multi-section overlap bonus). LLM-berikelse sørger for at
+kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
 
-## Konsolidering
+### Prioritert handlingsplan
 
-> Fylles ut etter 5-10 eksperimenter. Identifiser de 2-3 vanligste rotårsakene
-> og prioriter løsninger som adresserer flest cases.
+1. **L12** — Seksjonstiering (lav risiko, høy impact, ~20 linjer kode)
+2. **LLM-berikelse** — Full KDD-gjennomgang med LLM (~$2-3, høy impact)
+3. **L10+L11** — Kryssreferanse-kanter (middels effort)
+4. **Embedding-evaluering** — Kvalitetssjekk (avgjør behov for L1)

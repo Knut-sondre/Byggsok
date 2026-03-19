@@ -91,6 +91,91 @@ Eliminerer regex-parsing i build_hypergraph.py.
 
 Se PICKUP_PROMPT.md for detaljert plan.
 
+### Fase 3k: Retrieval-forbedringer fra gap-analyse [HØY PRIORITET]
+
+**Status:** Ikke startet (definert sesjon 31, basert på 5 case gap-analyse)
+**Analyse:** `research/retrieval-gap-analyse.md`
+
+Systematisk gjennomgang av 5 retrieval-gap-cases avdekket tre
+problemklasser. Prioriterte tiltak:
+
+#### 3k-1. L12: Seksjonstiering i overlap-scoring [FØRSTE TILTAK]
+
+**Problem (R13+R14):** Signal-word-ekspansjon legger til generiske SAK10-§§
+(§2-1, §4-1, §4-2) i søkesettet. Overlap-formelen vekter disse likt som
+brukerens klassifiserte §§. Resultat: irrelevante dokumenter (husvogner,
+knuseverk) scorer høyere enn relevante (slokkeanlegg, bruksendring).
+
+**Fix:** I `resolve_question_ranked()`, vekt overlap-treff ulikt:
+- Brukerens input-§§: 3× (kjerneseksjoner)
+- Hierarki-ekspanderte §§: 2× (implementerende forskrift)
+- Signal-word-§§: 1× (bakgrunnskontekst)
+- Sub-node-ekspanderte §§: 1.5× (spesifiseringer)
+
+**Krav:**
+- [ ] Implementer seksjonstiering i `resolve_question_ranked()`
+- [ ] Kjør benchmark (`eckhoff_judge.py`) — verifiser ingen regresjon
+- [ ] Kjør de 5 gap-analyse-casene manuelt — verifiser forbedring
+- [ ] Monitorér over 3-5 nye brukerspørsmål — logg til gap-analyse
+
+**Forventet effekt:** Høy (Case 6 direkte, Case 3+4 indirekte)
+**Risiko:** Svært lav — bevarer recall, bare re-vekter scoring
+
+#### 3k-2. Full LLM-gjennomgang av 627 KDD-docs (alt i ett pass)
+
+**Problem (R7 + bokstav-gap + konsept-gap):** Dokumenter tagges med
+primærkontekst men mangler sekundære §-referanser (R7), 264 docs på
+§4-1-parent er uklassifiserte til bokstav, og konsepter/kryssfelt-tags
+mangler. Hyppigste rotårsak samlet (3/5 cases).
+
+**Metode:** Kjør LLM (Haiku) over alle 627 KDD-docs i ett pass.
+Én prompt per fil henter ut ALT vi trenger i én operasjon:
+1. Substansielle §-referanser → nye `law_sections`-tags (L6)
+2. Kvalitetskontroll av eksisterende tagging (feil/manglende tags)
+3. Bokstav-klassifisering for brede §§ (§20-1, §4-1, §4-3 osv.)
+4. Konsepter/temaer (3-5 per dokument)
+5. Kryssfelt-identifisering (skjæringspunkt mellom rettsinstitutt)
+6. Kort oppsummering (1-2 setninger for BM25-søk)
+
+**Krav:**
+- [ ] Skriv berikelsesscript (`scripts/enrich_kdd_llm.py`)
+- [ ] Pilotkjør på 20 docs — verifiser alle 6 felter manuelt
+- [ ] Juster prompt basert på pilot
+- [ ] Full kjøring på 627 docs → skriv oppdaterte tags til frontmatter
+- [ ] Rebuild hypergraf → benchmark → verifiser forbedring
+- [ ] Mål: nye kanter per doc/§ (varsle hvis §20-1 > +50 nye)
+
+**Forventet effekt:** Høy (Case 1, 3, 5 + bokstav-presisjon)
+**Kostnad:** ~2-3M tokens Haiku (~$2-3)
+
+#### 3k-3. L10+L11: Kryssreferanse-kanter + rettsinstitutt-ekspansjon
+
+**Problem (R10+R12):** Paragrafer som juridisk samspiller mangler kanter.
+§31-2↔§31-3↔§32-3 (intra-lovs), §12-7→kap.17 (inter-institutt).
+
+**Fix:** Bruk lovtekstens "jf. §"-referanser + en kort tabell over
+rettsinstitutt-par til automatisk §-ekspansjon.
+
+- [ ] Parse "jf. §"-refs fra lovtekst → nye kanter (delvis ferdig i 2H)
+- [ ] Lag rettsinstitutt-par-tabell (10-15 par)
+- [ ] Implementer ekspansjon i klassifiseringen
+- [ ] Benchmark
+
+**Forventet effekt:** Middels (Case 4, 5)
+
+#### 3k-4. Embedding-evaluering
+
+**Problem:** Channel 5 (embedding-søk) er implementert men kvaliteten
+for norsk juridisk tekst er uverifisert. Kan potensielt løse R1
+(vokabularmismatch) uten multi-query.
+
+- [ ] Lag 50-100 synonym-par for norsk jus (friområde↔fellesareal etc.)
+- [ ] Beregn cosine-similarity per par med gjeldende embedding-modell
+- [ ] Vurder: >0.7 = god, <0.4 = bytt modell
+- [ ] Dokumenter resultater i research/
+
+**Forventet effekt:** Avhenger av resultat — kan eliminere behov for L1
+
 ### Fase 2: Dekningsgap-lukking (prioritert)
 
 #### 2A. Rettspraksis §-parsing ✅ FERDIG

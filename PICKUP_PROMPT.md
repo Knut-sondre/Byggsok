@@ -58,6 +58,174 @@ sikrer at feltet faktisk brukes for grafkobling.
 - 87 docs reklassifisert fra [gen] til spesifikke bokstaver i 6 target-filer
 - classify_gen_to_bokstav.py med tiered keywords (strong/normal/weak)
 - Manuell verifisering av edge cases (hr-2022-234-a, DiBK-veiledninger)
+- Eckhoff 3.52→3.46 (forventet presisjon-vs-bredde trade-off)
+
+### Nåværende nøkkeltall
+- Noder: 2343, Hyperkanter: 1477, Paragraph index: 780
+- Guidance-noder: 356 splittet + 190 usplittet = 546
+- Eckhoff snittdybde: 3.46
+- §§ med ≥3 kildetyper: 65.4%
+- §§ med 6 kildetyper: 51, med 7 kildetyper: 19
+- Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
+
+### Bokstav-nivå klassifisering i classifier.py (sesjon 30)
+- Dynamisk bokstav-hints fra hypergraph.json (erstatter statisk dict)
+- `_valid_section_ids()` inkluderer sub-node IDs (§20-1-k etc.)
+- `build_section_detail()` viser bokstav-valg med IDs
+- Benchmark: `tests/test_bokstav_precision.py` — 6 cases, 3 strategier
+  - Presis (bokstav-ID) vinner 4/6 cases, 46% recall vs bred 33%
+  - Parent-fallback vinner 0/6, tilfører støy — revertert
+  - Case 2 (garasje) og 4 (riving): bred vinner pga docs koblet til
+    parent, ikke sub-node. **RE-TEST NÅR hypergraf-koblinger er fikset**
+
+### Gjenstående problemer
+1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
+   sub-noder har kun veiledning, ingen reelle dokumenter.
+2. **SAK10 utenom §4-1 har mye `[gen]`** — De fleste dokumenter er
+   mappet til `gen` istedenfor spesifikke bokstaver.
+3. **0 hyperkanter refererer sub-noder** — Koblinger kun via
+   paragraph_index, ikke via edges.
+4. **Bokstav-presisjon blokkert av manglende sub-node-koblinger** —
+   DiBK-veiledning §4-1-a er koblet til §4-1 (parent), ikke §4-1-a.
+   Riving-docs koblet til §20-1, ikke §20-1-e. Når disse fikses,
+   re-kjør `python tests/test_bokstav_precision.py -v` for å
+   verifisere at presis+parent kan droppes permanent.
+
+### Retrieval-gap-analyse (sesjon 30-31) — NYE OPPGAVER
+
+5 brukerspørsmål testet systematisk. `research/retrieval-gap-analyse.md`
+dokumenterer rotårsaker og løsningsforslag. Tre problemklasser:
+
+**Prioriterte tiltak (se TASKS.md Fase 3k):**
+
+1. **L12: Seksjonstiering** — Vekt brukerens §§ 3×, signal-words 1×
+   i overlap-scoring. Adresserer R13+R14 (algoritme-dilution).
+   **START HER — lav risiko, høy impact.**
+
+2. **LLM-berikelse av 627 KDD-docs** — Kjør Haiku over alle docs,
+   hent ut substansielle §-refs, konsepter, kvalitetskontroll.
+   Adresserer R7 (undertaging). Kan slås sammen med annen
+   full-gjennomgang av dokumentbasen.
+
+3. **Kryssreferanse-kanter + rettsinstitutt-ekspansjon** — Adresserer
+   R10+R12. Bruk "jf. §"-refs + rettsinstitutt-par-tabell.
+
+4. **Embedding-evaluering** — Verifiser Channel 5 kvalitet for norsk
+   jus. Lag 50-100 synonym-par, mål cosine-similarity. Dokumenter
+   i research/. Hvis god: løser R1 uten multi-query. Hvis dårlig:
+   vurder modellbytte eller L1 (multi-query).
+
+**Monitorering:** Etter L12-implementering, kjør 3-5 nye brukerspørsmål
+og logg til gap-analyse. Verifiser at endringen fungerer i praksis.
+
+#### L12 Implementeringsinstrukser
+
+I `resolve_question_broad()` (linje ~1930-1960) spores allerede tre
+kategorier av seksjoner: `section_ids` (input), `hierarchy_added`,
+`signal_sections`, `sub_node_expansion`. Disse sendes samlet som
+`expanded_ids` til `resolve_question_ranked()`.
+
+**Endring i `resolve_question_ranked()`** (linje ~1564):
+Nåværende formel: `overlap * 3 + relation * 2 + theme * 5`
+Overlap teller alle seksjoner likt. Endre til vektet overlap:
+
+```python
+# Istedenfor: entry["overlap"] = len(entry["matched_sections"])
+# Bruk: vektet overlap basert på seksjonskategori
+weighted_overlap = 0
+for sec in entry["matched_sections"]:
+    if sec in core_sections:      # brukerens input-§§
+        weighted_overlap += 3.0
+    elif sec in hierarchy_set:    # implementerende forskrift
+        weighted_overlap += 2.0
+    elif sec in signal_set:       # signal-word-ekspandert
+        weighted_overlap += 1.0
+    elif sec in subnode_set:      # sub-node-ekspandert
+        weighted_overlap += 1.5
+    else:
+        weighted_overlap += 1.0
+score = weighted_overlap + entry["relation_score"] * 2 + entry["theme_score"] * 5
+```
+
+Krever at `resolve_question_broad()` sender seksjonskategoriene ned
+til `resolve_question_ranked()` (ny parameter eller klassevariabel).
+
+**Benchmark-krav:**
+1. `python scripts/eckhoff_judge.py` — ingen regresjon vs baseline
+2. Case 6 manuelt: slokkeanlegg skal rangeres over husvogn
+3. De andre 4 gap-casene: ingen forverring
+
+#### LLM-berikelse + full manuell gjennomgang av 627 KDD-docs
+
+**Nøkkelprinsipp:** Vi kjører LLM over alle 627 filer uansett, så vi
+utnytter dette til å hente ut ALT vi trenger i én operasjon. Én prompt,
+ett pass, alle filer. Kostnad ~2-3M tokens Haiku (~$2-3).
+
+Script: `scripts/enrich_kdd_llm.py`
+Input: Alle 627 KDD-markdown-filer i `data/tolkningsuttalelser/kdd/`
+Modell: Claude Haiku
+
+**Prompt per dokument skal hente ut (alt i ett kall):**
+
+1. **Substansielle §-referanser** (L6 — nye `law_sections`):
+   Alle PBL/SAK10/TEK17-§§ som dokumentet substansielt diskuterer
+   eller tar stilling til. Ignorer §§ bare nevnt i forbifarten.
+   Format: `["pbl-19-2", "sak10-4-1"]`
+
+2. **Kvalitetskontroll av eksisterende tagging**:
+   Sammenlign LLM-ens §-liste med eksisterende `law_sections` i
+   frontmatter. Rapporter:
+   - §§ som mangler i frontmatter (LLM fant, men filen mangler)
+   - §§ som er feil i frontmatter (filen har, men LLM mener er irrelevant)
+   - §§ som er riktige (bekreftelse)
+
+3. **Bokstav-klassifisering** for brede §§:
+   For §§ med bokstav-splitting (§20-1, §4-1, §4-3, §8-1 osv.):
+   Hvilken spesifikk bokstav handler dokumentet om?
+   F.eks. "pbl-20-1-a" (oppføring av bygning) vs "pbl-20-1-k" (terrenginngrep).
+   Dette løser de 264 uklassifiserte docs på §4-1-parent.
+
+4. **Konsepter/temaer**: 3-5 juridiske konsepter som dokumentet
+   substansielt behandler (f.eks. "passivitet", "forholdsmessighet",
+   "bevisbyrde", "planens alder", "uforholdsmessige kostnader")
+
+5. **Kryssfelt-identifisering**: Behandler dokumentet skjæringspunktet
+   mellom to eller flere rettsinstitutt? F.eks. unntak+dispensasjon,
+   rekkefølgekrav+utbyggingsavtale, bruksendring+tekniske-krav.
+   Disse dokumentene er de mest verdifulle for sammensatte spørsmål.
+
+6. **Kort oppsummering** (1-2 setninger): Hva er dokumentets
+   hovedkonklusjon? Kan brukes som `summary`-felt for bedre BM25-søk.
+
+**Workflow:**
+1. Pilotkjør 20 docs → manuell verifisering av alle 6 felter → juster prompt
+2. Full kjøring → generer berikelsesrapport (JSON per fil)
+3. Skriv nye/oppdaterte tags til frontmatter
+4. Rebuild hypergraf → benchmark → verifiser forbedring
+5. Overvåk: antall nye kanter per §. Hvis §20-1 > +50 nye → undersøk
+
+**Gevinst:** Én operasjon løser L6 (undertaging), bokstav-klassifisering
+(264 uklassifiserte §4-1-docs), konsept-berikelse, og kryssfelt-tagging
+samtidig. Slipper å kjøre separate pass for hvert felt.
+
+#### Embedding-evaluering Instrukser
+
+1. Finn gjeldende embedding-modell i kodebasen (sannsynligvis i
+   `hypergraph_query.py` embedding_search-metoden)
+2. Lag testfil: `tests/test_embedding_quality.py`
+3. Definer 50-100 norsk-juridiske synonym-par:
+   - (friområde, fellesareal), (dispensasjon, fravikelse),
+     (rekkefølgekrav, utbyggingsavtale), (hevd, passivitet),
+     (ekspropriasjon, innløsning), (garasje, uthus), etc.
+4. Beregn cosine-similarity per par
+5. Resultater: >0.7 snitt = god modell, <0.4 = bytt modell
+6. Dokumenter i `research/embedding-evaluering.md`
+
+---
+
+## GJENSTÅENDE OPPGAVER
+
+### PRIORITET 1: Restrukturering av veiledningsfiler → fil-per-sub-node
 - Eckhoff 3.52->3.46 (forventet presisjon-vs-bredde trade-off)
 
 ### Veiledningsfiler restrukturert - FERDIG (sesjon 30)
