@@ -120,6 +120,79 @@ dokumenterer rotårsaker og løsningsforslag. Tre problemklasser:
 **Monitorering:** Etter L12-implementering, kjør 3-5 nye brukerspørsmål
 og logg til gap-analyse. Verifiser at endringen fungerer i praksis.
 
+#### L12 Implementeringsinstrukser
+
+I `resolve_question_broad()` (linje ~1930-1960) spores allerede tre
+kategorier av seksjoner: `section_ids` (input), `hierarchy_added`,
+`signal_sections`, `sub_node_expansion`. Disse sendes samlet som
+`expanded_ids` til `resolve_question_ranked()`.
+
+**Endring i `resolve_question_ranked()`** (linje ~1564):
+Nåværende formel: `overlap * 3 + relation * 2 + theme * 5`
+Overlap teller alle seksjoner likt. Endre til vektet overlap:
+
+```python
+# Istedenfor: entry["overlap"] = len(entry["matched_sections"])
+# Bruk: vektet overlap basert på seksjonskategori
+weighted_overlap = 0
+for sec in entry["matched_sections"]:
+    if sec in core_sections:      # brukerens input-§§
+        weighted_overlap += 3.0
+    elif sec in hierarchy_set:    # implementerende forskrift
+        weighted_overlap += 2.0
+    elif sec in signal_set:       # signal-word-ekspandert
+        weighted_overlap += 1.0
+    elif sec in subnode_set:      # sub-node-ekspandert
+        weighted_overlap += 1.5
+    else:
+        weighted_overlap += 1.0
+score = weighted_overlap + entry["relation_score"] * 2 + entry["theme_score"] * 5
+```
+
+Krever at `resolve_question_broad()` sender seksjonskategoriene ned
+til `resolve_question_ranked()` (ny parameter eller klassevariabel).
+
+**Benchmark-krav:**
+1. `python scripts/eckhoff_judge.py` — ingen regresjon vs baseline
+2. Case 6 manuelt: slokkeanlegg skal rangeres over husvogn
+3. De andre 4 gap-casene: ingen forverring
+
+#### LLM-berikelse Implementeringsinstrukser
+
+Script: `scripts/enrich_kdd_llm.py`
+Input: Alle 627 KDD-markdown-filer i `data/tolkningsuttalelser/kdd/`
+Modell: Claude Haiku (billig, ~$2-3 for full kjøring)
+
+**Prompt per dokument skal hente ut:**
+1. **Substansielle §-referanser**: Alle PBL/SAK10/TEK17-§§ som
+   dokumentet substansielt diskuterer eller tar stilling til.
+   Ignorer §§ bare nevnt i forbifarten. Format: `["pbl-19-2", "sak10-4-1"]`
+2. **Kvalitetskontroll**: Sammenlign med eksisterende `law_sections` —
+   rapporter manglende og feilaktige tags
+3. **Konsepter**: 3-5 juridiske konsepter (f.eks. "passivitet",
+   "forholdsmessighet", "bevisbyrde")
+4. **Kryssfelt**: Identifiser om dokumentet behandler skjæringspunktet
+   mellom to rettsinstitutt (f.eks. unntak+dispensasjon)
+
+**Workflow:**
+1. Pilotkjør 20 docs → manuell verifisering → juster prompt
+2. Full kjøring → skriv nye tags til frontmatter
+3. Rebuild hypergraf → benchmark → verifiser forbedring
+4. Overvåk: antall nye kanter per §. Hvis § 20-1 > +50 nye → undersøk
+
+#### Embedding-evaluering Instrukser
+
+1. Finn gjeldende embedding-modell i kodebasen (sannsynligvis i
+   `hypergraph_query.py` embedding_search-metoden)
+2. Lag testfil: `tests/test_embedding_quality.py`
+3. Definer 50-100 norsk-juridiske synonym-par:
+   - (friområde, fellesareal), (dispensasjon, fravikelse),
+     (rekkefølgekrav, utbyggingsavtale), (hevd, passivitet),
+     (ekspropriasjon, innløsning), (garasje, uthus), etc.
+4. Beregn cosine-similarity per par
+5. Resultater: >0.7 snitt = god modell, <0.4 = bytt modell
+6. Dokumenter i `research/embedding-evaluering.md`
+
 ---
 
 ## GJENSTÅENDE OPPGAVER
