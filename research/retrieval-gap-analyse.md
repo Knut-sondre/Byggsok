@@ -114,6 +114,13 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 | L5 | **Embedding-søk som kanal** (allerede implementert, men bare for document-type) | R1, R4 | Middels | Høy | 1, 2 |
 | L6 | **Berike court_ruling-noder med søkbare keywords/concepts** | R1, R2 | Lav-middels (54 dommer) | Middels | 2 |
 | L7 | **Indeksere Prop. 115 L (2024-2025)** i grafen | Mangler | Middels | Høy for nye §§ | 2 |
+| # | Løsning | Rotårsak(er) | Kostnad | Forventet effekt |
+|---|---------|--------------|---------|------------------|
+| L1 | **Multi-query i klassifisering** — generer 3-5 reformulerte søkestrenger | R1, R3 | Lav (~500 tokens ekstra) | Høy |
+| L2 | **Juridisk synonymtabell** — 50-100 begrepsfamilier | R1, R4 | Middels (vedlikehold) | Middels-høy |
+| L3 | **Rikere concept-tagging** — re-tagg 627+ docs | R5 | Høy (engangsjobb) | Middels |
+| L4 | **Sub-tematisering av § 19-2, § 20-1** | R2, R6 | Middels | Middels |
+| L5 | **Embedding-søk som 4. kanal** | R1, R4 | Høy (infra) | Høy |
 
 ## Konsolidering
 
