@@ -35,6 +35,10 @@ Etter at en oppgave er ferdigstilt og committet, oppdater ALLTID:
    oppdaterte nøkkeltall, nye lessons learned.
 2. **`TASKS.md`** — Marker oppgaven som ferdig, oppdater metrikker.
 3. **`tasks/lessons.md`** — Legg til nye lessons learned hvis relevant.
+4. **`research/retrieval-gap-analyse.md`** — Logg retrieval-eksperimenter
+   her når du svarer på brukerspørsmål. Dokumenter hvilke dokumenter
+   som ble funnet/ikke funnet, rotårsaker (R1-R6) og hvilke
+   reformuleringer som traff. Se Case-malen i filen.
 
 ### Nøkkeltall
 
@@ -230,6 +234,13 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    **VIKTIG:** Aldri utelat referansene. Brukeren trenger disse for å
    verifisere og gå videre med kildene selv.
 
+8. **Logg retrieval-eksperimenter.**
+   Etter å ha besvart et brukerspørsmål, gjør en rask vurdering: fantes
+   det relevante dokumenter som `resolve_question_broad()` burde ha
+   funnet men ikke fant? Kjør 2-3 reformulerte søk for å sjekke.
+   Logg funn til `research/retrieval-gap-analyse.md` med Case-malen.
+   Dette bygger datagrunnlaget for systematiske søkeforbedringer.
+
 ## Forskrift-primær: Når SAK10/TEK17 dominerer konteksten
 
 SAK10 og TEK17 er forskrifter med detaljerte operative regler. Når et
@@ -321,6 +332,7 @@ Byggsok/
 ├── archive/                     # Arkiverte/utdaterte filer
 │   └── legacy-raadata/          # Rå tolkningsuttalelser (migrert til data/)
 └── research/                    # Research-rapporter
+    └── retrieval-gap-analyse.md # Eksperiment-logg for retrieval-kvalitet
 ```
 
 ### data/incoming/ — Ustrukturert innhentet data
