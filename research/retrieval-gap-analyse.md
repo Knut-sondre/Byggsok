@@ -29,7 +29,10 @@ Dette er et **vokabularmismatch-problem** forsterket av **brede paragrafer**.
 | R6 | **Manglende sub-tematisering** | § 19-2 har ingen sub-temaer. «dispensasjon-arealformål» vs «dispensasjon-strandsone» ville snevret inn. | Middels |
 | R7 | **Undertaging av law_sections** | Dokument diskuterer en § eksplisitt i brødteksten men mangler den i `law_sections`-metadata. Grafkant eksisterer ikke. | Høy |
 | R8 | **Incoming-data ikke indeksert** | Data i `data/incoming/` er ikke integrert i hypergrafen. Autoritativt innhold utilgjengelig for søk. | Middels |
-| R9 | **Manglende rettsinstitutt-ekspansjon** | Juridisk koblede rettsinstitutt (rekkefølgekrav↔utbyggingsavtale, unntak↔dispensasjon) ekspanderes ikke automatisk i klassifiseringen. Kryssreferanser i lovtekst fanges ikke. | Høy |
+| R9 | **Feil §-klassifisering** | Bruker nevner feil § eller systemet klassifiserer til feil §. Hele søket går mot feil kandidatpool. | Høy |
+| R10 | **Kryssreferanse-gap** | Spørsmål krysser paragrafgrenser (§31-2/§31-3/§32-3/§12-4), men grafen mangler kanter mellom samspillende §§ | Middels |
+| R11 | **For bred tema-tag** | Temaer som «ulovlighetsoppfoelging» fanger alt fra tvangsmulkt til saksbehandlingsfrister — ingen granularitet | Middels |
+| R12 | **Manglende rettsinstitutt-ekspansjon** | Juridisk koblede rettsinstitutt (rekkefølgekrav↔utbyggingsavtale, unntak↔dispensasjon) ekspanderes ikke automatisk i klassifiseringen. Kryssreferanser i lovtekst fanges ikke. | Høy |
 
 ## Eksperiment-logg
 
@@ -104,6 +107,51 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 
 ---
 
+### Case 4: Kommunalt pålegg om retting av planstridig tiltak
+
+- **Spørsmål**: «Kan kommunen kreve retting av tiltak som var lovlig bygget men nå er i strid med ny reguleringsplan?»
+- **Klassifisert til**: PBL § 32-10, § 32-3, § 31-3, § 12-4, § 11-6
+- **Kandidatpool**: ~80 docs (sammensatt fra flere §§)
+- **Funnet i første søk**: 4 genuint nyttige av 18 returnerte (22% presisjon)
+- **Funnet ved manuell reformulering**: 0 ekstra (de 4 nyttige var tilstrekkelige)
+
+- **Genuint nyttige dokumenter** (4):
+
+  | Dokument | Hvorfor nyttig |
+  |----------|---------------|
+  | Ot.prp. nr. 32 (2007-2008) plandelen | «Eksisterende lovlig bruk kan fortsette» — kjerneargumentet |
+  | KDD 17/1530-2 | «Bruken lovlig videreføres selv om den er i strid med plan» — direkte på punkt |
+  | HR-2024-2211-A (Bryggesaken) | Ulovlighetsoppfølging forutsetter at tiltaket var ulovlig på oppføringstidspunktet |
+  | Rt-2002-209 (Sæther-dommen) | Forholdsmessighetskravet som begrensning |
+
+- **Fyllmasse / ikke nyttige dokumenter** (14):
+
+  | Dokument | Hvorfor irrelevant | Rotårsak(er) |
+  |----------|-------------------|--------------|
+  | Somb-saker (Grimstad, Frøya, Asker, Frogn) | Handler om *saksbehandlingstid*, ikke planstrid/retting | R11 |
+  | KDD 12/893-4 (Vågsøy) | Tilbakeføring av ulovlig bruksendring, ikke planstrid | R11 |
+  | KDD 22/1943-2 | Bruksendring av eldre bygning, tangerer men treffer ikke | R1 |
+  | HR-2022-234-A | Vei i LNF, generell forholdsmessighet | R2 |
+  | DiBK-veiledning SAK10 § 16-1 | Overtredelsesgebyr-satser, helt irrelevant | R9 |
+  | KDD 18/5344-13 | Veganlegg og § 31-3, perifert | R1 |
+  | KDD 13/1048-2 | Rett adressat for pålegg, ikke relevant | R11 |
+  | KDD 20/6894-2 | Eier vs. leietaker som adressat | R11 |
+
+- **Rotårsaksanalyse**:
+  1. **R9 — Feil §-klassifisering**: § 32-10 (samordning av sanksjoner) ble klassifisert, men spørsmålet handlet om § 32-3 (retting) og § 31-3 (planstrid). Hele søket gikk delvis mot feil kandidatpool.
+  2. **R11 — For bred tema-tag**: Temaet `ulovlighetsoppfoelging` matcher alt fra tvangsmulkt-beregning til saksbehandlingsfrister. Fyllmassen (Sivilombudet-saker om tidsfrister) kom inn via dette temaet.
+  3. **R10 — Kryssreferanse-gap**: Den viktigste kilden (KDD 17/1530-2) er tagget under `pbl-31-2`, ikke `pbl-31-3` eller `pbl-32-3`. Spørsmålet krysser §§ 31-2, 31-3, 12-4 og 11-6, men grafen mangler kanter for dette samspillet.
+  4. **R2 — Bred § oversvømmer**: § 32-3 og § 31-3 har mange tilknyttede docs om ulike aspekter av ulovlighetsoppfølging, og de 4 relevante drukner.
+
+- **Reformuleringer som traff**: Ikke testet systematisk — de 4 nyttige ble funnet i første og andre søkerunde.
+
+- **Forbedringsforslag**:
+  1. Granulære tema-tags under `ulovlighetsoppfoelging` (f.eks. `planstrid-eksisterende-bygg`, `rettingspaalegg`, `saksbehandlingstid-ulovlighet`)
+  2. Kryssreferanse-kanter mellom §§ 31-2 ↔ 31-3 ↔ 32-3 ↔ 12-4
+  3. Bedre klassifiserings-kontekst for § 32-3 vs § 32-10 (nøkkelord-disambiguering)
+
+---
+
 ### Case 5: Rekkefølgekrav i reguleringsplan — grenser og gjennomføring
 
 - **Spørsmål**: «Hva er rekkefølgekrav i reguleringsplan, og hvilke grenser gjelder for hva kommunen kan kreve?»
@@ -119,7 +167,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
   | Dokument | Hvorfor bommet | Rotårsak(er) |
   |----------|---------------|--------------|
   | Somb-2014-576 (Kommunedelplan Bø, anleggsbidrag som arealformålskriterium) | Tagget med `pbl-11-8` og `pbl-17-3`, men mangler `pbl-12-7` eller `pbl-11-9` i `law_sections`. Topics inkluderer `rekkefolgekrav`, men graftraversering fra § 12-7 finner den ikke. Dokumentet handler om grensene for å bruke privatrettslige avtaler som vilkår for arealformål — direkte relevant for rekkefølgekrav-problematikk. | R7 |
-  | H-05/02 Utbyggingsavtaler (rundskriv om juridiske grenser for utbyggingsavtaler) | Tagget med `pbl-17-1` til `pbl-17-5`, topics `rekkefolgekrav`. Klassifiseringen inkluderte ikke kap. 17-§§ — rekkefølgekrav (§ 12-7 nr. 10) og utbyggingsavtaler (kap. 17) er juridisk tett koblet, men systemet ekspanderer ikke automatisk fra § 12-7 til relaterte gjennomføringsbestemmelser. | R7, R9 |
+  | H-05/02 Utbyggingsavtaler (rundskriv om juridiske grenser for utbyggingsavtaler) | Tagget med `pbl-17-1` til `pbl-17-5`, topics `rekkefolgekrav`. Klassifiseringen inkluderte ikke kap. 17-§§ — rekkefølgekrav (§ 12-7 nr. 10) og utbyggingsavtaler (kap. 17) er juridisk tett koblet, men systemet ekspanderer ikke automatisk fra § 12-7 til relaterte gjennomføringsbestemmelser. | R7, R12 |
   | Somb-2011-1412 (tredjemanns rammetillatelse som avslagsgrunn) | Tagget med PBL 1985-§§ (`pbl-95`, `pbl-26`) uten mapping til PBL 2008. Topics inkluderer `rekkefolgekrav`. Relevant for rekkefølgekrav-håndhevelse via rammetillatelse-vilkår. | R7 |
 
 - **Reformuleringer som traff**:
@@ -127,7 +175,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
   2. `grep -rl "anleggsbidrag"` → Somb-2014-576 direkte
   3. `grep -rl "utbyggingsavtale.*rekkefølge"` → H-05/02
 
-- **Mønster — manglende §-ekspansjon mellom rettsinstitutt**:
+- **Mønster — manglende §-ekspansjon mellom rettsinstitutt (R12)**:
 
   Rekkefølgekrav (§ 12-7 nr. 10) og utbyggingsavtaler (kap. 17) er juridisk
   uatskillelige — Mortensrud-dommen (HR-2021-953-A) avgjorde at «adgangen til
@@ -137,14 +185,15 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
   klassifiseringen inkluderer ikke kap. 17 med mindre brukeren eksplisitt
   nevner utbyggingsavtaler.
 
-  **Ny rotårsak identifisert (R9):** Rettsinstitutt som er juridisk koblet
-  (rekkefølgekrav ↔ utbyggingsavtale, søknadsplikt ↔ unntak, dispensasjon ↔
-  planbestemmelse) ekspanderes ikke automatisk i klassifiseringen. Kryssreferanser
-  i lovteksten (§ 12-7 nr. 10 → kap. 17) fanges ikke opp.
-
-  **Sammenligning med Case 3:** Samme mønster — et rettsinstitutt (unntak § 4-1)
-  er koblet til et annet (dispensasjon § 19-2), men systemet søker dem separat.
-  R7 og R9 er gjennomgående.
+  **Sammenligning med Case 3 og Case 4:** Case 3 viste samme mønster —
+  et rettsinstitutt (unntak § 4-1) koblet til et annet (dispensasjon § 19-2),
+  men systemet søker dem separat. Case 4 identifiserte R10 (kryssreferanse-gap)
+  mellom §§ 31-2, 31-3, 32-3 og 12-4. R10 og R12 er nært beslektet:
+  begge handler om at paragrafer som juridisk samspiller ikke er koblet i
+  grafen eller klassifiseringen. R10 gjelder *intra-lovs* kryssreferanser
+  (§ 31-2 ↔ § 32-3), R12 gjelder *inter-institutt* ekspansjon
+  (§ 12-7 → kap. 17). Løsningene overlapper: L10 (kryssreferanse-kanter)
+  og L11 (rettsinstitutt-ekspansjon) kan implementeres med samme mekanisme.
 
 ---
 
@@ -162,27 +211,43 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 | L6 | **§-ref-parsing for KDD-docs** — parse sak10/tek17-refs fra brødtekst → nye `law_sections` | R7 | Lav (allerede implementert for rettspraksis) | Høy |
 | L7 | **Manuell tagging-fiks** — legg til `sak10-4-1` i KDD 22/916-4 `law_sections` | R7 | Trivielt | Umiddelbar (dette caset) |
 | L8 | **Kryssfelt-boost** — docs som matcher ≥2 av query-§§ i tekst får ekstra score | R2, R7 | Lav | Middels |
-| L9 | **Rettsinstitutt-ekspansjon** — bruk kryssreferanser i lovtekst (§ 12-7 → kap. 17) til automatisk §-ekspansjon i klassifiseringen | R9 | Middels | Høy |
+| L9 | **Granulære tema-tags for ulovlighetsoppfølging** — splitt `ulovlighetsoppfoelging` i sub-temaer | R11 | Middels | Middels |
+| L10 | **Kryssreferanse-kanter §31-2 ↔ §31-3 ↔ §32-3** — eksplisitte kanter mellom samspillende §§ | R10 | Lav | Middels |
+| L11 | **Rettsinstitutt-ekspansjon** — bruk kryssreferanser i lovtekst (§ 12-7 → kap. 17) til automatisk §-ekspansjon i klassifiseringen | R12 | Middels | Høy |
 
-## Konsolidering (foreløpig — 3 cases)
+## Konsolidering (foreløpig — 4 cases)
 
-**Hyppigste rotårsaker etter 3 cases:**
+**Hyppigste rotårsaker etter 4 cases:**
 
 | Rotårsak | Forekomst | Cases |
 |----------|-----------|-------|
-| R7 (Undertaging av law_sections) | 3/3 | Case 1, 3, 5 |
-| R1 (Vokabularmismatch) | 2/3 | Case 1, 3 |
-| R3 (Ingen multi-query) | 2/3 | Case 1, 3 |
-| R9 (Manglende rettsinstitutt-ekspansjon) | 2/3 | Case 3, 5 |
-| R2 (Brede §§ oversvømmer) | 1/3 | Case 3 |
+| R7 (Undertaging av law_sections) | 3/4 | Case 1, 3, 5 |
+| R2 (Brede §§ oversvømmer) | 2/4 | Case 3, 4 |
+| R1 (Vokabularmismatch) | 2/4 | Case 1, 3 |
+| R3 (Ingen multi-query) | 2/4 | Case 1, 3 |
+| R10+R12 (Kryssreferanse/rettsinstitutt-gap) | 2/4 | Case 4, 5 |
+| R11 (For bred tema-tag) | 1/4 | Case 4 |
+| R9 (Feil §-klassifisering) | 1/4 | Case 4 |
 
-**Fremvoksende mønster:** R7 og R9 er koblet — dokumenter er tagget med
-primærkonteksten (den § de «handler om») men mangler sekundærkonteksten
-(relaterte § de diskuterer). R9 forsterker dette ved at klassifiseringen
-heller ikke ekspanderer til juridisk koblede §§. Resultatet er at
-kryssfelt-dokumenter (Case 3: unntak+dispensasjon, Case 5:
-rekkefølgekrav+utbyggingsavtale) systematisk bommer.
+**Fremvoksende mønstre:**
+
+1. **R7 er systematisk (3/4 cases).** Dokumenter tagges med primærkonteksten
+   (den § de «handler om») men mangler sekundærkonteksten (relaterte §§ de
+   diskuterer i brødteksten). Løsning L6 (§-ref-parsing for KDD-docs) er
+   den høyest prioriterte enkelttiltak.
+
+2. **R10 og R12 er to sider av samme problem (2/4 cases).** Case 4 viste
+   manglende kanter mellom §§ 31-2↔31-3↔32-3 (intra-lovs kryssrefs).
+   Case 5 viste manglende ekspansjon fra § 12-7 til kap. 17 (inter-institutt).
+   Begge kan løses med en generell mekanisme som bruker lovtekstens
+   «jf. §»-referanser til å opprette kanter. L10 og L11 bør implementeres
+   sammen.
+
+3. **R1+R3 er et vokabularproblem (2/4 cases).** Case 1 og 3 viser at
+   BM25 med én query ikke fanger domene-spesifikke synonymer. L1 (multi-query)
+   er billig og adresserer begge.
 
 **Prioriterte løsninger:**
-1. **L6 + L9** (§-ref-parsing + rettsinstitutt-ekspansjon) — adresserer R7+R9, de to hyppigste
-2. **L1** (Multi-query) — adresserer R1+R3, billig å implementere
+1. **L6** (§-ref-parsing for KDD-docs) — adresserer R7, det hyppigste problemet
+2. **L10+L11** (kryssreferanse-kanter + rettsinstitutt-ekspansjon) — adresserer R10+R12
+3. **L1** (multi-query) — adresserer R1+R3, billig å implementere
