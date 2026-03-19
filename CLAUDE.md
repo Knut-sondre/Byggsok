@@ -122,11 +122,15 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
 
    **Steg 2** viser alle §§ i de valgte kapitlene med titler,
    kryssreferanser (§-refs fra lovteksten) og nøkkelord (f.eks.
-   «vesentlige virkninger», «plankrav»). For brede paragrafer
-   (§ 20-1, SAK10 § 4-1 m.fl.) vises også bokstav-undernoder
-   med valgbare IDer. **Foretrekk alltid bokstav-ID** fremfor
-   hele paragrafen når spørsmålet passer en spesifikk bokstav.
-   F.eks. `lov:pbl§20-1-k` (terrenginngrep) istedenfor `lov:pbl§20-1`
+   «vesentlige virkninger», «plankrav»). **PBL kap 1 (Fellesdelen)
+   inkluderes alltid automatisk** — den inneholder tverrgående
+   bestemmelser (§ 1-6 tiltaksbegrep, § 1-8 strandsone, § 1-9
+   klage) som rammer inn hele loven. Du trenger ikke velge den
+   eksplisitt i steg 1. For brede paragrafer (§ 20-1, SAK10
+   § 4-1 m.fl.) vises også bokstav-undernoder med valgbare IDer.
+   **Foretrekk alltid bokstav-ID** fremfor hele paragrafen når
+   spørsmålet passer en spesifikk bokstav. F.eks.
+   `lov:pbl§20-1-k` (terrenginngrep) istedenfor `lov:pbl§20-1`
    (alle søknadspliktige tiltak). Dette reduserer kandidatpoolen
    dramatisk (f.eks. 7 dokumenter vs. 257).
 

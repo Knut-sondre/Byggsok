@@ -452,6 +452,16 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
     lines: list[str] = []
     caches: dict[str, dict[str, dict]] = {}
 
+    # Always include PBL chapter 1 (Fellesbestemmelser) — cross-cutting
+    # provisions that frame the entire law (§ 1-6 tiltak, § 1-8 strandsone,
+    # § 1-9 klage etc.). Cost: ~212 tokens. Prevents systematic misses.
+    fellesdel = ("pbl", 1)
+    has_fellesdel = any(
+        law_id == "pbl" and ch == 1 for law_id, ch in chapters
+    )
+    if not has_fellesdel:
+        chapters = [fellesdel] + list(chapters)
+
     for law_id, ch_num in chapters:
         if law_id not in caches:
             caches[law_id] = _load_lovdata_cache(law_id)
@@ -462,7 +472,12 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
         if not ch:
             continue
 
-        lines.append(f"Kap {ch_num}: {ch['title']} ({law_id.upper()})")
+        auto_tag = ""
+        if law_id == "pbl" and ch_num == 1 and not has_fellesdel:
+            auto_tag = "  [Fellesdel — alltid inkludert]"
+        lines.append(
+            f"Kap {ch_num}: {ch['title']} ({law_id.upper()}){auto_tag}"
+        )
 
         # Add regulation chapter → PBL hint
         ch_hint = reg_ch_hints.get((law_id, ch_num))
