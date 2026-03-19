@@ -1,25 +1,5 @@
 [
   {
-    "from_document": "dok:data:kdd-2010--20-1-departementet-svarer-pa-sporsmal-om-mindre-murer-er-ti",
-    "raw_reference": "13/919-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2010--20-1-departementet-svarer-pa-sporsmal-om-mindre-murer-er-ti",
-    "raw_reference": "91/4891"
-  },
-  {
-    "from_document": "dok:data:kdd-2010--28-1-og-sak-5-4---kommunens-adgang-til-a-kreve-dokumentasjo",
-    "raw_reference": "16/712"
-  },
-  {
-    "from_document": "dok:data:kdd-2010--29-2-om-visuelle-kvaliteter-krav-til-avslagshjemmel-krav-ti",
-    "raw_reference": "24/1200-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2010--29-4-maling-av-avstand-til-nabogrense-og-tek17-6-2",
-    "raw_reference": "12/1058-3"
-  },
-  {
     "from_document": "dok:data:kdd-2010-10-818-2",
     "raw_reference": "89/2592"
   },
@@ -88,10 +68,6 @@
     "raw_reference": "13/919"
   },
   {
-    "from_document": "dok:data:kdd-2014-14_1637",
-    "raw_reference": "05/2730"
-  },
-  {
     "from_document": "dok:data:kdd-2015-15-1439-2",
     "raw_reference": "03/3724"
   },
@@ -118,10 +94,6 @@
   {
     "from_document": "dok:data:kdd-2015-15-5579-2",
     "raw_reference": "94/6951"
-  },
-  {
-    "from_document": "dok:data:kdd-2015-15_3058-22",
-    "raw_reference": "16/712"
   },
   {
     "from_document": "dok:data:kdd-2016-16-2147-2",
@@ -172,14 +144,6 @@
     "raw_reference": "98/4843"
   },
   {
-    "from_document": "dok:data:kdd-2017-17_5351-2",
-    "raw_reference": "96/1615"
-  },
-  {
-    "from_document": "dok:data:kdd-2017-17_5351-2",
-    "raw_reference": "98/4843"
-  },
-  {
     "from_document": "dok:data:kdd-2018-18-2402-6",
     "raw_reference": "08/1962"
   },
@@ -210,10 +174,6 @@
   {
     "from_document": "dok:data:kdd-2019-19-2549-2",
     "raw_reference": "18/2600"
-  },
-  {
-    "from_document": "dok:data:kdd-2019-19-3602-3",
-    "raw_reference": "19/2614"
   },
   {
     "from_document": "dok:data:kdd-2019-19-4093-4",
@@ -312,10 +272,6 @@
     "raw_reference": "19/4726"
   },
   {
-    "from_document": "dok:data:kdd-2022-22-5049-8",
-    "raw_reference": "19/2614-8"
-  },
-  {
     "from_document": "dok:data:kdd-2022-22-5204-4",
     "raw_reference": "21/2341"
   },
@@ -400,42 +356,6 @@
     "raw_reference": "22/6902"
   },
   {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "06/2036-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "16/2402-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "18/2655"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "18/2655-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "18/2679-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "18/2769-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "18/3872-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_1820",
-    "raw_reference": "20/1190-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23_5177",
-    "raw_reference": "24/1200-2"
-  },
-  {
     "from_document": "dok:data:kdd-2024-24-2387",
     "raw_reference": "12/1058-3"
   },
@@ -462,10 +382,6 @@
   {
     "from_document": "dok:data:kdd-2024-24-4205-5",
     "raw_reference": "89/2904"
-  },
-  {
-    "from_document": "dok:data:kdd-2024-24_2387",
-    "raw_reference": "12/1058-3"
   },
   {
     "from_document": "dok:data:kdd-2025-25-359-4",
