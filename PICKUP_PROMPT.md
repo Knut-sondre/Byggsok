@@ -93,6 +93,33 @@ sikrer at feltet faktisk brukes for grafkobling.
    re-kjør `python tests/test_bokstav_precision.py -v` for å
    verifisere at presis+parent kan droppes permanent.
 
+### Retrieval-gap-analyse (sesjon 30-31) — NYE OPPGAVER
+
+5 brukerspørsmål testet systematisk. `research/retrieval-gap-analyse.md`
+dokumenterer rotårsaker og løsningsforslag. Tre problemklasser:
+
+**Prioriterte tiltak (se TASKS.md Fase 3k):**
+
+1. **L12: Seksjonstiering** — Vekt brukerens §§ 3×, signal-words 1×
+   i overlap-scoring. Adresserer R13+R14 (algoritme-dilution).
+   **START HER — lav risiko, høy impact.**
+
+2. **LLM-berikelse av 627 KDD-docs** — Kjør Haiku over alle docs,
+   hent ut substansielle §-refs, konsepter, kvalitetskontroll.
+   Adresserer R7 (undertaging). Kan slås sammen med annen
+   full-gjennomgang av dokumentbasen.
+
+3. **Kryssreferanse-kanter + rettsinstitutt-ekspansjon** — Adresserer
+   R10+R12. Bruk "jf. §"-refs + rettsinstitutt-par-tabell.
+
+4. **Embedding-evaluering** — Verifiser Channel 5 kvalitet for norsk
+   jus. Lag 50-100 synonym-par, mål cosine-similarity. Dokumenter
+   i research/. Hvis god: løser R1 uten multi-query. Hvis dårlig:
+   vurder modellbytte eller L1 (multi-query).
+
+**Monitorering:** Etter L12-implementering, kjør 3-5 nye brukerspørsmål
+og logg til gap-analyse. Verifiser at endringen fungerer i praksis.
+
 ---
 
 ## GJENSTÅENDE OPPGAVER
