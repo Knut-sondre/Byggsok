@@ -76,7 +76,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 
 ---
 
-### Case 2: Kommunalt pålegg om retting av planstridig tiltak
+### Case 4: Kommunalt pålegg om retting av planstridig tiltak
 
 - **Spørsmål**: «Kan kommunen kreve retting av tiltak som var lovlig bygget men nå er i strid med ny reguleringsplan?»
 - **Klassifisert til**: PBL § 32-10, § 32-3, § 31-3, § 12-4, § 11-6
