@@ -78,6 +78,28 @@ LAW_LABELS = {
 # Three-stage classification: chapter → section → legal text
 # ---------------------------------------------------------------------------
 
+# Frame sections ("rammeparagrafer") per chapter.
+# These are intro/scope/exception sections that frame the entire chapter.
+# read_section_texts() auto-includes these when any § from the chapter is
+# selected, ensuring that general rules, scope definitions and exception
+# clauses are always part of the legal context.
+#
+# Convention: § X-1 is auto-included for every chapter (the intro section).
+# This dict lists ADDITIONAL frame sections beyond § X-1.
+CHAPTER_FRAME_SECTIONS: dict[tuple[str, int], list[str]] = {
+    # PBL kap 19: § 19-2 is the operative dispensation rule (§ 19-1 is just procedure)
+    ("pbl", 19): ["19-2"],
+    # PBL kap 20: § 20-2 (søknadsplikt) + § 20-5 (unntak) frame the chapter
+    ("pbl", 20): ["20-2", "20-5"],
+    # PBL kap 31: § 31-2 (krav ved tiltak på eksisterende) is the key operative rule
+    ("pbl", 31): ["31-2"],
+    # PBL kap 23: § 23-1 femte ledd has the liability exemption clause
+    # (covered by auto § X-1, but § 23-3 kvalifikasjonskrav frames ansvar)
+    ("pbl", 23): ["23-3"],
+    # SAK10 kap 12: § 12-6 "Særskilte bestemmelser om ansvar" is a catch-all
+    ("sak10", 12): ["12-6"],
+}
+
 # Curated chapter descriptors for stage 1.
 # Each entry maps (law_id, chapter_number) to a short keyword string
 # that disambiguates the chapter for LLM classification.
@@ -677,6 +699,72 @@ def _split_section_subnode(sec_full: str) -> tuple[str, str]:
     return sec_full, ""
 
 
+def _expand_frame_sections(section_ids: list[str]) -> list[str]:
+    """Prepend frame sections (§ X-1 + CHAPTER_FRAME_SECTIONS) for each chapter.
+
+    For every chapter represented in section_ids, ensures the intro section
+    (§ X-1) and any additional frame sections are included. Frame sections
+    are inserted before the first user-selected section from that chapter.
+
+    Already-present sections are not duplicated.
+    """
+    # Parse all section_ids to find which chapters are represented
+    seen_chapters: dict[tuple[str, int], int] = {}  # (law, ch) → first index
+    existing: set[str] = set()
+
+    for i, sid in enumerate(section_ids):
+        bare = sid.replace("lov:", "")
+        if "§" not in bare:
+            continue
+        law_id, sec_full = bare.split("§", 1)
+        sec_num, _ = _split_section_subnode(sec_full)
+
+        # Extract chapter number: "23-1" → 23, "4-1" → 4
+        ch_num_str = sec_num.split("-")[0]
+        try:
+            ch_num = int(ch_num_str)
+        except ValueError:
+            continue
+
+        key = (law_id, ch_num)
+        if key not in seen_chapters:
+            seen_chapters[key] = i
+        existing.add(f"lov:{law_id}§{sec_num}")
+
+    if not seen_chapters:
+        return section_ids
+
+    # Build list of frame sections to inject per chapter
+    injections: dict[int, list[str]] = {}  # index → sections to prepend
+    for (law_id, ch_num), first_idx in seen_chapters.items():
+        # Always include § X-1
+        frame_secs = [f"{ch_num}-1"]
+        # Add chapter-specific extras
+        extras = CHAPTER_FRAME_SECTIONS.get((law_id, ch_num), [])
+        frame_secs.extend(extras)
+
+        to_inject = []
+        for sec in frame_secs:
+            full_id = f"lov:{law_id}§{sec}"
+            if full_id not in existing:
+                to_inject.append(full_id)
+                existing.add(full_id)
+
+        if to_inject:
+            injections.setdefault(first_idx, []).extend(to_inject)
+
+    if not injections:
+        return section_ids
+
+    # Rebuild list with injections at correct positions
+    result: list[str] = []
+    for i, sid in enumerate(section_ids):
+        if i in injections:
+            result.extend(injections[i])
+        result.append(sid)
+    return result
+
+
 def read_section_texts(
     section_ids: list[str],
     *,
@@ -705,6 +793,10 @@ def read_section_texts(
     caches: dict[str, dict[str, dict]] = {}
     lines: list[str] = []
     chars_used = 0
+
+    # Auto-expand: for each chapter represented in section_ids,
+    # prepend § X-1 (intro) + any CHAPTER_FRAME_SECTIONS entries.
+    section_ids = _expand_frame_sections(section_ids)
 
     for sid in section_ids:
         # Parse "lov:pbl§1-7" → law_id="pbl", sec_num="1-7"
