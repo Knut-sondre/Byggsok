@@ -1,0 +1,470 @@
+# KDD Lovkommentar til plandelen av plan- og bygningsloven (2022)
+# Hentet fra regjeringen.no, renset og splittet per paragraf (2026-03-18)
+# Filnavn korrigert til aa matche faktisk PBL-kapittel (2026-03-18)
+
+id: lovkommentar-plandelen-2022
+type: lovkommentar
+title: Lovkommentar til plandelen av plan- og bygningsloven (2022)
+publisher: Kommunal- og distriktsdepartementet
+date: "2022"
+source_url: https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/
+pdf_url: https://www.regjeringen.no/contentassets/9d58e1a860984f5ba1186dbbd36df8e9/no/pdfs/h-2522-b-lovkommentaren.pdf
+publication_number: H-2522-B
+
+description: >
+  Gratis kommentarutgave fra KDD som dekker alle paragrafer i plandelen
+  (kap. 1-14) med detaljerte lovtolkninger. Basert paa forarbeider
+  (saerlig lovproposisjonene). Oppdatert med lovendringer per 1. juli 2021.
+
+processing:
+  fetched: 2026-03-16
+  cleaned: 2026-03-18
+  split_by_section: 2026-03-18
+  filenames_corrected: 2026-03-18
+  notes: >
+    Filer hentet som raa HTML/tekst fra regjeringen.no (ch= URL-parameter).
+    Renset for stoey, splittet per paragraf for filer >10 000 tegn.
+    Filnavn opprinnelig basert paa ch=-parameter, som var off-by-one.
+    Omdoept slik at kap-XX naa matcher faktisk PBL-kapittelnummer.
+
+chapters:
+
+  - pbl_chapter: 0
+    title: "Innledning"
+    file: kap-00-innledning.md
+    status: cleaned
+    note: Innledning til lovkommentaren (kort stub)
+
+  - pbl_chapter: 1
+    title: "Kapittel 1 - Fellesbestemmelser"
+    sections: ["1-1", "1-2", "1-3", "1-4", "1-5", "1-6", "1-7", "1-8", "1-9"]
+    file: kap-01-fellesbestemmelser.md
+    split_dir: kap-01-fellesbestemmelser/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§1-01-lovens-formaal.md"
+        section: "1-1"
+        title: Lovens formaal
+      - file: "§1-02-lovens-virkeomraade.md"
+        section: "1-2"
+        title: Lovens virkeomraade
+      - file: "§1-03-tiltak-som-er-unntatt-fra-loven.md"
+        section: "1-3"
+        title: Tiltak som er unntatt fra loven
+      - file: "§1-04-plan--og-bygningsmyndighetenes-oppgaver-og-andre-m.md"
+        section: "1-4"
+        title: Plan- og bygningsmyndighetenes oppgaver
+      - file: "§1-05-virkninger-av-planer.md"
+        section: "1-5"
+        title: Virkninger av planer
+      - file: "§1-06-tiltak.md"
+        section: "1-6"
+        title: Tiltak
+      - file: "§1-07-felles-behandling-av-plan--og-byggesak.md"
+        section: "1-7"
+        title: Felles behandling av plan- og byggesak
+      - file: "§1-08-forbud-mot-tiltak-mv-langs-sjoe-og-vassdrag.md"
+        section: "1-8"
+        title: Forbud mot tiltak mv. langs sjoe og vassdrag
+      - file: "§1-09-forholdet-til-forvaltningsloven-og-klage.md"
+        section: "1-9"
+        title: Forholdet til forvaltningsloven og klage
+
+  - pbl_chapter: 2
+    title: "Kapittel 2 - Krav om kartgrunnlag, stedfestet informasjon mv."
+    sections: ["2-1", "2-2", "2-3"]
+    file: kap-02-kartgrunnlag.md
+    split_dir: kap-02-kartgrunnlag/
+    status: cleaned_and_split
+    split_files:
+      - file: "§2-01-kart-og-stedfestet-informasjon.md"
+        section: "2-1"
+        title: Kart og stedfestet informasjon
+      - file: "§2-02-kommunalt-planregister.md"
+        section: "2-2"
+        title: Kommunalt planregister
+      - file: "§2-03-opplysninger-om-infrastruktur-i-grunnen-mv.md"
+        section: "2-3"
+        title: Opplysninger om infrastruktur i grunnen mv.
+
+  - pbl_chapter: 3
+    title: "Kapittel 3 - Oppgaver og myndighet i planleggingen"
+    sections: ["3-1", "3-2", "3-3", "3-4", "3-5", "3-6", "3-7"]
+    file: kap-03-oppgaver-myndighet.md
+    split_dir: kap-03-oppgaver-myndighet/
+    status: cleaned_and_split
+    split_files:
+      - file: "§3-01-oppgaver-og-hensyn-i-planlegging-etter-loven.md"
+        section: "3-1"
+        title: Oppgaver og hensyn i planlegging etter loven
+      - file: "§3-02-ansvar-og-bistand-i-planleggingen.md"
+        section: "3-2"
+        title: Ansvar og bistand i planleggingen
+      - file: "§3-03-kommunens-planoppgaver-og-planleggingsmyndighet.md"
+        section: "3-3"
+        title: Kommunens planoppgaver og planleggingsmyndighet
+      - file: "§3-04-regionens-planoppgaver-og-planleggingsmyndighet.md"
+        section: "3-4"
+        title: Regionens planoppgaver og planleggingsmyndighet
+      - file: "§3-05-statlige-planoppgaver-og-planleggingsmyndighet.md"
+        section: "3-5"
+        title: Statlige planoppgaver og planleggingsmyndighet
+      - file: "§3-06-felles-planleggingsoppgaver.md"
+        section: "3-6"
+        title: Felles planleggingsoppgaver
+      - file: "§3-07-overfoering-av-planforberedelse-til-statlig-eller-.md"
+        section: "3-7"
+        title: Overfoering av planforberedelse til statlig eller regional myndighet
+
+  - pbl_chapter: 4
+    title: "Kapittel 4 - Generelle utredningskrav"
+    sections: ["4-1", "4-2", "4-3"]
+    file: kap-04-utredningskrav.md
+    split_dir: kap-04-utredningskrav/
+    status: cleaned_and_split
+    split_files:
+      - file: "§4-01-planprogram.md"
+        section: "4-1"
+        title: Planprogram
+      - file: "§4-02-planbeskrivelse-og-konsekvensutredning.md"
+        section: "4-2"
+        title: Planbeskrivelse og konsekvensutredning
+      - file: "§4-03-samfunnssikkerhet-og-risiko--og-saarbarhetsanalyse.md"
+        section: "4-3"
+        title: Samfunnssikkerhet og risiko- og saarbarhetsanalyse
+
+  - pbl_chapter: 5
+    title: "Kapittel 5 - Medvirkning i planleggingen"
+    sections: ["5-1", "5-2", "5-3", "5-4", "5-5", "5-6", "5-7"]
+    file: kap-05-medvirkning.md
+    split_dir: kap-05-medvirkning/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§5-01-medvirkning.md"
+        section: "5-1"
+        title: Medvirkning
+      - file: "§5-02-hoering-og-offentlig-ettersyn.md"
+        section: "5-2"
+        title: Hoering og offentlig ettersyn
+      - file: "§5-03-regionalt-planforum.md"
+        section: "5-3"
+        title: Regionalt planforum
+      - file: "§5-04-myndighet-til-aa-fremme-innsigelse-til-planforslag.md"
+        section: "5-4"
+        title: Myndighet til aa fremme innsigelse til planforslag
+      - file: "§5-05-begrensning-i-adgangen-til-aa-fremme-innsigelse.md"
+        section: "5-5"
+        title: Begrensning i adgangen til aa fremme innsigelse
+      - file: "§5-06-mekling-og-avgjoerelse-av-departementet.md"
+        section: "5-6"
+        title: Mekling og avgjoerelse av departementet
+      - file: "§5-07-soeksmaal-om-gyldigheten-av-innsigelse-og-departem.md"
+        section: "5-7"
+        title: Soeksmaal om gyldigheten av innsigelse og departementets avgjoerelse
+
+  - pbl_chapter: 6
+    title: "Kapittel 6 - Statlige planretningslinjer og planvedtak"
+    sections: ["6-1", "6-2", "6-3", "6-4"]
+    file: kap-06-statlige-planretningslinjer.md
+    split_dir: kap-06-statlige-planretningslinjer/
+    status: cleaned_and_split
+    split_files:
+      - file: "§6-01-nasjonale-forventninger-til-regional-og-kommunal-p.md"
+        section: "6-1"
+        title: Nasjonale forventninger til regional og kommunal planlegging
+      - file: "§6-02-statlige-planretningslinjer.md"
+        section: "6-2"
+        title: Statlige planretningslinjer
+      - file: "§6-03-statlige-planbestemmelser.md"
+        section: "6-3"
+        title: Statlige planbestemmelser
+      - file: "§6-04-statlig-arealplan.md"
+        section: "6-4"
+        title: Statlig arealplan
+
+  - pbl_chapter: 7
+    title: "Kapittel 7 - Regional planstrategi"
+    sections: ["7-1", "7-2"]
+    file: kap-07-regional-planstrategi.md
+    status: cleaned
+    note: Under 10 000 tegn, ikke splittet
+
+  - pbl_chapter: 8
+    title: "Kapittel 8 - Regional plan og planbestemmelse"
+    sections: ["8-1", "8-2", "8-3", "8-4", "8-5"]
+    file: kap-08-regional-plan.md
+    split_dir: kap-08-regional-plan/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§8-01-regional-plan.md"
+        section: "8-1"
+        title: Regional plan
+      - file: "§8-02-virkning-av-regional-plan.md"
+        section: "8-2"
+        title: Virkning av regional plan
+      - file: "§8-03-utarbeiding-av-regional-plan.md"
+        section: "8-3"
+        title: Utarbeiding av regional plan
+      - file: "§8-04-vedtak-av-regional-plan.md"
+        section: "8-4"
+        title: Vedtak av regional plan
+      - file: "§8-05-regional-planbestemmelse.md"
+        section: "8-5"
+        title: Regional planbestemmelse
+
+  - pbl_chapter: 9
+    title: "Kapittel 9 - Interkommunalt plansamarbeid"
+    sections: ["9-1", "9-2", "9-3", "9-4", "9-5", "9-6", "9-7"]
+    file: kap-09-interkommunalt.md
+    split_dir: kap-09-interkommunalt/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§9-01-interkommunalt-plansamarbeid.md"
+        section: "9-1"
+        title: Interkommunalt plansamarbeid
+      - file: "§9-02-organisering.md"
+        section: "9-2"
+        title: Organisering
+      - file: "§9-03-planprosess-og-planinnhold.md"
+        section: "9-3"
+        title: Planprosess og planinnhold
+      - file: "§9-04-overfoering-til-regional-plan.md"
+        section: "9-4"
+        title: Overfoering til regional plan
+      - file: "§9-05-uenighet.md"
+        section: "9-5"
+        title: Uenighet
+      - file: "§9-06-gjennomfoering-og-endring.md"
+        section: "9-6"
+        title: Gjennomfoering og endring
+      - file: "§9-07-plansamarbeid-mellom-regioner-og-kommuner.md"
+        section: "9-7"
+        title: Plansamarbeid mellom regioner og kommuner
+
+  - pbl_chapter: 10
+    title: "Kapittel 10 - Kommunal planstrategi"
+    sections: ["10-1"]
+    file: kap-10-kommunal-planstrategi.md
+    status: cleaned
+    note: Under 10 000 tegn, ikke splittet
+
+  - pbl_chapter: 11
+    title: "Kapittel 11 - Kommuneplan"
+    sections: ["11-1", "11-2", "11-3", "11-4", "11-5", "11-6", "11-7", "11-8", "11-9", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18"]
+    file: kap-11-kommuneplan.md
+    split_dir: kap-11-kommuneplan/
+    status: cleaned_and_split
+    split_files:
+      - file: "§11-01-kommuneplan.md"
+        section: "11-1"
+        title: Kommuneplan
+      - file: "§11-02-kommuneplanens-samfunnsdel.md"
+        section: "11-2"
+        title: Kommuneplanens samfunnsdel
+      - file: "§11-03-virkningen-av-kommuneplanens-samfunnsdel.md"
+        section: "11-3"
+        title: Virkningen av kommuneplanens samfunnsdel
+      - file: "§11-04-revisjon-av-kommuneplanens-samfunnsdel-og-kommuned.md"
+        section: "11-4"
+        title: Revisjon av kommuneplanens samfunnsdel og kommunedelplan
+      - file: "§11-05-kommuneplanens-arealdel.md"
+        section: "11-5"
+        title: Kommuneplanens arealdel
+      - file: "§11-06-rettsvirkning-av-kommuneplanens-arealdel.md"
+        section: "11-6"
+        title: Rettsvirkning av kommuneplanens arealdel
+      - file: "§11-07-arealformaal-i-kommuneplanens-arealdel.md"
+        section: "11-7"
+        title: Arealformaal i kommuneplanens arealdel
+      - file: "§11-08-hensynssoner.md"
+        section: "11-8"
+        title: Hensynssoner
+      - file: "§11-09-generelle-bestemmelser-til-kommuneplanens-arealdel.md"
+        section: "11-9"
+        title: Generelle bestemmelser til kommuneplanens arealdel
+      - file: "§11-10-bestemmelser-til-arealformaal-etter-11-7-nr-1-2-3-.md"
+        section: "11-10"
+        title: Bestemmelser til arealformaal etter 11-7 nr. 1, 2, 3 og 4
+      - file: "§11-11-bestemmelser-til-arealformaal-etter-11-7-nr-5-og-6.md"
+        section: "11-11"
+        title: Bestemmelser til arealformaal etter 11-7 nr. 5 og 6
+      - file: "§11-12-oppstart-av-arbeid-med-kommuneplan.md"
+        section: "11-12"
+        title: Oppstart av arbeid med kommuneplan
+      - file: "§11-13-utarbeiding-av-planprogram.md"
+        section: "11-13"
+        title: Utarbeiding av planprogram
+      - file: "§11-14-hoering-av-planforslag.md"
+        section: "11-14"
+        title: Hoering av planforslag
+      - file: "§11-15-vedtak-av-kommuneplan.md"
+        section: "11-15"
+        title: Vedtak av kommuneplan
+      - file: "§11-16-innsigelse-og-vedtak-av-departementet.md"
+        section: "11-16"
+        title: Innsigelse og vedtak av departementet
+      - file: "§11-17-endring-og-oppheving-av-kommuneplanens-arealdel.md"
+        section: "11-17"
+        title: Endring og oppheving av kommuneplanens arealdel
+      - file: "§11-18-begrensning-i-adgangen-til-aa-endre-deler-av-kommu.md"
+        section: "11-18"
+        title: Begrensning i adgangen til aa endre deler av kommuneplanens arealdel
+
+  - pbl_chapter: 12
+    title: "Kapittel 12 - Reguleringsplan"
+    sections: ["12-1", "12-2", "12-3", "12-4", "12-5", "12-6", "12-7", "12-8", "12-9", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"]
+    file: kap-12-reguleringsplan.md
+    split_dir: kap-12-reguleringsplan/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§12-01-reguleringsplan.md"
+        section: "12-1"
+        title: Reguleringsplan
+      - file: "§12-02-omraaderegulering.md"
+        section: "12-2"
+        title: Omraaderegulering
+      - file: "§12-03-detaljregulering.md"
+        section: "12-3"
+        title: Detaljregulering
+      - file: "§12-04-rettsvirkning-av-reguleringsplan.md"
+        section: "12-4"
+        title: Rettsvirkning av reguleringsplan
+      - file: "§12-05-arealformaal-i-reguleringsplan.md"
+        section: "12-5"
+        title: Arealformaal i reguleringsplan
+      - file: "§12-06-hensynssoner-i-reguleringsplan.md"
+        section: "12-6"
+        title: Hensynssoner i reguleringsplan
+      - file: "§12-07-bestemmelser-i-reguleringsplan.md"
+        section: "12-7"
+        title: Bestemmelser i reguleringsplan
+      - file: "§12-08-oppstart-av-reguleringsplanarbeid.md"
+        section: "12-8"
+        title: Oppstart av reguleringsplanarbeid
+      - file: "§12-09-behandling-av-planprogram-for-planer-med-vesentlig.md"
+        section: "12-9"
+        title: Behandling av planprogram for planer med vesentlige virkninger
+      - file: "§12-10-behandling-av-reguleringsplanforslag.md"
+        section: "12-10"
+        title: Behandling av reguleringsplanforslag
+      - file: "§12-11-behandling-av-private-reguleringsplanforslag.md"
+        section: "12-11"
+        title: Behandling av private reguleringsplanforslag
+      - file: "§12-12-vedtak-av-reguleringsplan.md"
+        section: "12-12"
+        title: Vedtak av reguleringsplan
+      - file: "§12-13-innsigelse-og-vedtak-av-departementet.md"
+        section: "12-13"
+        title: Innsigelse og vedtak av departementet
+      - file: "§12-14-endring-og-oppheving-av-reguleringsplan.md"
+        section: "12-14"
+        title: Endring og oppheving av reguleringsplan
+      - file: "§12-15-felles-behandling-av-reguleringsplanforslag-og-byg.md"
+        section: "12-15"
+        title: Felles behandling av reguleringsplanforslag og byggesoknad
+      - file: "§12-16-sentral-godkjenning-for-planforetak.md"
+        section: "12-16"
+        title: Sentral godkjenning for planforetak
+      - file: "§12-17-tilbaketrekking-av-sentral-godkjenning-for-planfor.md"
+        section: "12-17"
+        title: Tilbaketrekking av sentral godkjenning for planforetak
+
+  - pbl_chapter: 13
+    title: "Kapittel 13 - Midlertidig forbud mot tiltak"
+    sections: ["13-1", "13-2", "13-3", "13-4"]
+    file: kap-13-midlertidig-forbud.md
+    status: cleaned
+    note: Under 10 000 tegn, ikke splittet
+
+  - pbl_chapter: 14
+    title: "Kapittel 14 - Konsekvensutredninger for tiltak og planer etter annet lovverk"
+    sections: ["14-1", "14-2", "14-3", "14-4", "14-5", "14-6"]
+    file: kap-14-konsekvensutredninger.md
+    split_dir: kap-14-konsekvensutredninger/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§14-01-virkeomraade-og-formaal.md"
+        section: "14-1"
+        title: Virkeomraade og formaal
+      - file: "§14-02-utarbeiding-og-behandling-av-utredningsprogram-og-.md"
+        section: "14-2"
+        title: Utarbeiding og behandling av utredningsprogram og konsekvensutredning
+      - file: "§14-03-hensyntaken-til-konsekvensutredningen-ved-vedtak-i.md"
+        section: "14-3"
+        title: Hensyntaken til konsekvensutredningen ved vedtak i saken
+      - file: "§14-04-konsekvensutredninger-ved-grenseoverskridende-virk.md"
+        section: "14-4"
+        title: Konsekvensutredninger ved grenseoverskridende virkninger
+      - file: "§14-05-kostnader.md"
+        section: "14-5"
+        title: Kostnader
+      - file: "§14-06-forskrift.md"
+        section: "14-6"
+        title: Forskrift
+
+  - pbl_chapter: 15
+    title: "Kapittel 15 - Innloesning og erstatning"
+    sections: ["15-1", "15-2", "15-3"]
+    file: kap-15-innlosning.md
+    split_dir: kap-15-innlosning/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§15-01-grunneierens-rett-til-aa-kreve-innloesning-ved-kom.md"
+        section: "15-1"
+        title: Grunneierens rett til aa kreve innloesning ved kommuneplanens arealdel
+      - file: "§15-02-grunneierens-rett-til-aa-kreve-innloesning-ved-reg.md"
+        section: "15-2"
+        title: Grunneierens rett til aa kreve innloesning ved reguleringsplan
+      - file: "§15-03-erstatning-for-tap-ved-reguleringsplan.md"
+        section: "15-3"
+        title: Erstatning for tap ved reguleringsplan
+
+  - pbl_chapter: 19
+    title: "Kapittel 19 - Dispensasjon"
+    sections: ["19-1", "19-2", "19-3", "19-4"]
+    file: kap-19-dispensasjon.md
+    split_dir: kap-19-dispensasjon/
+    status: cleaned_and_split
+    split_files:
+      - file: innledning.md
+        content: Kapittelinnledning
+      - file: "§19-01-soeknad-om-dispensasjon.md"
+        section: "19-1"
+        title: Soeknad om dispensasjon
+      - file: "§19-02-dispensasjonsvedtaket.md"
+        section: "19-2"
+        title: Dispensasjonsvedtaket
+      - file: "§19-03-midlertidig-dispensasjon.md"
+        section: "19-3"
+        title: Midlertidig dispensasjon
+      - file: "§19-04-dispensasjonsmyndigheten.md"
+        section: "19-4"
+        title: Dispensasjonsmyndigheten
+
+# Filer som ikke ble splittet (under 10 000 tegn)
+unsplit_files:
+  - file: kap-00-innledning.md
+    note: 575 tegn, innledning til lovkommentaren
+  - file: kap-07-regional-planstrategi.md
+    note: 9 549 tegn, kap 7
+  - file: kap-10-kommunal-planstrategi.md
+    note: 9 348 tegn, kap 10
+  - file: kap-13-midlertidig-forbud.md
+    note: 6 835 tegn, kap 13
+
+total_sections_covered: 95
+total_split_files: 101

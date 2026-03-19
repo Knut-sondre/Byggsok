@@ -1,0 +1,49 @@
+## Til § 11-11 Bestemmelser til arealformål etter § 11–7 nr. 5 og 6
+
+### § 11-11 Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
+
+Til arealformålene nr. 5 og 6 i § 11-7 kan det i nødvendig utstrekning gis bestemmelser om:
+- omfang, lokalisering og utforming av bygninger og anlegg til landbruk og reindrift som nevnt i § 11-7 andre ledd nr. 5,
+- at spredt bolig-, fritids- eller næringsbebyggelse og annen bebyggelse kan tillates gjennom behandling av enkeltvise søknader eller reguleringsplan når formålet, bebyggelsens omfang og lokalisering er nærmere angitt i arealplanen,
+- bruk og vern av vannflate, vannsøyle og bunn,
+- å tillate nødvendige bygninger, mindre anlegg og opplag i 100-metersbeltet langs sjøen med sikte på landbruk, reindrift, fiske, fangst, akvakultur og ferdsel til sjøs,
+- at det for områder inntil 100 meter langs vassdrag skal være forbudt å sette i verk bestemt angitte bygge- og anleggstiltak. I slikt område kan det også gis bestemmelser for å sikre eller opprettholde kantvegetasjon, og for å sikre allmennhetens tilgang til strandsonen,
+- ferdsel i områder med spesielle vernehensyn og på sjøen,
+- hvilke artsgrupper eller arter av akvakultur som enkeltvis eller i kombinasjon kan etableres.
+## Bestemmelser til arealdelen
+
+Bestemmelsene i pbl. § 11-11 kan gis til både arealformål nr. 5 Landbruks-, natur- og friluftsformål samt reindrift og nr. 6 Bruk og vern av sjø og vassdrag, med tilhørende strandsone. På samme måte som for bestemmelser etter § 11–10 menes det her med begrepet «i nødvendig utstrekning» at det kan gis de bestemmelser som det ut fra et samfunnsmessig synspunkt er et saklig begrunnet behov for å vedta.
+### Nr. 1 Omfang, lokalisering og utforming av bygninger og anlegg til landbruk og reindrift som nevnt i § 11-7 andre ledd nr. 5
+
+Bestemmelsen gir mulighet for at det innenfor LNFR-arealene kan legges opp til at kommuneplanens arealdel skal gi direkte styring for byggesaker. Det er aktuelt dersom planen ikke har innført krav om reguleringsplan, eller tiltaket er så stort at det kreves slik plan etter loven. Kommunen får her en klar hjemmel for å gi bestemmelser om plassering og utforming av nye bygninger og anlegg i LNFR-arealet. Bestemmelsen skal likevel ikke brukes slik at den hindrer nødvendige tiltak der det er liten valgfrihet i forhold til plasseringen. Kommunen har til nå ikke hatt hjemmel for å gi bestemmelser om landbruksbebyggelse i kommuneplanens arealdel, og bestemmelsen innebærer en mer påregnelig og kvalitativt bedre arealstyring i disse områdene.
+### Nr. 2 At spredt bolig-, fritids- eller næringsbebyggelse og annen bebyggelse kan tillates gjennom behandling av enkeltvise søknader eller reguleringsplan når formålet, bebyggelsens omfang og lokalisering er nærmere angitt i arealplanen
+
+Slike bestemmelser kan gjelde bolig-, fritids- eller næringsbebyggelse og annen bebyggelse som kommunen ønsker å tillate i LNFR-arealet. Den gir også mulighet for å gi bestemmelser om omfang og lokalisering av uthus/naust som ikke inngår i områder for bebyggelse og anlegg. Bestemmelsen var i hovedsak en videreføring av bestemmelsen i § 20–4 andre ledd bokstav c) i plan- og bygningsloven av 1985. For å kunne oppføre bygninger på grunnlag av enkeltsaksbehandling er det således som tidligere et krav at omfang og lokalisering må fremgå av planen og er avklart i forhold til andre interesser. Bestemmelsen gjelder også for områder i og langs sjøområder og i vassdrag.
+
+Bestemmelsen vil også kunne nyttes for å innpasse små kraftproduksjonsanlegg i kommuneplanens arealdel. Der det gis bestemmelser med konkrete kriterier for omfang og lokalisering av slike tiltak vil det da ikke oppstå behov for planendring, reguleringsbehandling eller vurdering av dispensasjon, jf. § 12–1. Kriteriene for omfang og lokalisering bør ta utgangspunkt i regionale planer for tiltak for energiproduksjon når det foreligger slike planer.
+### Nr. 3 Bruk og vern av vannflate, vannsøyle og bunn
+
+Bestemmelseninnebærer at det i bestemmelsene kan fastsettes ulike formål på overflaten, i vannsøylen og på bunnen både i sjø og vassdrag. Det kan ikke fastsettes bestemmelser om vannføring eller vannstand. Tiltak for å følge opp planen kan kreve tillatelse etter vannressurslovgivningen.
+### Nr. 4 Å tillate nødvendige bygninger, mindre anlegg og opplag i 100-metersbeltet langs sjøen med sikte på landbruk, reindrift, fiske, fangst, akvakultur og ferdsel til sjøs
+
+Bestemmelsen gjelder spesielt for strandsonen langs sjøen, og må ses på bakgrunn av det alminnelige forbudet mot bygging i 100–metersbeltet langs sjøen, jf. § 1–8. Her fremgår det at kommunen i arealdelen kan gi nærmere bestemmelser om oppføring av nødvendige bygninger og mindre anlegg, og opplag, for landbruk, reindrift, fiske, akvakultur, og anlegg for sjøverts ferdsel, i 100–metersbeltet. Dette omfatter også miljøvennlige anlegg og innretninger for atkomst, bruk og drift av offentlige friluftslivsområder og naturvernområder, men ikke private brygger. Det er denne bestemmelsen § 1–8 fjerde ledd viser til. Rammen for hvilke tiltak som kan avklares og hjemles gjennom slike bestemmelser, er de unntak som var angitt i § 17–2 tredje ledd nr. 2 i plan- og bygningsloven av 1985. Det legges til grunn at slike bestemmelser ikke skal være til hinder for at det kan foretas ombygging av eksisterende driftsbygninger på gårdstun i strandsonen eller at de gjenoppføres etter brann eller ulykke. Med ferdsel til sjøs siktes det til vanlig transport av folk og varer på sjøen, herunder transport til helårsbolig. Friluftsmessig ferdsel, herunder båttrafikk i forbindelse med fritidsbolig langs sjøen, faller derimot utenfor. Bestemmelsen åpner altså ikke generelt for bygging av anlegg for fritidsbåter, eller for brygger i tilknytning til fritidsbolig. Større kaianlegg og lignende vil alltid kreve reguleringsplan.
+### Nr. 5 At det for områder inntil 100 meter langs vassdrag skal være forbudt å sette i verk bestemt angitte bygge- og anleggstiltak. I slikt område kan det også gis bestemmelser for å sikre eller opprettholde kantvegetasjon, og for å sikre allmennhetens tilgang til strandsonen
+
+Bestemmelsengjelder spesielt for vassdrag. For områder langs vassdrag inntil 100 m fra strandlinjen målt i horisontalplanet ved gjennomsnittlig flomvannstand kan kommunen bestemme at det skal være forbudt å sette i verk bestemt angitte bygge- og anleggstiltak, jf. også § 1–8 femte ledd. Dette er en videreføring av tidligere regel i plan- og bygningsloven av 1985, og gir kommunen mulighet til å innføre et byggeforbud langt på veg tilsvarende det som gjelder langs kysten. Bestemmelsene må angi konkret hvilke bestemt angitte bygge- og anleggstiltak som skal være forbudt og for hvilke områder langs vassdraget det skal gjelde. Det legges til grunn at slike bestemmelser ikke skal være til hinder for at det kan foretas ombygging av eksisterende driftsbygninger på gårdstun i strandsonen eller at de gjenoppføres etter brann eller ulykke. Det er også hjemmel for bestemmelser for å sikre kantvegetasjon i denne sonen, i samsvar med reglene om dette i vannressursloven, og for å sikre opprettholdelse av allmennhetens tilgang til strandsonen.
+
+Store deler av strandsonen vil være LNFR-areal, og bestemmelsene for de to arealtypene er derfor sammenfallende
+### Nr. 6 Ferdsel i områder med spesielle vernehensyn og på sjøen
+
+Det er en forutsetning at regulering etter denne bestemmelsen ikke skal brukes til å svekke den frie ferdselsrett på land og i vassdrag som allmennheten har etter friluftsloven. Ferdselsregulering og begrensinger kan bare begrunnes der det gjør seg gjeldende særlige vernehensyn, og der disse har større tyngde enn utøvelsen av den frie ferdselsretten i et avgrenset område. Ett eksempel kan være en tidsbegrenset innskrenkning av ferdsel i viktige hekkeområder for fugl eller i viktige kalvingsområder for rein. I sjøområder og i strandsonen skal eventuell ferdselsregulering vurderes ut fra hensyn til friluftsliv, vern eller næringsutøvelse, og den alminnelige ferdsels– og oppholdsrett etter friluftsloven skal ikke undergraves. Videre kan det i sjøområder være behov for ferdselsregulering av motoriserte fartøy og innretninger, f.eks. av vannscooterkjøring mer generelt og av ferdsel med fartøy i nærheten av badeplasser, naturområder, farleder, sjømerker mv. Der et område er lagt ut til akvakultur gjelder akvakulturdriftsforskriften § 18 som i dag fastsetter at det er forbudt å drive fiske nærmere en produksjonsenhet enn 100 meter og å ferdes nærmere enn 20 meter.
+### Nr. 7 Hvilke artsgrupper eller arter av akvakultur som enkeltvis eller i kombinasjon kan etableres
+
+Etter bestemmelsen gis kommunen, hvis det er ønskelig, anledning til å begrense hvilke artsgrupper av akvakultur som kan etableres, enten enkeltvis eller i kombinasjon. Artsgruppe kan være følgende:
+- laks, ørret og regnbueørret
+- andre anadrome fiskearter
+- katadrome fiskearter
+- marine fiskearter
+- bløtdyr, krepsdyr og pigghuder.
+
+Begrensninger skal fremgå av plankartet med tilhørende bestemmelser. Ved å gi bestemmelser om artsgrupper får kommunen indirekte anledning til å påvirke arealbeslag, aktivitetsnivå og det visuelle uttrykket. Eksempelvis vil dette kunne være svært forskjellig for anlegg for oppdrett av laks og anlegg for oppdrett av skjell. Bestemmelsen må blant annet ses i sammenheng med de til enhver tid gjeldende avstandskrav, som vil kunne variere ved ulike artsgrupper.
+
+Kommunen kan også konkret regulere hvilken eller hvilke arter som det skal tillates å drive oppdrett på. Dette gir kommunen sterk styring med arealbruken og mulighet for høyt detaljeringsnivå i planleggingen, men planen vil samtidig bli mindre smidig. Adgangen til å regulere på artsnivå kan være hensiktsmessig der lokale forhold tilsier det, eller kommunen har gode kunnskaper om hvilke arter som egner seg til oppdrett innenfor planområdet.
