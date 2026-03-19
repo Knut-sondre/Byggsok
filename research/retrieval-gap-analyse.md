@@ -75,7 +75,7 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 
 ---
 
-### Case 2: Unntak fra søknadsplikt (SAK10 § 4-1) og forholdet til dispensasjon (PBL § 19-2)
+### Case 3: Unntak fra søknadsplikt (SAK10 § 4-1) og forholdet til dispensasjon (PBL § 19-2)
 
 - **Spørsmål**: «Hva er forskjellen på unntak fra søknadsplikt (SAK10 § 4-1) og dispensasjon (PBL kap. 19)? Kan man kombinere dem?»
 - **Klassifisert til**: SAK10 § 4-1 (gen), PBL § 19-1, § 19-2, § 20-5, § 20-2
@@ -89,21 +89,17 @@ Hver rad er ett brukerspørsmål der vi sammenligner førstegangs-søk med utvid
 
   | Dokument | Hvorfor bommet | Rotårsak(er) |
   |----------|---------------|--------------|
-  | KDD 22/916-4 (isolert dispensasjonssøknad for unntatte tiltak) | Dokumentet er tagget med `pbl-29-4` og `pbl-19-2` i `law_sections`, men IKKE med `sak10-4-1` — til tross for at det eksplisitt diskuterer forholdet mellom SAK10 § 4-1-unntak og dispensasjon. Graftraversering fra `lov:sak10§4-1-gen` finner den ikke. Fra `lov:pbl§19-2` konkurrerer den med ~152 andre docs og scorer for lavt. | R7, R2 |
-  | DiBK-veiledning SAK10 § 4-1 (innledning) | Ligger i `data/incoming/dibk-sak10/sak10-4-1.md` med `status: not_structured`. Ikke indeksert i hypergrafen. Inneholder det mest eksplisitte svaret: «Dersom dispensasjon innvilges vil det kunne utføres byggearbeid som er unntatt fra søknadsplikten». Ble funnet via `read_section_texts(include_guidance=True)` men ikke via `resolve_question_broad()`. | R8 |
+  | KDD 22/916-4 (isolert dispensasjonssøknad for unntatte tiltak) | Tagget med `pbl-29-4` og `pbl-19-2` i `law_sections`, men IKKE `sak10-4-1` — til tross for at dokumentet eksplisitt diskuterer forholdet mellom SAK10 § 4-1-unntak og dispensasjon. Graftraversering fra `lov:sak10§4-1-gen` finner den ikke. Fra `lov:pbl§19-2` konkurrerer den med ~152 andre docs og scorer under cutoff. | R7, R2 |
+  | DiBK-veiledning SAK10 § 4-1 (innledning) | Ligger i `data/incoming/dibk-sak10/sak10-4-1.md` med `status: not_structured`. Ikke indeksert i hypergrafen. Inneholder det mest eksplisitte svaret: «Dersom dispensasjon innvilges vil det kunne utføres byggearbeid som er unntatt fra søknadsplikten». Funnet via `read_section_texts(include_guidance=True)` men ikke via `resolve_question_broad()`. | R8 |
 
 - **Reformuleringer som traff**:
   1. `grep -rl "4-1.*dispensasjon"` i dokumentmappen → KDD 22/916-4 blant 35 treff
   2. `grep -rl "isolert.*dispensasjon"` → KDD 22/916-4 direkte
   3. `read_section_texts(["lov:sak10§4-1-gen"], include_guidance=True)` → DiBK-veiledning
 
-- **Tilleggsanalyse — hvorfor dette er systematisk**:
+- **Kryssfelt-mønster**:
 
-  KDD 22/916-4 er et **kryssfelt-dokument**: det behandler skjæringspunktet mellom to rettsinstitutt (unntak + dispensasjon). Slike dokumenter er ofte de mest verdifulle for sammensatte spørsmål, men tagges typisk med én primærkontekst (her: § 29-4 avstand) og overser den sekundære konteksten (SAK10 § 4-1 unntak).
-
-  Dokumentet har `topics: [dispensasjon, frittliggende-smaabygg, soknadsplikt]` — korrekte temaer — men `law_sections: [pbl-29-4, pbl-19-2]` mangler `sak10-4-1`. Temaene alene gir ikke grafkant til § 4-1, bare BM25-matching som er for svak i en pool på 152+ docs.
-
-  **Mønster**: Dokumenter som diskuterer *forholdet mellom* to paragrafer i teksten men bare er tagget med én av dem. §-ref-parsing fra brødtekst (Fase 2 i autoresearch) ville fanget dette, men er ikke implementert for KDD-docs (kun for rettspraksis/forarbeider).
+  KDD 22/916-4 er et **kryssfelt-dokument** som behandler skjæringspunktet mellom to rettsinstitutt (unntak + dispensasjon). Slike dokumenter er de mest verdifulle for sammensatte spørsmål, men tagges med én primærkontekst (§ 29-4 avstand) og overser sekundærkonteksten (SAK10 § 4-1 unntak). `law_sections: [pbl-29-4, pbl-19-2]` mangler `sak10-4-1`. §-ref-parsing fra brødtekst (implementert for rettspraksis/forarbeider) ville fanget dette, men er ikke aktivert for KDD-docs.
 
 ---
 
