@@ -563,3 +563,43 @@ dokument flyttes fra gen (dekker 5+ sub-noder) til en spesifikk bokstav
 **Regel:** Aksepter liten Eckhoff-regresjon ved presisjonsforbedringer.
 Søkekvalitet (finne riktig doc for spesifikt spørsmål) er viktigere enn
 bred dekning per §.
+
+## 2026-03-19: Signal-word-ekspansjon diluterer grafkanalen i resolve_question_broad
+
+**Problem:** Ved spørsmål om bruksendring næring→bolig og TEK17-krav/§31-4,
+returnerte resolve_question_broad() dokumenter om husvogner, knuseverk og
+lektere istedenfor direkte relevante KDD-uttalelser om eksisterende byggverk.
+7 svært relevante dokumenter (KDD 23/2527, 23/4274-3, 22/1943-2, 14/6652-2,
+23/4597-2, 23/2680-2, 22/6880-2) ble ikke funnet — alle var korrekt koblet
+til §31-2 i hypergrafen.
+
+**Årsak (3 sammenvirkende problemer):**
+
+1. **Signal-word-ekspansjon forgifter rangeringen.** 7 klassifiserte seksjoner
+   ble ekspandert til 51 søkeseksjoner via signal-words (+6 SAK10-§§) og
+   sub-nodes (+37 TEK17 §1-2-varianter). Generiske SAK10-§§ (§2-1, §4-1,
+   §4-2) har hundrevis av tilknyttede dokumenter. Husvogn-dokumentet treffer
+   5 signal-word-seksjoner (irrelevante) og får graph_score 90, mens
+   slokkeanlegg-dokumentet treffer 6 kjerneseksjoner og bare får 67.
+
+2. **Alle seksjonstreff vektes likt.** Formelen `overlap * 3 + relation * 2
+   + theme * 5` skiller ikke mellom brukerens klassifiserte §§ og §§ lagt
+   til av signal-word-ekspansjon. Et treff på sak10§4-2 (anleggsbrakker)
+   gir like mye som pbl§31-4 (kjernen i spørsmålet).
+
+3. **Sub-node-ekspansjon er for aggressiv.** TEK17 §1-2 ekspanderes til
+   37 sub-noder, inkludert ledd5 (midlertidige bygninger) som er irrelevant
+   for næring→bolig.
+
+**Løsning (ikke implementert ennå):** Seksjonstiering — input-seksjoner
+vektes 3×, hierarki 2×, signal-words 1×, sub-nodes 1.5×. Alternativt:
+flytt signal-words til egen RRF-kanal med lavere vekt.
+
+**Workaround:** Ved § 31-2/§ 31-4-spørsmål, supplér med direkte
+`hq.search(section='31-2')` og les manuelt.
+
+**Se:** `research/08_signal-word-dilution.md` for full analyse med scorer.
+
+**Regel:** Signal-word-ekspansjon bør ALDRI gi ekspanderte seksjoner lik
+vekt som brukerens klassifiserte seksjoner. Kjerneseksjoner er det brukeren
+eksplisitt ba om — ekspanderte er supplement.
