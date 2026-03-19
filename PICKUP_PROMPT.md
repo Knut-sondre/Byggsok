@@ -157,28 +157,58 @@ til `resolve_question_ranked()` (ny parameter eller klassevariabel).
 2. Case 6 manuelt: slokkeanlegg skal rangeres over husvogn
 3. De andre 4 gap-casene: ingen forverring
 
-#### LLM-berikelse Implementeringsinstrukser
+#### LLM-berikelse + full manuell gjennomgang av 627 KDD-docs
+
+**Nøkkelprinsipp:** Vi kjører LLM over alle 627 filer uansett, så vi
+utnytter dette til å hente ut ALT vi trenger i én operasjon. Én prompt,
+ett pass, alle filer. Kostnad ~2-3M tokens Haiku (~$2-3).
 
 Script: `scripts/enrich_kdd_llm.py`
 Input: Alle 627 KDD-markdown-filer i `data/tolkningsuttalelser/kdd/`
-Modell: Claude Haiku (billig, ~$2-3 for full kjøring)
+Modell: Claude Haiku
 
-**Prompt per dokument skal hente ut:**
-1. **Substansielle §-referanser**: Alle PBL/SAK10/TEK17-§§ som
-   dokumentet substansielt diskuterer eller tar stilling til.
-   Ignorer §§ bare nevnt i forbifarten. Format: `["pbl-19-2", "sak10-4-1"]`
-2. **Kvalitetskontroll**: Sammenlign med eksisterende `law_sections` —
-   rapporter manglende og feilaktige tags
-3. **Konsepter**: 3-5 juridiske konsepter (f.eks. "passivitet",
-   "forholdsmessighet", "bevisbyrde")
-4. **Kryssfelt**: Identifiser om dokumentet behandler skjæringspunktet
-   mellom to rettsinstitutt (f.eks. unntak+dispensasjon)
+**Prompt per dokument skal hente ut (alt i ett kall):**
+
+1. **Substansielle §-referanser** (L6 — nye `law_sections`):
+   Alle PBL/SAK10/TEK17-§§ som dokumentet substansielt diskuterer
+   eller tar stilling til. Ignorer §§ bare nevnt i forbifarten.
+   Format: `["pbl-19-2", "sak10-4-1"]`
+
+2. **Kvalitetskontroll av eksisterende tagging**:
+   Sammenlign LLM-ens §-liste med eksisterende `law_sections` i
+   frontmatter. Rapporter:
+   - §§ som mangler i frontmatter (LLM fant, men filen mangler)
+   - §§ som er feil i frontmatter (filen har, men LLM mener er irrelevant)
+   - §§ som er riktige (bekreftelse)
+
+3. **Bokstav-klassifisering** for brede §§:
+   For §§ med bokstav-splitting (§20-1, §4-1, §4-3, §8-1 osv.):
+   Hvilken spesifikk bokstav handler dokumentet om?
+   F.eks. "pbl-20-1-a" (oppføring av bygning) vs "pbl-20-1-k" (terrenginngrep).
+   Dette løser de 264 uklassifiserte docs på §4-1-parent.
+
+4. **Konsepter/temaer**: 3-5 juridiske konsepter som dokumentet
+   substansielt behandler (f.eks. "passivitet", "forholdsmessighet",
+   "bevisbyrde", "planens alder", "uforholdsmessige kostnader")
+
+5. **Kryssfelt-identifisering**: Behandler dokumentet skjæringspunktet
+   mellom to eller flere rettsinstitutt? F.eks. unntak+dispensasjon,
+   rekkefølgekrav+utbyggingsavtale, bruksendring+tekniske-krav.
+   Disse dokumentene er de mest verdifulle for sammensatte spørsmål.
+
+6. **Kort oppsummering** (1-2 setninger): Hva er dokumentets
+   hovedkonklusjon? Kan brukes som `summary`-felt for bedre BM25-søk.
 
 **Workflow:**
-1. Pilotkjør 20 docs → manuell verifisering → juster prompt
-2. Full kjøring → skriv nye tags til frontmatter
-3. Rebuild hypergraf → benchmark → verifiser forbedring
-4. Overvåk: antall nye kanter per §. Hvis § 20-1 > +50 nye → undersøk
+1. Pilotkjør 20 docs → manuell verifisering av alle 6 felter → juster prompt
+2. Full kjøring → generer berikelsesrapport (JSON per fil)
+3. Skriv nye/oppdaterte tags til frontmatter
+4. Rebuild hypergraf → benchmark → verifiser forbedring
+5. Overvåk: antall nye kanter per §. Hvis §20-1 > +50 nye → undersøk
+
+**Gevinst:** Én operasjon løser L6 (undertaging), bokstav-klassifisering
+(264 uklassifiserte §4-1-docs), konsept-berikelse, og kryssfelt-tagging
+samtidig. Slipper å kjøre separate pass for hvert felt.
 
 #### Embedding-evaluering Instrukser
 

@@ -121,26 +121,31 @@ knuseverk) scorer høyere enn relevante (slokkeanlegg, bruksendring).
 **Forventet effekt:** Høy (Case 6 direkte, Case 3+4 indirekte)
 **Risiko:** Svært lav — bevarer recall, bare re-vekter scoring
 
-#### 3k-2. LLM-berikelse av 627 KDD-docs (§-ref + kvalitetskontroll)
+#### 3k-2. Full LLM-gjennomgang av 627 KDD-docs (alt i ett pass)
 
-**Problem (R7):** Dokumenter tagges med primærkontekst men mangler
-sekundære §-referanser diskutert i brødteksten. Hyppigste rotårsak (3/5 cases).
+**Problem (R7 + bokstav-gap + konsept-gap):** Dokumenter tagges med
+primærkontekst men mangler sekundære §-referanser (R7), 264 docs på
+§4-1-parent er uklassifiserte til bokstav, og konsepter/kryssfelt-tags
+mangler. Hyppigste rotårsak samlet (3/5 cases).
 
-**Metode:** Kjør LLM (Haiku) over alle 627 KDD-docs i ett pass. Prompten
-henter ut:
-1. Substansielle §-referanser → nye `law_sections`-tags
-2. Kvalitetskontroll av eksisterende tagging
-3. Konsepter/temaer som mangler
-4. Kryssfelt-identifisering (skjæringspunkt mellom rettsinstitutt)
+**Metode:** Kjør LLM (Haiku) over alle 627 KDD-docs i ett pass.
+Én prompt per fil henter ut ALT vi trenger i én operasjon:
+1. Substansielle §-referanser → nye `law_sections`-tags (L6)
+2. Kvalitetskontroll av eksisterende tagging (feil/manglende tags)
+3. Bokstav-klassifisering for brede §§ (§20-1, §4-1, §4-3 osv.)
+4. Konsepter/temaer (3-5 per dokument)
+5. Kryssfelt-identifisering (skjæringspunkt mellom rettsinstitutt)
+6. Kort oppsummering (1-2 setninger for BM25-søk)
 
 **Krav:**
 - [ ] Skriv berikelsesscript (`scripts/enrich_kdd_llm.py`)
-- [ ] Pilotkjør på 20 docs — verifiser kvalitet manuelt
-- [ ] Full kjøring på 627 docs
+- [ ] Pilotkjør på 20 docs — verifiser alle 6 felter manuelt
+- [ ] Juster prompt basert på pilot
+- [ ] Full kjøring på 627 docs → skriv oppdaterte tags til frontmatter
 - [ ] Rebuild hypergraf → benchmark → verifiser forbedring
-- [ ] Mål: antall nye kanter per doc, nye kanter per § (varsle hvis §20-1 > +50)
+- [ ] Mål: nye kanter per doc/§ (varsle hvis §20-1 > +50 nye)
 
-**Forventet effekt:** Høy (Case 1, 3, 5)
+**Forventet effekt:** Høy (Case 1, 3, 5 + bokstav-presisjon)
 **Kostnad:** ~2-3M tokens Haiku (~$2-3)
 
 #### 3k-3. L10+L11: Kryssreferanse-kanter + rettsinstitutt-ekspansjon
