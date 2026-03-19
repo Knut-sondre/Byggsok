@@ -529,6 +529,27 @@ vekter og minimum score-threshold per seksjon. Eksempel:
 (under 6 tegn, eller vanlige juridiske termer) bør bare være weak (0.5).
 Klassifiser konservativt — gen er bedre enn feil bokstav.
 
+## 2026-03-19: Fellesdelen (PBL kap 1) oversees systematisk i klassifisering
+
+**Problem:** Tre-stegs-klassifiseringen ber LLM-en velge 3-5 kapitler i steg 1.
+PBL kap 1 (Fellesbestemmelser) inneholder tverrgående bestemmelser — § 1-6
+(tiltaksbegrep), § 1-8 (strandsone), § 1-9 (klage) — som rammer inn hele loven.
+Men LLM-en velger naturlig de kapitlene som er *direkte tematisk treff* og
+overser ramme-kapittelet.
+
+**Konsekvens:** Viktige paragrafer som § 1-6 (definerer hva et «tiltak» er) og
+§ 1-8 (100-metersregelen) blir aldri med i steg 2 med mindre brukeren
+eksplisitt nevner fellesdelen.
+
+**Løsning:** `build_section_detail()` injiserer alltid `("pbl", 1)` i
+kapittel-listen, merket med `[Fellesdel — alltid inkludert]`. Kost: ~212 tokens
+(neglisjerbart). CLAUDE.md oppdatert med instruksjon om at kap 1 inkluderes
+automatisk.
+
+**Regel:** Tverrgående/meta-kapitler som definerer grunnleggende begreper bør
+alltid være med i klassifiseringskontekst — de er for viktige til å overlate
+til LLM-valg.
+
 ## 2026-03-18: Gen→bokstav gir liten Eckhoff-regresjon — forventet
 
 **Problem:** Reklassifisering fra gen til spesifikke bokstaver ga Eckhoff
