@@ -366,16 +366,17 @@ To nye rettskilder er lastet opp til `data/incoming/` på GitHub:
 
 ---
 
-## GJENSTÅENDE OPPGAVER
+## GJENSTÅENDE OPPGAVER (samlet prioritetsliste)
 
-### PRIORITET 1: Tagging av nye rettskilder
+### P1. L12: Seksjonstiering i overlap-scoring
 
-**Status:** Ikke startet
-**Kontekst:** Både lovkommentar-plandelen og Prop. 115 L er lastet opp
-som rene tekstfiler uten metadata. For at hypergrafen skal koble dem
-til riktige paragrafer trenger de frontmatter.
+Vekt brukerens §§ 3×, signal-words 1× i scoring. Lav risiko, høy impact.
+Se L12 Implementeringsinstrukser over. Etter implementering: kjør 3-5
+brukerspørsmål og logg til `research/retrieval-gap-analyse.md`.
 
-#### 1A. Tagging av lovkommentar-plandelen (106 filer)
+### P2. Tagging av nye rettskilder
+
+#### 2A. Tagging av lovkommentar-plandelen (106 filer)
 
 Hver paragraf-fil trenger frontmatter med:
 ```yaml
@@ -404,25 +405,28 @@ date: "2022"
 2. Regex-basert ekstraksjon av §-referanser i teksten -> `related`
 3. Eventuelt LLM-berikelse for `concepts` (kan vente)
 
-#### 1B. Kontrollere tagging av Prop. 115 L
+#### 2B. Kontrollere tagging av Prop. 115 L
 
 Den fulle filen (`data/incoming/prop-115-l-2024-2025.md`) har allerede
 frontmatter med `summary` og `law_sections` (48 §§). Men dette bør
 kontrolleres nærmere:
 
 **Kontrollpunkter:**
-1. Verifiser at `law_sections` er komplett - proposisjonen er stor og
-   det kan mangle §-referanser, spesielt for nye §§ (kap 12 A)
-2. Sjekk at sammendraget er presist og ikke misrepresenterer innholdet
-3. Vurder om splittede kap-filer også skal lastes opp til GitHub
-   (gir per-kapittel granularitet i hypergrafen)
-4. Eventuelt legg til `concepts` og `related` for bedre søkbarhet
+1. Verifiser at `law_sections` er komplett - spesielt nye §§ (kap 12 A)
+2. Sjekk at sammendraget er presist
+3. Vurder om splittede kap-filer skal lastes opp til GitHub
+4. Eventuelt legg til `concepts` og `related`
 
-### PRIORITET 2: Oppdater build_hypergraph.py for ny filstruktur
+### P3. Full LLM-gjennomgang av 627 KDD-docs
 
-**Status:** Ikke startet
-**Kontekst:** Veiledningsfilene er splittet (sesjon 30). Nå må
-build_hypergraph.py oppdateres til å lese det nye formatet.
+Kjør Haiku over alle 627 KDD-docs i ett pass. Henter ut 6 felter:
+§-refs, kvalitetskontroll, bokstav-klassifisering, konsepter,
+kryssfelt-identifisering, oppsummering. Se instrukser over.
+
+### P4. Oppdater build_hypergraph.py for ny filstruktur
+
+Veiledningsfilene er splittet (sesjon 30). Nå må build_hypergraph.py
+oppdateres til å lese det nye formatet.
 
 #### Hva må endres
 
@@ -462,16 +466,25 @@ build_hypergraph.py oppdateres til å lese det nye formatet.
    - Sjekk at `read_section_texts(include_guidance=True)` fungerer
    - Sjekk at lovkommentar-noder dukker opp for plandel-§§
 
-### PRIORITET 3: Dokumentklassifisering til bokstaver
+### P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon
+
+Parse "jf. §"-refs fra lovtekst → nye kanter. Lag tabell over
+rettsinstitutt-par (§12-7↔kap.17, §31-2↔§31-3↔§32-3).
+
+### P6. Embedding-evaluering
+
+Verifiser Channel 5 kvalitet for norsk jus. Se instrukser over.
+
+### P7. Dokumentklassifisering til bokstaver
 
 Delvis ferdig (sesjon 29). 87 av 204 docs reklassifisert.
 Gjenstår: 501 gen-docs i 39 mapping-filer.
 
-### PRIORITET 4: Hyperkanter for sub-noder
+### P8. Hyperkanter for sub-noder
 
 Sub-noder er kun i paragraph_index, ikke i hyperedges.
 
-### PRIORITET 5: Andre rettskilder
+### P9. Andre rettskilder
 
 - Nye KDD-uttalelser 2024-2025 - est. 30-60 stk
 - Nye Sivilombudet 2024-2025 - est. 20-40 stk
