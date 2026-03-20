@@ -391,6 +391,15 @@ Oppskriften dekker:
 | E | Prop. 115 L | 1 | Flytt + verifiser |
 | F | DiBK-veiledning | ~237 | Må hentes + tagges |
 
+#### Frontmatter-skriving
+
+Se `tasks/tagging-oppskrift.md` → «Hvordan frontmatter skrives korrekt»
+for tre metoder (ny fil, oppdatering, manuell). Nøkkelverktøy:
+- **Nye filer**: `scripts/conversion_utils.py:write_structured_file()`
+- **Oppdatering**: `yaml.dump()` med `_parse_frontmatter()` → oppdater → skriv
+- **Validering**: `scripts/build_hypergraph.py:_parse_frontmatter()`
+- **Feltstandard**: `data/FRONTMATTER_TEMPLATES.md`
+
 #### Kodeendringer som trengs FØR lovkommentar kan tagges
 
 1. Ny type: `"lovkommentar": "legal_commentary"` i `FRONTMATTER_TYPE_TO_NODE_TYPE`

@@ -3,6 +3,152 @@
 > Komplett oppskrift for kvalitetssikring og strukturering av rettskilder.
 > Oppdatert: 2026-03-20
 
+## Referansefiler
+
+| Fil | Rolle |
+|-----|-------|
+| `data/FRONTMATTER_TEMPLATES.md` | **Definisjon** av alle felt per dokumenttype (obligatoriske + valgfrie) |
+| `scripts/conversion_utils.py` | `write_structured_file()` — **kanonisk funksjon** for å skrive frontmatter |
+| `scripts/classify_kdd_bulk.py` | `_write_frontmatter()` — enklere variant med `yaml.dump()` |
+| `scripts/enrich_metadata_2bc.py` | Eksempel på oppdatering av eksisterende frontmatter |
+| `scripts/build_hypergraph.py` | `_parse_frontmatter()` — **parser** som leser frontmatter (linje 810) |
+
+## Hvordan frontmatter skrives korrekt
+
+### Metode 1: `write_structured_file()` (anbefalt for nye filer)
+
+Bruk `scripts/conversion_utils.py:write_structured_file()` for deterministisk
+feltrekkefølge og korrekt escaping:
+
+```python
+from scripts.conversion_utils import write_structured_file
+
+frontmatter = {
+    "id": "kdd-2024-24-1234-2",
+    "type": "tolkningsuttalelse",
+    "title": "Om søknadsplikt for terrenginngrep",
+    "short_title": "Søknadsplikt terrenginngrep",
+    "summary": "KDD vurderer om terrenginngrepet utløser søknadsplikt etter pbl § 20-1 bokstav k.",
+    "topics": ["soknadsplikt", "terrenginngrep"],
+    "concepts": ["terrenginngrep", "vesentlig endring"],
+    "source_url": "https://www.regjeringen.no/no/dokumenter/...",
+    "source_name": "KDD",
+    "date": "2024-10-01",
+    "last_verified": "2026-03-20",
+    "status": "gjeldende",
+    "issuer": "KDD",
+    "case_reference": "24/1234-2",
+    "law_sections": ["pbl-20-1-k", "sak10-4-1"],
+    "related": [],
+    "conclusions": ["Terrenginngrep over 3 meter krever søknad."],
+}
+
+body = "Vi viser til henvendelse av ..."
+write_structured_file(frontmatter, body, Path("data/tolkningsuttalelser/kdd/soknadsplikt/2024-24-1234-2.md"))
+```
+
+Funksjonen håndterer:
+- Feltrekkefølge (id → type → title → ... → conclusions → ---)
+- Quoting av titler med `"`
+- Block scalar (`>`) for summary/question_summary/conclusion_summary
+- Lister med `- ` for topics/concepts/law_sections/related/conclusions
+- Datoer i quotes (`'2024-10-01'`)
+- UTF-8 encoding
+
+### Metode 2: `yaml.dump()` (for oppdatering av eksisterende filer)
+
+Bruk denne for å oppdatere felt i filer som allerede har frontmatter:
+
+```python
+import yaml
+from pathlib import Path
+
+def update_frontmatter(md_path: Path, updates: dict) -> None:
+    """Oppdater spesifikke felt i eksisterende frontmatter."""
+    content = md_path.read_text(encoding="utf-8")
+    if not content.startswith("---"):
+        raise ValueError(f"Ingen frontmatter i {md_path}")
+
+    parts = content.split("---", 2)
+    fm = yaml.safe_load(parts[1])
+    body = parts[2].lstrip("\n")
+
+    fm.update(updates)
+
+    # Fjern felt som skal slettes (verdi = None)
+    fm = {k: v for k, v in fm.items() if v is not None}
+
+    fm_yaml = yaml.dump(
+        fm,
+        allow_unicode=True,
+        default_flow_style=False,
+        sort_keys=False,
+        width=120,
+    )
+    md_path.write_text(f"---\n{fm_yaml}---\n{body}", encoding="utf-8")
+
+
+# Eksempel: oppdater question_summary og fjern short_title
+update_frontmatter(Path("data/tolkningsuttalelser/kdd/.../fil.md"), {
+    "question_summary": "Kan kommunen stille krav om nabosamtykke?",
+    "short_title": None,  # Fjernes
+})
+```
+
+### Metode 3: Manuell redigering (for små batches)
+
+YAML frontmatter følger dette mønsteret:
+
+```yaml
+---
+id: kdd-2024-24-1234-2
+type: tolkningsuttalelse
+title: "Tittel med spesialtegn: §, « og »"
+summary: >
+  Sammendrag over flere linjer. Innrykk med 2 mellomrom
+  etter >-markøren. Blank linje avslutter blokken.
+topics:
+  - soknadsplikt
+  - terrenginngrep
+law_sections:
+  - pbl-20-1-k
+date: '2024-10-01'
+status: gjeldende
+conclusions:
+  - "Terrenginngrep over 3 meter krever søknad."
+---
+
+Resten av filen er body-tekst i markdown.
+```
+
+**Viktige YAML-regler:**
+- `---` på egen linje åpner og lukker frontmatter
+- Datoer MÅ quotes (`'2024-10-01'`) — ellers tolker YAML de som tall
+- Titler med `:`, `#`, `§` etc. MÅ quotes
+- Lister: `- verdi` med 2 mellomrom innrykk
+- Tom liste: `related: []`
+- Block scalar: `>` + innrykk på neste linje(r)
+- Ingen tabulatorer — kun mellomrom
+
+### Validering
+
+`build_hypergraph.py:_parse_frontmatter()` (linje 810) er parseren som
+leser frontmatter. Den krever minimum `id` og `type`. Test at filen
+parses korrekt:
+
+```python
+from scripts.build_hypergraph import _parse_frontmatter
+fm = _parse_frontmatter(Path("din-fil.md"))
+assert fm is not None
+assert "id" in fm
+assert "type" in fm
+```
+
+Se `data/FRONTMATTER_TEMPLATES.md` for komplett feltoversikt per
+dokumenttype med obligatoriske vs. valgfrie felt.
+
+---
+
 ## Oversikt
 
 | Del | Kildetype | Antall filer | Status | Frontmatter? |
