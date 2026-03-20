@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 31 - Nye rettskilder lastet opp, tagging gjenstår
+# Pickup-prompt: Sesjon 32 - L12 seksjonstiering implementert
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -78,6 +78,13 @@ sikrer at feltet faktisk brukes for grafkobling.
   - Case 2 (garasje) og 4 (riving): bred vinner pga docs koblet til
     parent, ikke sub-node. **RE-TEST NÅR hypergraf-koblinger er fikset**
 
+### L12 Seksjonstiering implementert (sesjon 32)
+- Vektet overlap i `resolve_question_ranked()` via ny `section_categories`-parameter
+- Vekter: core=1.5, hierarchy=1.0, subnode=1.0, signal=0.5
+- `resolve_question_broad()` bygger kategoriene og sender dem ned
+- Bakoverkompatibel: uten section_categories brukes original `len()`
+- Stale eckhoff_baseline.json oppdatert til gjeldende kodebase
+
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
    sub-noder har kun veiledning, ingen reelle dokumenter.
@@ -98,9 +105,11 @@ dokumenterer rotårsaker og løsningsforslag. Tre problemklasser:
 
 **Prioriterte tiltak (se TASKS.md Fase 3k):**
 
-1. **L12: Seksjonstiering** — Vekt brukerens §§ 3×, signal-words 1×
-   i overlap-scoring. Adresserer R13+R14 (algoritme-dilution).
-   **START HER — lav risiko, høy impact.**
+1. **L12: Seksjonstiering** — ✅ FERDIG (sesjon 32). Vektet overlap i
+   `resolve_question_ranked()`: core §§ 1.5×, hierarchy 1.0×, subnode
+   1.0×, signal 0.5×. Husvogn/knuseverk eliminert fra Case 6.
+   Benchmark: nøytralt (eckhoff +0.001, recall +0.009).
+   **Neste: LLM-berikelse (P2).**
 
 2. **LLM-berikelse av 627 KDD-docs** — Kjør Haiku over alle docs,
    hent ut substansielle §-refs, konsepter, kvalitetskontroll.
@@ -368,11 +377,18 @@ To nye rettskilder er lastet opp til `data/incoming/` på GitHub:
 
 ## GJENSTÅENDE OPPGAVER (samlet prioritetsliste)
 
-### P1. L12: Seksjonstiering i overlap-scoring
+### P1. L12: Seksjonstiering i overlap-scoring — ✅ FERDIG (sesjon 32)
 
-Vekt brukerens §§ 3×, signal-words 1× i scoring. Lav risiko, høy impact.
-Se L12 Implementeringsinstrukser over. Etter implementering: kjør 3-5
-brukerspørsmål og logg til `research/retrieval-gap-analyse.md`.
+Implementert vektet overlap i `resolve_question_ranked()`:
+- core (brukerens §§): 1.5×, hierarchy: 1.0×, subnode: 1.0×, signal: 0.5×
+- Spec-vektene (3.0/2.0/1.5/1.0) ga recall-regresjon; justerte vekter
+  har samme ratio (core:signal = 3:1) men fungerer med *3-multiplikatoren
+- Benchmark: eckhoff +0.001, recall +0.009 (nøytralt/positivt)
+- Case 6: husvogn/knuseverk eliminert fra topp-25, slokkeanlegg beholdt
+- eckhoff_baseline.json oppdatert (gammel baseline var stale)
+
+**Gjenstår: Monitorering** — kjør 3-5 nye brukerspørsmål og logg til
+`research/retrieval-gap-analyse.md` for å verifisere i praksis.
 
 ### P2. Tagging av nye rettskilder — KOMPLETT OPPSKRIFT
 
@@ -547,7 +563,7 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 - Prop. 115 L: +1 forarbeid med koblinger til endrede §§. Viktig
   for kap 11, 12, 19 (kommuneplan, reguleringsplan, dispensasjon)
 
-## Lessons learned (sesjon 15-31)
+## Lessons learned (sesjon 15-32)
 
 1. Veiledning kan måtte splittes per bokstav for §§ med bokstav-struktur
 2. Graf-traversering > keyword-matching for å finne guidance
@@ -563,4 +579,6 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 12. Kildefiler bør matche hypergrafens granularitet
 13. _meta.yaml > per-fil frontmatter for sub-noder
 14. _index.yaml er verdifull for nye kilder - Gir strukturert mapping mellom filer og paragrafer uten å kreve frontmatter i hver fil. Kan brukes av build_hypergraph.py som alternativ til per-fil frontmatter.
+15. Spec-vekter kan gi recall-regresjon — empirisk validering med benchmark er viktigere enn å følge spec-tall. Stale baseline må oppdateres FØR man måler.
+16. Seksjonstiering: signal-word-demotion (0.5×) er viktigere enn core-boost (1.5×) for å løse dilution-problemet.
 ```

@@ -93,33 +93,26 @@ Se PICKUP_PROMPT.md for detaljert plan.
 
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [HØY PRIORITET]
 
-**Status:** Ikke startet (definert sesjon 31, basert på 5 case gap-analyse)
+**Status:** 3k-1 FERDIG (sesjon 32), resten ikke startet
 **Analyse:** `research/retrieval-gap-analyse.md`
 
 Systematisk gjennomgang av 5 retrieval-gap-cases avdekket tre
 problemklasser. Prioriterte tiltak:
 
-#### 3k-1. L12: Seksjonstiering i overlap-scoring [FØRSTE TILTAK]
+#### 3k-1. L12: Seksjonstiering i overlap-scoring ✅ FERDIG (sesjon 32)
 
-**Problem (R13+R14):** Signal-word-ekspansjon legger til generiske SAK10-§§
-(§2-1, §4-1, §4-2) i søkesettet. Overlap-formelen vekter disse likt som
-brukerens klassifiserte §§. Resultat: irrelevante dokumenter (husvogner,
-knuseverk) scorer høyere enn relevante (slokkeanlegg, bruksendring).
-
-**Fix:** I `resolve_question_ranked()`, vekt overlap-treff ulikt:
-- Brukerens input-§§: 3× (kjerneseksjoner)
-- Hierarki-ekspanderte §§: 2× (implementerende forskrift)
-- Signal-word-§§: 1× (bakgrunnskontekst)
-- Sub-node-ekspanderte §§: 1.5× (spesifiseringer)
+Vektet overlap i `resolve_question_ranked()` via `section_categories`:
+- core=1.5×, hierarchy=1.0×, subnode=1.0×, signal=0.5×
+- Spec-vekter (3.0/2.0/1.5/1.0) ga recall-regresjon; justerte vekter
+  har samme ratio (core:signal = 3:1) med *3-multiplikatoren
+- Benchmark: eckhoff +0.001, recall +0.009 (nøytralt/positivt)
+- Case 6: husvogn/knuseverk eliminert fra topp-25
 
 **Krav:**
-- [ ] Implementer seksjonstiering i `resolve_question_ranked()`
-- [ ] Kjør benchmark (`eckhoff_judge.py`) — verifiser ingen regresjon
-- [ ] Kjør de 5 gap-analyse-casene manuelt — verifiser forbedring
+- [x] Implementer seksjonstiering i `resolve_question_ranked()`
+- [x] Kjør benchmark (`eckhoff_judge.py`) — verifiser ingen regresjon
+- [x] Kjør de 5 gap-analyse-casene manuelt — verifiser forbedring
 - [ ] Monitorér over 3-5 nye brukerspørsmål — logg til gap-analyse
-
-**Forventet effekt:** Høy (Case 6 direkte, Case 3+4 indirekte)
-**Risiko:** Svært lav — bevarer recall, bare re-vekter scoring
 
 #### 3k-2. Full LLM-gjennomgang av 627 KDD-docs (alt i ett pass)
 

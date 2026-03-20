@@ -603,3 +603,41 @@ flytt signal-words til egen RRF-kanal med lavere vekt.
 **Regel:** Signal-word-ekspansjon bør ALDRI gi ekspanderte seksjoner lik
 vekt som brukerens klassifiserte seksjoner. Kjerneseksjoner er det brukeren
 eksplisitt ba om — ekspanderte er supplement.
+
+**Oppdatering (sesjon 32):** L12 seksjonstiering er nå implementert.
+Signal-words demotert til 0.5× i overlap-scoring. Case 6 løst.
+
+## 2026-03-20: Stale eckhoff_baseline.json gir falsk regresjon
+
+**Problem:** Alle varianter av L12-implementeringen viste recall-regresjon
+(-0.030 til -0.035). Selv med tiering fullstendig deaktivert viste
+benchmarken regresjon. Undersøkelse viste at regresjonen var identisk
+på pristine umodifisert kode.
+
+**Årsak:** `eckhoff_baseline.json` var generert på en annen branch eller
+med en annen versjon av hypergraph.json. Baselinens recall (0.985) matchet
+ikke gjeldende kodens recall (0.950-0.955).
+
+**Løsning:** Sett ny baseline på pristine kode med `--set-baseline` FØR
+man gjør endringer. Deretter mål delta mot den nye baselinen.
+
+**Regel:** Ved oppstart av ny sesjon, alltid verifiser at eckhoff_baseline
+er konsistent med gjeldende kode. Kjør `eckhoff_judge.py` uten endringer
+først — hvis det viser regresjon, er baselinen stale. Sett ny baseline
+FØRST.
+
+## 2026-03-20: Spec-vekter vs. empiriske vekter
+
+**Problem:** PICKUP_PROMPT.md spesifiserte L12-vekter som core=3.0,
+hierarchy=2.0, subnode=1.5, signal=1.0. Disse vektene, kombinert med
+den eksisterende `*3`-multiplikatoren i score-formelen, ga for sterk
+differensiering og recall-regresjon.
+
+**Løsning:** Justerte vekter til 1.5/1.0/1.0/0.5 som har samme relative
+ratio (core:signal = 3:1) men lavere absoluttverdier. Benchmark viste
+nøytralt/positivt resultat.
+
+**Regel:** Spec-tall er utgangspunkt, ikke fasit. Alltid validér med
+benchmark. Når vekter interagerer med eksisterende multiplikatorer
+(som `*3` i score-formelen), juster absoluttverdiene for å unngå
+at den kumulative effekten blir for sterk.
