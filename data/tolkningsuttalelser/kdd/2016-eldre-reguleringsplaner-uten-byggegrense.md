@@ -1,11 +1,10 @@
 ---
 id: kdd-2016-eldre-planer-strandsonen
 type: tolkningsuttalelse
-title: Byggeforbudet i 100-metersbeltet — virkning for eldre reguleringsplaner uten byggegrense
-short_title: KDD om eldre planer uten byggegrense i strandsonen
-summary: 'Departementet endrer tolkningspraksis og fastslår at byggeforbudet i pbl. § 1-8 gjelder for byggeområder i eldre
-  reguleringsplaner der det ikke er fastsatt byggegrense mot sjøen. Bygging i samsvar med slike planer krever dispensasjon,
-  planendring eller ny plan med byggegrense.
+title: Byggeforbudet i 100-metersbeltet - virkning for eldre reguleringsplaner uten byggegrense
+summary: 'Departementet endrer tolkningspraksis og fastslår at byggeforbudet i pbl. § 1-8 gjelder for
+  byggeområder i eldre reguleringsplaner der det ikke er fastsatt byggegrense mot sjøen. Bygging i samsvar
+  med slike planer krever dispensasjon, planendring eller ny plan med byggegrense.
 
   '
 topics:
@@ -18,23 +17,22 @@ last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
 case_reference: ''
-question_summary: 'Gjelder byggeforbudet i pbl. § 1-8 for byggeområder avsatt i eldre reguleringsplaner der det ikke er fastsatt
-  byggegrense mot sjøen?
-
-  '
-conclusion_summary: 'Ja. Byggeforbudet gjelder for eldre reguleringsplaner uten byggegrense. Bygging krever dispensasjon,
-  planendring eller ny plan med byggegrense. Dette er en endring fra tidligere tolkningspraksis.
-
-  '
+question_summary: 'Om byggeforbudet i pbl. § 1-8 gjelder for byggeområder avsatt i eldre reguleringsplaner
+  der det ikke er fastsatt byggegrense mot sjøen.'
+conclusion_summary: 'Byggeforbudet i pbl. § 1-8 gjelder for eldre reguleringsplaner uten byggegrense.
+  Bygging krever dispensasjon, planendring eller ny plan med byggegrense. Dette er en endring fra
+  tidligere tolkningspraksis.'
 law_sections:
 - pbl-1-8
 - pbl-19-2
-related:
-- pbl-1-8
-- pbl-19-2
+related: []
 conclusions:
-- Ja. Byggeforbudet gjelder for eldre reguleringsplaner uten byggegrense. Bygging krever dispensasjon, planendring eller ny
-  plan med byggegrense. Dette er en endring fra tidligere tolkningspraksis.
+- 'Byggeforbudet i pbl. § 1-8 gjelder for byggeområder avsatt i eldre reguleringsplaner der det ikke er
+  fastsatt byggegrense mot sjøen.'
+- 'Bygging i slike områder krever dispensasjon etter pbl. § 19-2, planendring eller ny plan med
+  byggegrense fastsatt.'
+- 'En plan som bare avsetter område til byggeformål uten å forholde seg til strandsonevernet har ikke
+  bestemmelser som tillater bygging etter § 1-8 tredje ledd.'
 ---
 
 # Byggeforbudet i 100-metersbeltet — eldre reguleringsplaner uten byggegrense

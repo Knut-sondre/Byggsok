@@ -2,9 +2,9 @@
 id: kdd-2025-dispensasjon-statlig-reguleringsplan
 type: tolkningsuttalelse
 title: Dispensasjon fra statlig reguleringsplan
-short_title: KDD om dispensasjon fra statlig reguleringsplan
-summary: 'KDD uttaler at de vanlige dispensasjonsreglene i pbl. kapittel 19 gjelder også for statlige reguleringsplaner. Søknad
-  om dispensasjon sendes til kommunen, som behandler søknaden etter de alminnelige vilkårene i § 19-2.
+summary: 'KDD uttaler at de vanlige dispensasjonsreglene i pbl. kapittel 19 gjelder også for statlige
+  reguleringsplaner. Søknad om dispensasjon sendes til kommunen, som behandler søknaden etter de alminnelige
+  vilkårene i § 19-2.
 
   '
 topics:
@@ -17,21 +17,23 @@ last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
 case_reference: ''
-question_summary: 'Gjelder det særskilte regler for dispensasjon fra statlig reguleringsplan, og hvem behandler søknaden?
-
-  '
-conclusion_summary: 'De vanlige reglene for dispensasjon i kapittel 19 gjelder også for statlige reguleringsplaner. Kommunen
-  behandler søknaden.
-
-  '
+question_summary: 'Om det gjelder særskilte regler for dispensasjon fra statlig reguleringsplan vedtatt'
+  etter pbl. § 6-4, og hvem som er rette myndighet til å behandle dispensasjonssøknaden.
+conclusion_summary: 'Det gjelder ingen særskilte regler for dispensasjon fra statlige reguleringsplaner'
+  - pbl. kapittel 19 gjelder generelt for alle plantyper. Kommunen er rette dispensasjonsmyndighet etter
+  pbl. § 19-4 første ledd, også for statlige reguleringsplaner. Statlige myndigheter som er berørt av
+  saken skal uttale seg før dispensasjon gis, jf. § 19-1 andre ledd, og det organet som fikk planen vedtatt
+  vil typisk være berørt.
 law_sections:
 - pbl-19-2
 - pbl-12-1
-related:
-- pbl-19-2
-- pbl-12-1
+related: []
 conclusions:
-- De vanlige reglene for dispensasjon i kapittel 19 gjelder også for statlige reguleringsplaner. Kommunen behandler søknaden.
+- Det gjelder ingen særskilte regler for dispensasjon fra statlige reguleringsplaner - pbl. kapittel 19
+  gjelder generelt for bestemmelser fastsatt i eller i medhold av loven, uten skille mellom plantyper.
+- Kommunen er rette dispensasjonsmyndighet etter pbl. § 19-4 første ledd, også for statlige reguleringsplaner
+  - statlige myndigheter som er berørt skal uttale seg etter § 19-1 andre ledd, og de materielle vilkårene
+  i § 19-2 må være oppfylt.
 ---
 
 # Dispensasjon fra statlig reguleringsplan

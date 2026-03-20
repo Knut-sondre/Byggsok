@@ -2,10 +2,9 @@
 id: kdd-2025-dispensasjon-samlet-enkeltvis
 type: tolkningsuttalelse
 title: Skal fordelene og ulempene ved dispensasjon vurderes samlet eller enkeltvis?
-short_title: KDD om samlet vs. enkeltvis vurdering
-summary: 'KDD vurderer om fordeler og ulemper etter pbl. § 19-2 skal vurderes samlet eller enkeltvis der det søkes om flere
-  dispensasjoner samtidig. Departementet finner at ordlyden etter lovendringen i 2021 ikke gir et klart svar, men peker på
-  relevante tolkningsmomenter.
+summary: 'KDD vurderer om fordeler og ulemper etter pbl. § 19-2 skal vurderes samlet eller enkeltvis der
+  det søkes om flere dispensasjoner samtidig. Departementet finner at ordlyden etter lovendringen i 2021
+  ikke gir et klart svar, men peker på relevante tolkningsmomenter.
 
   '
 topics:
@@ -17,21 +16,24 @@ last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
 case_reference: ''
-question_summary: 'Skal fordeler og ulemper ved dispensasjon etter pbl. § 19-2 vurderes samlet eller enkeltvis der det søkes
-  om flere dispensasjoner i samme sak?
-
-  '
-conclusion_summary: 'Ordlyden gir ikke et klart svar etter at «etter en samlet vurdering» ble fjernet i 2021-endringen. Departementet
-  drøfter relevante tolkningsmomenter uten å konkludere entydig.
-
-  '
+question_summary: 'Om fordeler og ulemper ved dispensasjon etter pbl. § 19-2 skal vurderes samlet eller'
+  enkeltvis der det søkes om flere dispensasjoner i samme sak, og hvilken betydning fjerningen av «etter
+  en samlet vurdering» i 2021-lovendringen har.
+conclusion_summary: 'Den nye ordlyden i pbl. § 19-2 andre ledd etter at «etter en samlet vurdering» ble'
+  fjernet ved lovendringen i 2021 gir ikke et klart svar på om fordeler og ulemper skal vurderes samlet
+  eller enkeltvis. Departementet drøfter relevante tolkningsmomenter, herunder formålet bak lovendringen
+  og forarbeidenes uttalelser, men konkluderer ikke entydig. Kommunen må foreta en konkret vurdering i
+  den enkelte sak.
 law_sections:
 - pbl-19-2
-related:
-- pbl-19-2
+related: []
 conclusions:
-- Ordlyden gir ikke et klart svar etter at «etter en samlet vurdering» ble fjernet i 2021-endringen. Departementet drøfter
-  relevante tolkningsmomenter uten å konkludere entydig.
+- Den nye ordlyden i pbl. § 19-2 andre ledd etter at «etter en samlet vurdering» ble fjernet i 2021 gir
+  ikke et klart svar på om fordeler og ulemper skal vurderes samlet eller enkeltvis ved søknad om flere
+  dispensasjoner.
+- Departementet gir ikke et entydig svar, men drøfter tolkningsmomenter som formålet bak lovendringen,
+  forarbeidenes uttalelser og sammenhengen med vilkåret i første ledd - kommunen må foreta en konkret
+  vurdering i den enkelte sak.
 ---
 
 # Skal fordelene og ulempene ved dispensasjon vurderes samlet eller enkeltvis?

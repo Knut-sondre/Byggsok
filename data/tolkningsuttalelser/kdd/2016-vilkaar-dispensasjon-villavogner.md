@@ -1,11 +1,10 @@
 ---
 id: kdd-2016-vilkaar-dispensasjon-villavogner
 type: tolkningsuttalelse
-title: Vilkår for dispensasjon — villavogner i strandsonen
-short_title: KDD om vilkår for dispensasjon
-summary: 'KDD klargjør adgangen til å sette vilkår ved dispensasjon etter pbl. §§ 19-2 og 19-3. Vilkår må ha saklig sammenheng
-  med dispensasjonen, ikke være uforholdsmessig tyngende, og kan ikke endre dispensasjonens karakter. Illustrert med eksempelet
-  villavogner i strandsonen.
+title: Vilkår for dispensasjon - villavogner i strandsonen
+summary: 'KDD klargjør adgangen til å sette vilkår ved dispensasjon etter pbl. §§ 19-2 og 19-3. Vilkår
+  må ha saklig sammenheng med dispensasjonen, ikke være uforholdsmessig tyngende, og kan ikke endre dispensasjonens
+  karakter. Illustrert med eksempelet villavogner i strandsonen.
 
   '
 topics:
@@ -18,25 +17,21 @@ last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
 case_reference: ''
-question_summary: 'Hvilke vilkår kan kommunen sette ved dispensasjon etter pbl. § 19-2, og kan det stilles vilkår om tidsbegrensning
-  (midlertidig dispensasjon)?
-
-  '
-conclusion_summary: 'Vilkår må oppfylle tre krav: saklig sammenheng med dispensasjonen, ikke uforholdsmessig tyngende, og
-  kan ikke endre dispensasjonens karakter. Tidsbegrensning (midlertidig dispensasjon) er mulig når det er saklig begrunnet.
-  Vilkår som i realiteten overflødiggjør selve dispensasjonen, kan ikke stilles.
-
-  '
+question_summary: 'Hvilke vilkår kommunen kan sette ved dispensasjon etter pbl. § 19-2, og om det kan
+  stilles vilkår om tidsbegrensning (midlertidig dispensasjon).'
+conclusion_summary: 'Vilkår ved dispensasjon etter pbl. § 19-2 må ha saklig sammenheng med dispensasjonen,
+  ikke være uforholdsmessig tyngende, og kan ikke endre dispensasjonens karakter. Tidsbegrensning er
+  mulig når det er saklig begrunnet.'
 law_sections:
 - pbl-19-2
 - pbl-19-3
-related:
-- pbl-19-2
-- pbl-19-3
+related: []
 conclusions:
-- 'Vilkår må oppfylle tre krav: saklig sammenheng med dispensasjonen, ikke uforholdsmessig tyngende, og kan ikke endre dispensasjonens
-  karakter. Tidsbegrensning (midlertidig dispensasjon) er mulig når det er saklig begrunnet. Vilkår som i realiteten overflødiggjør
-  selve dispensasjonen, kan ikke stilles.'
+- 'Vilkår ved dispensasjon etter pbl. § 19-2 må ha saklig sammenheng med dispensasjonen, ikke være
+  uforholdsmessig tyngende, og kan ikke endre dispensasjonens karakter.'
+- 'Tidsbegrensning (midlertidig dispensasjon) er mulig når vilkåret er saklig begrunnet, for eksempel ved
+  prøveordninger eller midlertidige tiltak.'
+- 'Vilkår som i realiteten overflødighgjør selve dispensasjonen eller i praksis motsier den, kan ikke stilles.'
 ---
 
 # Vilkår for dispensasjon — villavogner i strandsonen

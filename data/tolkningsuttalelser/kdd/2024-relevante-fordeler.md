@@ -2,10 +2,9 @@
 id: kdd-2024-dispensasjon-relevante-fordeler
 type: tolkningsuttalelse
 title: Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak
-short_title: KDD om relevante fordeler ved dispensasjon
-summary: 'KDD uttaler seg om hvilke fordeler som er relevante i vurderingen etter pbl. § 19-2, med særlig fokus på tilfeller
-  der tiltaket allerede er utført. Departementet presiserer at det primært er areal- og ressursdisponeringshensyn som er relevante,
-  og at personlige forhold som hovedregel faller utenfor.
+summary: 'KDD uttaler seg om hvilke fordeler som er relevante i vurderingen etter pbl. § 19-2, med særlig
+  fokus på tilfeller der tiltaket allerede er utført. Departementet presiserer at det primært er areal-
+  og ressursdisponeringshensyn som er relevante, og at personlige forhold som hovedregel faller utenfor.
 
   '
 topics:
@@ -18,21 +17,23 @@ last_verified: '2026-02-20'
 status: gjeldende
 issuer: KDD
 case_reference: ''
-question_summary: 'Hvilke fordeler er relevante i dispensasjonsvurderingen etter pbl. § 19-2, og gjelder det noe særskilt
-  når tiltaket allerede er utført?
-
-  '
-conclusion_summary: 'Det er primært generelle areal- og ressursdisponeringshensyn som er relevante fordeler. Personlige forhold
-  er som hovedregel ikke relevante. At tiltaket allerede er utført, er ikke i seg selv en relevant fordel.
-
-  '
+question_summary: 'Om hvilke fordeler som er relevante i fordel-/ulempevurderingen etter pbl. § 19-2 andre'
+  ledd, og om det gjelder noe særskilt der tiltaket allerede er utført uten tillatelse.
+conclusion_summary: 'Det er primært generelle areal- og ressursdisponeringshensyn som er relevante fordeler'
+  og ulemper i dispensasjonsvurderingen etter pbl. § 19-2 andre ledd. Rent personlige fordeler - som søkerens
+  økonomi, helsetilstand eller familieforhold - er som hovedregel ikke relevante, men det er en snever
+  unntaksadgang. At tiltaket allerede er utført uten nødvendig tillatelse, er ikke i seg selv en relevant
+  fordel - å legge avgjørende vekt på dette ville undergrave byggesaksreglene og planbestemmelsene.
 law_sections:
 - pbl-19-2
-related:
-- pbl-19-2
+related: []
 conclusions:
-- Det er primært generelle areal- og ressursdisponeringshensyn som er relevante fordeler. Personlige forhold er som hovedregel
-  ikke relevante. At tiltaket allerede er utført, er ikke i seg selv en relevant fordel.
+- Det er primært generelle areal- og ressursdisponeringshensyn - knyttet til arealbruk, planformål, miljø,
+  landskap og infrastruktur - som er relevante fordeler og ulemper i dispensasjonsvurderingen etter pbl.
+  § 19-2 andre ledd.
+- Rent personlige fordeler som søkerens økonomi, helsetilstand eller familieforhold er som hovedregel
+  ikke relevante i dispensasjonsvurderingen - at tiltaket allerede er utført uten tillatelse er heller
+  ikke i seg selv en relevant fordel.
 ---
 
 # Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak
