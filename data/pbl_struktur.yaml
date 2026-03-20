@@ -2,7 +2,10 @@
 # Komplett kapittel- og paragrafstruktur med titler.
 #
 # Kilde: lovdata.no/lov/2008-06-27-71
-# Sist oppdatert: 2026-02-27
+# Sist oppdatert: 2026-03-20
+# Oppdatert med Prop. 115 L (2024-2025) — nytt kap 12 A,
+# ny § 11-8 a, ny § 16-5 a, restrukturerte kap 15-18.
+# Alle titler synkronisert mot Lovdata-cache.
 
 law:
   id: pbl
@@ -17,7 +20,7 @@ parts:
     chapters: [1, 2]
   2:
     title: Plandelen
-    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, "12A", 13, 14]
   3:
     title: Gjennomføring
     chapters: [15, 16, 17, 18, 19]
@@ -49,8 +52,8 @@ chapters:
     title: Krav om kartgrunnlag, stedfestet informasjon mv.
     sections:
       "2-1": Kart og stedfestet informasjon
-      "2-2": Krav til kart og geodata fra kommunen
-      "2-3": Krav til den som utfører eller lar utføre tiltak
+      "2-2": Kommunalt planregister
+      "2-3": Opplysninger om infrastruktur i grunnen mv.
       "2-4": Plikt til å melde inn data og rapporter om grunnundersøkelser og naturfareutredninger
 
   3:
@@ -77,24 +80,24 @@ chapters:
       "5-1": Medvirkning
       "5-2": Høring og offentlig ettersyn
       "5-3": Regionalt planforum
-      "5-4": Myndigheter med innsigelseskompetanse
+      "5-4": Myndighet til å fremme innsigelse til planforslag
       "5-5": Begrensning i adgangen til å fremme innsigelse
       "5-6": Mekling og avgjørelse av departementet
-      "5-7": Overføring av innsigelsesmyndighet til kommunen
+      "5-7": Søksmål om gyldigheten av innsigelse og departementets avgjørelse
 
   6:
     title: Statlige planretningslinjer og planvedtak
     sections:
-      "6-1": Statlige planretningslinjer
-      "6-2": Statlige planbestemmelser
-      "6-3": Statlig arealplan
-      "6-4": Statlig reguleringsplan
+      "6-1": Nasjonale forventninger til regional og kommunal planlegging
+      "6-2": Statlige planretningslinjer
+      "6-3": Statlige planbestemmelser
+      "6-4": Statlig arealplan
 
   7:
     title: Regional planstrategi
     sections:
       "7-1": Regional planstrategi
-      "7-2": Behandling av regional planstrategi
+      "7-2": Behandling og virkning av regional planstrategi
 
   8:
     title: Regional plan og planbestemmelse
@@ -110,11 +113,11 @@ chapters:
     sections:
       "9-1": Interkommunalt plansamarbeid
       "9-2": Organisering
-      "9-3": Planprosessen
-      "9-4": Planbehandling og klage
-      "9-5": Gjennomføring
-      "9-6": Departementets myndighet
-      "9-7": Forskrift
+      "9-3": Planprosess og planinnhold
+      "9-4": Overføring til regional plan
+      "9-5": Uenighet
+      "9-6": Gjennomføring og endring
+      "9-7": Plansamarbeid mellom regioner og kommuner
 
   10:
     title: Kommunal planstrategi
@@ -126,21 +129,22 @@ chapters:
     sections:
       "11-1": Kommuneplan
       "11-2": Kommuneplanens samfunnsdel
-      "11-3": Virkning av kommuneplanens samfunnsdel
-      "11-4": Revisjon av kommuneplanens samfunnsdel og kommunedelplan
+      "11-3": Virkningen av kommuneplanens samfunnsdel
+      "11-4": Revisjon av kommuneplanens samfunnsdel og kommunedelplan og rullering av handlingsdel
       "11-5": Kommuneplanens arealdel
       "11-6": Rettsvirkning av kommuneplanens arealdel
       "11-7": Arealformål i kommuneplanens arealdel
       "11-8": Hensynssoner
+      "11-8a": Nye virkemidler ved fortetting og transformasjon
       "11-9": Generelle bestemmelser til kommuneplanens arealdel
       "11-10": Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4
       "11-11": Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
-      "11-12": Behandling av kommuneplanens arealdel
-      "11-13": Innsigelse og vedtak av departementet
-      "11-14": Endring og oppheving av kommuneplanens arealdel
-      "11-15": Statlig arealplan
-      "11-16": Unntak fra plankrav
-      "11-17": Forskrift
+      "11-12": Oppstart av arbeid med kommuneplan
+      "11-13": Utarbeiding av planprogram
+      "11-14": Høring av planforslag
+      "11-15": Vedtak av kommuneplan
+      "11-16": Innsigelse og vedtak av departementet
+      "11-17": Endring og oppheving av kommuneplanens arealdel
       "11-18": Begrensning i adgangen til å endre deler av kommuneplanens arealdel
 
   12:
@@ -154,56 +158,71 @@ chapters:
       "12-6": Hensynssoner i reguleringsplan
       "12-7": Bestemmelser i reguleringsplan
       "12-8": Oppstart av reguleringsplanarbeid
-      "12-9": Behandling av planprogram for reguleringsplaner med vesentlige virkninger
+      "12-9": Behandling av planprogram for planer med vesentlige virkninger
       "12-10": Behandling av reguleringsplanforslag
-      "12-11": Reguleringsplanforslag fra private
+      "12-11": Behandling av private reguleringsplanforslag
       "12-12": Vedtak av reguleringsplan
       "12-13": Innsigelse og vedtak av departementet
       "12-14": Endring og oppheving av reguleringsplan
-      "12-15": Frist for vedtak av detaljregulering
+      "12-15": Felles behandling av reguleringsplanforslag og byggesøknad
       "12-16": Sentral godkjenning for planforetak
       "12-17": Tilbaketrekking av sentral godkjenning for planforetak
       "12-18": Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg
+
+  "12A":
+    title: Grunneierfinansiering av infrastruktur
+    sections:
+      "12A-1": Hensynssone med krav om grunneierfinansiering av infrastruktur
+      "12A-2": Infrastruktur som kan inngå
+      "12A-3": Kommunens frist for å fastsette kostnadsgrunnlag
+      "12A-4": Kostnadsberegning og kostnadsbidrag
+      "12A-5": Rimelighetsvurdering
+      "12A-6": Kunngjøring av kostnadsbidrag
+      "12A-7": Refusjon ved prosjektavbrudd
+      "12A-8": Oppdatering av kostnadsgrunnlag
+      "12A-9": Realopparbeiding som alternativ
+      "12A-10": Regnskap og rapportering
+      "12A-11": Klageadgang
+      "12A-12": Hensynssonens varighet og opphør
+      "12A-13": Frivillig finansiering av flytting av eksisterende infrastruktur
 
   13:
     title: Midlertidig forbud mot tiltak
     sections:
       "13-1": Midlertidig forbud mot tiltak
-      "13-2": Varighet
-      "13-3": Erstatning
-      "13-4": Forlengelse
+      "13-2": Varighet og frist
+      "13-3": Fristforlengelse
+      "13-4": Statlig bygge- og deleforbud
 
   14:
     title: Konsekvensutredninger
     sections:
-      "14-1": Formål
-      "14-2": Virkeområde
-      "14-3": Forskrift om konsekvensutredninger
-      "14-4": Ivaretakelse av naturmangfold
-      "14-5": Oppfyllelse av vedtak om konsekvensutredning
-      "14-6": Kostnader
+      "14-1": Virkeområde og formål
+      "14-2": Utarbeiding og behandling av utredningsprogram og konsekvensutredning
+      "14-3": Hensyntaken til konsekvensutredningen ved vedtak i saken
+      "14-4": Konsekvensutredninger ved grenseoverskridende virkninger og virkninger i marine områder utenfor nasjonal jurisdiksjon
+      "14-5": Kostnader
+      "14-6": Forskrift
 
   15:
-    title: Innløsning og ekspropriasjon
+    title: Innløsning og erstatning
     sections:
       "15-1": Grunneierens rett til å kreve innløsning ved kommuneplanens arealdel
       "15-2": Grunneierens rett til å kreve innløsning ved reguleringsplan
-      "15-3": Ekspropriasjon til gjennomføring av reguleringsplan
+      "15-3": Erstatning for tap ved reguleringsplan
       "15-4": Erstatning
-      "15-5": Ekspropriasjon i andre tilfeller
       "15-6": Fredete eiendommer
-      "15-7": Kommunens rett til å foreta eller besørge opparbeidelse
-      "15-8": Refusjon
 
   16:
-    title: Utbyggingsavtale
+    title: Ekspropriasjon
     sections:
       "16-1": Definisjon
-      "16-2": Forutsetninger for bruk av utbyggingsavtaler
-      "16-3": Avtalens innhold
-      "16-4": Saksbehandling og offentlighet
-      "16-5": Klage
-      "16-6": Forskrift
+      "16-2": Ekspropriasjon til gjennomføring av reguleringsplan
+      "16-3": Ekspropriasjon uavhengig av reguleringsplan
+      "16-4": Ekspropriasjon til vann- og avløpsanlegg mv.
+      "16-5": Grunneiers og festers rett til ekspropriasjon til offentlig veg, avløps- og overvannsanlegg og fellesareal samt parkbelte i industriområde
+      "16-5a": Grunneiers ekspropriasjonsrett for infrastruktur
+      "16-6": Tomtearrondering
       "16-7": Tidspunkt for ekspropriasjon
       "16-8": Forsøkstakst
       "16-9": Utvidelse av ekspropriasjon
@@ -212,37 +231,37 @@ chapters:
       "16-12": Skjønn
 
   17:
-    title: Opparbeidelsesplikt
+    title: Utbyggingsavtaler
     sections:
-      "17-1": Opparbeidelsesplikt for veg, vann- og avløpsanlegg
-      "17-2": Kommunens adgang til å stille krav om opparbeidelse av uteoppholdsareal
-      "17-3": Refusjon av opparbeidelseskostnader
-      "17-4": Krav ved opparbeidelse av privat parkerings-, avkjørsels- og snuareal
-      "17-5": Forskrift
+      "17-1": Adgangen til å inngå utbyggingsavtale
+      "17-2": Forutsigbarhetsvedtak om bruk av utbyggingsavtale
+      "17-3": Utbyggingsavtalens innhold
+      "17-4": Grunneiers eller utbyggers bidrag til infrastruktur
+      "17-5": Samtykke til å fravike reglene
       "17-6": Saksbehandling, offentlighet og klage
       "17-7": Forskrifter
 
   18:
-    title: Fordeling av utgifter til veg, vann og avløp
+    title: Opparbeidelsesplikt og refusjon
     sections:
-      "18-1": Refusjonsenheten
-      "18-2": Refusjonsberettigede tiltak
-      "18-3": Refusjonsgrunnlaget
-      "18-4": Fastsettelse av refusjonsbeløpet
-      "18-5": Prinsipper for fordeling
-      "18-6": Refusjonsvedtak
-      "18-7": Klage
-      "18-8": Panterett
-      "18-9": Betaling av refusjon
-      "18-10": Foreløpig beregning av refusjonsandel
-      "18-11": Forskrift
+      "18-1": Krav til opparbeidelse av veg, hovedledning for vann og avløpsvann samt hovedanlegg for overvann
+      "18-2": Krav til opparbeidelse av fellesareal og av parkbelte i industriområde
+      "18-3": Refusjonsberettigede tiltak
+      "18-4": Refusjonsenheten
+      "18-5": Utgifter som kan kreves refundert
+      "18-6": Refusjonspliktig areal
+      "18-7": Fordelingsfaktorene
+      "18-8": Godkjenning av planer og foreløpig beregning av refusjon
+      "18-9": Fastsetting av refusjon
+      "18-10": Forfall og renteplikt
+      "18-11": Refusjonsdebitor. Panterett
       "18-12": Søksmål
       "18-13": Infrastruktur med krav om grunneierfinansiering
 
   19:
     title: Dispensasjon
     sections:
-      "19-1": Søknad om dispensasjon
+      "19-1": Adgang til å gi dispensasjon
       "19-2": Dispensasjonsvedtaket
       "19-3": Midlertidig dispensasjon
       "19-4": Dispensasjonsmyndigheten
@@ -252,14 +271,14 @@ chapters:
     sections:
       "20-1": Tiltak som omfattes av byggesaksbestemmelsene
       "20-2": Søknadsplikt
-      "20-3": Krav om bruk av ansvarlige foretak
+      "20-3": Søknadspliktige tiltak med krav om ansvarlige foretak
       "20-4": Søknadspliktige tiltak som kan forestås av tiltakshaver
-      "20-5": Tiltak som ikke krever søknad og tillatelse
-      "20-6": Unntak fra krav i loven for visse tiltak som behandles etter andre lover
-      "20-7": Forholdet til Forsvaret
-      "20-8": Unntak for tiltak som omfattes av sikkerhetsloven
-      "20-9": "(Opphevet)"
-      "20-10": Unntak fra søknadsplikt for oppføring av bygninger mv. til bruk for fordrevne fra Ukraina
+      "20-5": Tiltak som er unntatt fra søknadsplikt
+      "20-6": Unntak fra søknadsplikt for visse tiltak som behandles etter andre lover
+      "20-7": Unntak for krav i loven for Forsvaret
+      "20-8": Unntak fra krav i loven for visse skjermingsverdige objekter
+      "20-9": Midlertidige unntak fra loven
+      "20-10": Saksbehandling etter § 20-9
 
   21:
     title: Krav til innhold og behandling av søknader
@@ -267,11 +286,11 @@ chapters:
       "21-1": Forhåndskonferanse
       "21-2": Søknad om tillatelse
       "21-3": Nabovarsel
-      "21-4": Behandling av søknad i kommunen
-      "21-5": Forholdet til andre myndigheter
+      "21-4": Behandling av søknaden i kommunen
+      "21-5": Den kommunale bygningsmyndighetens samordningsplikt
       "21-6": Privatrettslige forhold
-      "21-7": Tidsfrister for saksbehandlingen
-      "21-8": Tidsfrister ved forskrift
+      "21-7": Tidsfrister med særskilte virkninger
+      "21-8": Andre tidsfrister
       "21-9": Bortfall av tillatelse
       "21-10": Sluttkontroll og ferdigattest
 
@@ -279,24 +298,24 @@ chapters:
     title: Sentral godkjenning av foretak
     sections:
       "22-1": Sentral godkjenning for ansvarsrett
-      "22-2": Tilbaketrekking av sentral godkjenning
-      "22-3": Forskrift om krav for sentral godkjenning
-      "22-4": Overtredelsesgebyr
-      "22-5": Saksbehandling og organisering
+      "22-2": Tilbaketrekking av sentral godkjenning for ansvarsrett
+      "22-3": Forskrifter om sentral godkjenning
+      "22-4": Overtredelsesgebyr for brudd på reglene om sentral godkjenning for ansvarsrett
+      "22-5": Forskrifter om byggesaksbehandlingen for sentralt godkjente foretak
 
   23:
     title: Ansvar i byggesaker
     sections:
-      "23-1": Tiltakshavers ansvar
-      "23-2": Ansvarlige foretak
-      "23-3": Kvalifikasjonskrav
+      "23-1": Ansvar i byggesaker
+      "23-2": Tiltakshaver
+      "23-3": Krav til ansvarlig foretak. Omfang og varighet av ansvaret
+      "23-3b": Midlertidige tjenesteytere
       "23-4": Ansvarlig søker
       "23-5": Ansvarlig prosjekterende
       "23-6": Ansvarlig utførende
       "23-7": Ansvarlig kontrollerende
-      "23-8": Ansvarsrett
-      "23-3b": Midlertidige tjenesteytere
-      "23-9": Register over foretak med ansvarsrett
+      "23-8": Forskrifter om ansvarsrett
+      "23-9": Register over foretak som har påtatt seg ansvarsrett
 
   24:
     title: Kvalitetssikring og kontroll med prosjektering og utførelse av tiltak
@@ -308,10 +327,10 @@ chapters:
     title: Tilsyn
     sections:
       "25-1": Tilsynsplikt
-      "25-2": Tilsynets innhold og omfang
-      "25-3": Departementets tilsyn
+      "25-2": Gjennomføring av tilsynet
+      "25-3": Tilsyn fra overordnet myndighet
       "25-4": Tilsyn med eksisterende byggverk og arealer
-      "25-5": Plikt til å gi opplysninger og adgang
+      "25-5": Eier eller brukers plikter ved tilsyn etter § 25-4
 
   26:
     title: Opprettelse og endring av eiendom
@@ -323,7 +342,7 @@ chapters:
     sections:
       "27-1": Vannforsyning
       "27-2": Avløp
-      "27-3": Tilknytning til private vann- og avløpsanlegg
+      "27-3": Tilknytning til eksisterende private anlegg
       "27-4": Atkomst
       "27-5": Fjernvarmeanlegg
       "27-6": Forskrifter om tilknytning
@@ -332,10 +351,10 @@ chapters:
     title: Krav til byggetomta og ubebygd areal
     sections:
       "28-1": Byggegrunn, miljøforhold mv.
-      "28-2": Sikringstiltak ved bygge- og gravearbeid
+      "28-2": Sikringstiltak ved byggearbeid mv.
       "28-3": Tiltak på nabogrunn
-      "28-4": Gjerde
-      "28-5": Orden på ubebygd areal. Sikringstiltak
+      "28-4": Sikring ved gjerde
+      "28-5": Orden på og bruk av ubebygd areal. Sikringstiltak ved byggverk mv.
       "28-6": Sikring av basseng, brønn og dam
       "28-7": Den ubebygde del av tomta. Fellesareal
       "28-8": Forskrifter om ivaretakelse av miljø
@@ -347,7 +366,7 @@ chapters:
     sections:
       "29-1": Utforming av tiltak
       "29-2": Visuelle kvaliteter
-      "29-3": Krav til universell utforming og individuelle tilpasninger
+      "29-3": Krav til universell utforming og forsvarlighet
       "29-4": Byggverkets plassering, høyde og avstand fra nabogrense
       "29-5": Tekniske krav
       "29-6": Tekniske installasjoner og anlegg
@@ -355,21 +374,21 @@ chapters:
       "29-7a": Tilsyn med produkter til byggverk
       "29-7b": Tvangsmulkt
       "29-7c": Overtredelsesgebyr
-      "29-8": Krav til forsvarlig avfallshåndtering
+      "29-8": Avfallshåndtering
       "29-9": Heis, rulletrapp og rullende fortau. Sikkerhetskontroll
       "29-10": Forskrifter om ivaretakelse av miljø
-      "29-11": Krav til tiltak som hindrer at tillatelse kan nyttes
-      "29-12": Forskrifter
+      "29-11": Forhold i strid med gitt byggetillatelse på annen eiendom
+      "29-12": Ekspropriasjon som avslagsgrunn
 
   30:
     title: Krav til særskilte tiltak
     sections:
       "30-1": Driftsbygninger i landbruket
-      "30-2": Byggverk som medfører fare eller særlig ulempe
+      "30-2": Byggverk og virksomhet som kan medføre fare eller særlig ulempe
       "30-3": Skilt- og reklameinnretninger
-      "30-4": Varige konstruksjoner og anlegg
+      "30-4": Andre varige konstruksjoner eller anlegg. Vesentlige terrenginngrep mv.
       "30-5": Midlertidige bygninger, konstruksjoner eller anlegg
-      "30-6": Forskrift om krav til midlertidige bygninger, konstruksjoner og anlegg
+      "30-6": Fritidsbebyggelse
 
   31:
     title: Krav til eksisterende byggverk og bebygde eiendommer
@@ -381,10 +400,10 @@ chapters:
       "31-5": Kommunens adgang til å avslå søknad om riving inntil det foreligger igangsettingstillatelse for nytt tiltak
       "31-6": Plikt til å frakoble vann- og avløpsledninger
       "31-7": Pålegg om tiltak for å avverge fare for skade eller vesentlig ulempe
-      "31-8": Øyeblikkelig sikring
-      "31-9": Plan- og bygningsmyndighetenes gjennomføring av sikring
-      "31-10": Rivningspålegg ved forfall
-      "31-11": Plan- og bygningsmyndighetenes rett til å sørge for riving og fjerning
+      "31-8": Pålegg om øyeblikkelig sikring
+      "31-9": Plan- og bygningsmyndighetenes rett til å gjennomføre øyeblikkelig sikring
+      "31-10": Pålegg om riving og fjerning
+      "31-11": Plan- og bygningsmyndighetenes rett til å sørge for riving og fjerning der det ikke kan påvises noen eier eller ansvarlig
       "31-12": Forskrift om kommunens adgang til å pålegge dokumentasjon og utbedring
       "31-13": Forskrift med krav om universell utforming
       "31-14": Pålegg om tiltak mot overvann på bebygd eiendom
@@ -392,7 +411,7 @@ chapters:
   32:
     title: Ulovlighetsoppfølging
     sections:
-      "32-1": Oppfølging av ulovligheter
+      "32-1": Plikt til å forfølge ulovligheter
       "32-2": Forhåndsvarsel
       "32-3": Pålegg om retting og pålegg om stans
       "32-4": Pålegg om stans og opphør med øyeblikkelig virkning
@@ -413,13 +432,13 @@ chapters:
   34:
     title: Ikrafttreden og overgangsbestemmelser
     sections:
-      "34-1": Ikrafttreden av plandelen
+      "34-1": Ikrafttreden – plandelen
       "34-2": Overgangsbestemmelser til plandelen
-      "34-3": Ikrafttreden av byggesaksdelen
+      "34-3": Ikrafttreden – byggesaksdelen
       "34-4": Overgangsbestemmelser til byggesaksdelen
 
   35:
     title: Endringer i annet lovverk
     sections:
       "35-1": Endringer i andre lover (plandelen)
-      "35-2": Endringer i andre lover (byggesaksdelen)
+      "35-2": Endringer i andre lover – del II
