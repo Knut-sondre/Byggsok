@@ -374,36 +374,53 @@ Vekt brukerens §§ 3×, signal-words 1× i scoring. Lav risiko, høy impact.
 Se L12 Implementeringsinstrukser over. Etter implementering: kjør 3-5
 brukerspørsmål og logg til `research/retrieval-gap-analyse.md`.
 
-### P2. Tagging av nye rettskilder
+### P2. Tagging av nye rettskilder — KOMPLETT OPPSKRIFT
 
-#### 2A. Tagging av lovkommentar-plandelen (106 filer)
+> **Se `tasks/tagging-oppskrift.md`** for den fullstendige oppskriften
+> som dekker alle 6 kildetyper med frontmatter-skjeletter, kodeendringer,
+> og kvalitetskrav.
 
-Hver paragraf-fil trenger frontmatter med:
-```yaml
----
-id: kdd-lovkommentar-{section}     # f.eks. kdd-lovkommentar-12-1
-type: lovkommentar
-title: "Kommentar til § {X-Y}"
-source: lovkommentar-plandelen-2022
-law_sections: ["{X-Y}"]            # paragrafnummeret filen dekker
-related: []                         # kryssreferanser til andre §§ nevnt i teksten
-concepts: []                        # sentrale juridiske begreper
-date: "2022"
----
-```
+Oppskriften dekker:
 
-**Viktige valg:**
-- `law_sections` kan utledes direkte fra _index.yaml (section-feltet)
-- `related` krever parsing av teksten for §-referanser til andre paragrafer
-- `concepts` krever innholdsanalyse
-- Innledningsfiler (innledning.md) kan tagges med hele kapittelet
-- Usplittede filer (kap-07, kap-10, kap-13) dekker flere §§
+| Del | Kilde | Antall | Status |
+|-----|-------|--------|--------|
+| A | KDD QA (eksisterende) | 704 | Har frontmatter — trenger QA |
+| B | Lovkommentar plandelen | 106 | Mangler frontmatter |
+| C | Nye KDD 2024-2025 | ~50-100 | Må hentes + tagges |
+| D | Nye Sivilombudet | ~20-40 | Må hentes + tagges |
+| E | Prop. 115 L | 1 | Flytt + verifiser |
+| F | DiBK-veiledning | ~237 | Må hentes + tagges |
 
-**Foreslått tilnærming:**
-1. Script som leser _index.yaml og genererer basis-frontmatter (id, type,
-   law_sections) for alle 106 filer
-2. Regex-basert ekstraksjon av §-referanser i teksten -> `related`
-3. Eventuelt LLM-berikelse for `concepts` (kan vente)
+#### Frontmatter-skriving
+
+Se `tasks/tagging-oppskrift.md` → «Hvordan frontmatter skrives korrekt»
+for tre metoder (ny fil, oppdatering, manuell). Nøkkelverktøy:
+- **Nye filer**: `scripts/conversion_utils.py:write_structured_file()`
+- **Oppdatering**: `yaml.dump()` med `_parse_frontmatter()` → oppdater → skriv
+- **Validering**: `scripts/build_hypergraph.py:_parse_frontmatter()`
+- **Feltstandard**: `data/FRONTMATTER_TEMPLATES.md`
+
+#### Kodeendringer som trengs FØR lovkommentar kan tagges
+
+1. Ny type: `"lovkommentar": "legal_commentary"` i `FRONTMATTER_TYPE_TO_NODE_TYPE`
+2. Ny mappe: `data/lovkommentar/` i `DATA_SCAN_DIRS`
+3. Ny relasjon: `"tolker"` for `fm_type == "lovkommentar"`
+
+#### KDD QA-instruksjoner (Del A — manuell behandling)
+
+For **manuell kvalitetssikring** av KDD-filer (f.eks. i en separat
+Claude Code-sesjon med lokale filer), bruk oppskriften i
+`tasks/tagging-oppskrift.md` Del A. Den dekker 11 kvalitetspunkter:
+question_summary, conclusion_summary, conclusions, topics (lukket
+taksonomi), law_sections (kun PBL/SAK10/TEK17), bokstav-presisering,
+SAK10/TEK17-refs, status, related (dokumentrefs, IKKE §-refs),
+dato, og fjerning av short_title.
+
+**Kjente feilmønstre i eksisterende filer:**
+- `question_summary` = første setning av body (ikke faktisk spørsmål)
+- `conclusions` = fotnoter/sitater (ikke rettslige konklusjoner)
+- `related` = §-referanser istedenfor dokumentreferanser
+- `law_sections` = fvl § 35 feilmerket som `pbl-35`
 
 #### 2B. Kontrollere tagging av Prop. 115 L
 
@@ -422,6 +439,10 @@ kontrolleres nærmere:
 Kjør Haiku over alle 627 KDD-docs i ett pass. Henter ut 6 felter:
 §-refs, kvalitetskontroll, bokstav-klassifisering, konsepter,
 kryssfelt-identifisering, oppsummering. Se instrukser over.
+
+**NB:** P3 kan slås sammen med Del A fra tagging-oppskriften. Hvis
+du kjører LLM-berikelse, dekk alle 11 QA-punktene i Del A samtidig
+(question_summary, conclusion_summary, conclusions osv.).
 
 ### P4. Oppdater build_hypergraph.py for ny filstruktur
 
@@ -488,6 +509,7 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 
 - Nye KDD-uttalelser 2024-2025 - est. 30-60 stk
 - Nye Sivilombudet 2024-2025 - est. 20-40 stk
+- Se `tasks/tagging-oppskrift.md` Del C og D for frontmatter-skjelett og kvalitetskrav
 
 ---
 
@@ -495,6 +517,7 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 
 | Fil | Innhold |
 |-----|---------|
+| tasks/tagging-oppskrift.md | Komplett tagging-oppskrift for alle 6 kildetyper (NY) |
 | scripts/build_hypergraph.py | _BOKSTAV_CONFIGS + generalisert splitting (MÅ OPPDATERES) |
 | scripts/enrich_metadata_2bc.py | Metadata-berikelse for rettspraksis/forarbeider/rundskriv |
 | byggsok/hypergraph_query.py | Guidance-injeksjon (generalisert) |
