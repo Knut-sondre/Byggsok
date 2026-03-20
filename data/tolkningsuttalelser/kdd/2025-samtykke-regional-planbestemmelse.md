@@ -35,8 +35,7 @@ conclusions:
   (fylkeskommunen).
 - Der et tiltak krever samtykke etter § 8-5, er samtykke et nødvendig vilkår for tillatelse uansett om
   vilkårene for dispensasjon etter § 19-2 ellers er oppfylt - kommunen kan ikke ensidig disponere over
-  regionale interesser gjennom dispensasjon.
----
+  regionale interesser gjennom dispensasjon.---
 
 # Samtykke fra regional planbestemmelse og forholdet til dispensasjon
 

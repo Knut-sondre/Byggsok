@@ -32,8 +32,7 @@ conclusions:
 - 'Bygging i slike områder krever dispensasjon etter pbl. § 19-2, planendring eller ny plan med
   byggegrense fastsatt.'
 - 'En plan som bare avsetter område til byggeformål uten å forholde seg til strandsonevernet har ikke
-  bestemmelser som tillater bygging etter § 1-8 tredje ledd.'
----
+  bestemmelser som tillater bygging etter § 1-8 tredje ledd.'---
 
 # Byggeforbudet i 100-metersbeltet — eldre reguleringsplaner uten byggegrense
 

@@ -26,7 +26,8 @@ conclusion_summary: 'Den nye ordlyden i pbl. § 19-2 andre ledd etter at «etter
   den enkelte sak.
 law_sections:
 - pbl-19-2
-related: []
+related:
+- prop-169-l-2020-2021
 conclusions:
 - Den nye ordlyden i pbl. § 19-2 andre ledd etter at «etter en samlet vurdering» ble fjernet i 2021 gir
   ikke et klart svar på om fordeler og ulemper skal vurderes samlet eller enkeltvis ved søknad om flere

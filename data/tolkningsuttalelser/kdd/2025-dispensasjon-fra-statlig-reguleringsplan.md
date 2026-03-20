@@ -33,8 +33,7 @@ conclusions:
   gjelder generelt for bestemmelser fastsatt i eller i medhold av loven, uten skille mellom plantyper.
 - Kommunen er rette dispensasjonsmyndighet etter pbl. § 19-4 første ledd, også for statlige reguleringsplaner
   - statlige myndigheter som er berørt skal uttale seg etter § 19-1 andre ledd, og de materielle vilkårene
-  i § 19-2 må være oppfylt.
----
+  i § 19-2 må være oppfylt.---
 
 # Dispensasjon fra statlig reguleringsplan
 

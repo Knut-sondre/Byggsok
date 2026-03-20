@@ -31,8 +31,7 @@ conclusions:
   uforholdsmessig tyngende, og kan ikke endre dispensasjonens karakter.'
 - 'Tidsbegrensning (midlertidig dispensasjon) er mulig når vilkåret er saklig begrunnet, for eksempel ved
   prøveordninger eller midlertidige tiltak.'
-- 'Vilkår som i realiteten overflødighgjør selve dispensasjonen eller i praksis motsier den, kan ikke stilles.'
----
+- 'Vilkår som i realiteten overflødighgjør selve dispensasjonen eller i praksis motsier den, kan ikke stilles.'---
 
 # Vilkår for dispensasjon — villavogner i strandsonen
 

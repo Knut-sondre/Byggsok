@@ -31,8 +31,7 @@ conclusions:
 - Byggegrensen etter pbl. § 1-8 tredje ledd må være fastsatt på en klar og entydig måte for å oppfylle
   lovens krav.
 - Ved dispensasjon fra byggegrense fastsatt i plan er det tilstrekkelig å behandle saken ut fra planen
-  - det kreves ikke dispensasjon både fra planen og fra § 1-8 første ledd.
----
+  - det kreves ikke dispensasjon både fra planen og fra § 1-8 første ledd.---
 
 # Byggegrense i strandsonen etter § 1-8 tredje ledd
 

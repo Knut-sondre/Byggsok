@@ -33,8 +33,7 @@ conclusions:
   § 19-2 andre ledd.
 - Rent personlige fordeler som søkerens økonomi, helsetilstand eller familieforhold er som hovedregel
   ikke relevante i dispensasjonsvurderingen - at tiltaket allerede er utført uten tillatelse er heller
-  ikke i seg selv en relevant fordel.
----
+  ikke i seg selv en relevant fordel.---
 
 # Relevante fordeler ved dispensasjon, særlig for allerede utført tiltak
 
