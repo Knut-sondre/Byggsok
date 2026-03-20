@@ -1446,11 +1446,14 @@ class HypergraphQuery:
 
         Section tiering (L12): When section_categories is provided, overlap
         scoring weights sections by how they entered the search set:
-        - core (user's input §§): 3.0×
-        - hierarchy (implementing regulation): 2.0×
-        - subnode (bokstav-expansion): 1.5×
-        - signal (signal-word-matched): 1.0×
-        - unclassified: 1.0×
+        - core (user's input §§): 1.5× (boosted)
+        - hierarchy (implementing regulation): 1.0× (baseline)
+        - subnode (bokstav-expansion): 1.0× (baseline)
+        - signal (signal-word-matched): 0.5× (demoted)
+        - unclassified: 1.0× (baseline)
+        These weights are multiplied by *3 in the final score formula,
+        giving effective contributions of 4.5/3.0/3.0/1.5/3.0 per section.
+        Ratio core:signal = 3:1.
 
         Optional keyword supplement: searches document labels and text_snippets
         for keyword matches, adding documents that classification alone might
