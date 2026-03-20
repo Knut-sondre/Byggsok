@@ -1435,13 +1435,22 @@ class HypergraphQuery:
         *,
         keywords: list[str] | None = None,
         limit: int = 15,
+        section_categories: dict[str, set[str]] | None = None,
     ) -> list[dict]:
         """Resolve pre-classified sections + themes to ranked documents.
 
         Scores each document on three dimensions:
-        1. Section overlap — how many classified sections it connects to
+        1. Section overlap — weighted by section category (L12 tiering)
         2. Relation type — 'tolker' counts more than 'utfyller'/'refererer'
         3. Theme match — documents tagged with the classified themes rank higher
+
+        Section tiering (L12): When section_categories is provided, overlap
+        scoring weights sections by how they entered the search set:
+        - core (user's input §§): 3.0×
+        - hierarchy (implementing regulation): 2.0×
+        - subnode (bokstav-expansion): 1.5×
+        - signal (signal-word-matched): 1.0×
+        - unclassified: 1.0×
 
         Optional keyword supplement: searches document labels and text_snippets
         for keyword matches, adding documents that classification alone might
@@ -1455,6 +1464,9 @@ class HypergraphQuery:
             theme_ids: Optional classified theme IDs, e.g. ["strandsone", ...]
             keywords: Optional search terms from the question, e.g. ["lekestue", "platting"]
             limit: Max documents to return (default 15)
+            section_categories: Optional dict with keys 'core', 'hierarchy',
+                'signal', 'subnode' mapping to sets of section IDs. Used for
+                weighted overlap scoring (L12 section tiering).
 
         Returns:
             List of document dicts with 'relevance_score' and 'matched_sections',
@@ -1521,13 +1533,35 @@ class HypergraphQuery:
                 entry = scored[doc_id]
 
                 # 1. Section overlap (accumulate across edges)
+                #    L12 tiering: weight by section category
                 edge_sections = {
                     s["id"] if isinstance(s, dict) else s
                     for s in edge.get("sections", [])
                 }
                 overlap = target_sections & edge_sections
                 entry["matched_sections"].update(overlap)
-                entry["overlap"] = len(entry["matched_sections"])
+                # Recompute weighted overlap from full matched set
+                # L12 section tiering: weight by how section entered search set
+                if section_categories:
+                    core = section_categories.get("core", set())
+                    hierarchy = section_categories.get("hierarchy", set())
+                    subnode = section_categories.get("subnode", set())
+                    signal = section_categories.get("signal", set())
+                    weighted = 0.0
+                    for sec in entry["matched_sections"]:
+                        if sec in core:
+                            weighted += 1.5
+                        elif sec in hierarchy:
+                            weighted += 1.0
+                        elif sec in subnode:
+                            weighted += 1.0
+                        elif sec in signal:
+                            weighted += 0.5
+                        else:
+                            weighted += 1.0
+                    entry["overlap"] = weighted
+                else:
+                    entry["overlap"] = len(entry["matched_sections"])
 
                 # 2. Relation type score (sum of weights for matched sections)
                 #    Contextual boost: utfyller gets 3 (instead of 1) when
@@ -1960,9 +1994,18 @@ class HypergraphQuery:
             )
 
 
+        # ── Build section categories for L12 tiering ──
+        section_categories = {
+            "core": set(section_ids),
+            "hierarchy": set(hierarchy_added),
+            "signal": set(signal_sections),
+            "subnode": set(sub_node_expansion),
+        }
+
         # ── Channel 1: Graph traversal (uses expanded sections) ──
         graph_results = self.resolve_question_ranked(
             expanded_ids, theme_ids, keywords=None, limit=999,
+            section_categories=section_categories,
         )
 
         # Collect all doc metadata keyed by dedup key
