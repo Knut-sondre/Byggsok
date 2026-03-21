@@ -1,0 +1,9 @@
+## Bestemmelse
+
+> c) Den som prosjekterer, utfører, lar prosjektere eller lar utføre tiltak som nevnt i plan- og bygningsloven § 20-1 til § 20-4 i strid med bestemmelser gitt i eller med hjemmel i plan- og bygningsloven, ilegges gebyr:
+
+## Veiledning
+
+Bokstav c retter seg mot manglende oppfyllelse av materielle krav. Overtredelsesgebyr kan ilegges hvis prosjektering ikke oppfyller krav i eller i medhold av plan- og bygningsloven eller tillatelse eller hvis utførelse ikke skjer i overensstemmelse med prosjekteringen eller krav i eller i medhold av plan- og bygningsloven eller tillatelse. Eksempler er tiltak i strid med arealformål, hensynssoner og bestemmelser i plan, samt byggeforbud langs sjø og vassdrag, reguleringsplankrav, statlig eller regional planbestemmelse, midlertidig forbud mot tiltak mv. Hvis det bygges i samsvar med gitt tillatelse, men i strid med regelverket, kan overtredelsesgebyr ikke ilegges med mindre det er åpenbart at tillatelsen var ulovlig. Dette følger av at overtredelsesgebyr kun kan ilegges der overtredelsen skjer forsettlig eller uaktsomt. Private må i utgangspunktet kunne basere seg på kommunens vedtak.Ved utførelse i samsvar med prosjekteringen, men i strid med regelverket, kan ansvarlig utførende ikke ilegges overtredelsesgebyr med mindre det er åpenbart at prosjekteringen ikke var i overensstemmelse med kravene. Dette følger blant annet av at overtredelsesgebyr kun kan ilegges der overtredelsen skjer forsettlig eller uaktsomt. Ansvarlig utførende må i de aller fleste tilfeller kunne legge til grunn prosjekteringen, jf. også angivelsen av pliktene til ansvarlig utførende i § 12-4. Hvis foretakenes kvalitetssikring er sviktende i tiltaket, kan dette også medføre overtredelsesgebyr etter bokstav c.
+
+1. inntil kr 10 000 ved mindre avvik fra krav i byggteknisk forskrift, regler for plassering mv. samt plan, plankrav og forbudet i plan- og bygningsloven § 1-8
