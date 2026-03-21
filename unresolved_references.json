@@ -440,6 +440,10 @@
     "raw_reference": "20/2798"
   },
   {
+    "from_document": "dok:data:sak10-id3004551",
+    "raw_reference": "20/4414"
+  },
+  {
     "from_document": "dok:data:sak10-id650376",
     "raw_reference": "62/1993"
   },
@@ -464,8 +468,16 @@
     "raw_reference": "24/2213-5"
   },
   {
+    "from_document": "dok:data:somb-2007-737",
+    "raw_reference": "00/5022"
+  },
+  {
     "from_document": "dok:data:somb-2012-215",
     "raw_reference": "11/1686"
+  },
+  {
+    "from_document": "dok:data:somb-2012-956",
+    "raw_reference": "92/4143"
   },
   {
     "from_document": "dok:data:somb-2014-334",
@@ -474,14 +486,6 @@
   {
     "from_document": "dok:data:somb-2015-1530",
     "raw_reference": "14/7205"
-  },
-  {
-    "from_document": "dok:data:somb-2007-737",
-    "raw_reference": "00/5022"
-  },
-  {
-    "from_document": "dok:data:somb-2012-956",
-    "raw_reference": "92/4143"
   },
   {
     "from_document": "dok:data:somb-2017-2921",
