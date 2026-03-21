@@ -371,3 +371,33 @@ kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
 2. **LLM-berikelse** — Full KDD-gjennomgang med LLM (~$2-3, høy impact)
 3. **L10+L11** — Kryssreferanse-kanter (middels effort)
 4. **Embedding-evaluering** — Kvalitetssjekk (avgjør behov for L1)
+
+### Case 8: Rammesøknad sammen med reguleringsplan
+- **Spørsmål**: Kan rammesøknad sendes inn sammen med reguleringsplan?
+- **Klassifisert til**: §1-7, §12-15, §21-4, §12-3
+- **Kandidatpool**: Moderat (§1-7 og §12-15 har få docs)
+- **Topp-3 fra resolve_question_broad()**:
+  1. Ot.prp. nr. 32 (2007-2008) plandelen [score=68] ✅ Svært relevant
+  2. HR-2015-1092-A [score=43] ✅ Relevant (plankrav)
+  3. KDD 14/1967 gesimshøyde [score=28] ❌ Ikke relevant
+- **Manglende dokumenter**: Ingen KDD-uttalelser funnet om felles behandling §1-7/§12-15
+- **Reformulering**:
+  - «felles behandling plan byggesak» → Ot.prp. treff (allerede funnet)
+  - «parallell behandling reguleringsplan rammesøknad» → ingen nye treff
+  - «§12-15 byggetillatelse reguleringsplan» → ingen nye treff
+- **Rotårsak**: Ikke egentlig et retrieval-gap — det finnes trolig ingen
+  KDD-uttalelser spesifikt om §1-7/§12-15. Forarbeidene og lovteksten
+  er de primære kildene her. Relevante doc 3+ (gesimshøyde, gebyr,
+  eiendomsskatt) er irrelevante — dette skyldes at §21-4 er en bred §
+  som trekker inn mange urelaterte dokumenter (R2).
+- **Tiltak**: Ingen — lovtekst + forarbeider dekker spørsmålet godt.
+  Støy fra §21-4-pool er et kjent R2-problem.
+- **Oppfølging (grundigere søk)**: Manuelt grep fant KDD lovkommentarer
+  til §§ 1-7 og 12-15 (`data/lovkommentar/`) med vesentlige prosess-
+  presiseringer (samtykke, rekkefølge, 6-ukers frist). Disse ble IKKE
+  funnet av `resolve_question_broad()` fordi lovkommentarene ikke er
+  indeksert i hypergrafen (R8). Også KDD 2024-24-1648 (plankrav
+  landbruksvei) og KDD 2025-25-920-2 (plangrunnlag endringssøknad)
+  er tangensielt relevante men ble ikke rangert i topp.
+  **Rotårsak**: R8 (incoming/lovkommentar-data ikke indeksert i graf).
+  Lovkommentarene er den viktigste kilden for prosessspørsmål som dette.

@@ -1374,6 +1374,7 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
     Returns:
         dict with keys:
         - include_guidance: bool — load DiBK veiledning alongside forskrift
+        - include_commentary: bool — load KDD lovkommentar for PBL plandel
         - guidance_max_chars: int — per-section char budget for guidance
         - forskrift_primary: bool — SAK10/TEK17 is the primary source
         - primary_law: str|None — "sak10", "tek17", or None
@@ -1415,9 +1416,16 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
     #    → forskrift is the primary source
     # 2. If any SAK10/TEK17 sections are present → load guidance
     # 3. Guidance char budget scales with how primary the forskrift is
+    # 4. If any PBL plandel sections have lovkommentar → include commentary
 
     has_forskrift = forskrift_count > 0
     forskrift_majority = total > 0 and forskrift_count >= total * 0.5
+
+    # Check if any PBL sections have lovkommentar available
+    commentary_index = _load_commentary_index()
+    has_commentary = any(
+        sec_num in commentary_index for sec_num in pbl_sections
+    )
 
     # Determine which forskrift is primary
     primary_law = None
@@ -1461,6 +1469,7 @@ def classify_source_priority(section_ids: list[str]) -> dict[str, Any]:
 
     return {
         "include_guidance": has_forskrift,
+        "include_commentary": has_commentary,
         "guidance_max_chars": guidance_max,
         "max_chars": max_chars,
         "forskrift_primary": forskrift_primary,
