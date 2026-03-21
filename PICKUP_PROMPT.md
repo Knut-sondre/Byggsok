@@ -490,6 +490,39 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 - Nye Sivilombudet 2024-2025 - est. 20-40 stk
 - Se `tasks/tagging-oppskrift.md` Del C og D for frontmatter-skjelett og kvalitetskrav
 
+### P10. Kart- og planforskriften — underformål-definisjoner [NY]
+
+Kart- og planforskriften (vedlegg I+II) definerer den **uttømmende listen av
+underformål** som kan brukes i reguleringsplan og kommuneplan. Uten denne
+mangler systemet presise grenser mellom underformål — avgjørende for spørsmål
+om bruksendring, arealformål og dispensasjon.
+
+**Kilde:** [Lovdata — forskrift 2025-01-20-52](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52)
+- [Vedlegg I — reguleringsplan](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/vedleggI)
+- [Vedlegg II — kommuneplan](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_7)
+- Veiledning: [regjeringen.no](https://www.regjeringen.no/no/dokumenter/veiledning-til-forskrift-om-kart-stedfestet-informasjon-arealformal-og-digitalt-planregister/id2628439/)
+
+**Endelig plassering:** `data/forskrift/kart-og-planforskriften/`
+
+**Paragrafer forskriften bør tagges til:**
+- § 12-5 (arealformål reguleringsplan) — hovedhjemmel
+- § 11-7 (arealformål kommuneplan) — hovedhjemmel
+- § 12-7 (bestemmelser reguleringsplan)
+- § 11-9, § 11-10, § 11-11 (bestemmelser til arealdel)
+- § 11-8, § 12-6 (hensynssoner)
+- § 19-2 (dispensasjon — grenseoverskridelse mellom formål)
+- § 20-1 d (bruksendring = overgang mellom formål)
+- § 2-1 (kartgrunnlag/plankart)
+
+**Viktig kontekst:**
+- «Næringsbebyggelse» = restekategori (industri, håndverk, lager, øvrig)
+- Kontor = «næringsbebyggelse» eller «sentrumsformål» avhengig av kontekst
+- Vedlegg I bokstav A = kombinasjonsformål (bolig+næring etc.)
+- Forskriften er ny (fastsatt 20.01.2025, i kraft 01.07.2025)
+- Lovdata blokkerer web-fetch — krever manuell kopiering
+
+**Se:** TASKS.md → Rettskildeinnhenting → Prioritet 7
+
 ---
 
 ## Nøkkelfiler
