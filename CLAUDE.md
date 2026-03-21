@@ -46,8 +46,8 @@ Etter at en oppgave er ferdigstilt og committet, oppdater ALLTID:
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 2 283 |
-| Hyperkanter | 1 477 |
+| Noder i hypergraf | 2 329 |
+| Hyperkanter | 1 460 |
 | Lovparagrafer dekket | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med dokumenter | 264 |
 | Lovparagrafer med full_text | 477 (av 489) |
@@ -565,21 +565,22 @@ fra alle 7 nivåer → helhetlig juridisk vurdering.
 | 5. Forvaltningspraksis (KDD) | `document` | 368 | ~264 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~180 | Bra |
 | 7. Rundskriv/veiledere | `circular` | 21 | 111 | Moderat |
-| 8. DiBK-veiledere | — | 0 | 0 | **Mangler helt** |
+| 8. DiBK-veiledere | `guidance` | 580 | 277 | ✅ Integrert (sesjon 32) |
 
-### Eckhoff-dybde per § (baseline 2026-03-13)
+### Eckhoff-dybde per § (oppdatert 2026-03-21)
 
 | Kildetyper | §§ | Andel | Visuell |
 |------------|-----|-------|---------|
-| 6 | 10 | 2.0% | ███ |
-| 5 | 37 | 7.6% | ████████████ |
-| 4 | 48 | 9.8% | ████████████████ |
-| 3 | 101 | 20.7% | █████████████████████████████████ |
-| 2 | 128 | 26.2% | ██████████████████████████████████████████ |
-| 1 | 123 | 25.2% | ████████████████████████████████████████ |
-| 0 | 42 | 8.6% | ██████████████ |
+| 7 | 12 | 2.5% | ████ |
+| 6 | 40 | 8.2% | █████████████ |
+| 5 | 68 | 13.9% | ██████████████████████ |
+| 4 | 75 | 15.3% | █████████████████████████ |
+| 3 | 104 | 21.3% | ██████████████████████████████████ |
+| 2 | 124 | 25.4% | ████████████████████████████████████████ |
+| 1 | 59 | 12.1% | ███████████████████ |
+| 0 | 7 | 1.4% | ██ |
 
-**Snitt dybde: 2.29** | **§§ med ≥3 kildetyper: 196 (40.1%)**
+**Snitt dybde: 3.24** | **§§ med ≥3 kildetyper: 299 (61.1%)**
 
 ### Søkeruten: Spørsmål → Eckhoff-vurdering (implementert)
 
@@ -612,7 +613,7 @@ Eckhoff-diversitetsinjeksjon
 
 | Komponent | Status | Effekt |
 |-----------|--------|--------|
-| Eckhoff-metrikker (`diagnose_hypergraph.py`) | ✅ | Baseline: dybde 2.29 |
+| Eckhoff-metrikker (`diagnose_hypergraph.py`) | ✅ | Dybde: 3.24 (opp fra 2.29) |
 | Kapittel→§ indeks-ekspansjon | ✅ | Forarbeider: 12→109 §§ |
 | Eckhoff source-type boost i RRF | ✅ | HR/forarbeid rangeres høyere |
 | Eckhoff-diversitetsinjeksjon | ✅ | 4 kildetyper i alle Eckhoff-cases |
@@ -634,8 +635,8 @@ Eckhoff-diversitetsinjeksjon
 
 | Metrikk | Beskrivelse | Baseline | Mål |
 |---------|-------------|----------|-----|
-| `eckhoff_avg_depth` | Snitt Eckhoff-dybde per § | **3.52** | ≥4.0 |
-| `eckhoff_3plus_pct` | §§ med ≥3 kildetyper | **66.5%** | ≥75% |
+| `eckhoff_avg_depth` | Snitt Eckhoff-dybde per § | **3.24** | ≥4.0 |
+| `eckhoff_3plus_pct` | §§ med ≥3 kildetyper | **61.1%** | ≥75% |
 | `broad_recall` | Recall over 20 benchmark-cases | **72%** | ≥80% |
 | `ranked_recall` | Recall (ranked metode) | **80%** | ≥85% |
 
@@ -643,8 +644,8 @@ Eckhoff-diversitetsinjeksjon
 
 | Metrikk | Kilde | Baseline |
 |---------|-------|----------|
-| `orphaned_pct` | `diagnose_hypergraph.py` | 32.1% |
-| `rettspraksis_coverage` | §§ med court_ruling | 58 |
+| `orphaned_pct` | `diagnose_hypergraph.py` | 8.0% |
+| `rettspraksis_coverage` | §§ med court_ruling | 82 |
 
 ### Forbedringstargets (prioritert etter Eckhoff-impact)
 
@@ -655,7 +656,7 @@ Eckhoff-diversitetsinjeksjon
    Parse disse og opprett direkte hyperkanter. Mål: 58→100+ §§.
 5. **Forarbeider §-parsing** — 7 proposisjoner nevner spesifikke §§
    i teksten. Parse og opprett §-nivå kanter (utover kapittel).
-6. **DiBK-veiledere** — Mangler helt. Høy praktisk vekt.
+6. ~~**DiBK-veiledere**~~ ✅ Integrert — 580 guidance-noder, 277 §§ dekket.
 7. **Kryssreferanse-resolusjon** — 55 §§ med refs i tekst uten kanter
 
 ### Eksperiment-syklus
