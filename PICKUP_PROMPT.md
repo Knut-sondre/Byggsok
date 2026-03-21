@@ -76,12 +76,12 @@ aldri veiledning. Alt er nå fikset:
   innhold er dekket av `data/veiledning/`.
 
 ### Nåværende nøkkeltall
-- Noder: 2329, Hyperkanter: 1460, Paragraph index: 792
+- Noder: 2330, Hyperkanter: 1461, Paragraph index: 795
 - Guidance-noder: 580 (315 SAK10 + 265 TEK17)
-- Eckhoff snittdybde: 3.24
-- §§ med ≥3 kildetyper: 299 (61.1%)
+- Forarbeider: 9 (inkl. Prop. 115 L)
+- Eckhoff snittdybde: 3.25
+- §§ med ≥3 kildetyper: 302 (61.8%)
 - Veiledning dekker: 277 §§
-- §§ med 7 kildetyper: 12
 - Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
 
 ### Bokstav-nivå klassifisering i classifier.py (sesjon 30)
@@ -454,48 +454,17 @@ kontrolleres nærmere:
 LLM-gjennomgang utført. §-refs, kvalitetskontroll, bokstav-klassifisering,
 konsepter, kryssfelt-identifisering og oppsummering hentet ut.
 
-### P4. Oppdater build_hypergraph.py for ny filstruktur
+### ~~P4. Oppdater build_hypergraph.py for ny filstruktur~~ ✅ FERDIG
 
-Veiledningsfilene er splittet (sesjon 30). Nå må build_hypergraph.py
-oppdateres til å lese det nye formatet.
-
-#### Hva må endres
-
-1. **Kopier splittede filer inn i repoet:**
-   - Erstatt `data/veileder/sak10/` med innholdet fra Cowork-output
-   - Erstatt `data/veileder/tek17/` med innholdet fra Cowork-output
-   - Behold `data/incoming/` uendret (master-kilde)
-
-2. **Oppdater `build_hypergraph.py` - les fra undermapper:**
-   - For splittede paragrafer: Les `_meta.yaml` for metadata, deretter
-     en `.md`-fil per sub-node
-   - ID utledes fra `id_prefix` + `-` + filnavn: `a.md` -> `{id_prefix}-a`
-   - `content_path` peker til spesifikk fil
-   - For usplittede: Les inline frontmatter som før
-   - **Fjern `split_veiledning_41()`**, `split_veiledning_generalized()`
-     og annen veilednings-parsing-logikk - filstrukturen ER splittingen
-   - **Fjern `_VEILEDNING_SPLIT_CONFIGS`** - erstattes av filsystemet
-
-3. **Oppdater `classifier.py`:**
-   - `_load_guidance_text()` leser direkte fra riktig fil
-   - Kan bruke `## Bestemmelse` / `## Veiledning` for å separere
-
-4. **Legg til ny loader for lovkommentar-plandelen:**
-   - Les `_index.yaml` for struktur
-   - Les individuelle §-filer med frontmatter
-   - Opprett `lovkommentar`-noder i hypergrafen
-   - Koble til PBL-§§ via `law_sections`
-
-5. **Legg til ny loader for Prop. 115 L:**
-   - Les `_index.yaml` for kapittelstruktur
-   - Opprett `preparatory_work`-noder
-   - Koble til PBL-§§ via `law_sections`
-
-6. **Verifiser:**
-   - Rebuild hypergraf -> sammenlign node-IDer og text_snippets
-   - Kjør benchmark -> ingen regresjon
-   - Sjekk at `read_section_texts(include_guidance=True)` fungerer
-   - Sjekk at lovkommentar-noder dukker opp for plandel-§§
+Sesjon 32-33:
+1. **Veiledning-integrasjon** (sesjon 32): Sti-bug fikset, 580 guidance-noder.
+2. **Prop. 115 L** (sesjon 33): Kopiert til `data/forarbeider/`. 9 forarbeider,
+   40 PBL-§§ koblet (kap 11, 12, 12A, 17, 19).
+3. **Cleanup** (sesjon 33): Fjernet `_VEILEDNING_SPLIT_CONFIGS` (~1000 linjer)
+   og 6 relaterte funksjoner. Alle 35 seksjoner har folder-format.
+4. **Lovkommentar**: Holdes utenfor hypergrafen — brukes som kontekst via
+   `classifier.py` (`_load_commentary_text()`) kun når tilhørende § er
+   klassifisert. Ikke relevant som selvstendig søkeresultat.
 
 ### P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon
 
@@ -543,11 +512,11 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 | data/lovdata_cache/ | Forskriftstekst med bokstav-struktur |
 
 ## Nåværende nøkkeltall
-- Noder: 2343, Hyperkanter: 1477, Paragraph index: 780
-- Guidance-noder: 546 (315 SAK10 + 231 TEK17), alle med 1:1 fil-mapping
-- Eckhoff snittdybde: 3.46
-- §§ med >=3 kildetyper: 65.4%
-- §§ med 6 kildetyper: 51, med 7 kildetyper: 19
+- Noder: 2330, Hyperkanter: 1461, Paragraph index: 795
+- Guidance-noder: 580 (315 SAK10 + 265 TEK17)
+- Forarbeider: 9 (inkl. Prop. 115 L)
+- Eckhoff snittdybde: 3.25
+- §§ med >=3 kildetyper: 302 (61.8%)
 - Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
 
 ### Forventet effekt av nye rettskilder

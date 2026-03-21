@@ -37,7 +37,7 @@
 |----------------|------|--------|-----------|--------|
 | 1. Lovtekst | `law_text` | 36 | 265 | OK (via kap-ekspansjon) |
 | 2. Forskriftstekst | `regulation_text` | 36 | 275 | OK (via kap-ekspansjon) |
-| 3. Forarbeider | `preparatory_work` | 8 | 73 | ✅ LLM-klassifisert med presise §§ |
+| 3. Forarbeider | `preparatory_work` | 9 | 73+ | ✅ LLM-klassifisert + Prop. 115 L integrert |
 | 4. Rettspraksis | `court_ruling` | 54 | 77 | ✅ LLM-klassifisert (ratio decidendi §§) |
 | 5. Forvaltningspraksis | `document` | 368 | ~301 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~246 | ✅ 95% dekning (13 frakoblet, alle ikke-PBL) |
@@ -80,6 +80,22 @@ Sesjon 32: `classifier.py` og `build_hypergraph.py` oppdatert til å
 lese fra ny filstruktur. Sti-bug fikset (`data/veileder/` → `data/veiledning/`).
 `process_veiledning()` erstatter de broken split-funksjonene.
 580 guidance-noder bygget, veiledning dekker 277 §§.
+
+Sesjon 33: Fjernet ~1000 linjer redundant `_VEILEDNING_SPLIT_CONFIGS`
+og relatert kode. Alle 35 seksjoner har folder-format — runtime-splitting
+er ikke lenger nødvendig.
+
+### P4: Integrer Prop. 115 L + cleanup ✅ FERDIG
+
+**Status:** Ferdig (sesjon 33)
+
+1. Prop. 115 L (2024-2025) kopiert til `data/forarbeider/`. 9 forarbeider
+   totalt, koblet til 40 PBL-§§ (kap 11, 12, 12A, 17, 19).
+2. `_VEILEDNING_SPLIT_CONFIGS` og ~1000 linjer relatert kode fjernet.
+   Alle 35 seksjoner hadde folder-format — runtime-splitting unødvendig.
+3. Lovkommentar holdes utenfor hypergrafen — brukes kun som
+   kontekst-berikelse via `classifier.py` når tilhørende § er klassifisert.
+4. Eckhoff: 3.25 (opp fra 3.24), ≥3 kildetyper: 302/61.8% (opp fra 299/61.1%).
 
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
