@@ -52555,6 +52555,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-4",
           "relation": "tolker"
         },
@@ -52565,6 +52569,14 @@
         {
           "id": "lov:sak10§16-1-gen",
           "relation": "tolker"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1",
@@ -75149,6 +75161,7 @@
       "dok:data:sak10-id3077776",
       "dok:data:sak10-id3077778",
       "dok:data:sak10-id650376",
+      "dok:data:somb-2008-405",
       "dok:data:somb-2009-1191",
       "dok:data:somb-2009-1608",
       "dok:data:somb-2009-196",
