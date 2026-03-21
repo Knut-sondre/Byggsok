@@ -747,6 +747,24 @@ KDD_TOPIC_TO_THEME = {
     "arealformaal": "arealformaal",
     "hensynssone": "hensynssone",
     "tiltaksklasse": "tiltaksklasse",
+    # KDD frontmatter topics (v3.2 — fra oppdaterte KDD-filer)
+    "privatrettslig": "privatrettslig",
+    "tiltaksbegrep": "tiltaksbegrep",
+    "overtredelsesgebyr": "overtredelsesgebyr",
+    "terrenginngrep": "terrenginngrep",
+    "parkering": "parkering",
+    "utbyggingsavtale": "utbyggingsavtale",
+    "LNF-omraade": "LNF-omraade",
+    "enkeltvedtak": "enkeltvedtak",
+    "refusjon": "refusjon",
+    "midlertidig-forbud": "midlertidig-forbud",
+    "legalitetsprinsippet": "legalitetsprinsippet",
+    "kommuneplan": "kommuneplan",
+    "medvirkning": "medvirkning",
+    "brannsikkerhet": "brannsikkerhet",
+    "relevante-krav": "relevante-krav",
+    "tvangsmulkt": "tvangsmulkt",
+    "seksjonering": "seksjonering",
 }
 
 # === Cross-law reference mappings ===
