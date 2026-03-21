@@ -14,8 +14,8 @@ Les CLAUDE.md og TASKS.md for full kontekst.
 ## Oppgave: Strukturforbedring av 259 sivilombudet-uttalelser
 
 Filene ligger i `data/tolkningsuttalelser/sivilombudet/`. De har allerede
-YAML-frontmatter med `conclusions`, `topics`, `law_sections` og `related`.
-Du skal forbedre kvaliteten — ikke opprette felt fra bunnen.
+YAML-frontmatter med `conclusions`, `topics`, `law_sections`, `related`
+og `concepts`. Du skal gjennomgå ALLE 259 filer og forbedre kvaliteten.
 
 ### Viktig: Les og vurder selv — ikke bruk API
 
@@ -55,9 +55,11 @@ Sivilombudet-uttalelser skiller seg fra KDD-uttalelser:
 
 ## Hva som skal gjøres per fil
 
-### 1. `conclusions` — Skjerp kvaliteten (1-4 stk)
+### 1. `conclusions` — Kvalitetskontroll (1-4 stk)
 
-Alle 259 filer har allerede conclusions (226 har 3, 33 har 2). Vurder:
+Alle 259 filer har allerede conclusions (226 har 3, 33 har 2).
+Nåværende kvalitet er generelt god — de fleste er allerede
+generaliserbare rettsregler. Vurder likevel:
 
 **a) Er de generaliserbare rettsregler?**
 
@@ -72,6 +74,10 @@ DÅRLIG (saksspesifikk oppsummering):
 - Tromsø kommune hadde 381 ubehandlede ulovlighetsvarsler og overholdt
   ikke plikten til ulovlighetsoppfølging.
 ```
+
+De fleste eksisterende conclusions er av den gode typen. Endre bare
+de som faktisk er saksspesifikke — ikke reformuler noe som allerede
+fungerer.
 
 **b) Fanger de BÅDE prosessuelle og materielle poenger?**
 
@@ -130,33 +136,42 @@ unntak-soknadsplikt
 Når du erstatter: les alltid saken for å velge riktig erstatning.
 Tabellen er veiledende.
 
-### 3. `related` — Fyll ut for 53 filer med `related: []`
+### 3. `related` — Gjennomgå ALLE 259 filer
 
-53 filer har tomt `related`-felt. Disse skal fylles ut med §§ som
-Sivilombudet _faktisk anvender_ (ratio decidendi) — ikke bare nevner.
+**53 filer har tomt `related: []`** — disse MÅ fylles ut.
+
+**206 filer har utfylt related** — gjennomgå disse også. Sjekk:
+- Er §§ korrekte (ratio decidendi, ikke bare nevnt i forbifarten)?
+- Mangler det §§ som uttalelsen faktisk ANVENDER som rettsgrunnlag?
+- Inneholder den §§ som bare er perifert nevnt?
 
 **Format**: `pbl-XX-X` (uten `lov:` prefix). SAK10: `sak10-X-X`.
-
-For de 206 filene som allerede har related: sjekk om det stemmer, men
-ikke bruk tid på å revidere med mindre det er åpenbare feil.
 
 **Viktig**: `related` skal inneholde paragrafene som uttalelsen TOLKER
 eller ANVENDER. `law_sections` inneholder alle §§ som nevnes i teksten
 (bredere). Ikke kopier blindt fra `law_sections` til `related`.
 
-### 4. Fjern `concepts` og `short_title`
+### 4. `summary`, `question_summary`, `conclusion_summary` — Kvalitetssjekk
 
-Disse feltene brukes ikke av hypergrafen og skaper støy:
+Sjekk at disse tre feltene er:
+- **Presise** — fanger sakens kjerne, ikke for generelle
+- **Korrekte** — stemmer med innholdet i uttalelsen
+- **Tilstrekkelig informative** — en jurist skal kunne vurdere
+  relevansen uten å lese hele dokumentet
 
-```yaml
-# FJERN disse to feltene fra alle filer:
-concepts:
-  - dispensasjon
-  - forvaltningsrett
-short_title: Dispensasjon for oppføring av enebolig – spørsmål om...
-```
+Ikke skriv om noe som allerede fungerer. Korriger kun feil eller
+vesentlige mangler.
 
-Bruk Edit med `replace_all: false` og fjern feltene manuelt per fil.
+### 5. `concepts` — Behold og kvalitetskontroller
+
+`concepts` brukes aktivt i hypergrafen (concept-noder, søkerangering,
+CLI-visning). **Ikke fjern dem.** Sjekk at de er relevante for sakens
+innhold. Legg til manglende concepts hvis åpenbart.
+
+### 6. Fjern `short_title`
+
+`short_title` brukes ikke av hypergrafen og er ofte bare en avkuttet
+kopi av `title`. Fjern feltet fra alle filer.
 
 ---
 
@@ -181,15 +196,18 @@ ls data/tolkningsuttalelser/sivilombudet/20{09,10,11}*.md | wc -l
 
 1. **Les frontmatter** (første 55 linjer) — noter eksisterende felter
 2. **Les «Ombudsmannens syn på saken»** — dette er den juridiske kjernen
-3. **Vurder**: Er conclusions generaliserbare? Topics gyldige? Related korrekt?
+3. **Vurder alle felter**: conclusions, topics, related, summary-felter,
+   concepts
 4. **Rediger** med Edit — én fil om gangen
 
 ### Rekkefølge innad i filen
 
-1. Fjern `concepts` og `short_title`
-2. Korriger `topics` (ugyldig → gyldig)
-3. Fyll ut `related` (hvis tom)
-4. Skjerp `conclusions` (hvis saksspesifikke eller mangler dimensjon)
+1. Fjern `short_title`
+2. Korriger `topics` (ugyldig → gyldig, legg til manglende)
+3. Gjennomgå og korriger `related`
+4. Kvalitetskontroller `conclusions`
+5. Sjekk summary-feltene
+6. Sjekk `concepts`
 
 ### Etter hele batchen
 
@@ -245,12 +263,12 @@ Etter alle batches skal:
 
 | Metrikk | Krav |
 |---------|------|
-| Filer med `concepts`-felt | 0 (alle fjernet) |
 | Filer med `short_title`-felt | 0 (alle fjernet) |
 | Filer med ugyldige topics | 0 |
 | Filer med `related: []` | 0 (alle utfylt) |
 | Conclusions som er saksspesifikke | <10% (stikkprøve 20 filer) |
 | Conclusions per fil | 1-4 (ingen med 0 eller 5+) |
+| Related gjennomgått | 259 av 259 (alle) |
 
 ## Sikkerhetsregler
 
@@ -265,6 +283,7 @@ Etter alle batches skal:
 - **Behold `saksbehandling` som topic** — nesten alle sivilombudet-saker
   har en prosessuell dimensjon. Fjern den bare hvis saken utelukkende
   er materielt orientert (svært sjelden).
+- **Behold `concepts`** — de brukes aktivt av hypergrafen.
 ```
 
 ---
@@ -278,6 +297,6 @@ Etter alle batches skal:
 | Med `related: []` (tom) | 53 |
 | Med `related` (utfylt) | 206 (snitt 2.1 §§) |
 | Ugyldige topics | 10 ulike (39 filer totalt) |
-| Filer med `concepts` | 259 (alle — skal fjernes) |
-| Filer med `short_title` | 259 (alle — skal fjernes) |
+| Filer med `concepts` | 259 (beholdes) |
+| Filer med `short_title` | 259 (skal fjernes) |
 | PBL 1985-refs i `law_sections` | 63 (i filer fra 2006-2011) |
