@@ -1,0 +1,245 @@
+{
+  "baseline": {
+    "eckhoff_score": 0.7920792079207921,
+    "recall": 0.9402640264026403,
+    "mrr": 0.8138063806380638,
+    "breadth": 0.9164780763790665,
+    "n_cases": 101,
+    "config": "BASELINE c1.5/h1.0/s1.0/sig0.5",
+    "weights": {
+      "core": 1.5,
+      "hierarchy": 1.0,
+      "subnode": 1.0,
+      "signal": 0.5,
+      "default": 1.0
+    },
+    "elapsed": 61.0
+  },
+  "results": [
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "config": "BASELINE c1.5/h1.0/s1.0/sig0.5",
+      "weights": {
+        "core": 1.5,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 61.0
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.0/s1.0/sig0.5",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 58.1
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.5/h1.0/s1.0/sig0.5",
+      "weights": {
+        "core": 2.5,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 58.8
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c3.0/h1.0/s1.0/sig0.5",
+      "weights": {
+        "core": 3.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 58.8
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "config": "c1.5/h1.0/s1.0/sig0.25",
+      "weights": {
+        "core": 1.5,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.25,
+        "default": 1.0
+      },
+      "elapsed": 58.0
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.0/s1.0/sig0.25",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.25,
+        "default": 1.0
+      },
+      "elapsed": 58.2
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.0/s1.0/sig0.0",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.0,
+        "default": 1.0
+      },
+      "elapsed": 58.5
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "config": "c1.5/h1.5/s1.0/sig0.5",
+      "weights": {
+        "core": 1.5,
+        "hierarchy": 1.5,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 58.1
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.5/s1.0/sig0.5",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.5,
+        "subnode": 1.0,
+        "signal": 0.5,
+        "default": 1.0
+      },
+      "elapsed": 58.1
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.5/s1.0/sig0.25",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.5,
+        "subnode": 1.0,
+        "signal": 0.25,
+        "default": 1.0
+      },
+      "elapsed": 59.2
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c2.0/h1.0/s1.5/sig0.25",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 1.0,
+        "subnode": 1.5,
+        "signal": 0.25,
+        "default": 1.0
+      },
+      "elapsed": 58.9
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8141364136413642,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "config": "FLAT c1.0/h1.0/s1.0/sig1.0",
+      "weights": {
+        "core": 1.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 1.0,
+        "default": 1.0
+      },
+      "elapsed": 58.8
+    },
+    {
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9131777463460633,
+      "n_cases": 101,
+      "config": "c3.0/h1.0/s1.0/sig0.0",
+      "weights": {
+        "core": 3.0,
+        "hierarchy": 1.0,
+        "subnode": 1.0,
+        "signal": 0.0,
+        "default": 1.0
+      },
+      "elapsed": 58.4
+    },
+    {
+      "eckhoff_score": 0.7896039603960396,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "config": "c2.0/h0.5/s0.5/sig0.0",
+      "weights": {
+        "core": 2.0,
+        "hierarchy": 0.5,
+        "subnode": 0.5,
+        "signal": 0.0,
+        "default": 1.0
+      },
+      "elapsed": 58.2
+    }
+  ],
+  "timestamp": "2026-03-21 14:56:23"
+}

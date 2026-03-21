@@ -29,6 +29,17 @@ except ImportError:
 DEFAULT_HYPERGRAPH = Path(__file__).resolve().parent.parent / "hypergraph.json"
 _HIERARCHY_FILE = Path(__file__).resolve().parent.parent / "data" / "regulation_hierarchy.yaml"
 
+# L12 section tiering weights — configurable for experimentation.
+# Keys: core (user's classified §§), hierarchy (implementing regulation),
+# subnode (bokstav-expansion), signal (signal-word matched), default (fallback).
+L12_WEIGHTS: dict[str, float] = {
+    "core": 1.5,
+    "hierarchy": 1.0,
+    "subnode": 1.0,
+    "signal": 0.5,
+    "default": 1.0,
+}
+
 # Tier 1 content extraction: head+conclusion for long documents.
 # Section markers that typically introduce the legal conclusion or decision.
 _CONCLUSION_MARKERS = re.compile(
@@ -1497,7 +1508,7 @@ class HypergraphQuery:
             "tolker": 2,
             "hjemmel": 2.5,
             "utfyller": 1,
-            "veileder": 1,
+            "veileder": 2,
             "anvender": 2.5,
             "refererer": 0,
             "forarbeid-til": 2.5,
@@ -1550,18 +1561,20 @@ class HypergraphQuery:
                     hierarchy = section_categories.get("hierarchy", set())
                     subnode = section_categories.get("subnode", set())
                     signal = section_categories.get("signal", set())
+                    # Configurable weights (module-level for experimentation)
+                    _w = L12_WEIGHTS
                     weighted = 0.0
                     for sec in entry["matched_sections"]:
                         if sec in core:
-                            weighted += 1.5
+                            weighted += _w["core"]
                         elif sec in hierarchy:
-                            weighted += 1.0
+                            weighted += _w["hierarchy"]
                         elif sec in subnode:
-                            weighted += 1.0
+                            weighted += _w["subnode"]
                         elif sec in signal:
-                            weighted += 0.5
+                            weighted += _w["signal"]
                         else:
-                            weighted += 1.0
+                            weighted += _w["default"]
                     entry["overlap"] = weighted
                 else:
                     entry["overlap"] = len(entry["matched_sections"])
@@ -2202,8 +2215,8 @@ class HypergraphQuery:
         # a larger boost than one found by only keyword match.
         _ECKHOFF_BOOST: dict[str, float] = {
             "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
-            "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen (økt fra 0.010)
-            "circular": 0.008,           # Rundskriv — praktisk veiledning (økt fra 0.005)
+            "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen
+            "circular": 0.010,           # Rundskriv — oppjustert (fra 0.008)
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
         for dk in fused_scores:

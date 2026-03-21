@@ -1,0 +1,363 @@
+{
+  "baseline": {
+    "eckhoff_score": 0.7920792079207921,
+    "recall": 0.9402640264026403,
+    "mrr": 0.8138063806380638,
+    "breadth": 0.9144978783592645,
+    "n_cases": 101
+  },
+  "results": [
+    {
+      "config": "BASELINE",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "formula_o4/r2/t5",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9111975483262612,
+      "n_cases": 101,
+      "composite": 6.12995442401383
+    },
+    {
+      "config": "formula_o5/r2/t5",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8183443344334435,
+      "breadth": 0.9111975483262612,
+      "n_cases": 101,
+      "composite": 6.1344923778092095
+    },
+    {
+      "config": "formula_o3/r3/t5",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8141364136413642,
+      "breadth": 0.9062470532767563,
+      "n_cases": 101,
+      "composite": 6.13028445701713
+    },
+    {
+      "config": "formula_o3/r1/t5",
+      "eckhoff_score": 0.7896039603960396,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8133938393839385,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.1278917177432035
+    },
+    {
+      "config": "formula_o3/r2/t7",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "formula_o3/r2/t3",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9111975483262612,
+      "n_cases": 101,
+      "composite": 6.134904919063335
+    },
+    {
+      "config": "formula_o5/r3/t5",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9111975483262612,
+      "n_cases": 101,
+      "composite": 6.134904919063335
+    },
+    {
+      "config": "formula_o3/r2/t10",
+      "eckhoff_score": 0.7896039603960396,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8039053905390539,
+      "breadth": 0.9161480433757662,
+      "n_cases": 101,
+      "composite": 6.12005343391482
+    },
+    {
+      "config": "formula_o2/r2/t5",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8190869086908692,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.138535282099638
+    },
+    {
+      "config": "formula_o1/r2/t5",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8141364136413642,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.138535282099639
+    },
+    {
+      "config": "eckhoff_boost_0",
+      "eckhoff_score": 0.5792079207920792,
+      "recall": 0.9239273927392742,
+      "mrr": 0.7773220179160775,
+      "breadth": 0.8659830268741159,
+      "n_cases": 101,
+      "composite": 5.573503064592175
+    },
+    {
+      "config": "eckhoff_boost_half",
+      "eckhoff_score": 0.6881188118811881,
+      "recall": 0.951815181518152,
+      "mrr": 0.8125,
+      "breadth": 0.8910655351249411,
+      "n_cases": 101,
+      "composite": 5.935248703441774
+    },
+    {
+      "config": "eckhoff_boost_double",
+      "eckhoff_score": 0.8787128712871287,
+      "recall": 0.9314238566713815,
+      "mrr": 0.7325424025919077,
+      "breadth": 0.864144271570014,
+      "n_cases": 101,
+      "composite": 6.148383986750324
+    },
+    {
+      "config": "eckhoff_boost_triple",
+      "eckhoff_score": 0.9084158415841584,
+      "recall": 0.8934700612918436,
+      "mrr": 0.6897220990173051,
+      "breadth": 0.7769212635549269,
+      "n_cases": 101,
+      "composite": 5.96388522961608
+    },
+    {
+      "config": "eckhoff_boost_court_high",
+      "eckhoff_score": 0.8316831683168316,
+      "recall": 0.925907590759076,
+      "mrr": 0.7769880559484522,
+      "breadth": 0.8605374823196605,
+      "n_cases": 101,
+      "composite": 6.078614647179005
+    },
+    {
+      "config": "eckhoff_boost_prep_high",
+      "eckhoff_score": 0.7797029702970297,
+      "recall": 0.9377887788778878,
+      "mrr": 0.6070125968640825,
+      "breadth": 0.8963460631777463,
+      "n_cases": 101,
+      "composite": 5.876130937269552
+    },
+    {
+      "config": "eckhoff_boost_all_equal",
+      "eckhoff_score": 0.8564356435643564,
+      "recall": 0.9427392739273928,
+      "mrr": 0.7762494106553516,
+      "breadth": 0.8937765205091939,
+      "n_cases": 101,
+      "composite": 6.211115040075437
+    },
+    {
+      "config": "rel_rel_baseline",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "rel_rel_tolker3",
+      "eckhoff_score": 0.7797029702970297,
+      "recall": 0.9452145214521452,
+      "mrr": 0.8233698369836985,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "composite": 6.13489741831326
+    },
+    {
+      "config": "rel_rel_tolker1",
+      "eckhoff_score": 0.7970297029702971,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8133113311331135,
+      "breadth": 0.910867515322961,
+      "n_cases": 101,
+      "composite": 6.13903033160459
+    },
+    {
+      "config": "rel_rel_utfyller2",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "rel_rel_anvender1.5",
+      "eckhoff_score": 0.7896039603960396,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8146314631463147,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.129129341505579
+    },
+    {
+      "config": "rel_rel_forarbeid3.5",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.7997799779977999,
+      "breadth": 0.9111975483262612,
+      "n_cases": 101,
+      "composite": 6.115928021373566
+    },
+    {
+      "config": "rel_rel_hjemmel3.5",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "rel_rel_all_equal",
+      "eckhoff_score": 0.7871287128712872,
+      "recall": 0.9452145214521452,
+      "mrr": 0.8171817181718173,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "composite": 6.1435607846498925
+    },
+    {
+      "config": "rel_rel_high_diff",
+      "eckhoff_score": 0.7772277227722773,
+      "recall": 0.9452145214521452,
+      "mrr": 0.8175942594259427,
+      "breadth": 0.9164780763790665,
+      "n_cases": 101,
+      "composite": 6.1241713457059985
+    },
+    {
+      "config": "rel_rel_veileder2",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.138205249096338
+    },
+    {
+      "config": "subnode_sn_no_boost",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9377887788778878,
+      "mrr": 0.8193462203363193,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.131368851170831
+    },
+    {
+      "config": "subnode_sn_mild",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8141364136413642,
+      "breadth": 0.9120226308345121,
+      "n_cases": 101,
+      "composite": 6.136060034574887
+    },
+    {
+      "config": "subnode_sn_strong",
+      "eckhoff_score": 0.7970297029702971,
+      "recall": 0.926897689768977,
+      "mrr": 0.8136063606360636,
+      "breadth": 0.8879302215935879,
+      "n_cases": 101,
+      "composite": 6.076289057477177
+    },
+    {
+      "config": "subnode_sn_very_strong",
+      "eckhoff_score": 0.7772277227722773,
+      "recall": 0.9018151815181521,
+      "mrr": 0.8136063606360636,
+      "breadth": 0.8686232909005186,
+      "n_cases": 101,
+      "composite": 5.942130641635592
+    },
+    {
+      "config": "subnode_sn_boost_only",
+      "eckhoff_score": 0.7945544554455446,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8193462203363194,
+      "breadth": 0.9070721357850071,
+      "n_cases": 101,
+      "composite": 6.136319346220336
+    },
+    {
+      "config": "subnode_sn_demote_only",
+      "eckhoff_score": 0.7970297029702971,
+      "recall": 0.9377887788778878,
+      "mrr": 0.8196605374823196,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.141584158415842
+    },
+    {
+      "config": "rrf_k20",
+      "eckhoff_score": 0.7920792079207921,
+      "recall": 0.9402640264026403,
+      "mrr": 0.8138063806380638,
+      "breadth": 0.9144978783592645,
+      "n_cases": 101,
+      "composite": 6.133254754046833
+    },
+    {
+      "config": "rrf_k40",
+      "eckhoff_score": 0.7326732673267327,
+      "recall": 0.9410891089108911,
+      "mrr": 0.8141914191419144,
+      "breadth": 0.905917020273456,
+      "n_cases": 101,
+      "composite": 6.00872230080151
+    },
+    {
+      "config": "rrf_k80",
+      "eckhoff_score": 0.8366336633663366,
+      "recall": 0.9427392739273928,
+      "mrr": 0.7652830667682153,
+      "breadth": 0.8935407826496936,
+      "n_cases": 101,
+      "composite": 6.16030899793276
+    },
+    {
+      "config": "rrf_k100",
+      "eckhoff_score": 0.8589108910891089,
+      "recall": 0.9369636963696371,
+      "mrr": 0.7376545896347879,
+      "breadth": 0.8838755304101839,
+      "n_cases": 101,
+      "composite": 6.150242991332101
+    },
+    {
+      "config": "rrf_k10",
+      "eckhoff_score": 0.6782178217821783,
+      "recall": 0.9118811881188118,
+      "mrr": 0.7740924092409242,
+      "breadth": 0.8541018387553041,
+      "n_cases": 101,
+      "composite": 5.72027345591702
+    }
+  ],
+  "timestamp": "2026-03-21 15:38:59"
+}
