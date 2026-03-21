@@ -255,10 +255,51 @@ Ingen rettspraksis med 0 kanter (verifisert sesjon 15).
 Parser §-refs (inkl. jf. §, SAK10, TEK17) fra lovtekst-noder.
 Implementert i build_hypergraph.py linje 2228-2244.
 
-#### 2I. Tema-konsistens [Lav prioritet]
+#### 2I. Tema-konsistens → Kanonisk temaliste [Middels prioritet]
 
 110 §§ er foreldreløse (ingen dokumenter). Diagnosen har tema-forslag
 klare for disse.
+
+**Forslag: Hybrid `data/themes.yaml` + regex-forslag**
+
+Temaer oppstår i dag ad hoc fra 3 kilder i build-pipelinen
+(`KDD_TOPIC_TO_THEME`, `THEME_REGEX`, fulltext-enrichment) uten
+validering eller kanonisk liste. Foreslått tilnærming: **hybrid** —
+YAML som autoritativ kjerne, regex-funn som forslag for nye temaer.
+
+**`data/themes.yaml`-format:**
+```yaml
+dispensasjon:
+  label: Dispensasjon
+  description: Unntak fra plan, lov eller forskrift etter PBL § 19-2
+  parent: null
+  aliases: [dispensasjonsvurdering, fordel-ulempe]
+
+unntak-soknadsplikt:
+  label: Unntak fra søknadsplikt
+  description: Tiltak unntatt søknadsplikt etter SAK10 kap. 4
+  parent: soknadsplikt
+  aliases: [fritatt søknadsplikt, uten å søke]
+```
+
+**Gevinster:**
+1. `theme_context()` genereres fra YAML → alltid synkron med grafen
+2. `aliases` forbedrer keyword-søk i `resolve_question_broad()`
+3. `parent`-hierarki gir bedre traversering (unntak-soknadsplikt → soknadsplikt)
+4. `description` gir klassifisereren kontekst for å velge riktig tema
+5. Temaer med 0 dokumenter blir synlige som hull
+6. Build-script validerer mot listen og logger ukjente tema-kandidater
+
+**Ulemper:**
+- Vedlikehold: nye temaer må legges til manuelt (mitigeres av regex-forslag)
+- Litt mer kompleks build-logikk
+
+**Steg:**
+- [ ] Opprett `data/themes.yaml` med dagens 53 temaer + description/aliases/parent
+- [ ] Oppdater `build_hypergraph.py` til å validere mot themes.yaml
+- [ ] Logg regex-funn som ikke matcher kjent tema som `⚠ forslag`
+- [ ] Generer `theme_context()` dynamisk fra YAML istedenfor hardkodet
+- [ ] Benchmark: verifiser at tema-basert søk forbedres med aliases
 
 ### Fase 3: Tofase-loop med gold doc co-evolusjon
 
