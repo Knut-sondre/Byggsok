@@ -493,35 +493,34 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 ### P10. Kart- og planforskriften — underformål-definisjoner [NY]
 
 Kart- og planforskriften (vedlegg I+II) definerer den **uttømmende listen av
-underformål** som kan brukes i reguleringsplan og kommuneplan. Uten denne
-mangler systemet presise grenser mellom underformål — avgjørende for spørsmål
-om bruksendring, arealformål og dispensasjon.
+underformål** for reguleringsplan og kommuneplan. Uten denne mangler systemet
+presise definisjoner — avgjørende for arealformål, bruksendring og dispensasjon.
+
+**Arkitekturbeslutning:** Kontekst-berikelse via `classifier.py`, IKKE
+hypergraf-noder. Samme mønster som lovkommentar og DiBK-veiledning — tredje
+type kontekst-berikelse:
+
+| Berikelse | Trigger-§§ | Funksjon i classifier.py |
+|---|---|---|
+| Lovkommentar | PBL plandel-§§ | `_load_commentary_text()` |
+| DiBK-veiledning | SAK10/TEK17-§§ | `_load_guidance_text()` |
+| **Arealformål** | **§ 12-5, § 11-7** | **`_load_arealformaal()`** (ny) |
+
+**Dataformat:** Strukturert YAML (hierarkiske data, ikke prosa).
+**Endelig plassering:** `data/forskrift/kart-og-planforskriften/vedlegg-I.yaml` etc.
+
+**Progressiv disclosure:**
+- § 12-5/§ 11-7 klassifisert → alle 6 hovedformål med underformål (~2000 tegn)
+- § 19-2 + arealformål-tema → kun hovedformål-listen (~300 tegn)
+
+**Implementeringssteg:**
+1. Manuell kopiering vedlegg I+II+III fra Lovdata → YAML
+2. Ny `_load_arealformaal()` i `classifier.py`
+3. Hook inn i `read_section_texts()` — trigger på § 12-5/§ 11-7
+4. Test med arealformål-spørsmål
 
 **Kilde:** [Lovdata — forskrift 2025-01-20-52](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52)
-- [Vedlegg I — reguleringsplan](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/vedleggI)
-- [Vedlegg II — kommuneplan](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_7)
-- Veiledning: [regjeringen.no](https://www.regjeringen.no/no/dokumenter/veiledning-til-forskrift-om-kart-stedfestet-informasjon-arealformal-og-digitalt-planregister/id2628439/)
-
-**Endelig plassering:** `data/forskrift/kart-og-planforskriften/`
-
-**Paragrafer forskriften bør tagges til:**
-- § 12-5 (arealformål reguleringsplan) — hovedhjemmel
-- § 11-7 (arealformål kommuneplan) — hovedhjemmel
-- § 12-7 (bestemmelser reguleringsplan)
-- § 11-9, § 11-10, § 11-11 (bestemmelser til arealdel)
-- § 11-8, § 12-6 (hensynssoner)
-- § 19-2 (dispensasjon — grenseoverskridelse mellom formål)
-- § 20-1 d (bruksendring = overgang mellom formål)
-- § 2-1 (kartgrunnlag/plankart)
-
-**Viktig kontekst:**
-- «Næringsbebyggelse» = restekategori (industri, håndverk, lager, øvrig)
-- Kontor = «næringsbebyggelse» eller «sentrumsformål» avhengig av kontekst
-- Vedlegg I bokstav A = kombinasjonsformål (bolig+næring etc.)
-- Forskriften er ny (fastsatt 20.01.2025, i kraft 01.07.2025)
-- Lovdata blokkerer web-fetch — krever manuell kopiering
-
-**Se:** TASKS.md → Rettskildeinnhenting → Prioritet 7
+**Se:** TASKS.md → Rettskildeinnhenting → Prioritet 7 (full detalj)
 
 ---
 

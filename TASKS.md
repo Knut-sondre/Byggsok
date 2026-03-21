@@ -412,25 +412,76 @@ spørsmål om bruksendring, dispensasjon og arealformål.
   - [Vedlegg II — Arealformål i kommuneplanens arealdel](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_7)
   - [Vedlegg III — Hensynssoner](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_8)
   - Veiledning: [regjeringen.no](https://www.regjeringen.no/no/dokumenter/veiledning-til-forskrift-om-kart-stedfestet-informasjon-arealformal-og-digitalt-planregister/id2628439/)
-- **Endelig plassering:** `data/forskrift/kart-og-planforskriften/` (vedlegg som separate filer)
-- **Status:** Ikke startet
+- **Endelig plassering:** `data/forskrift/kart-og-planforskriften/` (YAML-filer, ikke markdown)
+- **Status:** Ikke startet — arkitekturbeslutning tatt
 - **Impact:** Presise underformål-definisjoner for alle arealformål-spørsmål
 
-**Lovhjemler forskriften bør tagges til:**
+#### Arkitekturbeslutning: Kontekst-berikelse, IKKE hypergraf-noder
 
-| Forskriftsvedlegg | PBL-hjemmel | Tema |
+Kart- og planforskriften er **referansedata som utfyller § 12-5 og § 11-7**,
+ikke selvstendige dokumenter man søker etter. Ingen bruker spør "hva sier
+kart- og planforskriften?" — de spør "kan jeg bruke tomten til kontor?" og
+trenger da § 12-5 + underformål-definisjonen.
+
+**Integrasjonsmønster:** Samme som lovkommentar og DiBK-veiledning — tredje
+type kontekst-berikelse i `classifier.py`:
+
+| Berikelse | Trigger-§§ | Kilde | Mønster |
+|---|---|---|---|
+| Lovkommentar | PBL plandel-§§ | `data/lovkommentar/` | `_load_commentary_text()` |
+| DiBK-veiledning | SAK10/TEK17-§§ | `data/veiledning/` | `_load_guidance_text()` |
+| **Arealformål** | **§ 12-5, § 11-7** | `data/forskrift/kart-og-planforskriften/` | **`_load_arealformaal()`** (ny) |
+
+**Hva dette IKKE trenger:**
+- Ingen nye noder i hypergrafen
+- Ingen nye hyperkanter
+- Ingen endring i `build_hypergraph.py`
+- Ingen endring i søkelogikk
+
+**Dataformat:** Strukturert YAML (ikke markdown) — underformålene er
+hierarkiske data, ikke prosa:
+
+```yaml
+# data/forskrift/kart-og-planforskriften/vedlegg-I.yaml
+hjemmel: pbl-12-5
+type: arealformål_reguleringsplan
+formål:
+  1_bebyggelse_og_anlegg:
+    navn: Bebyggelse og anlegg
+    underformål:
+      - id: boligbebyggelse
+        beskrivelse: "Alle former for permanent helårs boligbebyggelse..."
+      - id: sentrumsformål
+        beskrivelse: "Forretninger, tjenesteyting, bolig, kontor, hotell..."
+      - id: næringsbebyggelse
+        beskrivelse: "Industri, håndverk, lager og øvrig næring"
+  # ... 6 hovedformål totalt
+kombinasjonsformål:  # Vedlegg I bokstav A
+  - [boligbebyggelse, næringsbebyggelse]
+  # ...
+```
+
+**Progressiv disclosure — to nivåer:**
+
+| Klassifisert § | Hva inkluderes | Estimert størrelse |
 |---|---|---|
-| Vedlegg I (reguleringsplan-formål) | **§ 12-5** (arealformål reguleringsplan) | Hjemmelsbestemmelse — forskriften utfyller § 12-5 |
-| Vedlegg I | **§ 12-7** (bestemmelser i reguleringsplan) | Reguleringsbestemmelser som styrer bruk innenfor formål |
-| Vedlegg II (kommuneplan-formål) | **§ 11-7** (arealformål kommuneplan) | Hjemmelsbestemmelse — forskriften utfyller § 11-7 |
-| Vedlegg II | **§ 11-9** (generelle bestemmelser arealdel) | Bestemmelser som klargjør arealbruk |
-| Vedlegg II | **§ 11-10** (bestemmelser til arealformål) | Bestemmelser til formål nr. 1-4 |
-| Vedlegg II | **§ 11-11** (bestemmelser til LNFR/sjø) | Bestemmelser til formål nr. 5-6 |
-| Vedlegg III (hensynssoner) | **§ 11-8** (hensynssoner kommuneplan) | Hensynssoner |
-| Vedlegg III | **§ 12-6** (hensynssoner reguleringsplan) | Hensynssoner |
-| Generelt | **§ 19-2** (dispensasjon) | Grenseoverskridelse mellom formål krever dispensasjon |
-| Generelt | **§ 20-1 d** (bruksendring) | Bruksendring = overgang mellom formål |
-| Generelt | **§ 2-1** (kartgrunnlag) | Plankart-krav |
+| § 12-5 eller § 11-7 | Alle 6 hovedformål med underformål | ~2000 tegn |
+| § 19-2 + arealformål-tema | Kun hovedformål-listen (uten detaljer) | ~300 tegn |
+
+**Implementeringssteg:**
+1. Manuell kopiering av vedlegg I+II+III fra Lovdata → YAML-filer
+2. Ny `_load_arealformaal()` i `classifier.py`
+3. Hook inn i `read_section_texts()` — trigges når § 12-5/§ 11-7 er klassifisert
+4. Test med arealformål-spørsmål
+
+**Lovhjemler for kobling (brukes i trigger-logikk, ikke graf-tagging):**
+
+| Trigger | PBL-hjemmel | Kontekst |
+|---|---|---|
+| Primær | **§ 12-5** (arealformål reguleringsplan) | Vedlegg I |
+| Primær | **§ 11-7** (arealformål kommuneplan) | Vedlegg II |
+| Sekundær | **§ 11-8**, **§ 12-6** (hensynssoner) | Vedlegg III |
+| Indirekte | § 19-2 (dispensasjon), § 20-1 d (bruksendring) | Kort formålsliste |
 
 **Viktig kontekst:**
 - «Næringsbebyggelse» er en restekategori: industri, håndverk, lager, og
@@ -439,8 +490,7 @@ spørsmål om bruksendring, dispensasjon og arealformål.
 - Forskriften er ny (fastsatt 20.01.2025, i kraft 01.07.2025). Den erstatter
   den gamle forskriften fra 2009. Sjekk om det er endringer i underformål.
 - Vedlegg I bokstav A definerer **kombinasjonsformål** (f.eks. bolig+næring).
-- Lovdata blokkerer web-fetch — innhenting krever manuell kopiering eller
-  Lovdata API-tilgang.
+- Lovdata blokkerer web-fetch — innhenting krever manuell kopiering.
 
 ### Samlet estimert effekt av gjenstående kilder
 
