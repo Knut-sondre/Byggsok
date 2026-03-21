@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 31 - Nye rettskilder lastet opp, tagging gjenstår
+# Pickup-prompt: Sesjon 32 - P1+P3 ferdig, lovkommentar integrert
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -368,11 +368,10 @@ To nye rettskilder er lastet opp til `data/incoming/` på GitHub:
 
 ## GJENSTÅENDE OPPGAVER (samlet prioritetsliste)
 
-### P1. L12: Seksjonstiering i overlap-scoring
+### ~~P1. L12: Seksjonstiering i overlap-scoring~~ ✅ FERDIG
 
-Vekt brukerens §§ 3×, signal-words 1× i scoring. Lav risiko, høy impact.
-Se L12 Implementeringsinstrukser over. Etter implementering: kjør 3-5
-brukerspørsmål og logg til `research/retrieval-gap-analyse.md`.
+Implementert vektet overlap: core 1.5×, hierarchy 1.0×, sub-nodes 1.0×,
+signal 0.5×. Passeres via `section_categories` fra `resolve_question_broad()`.
 
 ### P2. Tagging av nye rettskilder — KOMPLETT OPPSKRIFT
 
@@ -385,7 +384,7 @@ Oppskriften dekker:
 | Del | Kilde | Antall | Status |
 |-----|-------|--------|--------|
 | A | KDD QA (eksisterende) | 704 | Har frontmatter — trenger QA |
-| B | Lovkommentar plandelen | 106 | Mangler frontmatter |
+| B | Lovkommentar plandelen | 105 | ✅ Integrert via classifier (kontekst-berikelse) |
 | C | Nye KDD 2024-2025 | ~50-100 | Må hentes + tagges |
 | D | Nye Sivilombudet | ~20-40 | Må hentes + tagges |
 | E | Prop. 115 L | 1 | Flytt + verifiser |
@@ -400,11 +399,11 @@ for tre metoder (ny fil, oppdatering, manuell). Nøkkelverktøy:
 - **Validering**: `scripts/build_hypergraph.py:_parse_frontmatter()`
 - **Feltstandard**: `data/FRONTMATTER_TEMPLATES.md`
 
-#### Kodeendringer som trengs FØR lovkommentar kan tagges
+#### ~~Kodeendringer for lovkommentar~~ ✅ FERDIG (annen tilnærming)
 
-1. Ny type: `"lovkommentar": "legal_commentary"` i `FRONTMATTER_TYPE_TO_NODE_TYPE`
-2. Ny mappe: `data/lovkommentar/` i `DATA_SCAN_DIRS`
-3. Ny relasjon: `"tolker"` for `fm_type == "lovkommentar"`
+Lovkommentar er integrert som kontekst-berikelse via `classifier.py`
+(`_load_commentary_text()` + `include_commentary`-parameter), IKKE som
+hypergraf-noder. Koblet direkte til lovbestemmelsen som tolkes.
 
 #### KDD QA-instruksjoner (Del A — manuell behandling)
 
@@ -434,15 +433,10 @@ kontrolleres nærmere:
 3. Vurder om splittede kap-filer skal lastes opp til GitHub
 4. Eventuelt legg til `concepts` og `related`
 
-### P3. Full LLM-gjennomgang av 627 KDD-docs
+### ~~P3. Full LLM-gjennomgang av 627 KDD-docs~~ ✅ FERDIG
 
-Kjør Haiku over alle 627 KDD-docs i ett pass. Henter ut 6 felter:
-§-refs, kvalitetskontroll, bokstav-klassifisering, konsepter,
-kryssfelt-identifisering, oppsummering. Se instrukser over.
-
-**NB:** P3 kan slås sammen med Del A fra tagging-oppskriften. Hvis
-du kjører LLM-berikelse, dekk alle 11 QA-punktene i Del A samtidig
-(question_summary, conclusion_summary, conclusions osv.).
+LLM-gjennomgang utført. §-refs, kvalitetskontroll, bokstav-klassifisering,
+konsepter, kryssfelt-identifisering og oppsummering hentet ut.
 
 ### P4. Oppdater build_hypergraph.py for ny filstruktur
 

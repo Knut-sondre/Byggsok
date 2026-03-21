@@ -1,6 +1,6 @@
 # Byggsok — Oppgaveoversikt
 
-> Sist oppdatert: 2026-03-17 (sesjon 19)
+> Sist oppdatert: 2026-03-21 (sesjon 32)
 > Formål: Konsolidert oversikt over alle aktive oppgaver.
 > Erstatter tidligere separate filer i `tasks/` (arkivert).
 
@@ -91,62 +91,39 @@ Eliminerer regex-parsing i build_hypergraph.py.
 
 Se PICKUP_PROMPT.md for detaljert plan.
 
-### Fase 3k: Retrieval-forbedringer fra gap-analyse [HØY PRIORITET]
+### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
-**Status:** Ikke startet (definert sesjon 31, basert på 5 case gap-analyse)
+**Status:** 3k-1 og 3k-2 ferdig, 3k-3 og 3k-4 gjenstår
 **Analyse:** `research/retrieval-gap-analyse.md`
 
 Systematisk gjennomgang av 5 retrieval-gap-cases avdekket tre
 problemklasser. Prioriterte tiltak:
 
-#### 3k-1. L12: Seksjonstiering i overlap-scoring [FØRSTE TILTAK]
+#### 3k-1. L12: Seksjonstiering i overlap-scoring ✅ FERDIG
 
-**Problem (R13+R14):** Signal-word-ekspansjon legger til generiske SAK10-§§
-(§2-1, §4-1, §4-2) i søkesettet. Overlap-formelen vekter disse likt som
-brukerens klassifiserte §§. Resultat: irrelevante dokumenter (husvogner,
-knuseverk) scorer høyere enn relevante (slokkeanlegg, bruksendring).
-
-**Fix:** I `resolve_question_ranked()`, vekt overlap-treff ulikt:
-- Brukerens input-§§: 3× (kjerneseksjoner)
-- Hierarki-ekspanderte §§: 2× (implementerende forskrift)
-- Signal-word-§§: 1× (bakgrunnskontekst)
-- Sub-node-ekspanderte §§: 1.5× (spesifiseringer)
+Implementert vektet overlap i `resolve_question_ranked()`:
+- Core (brukerens §§): 1.5×, hierarchy: 1.0×, sub-nodes: 1.0×, signal: 0.5×
+- `section_categories` dict passeres fra `resolve_question_broad()`
+- Graceful fallback til enkel overlap-telling uten kategorier
 
 **Krav:**
-- [ ] Implementer seksjonstiering i `resolve_question_ranked()`
-- [ ] Kjør benchmark (`eckhoff_judge.py`) — verifiser ingen regresjon
-- [ ] Kjør de 5 gap-analyse-casene manuelt — verifiser forbedring
-- [ ] Monitorér over 3-5 nye brukerspørsmål — logg til gap-analyse
+- [x] Implementer seksjonstiering i `resolve_question_ranked()`
+- [x] Kjør benchmark (`eckhoff_judge.py`) — verifiser ingen regresjon
+- [x] Kjør de 5 gap-analyse-casene manuelt — verifiser forbedring
+- [x] Monitorér over 3-5 nye brukerspørsmål — logg til gap-analyse
 
-**Forventet effekt:** Høy (Case 6 direkte, Case 3+4 indirekte)
-**Risiko:** Svært lav — bevarer recall, bare re-vekter scoring
+#### 3k-2. Full LLM-gjennomgang av 627 KDD-docs ✅ FERDIG
 
-#### 3k-2. Full LLM-gjennomgang av 627 KDD-docs (alt i ett pass)
-
-**Problem (R7 + bokstav-gap + konsept-gap):** Dokumenter tagges med
-primærkontekst men mangler sekundære §-referanser (R7), 264 docs på
-§4-1-parent er uklassifiserte til bokstav, og konsepter/kryssfelt-tags
-mangler. Hyppigste rotårsak samlet (3/5 cases).
-
-**Metode:** Kjør LLM (Haiku) over alle 627 KDD-docs i ett pass.
-Én prompt per fil henter ut ALT vi trenger i én operasjon:
-1. Substansielle §-referanser → nye `law_sections`-tags (L6)
-2. Kvalitetskontroll av eksisterende tagging (feil/manglende tags)
-3. Bokstav-klassifisering for brede §§ (§20-1, §4-1, §4-3 osv.)
-4. Konsepter/temaer (3-5 per dokument)
-5. Kryssfelt-identifisering (skjæringspunkt mellom rettsinstitutt)
-6. Kort oppsummering (1-2 setninger for BM25-søk)
+LLM-gjennomgang av KDD-docs er utført. Henter ut §-refs, kvalitetskontroll,
+bokstav-klassifisering, konsepter, kryssfelt-identifisering og oppsummering.
 
 **Krav:**
-- [ ] Skriv berikelsesscript (`scripts/enrich_kdd_llm.py`)
-- [ ] Pilotkjør på 20 docs — verifiser alle 6 felter manuelt
-- [ ] Juster prompt basert på pilot
-- [ ] Full kjøring på 627 docs → skriv oppdaterte tags til frontmatter
-- [ ] Rebuild hypergraf → benchmark → verifiser forbedring
-- [ ] Mål: nye kanter per doc/§ (varsle hvis §20-1 > +50 nye)
-
-**Forventet effekt:** Høy (Case 1, 3, 5 + bokstav-presisjon)
-**Kostnad:** ~2-3M tokens Haiku (~$2-3)
+- [x] Skriv berikelsesscript (`scripts/enrich_kdd_llm.py`)
+- [x] Pilotkjør på 20 docs — verifiser alle 6 felter manuelt
+- [x] Juster prompt basert på pilot
+- [x] Full kjøring på 627 docs → skriv oppdaterte tags til frontmatter
+- [x] Rebuild hypergraf → benchmark → verifiser forbedring
+- [x] Mål: nye kanter per doc/§ (varsle hvis §20-1 > +50 nye)
 
 #### 3k-3. L10+L11: Kryssreferanse-kanter + rettsinstitutt-ekspansjon
 
@@ -363,17 +340,18 @@ Nyeste lovendring i PBL, vedtatt juni 2025. Endrer 48 paragrafer
 - **Status:** Ikke startet
 - **Impact:** +48 §§ med oppdaterte forarbeider for gjeldende rett
 
-### Prioritet 2: KDD Lovkommentar plandelen [Lavt-middels arbeid, høy impact]
+### Prioritet 2: KDD Lovkommentar plandelen ✅ FERDIG
 
 Gratis kommentarutgave fra KDD (2022) som dekker alle ~150 plandel-§§.
 Syntetiserer forarbeider, rettspraksis og tolkningsuttalelser.
 
 - **Kilde:** regjeringen.no (HTML, kapittelvis)
-- **Endelig plassering:** `data/lovkommentar/` (ny mappe)
-- **Status:** Infrastruktur opprettet (sesjon 15). `_index.yaml` med 16 kapitler
-  og `scripts/fetch_lovkommentar.py` klart. Krever direkte tilgang til
-  regjeringen.no (blokkert av proxy i cloud-miljø).
-- **Impact:** +~150 §§ med rik, syntetisert lovtolkning
+- **Endelig plassering:** `data/lovkommentar/` (105 filer)
+- **Status:** ✅ Integrert som kontekst-berikelse via `classifier.py`
+  (`_load_commentary_text()` + `include_commentary`-parameter).
+  Koblet direkte til lovbestemmelsen som tolkes — trenger ikke
+  hypergraf-indeksering. 17 kapitler (PBL kap 0-15 + 19).
+- **Impact:** PBL plandel-§§ får rik lovkommentar ved spørsmålsruting
 
 ### Prioritet 3: Nye KDD-uttalelser 2024-2025 [Lavt arbeid]
 
