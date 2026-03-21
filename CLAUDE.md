@@ -99,15 +99,17 @@ Når en bruker stiller et spørsmål om byggesak i naturlig språk:
    priority = classify_source_priority(section_ids)
    # priority["forskrift_primary"] = True → forskrift + veiledning er hovedkilden
    # priority["include_guidance"] = True → kun True når forskrift er primær
+   # priority["include_commentary"] = True → KDD lovkommentar for PBL plandel
    # priority["max_chars"] = 20000 (forskrift-primær) / 12000 (PBL-primær)
    # priority["guidance_max_chars"] = 5000 per § (kun når primær)
 
    # Steg 3: Les full lovtekst for valgte §§
    # Forskrift-primær: 20k tegn med veiledning (~5k tokens)
-   # PBL-primær: 12k tegn uten veiledning (~3k tokens)
+   # PBL-primær: 12k tegn med lovkommentar (~3k tokens)
    law_text = read_section_texts(
        section_ids,
        include_guidance=priority["include_guidance"],
+       include_commentary=priority["include_commentary"],
        guidance_max_chars=priority["guidance_max_chars"],
        max_chars=priority["max_chars"],
    )
