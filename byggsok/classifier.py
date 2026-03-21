@@ -654,6 +654,65 @@ def _load_guidance_text(
     return body[:max_chars] + f"…\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"
 
 
+# ---------------------------------------------------------------------------
+# Legal commentary (lovkommentar) loading
+# ---------------------------------------------------------------------------
+
+_commentary_index: dict[str, str] | None = None
+
+
+def _load_commentary_index() -> dict[str, str]:
+    """Build section→filepath mapping from lovkommentar _index.yaml.
+
+    Returns dict like {"1-1": "kap-01-.../§1-01-lovens-formaal.md", ...}.
+    Cached after first call.
+    """
+    global _commentary_index
+    if _commentary_index is not None:
+        return _commentary_index
+
+    index_path = DATA_DIR / "lovkommentar" / "_index.yaml"
+    if not index_path.exists() or yaml is None:
+        _commentary_index = {}
+        return _commentary_index
+
+    with open(index_path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+
+    mapping: dict[str, str] = {}
+    for chapter in data.get("chapters", []):
+        split_dir = chapter.get("split_dir", "")
+        for sf in chapter.get("split_files", []):
+            sec = sf.get("section")
+            if sec and split_dir:
+                mapping[sec] = f"{split_dir}{sf['file']}"
+    _commentary_index = mapping
+    return _commentary_index
+
+
+def _load_commentary_text(law_id: str, sec_num: str) -> str:
+    """Load KDD lovkommentar text for a PBL plandel section.
+
+    Returns full commentary body, or empty string if not available.
+    Only PBL sections covered by the plandel commentary are available.
+    """
+    if law_id != "pbl":
+        return ""
+    index = _load_commentary_index()
+    rel_path = index.get(sec_num)
+    if not rel_path:
+        return ""
+    full_path = DATA_DIR / "lovkommentar" / rel_path
+    if not full_path.exists():
+        return ""
+    text = full_path.read_text(encoding="utf-8")
+    # Strip the leading "## Til § X-Y ..." header (already shown in law text)
+    text = re.sub(r"^##\s+Til\s+§.*\n+", "", text)
+    # Strip the repeated law text block (### § X-Y ... up to next ###)
+    text = re.sub(r"^###\s+§\s+\d+-\d+\s+.*?\n(?:(?!###).*\n)*", "", text)
+    return text.strip()
+
+
 # Pattern: section numbers are "X-Y" (e.g. "4-3", "8-1", "29-4")
 # Sub-node keys are appended: "4-3-a", "8-1-ledd3", "4-3-ledd2-a"
 _SEC_NUM_RE = re.compile(r"^(\d+-\d+)(?:-(.+))?$")
@@ -683,6 +742,7 @@ def read_section_texts(
     max_chars: int = 12000,
     include_guidance: bool = False,
     guidance_max_chars: int = 3000,
+    include_commentary: bool = False,
 ) -> str:
     """Read full legal text for selected sections (stage 3).
 
@@ -693,11 +753,16 @@ def read_section_texts(
     sections directly after the regulation text. This gives the reader both
     the legal requirement and DiBK's official interpretation in one view.
 
+    When include_commentary=True, appends KDD lovkommentar for PBL plandel
+    sections. The commentary provides the department's authoritative
+    interpretation of each provision.
+
     Args:
         section_ids: List like ["lov:pbl§1-7", "lov:pbl§12-15"]
         max_chars: Maximum total characters (default 12000 ≈ 3500 tokens)
         include_guidance: Append DiBK guidance for SAK10/TEK17 sections
         guidance_max_chars: Max chars per section's guidance text (default 3000)
+        include_commentary: Append KDD lovkommentar for PBL plandel sections
 
     Returns:
         Formatted string with full legal text per section.
@@ -742,6 +807,12 @@ def read_section_texts(
             if guidance:
                 label = f"§ {sec_num}" + (f" bokstav {bokstav_key}" if bokstav_key else "")
                 entry += f"\n\n— DiBK veiledning til {label} —\n{guidance}"
+
+        # Append KDD lovkommentar for PBL plandel sections
+        if include_commentary:
+            commentary = _load_commentary_text(law_id, sec_num)
+            if commentary:
+                entry += f"\n\n— KDD lovkommentar til § {sec_num} —\n{commentary}"
 
         if chars_used + len(entry) > max_chars:
             # Try to fit a truncated version
