@@ -2519,6 +2519,80 @@ class HypergraphQuery:
                     ", ".join(g["id"] for g in guidance_injected),
                 )
 
+        # ── KDD lovkommentar deterministic injection ──
+        # When a classified PBL plandel section has a KDD lovkommentar,
+        # inject it as a result.  This is deterministic: if PBL § X-Y is
+        # classified, the lovkommentar for § X-Y is always included.
+        if not disable_injection:
+            from byggsok.classifier import (
+                _load_commentary_index,
+                _load_commentary_text,
+            )
+
+            commentary_index = _load_commentary_index()
+            commentary_injected: list[dict] = []
+            for sec_id in section_ids:
+                # Only PBL sections have lovkommentarer
+                if "pbl§" not in sec_id and "pbl §" not in sec_id:
+                    continue
+                # Extract section number: "lov:pbl§1-7" → "1-7"
+                m = re.search(r"§(\d+-\d+)", sec_id)
+                if not m:
+                    continue
+                sec_num = m.group(1)
+                if sec_num not in commentary_index:
+                    continue
+                # Build a synthetic node ID
+                doc_id = f"lovkommentar:pbl§{sec_num}"
+                dk = self._dedup_key(doc_id)
+                if dk in top_ids:
+                    continue
+
+                # Load the commentary text
+                text = _load_commentary_text("pbl", sec_num)
+                if not text:
+                    continue
+
+                # Determine score: slightly above median of current top
+                median_score = (
+                    top[len(top) // 2]["relevance_score"] if top else 20
+                )
+                score = max(median_score, 20)
+
+                entry = {
+                    "id": doc_id,
+                    "type": "commentary",
+                    "label": f"KDD lovkommentar til PBL § {sec_num}",
+                    "relevance_score": score,
+                    "matched_sections": [sec_id],
+                    "commentary_injected": True,
+                    "url": "https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/",
+                    "publisher": "Kommunal- og distriktsdepartementet",
+                    "year": 2022,
+                    "text_snippet": text[:3000],
+                    "full_content": text[:8000],
+                }
+                commentary_injected.append(entry)
+                top_ids.add(dk)
+
+            if commentary_injected:
+                while len(top) + len(commentary_injected) > limit:
+                    for idx in range(len(top) - 1, -1, -1):
+                        if (top[idx].get("type") not in _ECKHOFF_TYPES
+                                and top[idx].get("type") != "guidance"
+                                and not top[idx].get("commentary_injected")):
+                            top.pop(idx)
+                            break
+                    else:
+                        break
+                top = top + commentary_injected
+                top.sort(key=lambda d: d["relevance_score"], reverse=True)
+                logger.info(
+                    "Lovkommentar-injeksjon: %d kommentarer injisert (%s)",
+                    len(commentary_injected),
+                    ", ".join(c["id"] for c in commentary_injected),
+                )
+
         # ── Post-cutoff BM25 relevance re-ranking ──
         # After gap cutoff and all injections are done, apply BM25 textual
         # relevance as a tie-breaking re-ranker on the final result set.
