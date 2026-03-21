@@ -1,0 +1,9 @@
+## Bestemmelse
+
+> b) å varsle om planlagte tiltak til naboer og gjenboere, være mottaker av merknader og utarbeide redegjørelse for hvordan merknadene er håndtert, jf. plan- og bygningsloven § 21-2 og § 21-3
+
+## Veiledning
+
+Bestemmelsen stadfester ansvarlig søkers plikt til å håndtere nabovarsler og nabomerknader for å sikre en ryddig håndtering av dokumentasjonen, jf. pbl. §§ 21-2 fjerde ledd og 21-3 første ledd. Bestemmelsen er en videreføring av tidligere pbl. § 94 nr. 3, men går noe lenger enn denne, i og med at nabomerknader nå bare skal sendes til ansvarlig søker, som skal motta dem og redegjøre overfor kommunen hvordan de er håndtert. Ansvarlig søker har dermed et ytterligere ansvar for den forberedende søknadsbehandlingen. Byggesaksforskriften § 12-2 bokstav b er ikke til hinder for at naboer selv kan sende kopi av nabomerknader til kommunen, se bl.a. § 12-1 andre ledd bokstav a, men kommunen skal ikke behandle dem særskilt på dette stadium, men vurdere dem i forhold til søkers redegjørelse. Det er tilstrekkelig at kravet til søknadsdokumentasjonen inneholder en oversikt over hvilke naboer og gjenboere som er varslet, en redegjørelse av nabomerknader og at eventuelle merknader vedlegges søknaden, jf. pbl. § 21-2 fjerde ledd og byggesaksforskriften § 5-4 tredje ledd bokstav n. Dersom nabomerknader medfører endringer i tiltaket og krever endringssøknad som påvirker naboforholdene, må ansvarlig søker påse at berørte naboer på nytt blir varslet.
+
+c) at søknad om tillatelse, eventuelt rammetillatelse og igangsettingstillatelse, inneholder alle opplysninger som er nødvendig for å vise at tiltaket oppfyller krav gitt i eller med hjemmel i plan- og bygningsloven, jf. § 5-4, herunder tiltakets plassering, avklaring av behov for dispensasjon, utarbeiding og oppdatering av gjennomføringsplan og tilrettelegging for kontroll, og forslag til tiltaksklasser for fagområdene, jf. § 9-4 om tiltaksklasser og § 5-3 om gjennomføringsplan
