@@ -42,7 +42,7 @@
 | 5. Forvaltningspraksis | `document` | 368 | ~301 | Bra |
 | 6. Sivilombudet | `document` | 259 | ~246 | ✅ 95% dekning (13 frakoblet, alle ikke-PBL) |
 | 7. Rundskriv | `circular` | 21 | 124 | ✅ LLM-klassifisert med presise §§ |
-| 8. DiBK-veiledere | `guidance` | 220 | ~475 | ✅ 200 filer (101 SAK10 + 99 TEK17), 34 TEK17 mangler |
+| 8. DiBK-veiledere | `guidance` | 580 | 277 | ✅ 580 noder (315 SAK10 + 265 TEK17), full dekning |
 
 ### Implementeringsstatus
 
@@ -68,28 +68,18 @@
 | 3i | Veiledning-splitting for lange filer | ✅ Fase 4-6 ferdig (38 §§, 356/546 guidance splittet) |
 | 4 | Verifisering og merge | Gjenstår |
 
-### Fase 3j: Restrukturering av veiledningsfiler → fil-per-sub-node [HØY PRIORITET]
+### Fase 3j: Restrukturering av veiledningsfiler → fil-per-sub-node ✅ FERDIG
 
-**Status:** Ikke startet (definert sesjon 29)
+**Status:** Ferdig (sesjon 30: filrestrukturering, sesjon 32: integrasjon)
 
-Kildefilene i `data/veileder/` er monolittiske (f.eks. sak10-4-1.md = 670
-linjer) med bestemmelse og veiledning blandet uten markering. Hypergrafen
-splitter ved build-time via regex, men kildefilene er ustrukturerte.
+Veiledningsfiler restrukturert til `data/veiledning/SAK10/` og
+`data/veiledning/Tek-17/` med to formater: single-file (196 filer) og
+folder-format (38 undermapper med 384 sub-filer). Totalt 580 md-filer.
 
-**Mål:** Splitt ~23 store veiledningsfiler til ~300 separate filer som
-korresponderer 1:1 med hypergrafens sub-noder. Hver fil med blockquote
-for bestemmelsestekst og markdown-overskrifter for navigasjon.
-
-**Steg:**
-1. Splitter-script (`scripts/split_veileder_files.py`)
-2. Oppdater `build_hypergraph.py` til å lese fra undermapper
-3. Oppdater `classifier.py` for ny filstruktur
-4. Verifisering: rebuild + benchmark
-
-**Gevinst:** Navigerbar, vedlikeholdbar, maskinelt separerbar kilde.
-Eliminerer regex-parsing i build_hypergraph.py.
-
-Se PICKUP_PROMPT.md for detaljert plan.
+Sesjon 32: `classifier.py` og `build_hypergraph.py` oppdatert til å
+lese fra ny filstruktur. Sti-bug fikset (`data/veileder/` → `data/veiledning/`).
+`process_veiledning()` erstatter de broken split-funksjonene.
+580 guidance-noder bygget, veiledning dekker 277 §§.
 
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
