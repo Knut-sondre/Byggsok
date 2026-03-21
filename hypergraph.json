@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2329,
+    "total_nodes": 2330,
     "documents": 579,
     "documents_by_source": {
       "kdd": 320,
@@ -60,12 +60,12 @@
     "concepts": 90,
     "law_texts": 36,
     "regulation_texts": 36,
-    "preparatory_works": 8,
+    "preparatory_works": 9,
     "circulars": 21,
-    "hyperedges": 1460,
+    "hyperedges": 1461,
     "cross_refs_resolved": 116,
     "cross_refs_dropped": 126,
-    "paragraph_index_sections": 792
+    "paragraph_index_sections": 795
   },
   "nodes": [
     {
@@ -13750,7 +13750,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 a: Identifisere og dokumentere oppfyllelse av krav",
+      "label": "DiBK veiledning SAK10 §10-1 a: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13760,7 +13760,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 b: Plikter og oppgaver etter ansvar/funksjon",
+      "label": "DiBK veiledning SAK10 §10-1 b: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13770,7 +13770,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 c: Styring av underleverandører",
+      "label": "DiBK veiledning SAK10 §10-1 c: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13780,7 +13780,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 d: Identifisere, behandle og lukke avvik",
+      "label": "DiBK veiledning SAK10 §10-1 d: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13790,7 +13790,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 intro: Innledning — kvalitetssikringsrutiner",
+      "label": "DiBK veiledning SAK10 §10-1 intro: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13800,7 +13800,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd1: Første ledd — KS-rutiner for ansvarsrett",
+      "label": "DiBK veiledning SAK10 §10-1 ledd1: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13810,7 +13810,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13820,7 +13820,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-a: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-a",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-a: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13830,7 +13830,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-b: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-b",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-b: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13840,7 +13840,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-c: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-c",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-c: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13850,7 +13850,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-d: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-d",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-d: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13860,7 +13860,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-e: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-e",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-e: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13870,7 +13870,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-f: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-f",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-f: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13880,7 +13880,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-g: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-g",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-g: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13890,7 +13890,7 @@
     {
       "id": "data:dibk-veil-sak10-10-1-ledd2-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §10-1 ledd2-h: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven — ledd2-h",
+      "label": "DiBK veiledning SAK10 §10-1 ledd2-h: Kvalitetssikringsrutiner for oppfyllelse av plan- og bygningsloven",
       "source": "https://www.dibk.no/regelverk/sak/3/10/10-1",
       "date": "2026-03-18",
       "status": "",
@@ -13910,7 +13910,7 @@
     {
       "id": "data:dibk-veil-sak10-11-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-1 intro: Innledning — kvalifikasjonskrav",
+      "label": "DiBK veiledning SAK10 §11-1 intro: Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-1",
       "date": "2026-03-18",
       "status": "",
@@ -13920,7 +13920,7 @@
     {
       "id": "data:dibk-veil-sak10-11-1-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-1 ledd1: Første ledd — ansvarsrett, kvalifikasjonskrav",
+      "label": "DiBK veiledning SAK10 §11-1 ledd1: Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-1",
       "date": "2026-03-18",
       "status": "",
@@ -13930,7 +13930,7 @@
     {
       "id": "data:dibk-veil-sak10-11-1-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-1 ledd2: Andre ledd — sentral godkjenning, dokumentasjon a-c",
+      "label": "DiBK veiledning SAK10 §11-1 ledd2: Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-1",
       "date": "2026-03-18",
       "status": "",
@@ -13940,7 +13940,7 @@
     {
       "id": "data:dibk-veil-sak10-11-1-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-1 ledd3: Tredje ledd — kommunens vurdering",
+      "label": "DiBK veiledning SAK10 §11-1 ledd3: Kvalifikasjonskrav og dokumentasjon av kvalifikasjoner",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-1",
       "date": "2026-03-18",
       "status": "",
@@ -13960,7 +13960,7 @@
     {
       "id": "data:dibk-veil-sak10-11-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-3 intro: Innledning — kvalifikasjonskrav, tiltaksklasse",
+      "label": "DiBK veiledning SAK10 §11-3 intro: Krav til utdanning og praksis",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-3",
       "date": "2026-03-18",
       "status": "",
@@ -13970,7 +13970,7 @@
     {
       "id": "data:dibk-veil-sak10-11-3-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-3 ledd1: Første ledd — tabell utdanningsnivå/praksis",
+      "label": "DiBK veiledning SAK10 §11-3 ledd1: Krav til utdanning og praksis",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-3",
       "date": "2026-03-18",
       "status": "",
@@ -13980,7 +13980,7 @@
     {
       "id": "data:dibk-veil-sak10-11-3-ledd2-3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §11-3 ledd2-3: Andre og tredje ledd — videreutdanning, realkompetanse",
+      "label": "DiBK veiledning SAK10 §11-3 ledd2-3: Krav til utdanning og praksis",
       "source": "https://www.dibk.no/regelverk/sak/3/11/11-3",
       "date": "2026-03-18",
       "status": "",
@@ -14020,7 +14020,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 a: Bokstav a — forhåndskonferanse",
+      "label": "DiBK veiledning SAK10 §12-2 a: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14030,7 +14030,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 b: Bokstav b — nabovarsling og merknader",
+      "label": "DiBK veiledning SAK10 §12-2 b: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14040,7 +14040,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 c: Bokstav c — søknadsdokumentasjon og gjennomføringsplan",
+      "label": "DiBK veiledning SAK10 §12-2 c: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14050,7 +14050,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 d: Bokstav d — ansvarsretter og underskrifter",
+      "label": "DiBK veiledning SAK10 §12-2 d: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14060,7 +14060,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 e: Bokstav e — avfallsplan og miljøkartlegging",
+      "label": "DiBK veiledning SAK10 §12-2 e: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14070,7 +14070,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 f: Bokstav f — sikringstiltak (§ 28-2)",
+      "label": "DiBK veiledning SAK10 §12-2 f: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14080,7 +14080,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 g: Bokstav g — samordning av foretak",
+      "label": "DiBK veiledning SAK10 §12-2 g: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14090,7 +14090,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 h: Bokstav h — videreformidle tillatelser/pålegg",
+      "label": "DiBK veiledning SAK10 §12-2 h: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14100,7 +14100,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-i",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 i: Bokstav i — sluttkontroll og samsvarserklæringer",
+      "label": "DiBK veiledning SAK10 §12-2 i: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14110,7 +14110,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 intro: Innledning — ansvarlig søkers ansvar og koordinering",
+      "label": "DiBK veiledning SAK10 §12-2 intro: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14120,7 +14120,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-j",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 j: Bokstav j — ferdigattest (§ 8-1)",
+      "label": "DiBK veiledning SAK10 §12-2 j: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14130,7 +14130,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-k",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 k: Bokstav k — midlertidig brukstillatelse",
+      "label": "DiBK veiledning SAK10 §12-2 k: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14140,7 +14140,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-l",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 l: Bokstav l — tilrettelegging for tilsyn",
+      "label": "DiBK veiledning SAK10 §12-2 l: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14150,7 +14150,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-m",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 m: Bokstav m — FDV-dokumentasjon (§ 8-2)",
+      "label": "DiBK veiledning SAK10 §12-2 m: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14160,7 +14160,7 @@
     {
       "id": "data:dibk-veil-sak10-12-2-n",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-2 n: Bokstav n — klimagassregnskap (TEK17 § 17-1)",
+      "label": "DiBK veiledning SAK10 §12-2 n: Ansvarlig søkers ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-2",
       "date": "2026-03-18",
       "status": "",
@@ -14170,7 +14170,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 a: Kvalitetssikre prosjektering (TEK17 kap. 2)",
+      "label": "DiBK veiledning SAK10 §12-3 a: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14180,7 +14180,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 b: Situasjonsplan og situasjonskart",
+      "label": "DiBK veiledning SAK10 §12-3 b: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14190,7 +14190,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 c: Avfallsplan og miljøkartlegging",
+      "label": "DiBK veiledning SAK10 §12-3 c: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14200,7 +14200,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 d: Varsle om sikringstiltak (§ 28-2)",
+      "label": "DiBK veiledning SAK10 §12-3 d: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14210,7 +14210,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 e: Koordinere grensesnitt mot andre prosjekterende",
+      "label": "DiBK veiledning SAK10 §12-3 e: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14220,7 +14220,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 f: Gjennomføringsplan, kontroll, samsvarserklæring",
+      "label": "DiBK veiledning SAK10 §12-3 f: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14230,7 +14230,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 g: Underleverandør uten egen ansvarsrett",
+      "label": "DiBK veiledning SAK10 §12-3 g: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14240,7 +14240,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 h: Melde endringer som medfører søknadsplikt",
+      "label": "DiBK veiledning SAK10 §12-3 h: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14250,7 +14250,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-i",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 i: FDV-dokumentasjon (TEK17 kap. 4)",
+      "label": "DiBK veiledning SAK10 §12-3 i: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14260,7 +14260,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 intro: Innledning — ansvarlig prosjekterendes ansvar",
+      "label": "DiBK veiledning SAK10 §12-3 intro: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14270,7 +14270,7 @@
     {
       "id": "data:dibk-veil-sak10-12-3-j",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §12-3 j: Lukke avvik, kontrollmerknad",
+      "label": "DiBK veiledning SAK10 §12-3 j: Ansvarlig prosjekterendes ansvar",
       "source": "https://www.dibk.no/regelverk/sak/3/12/12-3",
       "date": "2026-03-18",
       "status": "",
@@ -14380,7 +14380,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 a: Prosjekterende — a. Arkitektur",
+      "label": "DiBK veiledning SAK10 §13-5 a: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14390,7 +14390,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 b: Prosjekterende — b. Veg, utearealer og landskapsutforming",
+      "label": "DiBK veiledning SAK10 §13-5 b: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14400,7 +14400,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 c: Prosjekterende — c. Oppmålingsteknisk prosjektering",
+      "label": "DiBK veiledning SAK10 §13-5 c: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14410,7 +14410,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 d: Prosjekterende — d. Brannkonsept",
+      "label": "DiBK veiledning SAK10 §13-5 d: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14420,7 +14420,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 e: Prosjekterende — e. Geoteknikk",
+      "label": "DiBK veiledning SAK10 §13-5 e: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14430,7 +14430,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 f: Prosjekterende — f. Konstruksjonssikkerhet",
+      "label": "DiBK veiledning SAK10 §13-5 f: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14440,7 +14440,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 g: Prosjekterende — g. Bygningsfysikk",
+      "label": "DiBK veiledning SAK10 §13-5 g: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14450,7 +14450,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 h: Prosjekterende — h. Sanitærinstallasjoner",
+      "label": "DiBK veiledning SAK10 §13-5 h: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14460,7 +14460,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-i",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 i: Prosjekterende — i. Varme- og kuldeinstallasjoner",
+      "label": "DiBK veiledning SAK10 §13-5 i: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14470,7 +14470,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 intro: Innledning — godkjenningsområder sentral godkjenning",
+      "label": "DiBK veiledning SAK10 §13-5 intro: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14480,7 +14480,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-j",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 j: Prosjekterende — j. Slukkeinstallasjoner",
+      "label": "DiBK veiledning SAK10 §13-5 j: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14490,7 +14490,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-k",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 k: Prosjekterende — k. Ventilasjon og klimainstallasjoner",
+      "label": "DiBK veiledning SAK10 §13-5 k: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14500,7 +14500,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-kontrollerende",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 kontrollerende: Kontrollerende — alle fagområder (a-g, tiltaksklasse 1-3)",
+      "label": "DiBK veiledning SAK10 §13-5 kontrollerende: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14510,7 +14510,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-l",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 l: Prosjekterende — l. Vannforsynings- og avløpsanlegg",
+      "label": "DiBK veiledning SAK10 §13-5 l: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14520,7 +14520,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-m",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 m: Prosjekterende — m. Fjernvarmeanlegg",
+      "label": "DiBK veiledning SAK10 §13-5 m: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14530,7 +14530,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-n",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 n: Prosjekterende — n. Løfteinnretninger",
+      "label": "DiBK veiledning SAK10 §13-5 n: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14540,7 +14540,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-o",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 o: Prosjekterende — o. Lydforhold og vibrasjoner",
+      "label": "DiBK veiledning SAK10 §13-5 o: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14550,7 +14550,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-p",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 p: Prosjekterende — p. Miljøsanering",
+      "label": "DiBK veiledning SAK10 §13-5 p: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14560,7 +14560,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-q",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 q: Prosjekterende — q. Brannalarmanlegg",
+      "label": "DiBK veiledning SAK10 §13-5 q: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14570,7 +14570,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-r",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 r: Prosjekterende — r. Ledesystem",
+      "label": "DiBK veiledning SAK10 §13-5 r: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14580,7 +14580,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-soker",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 soker: Søker — tiltaksklasse 1-3",
+      "label": "DiBK veiledning SAK10 §13-5 soker: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14590,7 +14590,7 @@
     {
       "id": "data:dibk-veil-sak10-13-5-utforende",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-5 utforende: Utførende — alle fagområder (a-t, tiltaksklasse 1-3)",
+      "label": "DiBK veiledning SAK10 §13-5 utforende: Godkjenningsområder for sentral godkjenning av foretak",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-5",
       "date": "2026-03-18",
       "status": "",
@@ -14600,7 +14600,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 intro: Innledning — tilbaketrekking av sentral godkjenning",
+      "label": "DiBK veiledning SAK10 §13-6 intro: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14610,7 +14610,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 ledd1: Første ledd — grunnlag for tilbaketrekking (a-c)",
+      "label": "DiBK veiledning SAK10 §13-6 ledd1: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14620,7 +14620,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 ledd2: Andre ledd — presisering av alvorlig overtredelse",
+      "label": "DiBK veiledning SAK10 §13-6 ledd2: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14630,7 +14630,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 ledd3: Tredje ledd — vektlegging av retting",
+      "label": "DiBK veiledning SAK10 §13-6 ledd3: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14640,7 +14640,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 ledd4: Fjerde ledd — varsel og frist",
+      "label": "DiBK veiledning SAK10 §13-6 ledd4: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14650,7 +14650,7 @@
     {
       "id": "data:dibk-veil-sak10-13-6-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §13-6 ledd5: Femte ledd — vilkår for ny godkjenning",
+      "label": "DiBK veiledning SAK10 §13-6 ledd5: Tilbaketrekking av sentral godkjenning for ansvarsrett",
       "source": "https://www.dibk.no/regelverk/sak/3/13/13-6",
       "date": "2026-03-18",
       "status": "",
@@ -14710,7 +14710,7 @@
     {
       "id": "data:dibk-veil-sak10-14-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §14-2 intro: Innledning — obligatorisk uavhengig kontroll",
+      "label": "DiBK veiledning SAK10 §14-2 intro: Obligatoriske krav om uavhengig kontroll",
       "source": "https://www.dibk.no/regelverk/sak/4/14/14-2",
       "date": "2026-03-18",
       "status": "",
@@ -14720,7 +14720,7 @@
     {
       "id": "data:dibk-veil-sak10-14-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §14-2 ledd1: Første ledd — fuktsikring våtrom og lufttetthet",
+      "label": "DiBK veiledning SAK10 §14-2 ledd1: Obligatoriske krav om uavhengig kontroll",
       "source": "https://www.dibk.no/regelverk/sak/4/14/14-2",
       "date": "2026-03-18",
       "status": "",
@@ -14730,7 +14730,7 @@
     {
       "id": "data:dibk-veil-sak10-14-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §14-2 ledd2: Andre ledd — kontroll tiltaksklasse 2 og 3",
+      "label": "DiBK veiledning SAK10 §14-2 ledd2: Obligatoriske krav om uavhengig kontroll",
       "source": "https://www.dibk.no/regelverk/sak/4/14/14-2",
       "date": "2026-03-18",
       "status": "",
@@ -14740,7 +14740,7 @@
     {
       "id": "data:dibk-veil-sak10-14-2-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §14-2 ledd3: Tredje ledd — standarder og forenkling",
+      "label": "DiBK veiledning SAK10 §14-2 ledd3: Obligatoriske krav om uavhengig kontroll",
       "source": "https://www.dibk.no/regelverk/sak/4/14/14-2",
       "date": "2026-03-18",
       "status": "",
@@ -14750,7 +14750,7 @@
     {
       "id": "data:dibk-veil-sak10-14-2-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §14-2 ledd4: Fjerde ledd — unntak boligbygning ≤ 30 m²",
+      "label": "DiBK veiledning SAK10 §14-2 ledd4: Obligatoriske krav om uavhengig kontroll",
       "source": "https://www.dibk.no/regelverk/sak/4/14/14-2",
       "date": "2026-03-18",
       "status": "",
@@ -14850,7 +14850,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 a: Tiltak uten tillatelse",
+      "label": "DiBK veiledning SAK10 §16-1 a: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14860,7 +14860,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-a-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 a-nr1: Uten tillatelse, vesentlig i samsvar (10k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 a-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14870,7 +14870,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-a-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 a-nr2: Uten tillatelse, ikke i samsvar (50k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 a-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14880,7 +14880,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-a-nr3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 a-nr3: Uten tillatelse, alvorlig skade (200k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 a-nr3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14890,7 +14890,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 b: Ulovlig bruk",
+      "label": "DiBK veiledning SAK10 §16-1 b: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14900,7 +14900,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-b-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 b-nr1: Ulovlig bruk, vesentlig i samsvar (10k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 b-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14910,7 +14910,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-b-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 b-nr2: Ulovlig bruk, fare (50k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 b-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14920,7 +14920,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-b-nr3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 b-nr3: Ulovlig bruk, alvorlig skade (200k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 b-nr3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14930,7 +14930,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 c: Prosjektering/utførelse i strid",
+      "label": "DiBK veiledning SAK10 §16-1 c: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14940,7 +14940,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-c-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 c-nr1: Mindre avvik (10k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 c-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14950,7 +14950,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-c-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 c-nr2: Avvik, fare (50k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 c-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14960,7 +14960,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-c-nr3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 c-nr3: Alvorlig avvik (200k kr)",
+      "label": "DiBK veiledning SAK10 §16-1 c-nr3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14970,7 +14970,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 d: Tiltak uten ansvarlig foretak",
+      "label": "DiBK veiledning SAK10 §16-1 d: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14980,7 +14980,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-d-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 d-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — d-nr1",
+      "label": "DiBK veiledning SAK10 §16-1 d-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -14990,7 +14990,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-d-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 d-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — d-nr2",
+      "label": "DiBK veiledning SAK10 §16-1 d-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15000,7 +15000,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 e: Uavhengig kontroll — svikt",
+      "label": "DiBK veiledning SAK10 §16-1 e: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15010,7 +15010,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-e-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 e-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — e-nr1",
+      "label": "DiBK veiledning SAK10 §16-1 e-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15020,7 +15020,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-e-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 e-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — e-nr2",
+      "label": "DiBK veiledning SAK10 §16-1 e-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15030,7 +15030,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-e-nr3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 e-nr3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — e-nr3",
+      "label": "DiBK veiledning SAK10 §16-1 e-nr3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15040,7 +15040,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 f: Unnlatt å etterkomme pålegg",
+      "label": "DiBK veiledning SAK10 §16-1 f: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15050,7 +15050,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-f-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 f-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — f-nr1",
+      "label": "DiBK veiledning SAK10 §16-1 f-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15060,7 +15060,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-f-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 f-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — f-nr2",
+      "label": "DiBK veiledning SAK10 §16-1 f-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15070,7 +15070,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 g: I strid med plan",
+      "label": "DiBK veiledning SAK10 §16-1 g: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15080,7 +15080,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-g-nr1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 g-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — g-nr1",
+      "label": "DiBK veiledning SAK10 §16-1 g-nr1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15090,7 +15090,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-g-nr2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 g-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — g-nr2",
+      "label": "DiBK veiledning SAK10 §16-1 g-nr2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15100,7 +15100,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 h: Uriktige/villedende opplysninger",
+      "label": "DiBK veiledning SAK10 §16-1 h: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15110,7 +15110,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 intro: Innledning — overtredelsesgebyr",
+      "label": "DiBK veiledning SAK10 §16-1 intro: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15120,7 +15120,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 ledd1: Første ledd — gebyrrammer",
+      "label": "DiBK veiledning SAK10 §16-1 ledd1: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15130,7 +15130,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 ledd2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — ledd2",
+      "label": "DiBK veiledning SAK10 §16-1 ledd2: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15140,7 +15140,7 @@
     {
       "id": "data:dibk-veil-sak10-16-1-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §16-1 ledd3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse — ledd3",
+      "label": "DiBK veiledning SAK10 §16-1 ledd3: Forhold som kan medføre overtredelsesgebyr. Gebyrenes størrelse",
       "source": "https://www.dibk.no/regelverk/sak/4/16/16-1",
       "date": "2026-03-18",
       "status": "",
@@ -15320,7 +15320,7 @@
     {
       "id": "data:dibk-veil-sak10-19-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §19-3 intro: Innledning — bevaringsverdi og utbedringspålegg",
+      "label": "DiBK veiledning SAK10 §19-3 intro: Bevaringsverdige bygninger",
       "source": "https://www.dibk.no/regelverk/sak/5/19/19-3",
       "date": "2026-03-18",
       "status": "",
@@ -15330,7 +15330,7 @@
     {
       "id": "data:dibk-veil-sak10-19-3-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §19-3 ledd1: Første ledd — bygninger med bevaringsstatus i plan (a-d)",
+      "label": "DiBK veiledning SAK10 §19-3 ledd1: Bevaringsverdige bygninger",
       "source": "https://www.dibk.no/regelverk/sak/5/19/19-3",
       "date": "2026-03-18",
       "status": "",
@@ -15340,7 +15340,7 @@
     {
       "id": "data:dibk-veil-sak10-19-3-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §19-3 ledd2: Andre ledd — kriterier bevaringsverdi (a-e)",
+      "label": "DiBK veiledning SAK10 §19-3 ledd2: Bevaringsverdige bygninger",
       "source": "https://www.dibk.no/regelverk/sak/5/19/19-3",
       "date": "2026-03-18",
       "status": "",
@@ -15380,7 +15380,7 @@
     {
       "id": "data:dibk-veil-sak10-2-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §2-1 a: Bruk til annet enn tillatelse/lovlig bruk",
+      "label": "DiBK veiledning SAK10 §2-1 a: Varig og tidsbestemt bruksendring",
       "source": "https://www.dibk.no/regelverk/sak/2/2/2-1",
       "date": "2026-03-18",
       "status": "",
@@ -15390,7 +15390,7 @@
     {
       "id": "data:dibk-veil-sak10-2-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §2-1 b: Endret bruk påvirker plan-/bygningslovens hensyn",
+      "label": "DiBK veiledning SAK10 §2-1 b: Varig og tidsbestemt bruksendring",
       "source": "https://www.dibk.no/regelverk/sak/2/2/2-1",
       "date": "2026-03-18",
       "status": "",
@@ -15400,7 +15400,7 @@
     {
       "id": "data:dibk-veil-sak10-2-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §2-1 c: Tilleggsdel til hoveddel eller omvendt",
+      "label": "DiBK veiledning SAK10 §2-1 c: Varig og tidsbestemt bruksendring",
       "source": "https://www.dibk.no/regelverk/sak/2/2/2-1",
       "date": "2026-03-18",
       "status": "",
@@ -15410,7 +15410,7 @@
     {
       "id": "data:dibk-veil-sak10-2-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §2-1 intro: Innledning — varig og tidsbestemt bruksendring",
+      "label": "DiBK veiledning SAK10 §2-1 intro: Varig og tidsbestemt bruksendring",
       "source": "https://www.dibk.no/regelverk/sak/2/2/2-1",
       "date": "2026-03-18",
       "status": "",
@@ -15470,7 +15470,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 a: Tilbygg ≤ 50 m² BRA/BYA",
+      "label": "DiBK veiledning SAK10 §3-1 a: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15480,7 +15480,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 b: Frittliggende bygning ≤ 70 m² (ikke beboelse)",
+      "label": "DiBK veiledning SAK10 §3-1 b: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15490,7 +15490,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 c: Bruksendring tilleggsdel ↔ hoveddel innenfor bruksenhet",
+      "label": "DiBK veiledning SAK10 §3-1 c: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15500,7 +15500,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 d: Skilt-/reklameinnretning ≤ 6,5 m²",
+      "label": "DiBK veiledning SAK10 §3-1 d: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15510,7 +15510,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 e: Frittliggende boligbygning ≤ 30 m² BRA",
+      "label": "DiBK veiledning SAK10 §3-1 e: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15520,7 +15520,7 @@
     {
       "id": "data:dibk-veil-sak10-3-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-1 intro: Innledning — mindre tiltak på bebygd eiendom",
+      "label": "DiBK veiledning SAK10 §3-1 intro: Mindre tiltak på bebygd eiendom",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-1",
       "date": "2026-03-18",
       "status": "",
@@ -15530,7 +15530,7 @@
     {
       "id": "data:dibk-veil-sak10-3-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-2 intro: Innledning — driftsbygning, ansvarsrett, kontroll",
+      "label": "DiBK veiledning SAK10 §3-2 intro: Alminnelige driftsbygninger i landbruket",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-2",
       "date": "2026-03-18",
       "status": "",
@@ -15540,7 +15540,7 @@
     {
       "id": "data:dibk-veil-sak10-3-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-2 ledd1: Første ledd — definisjon driftsbygning, avgrensning",
+      "label": "DiBK veiledning SAK10 §3-2 ledd1: Alminnelige driftsbygninger i landbruket",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-2",
       "date": "2026-03-18",
       "status": "",
@@ -15550,7 +15550,7 @@
     {
       "id": "data:dibk-veil-sak10-3-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-2 ledd2: Andre ledd — arealgrense 1000 m² BRA",
+      "label": "DiBK veiledning SAK10 §3-2 ledd2: Alminnelige driftsbygninger i landbruket",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-2",
       "date": "2026-03-18",
       "status": "",
@@ -15560,7 +15560,7 @@
     {
       "id": "data:dibk-veil-sak10-3-2-ledd2-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-2 ledd2-a: Oppføring, plassering, endring, riving ≤ 1000 m²",
+      "label": "DiBK veiledning SAK10 §3-2 ledd2-a: Alminnelige driftsbygninger i landbruket",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-2",
       "date": "2026-03-18",
       "status": "",
@@ -15570,7 +15570,7 @@
     {
       "id": "data:dibk-veil-sak10-3-2-ledd2-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §3-2 ledd2-b: Tilbygg, totalt ≤ 1000 m²",
+      "label": "DiBK veiledning SAK10 §3-2 ledd2-b: Alminnelige driftsbygninger i landbruket",
       "source": "https://www.dibk.no/regelverk/sak/2/3/3-2",
       "date": "2026-03-18",
       "status": "",
@@ -15580,7 +15580,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 a: Tiltak som ikke krever søknad og tillatelse — a",
+      "label": "DiBK veiledning SAK10 §4-1 a: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15590,7 +15590,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 b: Tiltak som ikke krever søknad og tillatelse — b",
+      "label": "DiBK veiledning SAK10 §4-1 b: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15600,7 +15600,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 c: Tiltak som ikke krever søknad og tillatelse — c",
+      "label": "DiBK veiledning SAK10 §4-1 c: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15610,7 +15610,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 d: Tiltak som ikke krever søknad og tillatelse — d",
+      "label": "DiBK veiledning SAK10 §4-1 d: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15620,7 +15620,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-e1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 e1: Tiltak som ikke krever søknad og tillatelse — e1",
+      "label": "DiBK veiledning SAK10 §4-1 e1: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15630,7 +15630,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-e2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 e2: Tiltak som ikke krever søknad og tillatelse — e2",
+      "label": "DiBK veiledning SAK10 §4-1 e2: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15640,7 +15640,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-e3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 e3: Tiltak som ikke krever søknad og tillatelse — e3",
+      "label": "DiBK veiledning SAK10 §4-1 e3: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15650,7 +15650,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-e4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 e4: Tiltak som ikke krever søknad og tillatelse — e4",
+      "label": "DiBK veiledning SAK10 §4-1 e4: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15660,7 +15660,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-e5",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 e5: Tiltak som ikke krever søknad og tillatelse — e5",
+      "label": "DiBK veiledning SAK10 §4-1 e5: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15670,7 +15670,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f1: Tiltak som ikke krever søknad og tillatelse — f1",
+      "label": "DiBK veiledning SAK10 §4-1 f1: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15680,7 +15680,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f10",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f10: Tiltak som ikke krever søknad og tillatelse — f10",
+      "label": "DiBK veiledning SAK10 §4-1 f10: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15690,7 +15690,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f2: Tiltak som ikke krever søknad og tillatelse — f2",
+      "label": "DiBK veiledning SAK10 §4-1 f2: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15700,7 +15700,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f3: Tiltak som ikke krever søknad og tillatelse — f3",
+      "label": "DiBK veiledning SAK10 §4-1 f3: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15710,7 +15710,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f4: Tiltak som ikke krever søknad og tillatelse — f4",
+      "label": "DiBK veiledning SAK10 §4-1 f4: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15720,7 +15720,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f5",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f5: Tiltak som ikke krever søknad og tillatelse — f5",
+      "label": "DiBK veiledning SAK10 §4-1 f5: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15730,7 +15730,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f6",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f6: Tiltak som ikke krever søknad og tillatelse — f6",
+      "label": "DiBK veiledning SAK10 §4-1 f6: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15740,7 +15740,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f7",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f7: Tiltak som ikke krever søknad og tillatelse — f7",
+      "label": "DiBK veiledning SAK10 §4-1 f7: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15750,7 +15750,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f8",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f8: Tiltak som ikke krever søknad og tillatelse — f8",
+      "label": "DiBK veiledning SAK10 §4-1 f8: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15760,7 +15760,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-f9",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 f9: Tiltak som ikke krever søknad og tillatelse — f9",
+      "label": "DiBK veiledning SAK10 §4-1 f9: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15770,7 +15770,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 intro: Tiltak som ikke krever søknad og tillatelse — intro",
+      "label": "DiBK veiledning SAK10 §4-1 intro: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15780,7 +15780,7 @@
     {
       "id": "data:dibk-veil-sak10-4-1-ledd2-4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-1 ledd2-4: Tiltak som ikke krever søknad og tillatelse — ledd2-4",
+      "label": "DiBK veiledning SAK10 §4-1 ledd2-4: Tiltak som ikke krever søknad og tillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-1",
       "date": "2026-03-18",
       "status": "",
@@ -15790,7 +15790,7 @@
     {
       "id": "data:dibk-veil-sak10-4-2-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-2 a: Bygninger/konstruksjoner på bygge-/anleggstomt",
+      "label": "DiBK veiledning SAK10 §4-2 a: Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-2",
       "date": "2026-03-18",
       "status": "",
@@ -15800,7 +15800,7 @@
     {
       "id": "data:dibk-veil-sak10-4-2-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-2 b: Campingvogn/vinteropplag fritidsbåt — bebygd eiendom",
+      "label": "DiBK veiledning SAK10 §4-2 b: Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-2",
       "date": "2026-03-18",
       "status": "",
@@ -15810,7 +15810,7 @@
     {
       "id": "data:dibk-veil-sak10-4-2-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-2 c: Campingvogn på campingplass",
+      "label": "DiBK veiledning SAK10 §4-2 c: Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-2",
       "date": "2026-03-18",
       "status": "",
@@ -15820,7 +15820,7 @@
     {
       "id": "data:dibk-veil-sak10-4-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-2 intro: Innledning — unntak for plassering av midlertidige tiltak",
+      "label": "DiBK veiledning SAK10 §4-2 intro: Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-2",
       "date": "2026-03-18",
       "status": "",
@@ -15830,7 +15830,7 @@
     {
       "id": "data:dibk-veil-sak10-4-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-2 ledd2: Andre ledd — materielle krav (§ 30-5)",
+      "label": "DiBK veiledning SAK10 §4-2 ledd2: Unntak for plassering av særskilt bygning, konstruksjon eller anlegg",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-2",
       "date": "2026-03-18",
       "status": "",
@@ -15840,7 +15840,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 a: Offentlige veganlegg (veglov)",
+      "label": "DiBK veiledning SAK10 §4-3 a: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15850,7 +15850,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 b: Vannkraftanlegg/vassdrag",
+      "label": "DiBK veiledning SAK10 §4-3 b: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15860,7 +15860,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 c: Elektrisk energi/fjernvarme (energiloven)",
+      "label": "DiBK veiledning SAK10 §4-3 c: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15870,7 +15870,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 d: Fornybar energi til havs (havenergilova)",
+      "label": "DiBK veiledning SAK10 §4-3 d: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15880,7 +15880,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 e: Landbruksveier (skogbrukslova/jordlova)",
+      "label": "DiBK veiledning SAK10 §4-3 e: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15890,7 +15890,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 f: Flytende akvakulturanlegg (akvakulturloven)",
+      "label": "DiBK veiledning SAK10 §4-3 f: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15900,7 +15900,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 g: Steinbrudd/gruver/massetak (mineralloven)",
+      "label": "DiBK veiledning SAK10 §4-3 g: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15910,7 +15910,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 h: Gjerder/anlegg reindrift (reindriftsloven)",
+      "label": "DiBK veiledning SAK10 §4-3 h: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15920,7 +15920,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 intro: Innledning — unntak for tiltak etter andre lover",
+      "label": "DiBK veiledning SAK10 §4-3 intro: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15930,7 +15930,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd1: Første ledd — omfang av unntak for bokstav a-h",
+      "label": "DiBK veiledning SAK10 §4-3 ledd1: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15940,7 +15940,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd2: Andre ledd — delvis unntak",
+      "label": "DiBK veiledning SAK10 §4-3 ledd2: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15950,7 +15950,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd2-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd2-a: Bygninger/installasjoner til vannkraft/energi",
+      "label": "DiBK veiledning SAK10 §4-3 ledd2-a: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15960,7 +15960,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd2-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd2-b: Jernbaneanlegg (jernbaneloven)",
+      "label": "DiBK veiledning SAK10 §4-3 ledd2-b: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15970,7 +15970,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd2-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd2-c: Navigasjonsinnretninger",
+      "label": "DiBK veiledning SAK10 §4-3 ledd2-c: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15980,7 +15980,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd2-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd2-d: Moloer/dekningsverk i sjø",
+      "label": "DiBK veiledning SAK10 §4-3 ledd2-d: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -15990,7 +15990,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd3: Brann- og eksplosjonsvernloven — unntak",
+      "label": "DiBK veiledning SAK10 §4-3 ledd3: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -16000,7 +16000,7 @@
     {
       "id": "data:dibk-veil-sak10-4-3-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §4-3 ledd4: Underretning til kommunen",
+      "label": "DiBK veiledning SAK10 §4-3 ledd4: Unntak fra krav i plan- og bygningslovgivningen for visse tiltak som behandles etter andre lover",
       "source": "https://www.dibk.no/regelverk/sak/2/4/4-3",
       "date": "2026-03-18",
       "status": "",
@@ -16050,7 +16050,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 intro: Innledning — søknadsopplysninger",
+      "label": "DiBK veiledning SAK10 §5-4 intro: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16060,7 +16060,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd1: Første ledd — generelt om krav til opplysninger",
+      "label": "DiBK veiledning SAK10 §5-4 ledd1: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16070,7 +16070,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd2: Andre ledd — midlertidige tiltak",
+      "label": "DiBK veiledning SAK10 §5-4 ledd2: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16080,7 +16080,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-a: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-a",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-a: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16090,7 +16090,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-b: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-b",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-b: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16100,7 +16100,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-c: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-c",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-c: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16110,7 +16110,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-d: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-d",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-d: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16120,7 +16120,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-e: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-e",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-e: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16130,7 +16130,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-f: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-f",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-f: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16140,7 +16140,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-g: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-g",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-g: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16150,7 +16150,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-h: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-h",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-h: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16160,7 +16160,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-i",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-i: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-i",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-i: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16170,7 +16170,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-j",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-j: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-j",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-j: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16180,7 +16180,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-k",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-k: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-k",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-k: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16190,7 +16190,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-l",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-l: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-l",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-l: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16200,7 +16200,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-m",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-m: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-m",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-m: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16210,7 +16210,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-n",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-n: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-n",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-n: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16220,7 +16220,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-o",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-o: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-o",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-o: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16230,7 +16230,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-p",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-p: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-p",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-p: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16240,7 +16240,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd3-q",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd3-q: Opplysninger som skal gis ved søknad om tillatelse til tiltak — ledd3-q",
+      "label": "DiBK veiledning SAK10 §5-4 ledd3-q: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16250,7 +16250,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4: Fjerde ledd — rammetillatelse unntak",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16260,7 +16260,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4-a: Universell utforming ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4-a: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16270,7 +16270,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4-b: Naturfare ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4-b: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16280,7 +16280,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4-c: Infrastruktur ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4-c: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16290,7 +16290,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4-d: Andre myndigheter ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4-d: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16300,7 +16300,7 @@
     {
       "id": "data:dibk-veil-sak10-5-4-ledd4-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §5-4 ledd4-e: Ansvarsrett ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §5-4 ledd4-e: Opplysninger som skal gis ved søknad om tillatelse til tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -16340,7 +16340,7 @@
     {
       "id": "data:dibk-veil-sak10-6-3-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-3 a: Bokstav a — situasjonskart for eiendommer",
+      "label": "DiBK veiledning SAK10 §6-3 a: Plassering av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-3",
       "date": "2026-03-18",
       "status": "",
@@ -16350,7 +16350,7 @@
     {
       "id": "data:dibk-veil-sak10-6-3-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-3 b: Bokstav b — toleransegrenser plassering",
+      "label": "DiBK veiledning SAK10 §6-3 b: Plassering av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-3",
       "date": "2026-03-18",
       "status": "",
@@ -16360,7 +16360,7 @@
     {
       "id": "data:dibk-veil-sak10-6-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-3 intro: Innledning — plassering, godkjenning, avstand",
+      "label": "DiBK veiledning SAK10 §6-3 intro: Plassering av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-3",
       "date": "2026-03-18",
       "status": "",
@@ -16370,7 +16370,7 @@
     {
       "id": "data:dibk-veil-sak10-6-3-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-3 ledd1: Første ledd — kommunen godkjenner plassering, § 29-4",
+      "label": "DiBK veiledning SAK10 §6-3 ledd1: Plassering av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-3",
       "date": "2026-03-18",
       "status": "",
@@ -16380,7 +16380,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 a: Bokstav a — tiltakets art og formål",
+      "label": "DiBK veiledning SAK10 §6-4 a: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16390,7 +16390,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 b: Bokstav b — størrelse, bruksenheter, grad av utnytting",
+      "label": "DiBK veiledning SAK10 §6-4 b: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16400,7 +16400,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 c: Bokstav c — plangrunnlag",
+      "label": "DiBK veiledning SAK10 §6-4 c: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16410,7 +16410,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 d: Bokstav d — form, plassering, utforming",
+      "label": "DiBK veiledning SAK10 §6-4 d: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16420,7 +16420,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 e: Bokstav e — sikkerhet mot fare",
+      "label": "DiBK veiledning SAK10 §6-4 e: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16430,7 +16430,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 f: Bokstav f — utvalgte naturtyper",
+      "label": "DiBK veiledning SAK10 §6-4 f: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16440,7 +16440,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-g",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 g: Bokstav g — veg, vann, avløp",
+      "label": "DiBK veiledning SAK10 §6-4 g: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16450,7 +16450,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-h",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 h: Bokstav h — dispensasjon",
+      "label": "DiBK veiledning SAK10 §6-4 h: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16460,7 +16460,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-i",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 i: Bokstav i — naboforhold",
+      "label": "DiBK veiledning SAK10 §6-4 i: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16470,7 +16470,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 intro: Innledning — rammetillatelse, trinnvis søknad",
+      "label": "DiBK veiledning SAK10 §6-4 intro: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16480,7 +16480,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 ledd1: Første ledd — minimumskrav for rammetillatelse",
+      "label": "DiBK veiledning SAK10 §6-4 ledd1: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16490,7 +16490,7 @@
     {
       "id": "data:dibk-veil-sak10-6-4-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §6-4 ledd2: Andre ledd — ytterligere forhold, ansvar ved rammetillatelse",
+      "label": "DiBK veiledning SAK10 §6-4 ledd2: Rammetillatelse",
       "source": "https://www.dibk.no/regelverk/sak/2/6/6-4",
       "date": "2026-03-18",
       "status": "",
@@ -16550,7 +16550,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-a",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 a: Forhåndskonferanse — 2 uker (5 dager ved skade)",
+      "label": "DiBK veiledning SAK10 §7-1 a: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16560,7 +16560,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-b",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 b: Midlertidig brukstillatelse — 3 uker",
+      "label": "DiBK veiledning SAK10 §7-1 b: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16570,7 +16570,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-c",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 c: Klagesak kommunal forberedelse — 8 uker",
+      "label": "DiBK veiledning SAK10 §7-1 c: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16580,7 +16580,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-d",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 d: Klagesak klageinstans — 12 uker",
+      "label": "DiBK veiledning SAK10 §7-1 d: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16590,7 +16590,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-e",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 e: Utsatt iverksetting — 6 uker",
+      "label": "DiBK veiledning SAK10 §7-1 e: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16600,7 +16600,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-f",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 f: Refusjon — godkjenning og fastsetting — 6 uker",
+      "label": "DiBK veiledning SAK10 §7-1 f: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16610,7 +16610,7 @@
     {
       "id": "data:dibk-veil-sak10-7-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-1 intro: Innledning — tidsfrister for saksbehandling",
+      "label": "DiBK veiledning SAK10 §7-1 intro: Tidsfrister for kommunens og klageinstansens saksbehandling",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-1",
       "date": "2026-03-18",
       "status": "",
@@ -16620,7 +16620,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 intro: Innledning — fullstendig søknad, tidsfrister",
+      "label": "DiBK veiledning SAK10 §7-2 intro: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16630,7 +16630,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd1: Første ledd — friststart ved mottak, retting",
+      "label": "DiBK veiledning SAK10 §7-2 ledd1: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16640,7 +16640,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd2: Andre ledd — forhåndskonferanse frist",
+      "label": "DiBK veiledning SAK10 §7-2 ledd2: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16650,7 +16650,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd3: Tredje ledd — søknadsfrist, fullstendig søknad",
+      "label": "DiBK veiledning SAK10 §7-2 ledd3: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16660,7 +16660,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd4: Fjerde ledd — klagesak kommunal frist",
+      "label": "DiBK veiledning SAK10 §7-2 ledd4: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16670,7 +16670,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd5: Femte ledd — klageinstans frist",
+      "label": "DiBK veiledning SAK10 §7-2 ledd5: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16680,7 +16680,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd6: Sjette ledd — refusjon godkjenning § 18-8",
+      "label": "DiBK veiledning SAK10 §7-2 ledd6: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16690,7 +16690,7 @@
     {
       "id": "data:dibk-veil-sak10-7-2-ledd7",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §7-2 ledd7: Sjuende ledd — refusjon fastsetting § 18-9",
+      "label": "DiBK veiledning SAK10 §7-2 ledd7: Beregning av tidsfrister",
       "source": "https://www.dibk.no/regelverk/sak/2/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -16740,7 +16740,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-intro",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 intro: Innledning — ferdigstillelse av tiltak",
+      "label": "DiBK veiledning SAK10 §8-1 intro: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16750,7 +16750,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd1: Første ledd — ferdigattest, unntak a-c",
+      "label": "DiBK veiledning SAK10 §8-1 ledd1: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16760,7 +16760,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd2: Andre ledd — driftsfase dokumentasjon",
+      "label": "DiBK veiledning SAK10 §8-1 ledd2: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16770,7 +16770,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd3: Tredje ledd — midlertidig brukstillatelse",
+      "label": "DiBK veiledning SAK10 §8-1 ledd3: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16780,7 +16780,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd4: Fjerde ledd — gjennomføringsplan",
+      "label": "DiBK veiledning SAK10 §8-1 ledd4: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16790,7 +16790,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd5: Femte ledd — justeringer, oppdaterte tegninger",
+      "label": "DiBK veiledning SAK10 §8-1 ledd5: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16800,7 +16800,7 @@
     {
       "id": "data:dibk-veil-sak10-8-1-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning SAK10 §8-1 ledd6: Sjette ledd — ferdigattest eldre byggesaker (1998-2010)",
+      "label": "DiBK veiledning SAK10 §8-1 ledd6: Ferdigstillelse av tiltak",
       "source": "https://www.dibk.no/regelverk/sak/2/8/8-1",
       "date": "2026-03-18",
       "status": "",
@@ -16870,7 +16870,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 intro: Innledning — forskriftens anvendelse",
+      "label": "DiBK veiledning TEK17 §1-2 intro: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16880,7 +16880,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd1: Første ledd — driftsbygninger landbruk (a-g)",
+      "label": "DiBK veiledning TEK17 §1-2 ledd1: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16890,7 +16890,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd2: Andre ledd — fritidsbolig/liten bolig (a-g)",
+      "label": "DiBK veiledning TEK17 §1-2 ledd2: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16900,7 +16900,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd3: Tredje ledd — husvære seter/reindrift/skogsdrift",
+      "label": "DiBK veiledning TEK17 §1-2 ledd3: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16910,7 +16910,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd4: Fjerde ledd — konstruksjoner og anlegg",
+      "label": "DiBK veiledning TEK17 §1-2 ledd4: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16920,7 +16920,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd5: Femte ledd — midlertidige bygninger",
+      "label": "DiBK veiledning TEK17 §1-2 ledd5: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16930,7 +16930,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd6: Sjette ledd — studentboliger unntak",
+      "label": "DiBK veiledning TEK17 §1-2 ledd6: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16940,7 +16940,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd7",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd7: Sjuende ledd — andre studentboliger",
+      "label": "DiBK veiledning TEK17 §1-2 ledd7: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16950,7 +16950,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd8",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd8: Åttende ledd — bruksendring tilleggsdel↔hoveddel",
+      "label": "DiBK veiledning TEK17 §1-2 ledd8: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16960,7 +16960,7 @@
     {
       "id": "data:dibk-veil-tek17-1-2-ledd9",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-2 ledd9: Niende ledd — fritidsfartøy/husbåter",
+      "label": "DiBK veiledning TEK17 §1-2 ledd9: Forskriftens anvendelse på særskilte tiltak",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-2",
       "date": "2026-03-18",
       "status": "",
@@ -16970,7 +16970,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 a: Boenhet — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 a: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -16980,7 +16980,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 b: Byggverk — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 b: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -16990,7 +16990,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 c: Funksjonskrav — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 c: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17000,7 +17000,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 d: Gangatkomst — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 d: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17010,7 +17010,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 e: Hovedfunksjoner — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 e: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17020,7 +17020,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-f",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 f: Inngangsparti — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 f: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17030,7 +17030,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-g",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 g: Likeverdige standarder — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 g: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17040,7 +17040,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-h",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 h: Mellometasje — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 h: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17050,7 +17050,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-i",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 i: Opparbeidet uteareal — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 i: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17060,7 +17060,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 intro: Definisjoner — intro",
+      "label": "DiBK veiledning TEK17 §1-3 intro: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17070,7 +17070,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-j",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 j: Preakseptert ytelse — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 j: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17080,7 +17080,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-k",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 k: Produksjonsunderlag — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 k: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17090,7 +17090,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-l",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 l: Rom for varig opphold — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 l: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17100,7 +17100,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-m",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 m: Trinnfri — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 m: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17110,7 +17110,7 @@
     {
       "id": "data:dibk-veil-tek17-1-3-n",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §1-3 n: Ytelse — definisjon",
+      "label": "DiBK veiledning TEK17 §1-3 n: Definisjoner",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/1/1-3",
       "date": "2026-03-18",
       "status": "",
@@ -17180,7 +17180,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 intro: Innledning — aktive tiltak og standarder",
+      "label": "DiBK veiledning TEK17 §11-12 intro: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17190,7 +17190,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd1: Første ledd — brannslokkeanlegg generelt",
+      "label": "DiBK veiledning TEK17 §11-12 ledd1: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17200,7 +17200,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd1-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd1-a: Tiltak for å påvirke rømnings- og redningstider — ledd1-a",
+      "label": "DiBK veiledning TEK17 §11-12 ledd1-a: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17210,7 +17210,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd1-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd1-b: Tiltak for å påvirke rømnings- og redningstider — ledd1-b",
+      "label": "DiBK veiledning TEK17 §11-12 ledd1-b: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17220,7 +17220,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd1-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd1-c: Tiltak for å påvirke rømnings- og redningstider — ledd1-c",
+      "label": "DiBK veiledning TEK17 §11-12 ledd1-c: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17230,7 +17230,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd2: Andre ledd — brannalarmanlegg",
+      "label": "DiBK veiledning TEK17 §11-12 ledd2: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17240,7 +17240,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd2-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd2-a: Brannalarm — krav per brukstype",
+      "label": "DiBK veiledning TEK17 §11-12 ledd2-a: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17250,7 +17250,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd2-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd2-b: Brannalarm — varsling/behovsmelding",
+      "label": "DiBK veiledning TEK17 §11-12 ledd2-b: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17260,7 +17260,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd3: Tredje ledd — ledesystem",
+      "label": "DiBK veiledning TEK17 §11-12 ledd3: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17270,7 +17270,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd4: Fjerde ledd — slokkeutstyr",
+      "label": "DiBK veiledning TEK17 §11-12 ledd4: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17280,7 +17280,7 @@
     {
       "id": "data:dibk-veil-tek17-11-12-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-12 ledd5: Femte ledd — stigeledning",
+      "label": "DiBK veiledning TEK17 §11-12 ledd5: Tiltak for å påvirke rømnings- og redningstider",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-12",
       "date": "2026-03-18",
       "status": "",
@@ -17290,7 +17290,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd1: Første ledd — utgang sikkert sted, to rømningsveier",
+      "label": "DiBK veiledning TEK17 §11-13 ledd1: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17300,7 +17300,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd2: Andre ledd — RK4 ≤ 8 etasjer, ett trapperom",
+      "label": "DiBK veiledning TEK17 §11-13 ledd2: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17310,7 +17310,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd3: Tredje ledd — branncelle flere etasjer, rømningsvindu",
+      "label": "DiBK veiledning TEK17 §11-13 ledd3: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17320,7 +17320,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd4: Fjerde ledd — lave byggverk, rømningsvindu alternativ",
+      "label": "DiBK veiledning TEK17 §11-13 ledd4: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17330,7 +17330,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd5: Femte ledd — stort antall personer, to utganger",
+      "label": "DiBK veiledning TEK17 §11-13 ledd5: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17340,7 +17340,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd6: Sjette ledd — sporadisk opphold, utgang via annen",
+      "label": "DiBK veiledning TEK17 §11-13 ledd6: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17350,7 +17350,7 @@
     {
       "id": "data:dibk-veil-tek17-11-13-ledd7",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-13 ledd7: Sjuende ledd — dør til rømningsvei, låsesystem",
+      "label": "DiBK veiledning TEK17 §11-13 ledd7: Utgang fra branncelle",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-13",
       "date": "2026-03-18",
       "status": "",
@@ -17360,7 +17360,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd1: Første ledd — bredde, høyde, avstand, svalgang",
+      "label": "DiBK veiledning TEK17 §11-14 ledd1: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17370,7 +17370,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd2: Andre ledd — trapp over flere etasjer",
+      "label": "DiBK veiledning TEK17 §11-14 ledd2: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17380,7 +17380,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd3: Tredje ledd — to rømningsretninger, oppdeling",
+      "label": "DiBK veiledning TEK17 §11-14 ledd3: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17390,7 +17390,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd4: Fjerde ledd — hovedatkomst sikker rømning",
+      "label": "DiBK veiledning TEK17 §11-14 ledd4: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17400,7 +17400,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd5: Femte ledd — dør i rømningsvei, panikkbeslag",
+      "label": "DiBK veiledning TEK17 §11-14 ledd5: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17410,7 +17410,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd6: Sjette ledd — overbygget gård/gate, røykventilasjon",
+      "label": "DiBK veiledning TEK17 §11-14 ledd6: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17420,7 +17420,7 @@
     {
       "id": "data:dibk-veil-tek17-11-14-ledd7",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-14 ledd7: Sjuende ledd — heis og rulletrapp",
+      "label": "DiBK veiledning TEK17 §11-14 ledd7: Rømningsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iv/11-14",
       "date": "2026-03-18",
       "status": "",
@@ -17450,7 +17450,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 a: Tilrettelegging for rednings- og slokkemannskap — a",
+      "label": "DiBK veiledning TEK17 §11-17 a: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17460,7 +17460,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 b: Tilrettelegging for rednings- og slokkemannskap — b",
+      "label": "DiBK veiledning TEK17 §11-17 b: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17470,7 +17470,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 c: Tilrettelegging for rednings- og slokkemannskap — c",
+      "label": "DiBK veiledning TEK17 §11-17 c: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17480,7 +17480,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 d: Tilrettelegging for rednings- og slokkemannskap — d",
+      "label": "DiBK veiledning TEK17 §11-17 d: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17490,7 +17490,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 e: Tilrettelegging for rednings- og slokkemannskap — e",
+      "label": "DiBK veiledning TEK17 §11-17 e: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17500,7 +17500,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 intro: Tilrettelegging for rednings- og slokkemannskap — intro",
+      "label": "DiBK veiledning TEK17 §11-17 intro: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17510,7 +17510,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 ledd1: Første ledd — tilgjengelighet brannvesen",
+      "label": "DiBK veiledning TEK17 §11-17 ledd1: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17520,7 +17520,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 ledd2: Andre ledd — stigeadkomst",
+      "label": "DiBK veiledning TEK17 §11-17 ledd2: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17530,7 +17530,7 @@
     {
       "id": "data:dibk-veil-tek17-11-17-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-17 ledd3: Tilrettelegging for rednings- og slokkemannskap — ledd3",
+      "label": "DiBK veiledning TEK17 §11-17 ledd3: Tilrettelegging for rednings- og slokkemannskap",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/v/11-17",
       "date": "2026-03-18",
       "status": "",
@@ -17580,7 +17580,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd1: Første ledd — formål, forebygging brannspredning",
+      "label": "DiBK veiledning TEK17 §11-6 ledd1: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17590,7 +17590,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd2: Andre ledd — lave byggverk, 8 m avstand",
+      "label": "DiBK veiledning TEK17 §11-6 ledd2: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17600,7 +17600,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd3: Tredje ledd — bruttoareal begrensning",
+      "label": "DiBK veiledning TEK17 §11-6 ledd3: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17610,7 +17610,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd4: Fjerde ledd — høye byggverk, brannvegg",
+      "label": "DiBK veiledning TEK17 §11-6 ledd4: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17620,7 +17620,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd5: Femte ledd — brannvegg spesifikasjoner",
+      "label": "DiBK veiledning TEK17 §11-6 ledd5: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17630,7 +17630,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd6",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd6: Sjette ledd — særlig stor brannfare",
+      "label": "DiBK veiledning TEK17 §11-6 ledd6: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17640,7 +17640,7 @@
     {
       "id": "data:dibk-veil-tek17-11-6-ledd7",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-6 ledd7: Sjuende ledd — campingplasser",
+      "label": "DiBK veiledning TEK17 §11-6 ledd7: Tiltak mot brannspredning mellom byggverk",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-6",
       "date": "2026-03-18",
       "status": "",
@@ -17660,7 +17660,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 a: Brannceller — a",
+      "label": "DiBK veiledning TEK17 §11-8 a: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17670,7 +17670,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 b: Brannceller — b",
+      "label": "DiBK veiledning TEK17 §11-8 b: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17680,7 +17680,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 c: Brannceller — c",
+      "label": "DiBK veiledning TEK17 §11-8 c: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17690,7 +17690,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 d: Brannceller — d",
+      "label": "DiBK veiledning TEK17 §11-8 d: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17700,7 +17700,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 e: Brannceller — e",
+      "label": "DiBK veiledning TEK17 §11-8 e: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17710,7 +17710,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-f",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 f: Brannceller — f",
+      "label": "DiBK veiledning TEK17 §11-8 f: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17720,7 +17720,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-g",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 g: Brannceller — g",
+      "label": "DiBK veiledning TEK17 §11-8 g: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17730,7 +17730,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-h",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 h: Brannceller — h",
+      "label": "DiBK veiledning TEK17 §11-8 h: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17740,7 +17740,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-i",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 i: Brannceller — i",
+      "label": "DiBK veiledning TEK17 §11-8 i: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17750,7 +17750,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 intro: Brannceller — intro",
+      "label": "DiBK veiledning TEK17 §11-8 intro: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17760,7 +17760,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-j",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 j: Brannceller — j",
+      "label": "DiBK veiledning TEK17 §11-8 j: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17770,7 +17770,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-k",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 k: Brannceller — k",
+      "label": "DiBK veiledning TEK17 §11-8 k: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17780,7 +17780,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-l",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 l: Brannceller — l",
+      "label": "DiBK veiledning TEK17 §11-8 l: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17790,7 +17790,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 ledd1: Første ledd — oppdeling i brannceller",
+      "label": "DiBK veiledning TEK17 §11-8 ledd1: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17800,7 +17800,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 ledd2: Andre ledd — areal/brannmotstand",
+      "label": "DiBK veiledning TEK17 §11-8 ledd2: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17810,7 +17810,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-m",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 m: Brannceller — m",
+      "label": "DiBK veiledning TEK17 §11-8 m: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17820,7 +17820,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-n",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 n: Brannceller — n",
+      "label": "DiBK veiledning TEK17 §11-8 n: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17830,7 +17830,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-o",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 o: Brannceller — o",
+      "label": "DiBK veiledning TEK17 §11-8 o: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17840,7 +17840,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-p",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 p: Brannceller — p",
+      "label": "DiBK veiledning TEK17 §11-8 p: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17850,7 +17850,7 @@
     {
       "id": "data:dibk-veil-tek17-11-8-q",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-8 q: Brannceller — q",
+      "label": "DiBK veiledning TEK17 §11-8 q: Brannceller",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-8",
       "date": "2026-03-18",
       "status": "",
@@ -17860,7 +17860,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 a: Materialer og produkters egenskaper ved brann — a",
+      "label": "DiBK veiledning TEK17 §11-9 a: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17870,7 +17870,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 b: Materialer og produkters egenskaper ved brann — b",
+      "label": "DiBK veiledning TEK17 §11-9 b: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17880,7 +17880,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 c: Materialer og produkters egenskaper ved brann — c",
+      "label": "DiBK veiledning TEK17 §11-9 c: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17890,7 +17890,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 d: Materialer og produkters egenskaper ved brann — d",
+      "label": "DiBK veiledning TEK17 §11-9 d: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17900,7 +17900,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 e: Materialer og produkters egenskaper ved brann — e",
+      "label": "DiBK veiledning TEK17 §11-9 e: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17910,7 +17910,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-f",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 f: Materialer og produkters egenskaper ved brann — f",
+      "label": "DiBK veiledning TEK17 §11-9 f: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17920,7 +17920,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 intro: Materialer og produkters egenskaper ved brann — intro",
+      "label": "DiBK veiledning TEK17 §11-9 intro: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17930,7 +17930,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 ledd1: Første ledd — brannoppståelse og -spredning",
+      "label": "DiBK veiledning TEK17 §11-9 ledd1: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -17940,7 +17940,7 @@
     {
       "id": "data:dibk-veil-tek17-11-9-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §11-9 ledd2: Andre ledd — materialer antennelse/varmeavgivelse",
+      "label": "DiBK veiledning TEK17 §11-9 ledd2: Materialer og produkters egenskaper ved brann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/11/iii/11-9",
       "date": "2026-03-18",
       "status": "",
@@ -18090,7 +18090,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd1: Første ledd — sikker/brukbar ferdsel",
+      "label": "DiBK veiledning TEK17 §12-6 ledd1: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18100,7 +18100,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd2: Andre ledd — orientering/skilting",
+      "label": "DiBK veiledning TEK17 §12-6 ledd2: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18110,7 +18110,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd3: Tredje ledd — krav til trapp",
+      "label": "DiBK veiledning TEK17 §12-6 ledd3: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18120,7 +18120,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd4: Fjerde ledd — krav til rampe",
+      "label": "DiBK veiledning TEK17 §12-6 ledd4: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18130,7 +18130,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd5-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd5-a: Femte ledd bokstav a — trinnfritt",
+      "label": "DiBK veiledning TEK17 §12-6 ledd5-a: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18140,7 +18140,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd5-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd5-b: Femte ledd bokstav b — heis",
+      "label": "DiBK veiledning TEK17 §12-6 ledd5-b: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18150,7 +18150,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-b: Sjette ledd bokstav b — korridor bredde/takhøyde",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-b: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18160,7 +18160,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-c: Sjette ledd bokstav c — luminanskontrast",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-c: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18170,7 +18170,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-d: Sjette ledd bokstav d — håndlister trapp",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-d: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18180,7 +18180,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-e: Sjette ledd bokstav e — markering trapp",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-e: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18190,7 +18190,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-f",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-f: Sjette ledd bokstav f — rampe stigning",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-f: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18200,7 +18200,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-g",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-g: Sjette ledd bokstav g — rampe håndlister",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-g: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18210,7 +18210,7 @@
     {
       "id": "data:dibk-veil-tek17-12-6-ledd6-h",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §12-6 ledd6-h: Sjette ledd bokstav h — rampe markering",
+      "label": "DiBK veiledning TEK17 §12-6 ledd6-h: Kommunikasjonsvei",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/12/ii/12-6",
       "date": "2026-03-18",
       "status": "",
@@ -18590,7 +18590,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd1: Første ledd — overvann, 100-års nedbør, treleddsstrategi",
+      "label": "DiBK veiledning TEK17 §15-8 ledd1: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18600,7 +18600,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd2: Andre ledd — drensvann, lokal håndtering",
+      "label": "DiBK veiledning TEK17 §15-8 ledd2: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18610,7 +18610,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd3: Tredje ledd — oversvømmelsesvern, overtrykk",
+      "label": "DiBK veiledning TEK17 §15-8 ledd3: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18620,7 +18620,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-a: Fjerde ledd bokstav a — dimensjonering avløpsvann",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-a: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18630,7 +18630,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-b: Fjerde ledd bokstav b — driftssikkerhet, vedlikehold",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-b: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18640,7 +18640,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-c: Fjerde ledd bokstav c — selvrensing, inspeksjon",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-c: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18650,7 +18650,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-d",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-d: Fjerde ledd bokstav d — belastning, kjemisk",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-d: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18660,7 +18660,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-e",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-e: Fjerde ledd bokstav e — frostskader",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-e: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18670,7 +18670,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd4-f",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd4-f: Fjerde ledd bokstav f — tetthet",
+      "label": "DiBK veiledning TEK17 §15-8 ledd4-f: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18680,7 +18680,7 @@
     {
       "id": "data:dibk-veil-tek17-15-8-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §15-8 ledd5: Femte ledd — ubrukt stikkledning, frakobling",
+      "label": "DiBK veiledning TEK17 §15-8 ledd5: Utvendig avløpsanlegg med ledningsnett. Overvann og drensvann",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/15/iii/15-8",
       "date": "2026-03-18",
       "status": "",
@@ -18820,7 +18820,7 @@
     {
       "id": "data:dibk-veil-tek17-2-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §2-2 intro: Innledning — funksjonskrav vs ytelseskrav",
+      "label": "DiBK veiledning TEK17 §2-2 intro: Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
       "date": "2026-03-18",
       "status": "",
@@ -18830,7 +18830,7 @@
     {
       "id": "data:dibk-veil-tek17-2-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §2-2 ledd1: Første ledd — ytelseskrav skal oppfylles",
+      "label": "DiBK veiledning TEK17 §2-2 ledd1: Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
       "date": "2026-03-18",
       "status": "",
@@ -18840,7 +18840,7 @@
     {
       "id": "data:dibk-veil-tek17-2-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §2-2 ledd2: Andre ledd — preaksepterte ytelser eller analyse",
+      "label": "DiBK veiledning TEK17 §2-2 ledd2: Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
       "date": "2026-03-18",
       "status": "",
@@ -18850,7 +18850,7 @@
     {
       "id": "data:dibk-veil-tek17-2-2-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §2-2 ledd3: Tredje ledd — analysemetode, sikkerhetsmarginer",
+      "label": "DiBK veiledning TEK17 §2-2 ledd3: Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
       "date": "2026-03-18",
       "status": "",
@@ -18860,7 +18860,7 @@
     {
       "id": "data:dibk-veil-tek17-2-2-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §2-2 ledd4: Fjerde ledd — samlet oversikt for detaljprosjektering",
+      "label": "DiBK veiledning TEK17 §2-2 ledd4: Dokumentasjon for oppfyllelse av funksjonskrav. Underlag for detaljprosjektering",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/2/2-2",
       "date": "2026-03-18",
       "status": "",
@@ -18950,7 +18950,7 @@
     {
       "id": "data:dibk-veil-tek17-5-4-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §5-4 ledd1: Første ledd — BRA for tomt, m²-BRA",
+      "label": "DiBK veiledning TEK17 §5-4 ledd1: Bruksareal (BRA)",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -18960,7 +18960,7 @@
     {
       "id": "data:dibk-veil-tek17-5-4-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §5-4 ledd2: Andre ledd — beregning NS 3940, parkeringsareal",
+      "label": "DiBK veiledning TEK17 §5-4 ledd2: Bruksareal (BRA)",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -18970,7 +18970,7 @@
     {
       "id": "data:dibk-veil-tek17-5-4-ledd2-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §5-4 ledd2-a: Bokstav a — etasjehøyde over 3 m, tenkte plan",
+      "label": "DiBK veiledning TEK17 §5-4 ledd2-a: Bruksareal (BRA)",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -18980,7 +18980,7 @@
     {
       "id": "data:dibk-veil-tek17-5-4-ledd2-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §5-4 ledd2-b: Bokstav b — bruksareal under terreng",
+      "label": "DiBK veiledning TEK17 §5-4 ledd2-b: Bruksareal (BRA)",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -18990,7 +18990,7 @@
     {
       "id": "data:dibk-veil-tek17-5-4-ledd2-c",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §5-4 ledd2-c: Bokstav c — energiberegning, uten tenkte plan",
+      "label": "DiBK veiledning TEK17 §5-4 ledd2-c: Bruksareal (BRA)",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/5/5-4",
       "date": "2026-03-18",
       "status": "",
@@ -19110,7 +19110,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 intro: Innledning — flom og stormflo, sikkerhetsklasser",
+      "label": "DiBK veiledning TEK17 §7-2 intro: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19120,7 +19120,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd1: Første ledd — nasjonal beredskap",
+      "label": "DiBK veiledning TEK17 §7-2 ledd1: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19130,7 +19130,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd2: Andre ledd — sikkerhetsklasser F1/F2/F3",
+      "label": "DiBK veiledning TEK17 §7-2 ledd2: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19140,7 +19140,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd3: Tredje ledd — stormflo",
+      "label": "DiBK veiledning TEK17 §7-2 ledd3: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19150,7 +19150,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd4: Fjerde ledd — kartlegging/dokumentasjon",
+      "label": "DiBK veiledning TEK17 §7-2 ledd4: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19160,7 +19160,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd5",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd5: Femte ledd — sikringstiltak generelt",
+      "label": "DiBK veiledning TEK17 §7-2 ledd5: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19170,7 +19170,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd5-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd5-a: Femte ledd bokstav a — laveste gulvnivå",
+      "label": "DiBK veiledning TEK17 §7-2 ledd5-a: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19180,7 +19180,7 @@
     {
       "id": "data:dibk-veil-tek17-7-2-ledd5-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-2 ledd5-b: Femte ledd bokstav b — ingen vesentlig skade",
+      "label": "DiBK veiledning TEK17 §7-2 ledd5-b: Sikkerhet mot flom og stormflo",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-2",
       "date": "2026-03-18",
       "status": "",
@@ -19190,7 +19190,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-intro",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 intro: Innledning — skred, sikkerhetsklasser, kartlegging",
+      "label": "DiBK veiledning TEK17 §7-3 intro: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19200,7 +19200,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 ledd1: Første ledd — nasjonal beredskap",
+      "label": "DiBK veiledning TEK17 §7-3 ledd1: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19210,7 +19210,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 ledd2: Andre ledd — sikkerhetsklasser S1/S2/S3",
+      "label": "DiBK veiledning TEK17 §7-3 ledd2: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19220,7 +19220,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 ledd3: Tredje ledd — sikringstiltak",
+      "label": "DiBK veiledning TEK17 §7-3 ledd3: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19230,7 +19230,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-ledd3-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 ledd3-a: Tredje ledd bokstav a — restskredfare",
+      "label": "DiBK veiledning TEK17 §7-3 ledd3-a: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19240,7 +19240,7 @@
     {
       "id": "data:dibk-veil-tek17-7-3-ledd3-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-3 ledd3-b: Tredje ledd bokstav b — bygning tåler skredlast",
+      "label": "DiBK veiledning TEK17 §7-3 ledd3-b: Sikkerhet mot skred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-3",
       "date": "2026-03-18",
       "status": "",
@@ -19250,7 +19250,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-a",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 a: Bokstav a — arealplan, alternative areal, samfunnsmessig betydning",
+      "label": "DiBK veiledning TEK17 §7-4 a: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -19260,7 +19260,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-b",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 b: Bokstav b — beredskapssystem, overvåking, varsling, evakuering",
+      "label": "DiBK veiledning TEK17 §7-4 b: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -19270,7 +19270,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-ledd1",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 ledd1: Første ledd — vilkår for utbygging i fareområde",
+      "label": "DiBK veiledning TEK17 §7-4 ledd1: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -19280,7 +19280,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-ledd2",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 ledd2: Andre ledd — forenklet prosedyre (≤1/1000 sannsynlighet)",
+      "label": "DiBK veiledning TEK17 §7-4 ledd2: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -19290,7 +19290,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-ledd3",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 ledd3: Tredje ledd — mindre tilbygg/påbygg eksisterende byggverk",
+      "label": "DiBK veiledning TEK17 §7-4 ledd3: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -19300,7 +19300,7 @@
     {
       "id": "data:dibk-veil-tek17-7-4-ledd4",
       "type": "guidance",
-      "label": "DiBK veiledning TEK17 §7-4 ledd4: Fjerde ledd — midlertidige brakkerigger",
+      "label": "DiBK veiledning TEK17 §7-4 ledd4: Unntaksbestemmelse for utbygging i områder med fare for fjellskred og flodbølge som følge av fjellskred",
       "source": "https://www.dibk.no/regelverk/byggteknisk-forskrift-tek17/7/7-4",
       "date": "2026-03-18",
       "status": "",
@@ -34377,6 +34377,20 @@
       "content_path": "data/forarbeider/prop-110-l-2016-2017.md",
       "document_type": "prop-l",
       "parliament_session": "2016-2017"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) - Endringer i plan- og bygningsloven og matrikkellova (nye virkemidler ved fortetting og transformasjon, grunneierfinansiering av infrastruktur mv.)\n",
+      "short_title": "Prop. 115 L (2024-2025)",
+      "summary": "Proposisjonen innforer nye virkemidler for fortetting og transformasjon i byer og tettsteder, et nytt system for grunneierfinansiering av infrastruktur, og en ny sakstype for eiendomsomforming. Endrer ca. 48 bestemmelser i pbl og 8 i matrikkellova. Hovedgrep: (1) Ny hensynssone § 11-8 a med krav til felles planlegging, samarbeid og omradeutviklingsstrategi. (2) Nytt kapittel 12 A med grunneierfinansiering av infrastruktur gjennom kostnadsbidrag per m2 BRA, varighet inntil 30 ar. (3) Ny § 12 A-13 om frivillig finansiering av flytting av eksisterende infrastruktur. (4) Ny § 15 a i matrikkellova om matrikkelomforming - samlet eiendomsomforming i en sak. (5) Reviderte regler om utbyggingsavtaler §§ 17-1 til 17-7. (6) Ny § 16-5 a om grunneiers ekspropriasjonsrett for infrastruktur. Vedtatt 16. juni 2025 (lov 2025-06-20 nr. 93), i kraft 1. juli 2025 (matrikkelomforming utsatt).\n",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "Prop. 115 L 2024-2025 - Nye virkemidler ved fortetting og transformasjon, grunneierfinansiering av infrastruktur mv. Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes pa regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/. Vedtatt 16. juni 2025 Lovvedtak 129, sanksjonert 20. juni 2025 lov 2025-06-20 nr. 93. Bakgrunn Prop. 115 L 2024-2025 ble fremmet av Kommunal- og distriktsdepartementet som del av regjeringens boligsatsing med mal om 130 000 nye boliger innen 2030. Proposisjonen er den storste endringen av plan- og bygningslovens gjennomforingsbestemmelser siden lovens vedtakelse i 2008. Problemet loven adresserer Utbygging i byer og tettsteder skjer i okende grad som fortetting og transformasjon i allerede bebygde omrader, ikke pa ubebygd mark. Plan- og bygningsloven har ikke holdt tritt med denne utviklingen. Planlegging og gjennomforing av utbygging i bebygde omrader er komplekst og krever koordinering mellom mange aktorer - grunneiere, utbyggere, kommunen, statlige og regionale myndigheter, beboere og infrastruktureiere. Hovedutfordringene loven soker a lose: - Manglende verktoy for helhetlig omradeplanlegging og koordinert gjennomforing - Uforutsigbar og langvarig infrastrukturfinansiering gjennom forhandlingsbaserte utbyggingsavtaler - Gratispassasjerproblemer der tidlige utbyggere baerer uforholdsmessig store infrastrukturkostnader - Fragmentert eiendomsomforming som krever mange enkelttransaksjoner [...] rfinansiering | | § 16-2 | Tilpasning ekspropriasjon | | § 16-5 a ny | Grunneiers ekspropriasjonsrett | | §§ 17-1 til 17-7 | Reviderte utbyggingsavtaleregler | | § 18-1 | Tilpasning opparbeidelsesplikt | | § 18-13 ny | Utelukkelse av dobbel plikt | | § 19-1 | Samlet dispensasjonsforbud | | § 20-1, 20-4, 20-5 | Tilpasning soknadsplikt for infrastruktur | | § 21-2, 21-4 | Tilpasning soknadsbehandling | | § 26-1 | Presisering eiendomsdeling/matrikkelomforming | | § 33-1 | Arkeologikostnader i gebyrregulativ | Matrikkellova | Bestemmelse | Endring | |-------------|---------| | § 6 | Tilpasning for matrikkelomforming | | § 10 | Tilpasning soknadsbehandling | | § 15 a ny | Matrikkelomforming | | § 24 | Tilpasning grensejustering | | § 26 | Presisering om forskriftshjemmel | | § 33 | Tilpasning ferdigstilling | | § 34 | Tilpasning registrering | | § 41 | Presisering om fylkeskommunale oppmaalingsarbeider | Okonomiske og administrative konsekvenser Departementets anslag: - Implementeringskostnader: ca. 10 millioner kr for kommunal tilpasning - Om lag 1/3 av kommunene forventes a ta ordningen i bruk - Anslatt 8 klagesaker per ar til statsforvalteren ca. 6 arbeidsdager per sak - Forventet positiv samfunnsokonomisk effekt: redusert forhandlingstid, raskere utbygging, okt investorforutsigbarhet og bedre infrastrukturkoordinering Ikrafttredelse av matrikkelomforming forutsetter systemtilpasninger i matrikkelen og tinglysningssystemet. Det ma ogsaa fastsettes utfyllende forskrifter.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
     },
     {
       "id": "data:prop-122-l-2009-2010",
@@ -71920,6 +71934,201 @@
       ]
     },
     {
+      "id": "he:data:prop-115-l-2024-2025",
+      "document": "data:prop-115-l-2024-2025",
+      "sections": [
+        {
+          "id": "lov:pbl§1-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§18-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§21-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§4-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§6-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§5-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§7-2",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:hensynssone",
+        "tema:infrastruktur-tilknytning",
+        "tema:rekkefolgekrav",
+        "tema:dispensasjon",
+        "tema:bruksendring",
+        "tema:eksisterende-byggverk",
+        "tema:fradeling",
+        "tema:igangsettingstillatelse",
+        "tema:kommuneplan",
+        "tema:medvirkning",
+        "tema:rammetillatelse",
+        "tema:reguleringsplan",
+        "tema:statlig-planlegging"
+      ],
+      "concepts": [
+        "begrep:bra",
+        "begrep:fortetting",
+        "begrep:forurenset-grunn",
+        "begrep:grensejustering",
+        "begrep:klage",
+        "begrep:kumulering",
+        "begrep:overvann",
+        "begrep:refusjon",
+        "begrep:tilgjengelighet",
+        "begrep:tomtegrense",
+        "begrep:utbyggingsavtale",
+        "begrep:vesentlig-endring"
+      ]
+    },
+    {
       "id": "he:data:prop-122-l-2009-2010",
       "document": "data:prop-122-l-2009-2010",
       "sections": [
@@ -87722,6 +87931,7 @@
     ],
     "lov:pbl§1-3": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-5049-8",
@@ -87919,6 +88129,7 @@
     ],
     "lov:pbl§11-10": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-2137",
@@ -88035,6 +88246,7 @@
       "data:h-6-18-kystnaere-sjoomraader",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:prop-169-l-2020-2021",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
@@ -88048,6 +88260,7 @@
       "data:h-07-97-estetikk",
       "data:lb-2019-43891",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:prop-64-l-2020-2021",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
@@ -88078,6 +88291,7 @@
     "lov:pbl§12-1": [
       "data:hr-2015-1092-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2000-1066",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-2137",
@@ -88122,6 +88336,7 @@
     "lov:pbl§12-11": [
       "data:lb-2017-95137",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2012-3160",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498",
@@ -88150,6 +88365,7 @@
       "data:lg-2019-140082",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:rt-2005-18",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2024-24-969",
@@ -88256,6 +88472,7 @@
       "data:hr-2022-718-a",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:prop-64-l-2020-2021",
       "data:rt-2008-362",
       "data:rt-2011-228",
@@ -88289,6 +88506,7 @@
     "lov:pbl§12-8": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-9": [
@@ -88390,6 +88608,7 @@
       "data:h-14-02-ekspropriasjon",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2023-23-5906-2",
       "dok:data:sak10-id2978090",
       "dok:data:somb-2011-40",
@@ -88409,6 +88628,7 @@
     ],
     "lov:pbl§16-5": [
       "data:h-14-02-ekspropriasjon",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:somb-2011-1557b",
@@ -88418,11 +88638,13 @@
       "data:h-05-02-utbyggingsavtaler",
       "data:hr-2021-2364-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2021-21-3943"
     ],
     "lov:pbl§17-2": [
       "data:h-05-02-utbyggingsavtaler",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2017-17-1557-2",
       "dok:data:kdd-2022-22-735-2",
@@ -88446,20 +88668,30 @@
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
     "lov:pbl§17-4": [
       "data:h-05-02-utbyggingsavtaler",
+      "data:prop-115-l-2024-2025",
       "dok:data:somb-2009-2897"
     ],
     "lov:pbl§17-5": [
-      "data:h-05-02-utbyggingsavtaler"
+      "data:h-05-02-utbyggingsavtaler",
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§17-6": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§17-7": [
+      "data:prop-115-l-2024-2025"
     ],
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
       "data:hr-2024-2308-a",
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2016-16-2408-2",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:kdd-2020-20-3814-4",
@@ -88475,6 +88707,9 @@
       "dok:data:somb-2012-2705",
       "dok:data:somb-2014-314",
       "dok:data:somb-2018-3058"
+    ],
+    "lov:pbl§18-13": [
+      "data:prop-115-l-2024-2025"
     ],
     "lov:pbl§18-2": [
       "data:h-01-06-opparbeidelse",
@@ -88513,6 +88748,7 @@
       "data:h-6-18-kystnaere-sjoomraader",
       "data:h-8-15-avstandskrav",
       "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-115-l-2024-2025",
       "data:prop-169-l-2020-2021",
       "data:rt-2007-257",
       "data:spr-strandsonen",
@@ -88554,6 +88790,7 @@
       "data:ot-prp-32-2007-2008-dispensasjon",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
       "data:prop-169-l-2020-2021",
       "data:prop-64-l-2020-2021",
       "data:prop-99-l-2013-2014",
@@ -88760,6 +88997,7 @@
       "data:lf-2024-88140",
       "data:ot-prp-32-2007-2008-plandelen",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "data:prop-122-l-2009-2010",
       "data:prop-64-l-2020-2021",
       "data:prop-99-l-2013-2014",
@@ -89034,6 +89272,7 @@
     "lov:pbl§20-4": [
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "data:prop-122-l-2009-2010",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2014-14-5428-2",
@@ -89066,6 +89305,7 @@
       "data:h-1-10-byggesaksdelen",
       "data:h-4-21-ladepunkter",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2008-08-2303-11",
       "dok:data:kdd-2014-14-1518-7",
@@ -89185,6 +89425,7 @@
       "data:h-13-03-tidsfrister",
       "data:h-13-04-tidsfrister-sanksjoner",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2010-1766d3fd",
       "dok:data:kdd-2012-12-5919",
@@ -89241,6 +89482,7 @@
       "data:h-17-92-klage-utsatt-iverksetting",
       "data:hr-2025-1840-a",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "data:prop-122-l-2009-2010",
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2011-11-1082-2",
@@ -89584,6 +89826,7 @@
     "lov:pbl§26-1": [
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2010-1766d3fd",
       "dok:data:kdd-2011-11-988-2",
       "dok:data:kdd-2014-14-1518-7",
@@ -89984,6 +90227,7 @@
     ],
     "lov:pbl§3-1": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-1813-9",
       "dok:data:kdd-2024-24-969",
@@ -90344,6 +90588,7 @@
       "dok:data:kdd-2020-20-4795-3"
     ],
     "lov:pbl§33-1": [
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-4385-2",
       "dok:data:kdd-2015-15-1054-2",
@@ -90411,6 +90656,7 @@
     ],
     "lov:pbl§4-2": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "data:rt-2007-281",
       "dok:data:kdd-2012-12-1894-5",
       "dok:data:kdd-2014-14-1269-3",
@@ -90525,6 +90771,7 @@
     ],
     "lov:pbl§6-4": [
       "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2013-13-1705-2",
       "dok:data:kdd-2017-17-5042-2",

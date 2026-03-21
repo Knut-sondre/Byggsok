@@ -2,42 +2,42 @@
   "generated": "2026-03-21",
   "hypergraph_generated": "2026-03-21",
   "hypergraph_stats": {
-    "total_nodes": 2329,
-    "hyperedges": 1460,
+    "total_nodes": 2330,
+    "hyperedges": 1461,
     "themes": 53,
     "concepts": 90
   },
   "summary": {
     "total_sections": 489,
-    "orphaned": 39,
-    "orphaned_pct": 8.0,
-    "under_connected": 172,
-    "moderate": 77,
-    "well_covered": 201,
-    "orphaned_with_full_text": 39,
-    "orphaned_with_xrefs": 12,
+    "orphaned": 36,
+    "orphaned_pct": 7.4,
+    "under_connected": 175,
+    "moderate": 76,
+    "well_covered": 202,
+    "orphaned_with_full_text": 36,
+    "orphaned_with_xrefs": 11,
     "inconsistencies": 101,
-    "suggested_theme_count": 67,
-    "suggested_concept_count": 14
+    "suggested_theme_count": 65,
+    "suggested_concept_count": 11
   },
   "eckhoff": {
-    "avg_depth": 3.24,
-    "sections_with_3plus": 299,
-    "sections_with_3plus_pct": 61.1,
+    "avg_depth": 3.25,
+    "sections_with_3plus": 302,
+    "sections_with_3plus_pct": 61.8,
     "depth_distribution": {
       "0": 7,
-      "1": 59,
-      "2": 124,
-      "3": 104,
-      "4": 75,
-      "5": 68,
+      "1": 58,
+      "2": 122,
+      "3": 105,
+      "4": 76,
+      "5": 69,
       "6": 40,
       "7": 12
     },
     "type_coverage": {
       "law_text": 265,
       "regulation_text": 275,
-      "preparatory_work": 265,
+      "preparatory_work": 272,
       "court_ruling": 82,
       "document": 295,
       "circular": 124,
@@ -47,11 +47,11 @@
   "by_law": {
     "pbl": {
       "total": 252,
-      "orphaned": 33,
-      "under_connected": 49,
-      "moderate": 47,
-      "well_covered": 123,
-      "coverage_pct": 86.9
+      "orphaned": 30,
+      "under_connected": 52,
+      "moderate": 46,
+      "well_covered": 124,
+      "coverage_pct": 88.1
     },
     "sak10": {
       "total": 104,
@@ -216,30 +216,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§17-6",
-      "label": "pbl. § 17-6",
-      "title": "Saksbehandling, offentlighet og klage",
-      "law": "pbl",
-      "chapter": "17",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§17-7",
-      "label": "pbl. § 17-7",
-      "title": "Forskrifter",
-      "law": "pbl",
-      "chapter": "17",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:pbl§18-10",
       "label": "pbl. § 18-10",
       "title": "Foreløpig beregning av refusjonsandel",
@@ -255,18 +231,6 @@
       "id": "lov:pbl§18-11",
       "label": "pbl. § 18-11",
       "title": "Forskrift",
-      "law": "pbl",
-      "chapter": "18",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§18-13",
-      "label": "pbl. § 18-13",
-      "title": "Infrastruktur med krav om grunneierfinansiering",
       "law": "pbl",
       "chapter": "18",
       "edge_count": 0,
@@ -727,9 +691,33 @@
       "title": "Forskrift",
       "law": "pbl",
       "chapter": "17",
+      "edge_count": 2,
+      "theme_count": 14,
+      "concept_count": 14,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-6",
+      "label": "pbl. § 17-6",
+      "title": "Saksbehandling, offentlighet og klage",
+      "law": "pbl",
+      "chapter": "17",
       "edge_count": 1,
-      "theme_count": 4,
-      "concept_count": 3,
+      "theme_count": 13,
+      "concept_count": 12,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§17-7",
+      "label": "pbl. § 17-7",
+      "title": "Forskrifter",
+      "law": "pbl",
+      "chapter": "17",
+      "edge_count": 1,
+      "theme_count": 13,
+      "concept_count": 12,
       "has_full_text": true,
       "has_documents": false
     },
@@ -742,6 +730,18 @@
       "edge_count": 1,
       "theme_count": 0,
       "concept_count": 1,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§18-13",
+      "label": "pbl. § 18-13",
+      "title": "Infrastruktur med krav om grunneierfinansiering",
+      "law": "pbl",
+      "chapter": "18",
+      "edge_count": 1,
+      "theme_count": 13,
+      "concept_count": 12,
       "has_full_text": true,
       "has_documents": false
     },
@@ -3542,14 +3542,8 @@
     "lov:pbl§16-8": [
       "reguleringsplan"
     ],
-    "lov:pbl§17-6": [
-      "medvirkning"
-    ],
     "lov:pbl§18-10": [
       "midlertidige-tiltak"
-    ],
-    "lov:pbl§18-13": [
-      "infrastruktur-tilknytning"
     ],
     "lov:pbl§18-4": [
       "saksbehandling"
@@ -3758,16 +3752,7 @@
     "lov:pbl§16-6": [
       "begrep:byggetillatelse"
     ],
-    "lov:pbl§17-6": [
-      "begrep:utbyggingsavtale"
-    ],
-    "lov:pbl§17-7": [
-      "begrep:utbyggingsavtale"
-    ],
     "lov:pbl§18-11": [
-      "begrep:refusjon"
-    ],
-    "lov:pbl§18-13": [
       "begrep:refusjon"
     ],
     "lov:pbl§2-4": [
