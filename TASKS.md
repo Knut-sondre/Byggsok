@@ -400,6 +400,48 @@ Samme som TEK17, men for byggesaksforskriften.
   3 mangler (§1-5 fartøy, §14-9/§14-10 opphevet) — forventet.
   Effektivt 100% komplett.
 
+### Prioritet 7: Kart- og planforskriften (underformål) [Middels arbeid, høy impact]
+
+Kart- og planforskriften (vedlegg I og II) definerer den **uttømmende listen
+av underformål** som kan brukes i reguleringsplan og kommuneplan. Uten denne
+mangler systemet presise grenser mellom underformål — som er avgjørende for
+spørsmål om bruksendring, dispensasjon og arealformål.
+
+- **Kilde:** Lovdata: [Forskrift 2025-01-20-52](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52)
+  - [Vedlegg I — Arealformål i reguleringsplan](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/vedleggI)
+  - [Vedlegg II — Arealformål i kommuneplanens arealdel](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_7)
+  - [Vedlegg III — Hensynssoner](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_8)
+  - Veiledning: [regjeringen.no](https://www.regjeringen.no/no/dokumenter/veiledning-til-forskrift-om-kart-stedfestet-informasjon-arealformal-og-digitalt-planregister/id2628439/)
+- **Endelig plassering:** `data/forskrift/kart-og-planforskriften/` (vedlegg som separate filer)
+- **Status:** Ikke startet
+- **Impact:** Presise underformål-definisjoner for alle arealformål-spørsmål
+
+**Lovhjemler forskriften bør tagges til:**
+
+| Forskriftsvedlegg | PBL-hjemmel | Tema |
+|---|---|---|
+| Vedlegg I (reguleringsplan-formål) | **§ 12-5** (arealformål reguleringsplan) | Hjemmelsbestemmelse — forskriften utfyller § 12-5 |
+| Vedlegg I | **§ 12-7** (bestemmelser i reguleringsplan) | Reguleringsbestemmelser som styrer bruk innenfor formål |
+| Vedlegg II (kommuneplan-formål) | **§ 11-7** (arealformål kommuneplan) | Hjemmelsbestemmelse — forskriften utfyller § 11-7 |
+| Vedlegg II | **§ 11-9** (generelle bestemmelser arealdel) | Bestemmelser som klargjør arealbruk |
+| Vedlegg II | **§ 11-10** (bestemmelser til arealformål) | Bestemmelser til formål nr. 1-4 |
+| Vedlegg II | **§ 11-11** (bestemmelser til LNFR/sjø) | Bestemmelser til formål nr. 5-6 |
+| Vedlegg III (hensynssoner) | **§ 11-8** (hensynssoner kommuneplan) | Hensynssoner |
+| Vedlegg III | **§ 12-6** (hensynssoner reguleringsplan) | Hensynssoner |
+| Generelt | **§ 19-2** (dispensasjon) | Grenseoverskridelse mellom formål krever dispensasjon |
+| Generelt | **§ 20-1 d** (bruksendring) | Bruksendring = overgang mellom formål |
+| Generelt | **§ 2-1** (kartgrunnlag) | Plankart-krav |
+
+**Viktig kontekst:**
+- «Næringsbebyggelse» er en restekategori: industri, håndverk, lager, og
+  øvrig næring som ikke er eget formål. Kontor faller inn under
+  «næringsbebyggelse» eller «sentrumsformål» avhengig av kontekst.
+- Forskriften er ny (fastsatt 20.01.2025, i kraft 01.07.2025). Den erstatter
+  den gamle forskriften fra 2009. Sjekk om det er endringer i underformål.
+- Vedlegg I bokstav A definerer **kombinasjonsformål** (f.eks. bolig+næring).
+- Lovdata blokkerer web-fetch — innhenting krever manuell kopiering eller
+  Lovdata API-tilgang.
+
 ### Samlet estimert effekt av gjenstående kilder
 
 - **Eckhoff snittdybde:** 3.52 → ~3.7-4.0 (mål: ≥4.0)
