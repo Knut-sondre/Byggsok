@@ -9021,6 +9021,7 @@
       "themes": [
         "dispensasjon",
         "plankrav",
+        "saksbehandling",
         "kommuneplan",
         "konsekvensutredning",
         "medvirkning",
@@ -9061,9 +9062,9 @@
       "themes": [
         "infrastruktur-tilknytning",
         "reguleringsplan",
+        "saksbehandling",
         "arealformaal",
-        "kommuneplan",
-        "saksbehandling"
+        "kommuneplan"
       ],
       "year": "2009",
       "date": "2009-05-15",
@@ -9134,10 +9135,11 @@
       "reference": "2007/2262",
       "source": "https://www.sivilombudet.no/uttalelser/inngaelse-av-utbyggingsavtale-for-vedtakelse-av-reguleringsplan-samt-privat-finansiering-av-saksbehandlingen/",
       "themes": [
+        "infrastruktur-tilknytning",
         "plankrav",
         "reguleringsplan",
+        "rekkefolgekrav",
         "saksbehandling",
-        "utbyggingsavtale",
         "medvirkning"
       ],
       "year": "2009",
@@ -9210,6 +9212,7 @@
       "themes": [
         "avstand-hovedregel",
         "saksbehandling",
+        "soknadsplikt",
         "dispensasjon"
       ],
       "year": "2008",
@@ -9283,8 +9286,8 @@
       "themes": [
         "avstand-hovedregel",
         "saksbehandling",
-        "dispensasjon",
-        "soknadsplikt"
+        "soknadsplikt",
+        "dispensasjon"
       ],
       "year": "2008",
       "date": "2008-01-24",
@@ -9815,6 +9818,7 @@
       "source": "https://www.sivilombudet.no/uttalelser/egengodkjenning-av-reguleringsplan-frist-for-innsigelse/",
       "themes": [
         "infrastruktur-tilknytning",
+        "plankrav",
         "reguleringsplan",
         "saksbehandling"
       ],
@@ -10052,6 +10056,7 @@
         "rammetillatelse",
         "rekkefolgekrav",
         "saksbehandling",
+        "soknadsplikt",
         "dispensasjon",
         "igangsettingstillatelse",
         "infrastruktur-tilknytning",
@@ -10359,6 +10364,7 @@
       "reference": "2011/40",
       "source": "https://www.sivilombudet.no/uttalelser/reguleringsplan-for-lian-og-kystadmarka-sporsmal-om-reguleringsplanen-var-motivert-av-saklige-hensyn-og-om-usaklig-forskjellsbehandling-forholdet-til-den-europeiske-menneskerettskonvensjon/",
       "themes": [
+        "fradeling",
         "plankrav",
         "reguleringsplan",
         "saksbehandling",
@@ -10379,6 +10385,7 @@
       "source": "https://www.sivilombudet.no/uttalelser/olje-og-energidepartementets-saksbehandling-i-en-sak-om-konsesjon-til-vindkraftverk/",
       "themes": [
         "saksbehandling",
+        "unntak-soknadsplikt",
         "kommuneplan",
         "overgangsbestemmelser",
         "reguleringsplan",
@@ -10602,11 +10609,11 @@
       "reference": "2011/870",
       "source": "https://www.sivilombudet.no/uttalelser/krav-om-innlosning-av-ubebygd-areal/",
       "themes": [
+        "fradeling",
         "plankrav",
         "reguleringsplan",
         "saksbehandling",
-        "arealformaal",
-        "fradeling"
+        "arealformaal"
       ],
       "year": "2013",
       "date": "2013-08-16",
@@ -10621,6 +10628,7 @@
       "reference": "2011/870-2",
       "source": "https://www.sivilombudet.no/uttalelser/krav-om-innlosning-av-en-eiendom-i-oslo-kommune/",
       "themes": [
+        "fradeling",
         "plankrav",
         "reguleringsplan",
         "saksbehandling",
@@ -11912,6 +11920,7 @@
       "reference": "2017/2757",
       "source": "https://www.sivilombudet.no/uttalelser/om-naeringseiendom-er-omfattet-av-landbruksfritaket-fra-eiendomsskatt/",
       "themes": [
+        "arealformaal",
         "saksbehandling",
         "bruksendring",
         "kommuneplan",
@@ -12191,6 +12200,7 @@
       "themes": [
         "dispensasjon",
         "saksbehandling",
+        "soknadsplikt",
         "strandsone",
         "kommuneplan",
         "reguleringsplan"
@@ -12944,9 +12954,9 @@
       "themes": [
         "arealformaal",
         "dispensasjon",
+        "reguleringsplan",
         "kommuneplan",
         "medvirkning",
-        "reguleringsplan",
         "statlig-planlegging",
         "strandsone"
       ],
@@ -13143,6 +13153,7 @@
       "themes": [
         "kommuneplan",
         "plankrav",
+        "reguleringsplan",
         "saksbehandling",
         "arealformaal",
         "hensynssone",
@@ -13163,11 +13174,11 @@
       "themes": [
         "kommuneplan",
         "plankrav",
+        "reguleringsplan",
         "saksbehandling",
         "arealformaal",
         "dispensasjon",
-        "konsekvensutredning",
-        "reguleringsplan"
+        "konsekvensutredning"
       ],
       "year": "2022",
       "date": "2022-10-14",
@@ -13439,6 +13450,7 @@
       "source": "https://www.sivilombudet.no/uttalelser/undersokelse-av-eget-tiltak-trondheim-kommunes-praksis-knyttet-til-dispensasjon-fra-eldre-reguleringsplaner/",
       "themes": [
         "dispensasjon",
+        "reguleringsplan",
         "saksbehandling",
         "arealformaal",
         "eksisterende-byggverk",
@@ -13448,8 +13460,7 @@
         "infrastruktur-tilknytning",
         "kommuneplan",
         "medvirkning",
-        "naturfare",
-        "reguleringsplan"
+        "naturfare"
       ],
       "year": "2024",
       "date": "2024-12-18",
@@ -51685,6 +51696,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:plankrav",
+        "tema:saksbehandling",
         "tema:kommuneplan",
         "tema:konsekvensutredning",
         "tema:medvirkning",
@@ -51754,9 +51766,9 @@
       "themes": [
         "tema:infrastruktur-tilknytning",
         "tema:reguleringsplan",
+        "tema:saksbehandling",
         "tema:arealformaal",
-        "tema:kommuneplan",
-        "tema:saksbehandling"
+        "tema:kommuneplan"
       ],
       "concepts": [
         "begrep:bra",
@@ -51892,10 +51904,11 @@
         }
       ],
       "themes": [
+        "tema:infrastruktur-tilknytning",
         "tema:plankrav",
         "tema:reguleringsplan",
+        "tema:rekkefolgekrav",
         "tema:saksbehandling",
-        "tema:utbyggingsavtale",
         "tema:medvirkning"
       ],
       "concepts": [
@@ -52019,6 +52032,7 @@
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
+        "tema:soknadsplikt",
         "tema:dispensasjon"
       ],
       "concepts": [
@@ -52160,8 +52174,8 @@
       "themes": [
         "tema:avstand-hovedregel",
         "tema:saksbehandling",
-        "tema:dispensasjon",
-        "tema:soknadsplikt"
+        "tema:soknadsplikt",
+        "tema:dispensasjon"
       ],
       "concepts": [
         "begrep:byggetillatelse",
@@ -53322,6 +53336,7 @@
       ],
       "themes": [
         "tema:infrastruktur-tilknytning",
+        "tema:plankrav",
         "tema:reguleringsplan",
         "tema:saksbehandling"
       ],
@@ -54040,6 +54055,7 @@
         "tema:rammetillatelse",
         "tema:rekkefolgekrav",
         "tema:saksbehandling",
+        "tema:soknadsplikt",
         "tema:dispensasjon",
         "tema:igangsettingstillatelse",
         "tema:infrastruktur-tilknytning",
@@ -54912,6 +54928,7 @@
         }
       ],
       "themes": [
+        "tema:fradeling",
         "tema:plankrav",
         "tema:reguleringsplan",
         "tema:saksbehandling",
@@ -54949,6 +54966,7 @@
       ],
       "themes": [
         "tema:saksbehandling",
+        "tema:unntak-soknadsplikt",
         "tema:kommuneplan",
         "tema:overgangsbestemmelser",
         "tema:reguleringsplan",
@@ -55412,6 +55430,7 @@
         }
       ],
       "themes": [
+        "tema:fradeling",
         "tema:plankrav",
         "tema:reguleringsplan",
         "tema:saksbehandling",
@@ -55479,11 +55498,11 @@
         }
       ],
       "themes": [
+        "tema:fradeling",
         "tema:plankrav",
         "tema:reguleringsplan",
         "tema:saksbehandling",
-        "tema:arealformaal",
-        "tema:fradeling"
+        "tema:arealformaal"
       ],
       "concepts": [
         "begrep:bya",
@@ -58413,6 +58432,7 @@
         }
       ],
       "themes": [
+        "tema:arealformaal",
         "tema:saksbehandling",
         "tema:bruksendring",
         "tema:kommuneplan",
@@ -59104,6 +59124,7 @@
       "themes": [
         "tema:dispensasjon",
         "tema:saksbehandling",
+        "tema:soknadsplikt",
         "tema:strandsone",
         "tema:kommuneplan",
         "tema:reguleringsplan"
@@ -60808,9 +60829,9 @@
       "themes": [
         "tema:arealformaal",
         "tema:dispensasjon",
+        "tema:reguleringsplan",
         "tema:kommuneplan",
         "tema:medvirkning",
-        "tema:reguleringsplan",
         "tema:statlig-planlegging",
         "tema:strandsone"
       ],
@@ -61316,6 +61337,7 @@
       "themes": [
         "tema:kommuneplan",
         "tema:plankrav",
+        "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:arealformaal",
         "tema:hensynssone",
@@ -61366,11 +61388,11 @@
       "themes": [
         "tema:kommuneplan",
         "tema:plankrav",
+        "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:arealformaal",
         "tema:dispensasjon",
-        "tema:konsekvensutredning",
-        "tema:reguleringsplan"
+        "tema:konsekvensutredning"
       ],
       "concepts": [
         "begrep:forvaltningsrett",
@@ -62147,6 +62169,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
+        "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:arealformaal",
         "tema:eksisterende-byggverk",
@@ -62156,8 +62179,7 @@
         "tema:infrastruktur-tilknytning",
         "tema:kommuneplan",
         "tema:medvirkning",
-        "tema:naturfare",
-        "tema:reguleringsplan"
+        "tema:naturfare"
       ],
       "concepts": [
         "begrep:byggegrense",
