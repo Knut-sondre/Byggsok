@@ -2561,9 +2561,9 @@ class HypergraphQuery:
                     )
                     section_score = sorted_scores[len(sorted_scores) // 2]
 
-                # Load commentary text as snippet (max 3000 chars)
+                # Load commentary text as snippet (max 8000 chars)
                 commentary_text = _load_commentary_text("pbl", sec_num)
-                snippet = commentary_text[:3000] if commentary_text else ""
+                snippet = commentary_text[:8000] if commentary_text else ""
 
                 top.append({
                     "id": doc_id,
