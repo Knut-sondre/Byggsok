@@ -610,6 +610,75 @@ def _find_guidance_section(body: str, target_key: str) -> str | None:
     return None
 
 
+# ---------------------------------------------------------------------------
+# Veiledning path resolution
+# ---------------------------------------------------------------------------
+
+_VEILEDNING_DIR = DATA_DIR / "veiledning"
+_VEILEDNING_DIR_MAP = {"sak10": "SAK10", "tek17": "Tek-17"}
+
+
+def _veiledning_path(law_id: str, sec_num: str) -> tuple[Path | None, bool]:
+    """Resolve path to veiledning for a section.
+
+    Returns (path, is_folder). path is None if not found.
+    For single-file: path is the .md file.
+    For folder: path is the directory containing _meta.yaml + sub-files.
+    """
+    folder_name = _VEILEDNING_DIR_MAP.get(law_id)
+    if not folder_name:
+        return None, False
+    base = _VEILEDNING_DIR / folder_name
+    # Check folder-format first (more specific)
+    folder_path = base / f"{law_id}-{sec_num}"
+    if folder_path.is_dir():
+        return folder_path, True
+    # Single-file format
+    file_path = base / f"{law_id}-{sec_num}.md"
+    if file_path.exists():
+        return file_path, False
+    return None, False
+
+
+def _extract_veiledning_body(text: str) -> str:
+    """Extract only the veiledning (guidance) part from a file's text.
+
+    Handles three patterns:
+    - Files with '## Bestemmelse' + '## Veiledning': returns after '## Veiledning'
+    - Files starting with '## Veiledning': returns after that header
+    - Files without either marker (e.g. intro.md): returns the full text
+    """
+    # Split on '## Veiledning' header
+    marker = "\n## Veiledning\n"
+    idx = text.find(marker)
+    if idx >= 0:
+        return text[idx + len(marker):].strip()
+    # Check if file starts with '## Veiledning'
+    if text.startswith("## Veiledning\n"):
+        return text[len("## Veiledning\n"):].strip()
+    # No marker — return full text (e.g. intro.md without headers)
+    return text.strip()
+
+
+def _natural_sort_key(filename: str) -> tuple:
+    """Sort key for veiledning sub-files: intro first, then ledd1..N, then a..z."""
+    name = filename.removesuffix(".md")
+    if name == "intro":
+        return (0, 0, "")
+    # leddN or leddN-X
+    m = re.match(r"ledd(\d+)(.*)", name)
+    if m:
+        return (1, int(m.group(1)), m.group(2))
+    # single letters a, b, c, ...
+    if re.match(r"^[a-z]$", name):
+        return (2, 0, name)
+    # e1, e2, f1, etc. (numbered sub-items)
+    m = re.match(r"([a-z])(\d+)", name)
+    if m:
+        return (2, int(m.group(2)), m.group(1))
+    return (3, 0, name)
+
+
 def _load_guidance_text(
     law_id: str, sec_num: str, max_chars: int = 3000, bokstav: str = "",
 ) -> str:
@@ -618,19 +687,39 @@ def _load_guidance_text(
     Returns truncated guidance body, or empty string if not available.
     Only relevant for SAK10 and TEK17 (not PBL).
 
+    Supports two on-disk formats:
+    - Single-file: e.g. data/veiledning/SAK10/sak10-4-2.md
+    - Folder: e.g. data/veiledning/SAK10/sak10-4-1/ with sub-files
+
     When bokstav is provided (e.g. "a", "ledd2", "ledd3"), extracts only
-    the matching section from the veiledning file instead of returning
-    the full (truncated) text.
+    the matching section from the veiledning file/folder.
     """
     if law_id not in ("sak10", "tek17"):
         return ""
-    guidance_path = DATA_DIR / "veileder" / law_id / f"{law_id}-{sec_num}.md"
-    if not guidance_path.exists():
+
+    path, is_folder = _veiledning_path(law_id, sec_num)
+    if path is None:
         return ""
-    text = guidance_path.read_text(encoding="utf-8")
+
+    if is_folder:
+        body = _load_guidance_folder(path, bokstav, max_chars)
+    else:
+        body = _load_guidance_single_file(path, bokstav)
+
+    if not body:
+        return ""
+
+    return _truncate_guidance(body, max_chars)
+
+
+def _load_guidance_single_file(path: Path, bokstav: str) -> str:
+    """Load guidance from a single .md file (new structured format)."""
+    text = path.read_text(encoding="utf-8")
     # Strip YAML frontmatter
     parts = text.split("---", 2)
     body = parts[2].strip() if len(parts) >= 3 else text
+    # Extract only the veiledning part (skip ## Bestemmelse block)
+    body = _extract_veiledning_body(body)
     # Remove chapter header line (e.g. "Kapittel 4 Tiltak som...")
     body = re.sub(r"^Kapittel \d+\S*\s.*\n+", "", body)
     # Remove section header (already shown in regulation text)
@@ -645,9 +734,53 @@ def _load_guidance_text(
         if section:
             body = section
 
+    return body
+
+
+def _load_guidance_folder(folder: Path, bokstav: str, max_chars: int) -> str:
+    """Load guidance from a folder-format section.
+
+    With bokstav: loads the specific sub-file (a.md, ledd2.md, etc.)
+    Without bokstav: concatenates all sub-files in natural order.
+    """
+    if bokstav:
+        # Map bokstav key to filename
+        target = folder / f"{bokstav}.md"
+        if target.exists():
+            text = target.read_text(encoding="utf-8")
+            return _extract_veiledning_body(text)
+        # Fallback: try intro.md
+        intro = folder / "intro.md"
+        if intro.exists():
+            text = intro.read_text(encoding="utf-8")
+            return _extract_veiledning_body(text)
+        return ""
+
+    # No bokstav: concatenate all sub-files
+    md_files = sorted(
+        [f for f in folder.iterdir()
+         if f.suffix == ".md" and f.name != "_meta.yaml"],
+        key=lambda f: _natural_sort_key(f.name),
+    )
+    parts: list[str] = []
+    chars = 0
+    for f in md_files:
+        text = f.read_text(encoding="utf-8")
+        body = _extract_veiledning_body(text)
+        if not body:
+            continue
+        parts.append(body)
+        chars += len(body)
+        if chars >= max_chars:
+            break
+
+    return "\n\n".join(parts)
+
+
+def _truncate_guidance(body: str, max_chars: int) -> str:
+    """Truncate guidance text at a sentence boundary."""
     if len(body) <= max_chars:
         return body
-    # Truncate at sentence boundary near max_chars
     cut = body[:max_chars].rfind(". ")
     if cut > max_chars // 2:
         return body[: cut + 1] + f"\n\n[Veiledningen fortsetter — totalt {len(body)} tegn]"

@@ -43,7 +43,7 @@ DATA_SCAN_DIRS = [
     DATA_DIR / "forarbeider",
     DATA_DIR / "rundskriv",
     DATA_DIR / "rettspraksis",
-    DATA_DIR / "veileder",      # DiBK-veiledninger TEK17 + SAK10
+    # DiBK-veiledninger handled by process_veiledning() — not scanned generically
 ]
 
 # Law source directories to process. Each must contain an _index.yaml.
@@ -4916,6 +4916,365 @@ def _resolve_guidance_target(
     return parent_id
 
 
+# ---------------------------------------------------------------------------
+# Veiledning path resolution (shared with byggsok/classifier.py)
+# ---------------------------------------------------------------------------
+
+_VEILEDNING_DIR = DATA_DIR / "veiledning"
+_VEILEDNING_DIR_MAP = {"sak10": "SAK10", "tek17": "Tek-17"}
+
+
+def _veiledning_path_build(law_id: str, sec_num: str) -> tuple[Path | None, bool]:
+    """Resolve path to veiledning. Returns (path, is_folder)."""
+    folder_name = _VEILEDNING_DIR_MAP.get(law_id)
+    if not folder_name:
+        return None, False
+    base = _VEILEDNING_DIR / folder_name
+    folder_path = base / f"{law_id}-{sec_num}"
+    if folder_path.is_dir():
+        return folder_path, True
+    file_path = base / f"{law_id}-{sec_num}.md"
+    if file_path.exists():
+        return file_path, False
+    return None, False
+
+
+def _extract_veiledning_body_build(text: str) -> str:
+    """Extract only the ## Veiledning section from text."""
+    marker = "\n## Veiledning\n"
+    idx = text.find(marker)
+    if idx >= 0:
+        return text[idx + len(marker):].strip()
+    if text.startswith("## Veiledning\n"):
+        return text[len("## Veiledning\n"):].strip()
+    return text.strip()
+
+
+# Build a lookup: (law, section) → labels dict from split configs
+_SPLIT_CONFIG_LABELS: dict[tuple[str, str], dict[str, str]] = {}
+for _cfg in _VEILEDNING_SPLIT_CONFIGS:
+    _key = (_cfg["law"], _cfg["section"])
+    _SPLIT_CONFIG_LABELS[_key] = _cfg.get("labels", {})
+
+
+def process_veiledning(
+    nodes: dict, hyperedges: list, paragraph_index: dict,
+) -> int:
+    """Scan data/veiledning/ and create guidance nodes for all sections.
+
+    Handles both single-file (.md) and folder-format (directory with
+    _meta.yaml + sub-files) sections. Creates hyperedges linking each
+    guidance node to its corresponding law section.
+
+    Returns total number of guidance nodes created.
+    """
+    total_created = 0
+
+    for law_id in ("sak10", "tek17"):
+        folder_name = _VEILEDNING_DIR_MAP[law_id]
+        index_path = _VEILEDNING_DIR / folder_name / "_index.yaml"
+        if not index_path.exists():
+            print(f"  WARN: {index_path} not found, skipping {law_id} veiledning",
+                  file=sys.stderr)
+            continue
+
+        with open(index_path, "r", encoding="utf-8") as f:
+            index_data = yaml.safe_load(f)
+
+        sections = index_data.get("sections", [])
+        law_created = 0
+
+        for entry in sections:
+            if entry.get("status") != "fetched":
+                continue
+            sec_num = entry["section"]
+            sec_title = entry.get("title", "")
+            parent_id = f"lov:{law_id}§{sec_num}"
+
+            path, is_folder = _veiledning_path_build(law_id, sec_num)
+            if path is None:
+                continue
+
+            labels = _SPLIT_CONFIG_LABELS.get((law_id, sec_num), {})
+
+            if is_folder:
+                created = _process_veiledning_folder(
+                    path, law_id, sec_num, sec_title, parent_id,
+                    labels, nodes, hyperedges, paragraph_index,
+                )
+            else:
+                created = _process_veiledning_single(
+                    path, law_id, sec_num, sec_title, parent_id,
+                    labels, nodes, hyperedges, paragraph_index,
+                )
+            law_created += created
+
+        total_created += law_created
+        print(f"  Veiledning {law_id.upper()}: {law_created} guidance nodes created")
+
+    return total_created
+
+
+def _process_veiledning_single(
+    path: Path, law_id: str, sec_num: str, sec_title: str,
+    parent_id: str, labels: dict[str, str],
+    nodes: dict, hyperedges: list, paragraph_index: dict,
+) -> int:
+    """Create guidance node(s) from a single .md file.
+
+    If split-config labels exist for this section, use the existing
+    split_veiledning_generalized logic (boundary detection + splitting).
+    Otherwise, create one node for the whole section.
+    """
+    text = path.read_text(encoding="utf-8")
+    # Parse frontmatter
+    fm_end = RE_FRONTMATTER_END.search(text, 4) if text.startswith("---") else None
+    body = text[fm_end.end():] if fm_end else text
+
+    # Extract source_url from frontmatter
+    source_url = ""
+    if fm_end:
+        fm_text = text[4:fm_end.start()]
+        m = re.search(r"source_url:\s*['\"]?([^'\"\n]+)", fm_text)
+        if m:
+            source_url = m.group(1).strip()
+
+    # Extract veiledning body
+    veil_body = _extract_veiledning_body_build(body)
+    if not veil_body:
+        return 0
+
+    # If we have split labels, try to split into sub-nodes
+    if labels:
+        config = None
+        for cfg in _VEILEDNING_SPLIT_CONFIGS:
+            if cfg["law"] == law_id and cfg["section"] == sec_num:
+                config = cfg
+                break
+        if config:
+            # Use existing split logic via boundary detection on full body
+            lines = body.split("\n")
+            strategy = config.get("strategy", "veil_headers")
+            if strategy == "headers":
+                level = config.get("header_level", 4)
+                header_filter = config.get("header_filter")
+                boundaries = _find_header_boundaries(lines, level, header_filter)
+            else:
+                boundaries = _find_veil_boundaries(lines)
+
+            if boundaries:
+                return _create_split_guidance_nodes(
+                    boundaries, lines, config, law_id, sec_num,
+                    source_url, str(path.relative_to(BASE_DIR)),
+                    nodes, hyperedges, paragraph_index,
+                )
+
+    # No splitting — create one node for the whole section
+    node_id = f"data:dibk-veil-{law_id}-{sec_num}"
+    label = f"DiBK veiledning {law_id.upper()} §{sec_num}: {sec_title}"
+
+    clean = re.sub(r'[#*_\[\]()>`]', '', veil_body)
+    clean = re.sub(r'\s+', ' ', clean).strip()
+    snippet = smart_snippet(clean)
+
+    nodes[node_id] = {
+        "id": node_id,
+        "type": "guidance",
+        "label": label,
+        "source": source_url,
+        "date": "2026-03-18",
+        "status": "",
+        "text_snippet": snippet,
+        "content_path": str(path.relative_to(BASE_DIR)),
+    }
+
+    edge = {
+        "id": f"he:{node_id}",
+        "document": node_id,
+        "sections": [{"id": parent_id, "relation": "veileder"}],
+        "themes": [],
+        "concepts": [],
+    }
+    hyperedges.append(edge)
+    paragraph_index.setdefault(parent_id, [])
+    paragraph_index[parent_id].append(node_id)
+
+    return 1
+
+
+def _process_veiledning_folder(
+    folder: Path, law_id: str, sec_num: str, sec_title: str,
+    parent_id: str, labels: dict[str, str],
+    nodes: dict, hyperedges: list, paragraph_index: dict,
+) -> int:
+    """Create guidance nodes from a folder-format section.
+
+    Creates one node per sub-file, each linked to the appropriate
+    law section sub-node.
+    """
+    # Read _meta.yaml for shared metadata
+    meta_path = folder / "_meta.yaml"
+    source_url = ""
+    date = "2026-03-18"
+    if meta_path.exists():
+        with open(meta_path, "r", encoding="utf-8") as f:
+            meta = yaml.safe_load(f) or {}
+        source_url = meta.get("source_url", "")
+        date = str(meta.get("date", date))
+
+    content_path_base = str(folder.relative_to(BASE_DIR))
+
+    # Sort sub-files in natural order
+    md_files = sorted(
+        [f for f in folder.iterdir() if f.suffix == ".md"],
+        key=lambda f: _natural_sort_key_build(f.name),
+    )
+
+    created = 0
+    for md_file in md_files:
+        key = md_file.stem  # e.g. "a", "ledd2", "intro"
+        text = md_file.read_text(encoding="utf-8")
+        veil_body = _extract_veiledning_body_build(text)
+        if not veil_body:
+            # For intro.md, use the full text (no ## Veiledning header)
+            if key == "intro":
+                veil_body = text.strip()
+            if not veil_body:
+                continue
+
+        node_id = f"data:dibk-veil-{law_id}-{sec_num}-{key}"
+        label_suffix = labels.get(key, f"{sec_title} — {key}")
+        label = f"DiBK veiledning {law_id.upper()} §{sec_num} {key}: {label_suffix}"
+
+        clean = re.sub(r'[#*_\[\]()>`]', '', veil_body)
+        clean = re.sub(r'\s+', ' ', clean).strip()
+        snippet = smart_snippet(clean)
+
+        nodes[node_id] = {
+            "id": node_id,
+            "type": "guidance",
+            "label": label,
+            "source": source_url,
+            "date": date,
+            "status": "",
+            "text_snippet": snippet,
+            "content_path": f"{content_path_base}/{md_file.name}",
+        }
+
+        # Resolve target section node
+        target_id = _resolve_guidance_target(key, parent_id, nodes)
+
+        edge = {
+            "id": f"he:{node_id}",
+            "document": node_id,
+            "sections": [{"id": target_id, "relation": "veileder"}],
+            "themes": [],
+            "concepts": [],
+        }
+        hyperedges.append(edge)
+        paragraph_index.setdefault(target_id, [])
+        paragraph_index[target_id].append(node_id)
+
+        created += 1
+
+    return created
+
+
+def _create_split_guidance_nodes(
+    boundaries: list[tuple[str, int]], lines: list[str],
+    config: dict, law_id: str, sec_num: str, source_url: str,
+    content_path: str,
+    nodes: dict, hyperedges: list, paragraph_index: dict,
+) -> int:
+    """Create guidance nodes from boundary-based splitting (single-file with labels)."""
+    parent_id = config["parent_id"]
+    labels = config.get("labels", {})
+    merge_keys_map = config.get("merge_keys")
+
+    boundaries.sort(key=lambda x: x[1])
+
+    # Build sections
+    sections_to_create: list[tuple[str, int, int]] = []
+    for i, (key, idx) in enumerate(boundaries):
+        end = boundaries[i + 1][1] if i + 1 < len(boundaries) else len(lines)
+        sections_to_create.append((key, idx, end))
+
+    # Merge if configured
+    if merge_keys_map:
+        from collections import OrderedDict
+        grouped: OrderedDict[str, list[str]] = OrderedDict()
+        for key, start, end in sections_to_create:
+            mkey = merge_keys_map.get(key, key)
+            if mkey not in grouped:
+                grouped[mkey] = []
+            grouped[mkey].append("\n".join(lines[start:end]).strip())
+        section_entries: list[tuple[str, str]] = [
+            (mkey, "\n\n".join(texts)) for mkey, texts in grouped.items()
+        ]
+    else:
+        section_entries = [
+            (key, "\n".join(lines[start:end]).strip())
+            for key, start, end in sections_to_create
+        ]
+
+    created = 0
+    for key, section_text in section_entries:
+        if not section_text:
+            continue
+
+        node_id = f"data:dibk-veil-{law_id}-{sec_num}-{key}"
+        label_suffix = labels.get(key, key)
+        label = f"DiBK veiledning {law_id.upper()} §{sec_num} {key}: {label_suffix}"
+
+        clean = re.sub(r'[#*_\[\]()>`]', '', section_text)
+        clean = re.sub(r'\s+', ' ', clean).strip()
+        snippet = smart_snippet(clean)
+
+        nodes[node_id] = {
+            "id": node_id,
+            "type": "guidance",
+            "label": label,
+            "source": source_url,
+            "date": "2026-03-18",
+            "status": "",
+            "text_snippet": snippet,
+            "content_path": content_path,
+        }
+
+        target_id = _resolve_guidance_target(key, parent_id, nodes)
+
+        edge = {
+            "id": f"he:{node_id}",
+            "document": node_id,
+            "sections": [{"id": target_id, "relation": "veileder"}],
+            "themes": [],
+            "concepts": [],
+        }
+        hyperedges.append(edge)
+        paragraph_index.setdefault(target_id, [])
+        paragraph_index[target_id].append(node_id)
+
+        created += 1
+
+    return created
+
+
+def _natural_sort_key_build(filename: str) -> tuple:
+    """Sort key for veiledning sub-files."""
+    name = filename.removesuffix(".md")
+    if name == "intro":
+        return (0, 0, "")
+    m = re.match(r"ledd(\d+)(.*)", name)
+    if m:
+        return (1, int(m.group(1)), m.group(2))
+    if re.match(r"^[a-z]$", name):
+        return (2, 0, name)
+    m = re.match(r"([a-z])(\d+)", name)
+    if m:
+        return (2, int(m.group(2)), m.group(1))
+    return (3, 0, name)
+
+
 def inject_lovdata_texts(nodes: dict):
     """Load Lovdata section texts and add full_text to law_section nodes.
 
@@ -5486,11 +5845,8 @@ def build_hypergraph():
     # --- §20-1 bokstav sub-nodes ---
     inject_bokstav_subnodes(nodes, hyperedges, paragraph_index)
 
-    # --- Split §4-1 veiledning into per-bokstav nodes ---
-    split_veiledning_41(nodes, hyperedges, paragraph_index)
-
-    # --- Generalized veiledning splitting (SAK10 §4-3, §8-1, §5-4, etc.) ---
-    split_veiledning_generalized(nodes, hyperedges, paragraph_index)
+    # --- Process DiBK veiledning files (SAK10 + TEK17) ---
+    veil_count = process_veiledning(nodes, hyperedges, paragraph_index)
 
     # --- Lovdata full_text injection ---
     inject_lovdata_texts(nodes)

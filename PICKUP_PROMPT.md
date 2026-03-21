@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 32 - P1+P3 ferdig, lovkommentar integrert
+# Pickup-prompt: Sesjon 32 - Veiledning integrert, P1+P3 ferdig, lovkommentar integrert
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -60,12 +60,28 @@ sikrer at feltet faktisk brukes for grafkobling.
 - Manuell verifisering av edge cases (hr-2022-234-a, DiBK-veiledninger)
 - Eckhoff 3.52→3.46 (forventet presisjon-vs-bredde trade-off)
 
+### Veiledning-integrasjon fikset (sesjon 32)
+**Kritisk bug fikset:** All kode refererte `data/veileder/` som ikke eksisterte.
+Faktisk sti: `data/veiledning/SAK10/` og `data/veiledning/Tek-17/`.
+Resultat: 0 guidance-noder ble bygget, `read_section_texts()` returnerte
+aldri veiledning. Alt er nå fikset:
+
+- **classifier.py**: `_load_guidance_text()` bruker ny `_veiledning_path()`
+  helper med sti-mapping. Støtter både single-file og folder-format.
+  `_extract_veiledning_body()` fjerner `## Bestemmelse`-blokken.
+- **build_hypergraph.py**: Ny `process_veiledning()` erstatter de to
+  broken split-funksjonene. Skanner `_index.yaml`, håndterer begge formater.
+  580 guidance-noder bygget (315 SAK10 + 265 TEK17).
+- **incoming/dibk-sak10/ og incoming/dibk-tek17/**: Kan slettes — alt
+  innhold er dekket av `data/veiledning/`.
+
 ### Nåværende nøkkeltall
-- Noder: 2343, Hyperkanter: 1477, Paragraph index: 780
-- Guidance-noder: 356 splittet + 190 usplittet = 546
-- Eckhoff snittdybde: 3.46
-- §§ med ≥3 kildetyper: 65.4%
-- §§ med 6 kildetyper: 51, med 7 kildetyper: 19
+- Noder: 2329, Hyperkanter: 1460, Paragraph index: 792
+- Guidance-noder: 580 (315 SAK10 + 265 TEK17)
+- Eckhoff snittdybde: 3.24
+- §§ med ≥3 kildetyper: 299 (61.1%)
+- Veiledning dekker: 277 §§
+- §§ med 7 kildetyper: 12
 - Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
 
 ### Bokstav-nivå klassifisering i classifier.py (sesjon 30)
