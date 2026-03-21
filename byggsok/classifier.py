@@ -708,8 +708,8 @@ def _load_commentary_text(law_id: str, sec_num: str) -> str:
     text = full_path.read_text(encoding="utf-8")
     # Strip the leading "## Til § X-Y ..." header (already shown in law text)
     text = re.sub(r"^##\s+Til\s+§.*\n+", "", text)
-    # Strip the repeated law text block (### § X-Y ... up to next ###)
-    text = re.sub(r"^###\s+§\s+\d+-\d+\s+.*?\n(?:(?!###).*\n)*", "", text)
+    # Strip the "### § X-Y ..." header line (section title, already shown)
+    text = re.sub(r"^###\s+§\s+\d+-\d+\s+.*\n+", "", text)
     return text.strip()
 
 
