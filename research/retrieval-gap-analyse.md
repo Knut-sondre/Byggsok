@@ -392,3 +392,12 @@ kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
   som trekker inn mange urelaterte dokumenter (R2).
 - **Tiltak**: Ingen — lovtekst + forarbeider dekker spørsmålet godt.
   Støy fra §21-4-pool er et kjent R2-problem.
+- **Oppfølging (grundigere søk)**: Manuelt grep fant KDD lovkommentarer
+  til §§ 1-7 og 12-15 (`data/lovkommentar/`) med vesentlige prosess-
+  presiseringer (samtykke, rekkefølge, 6-ukers frist). Disse ble IKKE
+  funnet av `resolve_question_broad()` fordi lovkommentarene ikke er
+  indeksert i hypergrafen (R8). Også KDD 2024-24-1648 (plankrav
+  landbruksvei) og KDD 2025-25-920-2 (plangrunnlag endringssøknad)
+  er tangensielt relevante men ble ikke rangert i topp.
+  **Rotårsak**: R8 (incoming/lovkommentar-data ikke indeksert i graf).
+  Lovkommentarene er den viktigste kilden for prosessspørsmål som dette.
