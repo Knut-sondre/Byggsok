@@ -4,7 +4,7 @@
 >
 > Databasen inneholder **306 strukturerte KDD-uttalelser** om plan- og bygningsloven, organisert tematisk.
 >
-> **Status:** 301 nylig konvertert fra rådata og strukturert med YAML-frontmatter + 5 tidligere ferdige uttalelser
+> **Status:** 302 nylig konvertert fra rådata og strukturert med YAML-frontmatter + 5 tidligere ferdige uttalelser
 
 ---
 
