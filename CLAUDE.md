@@ -26,6 +26,8 @@ Når du starter en ny sesjon, les alltid:
 2. **`PICKUP_PROMPT.md`** — Ferdigskrevet prompt for å starte neste
    sesjon med riktig kontekst. Brukes ved sesjonsbytte.
 3. **`tasks/lessons.md`** — Lessons learned. Unngå kjente feil.
+4. **`DESIGN_PRINCIPLES.md`** — Arkitekturprinsipper for kontekststyring,
+   søk og informasjonsflyt. Referansedokument ved arkitekturbeslutninger.
 
 ### Avslutning — oppdater ALLTID disse filene etter utført arbeid
 
