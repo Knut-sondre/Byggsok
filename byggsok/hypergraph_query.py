@@ -2521,11 +2521,13 @@ class HypergraphQuery:
 
         # ── KDD lovkommentar deterministic injection ──
         # When a classified PBL plandel section has a KDD lovkommentar,
-        # inject a metadata-only reference (no content — that's already
-        # provided by read_section_texts with include_commentary=True).
-        # This ensures the lovkommentar appears in the reference list.
+        # inject it with the SAME relevance_score as its parent law section.
+        # This ensures the lovkommentar ranks alongside its § in the results
+        # and carries a text_snippet for proper attribution in the answer.
         if not disable_injection:
-            from byggsok.classifier import _load_commentary_index
+            from byggsok.classifier import (
+                _load_commentary_index, _load_commentary_text,
+            )
 
             commentary_index = _load_commentary_index()
             for sec_id in section_ids:
@@ -2540,16 +2542,44 @@ class HypergraphQuery:
                 doc_id = f"lovkommentar:pbl§{sec_num}"
                 if self._dedup_key(doc_id) in top_ids:
                     continue
+
+                # Inherit score from the highest-scoring result that
+                # matches the same section — the lovkommentar is the
+                # department's authoritative interpretation of that §,
+                # so it deserves equal ranking.
+                section_score = 0
+                for r in top:
+                    if sec_id in set(r.get("matched_sections", [])):
+                        section_score = max(
+                            section_score, r.get("relevance_score", 0),
+                        )
+                # Fallback: if no matching results, use median of top scores
+                if section_score == 0 and top:
+                    sorted_scores = sorted(
+                        (r.get("relevance_score", 0) for r in top),
+                        reverse=True,
+                    )
+                    section_score = sorted_scores[len(sorted_scores) // 2]
+
+                # Load commentary text as snippet (max 3000 chars)
+                commentary_text = _load_commentary_text("pbl", sec_num)
+                snippet = commentary_text[:3000] if commentary_text else ""
+
                 top.append({
                     "id": doc_id,
                     "type": "commentary",
                     "label": f"KDD lovkommentar til PBL § {sec_num}",
-                    "relevance_score": 0,
+                    "relevance_score": section_score,
                     "matched_sections": [sec_id],
                     "commentary_injected": True,
+                    "text_snippet": snippet,
                     "url": "https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/",
                     "year": 2022,
                 })
+                logger.info(
+                    "Lovkommentar-injeksjon: %s (score=%d, snippet=%d tegn)",
+                    doc_id, section_score, len(snippet),
+                )
 
         # ── Post-cutoff BM25 relevance re-ranking ──
         # After gap cutoff and all injections are done, apply BM25 textual
