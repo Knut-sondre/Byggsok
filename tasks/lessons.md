@@ -603,3 +603,26 @@ flytt signal-words til egen RRF-kanal med lavere vekt.
 **Regel:** Signal-word-ekspansjon bør ALDRI gi ekspanderte seksjoner lik
 vekt som brukerens klassifiserte seksjoner. Kjerneseksjoner er det brukeren
 eksplisitt ba om — ekspanderte er supplement.
+
+## 2026-03-21: Dokumenter med generelle rettsprinsipper tagges for snevert
+
+**Problem:** KDD 22/7082-2 inneholder et generelt prinsipp: «Å gå fra ett
+reguleringsformål, herunder underformål, til et annet vil alltid kreve
+dispensasjon fra plan.» Men dokumentet var kun tagget til sin spesifikke
+case (SAK10 § 2-1, PBL § 20-1 — institusjonshjem i bolig). Resultatet:
+dokumentet ble ikke funnet for arealformål-spørsmål som «kontor i
+næringsbebyggelse», selv om prinsippet er direkte relevant.
+
+**Rotårsak:** Tagging basert på dokumentets *case* istedenfor dokumentets
+*rettslige innhold*. Mange KDD-uttalelser inneholder generelle prinsipper
+som har mye bredere rekkevidde enn den konkrete saken de besvarer.
+
+**Løsning:** Utvidet tagging med § 19-2 (dispensasjon), § 12-5
+(arealformål reguleringsplan) og § 11-7 (arealformål kommuneplan).
+Dokumentet gikk fra ikke-funnet til rank #1 (score 76).
+
+**Regel:** Når du tagger dokumenter, les ALLTID etter generelle
+rettsprinsipper — ikke bare den spesifikke casen. Spør deg: «Gjelder
+denne uttalelsen bare for denne ene saken, eller fastslår den et
+prinsipp som treffer en hel kategori av spørsmål?» Tagg til alle §§
+som prinsippet er relevant for, ikke bare de §§ casen handler om.

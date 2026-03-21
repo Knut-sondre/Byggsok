@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2330,
+    "total_nodes": 2331,
     "documents": 579,
     "documents_by_source": {
       "kdd": 320,
@@ -57,7 +57,7 @@
     "law_sections_with_documents": 359,
     "law_sections_without_documents": 440,
     "themes": 53,
-    "concepts": 90,
+    "concepts": 91,
     "law_texts": 36,
     "regulation_texts": 36,
     "preparatory_works": 9,
@@ -2089,6 +2089,11 @@
       "id": "begrep:tvangsmulkt",
       "type": "concept",
       "label": "Tvangsmulkt"
+    },
+    {
+      "id": "begrep:underformaal",
+      "type": "concept",
+      "label": "Underformaal"
     },
     {
       "id": "begrep:utbyggingsavtale",
@@ -8682,10 +8687,10 @@
       "reference": "22/7082-2",
       "source": "https://www.regjeringen.no/no/dokumenter/-2-1-departementets-svar-pa-sporsmal-om-soknadsplikt-ved-etablering-av-institusjonshjem-i-private-boliger/id2990009/\n",
       "themes": [
-        "bruksendring",
-        "soknadsplikt",
         "arealformaal",
+        "bruksendring",
         "dispensasjon",
+        "soknadsplikt",
         "tilsyn"
       ],
       "year": "2022",
@@ -55254,6 +55259,18 @@
       "document": "dok:data:sak10-id2990009",
       "sections": [
         {
+          "id": "lov:pbl§11-7",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§12-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§2-1",
           "relation": "tolker"
         },
@@ -55290,6 +55307,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§2-2",
           "relation": "utfyller"
         },
@@ -55315,16 +55336,17 @@
         }
       ],
       "themes": [
-        "tema:bruksendring",
-        "tema:soknadsplikt",
         "tema:arealformaal",
+        "tema:bruksendring",
         "tema:dispensasjon",
+        "tema:soknadsplikt",
         "tema:tilsyn"
       ],
       "concepts": [
         "begrep:boenhet",
         "begrep:oppholdsrom",
         "begrep:tillatelse",
+        "begrep:underformaal",
         "begrep:vesentlig-endring"
       ]
     },
@@ -88235,6 +88257,7 @@
       "dok:data:kdd-2022-22-3796-3",
       "dok:data:kdd-2024-24-3279",
       "dok:data:kdd-2024-24-797",
+      "dok:data:sak10-id2990009",
       "dok:data:somb-2012-783",
       "dok:data:somb-2021-1831",
       "dok:data:somb-2021-4879",
@@ -88453,6 +88476,7 @@
       "data:rt-1998-416",
       "data:rt-2010-1056",
       "dok:data:kdd-2015-15-1439-2",
+      "dok:data:sak10-id2990009",
       "dok:data:somb-2009-1306",
       "dok:data:somb-2009-1939",
       "dok:data:somb-2012-783",
@@ -88847,6 +88871,7 @@
       "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
       "dok:data:kdd-2098-98-6718",
       "dok:data:sak10-id2609622",
+      "dok:data:sak10-id2990009",
       "dok:data:somb-2006-2066",
       "dok:data:somb-2007-1084",
       "dok:data:somb-2007-1086",
