@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 32 - Veiledning integrert, P1+P3 ferdig, lovkommentar integrert
+# Pickup-prompt: Sesjon 34 - Kart- og planforskriften strukturert, P7 data ferdig
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -93,6 +93,26 @@ aldri veiledning. Alt er nå fikset:
   - Parent-fallback vinner 0/6, tilfører støy — revertert
   - Case 2 (garasje) og 4 (riving): bred vinner pga docs koblet til
     parent, ikke sub-node. **RE-TEST NÅR hypergraf-koblinger er fikset**
+
+### Kart- og planforskriften strukturert (sesjon 34)
+Hele kart- og planforskriften (FOR-2025-01-20-52) konvertert til
+strukturert YAML i `data/forskrift/kart-og-planforskriften/`:
+- `forskrift.md`: Hovedtekst §§ 1-14, YAML-frontmatter med 15 law_sections
+- `vedlegg-I.yaml`: Arealformål reguleringsplan (§ 12-5), 6 hovedformål, ~227 formål
+- `vedlegg-II.yaml`: Arealformål kommuneplan (§ 11-7), 6 hovedformål (grovere)
+- `vedlegg-III.yaml`: Hensynssoner (§ 11-8/§ 12-6), 9 kategorier inkl. 7a
+- `vedlegg-IV.yaml`: Stedfesting bestemmelser reguleringsplan (§ 12-7), 34 betegnelser
+- `vedlegg-V.yaml`: Stedfesting bestemmelser kommuneplan (§ 11-9–11-11), 8 betegnelser
+- `vedlegg-VI.yaml`: Arealsoner regional plan (§ 8-1), 6 kategorier
+- `vedlegg-VII.yaml`: Faresoner/sikringssoner regional plan (§ 8-1), 3 kategorier
+Inkluderer endringer fra FOR-2025-06-23-1258 og FOR-2026-01-22-67.
+Alle YAML-filer validert programmatisk.
+
+**Neste steg (P7 integrasjon):**
+1. Implementer `_load_arealformaal()` i `classifier.py`
+2. Hook inn i `read_section_texts()` — trigges når § 12-5/§ 11-7 er klassifisert
+3. Hensynssoner: trigges på § 11-8/§ 12-6
+4. Test med arealformål-spørsmål (bruksendring, dispensasjon)
 
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
