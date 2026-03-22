@@ -626,3 +626,139 @@ rettsprinsipper — ikke bare den spesifikke casen. Spør deg: «Gjelder
 denne uttalelsen bare for denne ene saken, eller fastslår den et
 prinsipp som treffer en hel kategori av spørsmål?» Tagg til alle §§
 som prinsippet er relevant for, ikke bare de §§ casen handler om.
+
+## 2026-03-22: Splitting av forarbeider til per-§-filer — Ot.prp. 32 pilot
+
+### Overordnet
+
+**Oppgave:** Splitt monolittisk forarbeid (1351 linjer, 80+ §§ i én fil) til
+~95 per-§ markdown-filer for presis grafkobling og bedre retrieval.
+
+**Resultat:** Eckhoff-dybde 3.24→3.29, forarbeid-noder 9→105,
+§§ per kant 98→4.1 snitt (dramatisk forbedring).
+
+### Kritiske lessons for neste forarbeid-splitting
+
+#### 1. BRUK `pdftotext -layout` — IKKE den rå txt-filen
+
+Den medfølgende txt-filen er konvertert fra PDF uten layout-bevaring.
+To-kolonne-sider (som kap. 14-15) ble sammenblandet: venstre og høyre
+kolonne ble flettet linje-for-linje. Dette ga garbled innhold i 5 filer
+og 2 manglende filer som måtte rekonstrueres manuelt.
+
+**Anbefaling:** Kjør `pdftotext -layout` og parse den istedenfor.
+Alternativt: bruk txt-filen for splitting men **verifiser mot PDF
+for alle sider som har to-kolonne layout** (typisk siste sider i et
+proposisjonskapittel der korte merknader står side om side).
+
+#### 2. Regex for Merknad-overskrifter krever BEGGE varianter
+
+Proposisjoner bruker **både** «Merknader til § X-Y» (flertall) og
+«Merknad til § X-Y» (entall) — noen ganger på samme side.
+Riktig regex:
+
+```python
+re.compile(r'^[Mm]erknad(?:er)?\s+(?:til\s+)?§?\s*(\d+-\d+)')
+```
+
+**OBS:** `erknader?` gjør bare `r` valgfri → matcher «Merknade» eller
+«Merknader», IKKE «Merknad». Bruk `(?:er)?` for å gjøre hele suffikset
+valgfritt.
+
+#### 3. Sidetall-regex må dekke BEGGE orienteringer
+
+PDF-konverterte filer har sidetall i to formater:
+- `2007–2008 Ot.prp. nr. 32 175` (årstall først)
+- `176 Ot.prp. nr. 32 2007–2008` (sidetall først)
+- Inline: `...tekst182 Ot.prp. nr. 32 2007–2008` (midt i linje)
+
+Den første versjonen av scriptet fanget bare format 1. Legg til alle
+tre varianter fra start, og kjør som post-processing på ferdig-splittede
+filer (lettere å debugge enn å fjerne under splitting).
+
+#### 4. Overskrifter som brytes over to linjer
+
+Mange Merknad-overskrifter er brutt over to linjer i txt-filen:
+```
+Merknader til § 11-16 Innsigelse og vedtak av
+departementet
+```
+
+Scriptet tar bare første linje som heading → tittelen blir
+`Innsigelse og vedtak av` (avkuttet). Løsning: etter å ha matchet
+en heading, sjekk om neste ikke-tomme linje starter med liten bokstav
+— i så fall append den til tittelen.
+
+#### 5. Kapittelhenvisninger lekker inn mellom §-merknader
+
+Mellom to §-merknader kan det ligge tekst som ikke er del av noen §:
+```
+6.20 Bygningsdel og ulovlighetsoppfølging
+Fremmes i egen proposisjon om bygningsdelen av loven.
+```
+
+Disse er kapittelhenvisninger uten Merknad-overskrift. De lekker inn
+i forrige §-fil. Løsning: etter splitting, fjern linjer som matcher
+`^\d+\.\d+\s+[A-ZÆØÅ]` (kapittelnummerering) fra slutten av filer.
+
+#### 6. Verifiser ALLTID mot PDF — ikke bare txt
+
+Txt-filen er en tapsfull konvertering. For å oppdage:
+- To-kolonne-korrupsjon
+- Feil titler (avkuttet)
+- Inline sidetall
+- Manglende §§ (skjult i garbled tekst)
+
+Kjør `pdftotext -layout -f X -l Y` for minst 5 stikkprøve-sider
+og sammenlign mot de splittede filene.
+
+#### 7. `parent_proposition` + to-pass i build_hypergraph.py
+
+Paragrafmerknad-filer trenger ikke gjenta `source_url`, `date`,
+`document_type`, `parliament_session` — disse arves fra
+`_felles.md` via `parent_proposition`-feltet. build_hypergraph.py
+gjør en to-pass:
+1. Samler fellesdel-metadata
+2. Arver til paragrafmerknad-filer + auto-genererer tittel
+
+#### 8. Fellesdelen bruker `chapters`-feltet
+
+`_felles.md` bruker `chapters: [pbl-kap1, pbl-kap3, ...]` istedenfor
+`law_sections`. Disse resolves til `kap:`-noder i hypergrafen via
+`_resolve_related_to_section_ids()`. Ingen kodeendring var nødvendig
+for selve resolusjonen — bare å inkludere `chapters` i `all_refs`.
+
+#### 9. §§ i gammel AI-generert fil ≠ §§ i kilden
+
+Den gamle monolittiske filen hadde law_sections for 80+ §§. Men
+kildeteksten (kap. 6) hadde bare Merknad for ~95 av disse. 12 §§
+(kap. 15-18, §5-7) var oppført i den gamle filen men hadde INGEN
+Merknad-overskrift i kilden — de behandles i Ot.prp. 45 eller kun
+i kap. 5 (generelle merknader). Stol aldri blindt på den eksisterende
+law_sections-listen.
+
+#### 10. Kjør build + diagnose etter splitting — sjekk regresjon
+
+Etter splitting:
+```bash
+python scripts/build_hypergraph.py
+python scripts/diagnose_hypergraph.py  # Eckhoff-metrikker
+```
+
+Forventet: flere prep_works-noder, færre §§ per kant, Eckhoff-dybde
+bør ikke synke. Hvis den synker → noe er feil.
+
+### Prosess-mal for neste proposisjon
+
+```
+1. Les PDF med `pdftotext -layout` for å forstå strukturen
+2. Finn Merknad-overskrifter: `grep -n "^[Mm]erknad" output.txt`
+3. Identifiser splittepunkter og to-kolonne-soner
+4. Skriv/kjør split-script med riktig regex
+5. Post-process: fjern sidetall, dokumenttitler, kapittelhenvisninger
+6. Skriv _felles.md med overordnet metadata + chapters
+7. Manuell PDF-verifisering av 5+ stikkprøver (prioriter korte §§ og soner nær sidebrudd)
+8. Håndter to-kolonne-soner manuelt med `pdftotext -layout`
+9. Fjern gammel monolittisk fil
+10. Build + diagnose + verifiser at Eckhoff-dybde ikke synker
+```
