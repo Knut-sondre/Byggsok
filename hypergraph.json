@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2427,
+    "total_nodes": 2465,
     "documents": 579,
     "documents_by_source": {
       "kdd": 320,
@@ -42,30 +42,30 @@
     "court_rulings_by_court": {
       "unknown": 54
     },
-    "chapters": 73,
+    "chapters": 74,
     "chapters_by_law": {
-      "pbl": 35,
+      "pbl": 36,
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 799,
+    "law_sections": 814,
     "law_sections_by_law": {
-      "pbl": 272,
+      "pbl": 287,
       "sak10": 275,
       "tek17": 252
     },
     "law_sections_with_documents": 359,
-    "law_sections_without_documents": 440,
+    "law_sections_without_documents": 455,
     "themes": 53,
     "concepts": 91,
     "law_texts": 36,
     "regulation_texts": 36,
-    "preparatory_works": 105,
+    "preparatory_works": 127,
     "circulars": 21,
-    "hyperedges": 1557,
+    "hyperedges": 1580,
     "cross_refs_resolved": 116,
     "cross_refs_dropped": 126,
-    "paragraph_index_sections": 805
+    "paragraph_index_sections": 823
   },
   "nodes": [
     {
@@ -127,6 +127,7 @@
         "lov:pbl§11-6",
         "lov:pbl§11-7",
         "lov:pbl§11-8",
+        "lov:pbl§11-8a",
         "lov:pbl§11-9"
       ],
       "part": 2,
@@ -158,6 +159,31 @@
         "lov:pbl§12-7",
         "lov:pbl§12-8",
         "lov:pbl§12-9"
+      ],
+      "part": 2,
+      "part_title": "Plandelen"
+    },
+    {
+      "id": "kap:pbl-12A",
+      "type": "chapter",
+      "law": "pbl",
+      "chapter": "12A",
+      "label": "Kapittel 12A",
+      "title": "Grunneierfinansiering av infrastruktur",
+      "sections": [
+        "lov:pbl§12A-1",
+        "lov:pbl§12A-10",
+        "lov:pbl§12A-11",
+        "lov:pbl§12A-12",
+        "lov:pbl§12A-13",
+        "lov:pbl§12A-2",
+        "lov:pbl§12A-3",
+        "lov:pbl§12A-4",
+        "lov:pbl§12A-5",
+        "lov:pbl§12A-6",
+        "lov:pbl§12A-7",
+        "lov:pbl§12A-8",
+        "lov:pbl§12A-9"
       ],
       "part": 2,
       "part_title": "Plandelen"
@@ -232,6 +258,7 @@
         "lov:pbl§16-3",
         "lov:pbl§16-4",
         "lov:pbl§16-5",
+        "lov:pbl§16-5a",
         "lov:pbl§16-6",
         "lov:pbl§16-7",
         "lov:pbl§16-8",
@@ -19928,6 +19955,19 @@
       ]
     },
     {
+      "id": "lov:pbl§11-8a",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "11-8a",
+      "label": "pbl. § 11-8a",
+      "title": "Nye virkemidler ved fortetting og transformasjon",
+      "chapter": "kap:pbl-11",
+      "has_documents": false,
+      "detected_concepts": [
+        "begrep:fortetting"
+      ]
+    },
+    {
       "id": "lov:pbl§11-9",
       "type": "law_section",
       "law": "pbl",
@@ -20245,6 +20285,155 @@
       "detected_themes": [
         "reguleringsplan"
       ]
+    },
+    {
+      "id": "lov:pbl§12A-1",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-1",
+      "label": "pbl. § 12A-1",
+      "title": "Grunneierfinansiering av infrastruktur",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-10",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-10",
+      "label": "pbl. § 12A-10",
+      "title": "Regnskap og forvaltning av innbetalte kostnadsbidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-11",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-11",
+      "label": "pbl. § 12A-11",
+      "title": "Klage",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_concepts": [
+        "begrep:klage"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-12",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-12",
+      "label": "pbl. § 12A-12",
+      "title": "Forskrift",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-13",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-13",
+      "label": "pbl. § 12A-13",
+      "title": "Grunneierfinansiert flytting av eksisterende infrastruktur",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-2",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-2",
+      "label": "pbl. § 12A-2",
+      "title": "Infrastruktur",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-3",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-3",
+      "label": "pbl. § 12A-3",
+      "title": "Hensynssone med krav om grunneierfinansiering av infrastruktur",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "hensynssone",
+        "infrastruktur-tilknytning"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-4",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-4",
+      "label": "pbl. § 12A-4",
+      "title": "Kostnadsberegning",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-5",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-5",
+      "label": "pbl. § 12A-5",
+      "title": "Rimelighetsvurdering",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-6",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-6",
+      "label": "pbl. § 12A-6",
+      "title": "Fastsettelse og kunngjøring av kostnadsbidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-7",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-7",
+      "label": "pbl. § 12A-7",
+      "title": "Tilbakebetaling og bortfall av kostnadsbidrag",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§12A-8",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-8",
+      "label": "pbl. § 12A-8",
+      "title": "Fritak fra rekkefølgekrav",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false,
+      "detected_themes": [
+        "rekkefolgekrav"
+      ]
+    },
+    {
+      "id": "lov:pbl§12A-9",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "12A-9",
+      "label": "pbl. § 12A-9",
+      "title": "Realopparbeiding",
+      "chapter": "kap:pbl-12A",
+      "has_documents": false
     },
     {
       "id": "lov:pbl§13-1",
@@ -20646,6 +20835,20 @@
         "begrep:overvann",
         "begrep:parkering",
         "begrep:tillatelse"
+      ]
+    },
+    {
+      "id": "lov:pbl§16-5a",
+      "type": "law_section",
+      "law": "pbl",
+      "section": "16-5a",
+      "label": "pbl. § 16-5a",
+      "title": "Grunneiers ekspropriasjonsrett for infrastruktur",
+      "chapter": "kap:pbl-16",
+      "has_documents": false,
+      "detected_themes": [
+        "infrastruktur-tilknytning",
+        "rekkefolgekrav"
       ]
     },
     {
@@ -35738,6 +35941,314 @@
       "status": "gjeldende",
       "text_snippet": "Prop. 115 L 2024-2025 - Nye virkemidler ved fortetting og transformasjon, grunneierfinansiering av infrastruktur mv. Merk: Dette er et strukturert sammendrag av proposisjonen. Fullstendig tekst finnes pa regjeringen.nohttps://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/. Vedtatt 16. juni 2025 Lovvedtak 129, sanksjonert 20. juni 2025 lov 2025-06-20 nr. 93. Bakgrunn Prop. 115 L 2024-2025 ble fremmet av Kommunal- og distriktsdepartementet som del av regjeringens boligsatsing med mal om 130 000 nye boliger innen 2030. Proposisjonen er den storste endringen av plan- og bygningslovens gjennomforingsbestemmelser siden lovens vedtakelse i 2008. Problemet loven adresserer Utbygging i byer og tettsteder skjer i okende grad som fortetting og transformasjon i allerede bebygde omrader, ikke pa ubebygd mark. Plan- og bygningsloven har ikke holdt tritt med denne utviklingen. Planlegging og gjennomforing av utbygging i bebygde omrader er komplekst og krever koordinering mellom mange aktorer - grunneiere, utbyggere, kommunen, statlige og regionale myndigheter, beboere og infrastruktureiere. Hovedutfordringene loven soker a lose: - Manglende verktoy for helhetlig omradeplanlegging og koordinert gjennomforing - Uforutsigbar og langvarig infrastrukturfinansiering gjennom forhandlingsbaserte utbyggingsavtaler - Gratispassasjerproblemer der tidlige utbyggere baerer uforholdsmessig store infrastrukturkostnader - Fragmentert eiendomsomforming som krever mange enkelttransaksjoner [...] rfinansiering | | § 16-2 | Tilpasning ekspropriasjon | | § 16-5 a ny | Grunneiers ekspropriasjonsrett | | §§ 17-1 til 17-7 | Reviderte utbyggingsavtaleregler | | § 18-1 | Tilpasning opparbeidelsesplikt | | § 18-13 ny | Utelukkelse av dobbel plikt | | § 19-1 | Samlet dispensasjonsforbud | | § 20-1, 20-4, 20-5 | Tilpasning soknadsplikt for infrastruktur | | § 21-2, 21-4 | Tilpasning soknadsbehandling | | § 26-1 | Presisering eiendomsdeling/matrikkelomforming | | § 33-1 | Arkeologikostnader i gebyrregulativ | Matrikkellova | Bestemmelse | Endring | |-------------|---------| | § 6 | Tilpasning for matrikkelomforming | | § 10 | Tilpasning soknadsbehandling | | § 15 a ny | Matrikkelomforming | | § 24 | Tilpasning grensejustering | | § 26 | Presisering om forskriftshjemmel | | § 33 | Tilpasning ferdigstilling | | § 34 | Tilpasning registrering | | § 41 | Presisering om fylkeskommunale oppmaalingsarbeider | Okonomiske og administrative konsekvenser Departementets anslag: - Implementeringskostnader: ca. 10 millioner kr for kommunal tilpasning - Om lag 1/3 av kommunene forventes a ta ordningen i bruk - Anslatt 8 klagesaker per ar til statsforvalteren ca. 6 arbeidsdager per sak - Forventet positiv samfunnsokonomisk effekt: redusert forhandlingstid, raskere utbygging, okt investorforutsigbarhet og bedre infrastrukturkoordinering Ikrafttredelse av matrikkelomforming forutsetter systemtilpasninger i matrikkelen og tinglysningssystemet. Det ma ogsaa fastsettes utfyllende forskrifter.",
       "content_path": "data/forarbeider/prop-115-l-2024-2025.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-matrl-15a",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 15a",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "Matrikkellova § 15 a — Matrikkelomforming Bakgrunn Transformasjonsprosjekter krever ofte omfattende eiendomsomforming — nye tomtegrenser, sammenslåinger, fradelinger og arealoverføringer. I dag må dette gjøres som mange separate transaksjoner med egne søknader, oppmålingsforretninger og registreringer. Prosessen er fragmentert, tidkrevende og kostbar. Ny sakstype Matrikkelomforming gjør det mulig å registrere flere grenseendringer og nye eiendommer i en samlet sak i stedet for en rekke enkelttransaksjoner. Hva det omfatter: - Opprettelse av nye grunneiendommer og anleggseiendommer - Grensejusteringer - Arealoverføringer - Grenseflyttinger mellom eksisterende matrikkelenheter Hva det ikke omfatter: - Festegrunn for komplekst, håndteres separat - Eierseksjoner reguleres av eierseksjonsloven Krav: - Samtykke fra alle berørte rettighetshavere - Alle materielle krav i plan- og bygningsloven gjelder § 26-1 - Tomter må være egnet for byggeformålet størrelse, form, beliggenhet - Søknad må angi endrede grenser med nødvendig klarhet og presisjon - Tvist løses gjennom ekspropriasjon Implementeringsstatus: Bestemmelsen er vedtatt men ikke satt i kraft. Ikrafttredelse avventer systemtilpasninger i matrikkelen og tinglysningssystemet, samt forskriftsendringer.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/matrl-15a.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-11-8a",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 11-8a",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 11-8 a — Nye virkemidler ved fortetting og transformasjon Gjeldende rett før endring Kommunen har i dag begrenset mulighet til å styre helhetlig utvikling av områder gjennom hensynssoner. § 11-8 tredje ledd bokstav e gir hjemmel for sone for felles planlegging, omforming og fornyelse, men mangler formelle krav til samarbeid, dokumentasjon og strategisk planlegging. Uformelle verktøy som VPOR veiledende plan for offentlige rom brukes av flere kommuner, men mangler rettslig status og formell høringsprosess. Ny bestemmelse § 11-8 a samler virkemidlene for fortetting, transformasjon og fornyelse i en ny bestemmelse knyttet til hensynssone etter § 11-8 tredje ledd bokstav e. Bestemmelsen gir tre hovedverktøy: 1. Bestemmelser til hensynssonen § 11-8 a første ledd Kommunen kan gi bindende bestemmelser om krav til felles planlegging for flere eiendommer, særskilte samarbeids- eller eierformer, fortetting, omforming og fornyelse, samt krav til infrastruktur. 2. Retningslinjer til hensynssonen § 11-8 a andre ledd Kommunen kan gi retningslinjer om forhold som skal avklares i videre reguleringsarbeid og om samordning internt i kommunen og med statlige eller regionale myndigheter. 3. Områdeutviklingsstrategi § 11-8 a tredje ledd Kommunen kan fastsette en strategi for utviklingen av området. Strategien skal omtale mål, rammer og hensyn som skal være retningsgivende for etterfølgende planlegging og utbygging. Strategien er ikke juridisk bindende som planbestemmelse, men har retningsgivend [...] er tilrettelagt i planbeskrivelsen eller saksframlegget. Samarbeidskravets rettslige konsekvenser: Det finnes ingen direkte sanksjon for å ignorere samarbeidssignalene. Håndhevelsen er indirekte: private planer som ikke tar hensyn til samarbeidskravene vil bli avvist, og eiendomsutvikling i sonen blir i praksis umulig uten koordinering. Dette forutsetter kommunal kompetanse og aktiv rolle. Nøkkelbegreper | Begrep | Betydning | |--------|-----------| | Fortetting | Bedre utnyttelse av areal mellom eksisterende bebyggelse, innfylling eller fornying. Typisk gjenbruk av eksisterende infrastruktur | | Omforming | Vesentlig områdeendring gjennom fornyelse, f.eks. konvertering fra industri til bolig | | Fornyelse | Modernisering av eksisterende bygningsstruktur | | Områdeutviklingsstrategi | Ikke-bindende strategidokument med mål, rammer og hensyn for fremtidig planlegging. Formaliserer VPOR-praksis. Kan erstatte områderegulering. | Urbant jordskifte — departementets vurdering Holth & Winge-rapporten 2025 bekrefter at dagens regler om urbant jordskifte ikke fungerer etter hensikten. Kjerneproblemet er at når plangrenser og eiendomsgrenser ikke sammenfaller typisk i transformasjonsområder, oppstår uløselige verdsettelsestvister. Departementet varsler at opphevelse av reglene bør vurderes, særlig i lys av Høyesteretts avgjørelse i Kilen Syd-saken HR-2019-1152-A. De nye virkemidlene i Prop. 115 L grunneierfinansiering, matrikkelomforming er ment som et alternativt løsningsspor.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-11-8a.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-11-9",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 11-9",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 11-9 nr. 3 — Avfallssystem og tomtestørrelse i kommuneplan Kommunen kan nå gi bestemmelser om avfallssystem i kommuneplanens arealdel. Gir hjemmel for å kreve moderne løsninger som avfallssug, underjordiske containere og fellessystemer. Kommunen kan nå fastsette krav til tomtestørrelse allerede i kommuneplanens arealdel, ikke bare i reguleringsplan.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-11-9.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12-1",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12-1",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12-1 tredje ledd — Vindkraftendringer Mindre konsesjonspliktige endringer i eksisterende vindkraftanlegg bygget før områdereguleringsplikt juni 2023 kan gjennomføres uten krav om ny områderegulering.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12-1.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12-14",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12-14",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12-14 — Eskaleringsrett for planendringsforslag Kommuneadministrasjonen kan ikke stanse et forslag om mindre reguleringsendring uten å forelegge det for kommunestyret. Forslagsstiller har rett til å kreve politisk behandling, tilsvarende som for fulle planforslag etter § 12-11. Styrker rettssikkerheten for forslagsstillere som får avslag administrativt.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12-14.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-1",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-1",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-1 — Grunneierfinansiering av infrastruktur — virkeområde Bakgrunn Dagens system for infrastrukturfinansiering baserer seg hovedsakelig på utbyggingsavtaler kap. 17 og opparbeidelsesplikt kap. 18. Utbyggingsavtaler er forhandlingsbaserte og gir begrenset forutsigbarhet. Tidlige utbyggere risikerer å bære uforholdsmessig store kostnader gratispassasjerproblemet. Departementet foreslår derfor et nytt, regelbasert alternativ. Hovedmekanisme Kommunen kan i kommuneplanens arealdel fastsette hensynssone med krav om grunneierfinansiering av infrastruktur. Innenfor sonen skal grunneiere og utbyggere betale kostnadsbidrag til nødvendig infrastruktur. Utløsende tiltak: Kostnadsbidrag utløses ved søknad om igangsettingstillatelse for: - Oppføring av nye bygninger bolig og næring - Visse ombygginger og bruksendringer som øker infrastrukturbehov Tiltakshavere som allerede har fått rammetillatelse er beskyttet og kan ikke pålegges nye kostnadsbidrag § 12 A-1 første ledd bokstav f. Varighet: Hensynssonen kan gjelde i inntil 30 år fra kunngjøring. Den opphører når all infrastruktur er etablert, kostnadsbidragene dekker kostnadene, eller sonen fjernes. Fritak fra rekkefølgekrav: Tiltakshaver som betaler kostnadsbidrag fritas som hovedregel fra rekkefølgekrav for den aktuelle infrastrukturen. Men kommunen kan i sonevedtaket spesifisere at visse rekkefølgekrav består selv etter betaling f.eks. skolekapasitet, vannforsyningskapasitet der dobbel infrastruktur ville vært uhensiktsmessig. Gratispassasjerproblemet — løsning Gratispassasjerproblemet er en sentral drivkraft bak lovforslaget. Løsningen bygger på: - Lik sats per m² BRA for alle i sonen — ingen forhandling - 30 års varighetsgrense med 5-årsoppdateringer: dersom tidlige utbyggere bærer underskudd, betaler senere utbyggere tilsvarende mer ved neste oppdatering - Eiere som ikke har bygget må betale når de søker IG — ingen fritak for å vente Forholdet til utbyggingsavtaler Grunneierfinansiering og utbyggingsavtaler kan kombineres i SAMME OMRÅDE for ULIK infrastruktur. Hensynssonen brukes til systematisk fordeling av store felles infrastrukturkostnader, mens utbyggingsavtaler kan håndtere individuelle avtaler om annen infrastruktur. Ordningene er bare gjensidig utelukkende for SAMME infrastruktur.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-1.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-11",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-11",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-11 — Klageadgang Klageadgangen er begrenset til to forhold: 1. Beregningen/oppdateringen av kostnadsbidragets størrelse og om bidraget er urimelig tyngende 2. Avslag på refusjon etter prosjektavbrudd Klageinstans er statsforvalteren med full overprøving. Forhold avklart i overordnet plan kan ikke påklages i underordnet plan. Kostnadsbidrag fastsettes kun én gang per versjon — ny klage først ved neste 5-årsoppdatering. Kan IKKE påklages: Selve sonens vedtakelse avgrensning, varighet, hvilken infrastruktur som er ansett «nødvendig», sonens varighet, eller om betaling fritar fra rekkefølgekrav.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-11.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-13",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-13",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-13 — Flytting av eksisterende infrastruktur Ny bestemmelse som gir hjemmel for frivillig grunneierfinansiert flytting av eksisterende infrastruktur — for eksempel kabling av høyspentledninger for å frigjøre areal til utbygging. Ordningen er frivillig og krever samtykke fra: - Infrastrukturens eier - De som finansierer flyttingen - Kommunen Kostnadene fordeles blant de grunneiere/utbyggere som nyter godt av frigjort areal. Kommunen holder midlene adskilt fra øvrige kostnadsbidrag etter kapittel 12 A. Pbl § 1-3 andre ledd presiseres slik at unntaket for elektriske overføringsanlegg etter energiloven § 3-1 tredje ledd ikke gjelder for flytting etter § 12 A-13.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-13.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-2",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-2",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-2 — Infrastruktur som kan inngå i grunneierfinansieringen Infrastruktur som kan inngå: Ikke uttømmende listet i loven, men typisk: teknisk infrastruktur vann, avløp, overvann, avfallsanlegg — men ikke private stikkledninger, samferdsel vei, gang-/sykkelvei, kollektivholdeplass, belysning, skilting, blågrønn infrastruktur bekkeåpning, dam, kanaler, grønnstruktur, småplasser, og miljø-/kulturtiltak støyskjerm, opprydding av forurenset grunn, samfunnshus, idrettsanlegg. Kriteriet er «nødvendighet» — infrastrukturen må være påviselig nødvendig for den aktuelle utbyggingen. Kommunen kan ikke inkludere infrastruktur som dekker generelle kommunale behov uten tilknytning til utbyggingen. Sosial infrastruktur skoler, barnehager, sykehjem er eksplisitt ekskludert med mindre departementet gir samtykke § 12 A-2 tredje/fjerde ledd. Fylkeskommunal infrastruktur kan inkluderes med fylkeskommunens samtykke. Statlig infrastruktur kun unntaksvis med statens samtykke.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-2.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-4",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-4",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-4 — Kostnadsberegning Kostnadsbidrag beregnes etter en enkel formel: Totale estimerte infrastrukturkostnader / Forventet samlet BRA i sonen = Kostnadsbidrag per m² BRA Alle betaler lik sats per m² BRA uavhengig av den enkelte eiendoms beliggenhet eller belastning. Kostnadsgrunnlaget skal inkludere: - Byggekostnader for infrastruktur - Grunnerverv basert på ekspropriasjonsprinsipper - Kommunens planleggingskostnader maks selvkost - Utgifter til uavhengig sakkyndig - Finansieringskostnader - Merverdiavgift bare i den grad kommunen ikke har fradragsrett eller kompensasjonsrett Kostnadsestimater skal utarbeides av uavhengig sakkyndig med alminnelig aksepterte metoder for usikkerhetsanalyser. Den sakkyndige må ha teknisk og juridisk kompetanse, inkludert ekspropriasjonsrettslig kompetanse for grunnerverv. Det er kommunen som engasjerer den sakkyndige — kan ikke delegeres til privat forslagsstiller. Beregningene er rådgivende, men kommunen må begrunne vesentlige avvik. MVA-behandling: MVA-behandlingen skal fastsettes som bindende bestemmelse i kommunens vedtak. Hovedregel: MVA inkluderes i kostnadsgrunnlaget bare i den grad kommunen ikke kan kreve fradrag eller kompensasjon. Refundert MVA skal krediteres mot fremtidige kostnadsbidrag og sporingsregnskapet. Infrastruktur utenfor sonen: Infrastruktur utenfor sonen som er nødvendig for utbygging innenfor f.eks. tilførselsvei, hovedvannledning kan bare belastes med den andelen som svarer til sonens forventede bruk og nytte § 12 A-4 andre ledd. Dette krever individuell vurdering — ikke standardformelen per m² BRA. Kommunen kan separat inngå utbyggingsavtaler med eiere utenfor sonen som også nyter godt av infrastrukturen. Tidsfrister og oppdatering | Hendelse | Frist | |----------|-------| | Fastsette kostnadsgrunnlag etter sonevedtak | 3 år | | Oppdatere kostnadsgrunnlag | Minst hvert 5. år | | Sonens maksimale varighet | 30 år | | Ferdigstille infrastruktur etter bidragsperioden | 3 år | | Ekspropriasjonssamtykke fra statsforvalteren | 10 år etter plankunngjøring |",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-4.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-5",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-5",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-5 — Rimelighetsvurdering Samlede private kostnadsbidrag kan ikke være urimelig tyngende sett i forhold til den forventede bruken og nytten av infrastrukturen. Vurderingen gjøres på samlet sonenivå — ikke per utbygger. Ved vurderingen skal det ses hen til kommunale, regionale og statlige bidrag. Kostnadsgrunnlaget skal være offentlig tilgjengelig og publisert på internett. Overskrides terskelen, må kommunen enten: a redusere infrastrukturinvesteringene, b redusere infrastrukturens omfang, eller c øke sitt eget bidrag. Departementet legger opp til et visst slingringsmonn for å unngå overdreven prosessrisiko.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-5.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-7",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-7",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-7 — Refusjon ved prosjektavbrudd Refusjon er IKKE automatisk. Kommunen kan tilbakebetale kostnadsbidrag, men er ikke forpliktet. Vurderingen skal ta særlig hensyn til om refusjon kan undergrave finansieringsgrunnlaget for infrastrukturen i sonen. Dersom rammetillatelsen bortfaller før betaling, opphører selve bidragsplikten.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-7.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-12A-9",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 12A-9",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 12 A-9 — Realopparbeiding som alternativ Tiltakshaver kan i stedet for å betale kostnadsbidrag inngå avtale med kommunen om selv å bygge infrastrukturen realopparbeiding. Avtalen baseres på fastpris utledet fra kostnadsberegningen. Merverdi utover bidraget behandles som forskuddsbetaling med rentekompensasjon inntil 10 år.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-12A-9.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-16-5a",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 16-5a",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 16-5 a — Grunneiers ekspropriasjonsrett Ny bestemmelse som gir grunneier eller fester innenfor hensynssonen rett til å ekspropriere grunn som er nødvendig for infrastruktur, forutsatt samtykke fra statsforvalteren. Vilkår: - Infrastrukturen må være nødvendig for regulert utbyggingsprosjekt - Infrastrukturen må være omfattet av finansieringskrav etter kapittel 12 A - Frist for å søke samtykke: 10 år etter at planen er kunngjort - Ekspropriasjonskostnader inngår i kostnadsgrunnlaget",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-16-5a.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-17-1",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 17-1",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§§ 17-1 til 17-7 — Utbyggingsavtaler revidert kapittel 17 Hovedendringer Det materielle innholdet i utbyggingsavtalereglene videreføres i stor grad, men struktur og klarhet forbedres vesentlig. Gamle § 17-3 deles opp i flere bestemmelser: | Ny bestemmelse | Innhold | |----------------|---------| | § 17-1 | Definisjon og tilgangsvilkår | | § 17-2 | Frivillighet — kommune kan ikke kreve avtale | | § 17-3 | Forutsigbarhetsvedtak — kommunen skal beskrive forventede infrastrukturtyper og områder | | § 17-4 | Avtalens innhold | | § 17-5 | Rimelighetskrav — grunneiers forpliktelser må stå i rimelig forhold til tiltakets art, omfang og infrastrukturbelastning | | § 17-6 | Forbud mot sosial infrastruktur med dispensasjonshjemmel for departementet | | § 17-7 | Forskriftshjemmel |",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-17-1.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-17-3",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 17-3",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 17-3 — Forutsigbarhetsvedtak Kommunestyret må først vedta et forutsigbarhetsvedtak kan ikke delegeres til administrasjonen. Vedtaket må identifisere hvilke områder som er aktuelle for utbyggingsavtaler, og spesifisere hvilke typer infrastruktur som forventes veg, vann, avløp, overvann, grønnstruktur osv.. Skal inkludere medvirkning fra berørte myndigheter for å avklare forutsetninger for utbyggbarhet. Vedtaket binder ikke kommunen rettslig i enkelttilfeller, men er en prosessuell forutsetning for å inngå utbyggingsavtaler.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-17-3.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-17-5",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 17-5",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 17-5 — Rimelighetsvurdering for utbyggingsavtaler Grunneiers eller utbyggers forpliktelser etter avtalen må stå i rimelig forhold til: - Tiltakets art bolig/næring/kontor — ulike infrastrukturbehov - Tiltakets omfang BRA, antall enheter, tetthet — høyere tetthet rettferdiggjør høyere bidrag - Infrastrukturbelastningen utbyggingen medfører Forholdsmessighetsvurderingen er en subjektiv helhetsvurdering, ikke en eksakt beregning. Den kan baseres på generelle statistiske data og trafikkprognoser — det kreves ikke prosjektspesifikke belastningsberegninger. Kumulativ effekt fra flere utbygginger er relevant: når infrastruktur tjener flere prosjekt, bidrar alle forholdsmessig. Forpliktelsene kan ikke baseres på utbyggers fortjenestepotensial. Kommunen kan ikke forutsette bidrag i form av refundert merverdiavgift utover det som er nødvendig for å dekke kommunens kostnader ved å administrere ordningen. Refundert MVA fra justeringsmodellen eller anleggsbidragsmodellen skal komme til fradrag i utbyggers bidrag. Utbyggingsavtaler kan kun regulere infrastruktur som er nødvendig for gjennomføring av den aktuelle arealplanen og direkte knyttet til det spesifikke utbyggingsbehovet. Infrastruktur for bredere kommunale formål utenfor planområdet kan ikke inngå. Domstolskontroll av avtalens innhold Domstolene kan fullt ut prøve gyldigheten av en utbyggingsavtales innhold rettsanvendelsesskjønn, selv om det ikke foreligger klagerett på avtalen. Utbyggers samtykke til avtalen har ingen vekt i gyldighetsvurderingen — maktasymmetrien mellom kommune og utbygger anerkjennes. En ugyldig avtale gjør likevel ikke det underliggende planvedtaket ugyldig.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-17-5.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-17-6",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 17-6",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 17-6 — Forbud mot sosial infrastruktur i utbyggingsavtaler Forbudet mot finansiering av sosial infrastruktur skoler, barnehager, sykehjem gjennom utbyggingsavtaler er ABSOLUTT — det kan ikke dispenseres fra dette. Departementets dispensasjonshjemmel i § 17-6 gjelder andre begrensninger i avtalens innhold f.eks. for tiltak av særlig samfunnsmessig betydning, men IKKE forbudet mot sosial infrastruktur. Merverdiavgift i utbyggingsavtaler Når justeringsrett/kompensasjonsordninger gir kommunen MVA-refusjon, må dette komme til fradrag i utbyggers bidrag. Kommunen kan ikke beholde refundert MVA som ekstrainntekt utover administrasjonskostnader.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-17-6.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-18-13",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 18-13",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 18-13 — Utelukkelse av dobbel opparbeidelsesplikt Infrastruktur som er omfattet av grunneierfinansieringskrav etter kapittel 12 A kan ikke samtidig utløse opparbeidelsesplikt etter kapittel 18.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-18-13.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-19-1",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 19-1",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 19-1 — Dispensasjonsforbud Samler forbud mot dispensasjon fra kapittel 12 A, kapittel 17 og visse saksbehandlingsregler på ett sted i § 19-1 nytt andre ledd.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-19-1.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-33-1",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 33-1",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 33-1 — Arkeologiske undersøkelser Kommunen kan kreve dekning av kostnader til arkeologiske undersøkelser etter kulturminneloven § 9 gjennom gebyrregulativ. Løser problemet med at kommuner unngår områderegulering for å slippe arkeologikostnader — nå kan forslagsstiller pålegges kostnadene direkte. Når flere forslagsstillere opererer i samme område fordeles kostnadene «rimelig og rettferdig» mellom dem. Forslagsstiller kan ikke belastes for undersøkelser utenfor sitt eget tiltaksområde.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-33-1.md",
+      "document_type": "prop-l",
+      "parliament_session": "2024-2025"
+    },
+    {
+      "id": "data:prop-115-l-2024-2025-pbl-6-4",
+      "type": "preparatory_work",
+      "label": "Prop. 115 L (2024-2025) — § 6-4",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/prop.-115-l-20242025/id3096008/",
+      "date": "2025-04-11",
+      "status": "gjeldende",
+      "text_snippet": "§ 6-4 — Solkraft og statlig arealplan Konsesjon til solkraftanlegg på land etter energiloven kan ikke lenger gjøres bindende som statlig arealplan. Styrker kommunal kontroll over solenergianlegg.",
+      "content_path": "data/forarbeider/prop-115-l-2024-2025/pbl-6-4.md",
       "document_type": "prop-l",
       "parliament_session": "2024-2025"
     },
@@ -75720,6 +76231,503 @@
       "document": "data:prop-115-l-2024-2025",
       "sections": [
         {
+          "id": "kap:pbl-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-12A",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-16",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-17",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-18",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-19",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-20",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-21",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-26",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-33",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "kap:pbl-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§1-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-7",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:hensynssone",
+        "tema:reguleringsplan",
+        "tema:kommuneplan",
+        "tema:dispensasjon",
+        "tema:arealformaal",
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:fortetting",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-matrl-15a",
+      "document": "data:prop-115-l-2024-2025-matrl-15a",
+      "sections": [
+        {
+          "id": "lov:pbl§26-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:fradeling"
+      ],
+      "concepts": [
+        "begrep:tomtegrense"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-11-8a",
+      "document": "data:prop-115-l-2024-2025-pbl-11-8a",
+      "sections": [
+        {
+          "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8a",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-8",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:hensynssone",
+        "tema:medvirkning",
+        "tema:eksisterende-byggverk",
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:fortetting",
+        "begrep:tilgjengelighet",
+        "begrep:vesentlig-endring"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-11-9",
+      "document": "data:prop-115-l-2024-2025-pbl-11-9",
+      "sections": [
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:kommuneplan",
+        "tema:arealformaal",
+        "tema:reguleringsplan"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12-1",
+      "document": "data:prop-115-l-2024-2025-pbl-12-1",
+      "sections": [
+        {
+          "id": "lov:pbl§12-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:reguleringsplan"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12-14",
+      "document": "data:prop-115-l-2024-2025-pbl-12-14",
+      "sections": [
+        {
+          "id": "lov:pbl§12-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-14",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:reguleringsplan"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-1",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-1",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:bruksendring",
+        "tema:hensynssone",
+        "tema:igangsettingstillatelse",
+        "tema:infrastruktur-tilknytning",
+        "tema:kommuneplan",
+        "tema:rammetillatelse",
+        "tema:rekkefolgekrav"
+      ],
+      "concepts": [
+        "begrep:bra",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-11",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-11",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-11",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:rekkefolgekrav"
+      ],
+      "concepts": [
+        "begrep:klage",
+        "begrep:refusjon"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-13",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-13",
+      "sections": [
+        {
+          "id": "lov:pbl§1-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§3-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-2",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-2",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-2",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:avlop",
+        "begrep:forurenset-grunn",
+        "begrep:overvann"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-4",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-4",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-4",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:bra",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-5",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-5",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-5",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-7",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-7",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-7",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:rammetillatelse"
+      ],
+      "concepts": [
+        "begrep:refusjon"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-12A-9",
+      "document": "data:prop-115-l-2024-2025-pbl-12A-9",
+      "sections": [
+        {
+          "id": "lov:pbl§12A-9",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-16-5a",
+      "document": "data:prop-115-l-2024-2025-pbl-16-5a",
+      "sections": [
+        {
+          "id": "lov:pbl§16-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-5a",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:hensynssone",
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-17-1",
+      "document": "data:prop-115-l-2024-2025-pbl-17-1",
+      "sections": [
+        {
+          "id": "lov:pbl§17-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§17-7",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-17-3",
+      "document": "data:prop-115-l-2024-2025-pbl-17-3",
+      "sections": [
+        {
+          "id": "lov:pbl§17-3",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning",
+        "tema:medvirkning"
+      ],
+      "concepts": [
+        "begrep:avlop",
+        "begrep:overvann",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-17-5",
+      "document": "data:prop-115-l-2024-2025-pbl-17-5",
+      "sections": [
+        {
+          "id": "lov:pbl§17-5",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:bra",
+        "begrep:klage",
+        "begrep:kumulering",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-17-6",
+      "document": "data:prop-115-l-2024-2025-pbl-17-6",
+      "sections": [
+        {
+          "id": "lov:pbl§17-6",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": [
+        "begrep:refusjon",
+        "begrep:utbyggingsavtale"
+      ]
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-18-13",
+      "document": "data:prop-115-l-2024-2025-pbl-18-13",
+      "sections": [
+        {
+          "id": "lov:pbl§18-13",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:infrastruktur-tilknytning"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-19-1",
+      "document": "data:prop-115-l-2024-2025-pbl-19-1",
+      "sections": [
+        {
+          "id": "lov:pbl§19-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:dispensasjon"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-33-1",
+      "document": "data:prop-115-l-2024-2025-pbl-33-1",
+      "sections": [
+        {
+          "id": "lov:pbl§33-1",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025-pbl-6-4",
+      "document": "data:prop-115-l-2024-2025-pbl-6-4",
+      "sections": [
+        {
+          "id": "lov:pbl§6-4",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:statlig-planlegging"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:prop-115-l-2024-2025",
+      "document": "data:prop-115-l-2024-2025",
+      "sections": [
+        {
           "id": "lov:pbl§1-3",
           "relation": "forarbeid-til"
         },
@@ -75729,6 +76737,10 @@
         },
         {
           "id": "lov:pbl§11-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§11-8a",
           "relation": "forarbeid-til"
         },
         {
@@ -75756,11 +76768,67 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§12A-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-10",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-11",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-13",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-2",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-3",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12A-9",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:pbl§16-2",
           "relation": "forarbeid-til"
         },
         {
           "id": "lov:pbl§16-5",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§16-5a",
           "relation": "forarbeid-til"
         },
         {
@@ -91394,6 +92462,7 @@
       "data:pbl-kap4",
       "data:pbl-kap5",
       "data:pbl-kap6",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap1"
     ],
     "kap:pbl-10": [
@@ -91403,13 +92472,18 @@
     "kap:pbl-11": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:pbl-kap12",
-      "data:pbl-kap13"
+      "data:pbl-kap13",
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-12": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:pbl-kap11",
       "data:pbl-kap13",
-      "data:pbl-kap16"
+      "data:pbl-kap16",
+      "data:prop-115-l-2024-2025"
+    ],
+    "kap:pbl-12A": [
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-13": [
       "data:ot-prp-32-2007-2008-plandelen"
@@ -91424,16 +92498,19 @@
       "data:pbl-kap13",
       "data:pbl-kap15",
       "data:pbl-kap17",
-      "data:pbl-kap18"
+      "data:pbl-kap18",
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-17": [
       "data:pbl-kap16",
       "data:pbl-kap18",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap18"
     ],
     "kap:pbl-18": [
       "data:pbl-kap16",
       "data:pbl-kap17",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap17"
     ],
     "kap:pbl-19": [
@@ -91444,6 +92521,7 @@
       "data:pbl-kap12",
       "data:pbl-kap15",
       "data:pbl-kap26",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap7"
     ],
     "kap:pbl-20": [
@@ -91460,6 +92538,7 @@
       "data:pbl-kap31",
       "data:pbl-kap32",
       "data:pbl-kap34",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap1",
       "data:sak10-kap2-4",
       "data:tek17-kap1",
@@ -91473,6 +92552,7 @@
       "data:pbl-kap29",
       "data:pbl-kap30",
       "data:pbl-kap33",
+      "data:prop-115-l-2024-2025",
       "data:sak10-kap2-4",
       "data:sak10-kap5",
       "data:sak10-kap6",
@@ -91504,6 +92584,9 @@
       "data:pbl-kap32",
       "data:pbl-kap33",
       "data:sak10-kap15"
+    ],
+    "kap:pbl-26": [
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-27": [
       "data:pbl-kap17",
@@ -91556,6 +92639,9 @@
       "data:sak10-kap15",
       "data:sak10-kap16"
     ],
+    "kap:pbl-33": [
+      "data:prop-115-l-2024-2025"
+    ],
     "kap:pbl-34": [
       "data:pbl-kap35",
       "data:sak10-kap20"
@@ -91563,7 +92649,8 @@
     "kap:pbl-4": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:pbl-kap3",
-      "data:pbl-kap5"
+      "data:pbl-kap5",
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-5": [
       "data:ot-prp-32-2007-2008-plandelen",
@@ -91574,7 +92661,8 @@
     "kap:pbl-6": [
       "data:ot-prp-32-2007-2008-plandelen",
       "data:pbl-kap3",
-      "data:pbl-kap5"
+      "data:pbl-kap5",
+      "data:prop-115-l-2024-2025"
     ],
     "kap:pbl-7": [
       "data:ot-prp-32-2007-2008-plandelen"
@@ -91747,6 +92835,7 @@
       "data:ot-prp-32-2007-2008-pbl-1-2",
       "data:ot-prp-32-2007-2008-pbl-1-3",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-13",
       "dok:data:kdd-2018-18-3055-2",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-5049-8",
@@ -92146,6 +93235,7 @@
       "data:ot-prp-32-2007-2008-pbl-12-7",
       "data:ot-prp-32-2007-2008-pbl-8-5",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-11-8a",
       "data:prop-169-l-2020-2021",
       "data:spr-strandsonen",
       "data:t-2-09-plandelen",
@@ -92154,6 +93244,10 @@
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-2090",
       "dok:data:somb-2018-4757"
+    ],
+    "lov:pbl§11-8a": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-11-8a"
     ],
     "lov:pbl§11-9": [
       "data:h-07-97-estetikk",
@@ -92167,6 +93261,7 @@
       "data:ot-prp-32-2007-2008-pbl-12-1",
       "data:ot-prp-32-2007-2008-pbl-12-7",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-11-9",
       "data:prop-64-l-2020-2021",
       "data:rt-2004-1092",
       "data:t-2-09-plandelen",
@@ -92206,6 +93301,7 @@
       "data:ot-prp-32-2007-2008-pbl-12-8",
       "data:ot-prp-32-2007-2008-pbl-3-4",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12-1",
       "data:rt-2000-1066",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2016-16-2137",
@@ -92256,6 +93352,8 @@
       "data:ot-prp-32-2007-2008-pbl-12-3",
       "data:ot-prp-32-2007-2008-pbl-12-4",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-11-8a",
+      "data:prop-115-l-2024-2025-pbl-12-14",
       "dok:data:somb-2012-3160",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498",
@@ -92289,6 +93387,7 @@
       "data:ot-prp-32-2007-2008-pbl-12-14",
       "data:prop-110-l-2016-2017",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12-14",
       "data:rt-2005-18",
       "data:t-2-09-plandelen",
       "dok:data:kdd-2024-24-969",
@@ -92450,6 +93549,7 @@
       "data:ot-prp-32-2007-2008-pbl-12-8",
       "data:prop-110-l-2016-2017",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-11-8a",
       "dok:data:somb-2023-5626"
     ],
     "lov:pbl§12-9": [
@@ -92459,6 +93559,53 @@
       "data:prop-110-l-2016-2017",
       "dok:data:somb-2014-1359",
       "dok:data:somb-2018-4498"
+    ],
+    "lov:pbl§12A-1": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-1"
+    ],
+    "lov:pbl§12A-10": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-11": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-11"
+    ],
+    "lov:pbl§12A-12": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-13": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-13"
+    ],
+    "lov:pbl§12A-2": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-2"
+    ],
+    "lov:pbl§12A-3": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-4": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-4"
+    ],
+    "lov:pbl§12A-5": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-5"
+    ],
+    "lov:pbl§12A-6": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-7": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-7"
+    ],
+    "lov:pbl§12A-8": [
+      "data:prop-115-l-2024-2025"
+    ],
+    "lov:pbl§12A-9": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-9"
     ],
     "lov:pbl§13-1": [
       "data:ot-prp-32-2007-2008-pbl-10-1",
@@ -92585,10 +93732,15 @@
     "lov:pbl§16-5": [
       "data:h-14-02-ekspropriasjon",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-16-5a",
       "dok:data:kdd-2014-14-4467-4",
       "dok:data:kdd-2016-16-5378-3",
       "dok:data:somb-2011-1557b",
       "dok:data:somb-2011-870"
+    ],
+    "lov:pbl§16-5a": [
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-16-5a"
     ],
     "lov:pbl§17-1": [
       "data:h-05-02-utbyggingsavtaler",
@@ -92596,6 +93748,7 @@
       "data:ot-prp-32-2007-2008-pbl-6-2",
       "data:ot-prp-32-2007-2008-pbl-6-3",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
       "dok:data:kdd-2021-21-3943"
     ],
     "lov:pbl§17-2": [
@@ -92604,6 +93757,7 @@
       "data:ot-prp-32-2007-2008-pbl-11-11",
       "data:ot-prp-32-2007-2008-pbl-34-1",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
       "dok:data:kdd-2015-15-3058-22",
       "dok:data:kdd-2017-17-1557-2",
       "dok:data:kdd-2022-22-735-2",
@@ -92627,23 +93781,31 @@
       "data:hr-2021-2364-a",
       "data:hr-2021-953-a",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
+      "data:prop-115-l-2024-2025-pbl-17-3",
       "dok:data:somb-2014-576",
       "dok:data:somb-2015-1194"
     ],
     "lov:pbl§17-4": [
       "data:h-05-02-utbyggingsavtaler",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
       "dok:data:somb-2009-2897"
     ],
     "lov:pbl§17-5": [
       "data:h-05-02-utbyggingsavtaler",
-      "data:prop-115-l-2024-2025"
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
+      "data:prop-115-l-2024-2025-pbl-17-5"
     ],
     "lov:pbl§17-6": [
-      "data:prop-115-l-2024-2025"
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1",
+      "data:prop-115-l-2024-2025-pbl-17-6"
     ],
     "lov:pbl§17-7": [
-      "data:prop-115-l-2024-2025"
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-17-1"
     ],
     "lov:pbl§18-1": [
       "data:h-01-06-opparbeidelse",
@@ -92666,7 +93828,8 @@
       "dok:data:somb-2018-3058"
     ],
     "lov:pbl§18-13": [
-      "data:prop-115-l-2024-2025"
+      "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-18-13"
     ],
     "lov:pbl§18-2": [
       "data:h-01-06-opparbeidelse",
@@ -92707,6 +93870,7 @@
       "data:ot-prp-32-2007-2008-pbl-19-2",
       "data:ot-prp-32-2007-2008-pbl-6-4",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-19-1",
       "data:prop-169-l-2020-2021",
       "data:rt-2007-257",
       "data:spr-strandsonen",
@@ -93808,6 +94972,7 @@
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-matrl-15a",
       "dok:data:kdd-2010-1766d3fd",
       "dok:data:kdd-2011-11-988-2",
       "dok:data:kdd-2014-14-1518-7",
@@ -94223,6 +95388,7 @@
       "data:ot-prp-32-2007-2008-pbl-3-1",
       "data:ot-prp-32-2007-2008-pbl-6-2",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-12A-13",
       "dok:data:kdd-2021-21-790-3",
       "dok:data:kdd-2022-22-1813-9",
       "dok:data:kdd-2024-24-969",
@@ -94598,6 +95764,7 @@
     ],
     "lov:pbl§33-1": [
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-33-1",
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-4385-2",
       "dok:data:kdd-2015-15-1054-2",
@@ -94829,6 +95996,7 @@
       "data:ot-prp-32-2007-2008-pbl-6-2",
       "data:ot-prp-32-2007-2008-pbl-6-4",
       "data:prop-115-l-2024-2025",
+      "data:prop-115-l-2024-2025-pbl-6-4",
       "dok:data:kdd-2011-11-2417-2",
       "dok:data:kdd-2013-13-1705-2",
       "dok:data:kdd-2017-17-5042-2",

@@ -50,6 +50,33 @@ documents:
       - dispensasjon
       - konsekvensutredning
 
+  - id: prop-115-l-2024-2025
+    title: "Prop. 115 L (2024-2025) — Fortetting, grunneierfinansiering mv."
+    directory: prop-115-l-2024-2025/
+    status: ferdig
+    format: split
+    covers:
+      - pbl-kap1
+      - pbl-kap4
+      - pbl-kap6
+      - pbl-kap11
+      - pbl-kap12
+      - pbl-kap12A
+      - pbl-kap16
+      - pbl-kap17
+      - pbl-kap18
+      - pbl-kap19
+      - pbl-kap20
+      - pbl-kap21
+      - pbl-kap26
+      - pbl-kap33
+    topics:
+      - fortetting
+      - hensynssone
+      - planprosess
+      - dispensasjon
+      - ekspropriasjon
+
   - id: prop-169-l-2020-2021
     title: "Prop. 169 L (2020-2021) — Regional plan, dispensasjon m.m."
     file: prop-169-l-2020-2021.md

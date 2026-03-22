@@ -17,7 +17,7 @@ parts:
     chapters: [1, 2]
   2:
     title: Plandelen
-    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+    chapters: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, "12A", 13, 14]
   3:
     title: Gjennomføring
     chapters: [15, 16, 17, 18, 19]
@@ -132,6 +132,7 @@ chapters:
       "11-6": Rettsvirkning av kommuneplanens arealdel
       "11-7": Arealformål i kommuneplanens arealdel
       "11-8": Hensynssoner
+      "11-8a": Nye virkemidler ved fortetting og transformasjon
       "11-9": Generelle bestemmelser til kommuneplanens arealdel
       "11-10": Bestemmelser til arealformål etter § 11-7 nr. 1, 2, 3 og 4
       "11-11": Bestemmelser til arealformål etter § 11-7 nr. 5 og 6
@@ -164,6 +165,23 @@ chapters:
       "12-16": Sentral godkjenning for planforetak
       "12-17": Tilbaketrekking av sentral godkjenning for planforetak
       "12-18": Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg
+
+  "12A":
+    title: Grunneierfinansiering av infrastruktur
+    sections:
+      "12A-1": Grunneierfinansiering av infrastruktur
+      "12A-2": Infrastruktur
+      "12A-3": Hensynssone med krav om grunneierfinansiering av infrastruktur
+      "12A-4": Kostnadsberegning
+      "12A-5": Rimelighetsvurdering
+      "12A-6": Fastsettelse og kunngjøring av kostnadsbidrag
+      "12A-7": Tilbakebetaling og bortfall av kostnadsbidrag
+      "12A-8": Fritak fra rekkefølgekrav
+      "12A-9": Realopparbeiding
+      "12A-10": Regnskap og forvaltning av innbetalte kostnadsbidrag
+      "12A-11": Klage
+      "12A-12": Forskrift
+      "12A-13": Grunneierfinansiert flytting av eksisterende infrastruktur
 
   13:
     title: Midlertidig forbud mot tiltak
@@ -203,6 +221,7 @@ chapters:
       "16-3": Avtalens innhold
       "16-4": Saksbehandling og offentlighet
       "16-5": Klage
+      "16-5a": Grunneiers ekspropriasjonsrett for infrastruktur
       "16-6": Forskrift
       "16-7": Tidspunkt for ekspropriasjon
       "16-8": Forsøkstakst
