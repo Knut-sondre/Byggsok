@@ -1,7 +1,9 @@
 # Prompt: Splitte-plan for forarbeid-proposisjon
 
 > Brukes i steg 2 av prosess-malen i `tasks/lessons.md`.
-> Send denne prompten sammen med 10-15 sider av `pdftotext -layout`-output.
+> Send hele merknadkapitlet i én sending (<80 sider / ~60k tokens).
+> For større proposisjoner (80-150 sider): del i 2-3 sendinger.
+> Over 150 sider: del i ~50 siders blokker.
 > Frontmatter-spesifikasjon: `tasks/plan-forarbeid-splitting.md` (steg 1b/1c)
 > Splitte-script: `scripts/split_forarbeid.py`
 

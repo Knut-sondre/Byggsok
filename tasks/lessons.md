@@ -770,12 +770,16 @@ splittepunktet i kildeteksten og klipper verbatim.
 Se `scripts/split_forarbeid.py` og `data/incoming/SPLITTING_PROMPT.md`
 for gjenbrukbar pipeline.
 
+**Chunk-størrelse:** De fleste proposisjoners merknadkapitler er 30-80
+sider (~25-60k tokens) — send alt i **én sending**. Del kun opp ved
+80+ sider (2-3 deler) eller 150+ sider (~50 sider per del).
+
 ### Prosess-mal for neste proposisjon (oppdatert)
 
 ```
 1. Ekstraher tekst:  pdftotext -layout proposition.pdf > raw.txt
-2. LLM-plan:         Send 10-15 sider om gangen med SPLITTING_PROMPT.md
-                     → samle JSON-planer til én split_plan.json
+2. LLM-plan:         Send hele merknadkapitlet (typisk <80 sider) i én
+                     sending med SPLITTING_PROMPT.md → split_plan.json
 3. Script-split:     python scripts/split_forarbeid.py split_plan.json raw.txt
 4. Skriv _felles.md: Overordnet metadata + chapters (manuelt/LLM)
 5. Verifiser:        Scriptet rapporterer ubrukte markers / overlap

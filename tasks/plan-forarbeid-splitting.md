@@ -212,8 +212,9 @@ Bruk ALLTID `-layout` for å bevare kolonnestruktur.
 > **Oppdatert etter pilot (2026-03-22):** Bruk LLM kun for metadata,
 > ikke for tekstekstraksjon. Se `data/incoming/SPLITTING_PROMPT.md`.
 
-Send 10-15 sider om gangen til LLM med prompten i
-`data/incoming/SPLITTING_PROMPT.md`. LLM returnerer JSON med:
+Send hele merknadkapitlet i én sending til LLM med prompten i
+`data/incoming/SPLITTING_PROMPT.md` (typisk 30-80 sider / <60k tokens).
+Del kun opp ved 80+ sider. LLM returnerer JSON med:
 - `section_id`, `title`, `start_marker`, `law`
 - `cross_references`, `topics`
 - Eventuelle `_warning`-entries for to-kolonne-korrupsjon
