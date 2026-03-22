@@ -413,14 +413,11 @@ spørsmål om bruksendring, dispensasjon og arealformål.
   - [Vedlegg III — Hensynssoner](https://lovdata.no/dokument/SF/forskrift/2025-01-20-52/KAPITTEL_8)
   - Veiledning: [regjeringen.no](https://www.regjeringen.no/no/dokumenter/veiledning-til-forskrift-om-kart-stedfestet-informasjon-arealformal-og-digitalt-planregister/id2628439/)
 - **Endelig plassering:** `data/forskrift/kart-og-planforskriften/` (YAML-filer, ikke markdown)
-- **Status:** ✅ YAML-data ferdig (sesjon 34). 8 filer: forskrift.md (§§ 1-14),
-  vedlegg-I.yaml (reg.plan, 6 hovedformål), vedlegg-II.yaml (kommuneplan, 6),
-  vedlegg-III.yaml (hensynssoner, 9 kat. inkl. 7a), vedlegg-IV.yaml (stedfesting
-  reg.plan, 34 betegnelser), vedlegg-V.yaml (stedfesting kommuneplan, 8),
-  vedlegg-VI.yaml (arealsoner regional, 6 kat.), vedlegg-VII.yaml (faresoner, 3 kat.).
-  Inkluderer endringer fra FOR-2025-06-23-1258 og FOR-2026-01-22-67.
-  **Gjenstår:** Implementer `_load_arealformaal()` i `classifier.py` + hook i
-  `read_section_texts()` (trigges på § 12-5/§ 11-7/§ 11-8/§ 12-6).
+- **Status:** ✅ Ferdig. YAML-data (sesjon 34) + integrasjon (sesjon 35).
+  8 YAML-filer med vedlegg I–VII. `_load_arealformaal()` implementert i
+  `classifier.py` med hook i `read_section_texts()`. Trigges automatisk
+  for § 12-5 (vedlegg I), § 11-7 (vedlegg II), § 11-8/§ 12-6 (vedlegg III).
+  Støtter detailed/brief modus. Default `include_arealformaal=True`.
 - **Impact:** Presise underformål-definisjoner for alle arealformål-spørsmål
 
 #### Arkitekturbeslutning: Kontekst-berikelse, IKKE hypergraf-noder
