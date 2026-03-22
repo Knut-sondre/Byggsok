@@ -1,0 +1,21 @@
+# Vedlegg V. Stedfesting av bestemmelser i plankart til kommuneplanens arealdel
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL §§ 11-9 til 11-11
+# Sist endret: FOR-2025-06-23-1258 (i kraft 1. juli 2025)
+
+hjemmel:
+  - pbl§11-9
+  - pbl§11-10
+  - pbl§11-11
+type: stedfesting_bestemmelser_kommuneplan
+sist_endret: "2025-06-23"
+
+betegnelser:
+  - Bestemmelsesområde
+  - Regulert høyde
+  - Byggegrense
+  - Forbudsgrense sjø
+  - Forbudsgrense vassdrag
+  - Strandlinje sjø
+  - Strandlinje vassdrag
+  - Midtlinje vassdrag

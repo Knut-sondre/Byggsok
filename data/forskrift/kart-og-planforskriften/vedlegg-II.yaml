@@ -1,0 +1,127 @@
+# Vedlegg II. Arealformål i kommuneplanens arealdel
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 11-7 andre ledd
+# Sist endret: FOR-2025-06-23-1258 (i kraft 1. juli 2025)
+
+hjemmel: pbl§11-7
+type: arealformål_kommuneplan
+sist_endret: "2025-06-23"
+
+hovedformaal:
+
+  1_bebyggelse_og_anlegg:
+    navn: Bebyggelse og anlegg
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 1"
+    formaal:
+      - Bebyggelse og anlegg
+      - Boligbebyggelse
+      - Studentboliger
+      - Fritidsbebyggelse
+      - Sentrumsformål
+      - Kjøpesenter
+      - Forretninger
+      - Bebyggelse for offentlig eller privat tjenesteyting
+      - Fritids- og turistformål
+      - Råstoffutvinning
+      - Massemottak
+      - Næringsbebyggelse
+      - Idrettsanlegg
+      - Andre typer anlegg
+      - Vindkraftanlegg
+      - Solkraftanlegg
+      - Uteoppholdsarealer
+      - Urbant landbruk
+      - Gravplass
+      - Bebyggelse og anlegg kombinert i samsvar med angitte bestemmelser
+
+  2_samferdselsanlegg_og_teknisk_infrastruktur:
+    navn: Samferdselsanlegg og teknisk infrastruktur
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 2"
+    formaal:
+      - Samferdselsanlegg og teknisk infrastruktur
+      - Veg:
+          - Vegkryss
+          - Fjernveg
+          - Hovedveg
+          - Samleveg
+          - Adkomstveg
+          - Gang- og sykkelveg
+          - Sykkelveg
+          - Gangveg
+          - Skitrekk
+      - Bane:
+          - Jernbane
+          - Sporveg
+          - Taubane
+      - Lufthavn
+      - Havn
+      - Molo
+      - Farled
+      - Småbåtled
+      - Hovednett for sykkel
+      - Kollektivnett:
+          - Trasé for nærmere angitt kollektivtransport
+          - Kollektivknutepunkt
+      - Parkering
+      - Teknisk infrastruktur:
+          - Kraftledning, energinett
+          - Vannforsyningsnett
+          - Avløpsnett
+          - Trasé for overvann
+          - Trasé for nærmere angitt teknisk infrastruktur
+      - Samferdselsanlegg og teknisk infrastruktur kombinert i samsvar med angitte bestemmelser
+
+  3_gronnstruktur:
+    navn: Grønnstruktur
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 3"
+    formaal:
+      - Grønnstruktur
+      - Blågrønnstruktur
+      - Naturområde
+      - Turdrag
+      - Friområde
+      - Park
+      - Overvannstiltak
+      - Grønnstruktur kombinert i samsvar med angitte bestemmelser
+
+  4_forsvaret:
+    navn: Forsvaret
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 4"
+    formaal:
+      - Forsvaret
+      - Ulike typer militære formål
+      - Skytefelt eller øvingsområde
+      - Forlegning eller leir
+      - Områder for Forsvaret kombinert i samsvar med angitte bestemmelser
+
+  5_lnfr:
+    navn: Landbruks-, natur- og friluftsformål samt reindrift
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 5"
+    formaal:
+      - LNFR-areal for nødvendige tiltak for landbruk og reindrift og gårdstilknyttet næringsvirksomhet basert på gårdens ressursgrunnlag
+      - LNFR-areal for spredt bolig-, fritids- eller næringsbebyggelse, mv.:
+          - Spredt boligbebyggelse
+          - Spredt fritidsbebyggelse
+          - Spredt næringsbebyggelse
+
+  6_bruk_og_vern_sjo_vassdrag:
+    navn: Bruk og vern av sjø og vassdrag, med tilhørende strandsone
+    hjemmel_ledd: "§ 11-7 andre ledd nr. 6"
+    formaal:
+      - Bruk og vern av sjø og vassdrag med tilhørende strandsone
+      - Ferdsel
+      - Ankringsområde
+      - Opplagsområde
+      - Riggområde
+      - Farleder:
+          - Hoved- og biled
+      - Havneområde i sjø
+      - Småbåthavn
+      - Fiske
+      - Akvakultur
+      - Drikkevann
+      - Naturområde i sjø og vassdrag
+      - Naturområde i sjø og vassdrag med tilhørende strandsone
+      - Friluftsområde i sjø og vassdrag
+      - Friluftsområde i sjø og vassdrag med tilhørende strandsone
+      - Bruk og vern av sjø og vassdrag med tilhørende strandsone kombinert i samsvar med angitte bestemmelser

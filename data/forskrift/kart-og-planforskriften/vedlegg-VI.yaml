@@ -1,0 +1,86 @@
+# Vedlegg VI. Arealsoner i plankart til regional plan
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 8-1
+
+hjemmel: pbl§8-1
+type: arealsoner_regional_plan
+
+arealsoner:
+
+  a_bebyggelse_og_anlegg:
+    navn: Bebyggelse og anlegg
+    formaal:
+      - Boligbebyggelse
+      - Fritidsbebyggelse
+      - Turist- og reiselivsanlegg
+      - Sentrumsfunksjoner
+      - Handelsfunksjoner
+      - Kjøpesenter
+      - Offentlig og privat tjenesteyting
+      - Idrettsanlegg
+      - Kulturanlegg
+      - Råstoffutvinning
+      - Næringsarealer
+      - Industri
+      - Energianlegg, herunder kraftverk, småkraftanlegg
+      - Langsiktig utviklingsgrense
+      - Utviklingsretning
+
+  b_samferdselsanlegg_og_teknisk_infrastruktur:
+    navn: Samferdselsanlegg og teknisk infrastruktur
+    formaal:
+      - Vegtrasé
+      - Sykkeltrasé
+      - Trasé for tog og t-bane
+      - Trasé for kollektivtransport
+      - Kollektivknutepunkt
+      - Flyplass
+      - Trasé for motorferdsel i utmark
+      - Trasé for overføringskabler
+      - Havn
+
+  c_gronnstruktur:
+    navn: Grønnstruktur
+    formaal:
+      - Blågrønnsone
+      - Rekreasjonssone
+      - Trasé for turdrag
+
+  d_forsvaret:
+    navn: Forsvaret
+    formaal: []
+
+  e_lnfr:
+    navn: Landbruks-, natur- og friluftssone samt reindrift
+    formaal:
+      - Kjerneområde landbruk
+      - Særverdiområde reindrift
+      - Kjerneområde naturmangfold – generelt
+      - Prioriterte villreinområder
+      - Viktige økologiske funksjonsområder
+      - Kjerneområde friluftsliv
+      - Landskapssone
+      - Kulturmiljøsone
+      - Reinbeitedistrikt
+      - Buffersone av hensyn til reindrift, villrein, nasjonalpark o.l.
+      - Flyttlei for reindrift
+      - Trekkvei på land for villrein, hjort, elg o.l.
+      - Landbruks-, natur- og friluftssone med spredt boligbebyggelse
+      - Landbruks-, natur- og friluftssone med spredt fritidsbebyggelse
+      - Landbruks-, natur- og friluftssone med spredt næringsbebyggelse
+
+  f_sjo_og_vassdrag:
+    navn: Sjø og vassdrag
+    formaal:
+      - Strandlinje sjø og vassdrag
+      - Trasé for farled
+      - Trekkvei i sjø samt vassdrag for reindrift, villrein, hjort, elg og likende
+      - Fritidsbåthavn
+      - Kystsone
+      - Fiske
+      - Akvakultur
+      - Drikkevann
+      - Naturmangfold sjø
+      - Viktige økologiske funksjonsområder i sjø
+      - Ferdsel i sjø
+      - Energianlegg i sjø
