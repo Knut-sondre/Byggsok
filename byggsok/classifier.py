@@ -846,6 +846,111 @@ def _load_commentary_text(law_id: str, sec_num: str) -> str:
     return text.strip()
 
 
+# ---------------------------------------------------------------------------
+# Arealformål loading (kart- og planforskriften)
+# ---------------------------------------------------------------------------
+
+_AREALFORMAAL_DIR = DATA_DIR / "forskrift" / "kart-og-planforskriften"
+
+# Maps PBL section numbers to their arealformål vedlegg files
+_AREALFORMAAL_PRIMARY = {
+    "12-5": "vedlegg-I.yaml",   # Reguleringsplan
+    "11-7": "vedlegg-II.yaml",  # Kommuneplan
+}
+
+_HENSYNSSONE_SECTIONS = {"11-8", "12-6"}
+
+_arealformaal_cache: dict[str, Any] = {}
+
+
+def _load_arealformaal_yaml(filename: str) -> dict | None:
+    """Load and cache a kart-og-planforskriften YAML file."""
+    if yaml is None:
+        return None
+    if filename in _arealformaal_cache:
+        return _arealformaal_cache[filename]
+    path = _AREALFORMAAL_DIR / filename
+    if not path.exists():
+        _arealformaal_cache[filename] = None
+        return None
+    with open(path, "r", encoding="utf-8") as f:
+        data = yaml.safe_load(f)
+    _arealformaal_cache[filename] = data
+    return data
+
+
+def _format_formaal_list(items: list, indent: int = 0) -> str:
+    """Recursively format a hierarchical formål list to readable text."""
+    lines: list[str] = []
+    prefix = "  " * indent
+    for item in items:
+        if isinstance(item, str):
+            lines.append(f"{prefix}- {item}")
+        elif isinstance(item, dict):
+            for key, sub_items in item.items():
+                lines.append(f"{prefix}- {key}:")
+                if isinstance(sub_items, list):
+                    lines.append(_format_formaal_list(sub_items, indent + 1))
+    return "\n".join(lines)
+
+
+def _load_arealformaal(sec_num: str, *, detailed: bool = True) -> str:
+    """Load arealformål context from kart- og planforskriften.
+
+    For primary sections (§ 12-5, § 11-7): returns full hierarchical
+    list of all hovedformål with underformål (~2000 chars).
+
+    For hensynssone sections (§ 11-8, § 12-6): returns hensynssoner
+    from vedlegg III (~800 chars).
+
+    When detailed=False (for indirect triggers like § 19-2): returns
+    only the 6 hovedformål names (~300 chars).
+    """
+    parts: list[str] = []
+
+    # Primary: arealformål for reguleringsplan or kommuneplan
+    vedlegg_file = _AREALFORMAAL_PRIMARY.get(sec_num)
+    if vedlegg_file:
+        data = _load_arealformaal_yaml(vedlegg_file)
+        if data and "hovedformaal" in data:
+            plan_type = data.get("type", "arealformål")
+            hjemmel = data.get("hjemmel", "")
+            parts.append(
+                f"Arealformål ({plan_type}, hjemmel: {hjemmel}):"
+            )
+            for _key, hf in data["hovedformaal"].items():
+                navn = hf.get("navn", "")
+                hjemmel_ledd = hf.get("hjemmel_ledd", "")
+                if detailed:
+                    parts.append(f"\n{navn} ({hjemmel_ledd}):")
+                    formaal = hf.get("formaal", [])
+                    if formaal:
+                        parts.append(_format_formaal_list(formaal, indent=1))
+                    kombi = hf.get("kombinasjonsformaal", [])
+                    if kombi:
+                        parts.append("  Kombinasjonsformål:")
+                        for k in kombi:
+                            parts.append(f"    - {k}")
+                else:
+                    parts.append(f"  {navn} ({hjemmel_ledd})")
+
+    # Hensynssoner for § 11-8 / § 12-6
+    if sec_num in _HENSYNSSONE_SECTIONS:
+        data = _load_arealformaal_yaml("vedlegg-III.yaml")
+        if data and "soner" in data:
+            parts.append("\nHensynssoner (kart- og planforskriften vedlegg III):")
+            for _key, sone in data["soner"].items():
+                navn = sone.get("navn", "")
+                if detailed:
+                    parts.append(f"\n{navn}:")
+                    for t in sone.get("typer", []):
+                        parts.append(f"  - {t}")
+                else:
+                    parts.append(f"  - {navn}")
+
+    return "\n".join(parts) if parts else ""
+
+
 # Pattern: section numbers are "X-Y" (e.g. "4-3", "8-1", "29-4")
 # Sub-node keys are appended: "4-3-a", "8-1-ledd3", "4-3-ledd2-a"
 _SEC_NUM_RE = re.compile(r"^(\d+-\d+)(?:-(.+))?$")
@@ -876,6 +981,7 @@ def read_section_texts(
     include_guidance: bool = False,
     guidance_max_chars: int = 3000,
     include_commentary: bool = False,
+    include_arealformaal: bool = True,
 ) -> str:
     """Read full legal text for selected sections (stage 3).
 
@@ -890,12 +996,18 @@ def read_section_texts(
     sections. The commentary provides the department's authoritative
     interpretation of each provision.
 
+    When include_arealformaal=True (default), automatically appends
+    arealformål from kart- og planforskriften for PBL §§ 12-5, 11-7,
+    11-8 and 12-6. This provides the exhaustive list of permitted
+    land-use categories directly alongside the legal text.
+
     Args:
         section_ids: List like ["lov:pbl§1-7", "lov:pbl§12-15"]
         max_chars: Maximum total characters (default 12000 ≈ 3500 tokens)
         include_guidance: Append DiBK guidance for SAK10/TEK17 sections
         guidance_max_chars: Max chars per section's guidance text (default 3000)
         include_commentary: Append KDD lovkommentar for PBL plandel sections
+        include_arealformaal: Append arealformål for PBL plan sections (default True)
 
     Returns:
         Formatted string with full legal text per section.
@@ -946,6 +1058,15 @@ def read_section_texts(
             commentary = _load_commentary_text(law_id, sec_num)
             if commentary:
                 entry += f"\n\n— KDD lovkommentar til § {sec_num} —\n{commentary}"
+
+        # Append arealformål from kart- og planforskriften
+        if include_arealformaal and law_id == "pbl":
+            arealformaal = _load_arealformaal(sec_num)
+            if arealformaal:
+                entry += (
+                    f"\n\n— Kart- og planforskriften til § {sec_num} —\n"
+                    f"{arealformaal}"
+                )
 
         if chars_used + len(entry) > max_chars:
             # Try to fit a truncated version

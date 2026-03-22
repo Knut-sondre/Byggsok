@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 34 - Kart- og planforskriften strukturert, P7 data ferdig
+# Pickup-prompt: Sesjon 35 - P7 integrasjon ferdig, arealformål i classifier.py
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -108,11 +108,15 @@ strukturert YAML i `data/forskrift/kart-og-planforskriften/`:
 Inkluderer endringer fra FOR-2025-06-23-1258 og FOR-2026-01-22-67.
 Alle YAML-filer validert programmatisk.
 
-**Neste steg (P7 integrasjon):**
-1. Implementer `_load_arealformaal()` i `classifier.py`
-2. Hook inn i `read_section_texts()` — trigges når § 12-5/§ 11-7 er klassifisert
-3. Hensynssoner: trigges på § 11-8/§ 12-6
-4. Test med arealformål-spørsmål (bruksendring, dispensasjon)
+### P7 integrasjon ferdig (sesjon 35)
+`_load_arealformaal()` implementert i `classifier.py`:
+- Leser vedlegg I/II/III fra YAML automatisk i `read_section_texts()`
+- § 12-5 → vedlegg I (reguleringsplan, ~7k tegn detaljert, ~430 tegn kort)
+- § 11-7 → vedlegg II (kommuneplan)
+- § 11-8/§ 12-6 → vedlegg III (hensynssoner)
+- `include_arealformaal=True` som default, kan slås av
+- `detailed=True/False` for full hierarki vs bare hovedformålsnavn
+- Cacher YAML-filer etter første lesing
 
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
