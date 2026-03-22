@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2425,
+    "total_nodes": 2427,
     "documents": 579,
     "documents_by_source": {
       "kdd": 320,
@@ -60,9 +60,9 @@
     "concepts": 91,
     "law_texts": 36,
     "regulation_texts": 36,
-    "preparatory_works": 103,
+    "preparatory_works": 105,
     "circulars": 21,
-    "hyperedges": 1555,
+    "hyperedges": 1557,
     "cross_refs_resolved": 116,
     "cross_refs_dropped": 126,
     "paragraph_index_sections": 805
@@ -35022,7 +35022,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 14-3 — Hensyntaken til konsekvensut ten fastsettes av Kongen. redningen ved vedtak i saken I første ledd stilles det krav til saksframlegget eller begrunnelsen for vedtaket for hvordan virkningen 6.15 Innløsning og erstatning av søknad eller planforslag samt innkomne uttalelser har vært vurdert og tatt hensyn til. Dette gjel­ der særlig i forhold til valg av alternativer som er vurdert i arbeidet med konsekvensutredningen. Det kreves også at vedtaket med begrunnelse skal offentliggjøres. Dette innebærer en aktiv kunngjø- De fleste bestemmelsene i dette kapitlet fremmes i proposisjonen om bygningsdelen av loven. I sammenheng med plandelen fremmes bare de bestem­ melsene som har direkte tilknytning til reguleringsplan og kommuneplanens arealdel. ring og informasjon utover at vedtaket skal være offentlig tilgjengelig. Kravene til kunngjøring fastsettes gjennom forskrift.",
+      "text_snippet": "§ 14-3 — Hensyntaken til konsekvensutredningen ved vedtak i saken I første ledd stilles det krav til saksframlegget eller begrunnelsen for vedtaket for hvordan virkningen av søknad eller planforslag samt innkomne uttalelser har vært vurdert og tatt hensyn til. Dette gjelder særlig i forhold til valg av alternativer som er vurdert i arbeidet med konsekvensutredningen. Det kreves også at vedtaket med begrunnelse skal offentliggjøres. Dette innebærer en aktiv kunngjøring og informasjon utover at vedtaket skal være offentlig tilgjengelig. Kravene til kunngjøring fastsettes gjennom forskrift. Andre ledd sier at vedtaksmyndigheten, på bakgrunn av høringen av plan eller søknad med konsekvensutredning, skal vurdere vilkår, herunder tiltak som bør pålegges for å overvåke og redusere virkninger av vesentlig betydning. Bestemmelsen er en videreføring av dagens regelverk om konsekvensutredninger. Vilkårene begrenses til å overvåke og redusere virkninger av det aktuelle tiltaket eller planen. Vilkårene nedfelles i vedtaket. I tillegg kan det gis vilkår som det er hjemmel for etter aktuelle sektorlover. Vedtaksmyndigheten kan videre, etter avtale med utbygger, bestemme at det skal utarbeides et miljøoppfølgingsprogram for å sikre at hensynet til miljø ivaretas ved gjennomføring av tiltaket.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-14-3.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -35036,7 +35036,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 14-4 — Konsekvensutredninger ved mere omtale i kapittel 5.7.1. grenseoverskridende virkninger Denne bestemmelsen gjelder for tiltak og planer Merknader til § 15-3 Erstatning for tap ved som kan få vesentlige miljøvirkninger i annet land reguleringsplan og gjør det klart at i slike tilfeller skal vedkommende stat varsles og gis anledning til å medvirke i planleggingsprosessen. Bestemmelsen er innholdsmessig en videreføring av tidligere bestemmelse om erstatning for tap ved reguleringsplan. I nr. 1 første, andre og fjerde ledd er henvisningene til aktuelle hjemler endret i sam-",
+      "text_snippet": "§ 14-4 — Konsekvensutredninger ved grenseoverskridende virkninger Denne bestemmelsen gjelder for tiltak og planer som kan få vesentlige miljøvirkninger i annet land og gjør det klart at i slike tilfeller skal vedkommende stat varsles og gis anledning til å medvirke i planleggingsprosessen.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-14-4.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -35050,7 +35050,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 14-5 — Kostnader svar med den nye paragrafinndelingen. Det vises Av bestemmelsen går det fram at forslagsstiller, til nærmere omtale i kapittel 5.7.1. som regel den som fremmer søknad eller plan, skal bære kostnadene ved utarbeidelse av melding med forslag til program og søknad eller planforslag med 6.16 Ekspropriasjon konsekvensutredning. Forslagsstiller kan være private utbyggere eller offentlige myndigheter/ Inngår i proposisjonen om bygningsdelen av loven. aktører.",
+      "text_snippet": "§ 14-5 — Kostnader Av bestemmelsen går det fram at forslagsstiller, som regel den som fremmer søknad eller plan, skal bære kostnadene ved utarbeidelse av melding med forslag til program og søknad eller planforslag med konsekvensutredning. Forslagsstiller kan være private utbyggere eller offentlige myndigheter/aktører.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-14-5.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -35064,7 +35064,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 14-6 — Forskrift 6.17 Utbyggingsavtaler Bestemmelsen slår fast at det kan gis bestemmelser i forskrift om tiltak og planer som omfattes av Inngår i proposisjonen om bygningsdelen av loven. 242 Ot.prp. nr. 32 2007–2008 6.18 Opparbeidelsesplikt og refusjon av utgifter til veg, vann og avløp mv. Inngår i proposisjonen om bygningsdelen av loven. 6.19 Dispensasjon",
+      "text_snippet": "§ 14-6 — Forskrift Bestemmelsen slår fast at det kan gis bestemmelser i forskrift om tiltak og planer som omfattes av krav til konsekvensutredning og utfyllende bestemmelser om utredningsprogram og konsekvensutredning. Bestemmelsen gir også adgang til å gi overgangsbestemmelser i forskrift. Forskriften fastsettes av Kongen.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-14-6.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -35078,8 +35078,36 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 15-1 — Grunneiers rett til å kreve innløsning ved kommuneplanens arealdel Andre ledd sier at vedtaksmyndigheten, på bak- Innholdet i bestemmelsen er en videreføring av grunn av høringen av plan eller søknad med konse­ gjeldende bestemmelse om innløsning på grunnkvensutredning, skal vurdere vilkår, herunder til- lag av kommuneplanenes arealdel. Det er gjort tak som bør pålegges for å over våke og redusere visse tekniske tilpasninger slik at arealformålene, virkninger av vesentlig betydning. Bestemmelsen med bestemmelser, som kan gi grunnlag for inner en videreføring av dagens regelverk om konse­ løsning nå er angitt direkte i loven. Det vises til kvensutredninger. Vilkårene begrenses til å over­ nærmere omtale i kapittel 5.7.1. våke og redusere virkninger av det aktuelle tiltaket eller planen. Vilkårene nedfelles i vedtaket. I til- Merknader til § 15-2 Grunneiers rett til å kreve legg kan det gis vilkår som det er hjemmel for etter innløsning ved reguleringsplan aktuelle sektorlover. Vedtaksmyndigheten kan videre, etter avtale med utbygger, bestemme at det skal utarbeides et miljøoppfølgingsprogram for å sikre at hensynet til miljø ivaretas ved gjennomføring av tiltaket. Innholdet i bestemmelsen er en videreføring av gjeldende bestemmelse om innløsning på grunnlag av reguleringsplan. Det er gjort visse tekniske tilpasninger slik at arealformålene, med bestemmelser, som kan gi grunnlag for innløsning nå er angitt direkte i lovbestemmelsen. Det vises til nær-",
+      "text_snippet": "§ 15-1 — Grunneiers rett til å kreve innløsning ved kommuneplanens arealdel Innholdet i bestemmelsen er en videreføring av gjeldende bestemmelse om innløsning på grunnlag av kommuneplanenes arealdel. Det er gjort visse tekniske tilpasninger slik at arealformålene, med bestemmelser, som kan gi grunnlag for innløsning nå er angitt direkte i loven. Det vises til nærmere omtale i kapittel 5.7.1.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-15-1.md",
+      "document_type": "ot-prp",
+      "parliament_session": "2007-2008"
+    },
+    {
+      "id": "data:ot-prp-32-2007-2008-pbl-15-2",
+      "type": "preparatory_work",
+      "label": "Ot.prp. 32 (2007-2008) plandelen — § 15-2",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
+      "date": "2008-02-29",
+      "status": "gjeldende",
+      "text_snippet": "§ 15-2 — Grunneiers rett til å kreve innløsning ved reguleringsplan Innholdet i bestemmelsen er en videreføring av gjeldende bestemmelse om innløsning på grunnlag av reguleringsplan. Det er gjort visse tekniske tilpasninger slik at arealformålene, med bestemmelser, som kan gi grunnlag for innløsning nå er angitt direkte i lovbestemmelsen. Det vises til nærmere omtale i kapittel 5.7.1.",
+      "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-15-2.md",
+      "document_type": "ot-prp",
+      "parliament_session": "2007-2008"
+    },
+    {
+      "id": "data:ot-prp-32-2007-2008-pbl-15-3",
+      "type": "preparatory_work",
+      "label": "Ot.prp. 32 (2007-2008) plandelen — § 15-3",
+      "short_title": "",
+      "summary": "",
+      "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
+      "date": "2008-02-29",
+      "status": "gjeldende",
+      "text_snippet": "§ 15-3 — Erstatning for tap ved reguleringsplan Bestemmelsen er innholdsmessig en videreføring av tidligere bestemmelse om erstatning for tap ved reguleringsplan. I nr. 1 første, andre og fjerde ledd er henvisningene til aktuelle hjemler endret i samsvar med den nye paragrafinndelingen. Det vises til nærmere omtale i kapittel 5.7.1.",
+      "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-15-3.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
     },
@@ -35134,7 +35162,7 @@
       "source": "https://www.regjeringen.no/no/dokumenter/otprp-nr-32-2007-2008-/id501490/",
       "date": "2008-02-29",
       "status": "gjeldende",
-      "text_snippet": "§ 19-4 — Dispensasjonsmyndigheten Første ledd i bestemmelsen angir at det er kommunen som kan gi dispensasjon på det grunnlaget som er angitt i § 19-2. Etter andre ledd kan Kongen gjennom forskrift fastsette at myndigheten til å dispensere skal legges til statlig eller regionalt organ. Overføring av myndighet kan ikke gjøres generelt, men bare for nærmere angitte deler av strandsonen og fjellområder. Det kan også avgrenses til bestemte planer eller bestemte typer tiltak. Bestemmelsen kan bare 244 Ot.prp. nr. 32 2007–2008 brukes der dette er nødvendig for å ivareta nasjonale eller viktige regionale interesser. Med nær­ mere angitte deler av strandsonen menes det områder med utbyggingspress i strandsonen i Oslofjordområdet, langs Sørlandskysten og sentrale deler av kystsonen i Rogaland, Hordaland og Trondheimsfjorden. Med nærmere angitte fjellområder menes det arealer med villreininteresser. Bestemmelsen forutsettes brukt der kommuner fører en dispensasjonspraksis som uthuler nasjonale eller regionale planer eller retningslinjer, eller der særlige nasjonale interesser gjør seg gjeldende. Bestemmelsen kan være aktuell å benytte blant annet for å sikre at byggeforbudet i 100-metersbeltet langs sjøen etter § 1-8 ikke uthules. Her er det viktig å unngå nedbygging av den nære strandsonen, og særlig viktig er dette i sentrale strøk som er utsatt for et sterkt byggepress. Dersom det viser seg at praksis ikke blir bedre etter at forbudsbestemmelsen i § 1-8 nå strammes inn, vil det bli vurdert om det enkelte steder kan være nødvendig å legge dispensasjonsmyndigheten i disse sakene til fylkesmannen eller regional myndighet. Det er en nasjonal interesse å sikre villreinens leveområder. De største utfordringene i forhold til å oppnå dette er knyttet til utbygging og aktivitet i randsonen til flere av områdene. Gjennom utarbeiding av regionale og kommunale pla­ ner kan villreinens leveområder ivaretas. Bestemmelsen kan være aktuell å bruke for å unngå uhel­ dige dispensasjoner i områder som skal sikre villreinens leveområder. En flytting av dispensasjonsmyndigheten er forutsatt å være midlertidig. For hvor lang periode vil framgå av forskriften, som skal fastsettes av Kongen og fremmes som egen sak for regjeringen i det enkelte tilfelle. Utkast til forskrift må sendes på høring i samsvar med for valtningslovens regler. 6.20 Bygningsdel og ulovlighetsoppfølging Fremmes i egen proposisjon om bygningsdelen av plan- og bygningsloven. 6.21 Overgangsbestemmelser",
+      "text_snippet": "§ 19-4 — Dispensasjonsmyndigheten Første ledd i bestemmelsen angir at det er kommunen som kan gi dispensasjon på det grunnlaget som er angitt i § 19-2. Etter andre ledd kan Kongen gjennom forskrift fastsette at myndigheten til å dispensere skal legges til statlig eller regionalt organ. Overføring av myndighet kan ikke gjøres generelt, men bare for nærmere angitte deler av strandsonen og fjellområder. Det kan også avgrenses til bestemte planer eller bestemte typer tiltak. Bestemmelsen kan bare 244 Ot.prp. nr. 32 2007–2008 brukes der dette er nødvendig for å ivareta nasjonale eller viktige regionale interesser. Med nær­ mere angitte deler av strandsonen menes det områder med utbyggingspress i strandsonen i Oslofjordområdet, langs Sørlandskysten og sentrale deler av kystsonen i Rogaland, Hordaland og Trondheimsfjorden. Med nærmere angitte fjellområder menes det arealer med villreininteresser. Bestemmelsen forutsettes brukt der kommuner fører en dispensasjonspraksis som uthuler nasjonale eller regionale planer eller retningslinjer, eller der særlige nasjonale interesser gjør seg gjeldende. Bestemmelsen kan være aktuell å benytte blant annet for å sikre at byggeforbudet i 100-metersbeltet langs sjøen etter § 1-8 ikke uthules. Her er det viktig å unngå nedbygging av den nære strandsonen, og særlig viktig er dette i sentrale strøk som er utsatt for et sterkt byggepress. Dersom det viser seg at praksis ikke blir bedre etter at forbudsbestemmelsen i § 1-8 nå strammes inn, vil det bli vurdert om det enkelte steder kan være nødvendig å legge dispensasjonsmyndigheten i disse sakene til fylkesmannen eller regional myndighet. Det er en nasjonal interesse å sikre villreinens leveområder. De største utfordringene i forhold til å oppnå dette er knyttet til utbygging og aktivitet i randsonen til flere av områdene. Gjennom utarbeiding av regionale og kommunale pla­ ner kan villreinens leveområder ivaretas. Bestemmelsen kan være aktuell å bruke for å unngå uhel­ dige dispensasjoner i områder som skal sikre villreinens leveområder. En flytting av dispensasjonsmyndigheten er forutsatt å være midlertidig. For hvor lang periode vil framgå av forskriften, som skal fastsettes av Kongen og fremmes som egen sak for regjeringen i det enkelte tilfelle. Utkast til forskrift må sendes på høring i samsvar med forvaltningslovens regler.",
       "content_path": "data/forarbeider/ot-prp-32-2007-2008/pbl-19-4.md",
       "document_type": "ot-prp",
       "parliament_session": "2007-2008"
@@ -73664,9 +73692,7 @@
         }
       ],
       "themes": [
-        "tema:kommuneplan",
-        "tema:konsekvensutredning",
-        "tema:reguleringsplan"
+        "tema:konsekvensutredning"
       ],
       "concepts": []
     },
@@ -73677,15 +73703,10 @@
         {
           "id": "lov:pbl§14-4",
           "relation": "forarbeid-til"
-        },
-        {
-          "id": "lov:pbl§15-3",
-          "relation": "forarbeid-til"
         }
       ],
       "themes": [
-        "tema:konsekvensutredning",
-        "tema:reguleringsplan"
+        "tema:konsekvensutredning"
       ],
       "concepts": []
     },
@@ -73713,14 +73734,10 @@
         }
       ],
       "themes": [
-        "tema:dispensasjon"
+        "tema:konsekvensutredning",
+        "tema:overgangsbestemmelser"
       ],
-      "concepts": [
-        "begrep:avlop",
-        "begrep:refusjon",
-        "begrep:utbyggingsavtale",
-        "begrep:va-anlegg"
-      ]
+      "concepts": []
     },
     {
       "id": "he:data:ot-prp-32-2007-2008-pbl-15-1",
@@ -73729,7 +73746,19 @@
         {
           "id": "lov:pbl§15-1",
           "relation": "forarbeid-til"
-        },
+        }
+      ],
+      "themes": [
+        "tema:refusjon",
+        "tema:arealformaal",
+        "tema:kommuneplan"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:ot-prp-32-2007-2008-pbl-15-2",
+      "document": "data:ot-prp-32-2007-2008-pbl-15-2",
+      "sections": [
         {
           "id": "lov:pbl§15-2",
           "relation": "forarbeid-til"
@@ -73738,7 +73767,21 @@
       "themes": [
         "tema:refusjon",
         "tema:arealformaal",
-        "tema:kommuneplan",
+        "tema:reguleringsplan"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "he:data:ot-prp-32-2007-2008-pbl-15-3",
+      "document": "data:ot-prp-32-2007-2008-pbl-15-3",
+      "sections": [
+        {
+          "id": "lov:pbl§15-3",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:refusjon",
         "tema:reguleringsplan"
       ],
       "concepts": []
@@ -73841,9 +73884,7 @@
       ],
       "themes": [
         "tema:dispensasjon",
-        "tema:overgangsbestemmelser",
-        "tema:strandsone",
-        "tema:ulovlighetsoppfoelging"
+        "tema:strandsone"
       ],
       "concepts": []
     },
@@ -92484,7 +92525,7 @@
     ],
     "lov:pbl§15-2": [
       "data:h-14-02-ekspropriasjon",
-      "data:ot-prp-32-2007-2008-pbl-15-1",
+      "data:ot-prp-32-2007-2008-pbl-15-2",
       "data:prop-110-l-2016-2017",
       "data:rt-1998-416",
       "data:rt-2003-764",
@@ -92493,7 +92534,7 @@
       "dok:data:somb-2011-870-2"
     ],
     "lov:pbl§15-3": [
-      "data:ot-prp-32-2007-2008-pbl-14-4",
+      "data:ot-prp-32-2007-2008-pbl-15-3",
       "data:prop-110-l-2016-2017",
       "dok:data:kdd-2024-24-2400-2"
     ],
