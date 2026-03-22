@@ -132,7 +132,7 @@ Ordene «i alle deler av landet» er uttr ykk for at
 plan- og bygningsloven skal være et redskap i
 arbeidet med å opprettholde gode levekår for alle
 uansett bosted, og videreføre en balansert befolkningsutvikling i hele landet. Næringsliv og boset­
-180 Ot.prp. nr. 32 2007–2008
+
 
 ting i distriktene skal opprettholdes og stimuleres.
 I pressområdene skal viktige kvaliteter i bo- og

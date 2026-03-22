@@ -31,7 +31,6 @@ lignende utøvelse av offentlig myndighet på et relevant saksområde som sin vi
 «Offentlige organer» er en fellesbetegnelse på statlige, fylkeskommunale eller kommunale instanser
 og omfatter både myndigheter og enheter som
 ikke naturlig omfattes av begrepet «myndighet»
-190 Ot.prp. nr. 32 2007–2008
 
 
 fordi deres primære oppgave er tjenesteyting eller

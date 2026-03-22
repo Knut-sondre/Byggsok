@@ -72,7 +72,7 @@ ningsmyndighetene. Bestemmelsen er generelt
 innrettet, og gjelder enhver myndighet som har til-
 gang til byggverk, og som kommer over forhold
 som vedkommende myndighet ser strider mot
-174 Ot.prp. nr. 32 2007–2008
+
 
 bestemmelser i plan- og bygningsloven eller forskrifter i medhold av denne. Bestemmelsen i tredje
 ledd dekker således hele § 108 i tidligere lov, som

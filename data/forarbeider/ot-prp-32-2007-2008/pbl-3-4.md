@@ -21,7 +21,7 @@ miljømessige, helsemessige, økonomiske, sosiale
 og kulturelle utviklingen i en region.
 Andre ledd er en omarbeiding av § 12-1 i gjeldende lov, og slår fast regional planmyndighets
 overordnete ansvar for de oppgavene som regionen er tillagt innenfor den regionale planleggin­
-gen. Dette gjelder arbeidet med regional planstra184 Ot.prp. nr. 32 2007–2008
+gen. Dette gjelder arbeidet med regional planstra
 
 tegi, regional plan, regional planbestemmelse og
 ev. regionalt handlingsprogram. Bestemmelsene i

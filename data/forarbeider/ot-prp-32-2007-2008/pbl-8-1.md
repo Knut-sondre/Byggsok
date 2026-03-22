@@ -54,7 +54,7 @@ til å uttale seg om spørsmålet. Det kan også fastsettes at en bestemt plan e
 nale samordningsinteresser skal godkjennes av
 Kongen i stedet for regional planmyndighet. Et
 eksempel på slike planer er for valtningsplaner i
-200 Ot.prp. nr. 32 2007–2008
+
 
 henhold til EUs rammedirektiv for vann (direktiv
 2000/60/EF).

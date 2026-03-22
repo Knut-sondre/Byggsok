@@ -87,10 +87,6 @@ avgjort ved dispensasjon. I praksis vil det ikke sjelden bli gitt tillatelse sam
 dispensasjon. Vedtakene vil derfor kunne ha en felles klagefrist og ev. gjøres til gjenstand for en felles
 klagebehandling. Der det kan reises tvil om forholdet er avgjort eller ikke, kan det i mange tilfeller
 være hensiktsmessig å realitetsbehandle klagen
-177
-i
-2007–2008 Ot.prp. nr. 32
-
 framfor å avvise denne. Forslaget har en uttr ykkelig bestemmelse i andre ledd andre punktum , om at
 for valtningsorganet etter en hensiktsmessighetsbetraktning kan ta klagen under realitetsbehand­
 ling i stedet for å avvise den. Denne avgjørelsen

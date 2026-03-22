@@ -30,7 +30,7 @@ Når det sies at kommunen har ansvar for kommunal planlegging, siktes det til de
 planstrategien og til kommuneplan og reguleringsplan som alle som hovedregel skal vedtas av kom­
 munen selv. At kommunen har ansvar betyr at
 kommunen skal sørge for at det skjer nødvendig
-planlegging i kommunen, og at planleggingen føl182 Ot.prp. nr. 32 2007–2008
+planlegging i kommunen, og at planleggingen føl
 
 ger lovens regler. Det betyr ikke at alt praktisk
 planarbeid nødvendigvis skal utføres av kommunen. For det første legger loven opp til at andre

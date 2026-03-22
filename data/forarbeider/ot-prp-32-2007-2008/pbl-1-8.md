@@ -126,7 +126,6 @@ landets kommuner tilpasset lokale forhold, som
 samsvarer med de svært ulike forhold i kystkommunene i de forskjellige deler av landet.
 Femte ledd viderefører den adgangen kommunene har hatt til å fastsette byggegrense langs vass­
 drag i kommuneplanens arealdel (jf. § 20-4 andre
-176 Ot.prp. nr. 32 2007–2008
 
 
 ledd bokstav a og f i gjeldende lov). Hensynet til

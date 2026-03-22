@@ -28,7 +28,7 @@ samarbeidet kan omfatte alle kommunale plantyper. I dette ligger for det første
 nære plantypene som skal brukes også i interkommunalt plansamarbeid. Det er ikke adgang til å
 utarbeide typer av planer som ikke er hjemlet og
 regulert i loven. For det andre presiseres det at alle
-204 Ot.prp. nr. 32 2007–2008
+
 
 de kommunale planformene kan brukes: Kommunal planstrategi, kommuneplanens samfunnsdel,
 kommuneplanens arealdel og i prinsippet også

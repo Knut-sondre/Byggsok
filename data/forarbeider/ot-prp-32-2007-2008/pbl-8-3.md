@@ -91,4 +91,4 @@ overordnet nivå. Det som er viktig, er at både
 berørte myndigheter og befolkning kan vurdere
 betydningen og virkningene av viktige sider av den
 planen som foreslås, som grunnlag for vedtak.
-202 Ot.prp. nr. 32 2007–2008
+

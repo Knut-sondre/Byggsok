@@ -62,7 +62,7 @@ om et spørsmål er av nasjonal eller vesentlig regional betydning.
 Det er av flere grunner om å gjøre at bruken av
 innsigelse begrenses til de viktige sakene. Det er
 ønskelig at det innenfor hver enkelt sektor trekkes
-192 Ot.prp. nr. 32 2007–2008
+
 
 opp retningslinjer for når innsigelse skal gjøres
 gjeldende, slik at dette ikke skjer tilfeldig og for

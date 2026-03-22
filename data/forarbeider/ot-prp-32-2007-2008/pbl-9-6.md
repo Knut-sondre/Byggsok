@@ -16,7 +16,7 @@ Hensikten med interkommunalt plansamarbeid er
 nødvendig å samordne bruk av virkemidler for å
 realisere de planene som er vedtatt. Bestemmelsens første ledd innebærer en påminnelse om dette
 og uttr ykker en oppfordring om å inngå forpliktende avtaler om gjennomføringen, når gjennom­
-206 Ot.prp. nr. 32 2007–2008
+
 
 føringen krever samordnet bruk av virkemidler i
 kommunene. Et felles handlingsprogram bør redegjøre for nødvendige tiltak for gjennomføring og

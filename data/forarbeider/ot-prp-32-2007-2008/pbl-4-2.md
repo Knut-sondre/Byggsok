@@ -87,7 +87,7 @@ regionale planer, kommuneplanens arealdel og
 områderegulering vil det særlig være virkningene
 av foreslåtte utbyggingsstrategier og arealdisponering som vil måtte vurderes, mens fokuset for
 detaljregulering vil være virkningene av den konkrete utbyggingen innenfor planområdet. Dersom
-188 Ot.prp. nr. 32 2007–2008
+
 
 det er foretatt konsekvensutredning av tidligere
 eller overordnede planer for samme område, må

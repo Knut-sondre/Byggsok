@@ -20,7 +20,7 @@ Bestemmelsen bygger på dagens § 17-1 om rikspolitiske bestemmelser, og er en v
 sisering av denne bestemmelsens første ledd (om
 rikspolitiske retningslinjer).
 Statlige planretningslinjer kan tenkes tatt i
-bruk for viktige tema for å konkretisere de nasjo196 Ot.prp. nr. 32 2007–2008
+bruk for viktige tema for å konkretisere de nasjo
 
 nale for ventningene etter foregående paragraf.
 Dette kan f.eks. gjelde tema som beskyttelse av

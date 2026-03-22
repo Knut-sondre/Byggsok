@@ -72,7 +72,7 @@ planformene på vedkommende nivå som skal brukes for slike planoppgaver. De van
 sene om saksbehandling, innhold og virkninger for
 vedkommende plantype gjelder også for planer
 som utarbeides etter bestemmelsene i denne paragraf.
-186 Ot.prp. nr. 32 2007–2008
+
 
 **6.4 Generelle utredningskrav
 **

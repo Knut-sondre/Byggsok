@@ -76,7 +76,7 @@ Tredje ledd andre punktum fastslår at vedtak om
 at endelig konsesjon til kraftproduksjonsanlegg
 uten videre skal ha virkning som statlig plan heller
 ikke kan påklages. Slike vedtak vil regelmessig
-198 Ot.prp. nr. 32 2007–2008
+
 
 treffes samtidig med endelig konsesjonsvedtak. I
 saker hvor konsesjon gis ved kongelig resolusjon

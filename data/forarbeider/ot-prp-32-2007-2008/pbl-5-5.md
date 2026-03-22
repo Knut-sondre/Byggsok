@@ -23,7 +23,7 @@ at det ikke kan «fremmes ny innsigelse mot forhold
 fastsatt i formål og bestemmelser som tidligere - i
 løpet av de 10 siste år - har, eller kunne ha vært gjenstand for innsigelse og blitt avgjort av departemen­
 tet », jf. rundskriv T-2/2004 fra Miljøverndepartementet. Formålet med denne bestemmelsen er økt
-194  Ot.prp. nr. 32 2007–2008
+
 
 effektivitet og forutsigbarhet i planleggingen.
 Dette kan f.eks. gjelde når det har vært reist innsigelse mot en del av en arealdel til kommuneplan,

@@ -54,7 +54,7 @@ dende lov.
 Tredje ledd tilsvarer gjeldende femte ledd.
 Bestemmelsen åpner for å gjennomføre landsomfattende eller lokale kartleggingsprosjekter som
 krever medvirkning fra ulike offentlige organer, jf.
-178  Ot.prp. nr. 32 2007–2008
+
 
 merknader til gjeldende femte ledd i Ot.prp. nr 113
 (2001-2002). Som regel vil Stortinget måtte ta stilling til denne type prosjekter gjennom nødvendige

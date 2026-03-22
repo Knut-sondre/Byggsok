@@ -161,7 +161,7 @@ det samme målet sikres ved utarbeiding av planer.
 Hensynet til barns interesser er en videreføring
 av gjeldende lovbestemmelse. Unges interesser er
 føyd til.
-172 Ot.prp. nr. 32 2007–2008
+
 
 I dagens lov er sikring av estetiske hensyn
 nevnt uttr ykkelig, og det er særlige regler i loven
