@@ -1,43 +1,43 @@
 {
-  "generated": "2026-03-21",
-  "hypergraph_generated": "2026-03-21",
+  "generated": "2026-03-22",
+  "hypergraph_generated": "2026-03-22",
   "hypergraph_stats": {
-    "total_nodes": 2330,
-    "hyperedges": 1461,
+    "total_nodes": 2425,
+    "hyperedges": 1555,
     "themes": 53,
-    "concepts": 90
+    "concepts": 91
   },
   "summary": {
     "total_sections": 489,
-    "orphaned": 36,
-    "orphaned_pct": 7.4,
-    "under_connected": 175,
-    "moderate": 76,
-    "well_covered": 202,
-    "orphaned_with_full_text": 36,
+    "orphaned": 32,
+    "orphaned_pct": 6.5,
+    "under_connected": 167,
+    "moderate": 77,
+    "well_covered": 213,
+    "orphaned_with_full_text": 32,
     "orphaned_with_xrefs": 11,
     "inconsistencies": 101,
-    "suggested_theme_count": 65,
+    "suggested_theme_count": 63,
     "suggested_concept_count": 11
   },
   "eckhoff": {
-    "avg_depth": 3.25,
-    "sections_with_3plus": 302,
-    "sections_with_3plus_pct": 61.8,
+    "avg_depth": 3.29,
+    "sections_with_3plus": 304,
+    "sections_with_3plus_pct": 62.2,
     "depth_distribution": {
-      "0": 7,
-      "1": 58,
-      "2": 122,
-      "3": 105,
+      "0": 2,
+      "1": 52,
+      "2": 131,
+      "3": 107,
       "4": 76,
-      "5": 69,
-      "6": 40,
+      "5": 70,
+      "6": 39,
       "7": 12
     },
     "type_coverage": {
       "law_text": 265,
       "regulation_text": 275,
-      "preparatory_work": 272,
+      "preparatory_work": 289,
       "court_ruling": 82,
       "document": 295,
       "circular": 124,
@@ -47,11 +47,11 @@
   "by_law": {
     "pbl": {
       "total": 252,
-      "orphaned": 30,
-      "under_connected": 52,
-      "moderate": 46,
-      "well_covered": 124,
-      "coverage_pct": 88.1
+      "orphaned": 26,
+      "under_connected": 44,
+      "moderate": 48,
+      "well_covered": 134,
+      "coverage_pct": 89.7
     },
     "sak10": {
       "total": 104,
@@ -65,54 +65,18 @@
       "total": 133,
       "orphaned": 4,
       "under_connected": 72,
-      "moderate": 16,
-      "well_covered": 41,
+      "moderate": 15,
+      "well_covered": 42,
       "coverage_pct": 97.0
     }
   },
   "orphaned_sections": [
-    {
-      "id": "lov:pbl§11-18",
-      "label": "pbl. § 11-18",
-      "title": "Begrensning i adgangen til å endre deler av kommuneplanens arealdel",
-      "law": "pbl",
-      "chapter": "11",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
     {
       "id": "lov:pbl§12-18",
       "label": "pbl. § 12-18",
       "title": "Begrensning i adgangen til å oppheve eller endre områderegulering for vindkraftanlegg",
       "law": "pbl",
       "chapter": "12",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§14-4",
-      "label": "pbl. § 14-4",
-      "title": "Ivaretakelse av naturmangfold",
-      "law": "pbl",
-      "chapter": "14",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§14-5",
-      "label": "pbl. § 14-5",
-      "title": "Oppfyllelse av vedtak om konsekvensutredning",
-      "law": "pbl",
-      "chapter": "14",
       "edge_count": 0,
       "theme_count": 0,
       "concept_count": 0,
@@ -408,18 +372,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§35-1",
-      "label": "pbl. § 35-1",
-      "title": "Endringer i andre lover (plandelen)",
-      "law": "pbl",
-      "chapter": "35",
-      "edge_count": 0,
-      "theme_count": 0,
-      "concept_count": 0,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:pbl§35-2",
       "label": "pbl. § 35-2",
       "title": "Endringer i andre lover (byggesaksdelen)",
@@ -506,40 +458,16 @@
   ],
   "under_connected_sections": [
     {
-      "id": "lov:pbl§11-13",
-      "label": "pbl. § 11-13",
-      "title": "Innsigelse og vedtak av departementet",
-      "law": "pbl",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§11-14",
-      "label": "pbl. § 11-14",
-      "title": "Endring og oppheving av kommuneplanens arealdel",
-      "law": "pbl",
-      "chapter": "11",
-      "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§11-17",
-      "label": "pbl. § 11-17",
-      "title": "Forskrift",
+      "id": "lov:pbl§11-18",
+      "label": "pbl. § 11-18",
+      "title": "Begrensning i adgangen til å endre deler av kommuneplanens arealdel",
       "law": "pbl",
       "chapter": "11",
       "edge_count": 2,
-      "theme_count": 8,
-      "concept_count": 6,
+      "theme_count": 6,
+      "concept_count": 1,
       "has_full_text": true,
-      "has_documents": true
+      "has_documents": false
     },
     {
       "id": "lov:pbl§11-3",
@@ -548,20 +476,8 @@
       "law": "pbl",
       "chapter": "11",
       "edge_count": 2,
-      "theme_count": 27,
-      "concept_count": 18,
-      "has_full_text": true,
-      "has_documents": true
-    },
-    {
-      "id": "lov:pbl§11-4",
-      "label": "pbl. § 11-4",
-      "title": "Revisjon av kommuneplanens samfunnsdel og kommunedelplan",
-      "law": "pbl",
-      "chapter": "11",
-      "edge_count": 2,
-      "theme_count": 26,
-      "concept_count": 20,
+      "theme_count": 5,
+      "concept_count": 2,
       "has_full_text": true,
       "has_documents": true
     },
@@ -590,26 +506,14 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§13-4",
-      "label": "pbl. § 13-4",
-      "title": "Forlengelse",
-      "law": "pbl",
-      "chapter": "13",
-      "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": true
-    },
-    {
       "id": "lov:pbl§14-1",
       "label": "pbl. § 14-1",
       "title": "Formål",
       "law": "pbl",
       "chapter": "14",
       "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 16,
+      "theme_count": 3,
+      "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
     },
@@ -620,22 +524,34 @@
       "law": "pbl",
       "chapter": "14",
       "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
+      "theme_count": 3,
+      "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
     },
     {
-      "id": "lov:pbl§14-6",
-      "label": "pbl. § 14-6",
-      "title": "Kostnader",
+      "id": "lov:pbl§14-4",
+      "label": "pbl. § 14-4",
+      "title": "Ivaretakelse av naturmangfold",
       "law": "pbl",
       "chapter": "14",
       "edge_count": 1,
-      "theme_count": 4,
-      "concept_count": 8,
+      "theme_count": 2,
+      "concept_count": 0,
       "has_full_text": true,
-      "has_documents": true
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§14-5",
+      "label": "pbl. § 14-5",
+      "title": "Oppfyllelse av vedtak om konsekvensutredning",
+      "law": "pbl",
+      "chapter": "14",
+      "edge_count": 1,
+      "theme_count": 1,
+      "concept_count": 0,
+      "has_full_text": true,
+      "has_documents": false
     },
     {
       "id": "lov:pbl§15-1",
@@ -644,8 +560,8 @@
       "law": "pbl",
       "chapter": "15",
       "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
+      "theme_count": 4,
+      "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
     },
@@ -671,6 +587,18 @@
       "theme_count": 5,
       "concept_count": 7,
       "has_full_text": false,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§16-3",
+      "label": "pbl. § 16-3",
+      "title": "Avtalens innhold",
+      "law": "pbl",
+      "chapter": "16",
+      "edge_count": 2,
+      "theme_count": 10,
+      "concept_count": 3,
+      "has_full_text": true,
       "has_documents": true
     },
     {
@@ -878,42 +806,6 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§3-4",
-      "label": "pbl. § 3-4",
-      "title": "Regionens planoppgaver og planleggingsmyndighet",
-      "law": "pbl",
-      "chapter": "3",
-      "edge_count": 2,
-      "theme_count": 29,
-      "concept_count": 20,
-      "has_full_text": true,
-      "has_documents": true
-    },
-    {
-      "id": "lov:pbl§3-6",
-      "label": "pbl. § 3-6",
-      "title": "Felles planleggingsoppgaver",
-      "law": "pbl",
-      "chapter": "3",
-      "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§3-7",
-      "label": "pbl. § 3-7",
-      "title": "Overføring av planforberedelse til statlig eller regional myndighet",
-      "law": "pbl",
-      "chapter": "3",
-      "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
       "id": "lov:pbl§30-2",
       "label": "pbl. § 30-2",
       "title": "Byggverk som medfører fare eller særlig ulempe",
@@ -986,38 +878,38 @@
       "has_documents": false
     },
     {
-      "id": "lov:pbl§33-2",
-      "label": "pbl. § 33-2",
-      "title": "Undersøkelse på fast eiendom",
-      "law": "pbl",
-      "chapter": "33",
-      "edge_count": 2,
-      "theme_count": 14,
-      "concept_count": 8,
-      "has_full_text": true,
-      "has_documents": true
-    },
-    {
       "id": "lov:pbl§34-1",
       "label": "pbl. § 34-1",
       "title": "Ikrafttreden av plandelen",
       "law": "pbl",
       "chapter": "34",
-      "edge_count": 1,
-      "theme_count": 6,
-      "concept_count": 2,
+      "edge_count": 2,
+      "theme_count": 7,
+      "concept_count": 3,
       "has_full_text": true,
       "has_documents": true
     },
     {
-      "id": "lov:pbl§7-2",
-      "label": "pbl. § 7-2",
-      "title": "Behandling av regional planstrategi",
+      "id": "lov:pbl§35-1",
+      "label": "pbl. § 35-1",
+      "title": "Endringer i andre lover (plandelen)",
       "law": "pbl",
-      "chapter": "7",
+      "chapter": "35",
+      "edge_count": 1,
+      "theme_count": 8,
+      "concept_count": 7,
+      "has_full_text": true,
+      "has_documents": false
+    },
+    {
+      "id": "lov:pbl§5-7",
+      "label": "pbl. § 5-7",
+      "title": "Overføring av innsigelsesmyndighet til kommunen",
+      "law": "pbl",
+      "chapter": "5",
       "edge_count": 2,
-      "theme_count": 26,
-      "concept_count": 16,
+      "theme_count": 9,
+      "concept_count": 15,
       "has_full_text": true,
       "has_documents": true
     },
@@ -1027,35 +919,11 @@
       "title": "Virkning av regional plan",
       "law": "pbl",
       "chapter": "8",
-      "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
+      "edge_count": 2,
+      "theme_count": 1,
+      "concept_count": 1,
       "has_full_text": true,
       "has_documents": false
-    },
-    {
-      "id": "lov:pbl§8-4",
-      "label": "pbl. § 8-4",
-      "title": "Vedtak av regional plan",
-      "law": "pbl",
-      "chapter": "8",
-      "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
-    },
-    {
-      "id": "lov:pbl§9-1",
-      "label": "pbl. § 9-1",
-      "title": "Interkommunalt plansamarbeid",
-      "law": "pbl",
-      "chapter": "9",
-      "edge_count": 2,
-      "theme_count": 24,
-      "concept_count": 17,
-      "has_full_text": true,
-      "has_documents": true
     },
     {
       "id": "lov:pbl§9-2",
@@ -1064,8 +932,8 @@
       "law": "pbl",
       "chapter": "9",
       "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
+      "theme_count": 0,
+      "concept_count": 0,
       "has_full_text": true,
       "has_documents": false
     },
@@ -1076,22 +944,10 @@
       "law": "pbl",
       "chapter": "9",
       "edge_count": 2,
-      "theme_count": 27,
-      "concept_count": 18,
+      "theme_count": 8,
+      "concept_count": 6,
       "has_full_text": true,
       "has_documents": true
-    },
-    {
-      "id": "lov:pbl§9-4",
-      "label": "pbl. § 9-4",
-      "title": "Planbehandling og klage",
-      "law": "pbl",
-      "chapter": "9",
-      "edge_count": 1,
-      "theme_count": 24,
-      "concept_count": 16,
-      "has_full_text": true,
-      "has_documents": false
     },
     {
       "id": "lov:pbl§9-5",
@@ -1099,7 +955,7 @@
       "title": "Gjennomføring",
       "law": "pbl",
       "chapter": "9",
-      "edge_count": 1,
+      "edge_count": 2,
       "theme_count": 4,
       "concept_count": 5,
       "has_full_text": true,
@@ -1111,7 +967,7 @@
       "title": "Departementets myndighet",
       "law": "pbl",
       "chapter": "9",
-      "edge_count": 1,
+      "edge_count": 2,
       "theme_count": 11,
       "concept_count": 10,
       "has_full_text": true,
@@ -1123,7 +979,7 @@
       "title": "Forskrift",
       "law": "pbl",
       "chapter": "9",
-      "edge_count": 1,
+      "edge_count": 2,
       "theme_count": 11,
       "concept_count": 10,
       "has_full_text": true,
@@ -1651,9 +1507,9 @@
       "title": "Overgangsregel ved Storbritannias uttreden fra Den Europeiske Union",
       "law": "sak10",
       "chapter": "20",
-      "edge_count": 1,
-      "theme_count": 0,
-      "concept_count": 0,
+      "edge_count": 2,
+      "theme_count": 6,
+      "concept_count": 3,
       "has_full_text": true,
       "has_documents": false
     },
@@ -3526,12 +3382,6 @@
     ]
   },
   "suggested_themes": {
-    "lov:pbl§11-18": [
-      "saksbehandling"
-    ],
-    "lov:pbl§14-5": [
-      "konsekvensutredning"
-    ],
     "lov:pbl§16-11": [
       "reguleringsplan"
     ],
@@ -3577,8 +3427,8 @@
       "dispensasjon",
       "reguleringsplan"
     ],
-    "lov:pbl§14-6": [
-      "konsekvensutredning"
+    "lov:pbl§14-3": [
+      "saksbehandling"
     ],
     "lov:pbl§20-10": [
       "saksbehandling"
@@ -3595,9 +3445,8 @@
     "lov:pbl§32-8a": [
       "ulovlighetsoppfoelging"
     ],
-    "lov:pbl§33-2": [
-      "tilsyn",
-      "ulovlighetsoppfoelging"
+    "lov:pbl§8-2": [
+      "statlig-planlegging"
     ],
     "lov:sak10§1-1": [
       "saksbehandling",
@@ -3802,6 +3651,13 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:pbl§18-5",
       "label": "pbl. § 18-5",
+      "edge_count": 1,
+      "description": "1 edges but zero themes"
+    },
+    {
+      "type": "has_edges_but_no_themes",
+      "section": "lov:pbl§9-2",
+      "label": "pbl. § 9-2",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },
@@ -4040,13 +3896,6 @@
       "type": "has_edges_but_no_themes",
       "section": "lov:sak10§20-3",
       "label": "SAK10 § 20-3",
-      "edge_count": 1,
-      "description": "1 edges but zero themes"
-    },
-    {
-      "type": "has_edges_but_no_themes",
-      "section": "lov:sak10§20-4",
-      "label": "SAK10 § 20-4",
       "edge_count": 1,
       "description": "1 edges but zero themes"
     },

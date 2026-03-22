@@ -20,14 +20,35 @@ sources:
       Innstillinger fra Stortingets komiteer publiseres på stortinget.no.
 
 documents:
-  - id: ot-prp-32-2007-2008-dispensasjon
-    title: "Ot.prp. nr. 32 (2007-2008) — Dispensasjon (kap. 19)"
-    file: ot-prp-32-2007-2008-dispensasjon.md
+  - id: ot-prp-32-2007-2008
+    title: "Ot.prp. nr. 32 (2007-2008) — Plandelen (kap. 1-19)"
+    directory: ot-prp-32-2007-2008/
     status: ferdig
+    format: split
     covers:
+      - pbl-kap1
+      - pbl-kap3
+      - pbl-kap4
+      - pbl-kap5
+      - pbl-kap6
+      - pbl-kap7
+      - pbl-kap8
+      - pbl-kap9
+      - pbl-kap10
+      - pbl-kap11
+      - pbl-kap12
+      - pbl-kap13
+      - pbl-kap14
+      - pbl-kap15
       - pbl-kap19
     topics:
+      - kommuneplan
+      - reguleringsplan
+      - strandsone
+      - medvirkning
+      - planprosess
       - dispensasjon
+      - konsekvensutredning
 
   - id: prop-169-l-2020-2021
     title: "Prop. 169 L (2020-2021) — Regional plan, dispensasjon m.m."
@@ -71,26 +92,6 @@ documents:
     topics:
       - soknadsplikt
       - unntak-soknadsplikt
-
-  - id: ot-prp-32-2007-2008-plandelen
-    title: "Ot.prp. nr. 32 (2007-2008) — Plandelen (kap. 1-18)"
-    file: ot-prp-32-2007-2008-plandelen.md
-    status: ferdig
-    covers:
-      - pbl-kap1
-      - pbl-kap3
-      - pbl-kap5
-      - pbl-kap10
-      - pbl-kap11
-      - pbl-kap12
-      - pbl-kap13
-      - pbl-kap14
-    topics:
-      - kommuneplan
-      - reguleringsplan
-      - strandsone
-      - medvirkning
-      - planprosess
 
   - id: prop-110-l-2016-2017
     title: "Prop. 110 L (2016-2017) — Effektive planprosesser og forenklinger"

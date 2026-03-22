@@ -1204,10 +1204,36 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
 
     Walks each directory recursively for .md files with YAML frontmatter,
     creates typed nodes and hyperedges linking them to law sections.
+
+    Uses a two-pass approach for forarbeider with parent_proposition:
+    1. First pass: collect metadata from fellesdel files (subtype: fellesdel)
+    2. Second pass: paragrafmerknad files inherit missing fields from parent
     """
     total = 0
     by_type: dict[str, int] = {}
     text_ref_stats: dict[str, int] = {}  # Track §-refs added from text parsing
+
+    # First pass: collect parent proposition metadata for inheritance
+    parent_metadata_cache: dict[str, dict] = {}
+    for scan_dir in scan_dirs:
+        if not scan_dir.exists():
+            continue
+        for md_path in sorted(scan_dir.rglob("*.md")):
+            fm = _parse_frontmatter(md_path)
+            if fm is None:
+                continue
+            if fm.get("subtype") == "fellesdel" and fm.get("type") == "forarbeid":
+                parent_metadata_cache[fm["id"]] = {
+                    "source_url": fm.get("source_url", ""),
+                    "date": str(fm.get("date", "")),
+                    "document_type": fm.get("document_type", ""),
+                    "parliament_session": fm.get("parliament_session", ""),
+                    "short_title": fm.get("short_title", ""),
+                    "status": fm.get("status", ""),
+                }
+
+    if parent_metadata_cache:
+        print(f"  Found {len(parent_metadata_cache)} parent proposition(s) for metadata inheritance")
 
     for scan_dir in scan_dirs:
         if not scan_dir.exists():
@@ -1225,6 +1251,28 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
 
             file_id = fm["id"]
             doc_id = f"data:{file_id}"
+
+            # Inherit metadata from parent proposition for paragrafmerknad files
+            if fm.get("subtype") == "paragrafmerknad" and fm.get("parent_proposition"):
+                parent_id = fm["parent_proposition"]
+                parent = parent_metadata_cache.get(parent_id, {})
+                for field in ("source_url", "date", "document_type",
+                              "parliament_session", "status"):
+                    if not fm.get(field) and parent.get(field):
+                        fm[field] = parent[field]
+                # Auto-generate title from parent short_title + law_sections
+                if not fm.get("title") and parent.get("short_title"):
+                    sections = fm.get("law_sections", []) or []
+                    if sections:
+                        sec_parts = []
+                        for s in sections:
+                            # pbl-19-2 → § 19-2
+                            parts = s.split("-", 1)
+                            if len(parts) == 2:
+                                sec_parts.append(f"§ {parts[1]}")
+                        sec_str = ", ".join(sec_parts)
+                        fm["title"] = f"{parent['short_title']} — {sec_str}"
+
             title = fm.get("title", "")
             short_title = fm.get("short_title", "")
             summary = fm.get("summary", "")
@@ -1239,10 +1287,13 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             clean_text = re.sub(r'\s+', ' ', clean_text).strip()
             text_snippet = smart_snippet(clean_text)
 
-            # Resolve law_sections + related references to section/chapter IDs
+            # Resolve law_sections + related + chapters references to section/chapter IDs
             law_section_refs = fm.get("law_sections", []) or []
+            chapter_refs = fm.get("chapters", []) or []
             related_refs = fm.get("related", []) or []
-            all_refs = list(law_section_refs) + [r for r in related_refs if r not in law_section_refs]
+            all_refs = list(law_section_refs) + list(chapter_refs) + [
+                r for r in related_refs if r not in law_section_refs
+            ]
             section_ids = _resolve_related_to_section_ids(all_refs)
 
             # Parse §-references from body text for rettspraksis, forarbeider and veiledning
