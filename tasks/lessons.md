@@ -748,17 +748,38 @@ python scripts/diagnose_hypergraph.py  # Eckhoff-metrikker
 Forventet: flere prep_works-noder, færre §§ per kant, Eckhoff-dybde
 bør ikke synke. Hvis den synker → noe er feil.
 
-### Prosess-mal for neste proposisjon
+#### 11. Bruk LLM kun til splitte-plan + metadata — aldri til tekstekstraksjon
+
+LLM returnerer JSON med `section_id`, `title`, `start_marker`,
+`cross_references` og `topics` for hver §. Scriptet bruker
+`start_marker` (de første 5-8 ordene etter overskriften) til å finne
+splittepunktet i kildeteksten og klipper verbatim.
+
+**Fordeler over ren LLM-ekstraksjon:**
+- Ingen hallusinering — teksten kopieres mekanisk fra kilden
+- Halverer token-kostnad (~2k ut vs ~64k ut)
+- Konsistent frontmatter-format (script styrer)
+- Bedre metadata enn regex (LLM forstår kryssreferanser og temaer)
+
+**Fordeler over ren regex-splitting:**
+- Ingen regex-feller (Merknad vs Merknader)
+- To-linje overskrifter håndteres (LLM gir full tittel)
+- Topics og cross_references tagges i én pass
+- To-kolonne-soner identifiseres
+
+Se `scripts/split_forarbeid.py` og `data/incoming/SPLITTING_PROMPT.md`
+for gjenbrukbar pipeline.
+
+### Prosess-mal for neste proposisjon (oppdatert)
 
 ```
-1. Les PDF med `pdftotext -layout` for å forstå strukturen
-2. Finn Merknad-overskrifter: `grep -n "^[Mm]erknad" output.txt`
-3. Identifiser splittepunkter og to-kolonne-soner
-4. Skriv/kjør split-script med riktig regex
-5. Post-process: fjern sidetall, dokumenttitler, kapittelhenvisninger
-6. Skriv _felles.md med overordnet metadata + chapters
-7. Manuell PDF-verifisering av 5+ stikkprøver (prioriter korte §§ og soner nær sidebrudd)
-8. Håndter to-kolonne-soner manuelt med `pdftotext -layout`
-9. Fjern gammel monolittisk fil
-10. Build + diagnose + verifiser at Eckhoff-dybde ikke synker
+1. Ekstraher tekst:  pdftotext -layout proposition.pdf > raw.txt
+2. LLM-plan:         Send 10-15 sider om gangen med SPLITTING_PROMPT.md
+                     → samle JSON-planer til én split_plan.json
+3. Script-split:     python scripts/split_forarbeid.py split_plan.json raw.txt
+4. Skriv _felles.md: Overordnet metadata + chapters (manuelt/LLM)
+5. Verifiser:        Scriptet rapporterer ubrukte markers / overlap
+6. Stikkprøve:       Sammenlign 5+ filer mot PDF
+7. Build + test:     python scripts/build_hypergraph.py && diagnose
+8. Commit
 ```

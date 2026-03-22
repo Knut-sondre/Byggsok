@@ -199,43 +199,44 @@ conclusions:
 
 ### Steg 2: Parse og splitt Ot.prp. 32
 
-#### 2a. Strategi: kap. 6 først (spesialmerknadene)
+#### 2a. Ekstraher tekst fra PDF
 
-Kap. 6 er det viktigste — dette er de presise §-merknadene departementet skrev
-for hver bestemmelse. Kap. 5 er kontekst på kapittelnivå og kan håndteres etterpå.
-
-#### 2b. Parse-tilnærming
-
-Siden txt-filen har pålitelige splittepunkter (`Merknader til § X-Y`),
-kan et script gjøre grovarbeidet:
-
-```python
-# Pseudokode for splitting
-sections = {}
-current_section = None
-
-for line in txt_file:
-    match = re.match(r'^Merknader? til (§ \d+-\d+.*)', line)
-    if match:
-        current_section = match.group(1)
-        sections[current_section] = []
-    elif current_section:
-        sections[current_section].append(line)
-
-# Skriv ut per-§-filer med minimal frontmatter
-for section_id, lines in sections.items():
-    write_md_file(section_id, lines)
+```bash
+pdftotext -layout proposisjon.pdf raw.txt
 ```
 
-Deretter: manuell gjennomgang av frontmatter (`topics`, `cross_references`).
+Bruk ALLTID `-layout` for å bevare kolonnestruktur.
 
-#### 2c. Opprydding av txt-artefakter
+#### 2b. LLM lager splitte-plan (anbefalt)
 
-Før/under splitting, rydd opp:
-1. Fjern sidetall-linjer: `^\d+ Ot\.prp\. nr\. 32 .*$`
-2. Fjern gjentatt dokumenttittel: `^Om lov om planlegging.*$`
-3. Sammenføy kolonne-linjebrytinger: linje som slutter med `­` → merge med neste
-4. Konverter til markdown: `Merknader til § X-Y` → `# § X-Y`
+> **Oppdatert etter pilot (2026-03-22):** Bruk LLM kun for metadata,
+> ikke for tekstekstraksjon. Se `data/incoming/SPLITTING_PROMPT.md`.
+
+Send 10-15 sider om gangen til LLM med prompten i
+`data/incoming/SPLITTING_PROMPT.md`. LLM returnerer JSON med:
+- `section_id`, `title`, `start_marker`, `law`
+- `cross_references`, `topics`
+- Eventuelle `_warning`-entries for to-kolonne-korrupsjon
+
+Samle alle JSON-arrays til én fil: `split_plan.json`.
+
+#### 2c. Script splitter teksten
+
+```bash
+python scripts/split_forarbeid.py split_plan.json raw.txt \
+    data/forarbeider/{PROP_DIR}/ {PROPOSITION_ID}
+```
+
+Scriptet (`scripts/split_forarbeid.py`):
+1. Finner `start_marker` i kildeteksten (eksakt → fuzzy fallback)
+2. Klipper tekst mellom konsekutive markers (verbatim, ingen hallusinering)
+3. Skriver .md-filer med frontmatter fra LLM-planen
+4. Post-prosesserer: fjerner sidetall, dokumenttitler, whitespace
+5. Rapporterer manglende markers, korte/lange seksjoner
+
+**Fordeler over ren regex:** LLM håndterer to-linje overskrifter,
+tagger topics/cross_references i én pass, og identifiserer
+to-kolonne-soner. Teksten forblir verbatim fra kilden.
 
 #### 2d. Forventet mappestruktur
 
@@ -456,9 +457,9 @@ python tests/test_broad_benchmark.py
    - **B)** Splitt til per-kapittel-filer (`kap-1.md`, `kap-11.md`, etc.)
    - **C)** Dropp — kap. 6 (spesialmerknadene) har det viktigste
 
-2. **Automatisering vs manuell?** Script for grovarbeid (splitting, opprydding),
-   manuell review av frontmatter (topics, cross_references). LLM kan
-   foreslå topics/cross_references som deretter verifiseres.
+2. ~~**Automatisering vs manuell?**~~ **Besvart:** LLM-plan + script.
+   LLM lager splitte-plan med metadata (JSON), scriptet gjør mekanisk
+   splitting. Se `scripts/split_forarbeid.py` + `data/incoming/SPLITTING_PROMPT.md`.
 
 ---
 
