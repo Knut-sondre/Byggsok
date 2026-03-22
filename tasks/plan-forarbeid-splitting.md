@@ -406,16 +406,64 @@ Etter at pilot-splitting av prop-115 er verifisert:
 **Ot.prp. 45 er den viktigste** men også den mest komplekse (70+ §§).
 Start med dispensasjons-proposisjonen (4 §§) som oppvarmingsøvelse etter pilot.
 
+## Kildeformat: Txt vs Md vs PDF
+
+### Testfiler tilgjengelige
+
+| Fil | Format | Størrelse | Proposisjon |
+|-----|--------|-----------|-------------|
+| `data/incoming/prop-115-l-2024-2025.md` | Md (AI-sammendrag) | 40 KB, 565 linjer | Prop. 115 L (2024-2025) |
+| `data/incoming/Ot.prp. nr. 32 (2007-2008).txt` | Txt (PDF-konvertert) | 1.4 MB, 31k linjer | Ot.prp. 32 (2007-2008) |
+| `data/incoming/Ot.prp. nr. 32 (2007-2008).pdf` | PDF (original) | 2 MB | Ot.prp. 32 (2007-2008) |
+
+### Vurdering av txt-filen (Ot.prp. 32)
+
+**Splittepunkter:** Spesialmerknadene (kap. 6) har konsistente overskrifter:
+```
+Merknader til § 1-1 Lovens formål       (linje 18169)
+Merknader til § 1-2 Lovens virkeområde  (linje 18388)
+...
+Merknader til § 19-4 Dispensasjonsmyndigheten (linje 26404)
+```
+
+~80 individuelle §-merknader med regex `^Merknader? til § \d+-\d+`.
+**Helt pålitelige splittepunkter.**
+
+**Problemer med txt:**
+- Ingen markdown-overskrifter — flat tekst
+- Kolonne-linjebrytinger: ord er delt med `­` og linjeskift midt i setninger
+- Krever opprydding av linjebrytinger (kan gjøres programmatisk)
+
+**Proposisjonens struktur:**
+- Kap. 1-4: Bakgrunn, problemstillinger, utenlandsk rett (→ `_felles.md`)
+- Kap. 5: Generelle merknader per kapittel med gjeldende rett + departementets vurdering
+- **Kap. 6: Spesialmerknader per § — dette er gull for splitting**
+- Kap. 7: Økonomiske konsekvenser (→ `_felles.md`)
+
+### Anbefaling for pilottest
+
+**Test begge formater:**
+1. **Prop. 115 L (md)** — allerede godt strukturert med `##`-hierarki.
+   Splitt manuelt på `##`-overskrifter. Raskest å komme i gang med.
+2. **Ot.prp. 32 (txt)** — krever et lite parse-script for kap. 6-merknadene.
+   Mer verdi (80 §§ vs 48), men mer arbeid.
+
+Start med prop-115 (md) som proof-of-concept, deretter automatiser
+txt-parsing for Ot.prp. 32.
+
 ## Åpne spørsmål
 
-1. **PDF som alternativ kilde?** Md-filen er godt strukturert og enkel å splitte.
-   PDF trengs bare hvis md-filen mangler innhold (spesialmerknader etc.).
-   Anbefaling: start med md, supplér fra PDF ved behov.
+1. **Automatisering av splitting?** For txt-format kan et script parse
+   `Merknader til §`-overskrifter og generere filer automatisk.
+   For md-format kan `##`-overskrifter brukes. Hybrid: script for
+   filstruktur + innhold, manuell review av frontmatter (topics,
+   cross_references).
 
-2. **Automatisering av splitting?** Et script som parser `## §`-overskrifter og
-   genererer filer automatisk er mulig, men manuell kuratering av `topics` og
-   `cross_references` gir bedre kvalitet. Hybrid: script for filstruktur,
-   manuell review av frontmatter.
+2. **Kap. 5 vs kap. 6 i Ot.prp. 32?** Kap. 5 har generelle merknader
+   per kapittel (gjeldende rett, departementets vurdering) — dette er
+   verdifullt kontekst men på kapittelnivå, ikke §-nivå. Kap. 6 har
+   de presise §-merknadene. Anbefaling: kap. 5 → `_felles.md` eller
+   per-kapittel-filer, kap. 6 → per-§-filer.
 
 3. **Matrikkellova-§§ i prop-115?** Proposisjonen endrer 8 §§ i matrikkellova.
    Disse er utenfor PBL-hypergrafen. Anbefaling: samle dem i én fil
