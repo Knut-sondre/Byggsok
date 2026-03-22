@@ -1,0 +1,99 @@
+# Vedlegg III. Hensynssoner i reguleringsplan og kommuneplanens arealdel
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 11-8 tredje ledd og § 12-6
+# Sist endret: FOR-2026-01-22-67
+
+hjemmel:
+  - pbl§11-8
+  - pbl§12-6
+type: hensynssoner
+sist_endret: "2026-01-22"
+
+soner:
+
+  1_sikringssone:
+    navn: Sikringssone
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav a og § 12-6 første ledd"
+    typer:
+      - Nedslagsfelt drikkevann
+      - Område for grunnvannsforsyning
+      - Sikringssone transport (byggeforbud rundt veg, bane og flyplass)
+      - Frisikt
+      - Andre sikringssoner
+
+  2_stoysone:
+    navn: Støysone
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav a og § 12-6 første ledd"
+    typer:
+      - Rød støysone
+      - Gul støysone
+      - Stille områder (grønn sone)
+      - Andre støysoner
+
+  3_faresone:
+    navn: Faresone
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav a og § 12-6 første ledd"
+    typer:
+      - Ras- og skredfare
+      - Flomfare
+      - Radonfare
+      - Brann- og eksplosjonsfare
+      - Skytebane
+      - Høyspenningsanlegg (inkl. høyspentkabler)
+      - Sone for militær virksomhet
+      - Annen fare
+
+  4_infrastrukturkrav:
+    navn: Sone med særlige krav til infrastruktur
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav b og § 12-6 første ledd"
+    typer:
+      - Krav vedrørende infrastruktur
+      - Rekkefølgekrav infrastruktur
+      - Rekkefølgekrav samfunnsservice
+      - Rekkefølgekrav grønnstruktur
+
+  5_saerlige_hensyn:
+    navn: Sone med angitte særlig hensyn til landbruk, reindrift, mineralressurser, friluftsliv, grønnstruktur, landskap eller bevaring av naturmiljø eller kulturmiljø
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav c og § 12-6 første ledd"
+    typer:
+      - Hensyn landbruk
+      - Hensyn reindrift
+      - Hensyn mineralressurser
+      - Hensyn friluftsliv
+      - Hensyn grønnstruktur
+      - Hensyn landskap
+      - Bevaring naturmiljø
+      - Bevaring kulturmiljø
+      - Randområder til nasjonalpark eller landskapsvernområde
+
+  6_baandlegging:
+    navn: Sone for båndlegging
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav d og § 12-6 første ledd"
+    typer:
+      - Båndlegging for regulering etter plan- og bygningsloven
+      - Båndlegging etter lov om naturmangfold
+      - Båndlegging etter lov om kulturminner
+      - Båndlegging etter andre lover
+      - Båndlegging i forhold til avkjøringsklasser etter vegloven
+
+  7_felles_planlegging:
+    navn: Sone med krav om felles planlegging for flere eiendommer mv.
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav e og § 12-6 første ledd"
+    typer:
+      - Krav om felles planlegging
+      - Krav om fortetting, omforming og fornyelse, og bruk av særskilte gjennomføringsvirkemidler
+
+  7a_grunneierfinansiering:
+    navn: Sone med krav om grunneierfinansiering av infrastruktur mv.
+    hjemmel_ledd: "PBL kapittel 12A"
+    tilfoyd: "2026-01-22"
+    typer:
+      - Krav om grunneierfinansiering av infrastruktur etter § 12A-1
+      - Krav om flytting av infrastruktur for å frigjøre areal til utbyggingsformål etter § 12A-13
+
+  8_gjeldende_reguleringsplan:
+    navn: Sone som angir hvor gjeldende reguleringsplan skal gjelde uendret
+    hjemmel_ledd: "§ 11-8 tredje ledd bokstav f og § 12-6 andre ledd"
+    merknad: "Gjelder kommuneplanens arealdel og områderegulering"
+    typer:
+      - Gjeldende reguleringsplan skal gjelde uendret

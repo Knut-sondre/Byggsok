@@ -1,0 +1,39 @@
+# Vedlegg VII. Faresoner, restriksjonssoner eller sikringssoner
+# og båndleggingssoner i plankart til regional plan
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 8-1
+
+hjemmel: pbl§8-1
+type: soner_regional_plan
+
+soner:
+
+  1_regional_faresone:
+    navn: Regional faresone
+    typer:
+      - Ras- og skredfare
+      - Flomfare
+      - Radon
+      - Brann- eller eksplosjonsfare
+      - Skytebane
+      - Høyspenningsanlegg (inkl. høyspenningskabler)
+      - Militær virksomhet
+      - Nærmere angitt fare
+
+  2_regional_restriksjonssone_eller_sikringssone:
+    navn: Regional restriksjonssone eller regional sikringssone
+    typer:
+      - Friluftslivsone
+      - Blågrønnsone
+      - Sammenhengende natursone
+      - Sone med forbud mot motorferdsel i utmark
+
+  3_regional_baandleggingssone:
+    navn: Regional båndleggingssone
+    typer:
+      - Båndlegging for regulering etter plan- og bygningsloven
+      - Båndlegging etter lov om naturmangfold
+      - Båndlegging etter lov om kulturminner
+      - Båndlegging etter lov om naturområder i Oslo og nærliggende kommuner
+      - Båndlegging med bakgrunn i avkjøringsklasser etter vegloven
+      - Båndlegging etter nærmere angitte lover

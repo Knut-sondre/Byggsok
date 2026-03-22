@@ -1,0 +1,42 @@
+# Vedlegg IV. Stedfesting av bestemmelser i plankart til reguleringsplan
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 12-7
+
+hjemmel: pbl§12-7
+type: stedfesting_bestemmelser_reguleringsplan
+
+betegnelser:
+  - Bestemmelsesområde
+  - Regulert høyde
+  - Regulert eiendomsgrense
+  - Eiendomsgrense som skal oppheves
+  - Bygg, kulturminner m.m. som skal bevares
+  - Byggegrense
+  - Planlagt bebyggelse
+  - Bebyggelse som inngår i planen
+  - Bebyggelse som forutsettes fjernet
+  - Bru
+  - Tunnel
+  - Regulert senterlinje
+  - Frisiktlinje
+  - Regulert kant kjørebane
+  - Regulert kjørefelt
+  - Regulert parkeringsfelt
+  - Regulert fotgjengerfelt
+  - Regulert støyskjerm
+  - Regulert støttemur
+  - Sikringsgjerde
+  - Måle og avstandslinje
+  - Strandlinje sjø
+  - Strandlinje vassdrag
+  - Midtlinje vassdrag
+  - Vegstengning eller fysisk kjøresperre
+  - Stenging av avkjørsel
+  - Avkjørsel
+  - Innkjøring
+  - Utkjøring
+  - Brukar
+  - Tunnelåpning
+  - Eksisterende tre som skal bevares
+  - Regulert nytt tre
+  - Regulert møneretning

@@ -1,0 +1,259 @@
+# Vedlegg I. Arealformål i reguleringsplan
+# Kart- og planforskriften (FOR-2025-01-20-52)
+# Hjemmel: PBL § 12-5 andre ledd
+# Sist endret: FOR-2025-06-23-1258 (i kraft 1. juli 2025)
+
+hjemmel: pbl§12-5
+type: arealformål_reguleringsplan
+sist_endret: "2025-06-23"
+
+hovedformaal:
+
+  1_bebyggelse_og_anlegg:
+    navn: Bebyggelse og anlegg
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 1"
+    formaal:
+      - Bebyggelse og anlegg
+      - Boligbebyggelse:
+          - Frittliggende småhus
+          - Konsentrerte småhus
+          - Blokker
+      - Studentboliger
+      - Garasjeanlegg for bolig- eller fritidsbebyggelse
+      - Fritidsbebyggelse:
+          - Frittliggende fritidsbebyggelse
+          - Konsentrert fritidsbebyggelse
+          - Fritidsbebyggelse, blokker
+      - Kolonihage
+      - Sentrumsformål
+      - Kjøpesenter
+      - Forretninger
+      - Bebyggelse for offentlig eller privat tjenesteyting:
+          - Barnehage
+          - Undervisning
+          - Forsamlingslokale
+          - Helse eller omsorgsinstitusjon
+          - Kulturinstitusjon
+          - Forsamlingslokale for tro- og livssynsutøvelse
+          - Administrasjon
+          - Nærmere angitt offentlig eller privat tjenesteyting
+      - Fritids- og turistformål:
+          - Utleiehytter
+          - Fornøyelsespark eller temapark
+          - Campingplass
+          - Leirplass
+      - Råstoffutvinning:
+          - Steinbrudd og masseuttak
+      - Massemottak
+      - Næringsbebyggelse:
+          - Kontor
+          - Hotell og overnatting
+          - Bevertning
+          - Industri
+          - Kraftkrevende industri
+          - Datasenter
+          - Lager
+          - Bensinstasjon eller vegserviceanlegg
+          - Nærmere angitt næring
+      - Idrettsanlegg:
+          - Skianlegg
+          - Skiløypetrasé
+          - Idrettsstadion
+          - Nærmiljøanlegg
+          - Golfbane
+          - Motorsportanlegg
+          - Skytebane
+          - Nærmere angitt idrettsanlegg
+      - Andre typer anlegg:
+          - Godsterminal
+          - Godslager
+          - Energianlegg
+          - Fjernvarmeanlegg
+          - Vindkraftanlegg
+          - Solkraftanlegg
+          - Vann- og avløpsanlegg
+          - Vannforsyningsanlegg
+          - Avløpsanlegg
+          - Overvannsanlegg
+          - Renovasjonsanlegg
+          - Nærmere angitt kommunalteknisk anlegg
+          - Telekommunikasjonsanlegg
+          - Småbåtanlegg i sjø og vassdrag
+          - Småbåtanlegg i sjø og vassdrag med tilhørende strandsone
+          - Uthus, naust eller badehus
+          - Nærmere angitte andre typer anlegg
+      - Uteoppholdsarealer:
+          - Lekeplass
+          - Gårdsplass
+          - Parsellhage
+          - Urbant landbruk
+          - Nærmere angitte uteoppholdsarealer
+      - Gravplass:
+          - Krematorium
+          - Bygg og anlegg for gravplass
+    kombinasjonsformaal:
+      - Kombinert bolig og forretning
+      - Kombinert bolig, forretning og kontor
+      - Kombinert bolig og tjenesteyting
+      - Kombinert bolig og kontor
+      - Kombinert forretning og kontor
+      - Kombinert forretning, kontor og industri
+      - Kombinert forretning og industri
+      - Kombinert forretning, kontor og tjenesteyting
+      - Kombinert forretning og tjenesteyting
+      - Kombinert næring og tjenesteyting
+      - Kombinert kontor og lager
+      - Kombinert industri og lager
+      - Kombinert kontor og industri
+      - Kombinert kontor og tjenesteyting
+      - Bebyggelse og anlegg kombinert i samsvar med angitte bestemmelser
+      - Bebyggelse og anlegg kombinert med andre angitte hovedformål
+
+  2_samferdselsanlegg_og_teknisk_infrastruktur:
+    navn: Samferdselsanlegg og teknisk infrastruktur
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 2"
+    formaal:
+      - Samferdselsanlegg og teknisk infrastruktur
+      - Veg:
+          - Kjøreveg
+          - Fortau
+          - Torg
+          - Gatetun
+          - Gang- og sykkelveg
+          - Gangveg, gangareal eller gågate
+          - Sykkelanlegg
+          - Faunapassasje
+          - Annen veggrunn, teknisk anlegg
+          - Annen veggrunn, grøntareal
+      - Bane:
+          - Jernbane
+          - Sporveg
+          - Taubane
+          - Stasjons- eller terminalbygg
+          - Holdeplass eller plattform
+          - Leskur eller plattformtak
+          - Tekniske bygninger og konstruksjoner
+          - Annen banegrunn, tekniske anlegg
+          - Annen banegrunn, grøntareal
+      - Lufthavn:
+          - Lufthavn, banesystem
+          - Lufthavn, bygninger
+          - Landingsplass for helikopter o.a.
+      - Havn:
+          - Kai
+          - Havneterminaler
+          - Havnelager
+          - Molo
+          - Navigasjonsinstallasjon
+      - Hovednett for sykkel
+      - Kollektivnett:
+          - Trasé for nærmere angitt kollektivtransport
+          - Kollektivknutepunkt
+          - Kollektivanlegg
+          - Kollektivterminal
+          - Kollektivholdeplass
+          - Pendler- eller innfartsparkering
+      - Parkering:
+          - Rasteplass
+          - Parkeringsplasser
+          - Parkeringshus eller -anlegg
+      - Teknisk infrastruktur:
+          - Kraftledning, energinett
+          - Fjernvarmenett
+          - Vann- og avløpsnett
+          - Vannforsyningsnett
+          - Avløpsnett
+          - Trasé for overvann
+          - Trasé for avfallssug
+          - Telekommunikasjonsnett
+          - Sikringsanlegg
+          - Trasé for nærmere angitt teknisk infrastruktur
+          - Kombinerte tekniske infrastrukturtraseer
+      - Samferdselsanlegg og teknisk infrastruktur kombinert i samsvar med angitte bestemmelser
+      - Samferdselsanlegg eller teknisk infrastruktur kombinert med andre angitte hovedformål
+
+  3_gronnstruktur:
+    navn: Grønnstruktur
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 3"
+    formaal:
+      - Grønnstruktur
+      - Blågrønnstruktur
+      - Naturområde
+      - Turdrag
+      - Turveg
+      - Friområde
+      - Badeplass eller -område
+      - Park
+      - Vegetasjonsskjerm
+      - Vannspeil
+      - Overvannstiltak:
+          - Infiltrasjon, fordrøyning eller avledning
+      - Grønnstruktur kombinert i samsvar med angitte bestemmelser
+      - Grønnstruktur kombinert med andre angitte hovedformål
+
+  4_forsvaret:
+    navn: Forsvaret
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 4"
+    formaal:
+      - Forsvaret
+      - Ulike typer militære formål
+      - Skytefelt eller øvingsområde
+      - Forlegning eller leir
+      - Områder for Forsvaret kombinert i samsvar med angitte bestemmelser
+      - Områder for Forsvaret kombinert med andre angitte hovedformål
+
+  5_lnfr:
+    navn: Landbruks-, natur- og friluftsformål samt reindrift
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 5"
+    formaal:
+      - LNFR-areal for nødvendige tiltak for landbruk og reindrift og gårdstilknyttet næringsvirksomhet basert på gårdens ressursgrunnlag:
+          - Landbruk
+          - Jordbruk
+          - Skogbruk
+          - Seterområde
+          - Gartneri
+      - Naturformål
+      - Friluftsformål
+      - Reindrift
+      - Naturvern
+      - Jordvern
+      - Særlige landskapshensyn
+      - Vern av kulturmiljø eller kulturminne
+      - LNFR-areal for spredt bolig-, fritids- eller næringsbebyggelse mv.:
+          - Spredt boligbebyggelse
+          - Spredt fritidsbebyggelse
+          - Spredt næringsbebyggelse
+      - Områder for landbruks-, natur- og friluftsformål samt reindrift (LNFR) kombinert med andre angitte hovedformål
+
+  6_bruk_og_vern_sjo_vassdrag:
+    navn: Bruk og vern av sjø og vassdrag, med tilhørende strandsone
+    hjemmel_ledd: "§ 12-5 andre ledd nr. 6"
+    formaal:
+      - Bruk og vern av sjø og vassdrag med tilhørende strandsone
+      - Ferdsel
+      - Ankringsområde
+      - Opplagsområde
+      - Riggområde
+      - Massedeponi i sjø og vassdrag
+      - Farleder:
+          - Hoved- og biled
+      - Havneområde i sjø
+      - Småbåthavn
+      - Bøyehavn
+      - Fiske:
+          - Fiskeområde
+          - Låssettingsplasser
+          - Gytefelt eller oppvekstområde for yngel
+      - Akvakultur:
+          - Akvakulturanlegg i sjø og vassdrag
+          - Akvakulturanlegg i sjø og vassdrag med tilhørende landanlegg
+          - Fangstbasert levendelagring
+      - Drikkevann
+      - Naturområde i sjø og vassdrag
+      - Naturområde i sjø og vassdrag med tilhørende strandsone
+      - Friluftsområde i sjø og vassdrag
+      - Friluftsområde i sjø og vassdrag med tilhørende strandsone
+      - Idrett og vannsport
+      - Badeområde
+      - Bruk og vern av sjø og vassdrag med tilhørende strandsone kombinert i samsvar med angitte bestemmelser
+      - Bruk og vern av sjø og vassdrag med eller uten tilhørende strandsone kombinert med andre angitte hovedformål
