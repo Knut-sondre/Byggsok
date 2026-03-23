@@ -296,22 +296,50 @@ git commit -m 'Fyll ut related for sivilombudet-batch N (M filer)'
 
 ---
 
-## Nøkkeltall (baseline)
+## Status (oppdatert 2026-03-23)
+
+### Steg 1: Mekaniske fikser ✅ FERDIG
+- `short_title` fjernet fra alle 259 filer
+- Ugyldige topics erstattet (38 filer)
+
+### Steg 2: Manuell gjennomgang av `related` ✅ FERDIG
+- 38 av 53 filer fikk `related` utfylt i tidligere sesjoner
+- 15 gjenstående filer gjennomgått 2026-03-23 — **alle er genuint ikke-PBL-saker**:
+  - 2007-1345: Viltloven (fellingstillatelse hjort)
+  - 2008-2300: Tollregulering (erstatning for ugyldig vedtak)
+  - 2008-961: Industrikonsesjonsloven (gruvedrift, samiske rettigheter)
+  - 2009-535: Lotteriloven (tilbakekall av godkjenning)
+  - 2009-717: Eigedomsskattelova (takseringsmetoder)
+  - 2010-1516: Generell forvaltningsrett (misligheter Halden kommune)
+  - 2011-1327: Naturmangfoldloven (reinsperregjerde)
+  - 2011-1789: Matrikkelloven (oppmålingsgebyr)
+  - 2013-3031: Forsøksloven (snøscooterløyper)
+  - 2016-2083: Folkehelseloven (lydnivå utested)
+  - 2020-1978: Sanitærreglement (vannledningsbrudd, PBL feilaktig sitert av kommune)
+  - 2021-2848: Offentleglova (saksbehandlingstid innsynsklager)
+  - 2021-659: Forvaltningsloven (saksbehandlingstid klagenemnd)
+  - 2022-3926: Konsesjonsloven (sameie landbrukseiendom)
+  - 2022-4668: Forvaltningsloven (utestengelse fra ishall)
+
+Alle 15 har `related: []` med god grunn — ingen PBL/SAK10/TEK17-bestemmelser anvendes.
+
+## Nøkkeltall (endelig)
 
 | Felt | Status |
 |------|--------|
 | Totalt filer | 259 |
-| Med `related: []` (tom) | 53 (manuell jobb) |
-| Ugyldige topics | 39 filer (scriptet fikser 38, `estetikk` = 1 manuell) |
-| `short_title` | 259 (scriptet fjerner alle) |
-| Conclusions | Allerede gode (verifisert 5/5) |
-| Summary-felter | Allerede gode (verifisert 5/5) |
+| Med utfylt `related` | 244 (94%) |
+| Med tom `related` (korrekt) | 15 (genuint ikke-PBL) |
+| Ugyldige topics | 0 (alle fikset) |
+| `short_title` | 0 (alle fjernet) |
+| Conclusions | Gode (verifisert 5/5) |
+| Summary-felter | Gode (verifisert 5/5) |
 
 ## Hva som IKKE gjøres (og hvorfor)
 
 | Oppgave | Hvorfor droppe |
 |---------|---------------|
 | Gjennomgå alle 259 conclusions | Stikkprøve 5/5 viste at alle er generaliserbare rettsregler |
-| Gjennomgå alle 206 utfylte related | Stikkprøve 3/3 viste korrekte §§ |
+| Gjennomgå alle 244 utfylte related | Stikkprøve 3/3 viste korrekte §§ |
 | Gjennomgå alle summary-felter | Stikkprøve 5/5 viste god kvalitet |
 | Fjerne eller endre concepts | Brukes aktivt av hypergrafen |
