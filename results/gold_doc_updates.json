@@ -1,0 +1,1532 @@
+{
+  "0": {
+    "updated_gold": [
+      "dok:data:kdd-2011-11-1426-3",
+      "dok:data:kdd-2015-15-3974-2",
+      "dok:data:kdd-2017-17-4707-2",
+      "data:hr-2025-1840-a",
+      "data:lb-2010-40764",
+      "data:lg-2020-29681",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "1": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-1518-7",
+      "data:prop-99-l-2013-2014",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "2": {
+    "updated_gold": [
+      "dok:data:somb-2014-3195",
+      "dok:data:kdd-2022-22-1011-3",
+      "dok:data:kdd-2023-23-2429-2",
+      "dok:data:kdd-2018-18-2389-2",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-5570-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-5570-2",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "4": {
+    "updated_gold": [
+      "dok:data:somb-2018-4012",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2014-3266",
+      "data:hr-2020-1869-a",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:kdd-2024-24-3279",
+      "data:lb-2024-8424",
+      "lovkommentar:pbl§1-8"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§1-8"
+    ]
+  },
+  "5": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-3661-3",
+      "dok:data:kdd-2016-16-5523-2",
+      "data:prop-122-l-2009-2010",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-1798-2",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:sak10-id2668778"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-122-l-2009-2010",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-1798-2",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:sak10-id2668778"
+    ]
+  },
+  "7": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2016-16-5325-2",
+      "dok:data:kdd-2015-15-3058-22",
+      "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "8": {
+    "updated_gold": [
+      "data:h-8-15-avstandskrav",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2020-20-281-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2014-14-1327-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2021-21-3636-3"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2014-14-1327-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2021-21-3636-3"
+    ]
+  },
+  "9": {
+    "updated_gold": [
+      "dok:data:sak10-id2990009",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "data:rt-2010-291",
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2022-22-7365-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2022-22-7365-2"
+    ]
+  },
+  "10": {
+    "updated_gold": [
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:kdd-2021-21-4304-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2014-14-1327-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2021-21-4304-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2014-14-1327-2"
+    ]
+  },
+  "11": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2017-17-1539-2",
+      "dok:data:kdd-2023-23-1487",
+      "data:prop-122-l-2009-2010",
+      "dok:data:kdd-2015-15-2054-3"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2017-17-1539-2",
+      "dok:data:kdd-2023-23-1487",
+      "data:prop-122-l-2009-2010",
+      "dok:data:kdd-2015-15-2054-3"
+    ]
+  },
+  "12": {
+    "updated_gold": [
+      "dok:data:sak10-id2960743",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2014-14-1269-3",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "13": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:kdd-2018-18-1556-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2021-21-4304-2"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2021-21-4304-2"
+    ]
+  },
+  "15": {
+    "updated_gold": [
+      "data:hr-2020-1869-a",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "data:lb-2024-8424",
+      "lovkommentar:pbl§1-8",
+      "lovkommentar:pbl§19-2",
+      "data:la-2019-8060"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§1-8",
+      "lovkommentar:pbl§19-2",
+      "data:la-2019-8060"
+    ]
+  },
+  "16": {
+    "updated_gold": [
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2019-19-6163-2",
+      "data:h-8-15-avstandskrav",
+      "dok:data:kdd-2021-21-3636-3",
+      "lovkommentar:pbl§19-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2020-20-2310-2"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§19-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2020-20-2310-2"
+    ]
+  },
+  "17": {
+    "updated_gold": [
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2022-22-5989-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2022-22-5989-2"
+    ]
+  },
+  "18": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-5218",
+      "dok:data:somb-2018-4398",
+      "data:h-03-01-ulovlighetsoppfoelging",
+      "dok:data:kdd-2024-24-183-4",
+      "dok:data:somb-2017-3924"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2024-24-183-4",
+      "dok:data:somb-2017-3924"
+    ]
+  },
+  "19": {
+    "updated_gold": [
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-1943-2",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2014-14-7093-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2014-14-7093-2"
+    ]
+  },
+  "20": {
+    "updated_gold": [
+      "dok:data:sak10-id3025750",
+      "lovkommentar:pbl§2-1"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§2-1"
+    ]
+  },
+  "21": {
+    "updated_gold": [
+      "dok:data:somb-2023-5332",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§3-3",
+      "lovkommentar:pbl§3-5",
+      "dok:data:somb-2022-1377"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§3-3",
+      "lovkommentar:pbl§3-5",
+      "dok:data:somb-2022-1377"
+    ]
+  },
+  "22": {
+    "updated_gold": [
+      "dok:data:somb-2015-3565",
+      "dok:data:somb-2022-1343",
+      "dok:data:somb-2017-1921",
+      "data:rt-2007-281",
+      "data:h-5-18-samfunnssikkerhet",
+      "lovkommentar:pbl§4-2",
+      "dok:data:somb-2022-5453",
+      "lovkommentar:pbl§4-3"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§4-2",
+      "dok:data:somb-2022-5453",
+      "lovkommentar:pbl§4-3"
+    ]
+  },
+  "23": {
+    "updated_gold": [
+      "dok:data:somb-2022-1303",
+      "dok:data:somb-2023-5626",
+      "data:hr-2021-1975-a",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§5-1",
+      "lovkommentar:pbl§5-4"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§5-1",
+      "lovkommentar:pbl§5-4"
+    ]
+  },
+  "24": {
+    "updated_gold": [
+      "data:hr-2021-1975-a",
+      "data:spr-strandsonen",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§6-1",
+      "lovkommentar:pbl§6-3"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§6-1",
+      "lovkommentar:pbl§6-3"
+    ]
+  },
+  "26": {
+    "updated_gold": [
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "dok:data:kdd-2016-16-2137",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§8-1",
+      "lovkommentar:pbl§8-5",
+      "data:prop-169-l-2020-2021"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§8-1",
+      "lovkommentar:pbl§8-5",
+      "data:prop-169-l-2020-2021"
+    ]
+  },
+  "27": {
+    "updated_gold": [
+      "dok:data:somb-2009-1402",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§9-1"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§9-1"
+    ]
+  },
+  "28": {
+    "updated_gold": [
+      "dok:data:somb-2023-5332",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:somb-2008-1561"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:somb-2008-1561"
+    ]
+  },
+  "29": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-797",
+      "dok:data:somb-2017-1921",
+      "dok:data:somb-2021-894",
+      "data:rt-2004-1092",
+      "data:rt-2009-661",
+      "lovkommentar:pbl§11-6",
+      "lovkommentar:pbl§11-7",
+      "data:hr-2020-1869-a"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§11-6",
+      "lovkommentar:pbl§11-7",
+      "data:hr-2020-1869-a"
+    ]
+  },
+  "30": {
+    "updated_gold": [
+      "dok:data:somb-2024-284",
+      "dok:data:somb-2021-2112",
+      "dok:data:somb-2018-3829",
+      "dok:data:kdd-2024-24-1648",
+      "data:hr-2022-718-a",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§12-7"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§12-7"
+    ]
+  },
+  "31": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1069",
+      "dok:data:somb-2013-2962",
+      "data:rt-2002-683",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2007-2067"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2007-2067"
+    ]
+  },
+  "32": {
+    "updated_gold": [
+      "data:rt-2007-281",
+      "dok:data:somb-2022-3102",
+      "dok:data:somb-2011-1327",
+      "lovkommentar:pbl§14-1",
+      "lovkommentar:pbl§14-2",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:kdd-2016-16-1798-2"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§14-1",
+      "lovkommentar:pbl§14-2",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:kdd-2016-16-1798-2"
+    ]
+  },
+  "33": {
+    "updated_gold": [
+      "dok:data:somb-2011-870-2",
+      "data:rt-2010-1056",
+      "data:rt-1998-416",
+      "data:h-14-02-ekspropriasjon",
+      "lovkommentar:pbl§15-2",
+      "data:rt-2003-764",
+      "data:ot-prp-32-2007-2008-plandelen"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§15-2",
+      "data:rt-2003-764",
+      "data:ot-prp-32-2007-2008-plandelen"
+    ]
+  },
+  "34": {
+    "updated_gold": [
+      "dok:data:kdd-2021-21-3943",
+      "dok:data:somb-2015-1194",
+      "data:hr-2021-953-a",
+      "data:h-05-02-utbyggingsavtaler",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:hr-2021-2364-a",
+      "dok:data:somb-2018-3058",
+      "data:prop-115-l-2024-2025"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:hr-2021-2364-a",
+      "dok:data:somb-2018-3058",
+      "data:prop-115-l-2024-2025"
+    ]
+  },
+  "35": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2021-21-3943",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:h-05-02-utbyggingsavtaler"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-05-02-utbyggingsavtaler"
+    ]
+  },
+  "36": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2022-22-732-2",
+      "dok:data:somb-2012-2705",
+      "data:hr-2024-2308-a",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2023-23-2595-4"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2023-23-2595-4"
+    ]
+  },
+  "37": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1820",
+      "dok:data:kdd-2016-16-1798-2",
+      "data:prop-122-l-2009-2010",
+      "data:rt-2015-276",
+      "data:prop-99-l-2013-2014",
+      "data:h-1-10-byggesaksdelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-1-10-byggesaksdelen"
+    ]
+  },
+  "38": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1820",
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:sak10-id2548448",
+      "data:hr-2020-312-a",
+      "data:rt-2015-276",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:h-1-10-byggesaksdelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-1-10-byggesaksdelen"
+    ]
+  },
+  "39": {
+    "updated_gold": [
+      "dok:data:kdd-2018-18-1449-2",
+      "dok:data:sak10-id2548448",
+      "data:h-1-10-byggesaksdelen",
+      "data:prop-122-l-2009-2010",
+      "data:rt-2015-276",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-1798-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2016-16-1798-2"
+    ]
+  },
+  "40": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-4688-3",
+      "dok:data:somb-2024-682",
+      "dok:data:kdd-2022-22-3218-4",
+      "data:prop-99-l-2013-2014",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010",
+      "data:lb-2009-6346"
+    ],
+    "removed": [],
+    "added": [
+      "data:lb-2009-6346"
+    ]
+  },
+  "41": {
+    "updated_gold": [
+      "dok:data:kdd-2017-17-1557-2",
+      "dok:data:kdd-2022-22-5204-4",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-115-l-2024-2025",
+      "dok:data:kdd-2015-15-3058-22",
+      "dok:data:somb-2010-108"
+    ],
+    "removed": [
+      "dok:data:kdd-2024-24_562"
+    ],
+    "added": [
+      "data:prop-115-l-2024-2025",
+      "dok:data:kdd-2015-15-3058-22",
+      "dok:data:somb-2010-108"
+    ]
+  },
+  "42": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-4130",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:somb-2015-947",
+      "dok:data:somb-2012-1166",
+      "data:hr-2021-797-a",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:hr-2021-797-a",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "43": {
+    "updated_gold": [
+      "dok:data:somb-2011-2155",
+      "dok:data:kdd-2011-11-751-2",
+      "dok:data:somb-2014-2809",
+      "data:rt-2005-18",
+      "dok:data:somb-2011-2413",
+      "dok:data:somb-2011-799, tidligere sak 2008-434",
+      "dok:data:kdd-2013-13-1162-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:somb-2011-2413",
+      "dok:data:somb-2011-799, tidligere sak 2008-434",
+      "dok:data:kdd-2013-13-1162-2"
+    ]
+  },
+  "44": {
+    "updated_gold": [
+      "data:prop-122-l-2009-2010"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-122-l-2009-2010"
+    ]
+  },
+  "45": {
+    "updated_gold": [
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:somb-2024-682",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "46": {
+    "updated_gold": [
+      "data:hr-2015-1092-a",
+      "data:rt-2000-1066",
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:somb-2021-894",
+      "lovkommentar:pbl§12-1",
+      "data:t-2-09-plandelen"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-1",
+      "data:t-2-09-plandelen"
+    ]
+  },
+  "47": {
+    "updated_gold": [
+      "data:rt-2005-18",
+      "data:rt-1993-278",
+      "dok:data:somb-2023-5332",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§11-6",
+      "lovkommentar:pbl§12-4"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§11-6",
+      "lovkommentar:pbl§12-4"
+    ]
+  },
+  "48": {
+    "updated_gold": [
+      "dok:data:somb-2024-5496",
+      "data:lb-2024-8424",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2014-14-1518-6",
+      "lovkommentar:pbl§19-2"
+    ],
+    "removed": [
+      "dok:data:kdd-2024-24_3279"
+    ],
+    "added": [
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2014-14-1518-6",
+      "lovkommentar:pbl§19-2"
+    ]
+  },
+  "49": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-797",
+      "dok:data:somb-2021-1831",
+      "data:rt-2007-257",
+      "lovkommentar:pbl§11-7",
+      "lovkommentar:pbl§19-2",
+      "data:hr-2020-1869-a",
+      "data:rt-2009-661"
+    ],
+    "removed": [
+      "dok:data:kdd-2024-24_3279"
+    ],
+    "added": [
+      "lovkommentar:pbl§11-7",
+      "lovkommentar:pbl§19-2",
+      "data:hr-2020-1869-a",
+      "data:rt-2009-661"
+    ]
+  },
+  "50": {
+    "updated_gold": [
+      "data:lb-2019-43891",
+      "data:t-2-09-plandelen",
+      "lovkommentar:pbl§11-7",
+      "lovkommentar:pbl§11-8",
+      "data:h-6-18-kystnaere-sjoomraader"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§11-7",
+      "lovkommentar:pbl§11-8",
+      "data:h-6-18-kystnaere-sjoomraader"
+    ]
+  },
+  "51": {
+    "updated_gold": [
+      "dok:data:somb-2017-1921",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§11-5",
+      "dok:data:somb-2012-956",
+      "data:hr-2020-1869-a"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§11-5",
+      "dok:data:somb-2012-956",
+      "data:hr-2020-1869-a"
+    ]
+  },
+  "52": {
+    "updated_gold": [
+      "data:rt-2005-18",
+      "dok:data:somb-2023-5332",
+      "dok:data:somb-2014-3445",
+      "dok:data:somb-2019-589",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§19-2"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§19-2"
+    ]
+  },
+  "53": {
+    "updated_gold": [
+      "data:rt-2010-1056",
+      "data:rt-1998-416",
+      "data:rt-2003-764",
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§15-2",
+      "dok:data:somb-2011-40"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§15-2",
+      "dok:data:somb-2011-40"
+    ]
+  },
+  "54": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-5177",
+      "data:prop-110-l-2016-2017",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2024-5496",
+      "data:t-2-09-plandelen"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2024-5496",
+      "data:t-2-09-plandelen"
+    ]
+  },
+  "55": {
+    "updated_gold": [
+      "data:hr-2022-718-a",
+      "dok:data:somb-2012-1852",
+      "dok:data:somb-2013-2341",
+      "dok:data:somb-2018-3829",
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2021-2112",
+      "dok:data:somb-2024-284"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-4",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2021-2112",
+      "dok:data:somb-2024-284"
+    ]
+  },
+  "56": {
+    "updated_gold": [
+      "dok:data:somb-2021-2112",
+      "dok:data:kdd-2022-22-5204-4",
+      "dok:data:somb-2016-713",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-115-l-2024-2025",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2024-284"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-115-l-2024-2025",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2024-284"
+    ]
+  },
+  "57": {
+    "updated_gold": [
+      "data:hr-2015-1092-a",
+      "data:rt-2000-1066",
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:somb-2021-894",
+      "lovkommentar:pbl§12-1",
+      "data:t-2-09-plandelen",
+      "dok:data:somb-2018-4498"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-1",
+      "data:t-2-09-plandelen",
+      "dok:data:somb-2018-4498"
+    ]
+  },
+  "58": {
+    "updated_gold": [
+      "dok:data:somb-2011-720",
+      "dok:data:kdd-2022-22-6460-3",
+      "dok:data:somb-2013-2962",
+      "dok:data:somb-2023-5332",
+      "lovkommentar:pbl§12-4",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:kdd-2024-24-797"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§12-4",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "dok:data:kdd-2024-24-797"
+    ]
+  },
+  "59": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-1848",
+      "dok:data:somb-2018-194",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-64-l-2020-2021",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2014-1190",
+      "data:prop-110-l-2016-2017"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-64-l-2020-2021",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§12-7",
+      "dok:data:somb-2014-1190",
+      "data:prop-110-l-2016-2017"
+    ]
+  },
+  "60": {
+    "updated_gold": [
+      "dok:data:somb-2015-1365",
+      "dok:data:somb-2015-3269",
+      "dok:data:somb-2014-3445",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§12-14"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§12-14"
+    ]
+  },
+  "61": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2023-23-5177",
+      "data:ot-prp-45-2007-2008",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "lovkommentar:pbl§19-2",
+      "data:lb-2024-8424",
+      "data:rt-2007-257"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "lovkommentar:pbl§19-2",
+      "data:lb-2024-8424",
+      "data:rt-2007-257"
+    ]
+  },
+  "62": {
+    "updated_gold": [
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2014-3266",
+      "data:la-2019-8060",
+      "dok:data:somb-2018-4760",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§19-4",
+      "dok:data:somb-2018-4012"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§19-4",
+      "dok:data:somb-2018-4012"
+    ]
+  },
+  "63": {
+    "updated_gold": [
+      "data:la-2022-95573",
+      "dok:data:somb-2008-1561",
+      "dok:data:kdd-2008-08-2303-11",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2023-23-1820",
+      "lovkommentar:pbl§19-2",
+      "dok:data:somb-2020-573"
+    ],
+    "removed": [
+      "dok:data:kdd-2023-23_1820"
+    ],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2023-23-1820",
+      "lovkommentar:pbl§19-2",
+      "dok:data:somb-2020-573"
+    ]
+  },
+  "64": {
+    "updated_gold": [
+      "dok:data:kdd-2010-10-2102-3",
+      "dok:data:kdd-2014-14-6652-2",
+      "data:prop-64-l-2020-2021",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:sak10-id2959512"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:sak10-id2959512"
+    ]
+  },
+  "65": {
+    "updated_gold": [
+      "dok:data:kdd-2022-22-4570-2",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
+      "dok:data:kdd-2015-15-1439-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2023-23-2680-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2023-23-2680-2",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "66": {
+    "updated_gold": [
+      "data:lf-2024-88140",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2014-14-6652-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2022-22-7365-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2014-14-6652-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2022-22-7365-2"
+    ]
+  },
+  "67": {
+    "updated_gold": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:somb-2022-6138",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2018-18-3480-3"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2018-18-3480-3"
+    ]
+  },
+  "69": {
+    "updated_gold": [
+      "dok:data:kdd-2010-10-2102-3",
+      "dok:data:sak10-id3077778",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2017-17-1339-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:sak10-id3077778",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:sak10-id3077776",
+      "dok:data:kdd-2017-17-1339-2"
+    ]
+  },
+  "70": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:somb-2017-839",
+      "dok:data:kdd-2017-17-5042-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2016-16-4200-2",
+      "data:le-2015-186577",
+      "dok:data:sak10-id3077776"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2016-16-4200-2",
+      "data:le-2015-186577",
+      "dok:data:sak10-id3077776"
+    ]
+  },
+  "71": {
+    "updated_gold": [
+      "dok:data:kdd-2022-22-2504-4",
+      "dok:data:kdd-2016-16-2572-2",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-3058-22"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2015-15-3058-22"
+    ]
+  },
+  "72": {
+    "updated_gold": [
+      "dok:data:kdd-2012-12-994-2",
+      "data:hr-2025-1840-a",
+      "dok:data:kdd-2015-15-3058-22",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "73": {
+    "updated_gold": [
+      "dok:data:kdd-2016-16-3679-2",
+      "dok:data:kdd-2023-23-4541",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [
+      "dok:data:kdd-2020-20_5393"
+    ],
+    "added": [
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "74": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-4385-2",
+      "dok:data:kdd-2016-16-3302-2",
+      "dok:data:kdd-2020-20-3746-4",
+      "dok:data:somb-2022-4625",
+      "dok:data:kdd-2016-16-2572-2",
+      "dok:data:somb-2023-617"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2016-16-2572-2",
+      "dok:data:somb-2023-617"
+    ]
+  },
+  "75": {
+    "updated_gold": [
+      "dok:data:kdd-2022-22-729-4",
+      "dok:data:kdd-2023-23-2123-2",
+      "dok:data:kdd-2020-20-3746-4",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "76": {
+    "updated_gold": [
+      "data:h-17-92-klage-utsatt-iverksetting",
+      "dok:data:somb-2006-2066",
+      "dok:data:kdd-2023-23-5218",
+      "dok:data:somb-2018-756",
+      "dok:data:kdd-2021-21-1713-3",
+      "lovkommentar:pbl§1-9",
+      "dok:data:somb-2010-14"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2021-21-1713-3",
+      "lovkommentar:pbl§1-9",
+      "dok:data:somb-2010-14"
+    ]
+  },
+  "77": {
+    "updated_gold": [
+      "data:h-17-92-klage-utsatt-iverksetting",
+      "dok:data:somb-2022-2305",
+      "dok:data:somb-2010-14",
+      "lovkommentar:pbl§1-9",
+      "dok:data:somb-2021-1467",
+      "dok:data:kdd-2021-21-1713-3"
+    ],
+    "removed": [],
+    "added": [
+      "lovkommentar:pbl§1-9",
+      "dok:data:somb-2021-1467",
+      "dok:data:kdd-2021-21-1713-3"
+    ]
+  },
+  "78": {
+    "updated_gold": [
+      "data:lb-2009-6346",
+      "dok:data:kdd-2023-23-4688-3",
+      "dok:data:somb-2024-682",
+      "dok:data:kdd-2022-22-3218-4",
+      "data:prop-99-l-2013-2014",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-122-l-2009-2010"
+    ]
+  },
+  "79": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-2429-2",
+      "dok:data:kdd-2022-22-5998-3",
+      "dok:data:kdd-2022-22-6571-3",
+      "data:prop-110-l-2016-2017",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:somb-2018-3058",
+      "dok:data:somb-2014-3195"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-110-l-2016-2017",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:somb-2018-3058",
+      "dok:data:somb-2014-3195"
+    ]
+  },
+  "80": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-2470",
+      "dok:data:kdd-2024-24-1787",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2022-22-1407-2",
+      "dok:data:kdd-2020-20-3814-4",
+      "dok:data:kdd-2016-16-5378-3",
+      "data:prop-115-l-2024-2025"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2020-20-3814-4",
+      "dok:data:kdd-2016-16-5378-3",
+      "data:prop-115-l-2024-2025"
+    ]
+  },
+  "81": {
+    "updated_gold": [
+      "dok:data:kdd-2022-22-1011-3",
+      "dok:data:kdd-2024-24-4205-5",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:somb-2018-3058",
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-732-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-732-2"
+    ]
+  },
+  "82": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2015-15-3058-22",
+      "data:h-5-18-samfunnssikkerhet",
+      "dok:data:kdd-2015-15-4970-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "84": {
+    "updated_gold": [
+      "data:h-07-97-estetikk",
+      "dok:data:kdd-2023-23-5177",
+      "dok:data:kdd-2022-22-1719-2",
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2017-17-402-8",
+      "dok:data:somb-2015-561",
+      "dok:data:kdd-2020-20-6272-4"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2017-17-402-8",
+      "dok:data:somb-2015-561",
+      "dok:data:kdd-2020-20-6272-4"
+    ]
+  },
+  "85": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-5177",
+      "data:h-07-97-estetikk",
+      "dok:data:kdd-2019-19-3943-4",
+      "dok:data:kdd-2022-22-1719-2",
+      "data:h-50-93-skilt-reklame",
+      "dok:data:kdd-2017-17-402-8",
+      "dok:data:kdd-2022-22-4185-2"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-50-93-skilt-reklame",
+      "dok:data:kdd-2017-17-402-8",
+      "dok:data:kdd-2022-22-4185-2"
+    ]
+  },
+  "87": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2019-19-6163-2",
+      "data:ot-prp-45-2007-2008",
+      "data:lb-2004-11610",
+      "dok:data:kdd-2022-22-6368-4",
+      "data:h-8-15-avstandskrav"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "data:lb-2004-11610",
+      "dok:data:kdd-2022-22-6368-4",
+      "data:h-8-15-avstandskrav"
+    ]
+  },
+  "88": {
+    "updated_gold": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:sak10-id2922478",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:sak10-id3004551"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:sak10-id2922478",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:sak10-id3004551"
+    ]
+  },
+  "89": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-5639-2",
+      "data:hr-2017-1834-a",
+      "data:hr-2021-2201-a",
+      "data:prop-122-l-2009-2010",
+      "dok:data:kdd-2016-16-1798-2",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2016-16-1798-2",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "91": {
+    "updated_gold": [
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:sak10-id2917905",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2018-18-3013-2",
+      "data:rt-2010-291",
+      "dok:data:kdd-2015-15-3336-2"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2018-18-3013-2",
+      "data:rt-2010-291",
+      "dok:data:kdd-2015-15-3336-2"
+    ]
+  },
+  "92": {
+    "updated_gold": [
+      "dok:data:kdd-2014-14-1518",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2021-21-5812-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id650376"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id650376"
+    ]
+  },
+  "93": {
+    "updated_gold": [
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§12-4",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2022-22-5620-3"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2022-22-7365-2",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "lovkommentar:pbl§12-4",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2022-22-5620-3"
+    ]
+  },
+  "94": {
+    "updated_gold": [
+      "dok:data:kdd-2013-13-1048-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2014-14-1269-3",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2020-20-157-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2014-14-1269-3",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2020-20-157-2"
+    ]
+  },
+  "95": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-2527",
+      "dok:data:kdd-2022-22-5620-3",
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2018-18-1556-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2018-18-1556-2",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "96": {
+    "updated_gold": [
+      "dok:data:kdd-2013-13-1162-2",
+      "dok:data:somb-2011-3124",
+      "data:prop-64-l-2020-2021",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [
+      "dok:data:prop-64-l-2020-2021"
+    ],
+    "added": [
+      "data:prop-64-l-2020-2021",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "97": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2010-10-2102-3",
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2022-22-1943-2",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-524-2"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-524-2"
+    ]
+  },
+  "98": {
+    "updated_gold": [
+      "dok:data:kdd-2013-13-1048-2",
+      "dok:data:somb-2012-1175",
+      "dok:data:kdd-2015-15-1054-2",
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2018-18-3451-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2018-18-3451-2",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "99": {
+    "updated_gold": [
+      "dok:data:kdd-2023-23-5177",
+      "data:prop-110-l-2016-2017",
+      "dok:data:somb-2024-5496",
+      "lovkommentar:pbl§12-7"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:somb-2024-5496",
+      "lovkommentar:pbl§12-7"
+    ]
+  },
+  "100": {
+    "updated_gold": [
+      "data:h-03-01-ulovlighetsoppfoelging",
+      "dok:data:kdd-2008-08-2303-11",
+      "dok:data:somb-2018-4398",
+      "data:rt-2002-209",
+      "dok:data:kdd-2023-23-5218",
+      "dok:data:kdd-2024-24-183-4",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2023-23-5218",
+      "dok:data:kdd-2024-24-183-4",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "101": {
+    "updated_gold": [
+      "dok:data:somb-2022-6138",
+      "dok:data:kdd-2024-24-183-4",
+      "data:hr-2021-797-a",
+      "data:prop-99-l-2013-2014",
+      "data:lf-2024-88140",
+      "dok:data:somb-2022-5706"
+    ],
+    "removed": [
+      "dok:data:kdd-2023-23_1820"
+    ],
+    "added": [
+      "data:prop-99-l-2013-2014",
+      "data:lf-2024-88140",
+      "dok:data:somb-2022-5706"
+    ]
+  },
+  "102": {
+    "updated_gold": [
+      "dok:data:kdd-2019-19-1856-8",
+      "data:hr-2021-797-a",
+      "data:h-03-01-ulovlighetsoppfoelging",
+      "data:lb-2016-76112",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008"
+    ]
+  }
+}

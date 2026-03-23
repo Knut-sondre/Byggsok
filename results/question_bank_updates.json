@@ -1,0 +1,381 @@
+{
+  "1": {
+    "updated": [
+      "dok:data:kdd-2014-14-1799-1",
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:somb-2017-839",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-6331-4",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:somb-2017-839",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-6331-4",
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "2": {
+    "updated": [
+      "dok:data:somb-2018-4012",
+      "dok:data:somb-2011-2256",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
+      "lovkommentar:pbl§19-1",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§19-4"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
+      "lovkommentar:pbl§19-1",
+      "lovkommentar:pbl§19-2",
+      "lovkommentar:pbl§19-4"
+    ]
+  },
+  "3": {
+    "updated": [
+      "data:ot-prp-45-2007-2008",
+      "data:lb-2009-6346",
+      "data:h-1-10-byggesaksdelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "data:lb-2009-6346",
+      "data:h-1-10-byggesaksdelen"
+    ]
+  },
+  "4": {
+    "updated": [
+      "data:h-03-01-ulovlighetsoppfoelging",
+      "dok:data:kdd-2023-23-5218",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2008-08-2303-11",
+      "dok:data:somb-2023-2570"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-03-01-ulovlighetsoppfoelging",
+      "dok:data:kdd-2023-23-5218",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2008-08-2303-11",
+      "dok:data:somb-2023-2570"
+    ]
+  },
+  "5": {
+    "updated": [
+      "dok:data:somb-2018-4012",
+      "dok:data:somb-2014-3266",
+      "data:hr-2020-1869-a",
+      "lovkommentar:pbl§1-8",
+      "lovkommentar:pbl§19-2",
+      "data:la-2019-8060",
+      "data:la-2022-95573"
+    ],
+    "removed": [],
+    "added": [
+      "data:hr-2020-1869-a",
+      "lovkommentar:pbl§1-8",
+      "lovkommentar:pbl§19-2",
+      "data:la-2019-8060",
+      "data:la-2022-95573"
+    ]
+  },
+  "6": {
+    "updated": [
+      "data:prop-99-l-2013-2014",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2012-12-2853-2"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-99-l-2013-2014",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2012-12-2853-2"
+    ]
+  },
+  "7": {
+    "updated": [
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2012-12-1270-3",
+      "data:prop-122-l-2009-2010",
+      "data:prop-64-l-2020-2021"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-122-l-2009-2010",
+      "data:prop-64-l-2020-2021"
+    ]
+  },
+  "8": {
+    "updated": [
+      "dok:data:kdd-2021-21-808-3",
+      "dok:data:kdd-2017-17-1486-2",
+      "dok:data:kdd-2025-25-359-4",
+      "dok:data:kdd-2022-22-3756-2",
+      "dok:data:kdd-2017-17-4707-2"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2021-21-808-3",
+      "dok:data:kdd-2017-17-1486-2",
+      "dok:data:kdd-2025-25-359-4",
+      "dok:data:kdd-2022-22-3756-2",
+      "dok:data:kdd-2017-17-4707-2"
+    ]
+  },
+  "9": {
+    "updated": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id2922478",
+      "dok:data:kdd-2022-22-5620-3"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "dok:data:sak10-id2922478",
+      "dok:data:kdd-2022-22-5620-3"
+    ]
+  },
+  "10": {
+    "updated": [
+      "dok:data:kdd-2011-11-1426-3",
+      "dok:data:kdd-2015-15-3974-2",
+      "dok:data:kdd-2017-17-4707-2",
+      "dok:data:kdd-2017-17-4867-2",
+      "data:hr-2025-1840-a",
+      "data:lb-2010-40764",
+      "data:lg-2020-29681",
+      "dok:data:kdd-2019-19-3602-3"
+    ],
+    "removed": [],
+    "added": [
+      "data:hr-2025-1840-a",
+      "data:lb-2010-40764",
+      "data:lg-2020-29681",
+      "dok:data:kdd-2019-19-3602-3"
+    ]
+  },
+  "11": {
+    "updated": [
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:somb-2024-5496"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:somb-2024-5496"
+    ]
+  },
+  "12": {
+    "updated": [
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2023-23-2527",
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
+      "dok:data:sak10-id3077778"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-45-2007-2008",
+      "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
+      "dok:data:sak10-id3077778"
+    ]
+  },
+  "13": {
+    "updated": [
+      "data:prop-122-l-2009-2010",
+      "data:lb-2009-6346"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-122-l-2009-2010",
+      "data:lb-2009-6346"
+    ]
+  },
+  "14": {
+    "updated": [
+      "data:hr-2015-1092-a",
+      "lovkommentar:pbl§12-1",
+      "lovkommentar:pbl§12-3",
+      "data:rt-2000-1066",
+      "data:lb-2017-95137"
+    ],
+    "removed": [],
+    "added": [
+      "data:hr-2015-1092-a",
+      "lovkommentar:pbl§12-1",
+      "lovkommentar:pbl§12-3",
+      "data:rt-2000-1066",
+      "data:lb-2017-95137"
+    ]
+  },
+  "15": {
+    "updated": [
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2016-16-5325-2",
+      "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-5-18-samfunnssikkerhet",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "16": {
+    "updated": [
+      "data:prop-115-l-2024-2025",
+      "lovkommentar:pbl§12-7",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:hr-2021-953-a",
+      "data:hr-2021-2364-a"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-115-l-2024-2025",
+      "lovkommentar:pbl§12-7",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:hr-2021-953-a",
+      "data:hr-2021-2364-a"
+    ]
+  },
+  "17": {
+    "updated": [
+      "dok:data:somb-2014-3195",
+      "dok:data:kdd-2022-22-1011-3",
+      "dok:data:kdd-2023-23-2429-2",
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-5570-2",
+      "data:ot-prp-45-2007-2008"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-01-06-opparbeidelse",
+      "dok:data:kdd-2011-11-312-2",
+      "dok:data:kdd-2022-22-5570-2",
+      "data:ot-prp-45-2007-2008"
+    ]
+  },
+  "18": {
+    "updated": [
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:somb-2009-196",
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2022-22-734-2",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:somb-2009-196",
+      "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2022-22-734-2",
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "19": {
+    "updated": [
+      "data:lb-2020-19894",
+      "dok:data:kdd-2023-23-4274-3",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "data:lb-2020-19894",
+      "dok:data:kdd-2023-23-4274-3",
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "20": {
+    "updated": [
+      "dok:data:kdd-2023-23-3661-3",
+      "dok:data:kdd-2016-16-5523-2",
+      "data:prop-122-l-2009-2010",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:sak10-id2668778",
+      "data:h-1-10-byggesaksdelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:prop-122-l-2009-2010",
+      "data:ot-prp-45-2007-2008",
+      "dok:data:kdd-2016-16-1798-2",
+      "dok:data:sak10-id2668778",
+      "data:h-1-10-byggesaksdelen"
+    ]
+  },
+  "21": {
+    "updated": [
+      "data:h-1-10-byggesaksdelen",
+      "data:prop-99-l-2013-2014"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-1-10-byggesaksdelen",
+      "data:prop-99-l-2013-2014"
+    ]
+  },
+  "22": {
+    "updated": [
+      "data:hr-2020-1869-a",
+      "lovkommentar:pbl§11-7",
+      "dok:data:somb-2021-1831",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:t-2-09-plandelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:hr-2020-1869-a",
+      "lovkommentar:pbl§11-7",
+      "dok:data:somb-2021-1831",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:t-2-09-plandelen"
+    ]
+  },
+  "23": {
+    "updated": [
+      "data:h-5-18-samfunnssikkerhet",
+      "lovkommentar:pbl§11-8",
+      "lovkommentar:pbl§12-6",
+      "data:prop-169-l-2020-2021",
+      "data:t-2-09-plandelen"
+    ],
+    "removed": [],
+    "added": [
+      "data:h-5-18-samfunnssikkerhet",
+      "lovkommentar:pbl§11-8",
+      "lovkommentar:pbl§12-6",
+      "data:prop-169-l-2020-2021",
+      "data:t-2-09-plandelen"
+    ]
+  },
+  "24": {
+    "updated": [
+      "data:ot-prp-32-2007-2008-dispensasjon"
+    ],
+    "removed": [],
+    "added": [
+      "data:ot-prp-32-2007-2008-dispensasjon"
+    ]
+  }
+}
