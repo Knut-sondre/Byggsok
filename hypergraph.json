@@ -62,7 +62,7 @@
     "regulation_texts": 36,
     "preparatory_works": 9,
     "circulars": 21,
-    "hyperedges": 1461,
+    "hyperedges": 1462,
     "cross_refs_resolved": 116,
     "cross_refs_dropped": 126,
     "paragraph_index_sections": 795
@@ -87566,6 +87566,30 @@
       "concepts": [
         "begrep:boenhet",
         "begrep:vedlikehold"
+      ]
+    },
+    {
+      "id": "he:kdd:kdd-2017-17-4308-2",
+      "document": "dok:data:kdd-2017-17-4308-2",
+      "sections": [
+        {
+          "id": "lov:pbl§23-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        }
+      ],
+      "themes": [
+        "tema:ansvarsrett"
+      ],
+      "concepts": [
+        "begrep:tekniske-installasjoner"
       ]
     }
   ],
