@@ -168,10 +168,6 @@
     "raw_reference": "11/2454"
   },
   {
-    "from_document": "dok:data:kdd-2019-19-1277-2",
-    "raw_reference": "18/1851"
-  },
-  {
     "from_document": "dok:data:kdd-2019-19-1277-6",
     "raw_reference": "04/3942"
   },
@@ -189,10 +185,6 @@
   },
   {
     "from_document": "dok:data:kdd-2019-19-5385-3",
-    "raw_reference": "18/1851"
-  },
-  {
-    "from_document": "dok:data:kdd-2019-19-5385-3",
     "raw_reference": "93/835"
   },
   {
@@ -206,10 +198,6 @@
   {
     "from_document": "dok:data:kdd-2020-20-157-2",
     "raw_reference": "03/4636"
-  },
-  {
-    "from_document": "dok:data:kdd-2020-20-2620-2",
-    "raw_reference": "18/2389-2"
   },
   {
     "from_document": "dok:data:kdd-2020-20-2620-2",
@@ -276,10 +264,6 @@
     "raw_reference": "20/2798"
   },
   {
-    "from_document": "dok:data:kdd-2022-22-3218-4",
-    "raw_reference": "18/1449-2"
-  },
-  {
     "from_document": "dok:data:kdd-2022-22-3796-3",
     "raw_reference": "10/399"
   },
@@ -338,10 +322,6 @@
   {
     "from_document": "dok:data:kdd-2023-23-1820",
     "raw_reference": "20/1190-2"
-  },
-  {
-    "from_document": "dok:data:kdd-2023-23-2199-2",
-    "raw_reference": "18/2389"
   },
   {
     "from_document": "dok:data:kdd-2023-23-2210-2",
