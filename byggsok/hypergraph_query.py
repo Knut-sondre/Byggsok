@@ -2519,11 +2519,12 @@ class HypergraphQuery:
                     ", ".join(g["id"] for g in guidance_injected),
                 )
 
-        # ── KDD lovkommentar deterministic injection ──
-        # When a classified PBL plandel section has a KDD lovkommentar,
-        # inject it with the SAME relevance_score as its parent law section.
-        # This ensures the lovkommentar ranks alongside its § in the results
-        # and carries a text_snippet for proper attribution in the answer.
+        # ── KDD lovkommentar deterministic injection (bonus — outside limit) ──
+        # Lovkommentarer injiseres som BONUS-resultater utover limit.
+        # De teller ikke mot limit, slik at de aldri fortrenger gold docs
+        # eller andre organiske resultater. De sorteres inn etter score
+        # men fjerner ingen eksisterende resultater.
+        commentary_bonus: list[dict] = []
         if not disable_injection:
             from byggsok.classifier import (
                 _load_commentary_index, _load_commentary_text,
@@ -2565,19 +2566,20 @@ class HypergraphQuery:
                 commentary_text = _load_commentary_text("pbl", sec_num)
                 snippet = commentary_text[:8000] if commentary_text else ""
 
-                top.append({
+                commentary_bonus.append({
                     "id": doc_id,
                     "type": "commentary",
                     "label": f"KDD lovkommentar til PBL § {sec_num}",
                     "relevance_score": section_score,
                     "matched_sections": [sec_id],
                     "commentary_injected": True,
+                    "bonus": True,
                     "text_snippet": snippet,
                     "url": "https://www.regjeringen.no/no/dokumenter/lovkommentar-til-plandelen-av-plan-og-bygningsloven-2022/id2904210/",
                     "year": 2022,
                 })
                 logger.info(
-                    "Lovkommentar-injeksjon: %s (score=%d, snippet=%d tegn)",
+                    "Lovkommentar-injeksjon (bonus): %s (score=%d, snippet=%d tegn)",
                     doc_id, section_score, len(snippet),
                 )
 
@@ -2610,6 +2612,17 @@ class HypergraphQuery:
                     r["bm25_rerank_bonus"] = bonus
             top.sort(key=lambda d: d["relevance_score"], reverse=True)
 
+        # ── Append commentary bonus AFTER all limit-respecting logic ──
+        # Commentary docs are appended at the END of the result list,
+        # after all organic results. This ensures they never displace
+        # gold docs when callers use top[:limit]. They are still
+        # available for callers who want them (e.g. for context).
+        if commentary_bonus:
+            commentary_bonus.sort(
+                key=lambda d: d["relevance_score"], reverse=True,
+            )
+            top = top + commentary_bonus
+
         if top_n_full_content > 0:
             self.enrich_with_full_content(
                 top, top_n_full_content, mid_n_snippets, max_content_chars,
@@ -2619,9 +2632,10 @@ class HypergraphQuery:
 
         logger.info(
             "Broad: %d graf + %d tekst + %d bm25 + %d hierarki → %d unike → "
-            "%d etter cutoff (score %d–%d)",
+            "%d etter cutoff + %d bonus commentary (score %d–%d)",
             len(graph_ranked), len(text_ranked), len(bm25_ranked),
-            len(hierarchy_ranked), len(doc_meta), len(top),
+            len(hierarchy_ranked), len(doc_meta), len(top) - len(commentary_bonus),
+            len(commentary_bonus),
             top[0]["relevance_score"] if top else 0,
             top[-1]["relevance_score"] if top else 0,
         )
