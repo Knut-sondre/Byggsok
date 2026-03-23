@@ -673,6 +673,35 @@ Eckhoff-diversitetsinjeksjon
 7. Logg til results.jsonl → gjenta
 ```
 
+### Gold doc kvalitetskontroll
+
+Etter endringer i gold docs-lister, kjør **alltid** denne prosedyren:
+
+```bash
+# 1. Verifiser at alle gold docs finnes i grafen
+python scripts/verify_gold_docs.py
+
+# 2. Kjør benchmark for å se recall-effekt
+python tests/test_broad_benchmark.py
+
+# 3. Kjør refresh-rapport for å se nye kandidater
+python scripts/refresh_gold_docs.py --summary
+```
+
+**Ved tillegg av nye gold docs — manuell vurdering er OBLIGATORISK:**
+
+1. Les dokumentets faktiske innhold (tittel + snippet), ikke bare score
+2. Sjekk: adresserer dokumentet **direkte** spørsmålets juridiske tema?
+3. Sjekk: finnes noden faktisk i grafen? (`hq.node(doc_id)`)
+4. **ALDRI** legg til basert kun på søkescore — høy score ≠ relevant innhold
+5. **ALDRI** legg til lovkommentar-noder (`lovkommentar:*`) — de eksisterer
+   ikke som graf-noder og vil bare trekke ned recall
+
+Verktøy for manuell vurdering:
+- `scripts/review_gold_docs.py --case N` — viser spørsmål + kandidater med innhold
+- `scripts/verify_gold_docs.py` — verifiserer at alle gold docs eksisterer
+- `scripts/apply_manual_gold_updates.py` — mal for dokumenterte beslutninger
+
 ### Nøkkelfiler
 
 | Fil | Rolle |
@@ -681,5 +710,7 @@ Eckhoff-diversitetsinjeksjon
 | `results.jsonl` | Append-only eksperimentlogg (ucommittet) |
 | `scripts/diagnose_hypergraph.py` | Metrikk-måling med Eckhoff-dekning |
 | `scripts/build_hypergraph.py` | Rebuild hypergraf |
-| `tests/test_broad_benchmark.py` | Søke-benchmark (20 cases inkl. 5 Eckhoff) |
+| `tests/test_broad_benchmark.py` | Søke-benchmark (103 cases) |
+| `scripts/verify_gold_docs.py` | Verifiser gold docs gyldighet |
+| `scripts/review_gold_docs.py` | Manuell vurdering av gold doc-kandidater |
 | `byggsok/hypergraph_query.py` | Query-engine med Eckhoff-vekting + injeksjon |
