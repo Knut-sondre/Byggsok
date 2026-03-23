@@ -2364,10 +2364,11 @@ class HypergraphQuery:
         top = results[:cutoff]
 
         # ── Section-balanced injection ──
-        # Uses expanded_ids (including hierarchy sections) so that
-        # implementing regulation sections also get balanced coverage.
+        # Only balance across core + hierarchy sections, NOT signal-word
+        # or sub-node expansions. Balancing 50+ bokstav-noder causes
+        # massive injection that displaces high-scoring relevant docs.
         _MIN_PER_SECTION = 3
-        balance_sections = expanded_ids if len(expanded_ids) > 1 else section_ids
+        balance_sections = section_ids + hierarchy_added if len(section_ids) > 1 else section_ids
         if len(balance_sections) > 1 and not disable_injection:
             top_ids = {self._dedup_key(r["id"]) for r in top}
             injected: list[dict] = []

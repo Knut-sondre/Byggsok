@@ -582,6 +582,41 @@ type kontekst-berikelse:
 - Prop. 115 L: +1 forarbeid med koblinger til endrede §§. Viktig
   for kap 11, 12, 19 (kommuneplan, reguleringsplan, dispensasjon)
 
+### P11. Evaluér section-balanced injection [NY — PRIORITERT]
+
+Section-balanced injection i `resolve_question_broad()` (linje ~2366-2401)
+kan kaste ut høyt-scorende dokumenter (KDD, rettspraksis, etc.) for å
+gjøre plass til lavt-scorende dokumenter fra underrepresenterte §§.
+
+**Bakgrunn:** Logikken krever ≥3 docs per § i `balance_sections`. Hvis
+en § har <3 treff i toppen, injiseres lavt-rangerte kandidater — og
+de lavest-scorende topp-dokumentene kastes ut (uavhengig av type).
+Etter fiksen i sesjon X er `balance_sections` begrenset til
+`section_ids + hierarchy_added` (3-6 §§), men logikken kan fortsatt
+skade resultatene.
+
+**Problemet er dokumenttype-agnostisk:** Alle typer (KDD, rettspraksis,
+rundskriv, veiledning) er like utsatt. En høyt-scoret KDD-uttalelse kan
+kastes for en lavt-scoret DiBK-veiledning.
+
+**Oppgave:** Kjør forbedringsloopen (eksperiment-syklusen) for å måle
+om vi får bedre treff på gold docs med justert/fjernet balanseringslogikk:
+
+1. Mål baseline: `python tests/test_broad_benchmark.py` — noter recall
+   og rangering av gold docs
+2. **Eksperiment A**: Fjern section-balanced injection helt
+   (`disable_injection`-lignende) → mål recall
+3. **Eksperiment B**: Senk `_MIN_PER_SECTION` fra 3 til 1 → mål recall
+4. **Eksperiment C**: Behold injeksjon men ALDRI kast ut docs med
+   score > median → mål recall
+5. Sammenlign alle tre mot baseline → velg beste variant
+6. Verifiser med Eckhoff-benchmark: `python scripts/eckhoff_judge.py`
+
+**Hypotese:** Balanseringslogikken ble designet for å sikre bredde,
+men Eckhoff-diversitetsinjeksjonen (linje ~2403-2440) håndterer allerede
+bredde på kildetypnivå. Section-balansering kan være overflødig og
+skadelig.
+
 ## Lessons learned (sesjon 15-31)
 
 1. Veiledning kan måtte splittes per bokstav for §§ med bokstav-struktur
