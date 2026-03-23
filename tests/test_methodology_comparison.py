@@ -40,12 +40,13 @@ COMPARISON_CASES = [
         "themes": ["bortfall-av-tillatelse"],
         "keywords": ["bortfall", "tillatelse", "tre år"],
         "gold_docs": [
-            "dok:data:kdd-2011-11-1426-3",   # Om bortfall og ferdigattest
-            "dok:data:kdd-2015-15-3974-2",   # Om bortfall og omgjøring
-            "dok:data:kdd-2017-17-4707-2",   # Bortfall pga ikke igangsatt
-            "data:hr-2025-1840-a",           # HR: Sande-saken — bortfall ved svak fremdrift
-            "data:lb-2010-40764",            # LG: bortfall — manglende underretning
-            "data:lg-2020-29681",            # LG: bortfall — suspensjon av frist
+            "dok:data:kdd-2011-11-1426-3",
+            "dok:data:kdd-2015-15-3974-2",
+            "dok:data:kdd-2017-17-4707-2",
+            "data:hr-2025-1840-a",
+            "data:lb-2010-40764",
+            "data:lg-2020-29681",
+            "dok:data:kdd-2019-19-3602-3",
         ],
         "description": "Bortfall av tillatelse — direkte match",
     },
@@ -57,8 +58,10 @@ COMPARISON_CASES = [
         "themes": ["unntak-soknadsplikt"],
         "keywords": ["lekestue", "platting", "bygge", "søknadsplikt"],
         "gold_docs": [
-            "dok:data:kdd-2014-14-1518-7",   # Unnta mindre tiltak fra søknadsplikt
-            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger i byggesaksdelen (§20-5)
+            "dok:data:kdd-2014-14-1518-7",
+            "data:prop-99-l-2013-2014",
+            "dok:data:kdd-2017-17-1339-2",
+            "dok:data:kdd-2022-22-6368-4",
         ],
         "description": "Hverdagsspråk → juridisk: unntak fra søknadsplikt",
     },
@@ -70,11 +73,13 @@ COMPARISON_CASES = [
         "themes": ["infrastruktur-tilknytning"],
         "keywords": ["vann", "avløp", "tilknytning", "nekte"],
         "gold_docs": [
-            "dok:data:somb-2014-3195",       # Krav om privatrettslig sikret VA-tilknytning
-            "dok:data:kdd-2022-22-1011-3",   # Bygningsmyndighetenes adgang §21-4/27-1/27-2
-            "dok:data:kdd-2023-23-2429-2",   # Krav til VA ved fradeling
-            "dok:data:kdd-2018-18-2389-2",   # Vannforsyning og slokkevann
-            "data:h-01-06-opparbeidelse",    # Rundskriv: opparbeidingsreglene §67/§27
+            "dok:data:somb-2014-3195",
+            "dok:data:kdd-2022-22-1011-3",
+            "dok:data:kdd-2023-23-2429-2",
+            "dok:data:kdd-2018-18-2389-2",
+            "data:h-01-06-opparbeidelse",
+            "dok:data:kdd-2011-11-312-2",
+            "dok:data:kdd-2022-22-5570-2",
         ],
         "description": "Privatrett vs offentlig rett — VA-tilknytning",
     },
@@ -98,13 +103,14 @@ COMPARISON_CASES = [
         "themes": ["strandsone", "dispensasjon"],
         "keywords": ["dispensasjon", "strandsone", "bygge"],
         "gold_docs": [
-            "dok:data:somb-2018-4012",       # Manglende dispensasjonssøknad strandsone
-            "dok:data:somb-2011-2256",       # Dispensasjon uten dispensasjonssøknad
-            "dok:data:somb-2014-3266",       # Gulen kommunes strandsone-praksis
-            "data:hr-2020-1869-a",           # HR: strandsone LNF-formål
-            "data:ot-prp-32-2007-2008-dispensasjon",  # Forarbeid: dispensasjonsreglene
-            "dok:data:kdd-2024-24-3279",     # KDD: dispensasjon 100-metersbeltet VA-anlegg
-            "data:lb-2024-8424",             # LG: brygge Bærum — dispensasjon nedbygget strandsone
+            "dok:data:somb-2018-4012",
+            "dok:data:somb-2011-2256",
+            "dok:data:somb-2014-3266",
+            "data:hr-2020-1869-a",
+            "data:ot-prp-32-2007-2008-dispensasjon",
+            "dok:data:kdd-2024-24-3279",
+            "data:lb-2024-8424",
+            "lovkommentar:pbl§1-8",
         ],
         "description": "Strandsone + dispensasjon — sammensatt spørsmål",
     },
@@ -116,8 +122,10 @@ COMPARISON_CASES = [
         "themes": ["tiltaksklasse", "ansvarsrett"],
         "keywords": ["snekker", "kvalifikasjon", "klasse", "tiltaksklasse"],
         "gold_docs": [
-            "dok:data:kdd-2023-23-3661-3",   # Selvbygger SAK10 §6-8
-            "dok:data:kdd-2016-16-5523-2",   # Sentral godkjenning
+            "dok:data:kdd-2023-23-3661-3",
+            "dok:data:kdd-2016-16-5523-2",
+            "data:prop-122-l-2009-2010",
+            "data:hr-2017-1834-a",
         ],
         "description": "Dialektisk → tiltaksklasse/ansvarsrett",
     },
@@ -159,10 +167,12 @@ COMPARISON_CASES = [
         "themes": ["avstand-hovedregel"],
         "keywords": ["gjerde", "nabo", "høyde", "avstand"],
         "gold_docs": [
-            "data:h-8-15-avstandskrav",              # Rundskriv: §29-4 plassering, høyde, avstand
-            "dok:data:kdd-2019-19-6163-2",           # §29-4 avstandskrav tilbygg
-            "dok:data:kdd-2024-24-2387",             # §29-4 måling avstand nabogrense
-            "dok:data:kdd-2020-20-281-2",            # §29-4 avstandskrav
+            "data:h-8-15-avstandskrav",
+            "dok:data:kdd-2019-19-6163-2",
+            "dok:data:kdd-2024-24-2387",
+            "dok:data:kdd-2020-20-281-2",
+            "data:lf-2012-071027",
+            "dok:data:kdd-2022-22-6331-4",
         ],
         "description": "Scenariobeskrivelse → avstandskrav",
     },
