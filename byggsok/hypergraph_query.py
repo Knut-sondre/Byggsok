@@ -1288,8 +1288,9 @@ class HypergraphQuery:
                     if is_compiled_forarbeid:
                         # Per-§ compiled files: use full content directly
                         # (already §-specific, no extraction needed)
+                        # Higher limit (15k) since these are curated per-§ texts
                         result["full_content"] = self._smart_tier1(
-                            full_text, max_content_chars,
+                            full_text, max(max_content_chars, 15000),
                         )
                         result.pop("text_snippet", None)
                     elif is_forarbeid and _section_nums:
