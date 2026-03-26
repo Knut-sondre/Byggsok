@@ -1784,6 +1784,10 @@ def _load_valid_sections() -> dict[str, set[str]]:
 
     Returns dict mapping law_id → set of valid section numbers,
     e.g. {"pbl": {"1-1", "1-2", ...}, "sak10": {"1-1", ...}, ...}
+
+    Also includes bokstav-level sub-section IDs (e.g. "20-1-d") from
+    _BOKSTAV_CONFIGS so that forarbeider split by letter can reference
+    their specific sub-node.
     """
     global _VALID_SECTIONS
     if _VALID_SECTIONS is not None:
@@ -1800,6 +1804,15 @@ def _load_valid_sections() -> dict[str, set[str]]:
                 sections.add(sec_num)
         _VALID_SECTIONS[law_id] = sections
         # Don't log here — this is called early and would be noisy
+
+    # Add bokstav-level sub-section IDs from _BOKSTAV_CONFIGS
+    for config in _BOKSTAV_CONFIGS:
+        law = config["law"]
+        section = config["section"]
+        labels = config.get("labels", {})
+        if law in _VALID_SECTIONS:
+            for letter in labels:
+                _VALID_SECTIONS[law].add(f"{section}-{letter}")
 
     return _VALID_SECTIONS
 
