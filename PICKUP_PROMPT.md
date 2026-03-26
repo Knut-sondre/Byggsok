@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 35 - P7 integrasjon ferdig, arealformål i classifier.py
+# Pickup-prompt: Sesjon 36 - Eckhoff-retrieval forbedret, forarbeid-splitting oppskrift
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -117,6 +117,19 @@ Alle YAML-filer validert programmatisk.
 - `include_arealformaal=True` som default, kan slås av
 - `detailed=True/False` for full hierarki vs bare hovedformålsnavn
 - Cacher YAML-filer etter første lesing
+
+### Eckhoff-retrieval forbedret (sesjon 36)
+Recall 84.2% → 86.9% (+2.7%, netto +11 gold docs) via tre endringer:
+1. **Text-søk cache utvidet** til court_ruling, preparatory_work, circular
+   (IKKE preparatory_work_compiled — 135 filer flommer resultater)
+2. **Parent Eckhoff-injeksjon** — når bokstav-noder klassifiseres,
+   søk foreldrens kanter etter forarbeider/rettspraksis for
+   Eckhoff-diversitetsinjeksjon (fallback-pool, påvirker ikke rangering)
+3. **Fjernet skadelig parent-ekspansjon** i graftraversering som ga
+   -5% regresjon (brede §§ med 175+ docs flommet alle kanaler)
+
+Prop. 64 L (hyblifisering) finnes nå på rang 14 for bruksendrings-spørsmål.
+Permanent fix: splitt compiled forarbeider til bokstav-filer (se P12).
 
 ### Gjenstående problemer
 1. **TEK17 sub-noder mangler dokumentklassifisering** — 121 av 169
@@ -555,7 +568,7 @@ type kontekst-berikelse:
 | tasks/tagging-oppskrift.md | Komplett tagging-oppskrift for alle 6 kildetyper (NY) |
 | scripts/build_hypergraph.py | _BOKSTAV_CONFIGS + generalisert splitting (MÅ OPPDATERES) |
 | scripts/enrich_metadata_2bc.py | Metadata-berikelse for rettspraksis/forarbeider/rundskriv |
-| byggsok/hypergraph_query.py | Guidance-injeksjon (generalisert) |
+| byggsok/hypergraph_query.py | Guidance-injeksjon + parent Eckhoff-injeksjon (sesjon 36) |
 | byggsok/classifier.py | _load_guidance_text() + read_section_texts() (MÅ OPPDATERES) |
 | data/FRONTMATTER_TEMPLATES.md | Frontmatter-standard for alle dokumenttyper |
 | data/incoming/dibk-sak10/ | 101 rå veiledningsfiler (MASTER) |
@@ -574,6 +587,7 @@ type kontekst-berikelse:
 - Eckhoff snittdybde: 3.25
 - §§ med >=3 kildetyper: 302 (61.8%)
 - Bokstav-mapping: 329 spesifikke, 501 gen (39 filer)
+- Broad benchmark recall: **86.9%** (353/406 gold docs, sesjon 36)
 
 ### Forventet effekt av nye rettskilder
 - Lovkommentar plandelen: +95 paragrafer med ny kildetype (lovkommentar),
@@ -617,7 +631,110 @@ men Eckhoff-diversitetsinjeksjonen (linje ~2403-2440) håndterer allerede
 bredde på kildetypnivå. Section-balansering kan være overflødig og
 skadelig.
 
-## Lessons learned (sesjon 15-31)
+### P12. Splitt compiled forarbeider til bokstav-nivå [NY — MANUELL OPPGAVE]
+
+Compiled forarbeider (f.eks. `forarbeid-pbl-20-1`) er koblet til
+foreldreparagrafen (`lov:pbl§20-1`) men inneholder bokstav-spesifikt
+innhold (hyblifisering → bokstav d, hovedombygging → bokstav n). Når
+brukeren søker på en spesifikk bokstav (f.eks. `lov:pbl§20-1-d`),
+finner ikke graftraversering disse forarbeidene.
+
+**Løst midlertidig** med parent Eckhoff-injeksjon (sesjon 36), men
+splitting til bokstav-filer er den rene, permanente løsningen.
+
+**Oppskrift for manuell splitting (gjøres av Claude i chatten):**
+
+1. **Identifiser kandidater** — finn compiled forarbeider koblet til
+   §§ med bokstav-subnoder:
+   ```bash
+   python3 -c "
+   from byggsok.hypergraph_query import HypergraphQuery
+   hg = HypergraphQuery()
+   for node in hg._nodes_by_type.get('preparatory_work_compiled', []):
+       edge = hg._edges_by_doc.get(node['id'])
+       if not edge: continue
+       for sec in edge.get('sections', []):
+           sec_id = sec['id'] if isinstance(sec, dict) else sec
+           sec_node = hg._nodes_by_id.get(sec_id, {})
+           subs = sec_node.get('sub_nodes', [])
+           if len(subs) > 3 and sec_id == f'lov:{node[\"id\"].split(\"forarbeid-\")[1].replace(\"-\",\"§\",1)}':
+               print(f'{node[\"id\"]} → {sec_id} ({len(subs)} bokstaver)')
+   "
+   ```
+   Kandidater er filer der forarbeidet handler OM paragrafen den er
+   koblet til (f.eks. `forarbeid-pbl-20-1` → `lov:pbl§20-1`), IKKE
+   filer som bare refererer til den.
+
+2. **Les filen og identifiser bokstav-seksjoner** — for hver kandidat:
+   ```bash
+   cat data/forarbeider/per-paragraf/pbl-20-1.md
+   ```
+   Se etter overskrifter/innhold som handler om spesifikke bokstaver.
+   F.eks. i `pbl-20-1.md`:
+   - Hyblifisering/bruksendring → bokstav **d** (linje 148-174)
+   - Hovedombygging → bokstav **n** (linje 66-146)
+   - Generelle tolkningsbidrag → **gen** (resten)
+
+3. **Opprett bokstav-filer** — splitt innholdet:
+   ```
+   data/forarbeider/per-paragraf/pbl-20-1-d.md  ← hyblifisering
+   data/forarbeider/per-paragraf/pbl-20-1-n.md  ← hovedombygging
+   data/forarbeider/per-paragraf/pbl-20-1.md    ← beholder generelt
+   ```
+   Hver bokstav-fil får frontmatter med `section: pbl§20-1-d` (ikke
+   bare `pbl§20-1`). Kopier `sources:`-listen fra originalen, men ta
+   bare med de kildene som faktisk omtaler det bokstav-spesifikke.
+
+4. **Frontmatter-mal for bokstav-fil:**
+   ```yaml
+   ---
+   id: forarbeid-pbl-20-1-d
+   type: forarbeid-kompilert
+   section: pbl§20-1-d
+   title: "Forarbeider til PBL § 20-1 bokstav d - Bruksendring"
+   sources:
+     - id: prop-64-l-2020-2021
+       short_title: "Prop. 64 L (2020-2021)"
+       date: "2021-03-19"
+       document_type: prop-l
+       t_count: 4
+   ---
+   ```
+
+5. **Oppdater build_hypergraph.py** — `process_forarbeider_compiled()`
+   må gjenkjenne bokstav-seksjoner (`pbl§20-1-d`) og koble til riktig
+   sub-node. Sannsynligvis fungerer dette allerede hvis `section:`
+   i frontmatter matcher en eksisterende sub-node ID.
+
+6. **Rebuild og verifiser:**
+   ```bash
+   python scripts/build_hypergraph.py
+   python3 -c "
+   from byggsok.hypergraph_query import HypergraphQuery
+   hg = HypergraphQuery()
+   # Sjekk at ny node finnes under riktig bokstav
+   for e in hg._edges_by_section.get('lov:pbl§20-1-d', []):
+       if 'forarbeid' in e['document']:
+           print(f'FUNNET: {e[\"document\"]}')
+   "
+   python tests/test_broad_benchmark.py  # recall skal ikke gå ned
+   ```
+
+7. **Fjern duplikat-innhold fra originalen** — etter splitting, fjern
+   de bokstav-spesifikke seksjonene fra `pbl-20-1.md` så innholdet
+   ikke finnes to steder.
+
+**Prioriterte filer å splitte:**
+| Fil | § | Bokstaver med eget innhold |
+|-----|---|---------------------------|
+| `pbl-20-1.md` | §20-1 (15 bokstaver) | d (bruksendring), n (hovedombygging) |
+| `sak10-4-1.md` | §4-1 (7 bokstaver) | Sjekk — trolig a-f spesifikt |
+
+**NB:** De fleste compiled forarbeider trenger IKKE splitting — de
+handler om én spesifikk § og har ikke bokstav-differensiert innhold.
+Start med `pbl-20-1.md` som er den tydeligste kandidaten.
+
+## Lessons learned (sesjon 15-36)
 
 1. Veiledning kan måtte splittes per bokstav for §§ med bokstav-struktur
 2. Graf-traversering > keyword-matching for å finne guidance
@@ -633,4 +750,7 @@ skadelig.
 12. Kildefiler bør matche hypergrafens granularitet
 13. _meta.yaml > per-fil frontmatter for sub-noder
 14. _index.yaml er verdifull for nye kilder - Gir strukturert mapping mellom filer og paragrafer uten å kreve frontmatter i hver fil. Kan brukes av build_hypergraph.py som alternativ til per-fil frontmatter.
+15. Utvidelse av text-search cache til preparatory_work_compiled flommer resultater — 135 filer matcher for bredt på keywords. Ekskluder compiled fra cache/text-search.
+16. Parent-ekspansjon i graftraversering er farlig — brede §§ (f.eks. §20-1 med 175 docs) flommer alle kanaler. Bruk heller Eckhoff-injeksjon med parent-pool for målrettet tilgang.
+17. Data-nivå splitting > kode-hacks — å splitte forarbeider til bokstav-filer er enklere og mer robust enn parent-expansion, cache-utvidelser, eller injection-pool i koden.
 ```
