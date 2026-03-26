@@ -727,13 +727,13 @@ class HypergraphQuery:
         # Build corpus: label repeated 3× for boosting + snippet + full text
         # Include all Eckhoff source types so BM25 can find court rulings,
         # preparatory works and circulars — not just KDD/sivilombudet.
-        _BM25_TYPES = ("document", "court_ruling", "preparatory_work", "circular")
+        _BM25_TYPES = ("document", "court_ruling", "preparatory_work", "preparatory_work_compiled", "circular")
 
         # Build doc_id → themes mapping from hyperedges for Eckhoff sources.
         # Themes like "strandsone", "dispensasjon" help BM25 match specific
         # queries without adding full text (which causes broad vocabulary
         # matching and displaces gold docs — see tasks/lessons.md).
-        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "circular"}
+        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "preparatory_work_compiled", "circular"}
 
         # Pre-load conclusions from forarbeider source files for BM25.
         # Conclusions are curated legal findings (11-90 per doc) that give
@@ -1281,10 +1281,18 @@ class HypergraphQuery:
 
         for i, result in enumerate(results):
             is_forarbeid = result.get("type") == "preparatory_work"
+            is_compiled_forarbeid = result.get("type") == "preparatory_work_compiled"
             if i < top_n:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
-                    if is_forarbeid and _section_nums:
+                    if is_compiled_forarbeid:
+                        # Per-§ compiled files: use full content directly
+                        # (already §-specific, no extraction needed)
+                        result["full_content"] = self._smart_tier1(
+                            full_text, max_content_chars,
+                        )
+                        result.pop("text_snippet", None)
+                    elif is_forarbeid and _section_nums:
                         bc = self._build_forarbeid_bc_content(
                             result["id"], full_text, _section_nums, max_chars=3000,
                         )
@@ -2038,7 +2046,7 @@ class HypergraphQuery:
         ]
 
         # All searchable node types (documents + other Eckhoff source types)
-        _SEARCHABLE_TYPES = ("document", "court_ruling", "preparatory_work", "circular")
+        _SEARCHABLE_TYPES = ("document", "court_ruling", "preparatory_work", "preparatory_work_compiled", "circular")
 
         text_ranked: list[tuple[str, float]] = []
         if para_patterns or kw_patterns:
@@ -2203,6 +2211,7 @@ class HypergraphQuery:
         _ECKHOFF_BOOST: dict[str, float] = {
             "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
             "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen (økt fra 0.010)
+            "preparatory_work_compiled": 0.012,  # Per-§ kompilerte forarbeider
             "circular": 0.008,           # Rundskriv — praktisk veiledning (økt fra 0.005)
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
@@ -2405,18 +2414,26 @@ class HypergraphQuery:
         # For each missing source type, inject the best candidate.
         # Skipped when disable_injection=True (used by eckhoff_judge.py
         # to measure the graph's organic diversity).
-        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "circular"}
+        _ECKHOFF_INJECT_TYPES = {"court_ruling", "preparatory_work", "circular"}
+        # preparatory_work_compiled counts as preparatory_work for diversity
+        _TYPE_NORMALIZE = {"preparatory_work_compiled": "preparatory_work"}
         top_ids = {self._dedup_key(r["id"]) for r in top}
-        top_types = {r.get("type") for r in top}
+        top_types_normalized = {
+            _TYPE_NORMALIZE.get(r.get("type"), r.get("type")) for r in top
+        }
         eckhoff_injected: list[dict] = []
         if not disable_injection:
-            for etype in _ECKHOFF_TYPES:
-                if etype in top_types:
+            for etype in _ECKHOFF_INJECT_TYPES:
+                if etype in top_types_normalized:
                     continue
-                # Find best candidate of this type from all results
+                # Find best candidate of this type from all results.
+                # For preparatory_work, also search preparatory_work_compiled.
+                _match_types = {etype}
+                if etype == "preparatory_work":
+                    _match_types.add("preparatory_work_compiled")
                 candidates = [
                     r for r in results
-                    if r.get("type") == etype
+                    if r.get("type") in _match_types
                     and self._dedup_key(r["id"]) not in top_ids
                 ]
                 if candidates:
@@ -2427,6 +2444,7 @@ class HypergraphQuery:
                         "Eckhoff-injeksjon: %s → %s (score=%d)",
                         etype, best["id"], best.get("relevance_score", 0),
                     )
+        _ECKHOFF_TYPES = {"court_ruling", "preparatory_work", "preparatory_work_compiled", "circular"}
         if eckhoff_injected:
             # Make room by removing lowest-scoring non-injected docs
             while len(top) + len(eckhoff_injected) > limit:

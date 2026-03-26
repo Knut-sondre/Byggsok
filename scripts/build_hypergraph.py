@@ -29,6 +29,7 @@ FRONTMATTER_TYPE_TO_NODE_TYPE = {
     "lov": "law_text",
     "forskrift": "regulation_text",
     "forarbeid": "preparatory_work",
+    "forarbeid-kompilert": "preparatory_work_compiled",
     "rundskriv": "circular",
     "veiledning": "guidance",
     "temaveileder": "topic_guide",
@@ -40,7 +41,7 @@ FRONTMATTER_TYPE_TO_NODE_TYPE = {
 DATA_SCAN_DIRS = [
     DATA_DIR / "lov",
     DATA_DIR / "forskrift",
-    DATA_DIR / "forarbeider",
+    DATA_DIR / "forarbeider",  # rglob also picks up per-paragraf/ subdirectory
     DATA_DIR / "rundskriv",
     DATA_DIR / "rettspraksis",
     # DiBK-veiledninger handled by process_veiledning() — not scanned generically
@@ -1246,7 +1247,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             section_ids = _resolve_related_to_section_ids(all_refs)
 
             # Parse §-references from body text for rettspraksis, forarbeider and veiledning
-            if fm_type in ("rettspraksis", "forarbeid", "veiledning"):
+            if fm_type in ("rettspraksis", "forarbeid", "forarbeid-kompilert", "veiledning"):
                 text_refs = _extract_document_section_refs(body)
                 existing = set(section_ids)
                 added_from_text = 0
@@ -1263,7 +1264,7 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
                 relation = "hjemmel"
             elif fm_type == "forskrift":
                 relation = "utfyller"
-            elif fm_type == "forarbeid":
+            elif fm_type in ("forarbeid", "forarbeid-kompilert"):
                 relation = "forarbeid-til"
             elif fm_type == "rundskriv":
                 relation = "veileder"
@@ -1298,6 +1299,18 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
             elif fm_type == "forarbeid":
                 nodes[doc_id]["document_type"] = fm.get("document_type", "")
                 nodes[doc_id]["parliament_session"] = fm.get("parliament_session", "")
+            elif fm_type == "forarbeid-kompilert":
+                # Store source document IDs for provenance tracking
+                sources_raw = fm.get("sources", []) or []
+                if isinstance(sources_raw, list):
+                    source_ids = [
+                        s["id"] if isinstance(s, dict) else str(s)
+                        for s in sources_raw
+                    ]
+                else:
+                    source_ids = []
+                nodes[doc_id]["source_document_ids"] = source_ids
+                nodes[doc_id]["section_id"] = fm.get("section", "")
             elif fm_type == "rettspraksis":
                 nodes[doc_id]["court"] = fm.get("court", "")
                 nodes[doc_id]["reference"] = fm.get("reference", "")
@@ -1318,10 +1331,10 @@ def process_data_tree(scan_dirs: list[Path], nodes: dict, hyperedges: list):
 
             # Build theme node IDs from topics
             theme_ids_raw = []
-            if fm_type in ("rettspraksis", "rundskriv", "forarbeid", "veiledning"):
+            if fm_type in ("rettspraksis", "rundskriv", "forarbeid", "forarbeid-kompilert", "veiledning"):
                 seen_themes = set()
                 for topic in (fm.get("topics", []) or []):
-                    if fm_type in ("rundskriv", "forarbeid", "veiledning"):
+                    if fm_type in ("rundskriv", "forarbeid", "forarbeid-kompilert", "veiledning"):
                         tid = KDD_TOPIC_TO_THEME.get(topic)
                         if tid is None:
                             continue
