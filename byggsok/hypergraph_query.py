@@ -687,7 +687,11 @@ class HypergraphQuery:
         """
         base = Path(__file__).resolve().parent.parent
         cache: dict[str, str] = {}
-        for node_type in ("document",):
+        _SEARCHABLE_TYPES = (
+            "document", "court_ruling", "preparatory_work",
+            "preparatory_work_compiled", "circular",
+        )
+        for node_type in _SEARCHABLE_TYPES:
             for node in self._nodes_by_type.get(node_type, []):
                 content_path = node.get("content_path")
                 if not content_path:
@@ -1455,12 +1459,13 @@ class HypergraphQuery:
         Section tiering (L12): When section_categories is provided, overlap
         scoring weights sections by how they entered the search set:
         - core (user's input §§): 1.5× (boosted)
+        - parent (parent of a bokstav-node): 1.2× (slightly boosted)
         - hierarchy (implementing regulation): 1.0× (baseline)
         - subnode (bokstav-expansion): 1.0× (baseline)
         - signal (signal-word-matched): 0.5× (demoted)
         - unclassified: 1.0× (baseline)
         These weights are multiplied by *3 in the final score formula,
-        giving effective contributions of 4.5/3.0/3.0/1.5/3.0 per section.
+        giving effective contributions of 4.5/3.6/3.0/3.0/1.5/3.0 per section.
         Ratio core:signal = 3:1.
 
         Optional keyword supplement: searches document labels and text_snippets
@@ -1558,10 +1563,13 @@ class HypergraphQuery:
                     hierarchy = section_categories.get("hierarchy", set())
                     subnode = section_categories.get("subnode", set())
                     signal = section_categories.get("signal", set())
+                    parent = section_categories.get("parent", set())
                     weighted = 0.0
                     for sec in entry["matched_sections"]:
                         if sec in core:
                             weighted += 1.5
+                        elif sec in parent:
+                            weighted += 1.2
                         elif sec in hierarchy:
                             weighted += 1.0
                         elif sec in subnode:
@@ -2004,6 +2012,27 @@ class HypergraphQuery:
                 ", ".join(sub_node_expansion[:5]),
             )
 
+        # ── Parent expansion: when a bokstav-node is classified, also
+        #    include its parent section so documents linked at §-level
+        #    (e.g. forarbeider linked to lov:pbl§20-1) are found when
+        #    searching for lov:pbl§20-1-d. ──
+        parent_expansion: list[str] = []
+        _bokstav_re = re.compile(
+            r"(lov:(?:pbl|sak10|tek17)§[\d]+-[\d]+(?:-[\d]+)?)-[a-z]"
+        )
+        for sec_id in list(expanded_ids):
+            m = _bokstav_re.match(sec_id)
+            if m:
+                parent_id = m.group(1)
+                if parent_id not in expanded_ids and parent_id in self._nodes_by_id:
+                    parent_expansion.append(parent_id)
+                    expanded_ids.append(parent_id)
+        if parent_expansion:
+            logger.info(
+                "Parent expansion: +%d foreldre-seksjoner fra bokstav-noder (%s)",
+                len(parent_expansion),
+                ", ".join(parent_expansion[:5]),
+            )
 
         # ── Build section categories for L12 tiering ──
         section_categories = {
@@ -2011,6 +2040,7 @@ class HypergraphQuery:
             "hierarchy": set(hierarchy_added),
             "signal": set(signal_sections),
             "subnode": set(sub_node_expansion),
+            "parent": set(parent_expansion),
         }
 
         # ── Channel 1: Graph traversal (uses expanded sections) ──
