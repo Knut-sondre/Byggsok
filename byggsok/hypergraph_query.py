@@ -687,11 +687,10 @@ class HypergraphQuery:
         """
         base = Path(__file__).resolve().parent.parent
         cache: dict[str, str] = {}
-        _SEARCHABLE_TYPES = (
-            "document", "court_ruling", "preparatory_work",
-            "preparatory_work_compiled", "circular",
+        _CACHE_TYPES = (
+            "document", "court_ruling", "preparatory_work", "circular",
         )
-        for node_type in _SEARCHABLE_TYPES:
+        for node_type in _CACHE_TYPES:
             for node in self._nodes_by_type.get(node_type, []):
                 content_path = node.get("content_path")
                 if not content_path:
@@ -1459,13 +1458,12 @@ class HypergraphQuery:
         Section tiering (L12): When section_categories is provided, overlap
         scoring weights sections by how they entered the search set:
         - core (user's input §§): 1.5× (boosted)
-        - parent (parent of a bokstav-node): 1.2× (slightly boosted)
         - hierarchy (implementing regulation): 1.0× (baseline)
         - subnode (bokstav-expansion): 1.0× (baseline)
         - signal (signal-word-matched): 0.5× (demoted)
         - unclassified: 1.0× (baseline)
         These weights are multiplied by *3 in the final score formula,
-        giving effective contributions of 4.5/3.6/3.0/3.0/1.5/3.0 per section.
+        giving effective contributions of 4.5/2.1/3.0/3.0/1.5/3.0 per section.
         Ratio core:signal = 3:1.
 
         Optional keyword supplement: searches document labels and text_snippets
@@ -1563,13 +1561,10 @@ class HypergraphQuery:
                     hierarchy = section_categories.get("hierarchy", set())
                     subnode = section_categories.get("subnode", set())
                     signal = section_categories.get("signal", set())
-                    parent = section_categories.get("parent", set())
                     weighted = 0.0
                     for sec in entry["matched_sections"]:
                         if sec in core:
                             weighted += 1.5
-                        elif sec in parent:
-                            weighted += 1.2
                         elif sec in hierarchy:
                             weighted += 1.0
                         elif sec in subnode:
@@ -2012,35 +2007,12 @@ class HypergraphQuery:
                 ", ".join(sub_node_expansion[:5]),
             )
 
-        # ── Parent expansion: when a bokstav-node is classified, also
-        #    include its parent section so documents linked at §-level
-        #    (e.g. forarbeider linked to lov:pbl§20-1) are found when
-        #    searching for lov:pbl§20-1-d. ──
-        parent_expansion: list[str] = []
-        _bokstav_re = re.compile(
-            r"(lov:(?:pbl|sak10|tek17)§[\d]+-[\d]+(?:-[\d]+)?)-[a-z]"
-        )
-        for sec_id in list(expanded_ids):
-            m = _bokstav_re.match(sec_id)
-            if m:
-                parent_id = m.group(1)
-                if parent_id not in expanded_ids and parent_id in self._nodes_by_id:
-                    parent_expansion.append(parent_id)
-                    expanded_ids.append(parent_id)
-        if parent_expansion:
-            logger.info(
-                "Parent expansion: +%d foreldre-seksjoner fra bokstav-noder (%s)",
-                len(parent_expansion),
-                ", ".join(parent_expansion[:5]),
-            )
-
         # ── Build section categories for L12 tiering ──
         section_categories = {
             "core": set(section_ids),
             "hierarchy": set(hierarchy_added),
             "signal": set(signal_sections),
             "subnode": set(sub_node_expansion),
-            "parent": set(parent_expansion),
         }
 
         # ── Channel 1: Graph traversal (uses expanded sections) ──
@@ -2075,14 +2047,16 @@ class HypergraphQuery:
             for kw in _expand_keywords(keywords or [])
         ]
 
-        # All searchable node types (documents + other Eckhoff source types)
-        _SEARCHABLE_TYPES = ("document", "court_ruling", "preparatory_work", "preparatory_work_compiled", "circular")
+        # Text-search node types: include scarce Eckhoff types but NOT
+        # preparatory_work_compiled (135 files that match too broadly on
+        # keywords and flood results, displacing specific tolkningsuttalelser).
+        _TEXT_SEARCHABLE = ("document", "court_ruling", "preparatory_work", "circular")
 
         text_ranked: list[tuple[str, float]] = []
         if para_patterns or kw_patterns:
             text_scores: list[tuple[str, float]] = []
             searchable_nodes = [
-                n for t in _SEARCHABLE_TYPES
+                n for t in _TEXT_SEARCHABLE
                 for n in self._nodes_by_type.get(t, [])
             ]
             for doc_node in searchable_nodes:
@@ -2451,6 +2425,40 @@ class HypergraphQuery:
         top_types_normalized = {
             _TYPE_NORMALIZE.get(r.get("type"), r.get("type")) for r in top
         }
+
+        # ── Parent-section candidates for Eckhoff injection ──
+        # When bokstav-nodes are classified (e.g. lov:pbl§20-1-d), the
+        # parent section (lov:pbl§20-1) may have linked forarbeider/
+        # rettspraksis that weren't found by the main search channels.
+        # Build a pool of parent-linked Eckhoff candidates for injection.
+        _bokstav_re = re.compile(
+            r"(lov:(?:pbl|sak10|tek17)§[\d]+-[\d]+(?:-[\d]+)?)-[a-z]"
+        )
+        parent_eckhoff_pool: list[dict] = []
+        _parent_seen = set()
+        for sec_id in section_ids:
+            m = _bokstav_re.match(sec_id)
+            if not m:
+                continue
+            parent_id = m.group(1)
+            if parent_id in expanded_ids or parent_id in _parent_seen:
+                continue
+            _parent_seen.add(parent_id)
+            for edge in self._edges_by_section.get(parent_id, []):
+                doc_node = self._nodes_by_id.get(edge["document"])
+                if not doc_node:
+                    continue
+                ntype = _TYPE_NORMALIZE.get(doc_node["type"], doc_node["type"])
+                if ntype not in _ECKHOFF_INJECT_TYPES:
+                    continue
+                dk = self._dedup_key(doc_node["id"])
+                if dk in top_ids:
+                    continue
+                doc_copy = dict(doc_node)
+                doc_copy["relevance_score"] = 1  # minimal score
+                doc_copy["matched_sections"] = [parent_id]
+                parent_eckhoff_pool.append(doc_copy)
+
         eckhoff_injected: list[dict] = []
         if not disable_injection:
             for etype in _ECKHOFF_INJECT_TYPES:
@@ -2466,6 +2474,13 @@ class HypergraphQuery:
                     if r.get("type") in _match_types
                     and self._dedup_key(r["id"]) not in top_ids
                 ]
+                # Fall back to parent-section pool if no candidates in results
+                if not candidates:
+                    candidates = [
+                        r for r in parent_eckhoff_pool
+                        if r.get("type") in _match_types
+                        and self._dedup_key(r["id"]) not in top_ids
+                    ]
                 if candidates:
                     best = candidates[0]  # already sorted by score
                     eckhoff_injected.append(best)
