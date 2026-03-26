@@ -979,6 +979,7 @@ class HypergraphQuery:
         keywords: list[str] | None = None,
         max_chars: int = 1500,
         context_chars: int = 200,
+        snap_to_heading: bool = False,
     ) -> str | None:
         """Extract passages around § references and/or keyword matches.
 
@@ -991,10 +992,36 @@ class HypergraphQuery:
         documents that discuss legal concepts without citing §§
         directly (common in TEK17 documents) still get passages.
 
+        When snap_to_heading=True, context expands to the nearest
+        ## / ### heading boundaries instead of fixed context_chars.
+        This preserves complete sections in structured documents
+        (e.g. compiled forarbeider with ### T-items).
+
         Returns None if neither § nor keyword extraction finds anything.
         """
         if not text or (not section_ids and not keywords):
             return None
+
+        # Heading-snap: expand context to nearest ## / ### boundaries
+        _snap = None
+        if snap_to_heading:
+            # Strip YAML frontmatter — it's metadata, not content
+            fm_match = re.match(r'^---\n.*?\n---\n', text, re.DOTALL)
+            if fm_match:
+                text = text[fm_match.end():]
+            _h_starts = sorted(
+                m.start()
+                for m in re.finditer(r'^#{2,3}\s', text, re.MULTILINE)
+            )
+
+            def _snap(pos: int) -> tuple[int, int]:
+                block_start = 0
+                for hs in _h_starts:
+                    if hs <= pos:
+                        block_start = hs
+                    else:
+                        return block_start, hs
+                return block_start, len(text)
 
         # ── Phase 1: § pattern matching (highest signal) ──
         section_positions: list[tuple[int, int]] = []
@@ -1009,8 +1036,11 @@ class HypergraphQuery:
 
             for pat in patterns:
                 for m in pat.finditer(text):
-                    start = max(0, m.start() - context_chars)
-                    end = min(len(text), m.end() + context_chars)
+                    if _snap:
+                        start, end = _snap(m.start())
+                    else:
+                        start = max(0, m.start() - context_chars)
+                        end = min(len(text), m.end() + context_chars)
                     section_positions.append((start, end))
 
         # ── Phase 2: Keyword matching (fills remaining budget) ──
@@ -1023,8 +1053,11 @@ class HypergraphQuery:
             ]
             for pat in kw_patterns:
                 for m in pat.finditer(text):
-                    start = max(0, m.start() - context_chars)
-                    end = min(len(text), m.end() + context_chars)
+                    if _snap:
+                        start, end = _snap(m.start())
+                    else:
+                        start = max(0, m.start() - context_chars)
+                        end = min(len(text), m.end() + context_chars)
                     keyword_positions.append((start, end))
 
         # ── Merge: § positions first, then non-overlapping keyword positions ──
@@ -1286,12 +1319,22 @@ class HypergraphQuery:
                 full_text = self.read_full_content(result["id"])
                 if full_text:
                     if is_compiled_forarbeid:
-                        # Per-§ compiled files: use full content directly
-                        # (already §-specific, no extraction needed)
-                        # Higher limit (15k) since these are curated per-§ texts
-                        result["full_content"] = self._smart_tier1(
-                            full_text, max(max_content_chars, 15000),
-                        )
+                        # Per-§ compiled files: curated per-§ texts (15k budget)
+                        # Use heading-snap extraction for large files with keywords
+                        _compiled_max = max(max_content_chars, 15000)
+                        content = None
+                        if query_keywords and len(full_text) > _compiled_max:
+                            # Only keywords — section_ids would match frontmatter
+                            # (file is already §-specific)
+                            content = self._extract_relevant_passages(
+                                full_text,
+                                keywords=query_keywords,
+                                max_chars=_compiled_max,
+                                snap_to_heading=True,
+                            )
+                        if not content:
+                            content = self._smart_tier1(full_text, _compiled_max)
+                        result["full_content"] = content
                         result.pop("text_snippet", None)
                     elif is_forarbeid and _section_nums:
                         bc = self._build_forarbeid_bc_content(
@@ -1320,6 +1363,16 @@ class HypergraphQuery:
                         full_text = self.read_full_content(result["id"])
                         if full_text:
                             result["text_snippet"] = self._smart_tier2(full_text)
+                elif is_compiled_forarbeid and query_keywords:
+                    full_text = self.read_full_content(result["id"])
+                    if full_text:
+                        snippet = self._extract_relevant_passages(
+                            full_text,
+                            keywords=query_keywords,
+                            max_chars=3000,
+                            snap_to_heading=True,
+                        )
+                        result["text_snippet"] = snippet or self._smart_tier2(full_text)
                 else:
                     full_text = self.read_full_content(result["id"])
                     if full_text:
@@ -1339,9 +1392,10 @@ class HypergraphQuery:
                     if full_text:
                         passages = self._extract_relevant_passages(
                             full_text,
-                            section_ids=query_section_ids,
+                            section_ids=None if is_compiled_forarbeid else query_section_ids,
                             keywords=query_keywords,
                             max_chars=1500,
+                            snap_to_heading=is_compiled_forarbeid,
                         )
                         if passages:
                             result["relevant_passages"] = passages
