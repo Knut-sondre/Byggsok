@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2475,
+    "total_nodes": 2478,
     "documents": 587,
     "documents_by_source": {
       "kdd": 328,
@@ -62,7 +62,7 @@
     "regulation_texts": 36,
     "preparatory_works": 9,
     "circulars": 21,
-    "hyperedges": 1606,
+    "hyperedges": 1609,
     "cross_refs_resolved": 123,
     "cross_refs_dropped": 121,
     "paragraph_index_sections": 806
@@ -35067,7 +35067,7 @@
       "source": "",
       "date": "",
       "status": "",
-      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Ny struktur skiller søknadsplikt fra tiltakslisten Side 98 Bestemmelsens forste ledd lister opp alle de tiltak som omfattes av byggesaksbestemmelsene. Listen er likelydende med opplistingen i navarende § 20-1 forste ledd, men skilles fra soknadspliktregelen. Etter forslaget listes elementene fra hverandre, slik at § 20-1 kun lister opp tiltak etter byggesaksbestemmelsene. Begrepet «byggesaksbestemmelsene» brukes for a henvise til byggesaksdelen i loven for a gjore det klart at tiltakene som listes i § 20-1 ogsa omfattes av lovens fellesbestemmelser. Forskriftshjemmel for definering av tiltak i andre ledd Side 98 I andre ledd er det foreslatt viderefort en hjemmel for a definere tiltak etter forste ledd i forskrift. --- Ny redigering av kapittel 20 - virkeområde atskilt fra søknadsplikt Side 15-16 Departementet foreslår å dele opp bestemmelsene i kapittel 20 på en annen måte enn i høringsforslaget. Formålet med endringsforslaget er å gi et ryddigere regelverk, der hver bestemmelse regulerer ett enkelt forhold virkeområde, søknadsplikt, med videre. Ny § 20-1 angir virkeområdet mens ny § 20-2 angir søknadsplikten for tiltak. Forslaget skal ikke endre innholdet i reglene. Tittelen endres til «Tiltak som omfattes av byggesaksbestemmelsene». Forbudsvirkningen i nåværende § 20-1 kan gjentas og skal nå fremgå av ny § 20-2 første ledd. «Midlertidige tiltak» presiseres i ny § 20-4. --- --- Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Om [...] ommunens oppgave i søknadsfasen er å kontrollere at tiltaket ikke strider mot eksterne rammer plan, lover og overordnede tekniske rammevilkår. Kontroll av detaljerte tekniske rammevilkår legges på tiltakshavers fagkyndige medhjelpere. Kommunen skal ikke selv foreta den tekniske kontroll, men sikre at den blir foretatt av godkjente foretak. --- Søknadsplikt for riving - irreversibilitet som begrunnelse Side 366-367 Utvalget viderefører søknadsplikten for riving 1985-lovens § 91, nå § 20-1 bokstav e og begrunner dette med at riving er irreversibelt og berører kulturminnevern, nabohensyn, miljø og avfallshåndtering. Utvalget drøfter om riving burde kunne gjøres uten søknad for mindre tiltak, men konkluderer med generell søknadsplikt. --- Sikkerhetsventil for tiltak utenfor søknadsplikten Side 174-175 13.1.6.3.4 NOU-ens lovforslag § 20-6 gjeldende § 20-1 første ledd bokstav l omhandler tiltak som kan vanskeliggjøre gjennomføring av plan. Bestemmelsen fungerer som en sikkerhetsventil for å fange opp tiltak som ellers ville vært unntatt fra søknadsplikt. Utvalget presiserer at det heter at tiltaket ikke må «være til vesentlig ulempe for gjennomføringen av planen» - terskelen er høyere enn bare å være i strid med plan. Eksempler på tiltak som omfattes er store flatehogster eller nyryddingsarbeider i verneområder avsatt i kommuneplanen. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 tiltak behandlet etter andre lover. ---",
+      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Ny struktur skiller søknadsplikt fra tiltakslisten Side 98 Bestemmelsens forste ledd lister opp alle de tiltak som omfattes av byggesaksbestemmelsene. Listen er likelydende med opplistingen i navarende § 20-1 forste ledd, men skilles fra soknadspliktregelen. Etter forslaget listes elementene fra hverandre, slik at § 20-1 kun lister opp tiltak etter byggesaksbestemmelsene. Begrepet «byggesaksbestemmelsene» brukes for a henvise til byggesaksdelen i loven for a gjore det klart at tiltakene som listes i § 20-1 ogsa omfattes av lovens fellesbestemmelser. Forskriftshjemmel for definering av tiltak i andre ledd Side 98 I andre ledd er det foreslatt viderefort en hjemmel for a definere tiltak etter forste ledd i forskrift. --- Ny redigering av kapittel 20 - virkeområde atskilt fra søknadsplikt Side 15-16 Departementet foreslår å dele opp bestemmelsene i kapittel 20 på en annen måte enn i høringsforslaget. Formålet med endringsforslaget er å gi et ryddigere regelverk, der hver bestemmelse regulerer ett enkelt forhold virkeområde, søknadsplikt, med videre. Ny § 20-1 angir virkeområdet mens ny § 20-2 angir søknadsplikten for tiltak. Forslaget skal ikke endre innholdet i reglene. Tittelen endres til «Tiltak som omfattes av byggesaksbestemmelsene». Forbudsvirkningen i nåværende § 20-1 kan gjentas og skal nå fremgå av ny § 20-2 første ledd. «Midlertidige tiltak» presiseres i ny § 20-4. --- --- Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Om [...] at dersom tiltaket er ment å skulle plasseres for lengre tid enn 2 måneder, skal søknad innsendes før tiltaket plasseres. Transportable bygninger og konstruksjoner er en videreføring av SAK § 11 andre ledd, men fristen vil være to måneder. --- Fra flerspor til enkeltspor - forenkling av søknadssystemet Linje 14750-15186 Utvalget foreslår å fjerne meldingssystemet og «enkle tiltak»-kategoriene for å skape et enklere søknadssystem med færre «spor». Søknadssystemet skal ha én logisk struktur der tiltak enten er søknadspliktige § 20-1, søknadspliktige men kan forestås av tiltakshaver § 20-2, eller fritatt fra søknadsplikt §§ 20-3, 20-4. Meldingsordningen oppheves fordi den har skapt forvirring. Søknadsplikt som premiss for forvaltningskontroll Linje 15020-15026 Søknadssystemet må utformes slik at det balanserer tiltakshavers interesser, offentlige hensyn og naboer/gjenboeres interesser. Det bør være enkelt å forstå, lett tilgjengelig og legge opp til en saksbehandling som ikke er mer omfattende enn nødvendig for å ivareta de hensyn som begrunner søknadsplikt. Rolleavklaring mellom kommune og fagkyndige foretak Linje 15059-15080 Kommunens oppgave i søknadsfasen er å kontrollere at tiltaket ikke strider mot eksterne rammer plan, lover og overordnede tekniske rammevilkår. Kontroll av detaljerte tekniske rammevilkår legges på tiltakshavers fagkyndige medhjelpere. Kommunen skal ikke selv foreta den tekniske kontroll, men sikre at den blir foretatt av godkjente foretak. --- ---",
       "content_path": "data/forarbeider/per-paragraf/pbl-20-1.md",
       "source_document_ids": [
         "prop-99-l-2013-2014",
@@ -35094,6 +35094,56 @@
         "prop-64-l-2020-2021"
       ],
       "section_id": "pbl§20-1-d"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-e",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav e - Riving",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "NOU 2005:12 — Mer effektiv bygningslovgivning II Søknadsplikt for riving - irreversibilitet som begrunnelse Side 366-367 Utvalget viderefører søknadsplikten for riving 1985-lovens § 91, nå § 20-1 bokstav e og begrunner dette med at riving er irreversibelt og berører kulturminnevern, nabohensyn, miljø og avfallshåndtering. Utvalget drøfter om riving burde kunne gjøres uten søknad for mindre tiltak, men konkluderer med generell søknadsplikt.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-e.md",
+      "source_document_ids": [
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-e"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-k",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav k - Vesentlig terrenginngrep",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Vesentlig terrenginngrep - terskler og omstendigheter Kap. 27 Vesentlig terrenginngrep omfatter både utgraving og oppfylling, herunder masseuttak av sand og grus, og bakkeplanering. Begrepet kan omfatte mudring og etablering av kunstig sandstrand. Jo mer ømfintlig terrenget er, desto mindre skal det til før søknadsplikten utløses. I sårbare områder som verdifulle kulturlandskap eller strandsonen vil også mindre inngrep kunne få store konsekvenser og må anses som vesentlige. Sammenheng mellom mindre inngrep over tid Kap. 27 Flere mindre utfyllinger eller uttak kan over tid føre til like store endringer i terrenget som ett større inngrep. Selv om ett enkelt inngrep ikke er stort nok til å etablere søknadsplikt, kan det være det når det ses i sammenheng med tidligere inngrep, med referanse til Ot.prp. nr. 57 1985-86 kapittel 7.5.2. --- NOU 2005:12 — Mer effektiv bygningslovgivning II Vesentlig terrenginngrep inkluderer mudring og kunstig sandstrand Side 492 Utvalget presiserer at begrepet vesentlig terrenginngrep etter omstendighetene kan omfatte både mudring og etablering av kunstig sandstrand, og vil i tilfelle være søknadspliktig.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-k.md",
+      "source_document_ids": [
+        "ot-prp-45-2007-2008",
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-k"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-l",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav l - Parkering, veg, landingsplass og tiltak som vanskeliggjør plan",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Parkeringsplass - omfatter alle kjøretøytyper Kap. 27 Anlegg av parkeringsplass bør omfatte enhver parkeringsplass, enten det gjelder bil, fly, helikopter eller annet. For å tydeliggjøre dette er ordlyden endret slik at anlegg av landingsplass også uttrykkelig er nevnt, selv om dette ikke var en realitetsendring fra gjeldende lov. --- NOU 2005:12 — Mer effektiv bygningslovgivning II Tiltak som vanskeliggjør gjennomføring av plan Side 174-175 Utvalget drøfter om søknadsplikten bør utvides til å omfatte tiltak som kan vanskeliggjøre gjennomføring av plan. Gjeldende lov § 31 nr. 1 slår fast at reguleringsplan er bindende, og NOU-ens lovforslag § 20-6 tilsvarer gjeldende § 20-1 første ledd bokstav l fanger opp tiltak som ikke er søknads- eller meldepliktige men som kan «være til vesentlig ulempe for gjennomføringen av planen». Utvalget presiserer at terskelen er høyere enn bare å være «i strid med plan» - tiltaket må være til vesentlig ulempe for planens gjennomføring. Eksempler er store flatehogster eller nyryddingsarbeider i verneområder. Bestemmelsen er en sikkerhetsventil for tiltak utenfor søknadsplikten. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 som gjelder tiltak behandlet etter andre lover. Parkeringsplass omfatter bil, fly, helikopter Side 492 Etter utvalgets mening bør anlegg av parkeringsplass omfatte enhver parkeringsplass, enten det gjelder bil, fly, helikopter eller annet. Ordlyden er derfor endret slik at anlegg av landingsplass også uttrykkelig er nevnt. Sikkerhetsventil for tiltak utenfor søknadsplikten Side 174-175 NOU-ens lovforslag § 20-6 gjeldende § 20-1 første ledd bokstav l omhandler tiltak som kan vanskeliggjøre gjennomføring av plan. Bestemmelsen fungerer som en sikkerhetsventil for å fange opp tiltak som ellers ville vært unntatt fra søknadsplikt. Utvalget presiserer at det heter at tiltaket ikke må «være til vesentlig ulempe for gjennomføringen av planen» - terskelen er høyere enn bare å være i strid med plan. Eksempler på tiltak som omfattes er store flatehogster eller nyryddingsarbeider i verneområder avsatt i kommuneplanen. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 tiltak behandlet etter andre lover.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-l.md",
+      "source_document_ids": [
+        "ot-prp-45-2007-2008",
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-l"
     },
     {
       "id": "data:forarbeid-pbl-20-1-n",
@@ -75563,6 +75613,95 @@
       ]
     },
     {
+      "id": "he:data:forarbeid-pbl-20-1-e",
+      "document": "data:forarbeid-pbl-20-1-e",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-e",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:riving"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-k",
+      "document": "data:forarbeid-pbl-20-1-k",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:strandsone"
+      ],
+      "concepts": [
+        "begrep:terrenginngrep"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-l",
+      "document": "data:forarbeid-pbl-20-1-l",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-l",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:kommuneplan",
+        "tema:reguleringsplan",
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:parkering"
+      ]
+    },
+    {
       "id": "he:data:forarbeid-pbl-20-1-n",
       "document": "data:forarbeid-pbl-20-1-n",
       "sections": [
@@ -75643,10 +75782,6 @@
           "relation": "forarbeid-til"
         },
         {
-          "id": "lov:pbl§20-6",
-          "relation": "forarbeid-til"
-        },
-        {
           "id": "lov:pbl§29-2",
           "relation": "forarbeid-til"
         },
@@ -75675,14 +75810,11 @@
         "tema:ansvarsrett",
         "tema:bruksendring",
         "tema:igangsettingstillatelse",
-        "tema:kommuneplan",
         "tema:midlertidig-forbud",
         "tema:midlertidige-tiltak",
         "tema:rammetillatelse",
-        "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:soknadsplikt",
-        "tema:strandsone",
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
@@ -75690,9 +75822,6 @@
         "begrep:husbaat",
         "begrep:ildsted",
         "begrep:kumulering",
-        "begrep:parkering",
-        "begrep:riving",
-        "begrep:terrenginngrep",
         "begrep:tillatelse",
         "begrep:tiltaksbegrep",
         "begrep:vesentlig-endring"
@@ -97137,6 +97266,8 @@
     ],
     "lov:pbl§20-1": [
       "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-e",
+      "data:forarbeid-pbl-20-1-l",
       "data:forarbeid-pbl-20-1-n",
       "data:forarbeid-pbl-20-2",
       "data:forarbeid-pbl-20-3",
@@ -97382,6 +97513,11 @@
       "dok:data:sak10-id3005348",
       "dok:data:sak10-id3017031"
     ],
+    "lov:pbl§20-1-e": [
+      "data:forarbeid-pbl-20-1-e",
+      "dok:data:somb-2012-1175",
+      "dok:data:somb-2022-6138"
+    ],
     "lov:pbl§20-1-f": [
       "data:h-4-21-ladepunkter",
       "dok:data:kdd-2017-17-1398-2",
@@ -97423,12 +97559,21 @@
       "dok:data:somb-2013-2962"
     ],
     "lov:pbl§20-1-k": [
+      "data:forarbeid-pbl-20-1-k",
       "data:hr-2020-1353-a",
       "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-4970-2",
       "dok:data:kdd-2017-17-1539-2",
       "dok:data:kdd-2020-20-281-2",
       "dok:data:somb-2017-839"
+    ],
+    "lov:pbl§20-1-l": [
+      "data:forarbeid-pbl-20-1-l",
+      "dok:data:kdd-2014-14-7246-2",
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:sak10-id2971041",
+      "dok:data:somb-2009-767"
     ],
     "lov:pbl§20-1-m": [
       "data:prop-64-l-2020-2021",
@@ -97709,7 +97854,7 @@
       "dok:data:somb-2017-839"
     ],
     "lov:pbl§20-6": [
-      "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-l",
       "data:forarbeid-pbl-20-6",
       "data:forarbeid-pbl-31-2",
       "data:hr-2022-234-a",
@@ -100716,13 +100861,6 @@
       "dok:data:kdd-2015-15-3516-2",
       "dok:data:kdd-2021-21-4613-2"
     ],
-    "lov:pbl§20-1-l": [
-      "dok:data:kdd-2014-14-7246-2",
-      "dok:data:kdd-2024-24-1648",
-      "dok:data:kdd-2024-24-2555",
-      "dok:data:sak10-id2971041",
-      "dok:data:somb-2009-767"
-    ],
     "lov:pbl§20-1-c": [
       "dok:data:kdd-2016-16-4200-2",
       "dok:data:kdd-2018-18-3013-2",
@@ -100739,10 +100877,6 @@
       "dok:data:kdd-2022-22-1025-2",
       "dok:data:somb-2009-767",
       "dok:data:somb-2010-108"
-    ],
-    "lov:pbl§20-1-e": [
-      "dok:data:somb-2012-1175",
-      "dok:data:somb-2022-6138"
     ],
     "lov:sak10§4-1-gen": [
       "data:ot-prp-45-2007-2008",
