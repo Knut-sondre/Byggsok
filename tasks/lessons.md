@@ -1,5 +1,26 @@
 # Lessons Learned
 
+## 2026-03-27: Substans-vurdering for bokstav-klassifisering
+
+**Problem:** Keyword-matching (classify_gen_to_bokstav.py) reklassifiserte
+dokumenter basert på ord som forekom i teksten, men mange dokumenter nevner
+begreper fra spesifikke bokstaver uten å substansielt handle om dem.
+
+**Eksempel:** Et dokument om midlertidige tiltak nevner "garasje" i en
+bisetning, men handler egentlig om 2-årsgrensen for midlertidige
+bygninger — det tilhører `gen`, ikke bokstav `a` (frittliggende bygning).
+
+**Løsning:** Manuell substans-vurdering med Explore-subagenter som leser
+hvert dokument og vurderer: handler dokumentet SUBSTANSIELT om temaet
+i bokstaven, eller bare nevner det i forbifarten?
+
+**Resultat:** Av ~215 gen-docs var kun ~30 feilklassifisert. Resten var
+legitimt generelle: forarbeider, rundskriv, DiBK-intro, sivilombudet
+om overordnede prinsipper. Keyword-matching alene ville ha over-tagget.
+
+**Regel:** Bruk alltid substans-vurdering (les dokumentet) for
+bokstav-klassifisering. Keyword-matching er kun en pre-filter.
+
 ## 2026-03-07: Subagent output-overflow ved spørsmålsoppslag
 
 **Problem:** En subagent kjørt i bakgrunnen for å klassifisere og slå opp

@@ -714,6 +714,7 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 | DiBK-veiledninger (200 filer, 925 kryssrefs, Eckhoff 2.69→3.52) | 2026-03-17 |
 | SAK10 §4-1 bokstav-splitting (21 guidance-noder, guidance-injeksjon) | 2026-03-17 |
 | Dokumentklassifisering 87 docs gen→bokstav (6 §§, classify script) | 2026-03-18 |
+| Dokumentklassifisering 30 docs gen→bokstav manuelt (11 §§, substans-vurdert) | 2026-03-27 |
 | Bokstav-nivå klassifisering i classifier.py (dynamisk hints, benchmark) | 2026-03-18 |
 | Evalueringsrammeverk (19 strategier) | 2026-03-08 |
 
@@ -723,23 +724,24 @@ Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
 
 | Metrikk | Verdi |
 |---------|-------|
-| Noder i hypergraf | 1 734 |
-| Hyperkanter | 1 148 |
-| Paragraph index entries | 510 |
+| Noder i hypergraf | 2 473 |
+| Hyperkanter | 1 604 |
+| Paragraph index entries | 806 |
 | Lovparagrafer totalt | 489 (PBL 252, SAK10 104, TEK17 133) |
 | Lovparagrafer med full_text | 477 (97.5%) |
-| Lovparagrafer med dokumenter | 268 (54.8%) |
+| Lovparagrafer med dokumenter | 364 |
 | Lovparagrafer med tema-tags | 325 (66.5%) |
 | KDD-tolkningsuttalelser | 368 |
 | Sivilombudet-uttalelser | 259 |
-| Rettspraksis | 54 (HR 20, LG 16, RT 18) — 77 §§ dekket |
-| Forarbeider | 8 proposisjoner — 73 §§ dekket |
-| Rundskriv | 21 — 124 §§ dekket |
-| DiBK-veiledere | 220 noder (101 SAK10, 99 TEK17, 21 §4-1-split) |
+| Rettspraksis | 54 (HR 20, LG 16, RT 18) |
+| Forarbeider | 9 proposisjoner |
+| Rundskriv | 21 |
+| DiBK-veiledere | 580 noder (315 SAK10, 265 TEK17) |
 | Temaer | 53 |
-| Eckhoff snitt-dybde | **3.52** (opp fra 2.29) |
-| §§ med ≥3 kildetyper | **66.5%** (opp fra 40.1%) |
-| Benchmark recall | **77%** (broad), **80%** (ranked) |
+| Eckhoff snitt-dybde | **3.26** |
+| §§ med ≥3 kildetyper | **62.0%** (303 av 489) |
+| Benchmark recall | **82%** (broad), **71%** (ranked) |
+| Bokstav-klassifisering | ~360 spesifikke, ~175 legitimt gen |
 
 ---
 
