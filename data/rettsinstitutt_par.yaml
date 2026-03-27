@@ -1,0 +1,111 @@
+# Rettsinstitutt-par: Manuelt kuraterte grupper av juridisk
+# samspillende paragrafer som ikke fanges av "jf. §"-parsing alene.
+#
+# Brukes av HypergraphQuery._expand_with_cross_refs() for
+# soekeekspansjon: klassifisering av en paragraf i gruppen
+# utvider soeket til de andre medlemmene.
+#
+# Format: Hver gruppe har members (paragraf-IDer) og en
+# beskrivelse av den juridiske sammenhengen.
+
+groups:
+  # ── Eksisterende byggverk og ulovlighetsoppfoelging ──
+  - name: eksisterende-byggverk-haandheving
+    description: >
+      PBL kap. 31 (eksisterende byggverk) og kap. 32 (ulovlighetsoppfoelging)
+      haenger tett sammen. Tiltak paa eksisterende byggverk (§31-2) kan
+      utloese paaleggshjemler (§32-3, §32-4) og rivningspaalegg (§31-5).
+    members:
+      - pbl§31-2   # Tiltak paa eksisterende byggverk
+      - pbl§31-3   # Riving av byggeverk
+      - pbl§31-5   # Paalegg om dokumentasjon og utbedring
+      - pbl§32-3   # Paalegg om retting og stans
+
+  # ── Dispensasjon ──
+  - name: dispensasjon
+    description: >
+      Dispensasjonsreglene i kap. 19 utgjor et samlet
+      rettsinstitutt. §19-1 (soeknadsplikt), §19-2
+      (vilkaar), §19-3 (midlertidig) og §19-4 (tidsbegrensning)
+      leses alltid i sammenheng.
+    members:
+      - pbl§19-1   # Soeknad om dispensasjon
+      - pbl§19-2   # Dispensasjonsvedtaket
+      - pbl§19-3   # Midlertidig dispensasjon
+      - pbl§19-4   # Dispensasjonens varighet
+
+  # ── Reguleringsplan og rekkefolgekrav ──
+  - name: reguleringsplan-rekkefolge
+    description: >
+      §12-7 (bestemmelser i reguleringsplan) og kap. 17
+      (utbyggingsavtaler/rekkefolgebestemmelser) virker sammen.
+      Reguleringsbestemmelser hjemler rekkefolgekrav som
+      gjennomfoeres via utbyggingsavtaler.
+    members:
+      - pbl§12-7   # Bestemmelser i reguleringsplan
+      - pbl§17-1   # Utbyggingsavtaler
+      - pbl§17-2   # Innholdet i utbyggingsavtalen
+      - pbl§17-3   # Forbud mot vilkaar
+
+  # ── Strandsone og byggeforbud ──
+  - name: strandsone
+    description: >
+      §1-8 (forbud i strandsonen) og §11-7 (hensynssoner)
+      virker sammen for strandsonesporsmaaal.
+    members:
+      - pbl§1-8    # Forbud mot tiltak i strandsonen
+      - pbl§11-7   # Hensynssoner
+
+  # ── Plassering, hoyde og avstand ──
+  - name: plassering-avstand
+    description: >
+      §29-2 (visuelle kvaliteter), §29-4 (plassering/avstand)
+      og §29-1 (utforming) er tett koblet for nabokonflikter
+      og plasseringsspoersmaal.
+    members:
+      - pbl§29-1   # Utforming av tiltak
+      - pbl§29-2   # Visuelle kvaliteter
+      - pbl§29-4   # Plassering, hoyde og avstand
+
+  # ── Infrastruktur og tilknytning ──
+  - name: infrastruktur
+    description: >
+      Kap. 27 (vei, vann og avloep) utgjor samlet
+      infrastrukturkrav. Spoersmaal om ett tema beror
+      ofte paa de andre.
+    members:
+      - pbl§27-1   # Vei og adkomst
+      - pbl§27-2   # Avloep
+      - pbl§27-3   # Fjernvarme
+      - pbl§27-4   # Atkomst for teleanlegg
+
+  # ── Soeknadspliktvurdering ──
+  - name: soeknadspliktvurdering
+    description: >
+      Vurderingen av om et tiltak er soeknadspliktig krysser
+      §20-1 (hovedregelen), §20-5 (unntak) og SAK10 kap. 4.
+      §21-7 (tidsfrister) er relevant for alle soeknadspliktige
+      tiltak.
+    members:
+      - pbl§20-1   # Tiltak som krever soeknad
+      - pbl§20-5   # Tiltak unntatt soeknad
+      - pbl§21-7   # Tidsfrister for behandling
+
+  # ── Tilsyn og kontroll ──
+  - name: tilsyn-kontroll
+    description: >
+      §25-1 (tilsyn) og §24-1 (kvalitetssikring/kontroll)
+      supplerer hverandre. Tilsynssaker avdekker ofte
+      mangler ved kontroll.
+    members:
+      - pbl§24-1   # Kvalitetssikring og kontroll
+      - pbl§25-1   # Tilsynsmyndighet
+
+  # ── Ferdigattest og brukstillatelse ──
+  - name: ferdigattest
+    description: >
+      §21-10 (ferdigattest) og SAK10 §8-1 (krav til
+      ferdigattest) virker sammen for ferdigstillelse.
+    members:
+      - pbl§21-10  # Ferdigattest
+      - sak10§8-1  # Krav til ferdigattest
