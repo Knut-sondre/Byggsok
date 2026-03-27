@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 36 - Dokumentklassifisering P7 nesten ferdig
+# Pickup-prompt: Sesjon 37 - Gold doc deep review klar for manuell vurdering
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -8,7 +8,26 @@ Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
-## Hva er gjort (sesjon 15-35)
+## Hva er gjort (sesjon 37)
+
+### Gold doc-oppdatering runde 1 (ferdig, committet)
+- 11 nye gold docs lagt til etter manuell vurdering (batch 1-8)
+- 103 cases gjennomgått med `scripts/batch_gold_review.py`
+- 417/417 gold docs verifisert i graf
+- Branch: `claude/update-gold-docs-batch-D7yFr`
+
+### Gold doc deep review (VENTER PÅ MANUELL VURDERING)
+- 5 søkestrategier kjørt på alle 103 cases via `scripts/deep_gold_review.py`
+- 228 rå kandidater → 55 etter streng filtrering
+- Flesteparten er kompilerte forarbeider (46 stk) som matcher casens kjerne-§
+- Detaljert oppgavebeskrivelse: `tasks/gold-doc-deep-review.md`
+- **NESTE STEG: Les `tasks/gold-doc-deep-review.md` og gjør manuell vurdering**
+
+### Nøkkeltall FØR manuell vurdering
+- Gold docs totalt: 417
+- Broad recall: 83%, P@5: 43%
+
+## Hva er gjort (sesjon 15-36)
 
 ### DiBK-veiledninger integrert (sesjon 15-17)
 200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert som
@@ -66,7 +85,8 @@ _load_arealformaal() i classifier.py (sesjon 35).
 - Eckhoff snittdybde: 3.26
 - §§ med ≥3 kildetyper: 303 (62.0%)
 - Veiledning dekker: 277 §§
-- Broad recall: 82%, Ranked recall: 71%
+- Broad recall: 83%, P@5: 43%
+- Gold docs: 417 (etter runde 1)
 - Bokstav-klassifisering: ~360 spesifikke, ~175 legitimt gen (39 filer)
 
 ---
@@ -110,15 +130,18 @@ Se `tasks/tagging-oppskrift.md` for komplett oppskrift.
 
 | Fil | Innhold |
 |-----|---------|
+| tasks/gold-doc-deep-review.md | **NESTE OPPGAVE**: 55 kandidater for manuell vurdering |
+| scripts/deep_gold_review.py | Multi-strategi deep search per benchmark case |
+| scripts/batch_gold_review.py | Kompakt batch-review av gold doc-kandidater |
+| scripts/verify_gold_docs.py | Verifiser at alle gold docs finnes i graf |
 | tasks/tagging-oppskrift.md | Komplett tagging-oppskrift for alle 6 kildetyper |
 | scripts/build_hypergraph.py | _BOKSTAV_CONFIGS + generalisert splitting |
 | byggsok/hypergraph_query.py | Guidance-injeksjon, Eckhoff-diversitet |
 | byggsok/classifier.py | _load_guidance_text(), _load_arealformaal() |
 | data/*_bokstav_mapping.yaml | 39 mapping-filer for dok->bokstav |
-| scripts/enrich_kdd_llm.py | Smart tagging-script (aldri kjørt, trenger API-nøkkel) |
 | research/retrieval-gap-analyse.md | Eksperiment-logg for retrieval-kvalitet |
 
-## Lessons learned (sesjon 35-36)
+## Lessons learned (sesjon 35-37)
 
 15. **Substans-vurdering > keyword-matching for bokstav-klassifisering.**
     Mange dokumenter nevner begreper fra spesifikke bokstaver (f.eks.
@@ -135,4 +158,15 @@ Se `tasks/tagging-oppskrift.md` for komplett oppskrift.
 17. **Parallelle subagenter for dokumentlesing fungerer godt.** Å sende
     5-10 dokumenter til en Explore-subagent for substans-vurdering
     gir god kvalitet og holder hovedkonteksten ren.
+
+18. **Generelle proposisjoner er ikke gode gold docs.** Ot.prp. 45, 32,
+    Prop. 99 L, 110 L, 122 L etc. dukker opp som kandidater for nesten
+    alle cases fordi de dekker hele loven. De tester ikke om systemet
+    finner SPESIFIKKE kilder. Kompilerte forarbeider per § er mye bedre.
+
+19. **5-strategi deep search finner kandidater som standard broad miss.**
+    `scripts/deep_gold_review.py` kombinerer broad, keyword-tekst,
+    graf-traversering, eckhoff-scan og type-scan. Kandidater funnet av
+    3+ strategier er sterke. Men manuell innholdsvurdering er ALLTID
+    nødvendig — høy score ≠ relevant innhold.
 ```
