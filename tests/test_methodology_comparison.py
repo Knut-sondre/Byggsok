@@ -82,6 +82,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2011-11-312-2",
             "dok:data:kdd-2022-22-5570-2",
             "data:forarbeid-pbl-27-1",          # Forarbeider §27-1 vannforsyning
+            "data:forarbeid-pbl-27-2",          # Forarbeider §27-2 avløp
         ],
         "description": "Privatrett vs offentlig rett — VA-tilknytning",
     },
@@ -143,6 +144,7 @@ COMPARISON_CASES = [
             "data:lb-2020-19894",            # LG: hovedombygging vs. rehabilitering §31-2
             "data:ot-prp-45-2007-2008",      # Forarbeid: §31-2/§31-4 eksisterende byggverk
             "data:prop-64-l-2020-2021",     # Prop om eksisterende byggverk
+            "data:forarbeid-pbl-31-4",          # Forarbeider §31-4 pålegg dokumentasjon/utbedring
         ],
         "description": "Omvendt spørsmål — hva slipper man (KDD + LG + forarbeid)",
     },
@@ -158,6 +160,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2016-16-5325-2",   # Krav til grunnundersøkelser
             "dok:data:kdd-2015-15-3058-22",  # Dokumentasjonskrav §28-1
             "data:h-5-18-samfunnssikkerhet", # Rundskriv: samfunnssikkerhet i planlegging
+            "data:forarbeid-pbl-28-1",          # Forarbeider §28-1 byggegrunn/miljøforhold
         ],
         "description": "Sammensatt: riving + flomfare + sikkerhet",
     },
@@ -175,6 +178,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2020-20-281-2",
             "data:lf-2012-071027",
             "dok:data:kdd-2022-22-6331-4",
+            "data:forarbeid-pbl-29-4",          # Forarbeider §29-4 plassering/avstand nabogrense
         ],
         "description": "Scenariobeskrivelse → avstandskrav",
     },
