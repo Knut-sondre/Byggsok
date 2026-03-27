@@ -103,6 +103,7 @@ CROSS_PARAGRAPH_CASES = [
             "dok:data:kdd-2022-22-7494-2",    # Nabovarsel i borettslag
             "dok:data:kdd-2020-20-5393",      # Nabovarsel i sameier
             "data:ot-prp-45-2007-2008",       # Forarbeid: §21-3 nabovarsel, §32-1 ulovlighet
+            "data:forarbeid-pbl-21-3",                 # Forarbeider §21-3 nabovarsling
         ],
         "description": "Nabovarsel + ulovlighet — tverrfaglig (KDD + forarbeid)",
     },
@@ -228,6 +229,7 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:somb-2023-5332",
             "data:ot-prp-32-2007-2008-plandelen",
+            "data:forarbeid-pbl-3-3",                  # Forarbeider §3-3 kommunens planmyndighet
         ],
         "description": "Kap 3: kommunal vs statlig planmyndighet",
         "sparse": True,
@@ -347,6 +349,7 @@ CHAPTER_CASES = [
             "dok:data:somb-2021-894",
             "data:rt-2004-1092",
             "data:rt-2009-661",
+            "data:rt-1993-278",                        # Kommuneplanens rettsvirkning — HR
         ],
         "description": "Kap 11: kommuneplanens arealdel og byggerett (HR + somb)",
     },
@@ -440,6 +443,7 @@ CHAPTER_CASES = [
             "dok:data:kdd-2023-23-1487",       # Midlertidig utsettelse opparbeidelsesplikt
             "dok:data:kdd-2021-21-3943",       # Rekkefølgekrav gjennom avtale
             "data:ot-prp-32-2007-2008-plandelen",  # Forarbeid: §17-1 opparbeidelsesplikt
+            "data:h-05-02-utbyggingsavtaler",          # Rundskriv om utbyggingsavtaler
         ],
         "description": "Kap 17: opparbeidelsesplikt for vei, vann og avløp (KDD + forarbeid)",
     },
@@ -458,6 +462,8 @@ CHAPTER_CASES = [
             "data:ot-prp-32-2007-2008-plandelen",
             "data:h-01-06-opparbeidelse",
             "dok:data:kdd-2023-23-2595-4",
+            "data:forarbeid-pbl-18-1",                 # Forarbeider §18-1 opparbeidelse vei/VA
+            "data:forarbeid-pbl-18-3",                 # Forarbeider §18-3 refusjonsberettigede tiltak
         ],
         "description": "Kap 18: refusjon av infrastrukturkostnader (KDD + HR + forarbeid)",
     },
@@ -474,6 +480,7 @@ CHAPTER_CASES = [
             "data:prop-122-l-2009-2010",       # Forarbeid: sentral godkjenning er frivillig
             "data:rt-2015-276",                # HR: Bori I — tredjepartsansvar foretak
             "data:prop-99-l-2013-2014",        # Forarbeid: §22-1 forenklinger godkjenningsordningen
+            "data:forarbeid-pbl-22-1",                 # Forarbeider §22-1 godkjenning av foretak
         ],
         "description": "Kap 22: sentral godkjenning (KDD + forarbeid + HR)",
     },
@@ -493,6 +500,7 @@ CHAPTER_CASES = [
             "data:ot-prp-45-2007-2008",
             "data:prop-122-l-2009-2010",
             "dok:data:sak10-id2668777",
+            "data:forarbeid-pbl-23-8",                 # Forarbeider §23-8 forskrifter om ansvar
         ],
         "description": "Kap 23: ansvar i byggesaker (KDD + HR Bori I+III + forarbeider)",
     },
@@ -546,6 +554,7 @@ CHAPTER_CASES = [
             "dok:data:kdd-2024-24_562",
             "data:ot-prp-45-2007-2008",
             "data:prop-115-l-2024-2025",
+            "data:forarbeid-pbl-26-1",                 # Forarbeider §26-1 fradeling
         ],
         "description": "Kap 26: fradeling og opprettelse av eiendom",
     },
@@ -561,6 +570,7 @@ CHAPTER_CASES = [
             "dok:data:kdd-2023-23-5028",       # Tilleggsgebyr for merarbeid
             "dok:data:somb-2015-947",          # Gebyrforskrift uten fraviksmulighet
             "dok:data:somb-2012-1166",         # Brudd dokumentasjonskrav gebyr
+            "data:forarbeid-pbl-33-1",                 # Forarbeider §33-1 gebyr
         ],
         "description": "Kap 33: gebyrer for byggesaksbehandling",
     },
@@ -577,6 +587,8 @@ CHAPTER_CASES = [
             "dok:data:somb-2014-2809",
             "data:rt-2005-18",
             "dok:data:somb-2011-2413",
+            "data:forarbeid-pbl-34-2",                 # Forarbeider §34-2 overgangsbestemmelser
+            "data:forarbeid-pbl-34-4",                 # Forarbeider §34-4 ikrafttreden
         ],
         "description": "Kap 34: overgangsbestemmelser og eldre planer",
     },
@@ -638,6 +650,7 @@ PRACTICAL_CASES = [
             "data:rt-1993-278",
             "dok:data:somb-2023-5332",
             "data:ot-prp-32-2007-2008-plandelen",
+            "data:rt-2003-764",                        # Reguleringsgaranti — erstatning HR
         ],
         "description": "Plankonflikt — gammel reg.plan vs ny kommuneplan (HR + forarbeid)",
     },
@@ -668,6 +681,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2024-24-797",
             "dok:data:somb-2021-1831",
             "data:rt-2007-257",
+            "data:hr-2020-1869-a",                     # LNF-formål sjønære områder — HR
         ],
         "description": "LNF-bruk og dispensasjon — gardsturisme",
     },
@@ -738,6 +752,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-5177",
             "data:prop-110-l-2016-2017",
+            "data:forarbeid-pbl-31-1",                 # Forarbeider §31-1 vedlikeholdsplikt
         ],
         "description": "Verneverdi — bevaring kulturmiljø og fasadeendring",
     },
@@ -784,6 +799,7 @@ PRACTICAL_CASES = [
             "data:rt-2000-1066",
             "dok:data:kdd-2024-24-1648",
             "dok:data:somb-2021-894",
+            "data:t-2-09-plandelen",                   # Rundskriv plandelen
         ],
         "description": "Plankrav — når kreves detaljregulering (§12-1 tredje ledd)",
     },
@@ -829,6 +845,7 @@ PRACTICAL_CASES = [
             "dok:data:somb-2014-3445",
             "data:ot-prp-32-2007-2008-plandelen",
             "data:prop-110-l-2016-2017",
+            "data:forarbeid-pbl-19-2",                 # Forarbeider §19-2 dispensasjon
         ],
         "description": "Grensedragning — flere dispensasjoner vs planendring (+ forarbeid)",
     },
@@ -842,6 +859,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2014-14-6652-2",   # KDD: §31-2 uforholdsmessige kostnader eksist. bygg
             "dok:data:kdd-2023-23-5177",     # KDD: §29-2 visuelle kvaliteter og bevaring
+            "data:forarbeid-pbl-19-2",                 # Forarbeider §19-2 dispensasjon
         ],
         "description": "Verneverdi vs energikrav — dispensasjon TEK17",
     },
@@ -872,6 +890,7 @@ PRACTICAL_CASES = [
             "data:la-2022-95573",
             "dok:data:somb-2008-1561",
             "dok:data:kdd-2008-08-2303-11",
+            "data:rt-2002-209",                        # Sæther-dommen — forholdsmessighet HR
         ],
         "description": "Etterhåndsdispensasjon — ulovlig tiltak",
     },
@@ -919,6 +938,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2012-12-1270-3",
             "dok:data:kdd-2022-22-4570-2",
             "dok:data:kdd-2015-15-1439-2",
+            "dok:data:kdd-2022-22-1943-2",             # Bruksendring eldre bygning KDD
         ],
         "description": "Bruksendring bolig → næring — klassisk case",
     },
@@ -932,6 +952,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "data:prop-99-l-2013-2014",
             "dok:data:somb-2022-6138",
+            "data:forarbeid-pbl-20-5",                 # Forarbeider §20-5 unntak søknadsplikt
         ],
         "description": "Riving og søknadsplikt — frittstående garasje",
     },
@@ -945,6 +966,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "data:h-50-93-skilt-reklame",    # Rundskriv: H-50/93 skilt og reklameinnretninger
             "data:ot-prp-45-2007-2008",      # Forarbeid: §20-1/§30-3 skilt og reklame
+            "data:forarbeid-pbl-30-3",                 # Forarbeider §30-3 skilt/reklame
         ],
         "description": "Skilt og reklame — søknadsplikt §30-3 (rundskriv + forarbeid)",
     },
@@ -989,6 +1011,8 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2016-16-2572-2",   # KDD: §21-7/SAK §7-1 tidsfrist søknad om endring
             "data:ot-prp-45-2007-2008",      # Forarbeid: §21-2/§21-4 søknadssystem
             "data:prop-99-l-2013-2014",      # Forarbeid: §21-2/§21-4 forenklinger søknadsprosess
+            "data:forarbeid-pbl-21-4",                 # Forarbeider §21-4 behandling av søknad
+            "data:forarbeid-pbl-21-2",                 # Forarbeider §21-2 søknad om tillatelse
         ],
         "description": "Søknadssystem — ett-trinn vs ramme+igangsetting (KDD + forarbeider)",
     },
@@ -1003,6 +1027,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2012-12-994-2",    # KDD: §29-4 vilkårsfastsettelse og dokumentasjon
             "data:hr-2025-1840-a",           # HR: Sande-saken — bortfall av byggetillatelse
             "dok:data:kdd-2015-15-3058-22",  # KDD: §28-1 kommunens adgang til å kreve dokumentasjon
+            "data:forarbeid-pbl-21-4",                 # Forarbeider §21-4 behandling av søknad
         ],
         "description": "Vilkårslære — vilkår i byggetillatelse",
     },
@@ -1017,6 +1042,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2020-20_5393",     # KDD: nabovarsel i sameier
             "dok:data:kdd-2016-16-3679-2",   # KDD: §21-4 nabovarsel til panthaver
             "dok:data:kdd-2023-23-4541",     # KDD: §21-7 hva er «merknader»
+            "data:forarbeid-pbl-21-3",                 # Forarbeider §21-3 nabovarsling
         ],
         "description": "Nabovarsel — effekt av naboprotester",
     },
@@ -1064,6 +1090,7 @@ PRACTICAL_CASES = [
             "dok:data:somb-2006-2066",
             "dok:data:kdd-2023-23-5218",
             "dok:data:somb-2018-756",
+            "data:forarbeid-pbl-1-9",                  # Forarbeider §1-9 klage
         ],
         "description": "Klage på byggesaksvedtak — frist og instans",
     },
@@ -1078,6 +1105,7 @@ PRACTICAL_CASES = [
             "data:h-17-92-klage-utsatt-iverksetting",
             "dok:data:somb-2022-2305",
             "dok:data:somb-2010-14",
+            "data:forarbeid-pbl-1-9",                  # Forarbeider §1-9 klage
         ],
         "description": "Klagerett — naboklage på byggetillatelse",
     },
@@ -1094,6 +1122,7 @@ PRACTICAL_CASES = [
             "dok:data:somb-2024-682",        # Somb: tilsyn vs ulovlighetsoppfølging §32-1/§25-1
             "dok:data:kdd-2022-22-3218-4",   # KDD: §25-2 sakkyndig bistand på tiltakshavers regning
             "data:prop-99-l-2013-2014",      # Forarbeid: §25-1/§25-2 tilsyn
+            "data:forarbeid-pbl-25-1",                 # Forarbeider §25-1 tilsynsplikt
         ],
         "description": "Tilsyn — uanmeldt kontroll og forhåndsvarsel",
     },
@@ -1110,6 +1139,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2022-22-6571-3",
             "data:h-01-06-opparbeidelse",
             "dok:data:somb-2014-3195",
+            "data:forarbeid-pbl-27-2",                 # Forarbeider §27-2 avløp
         ],
         "description": "Privat VA — avløpskrav uten kommunalt nett",
     },
@@ -1126,6 +1156,7 @@ PRACTICAL_CASES = [
             "data:h-01-06-opparbeidelse",
             "dok:data:kdd-2022-22-1407-2",
             "dok:data:kdd-2020-20-3814-4",
+            "data:forarbeid-pbl-18-1",                 # Forarbeider §18-1 opparbeidelse
         ],
         "description": "Adkomstkrav — utrykningskjøretøy og byggetillatelse",
     },
@@ -1143,6 +1174,8 @@ PRACTICAL_CASES = [
             "dok:data:somb-2018-3058",
             "dok:data:kdd-2011-11-312-2",
             "dok:data:kdd-2022-22-732-2",
+            "data:forarbeid-pbl-27-1",                 # Forarbeider §27-1 vannforsyning
+            "data:forarbeid-pbl-27-2",                 # Forarbeider §27-2 avløp
         ],
         "description": "Tilknytningsplikt — tvangstilkobling kommunalt VA",
     },
@@ -1158,6 +1191,8 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2015-15-3058-22",  # KDD: §28-1 dokumentasjon sikkerhet mot fare
             "data:h-5-18-samfunnssikkerhet", # Rundskriv: samfunnssikkerhet i planlegging
             "dok:data:kdd-2015-15-4970-2",   # KDD: §28-1 gravetiltak kvikkleireområder
+            "data:forarbeid-pbl-28-1",                 # Forarbeider §28-1 byggegrunn
+            "dok:data:kdd-2015-15-3058-7",             # Fradeling i fareområde §28-1 KDD
         ],
         "description": "Geoteknikk — kvikkleire og dokumentasjonskrav",
     },
@@ -1172,6 +1207,7 @@ PRACTICAL_CASES = [
             "dok:data:somb-2011-870",
             "dok:data:kdd-2019-19-5053-3",
             "dok:data:kdd-2013-13-1048-2",
+            "data:forarbeid-pbl-28-4",                 # Forarbeider §28-4 sikring
         ],
         "description": "Vedlikeholdsplikt ubebygd areal — §28-4",
         "sparse": True,
@@ -1189,6 +1225,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2022-22-1719-2",
             "dok:data:kdd-2022-22-4185-2",
             "dok:data:kdd-2017-17-402-8",
+            "data:forarbeid-pbl-29-1",                 # Forarbeider §29-1 plassering/høyde
         ],
         "description": "Solforhold og nabointeresser — §29-1/§29-2",
     },
@@ -1205,6 +1242,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2019-19-3943-4",
             "dok:data:kdd-2022-22-1719-2",
             "dok:data:kdd-2017-17-402-8",
+            "data:forarbeid-pbl-29-2",                 # Forarbeider §29-2 visuelle kvaliteter
         ],
         "description": "Estetikkravet §29-2 — arkitektonisk tilpasning",
     },
@@ -1245,7 +1283,9 @@ PRACTICAL_CASES = [
         "sections": ["lov:pbl§29-3", "lov:tek17§12-1"],
         "themes": ["universell-utforming"],
         "keywords": ["universell", "utforming", "rullestol", "tilgjengelighet"],
-        "gold_docs": [],
+        "gold_docs": [
+            "data:forarbeid-pbl-29-3",                 # Forarbeider §29-3 universell utforming
+        ],
         "description": "Universell utforming — krav til nye boliger",
         "sparse": True,
     },
@@ -1262,6 +1302,7 @@ PRACTICAL_CASES = [
             "data:hr-2021-2201-a",
             "data:prop-122-l-2009-2010",
             "dok:data:kdd-2016-16-1798-2",
+            "data:forarbeid-pbl-23-1",                 # Forarbeider §23-1 tiltakshavers ansvar
         ],
         "description": "Ansvarsfordeling — kommune vs entreprenør ved byggfeil",
     },
@@ -1288,6 +1329,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2024-24-1648",    # KDD: driftsbygning landbruk søknadsplikt
             "dok:data:sak10-id2917905",      # SAK10 § 4-3: unntak driftsbygninger
+            "data:forarbeid-pbl-30-1",                 # Forarbeider §30-1 landbruksbygg
         ],
         "description": "Landbruksbygg — forenklede regler for driftsbygninger",
     },
@@ -1316,6 +1358,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2022-22-1943-2",   # KDD: bruksendring fritidsbolig helårsbolig
             "dok:data:kdd-2015-15-1439-2",   # KDD: fritidsbolig bruksendring
             "dok:data:kdd-2022-22-4570-2",   # KDD: bruksendring boenhet
+            "dok:data:kdd-2012-12-1270-3",             # Bruksendring LNF hytte→bolig KDD
         ],
         "description": "Fritidsbolig til helårsbolig — bruksendring og plan",
     },
@@ -1330,6 +1373,8 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2013-13-1048-2",   # KDD: pålegg eksisterende bygg §31-4
             "dok:data:kdd-2023-23-4274-3",   # KDD: tilbakevirkende krav eksisterende
             "data:prop-64-l-2020-2021",      # Forarbeid: endringer kap 31
+            "data:forarbeid-pbl-31-4",                 # Forarbeider §31-4 pålegg utbedring
+            "data:forarbeid-pbl-31-3",                 # Forarbeider §31-3 sikring/istandsetting
         ],
         "description": "Tilbakevirkende krav — §31-3/§31-4 på eksisterende bygg",
     },
@@ -1343,6 +1388,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-2527",     # KDD: universell utforming eksisterende
             "dok:data:kdd-2022-22-5620-3",   # KDD: UU krav eldre bygninger
+            "data:forarbeid-pbl-31-4",                 # Forarbeider §31-4 pålegg
         ],
         "description": "UU og eksisterende bygg — heis i eldre blokk",
     },
@@ -1373,6 +1419,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2010-10-2102-3",   # KDD: hovedombygging vedlikehold
             "data:prop-64-l-2020-2021",      # Forarbeid: endringer kap 31
             "dok:data:kdd-2022-22-1943-2",   # KDD: bruksendring oppgradering
+            "data:forarbeid-pbl-31-4",                 # Forarbeider §31-4 pålegg
         ],
         "description": "Oppgradering eksisterende — grensen for krav etter §31-2",
     },
@@ -1387,6 +1434,8 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2013-13-1048-2",   # KDD: sikring falleferdig §31-5
             "dok:data:somb-2012-1175",        # Somb: pålegg sikring/riving
             "dok:data:kdd-2015-15-1054-2",   # KDD: kommunens pålegg farlig bygg
+            "data:forarbeid-pbl-31-5",                 # Forarbeider §31-5 avslå riving
+            "data:forarbeid-pbl-28-4",                 # Forarbeider §28-4 sikring farlig bygning
         ],
         "description": "Sikring og riving — §31-5 falleferdige bygninger",
     },
@@ -1400,6 +1449,7 @@ PRACTICAL_CASES = [
         "gold_docs": [
             "dok:data:kdd-2023-23-5177",     # KDD: vedlikehold bevaringsverdig bygg
             "data:prop-110-l-2016-2017",     # Forarbeid: kulturminner/vern i pbl
+            "data:forarbeid-pbl-31-1",                 # Forarbeider §31-1 vedlikeholdsplikt
         ],
         "description": "Vern og vedlikehold — vindusskifte i bevaringsverdig bygg",
     },
@@ -1415,6 +1465,7 @@ PRACTICAL_CASES = [
             "dok:data:kdd-2008-08-2303-11",  # KDD: ulovlig tiltak oppfølging
             "dok:data:somb-2018-4398",        # Somb: ulovlighetsoppfølging foreldelse
             "data:rt-2002-209",               # HR: foreldelse ulovlig byggetiltak
+            "data:forarbeid-pbl-32-3",                 # Forarbeider §32-3 pålegg retting/stans
         ],
         "description": "Ulovlighetsoppfølging — foreldelse og tidsfrist",
     },
@@ -1445,6 +1496,7 @@ PRACTICAL_CASES = [
             "data:hr-2021-797-a",            # HR: eieransvar ulovlig bygg
             "data:h-03-01-ulovlighetsoppfoelging",  # Rundskriv: ulovlighetsoppfølging
             "data:lb-2016-76112",            # LG: ny eier overtredelsesgebyr
+            "data:forarbeid-pbl-32-8",                 # Forarbeider §32-8 overtredelsesgebyr
         ],
         "description": "Eieransvar — ny eier av eiendom med ulovlig tiltak",
     },
