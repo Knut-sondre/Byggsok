@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2473,
+    "total_nodes": 2478,
     "documents": 587,
     "documents_by_source": {
       "kdd": 328,
@@ -62,7 +62,7 @@
     "regulation_texts": 36,
     "preparatory_works": 9,
     "circulars": 21,
-    "hyperedges": 1604,
+    "hyperedges": 1609,
     "cross_refs_resolved": 123,
     "cross_refs_dropped": 121,
     "paragraph_index_sections": 806
@@ -35067,17 +35067,99 @@
       "source": "",
       "date": "",
       "status": "",
-      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Ny struktur skiller søknadsplikt fra tiltakslisten Side 98 Bestemmelsens forste ledd lister opp alle de tiltak som omfattes av byggesaksbestemmelsene. Listen er likelydende med opplistingen i navarende § 20-1 forste ledd, men skilles fra soknadspliktregelen. Etter forslaget listes elementene fra hverandre, slik at § 20-1 kun lister opp tiltak etter byggesaksbestemmelsene. Begrepet «byggesaksbestemmelsene» brukes for a henvise til byggesaksdelen i loven for a gjore det klart at tiltakene som listes i § 20-1 ogsa omfattes av lovens fellesbestemmelser. Forskriftshjemmel for definering av tiltak i andre ledd Side 98 I andre ledd er det foreslatt viderefort en hjemmel for a definere tiltak etter forste ledd i forskrift. --- Ny redigering av kapittel 20 - virkeområde atskilt fra søknadsplikt Side 15-16 Departementet foreslår å dele opp bestemmelsene i kapittel 20 på en annen måte enn i høringsforslaget. Formålet med endringsforslaget er å gi et ryddigere regelverk, der hver bestemmelse regulerer ett enkelt forhold virkeområde, søknadsplikt, med videre. Ny § 20-1 angir virkeområdet mens ny § 20-2 angir søknadsplikten for tiltak. Forslaget skal ikke endre innholdet i reglene. Tittelen endres til «Tiltak som omfattes av byggesaksbestemmelsene». Forbudsvirkningen i nåværende § 20-1 kan gjentas og skal nå fremgå av ny § 20-2 første ledd. «Midlertidige tiltak» presiseres i ny § 20-4. --- Presisering av søknadsplikt for ny boenhet i eks [...] ommunens oppgave i søknadsfasen er å kontrollere at tiltaket ikke strider mot eksterne rammer plan, lover og overordnede tekniske rammevilkår. Kontroll av detaljerte tekniske rammevilkår legges på tiltakshavers fagkyndige medhjelpere. Kommunen skal ikke selv foreta den tekniske kontroll, men sikre at den blir foretatt av godkjente foretak. --- Søknadsplikt for riving - irreversibilitet som begrunnelse Side 366-367 Utvalget viderefører søknadsplikten for riving 1985-lovens § 91, nå § 20-1 bokstav e og begrunner dette med at riving er irreversibelt og berører kulturminnevern, nabohensyn, miljø og avfallshåndtering. Utvalget drøfter om riving burde kunne gjøres uten søknad for mindre tiltak, men konkluderer med generell søknadsplikt. --- Sikkerhetsventil for tiltak utenfor søknadsplikten Side 174-175 13.1.6.3.4 NOU-ens lovforslag § 20-6 gjeldende § 20-1 første ledd bokstav l omhandler tiltak som kan vanskeliggjøre gjennomføring av plan. Bestemmelsen fungerer som en sikkerhetsventil for å fange opp tiltak som ellers ville vært unntatt fra søknadsplikt. Utvalget presiserer at det heter at tiltaket ikke må «være til vesentlig ulempe for gjennomføringen av planen» - terskelen er høyere enn bare å være i strid med plan. Eksempler på tiltak som omfattes er store flatehogster eller nyryddingsarbeider i verneområder avsatt i kommuneplanen. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 tiltak behandlet etter andre lover. ---",
+      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Ny struktur skiller søknadsplikt fra tiltakslisten Side 98 Bestemmelsens forste ledd lister opp alle de tiltak som omfattes av byggesaksbestemmelsene. Listen er likelydende med opplistingen i navarende § 20-1 forste ledd, men skilles fra soknadspliktregelen. Etter forslaget listes elementene fra hverandre, slik at § 20-1 kun lister opp tiltak etter byggesaksbestemmelsene. Begrepet «byggesaksbestemmelsene» brukes for a henvise til byggesaksdelen i loven for a gjore det klart at tiltakene som listes i § 20-1 ogsa omfattes av lovens fellesbestemmelser. Forskriftshjemmel for definering av tiltak i andre ledd Side 98 I andre ledd er det foreslatt viderefort en hjemmel for a definere tiltak etter forste ledd i forskrift. --- Ny redigering av kapittel 20 - virkeområde atskilt fra søknadsplikt Side 15-16 Departementet foreslår å dele opp bestemmelsene i kapittel 20 på en annen måte enn i høringsforslaget. Formålet med endringsforslaget er å gi et ryddigere regelverk, der hver bestemmelse regulerer ett enkelt forhold virkeområde, søknadsplikt, med videre. Ny § 20-1 angir virkeområdet mens ny § 20-2 angir søknadsplikten for tiltak. Forslaget skal ikke endre innholdet i reglene. Tittelen endres til «Tiltak som omfattes av byggesaksbestemmelsene». Forbudsvirkningen i nåværende § 20-1 kan gjentas og skal nå fremgå av ny § 20-2 første ledd. «Midlertidige tiltak» presiseres i ny § 20-4. --- --- Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Om [...] at dersom tiltaket er ment å skulle plasseres for lengre tid enn 2 måneder, skal søknad innsendes før tiltaket plasseres. Transportable bygninger og konstruksjoner er en videreføring av SAK § 11 andre ledd, men fristen vil være to måneder. --- Fra flerspor til enkeltspor - forenkling av søknadssystemet Linje 14750-15186 Utvalget foreslår å fjerne meldingssystemet og «enkle tiltak»-kategoriene for å skape et enklere søknadssystem med færre «spor». Søknadssystemet skal ha én logisk struktur der tiltak enten er søknadspliktige § 20-1, søknadspliktige men kan forestås av tiltakshaver § 20-2, eller fritatt fra søknadsplikt §§ 20-3, 20-4. Meldingsordningen oppheves fordi den har skapt forvirring. Søknadsplikt som premiss for forvaltningskontroll Linje 15020-15026 Søknadssystemet må utformes slik at det balanserer tiltakshavers interesser, offentlige hensyn og naboer/gjenboeres interesser. Det bør være enkelt å forstå, lett tilgjengelig og legge opp til en saksbehandling som ikke er mer omfattende enn nødvendig for å ivareta de hensyn som begrunner søknadsplikt. Rolleavklaring mellom kommune og fagkyndige foretak Linje 15059-15080 Kommunens oppgave i søknadsfasen er å kontrollere at tiltaket ikke strider mot eksterne rammer plan, lover og overordnede tekniske rammevilkår. Kontroll av detaljerte tekniske rammevilkår legges på tiltakshavers fagkyndige medhjelpere. Kommunen skal ikke selv foreta den tekniske kontroll, men sikre at den blir foretatt av godkjente foretak. --- ---",
       "content_path": "data/forarbeider/per-paragraf/pbl-20-1.md",
       "source_document_ids": [
         "prop-99-l-2013-2014",
-        "prop-64-l-2020-2021",
         "ot-prp-45-2007-2008",
         "innst-o-50-2008-2009",
         "nou-2003-24",
         "nou-2005-12"
       ],
       "section_id": "pbl§20-1"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-d",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav d - Bruksendring",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Prop. 99 L 2013-2014 — Forenklinger i byggesaksdelen Presisering av søknadsplikt for ny boenhet i eksisterende bolig Side 84-85 Departementet presiserer at utleie av del av bolig ikke i seg selv utløser søknadsplikt, og dermed heller ingen nye byggtekniske krav etter plan- og bygningsloven. Opprettelse av et utleieforhold skal heller ikke til saksbehandling i kommunen. Det er imidlertid en forutsetning at arealet lovlig kan brukes til boligareal hoveddel. Søknadsplikt oppstår først når den utleide delen av boligen som leies ut må defineres som en selvstendig boenhet etter plan- og bygningsloven, selv om den avgrensede delen har alle hovedfunksjoner. Definisjon av «selvstendig boenhet» - fysiske kriterier Side 85 Etter departementets vurdering må søknadsplikten for en ny boenhet basere seg på rent fysiske kriterier ved selve bygget, og ikke forhold ved organisering av beboerne. En ny boenhet må kunne fungere som en selvstendig enhet og må ha alle hovedfunksjoner for en bolig. Med hovedfunksjoner menes stue, kjøkken, soverom soveplass, bad og toalett. En selvstendig boenhet må etter departementets syn ha en egen separat inngang. Boenheten må videre være fysisk adskilt fra øvrig boligareal i den eksisterende boligen. Det vil si at det ikke er intern forbindelse mellom «enhetene». --- Prop. 64 L 2020-2021 — Eksisterende byggverk og hyblifisering Hybel — departementets arbeidsdefinisjon Side 67-71, 87-88 Ingen formell juridisk definisjon av «hybel» i norsk lov. Departementets arbeidsdefinisjon: enkeltrom i eksisterende bolig til utleie, der beboerne deler kjøkken, bad og/eller wc med andre hybler eller med primærboligen. Departementet avviser lovfesting av definisjon — umulig å dekke alle varianter i praksis. Terskel for søknadspliktig bruksendring Side 68-69 Terskelen for søknadspliktig bruksendring ved hyblifisering: bygge om eller tilrettelegge for flere beboere enn det som er vanlig for bolig av tilsvarende størrelse og romløsning. «Vanlig» vurderes objektivt — det er irrelevant om det er mange hyblifiserte boliger i sameiet eller nabolaget. Kommunal definisjonsmyndighet via arealplan Side 70 Kommunen kan via bestemmelser til arealplan § 11-9 nr. 5, § 12-7 nr. 2 definere hva som omfattes av «hyblifisering» i sin kommune. Dette gir kommunen verktøy til å tilpasse reguleringen til lokale forhold. Eierseksjonsloven § 49 — tredjedels flertall Side 70-71 Endring i eierseksjonsloven § 49: ombygging eller tilrettelegging til hybelformål i eierseksjonssameie krever vedtak med minst to tredjedels flertall på årsmøtet. Dette gir sameiet vetorett over hyblifisering selv om den ellers er lovlig etter plan- og bygningsloven.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-d.md",
+      "source_document_ids": [
+        "prop-99-l-2013-2014",
+        "prop-64-l-2020-2021"
+      ],
+      "section_id": "pbl§20-1-d"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-e",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav e - Riving",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "NOU 2005:12 — Mer effektiv bygningslovgivning II Søknadsplikt for riving - irreversibilitet som begrunnelse Side 366-367 Utvalget viderefører søknadsplikten for riving 1985-lovens § 91, nå § 20-1 bokstav e og begrunner dette med at riving er irreversibelt og berører kulturminnevern, nabohensyn, miljø og avfallshåndtering. Utvalget drøfter om riving burde kunne gjøres uten søknad for mindre tiltak, men konkluderer med generell søknadsplikt.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-e.md",
+      "source_document_ids": [
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-e"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-k",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav k - Vesentlig terrenginngrep",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Vesentlig terrenginngrep - terskler og omstendigheter Kap. 27 Vesentlig terrenginngrep omfatter både utgraving og oppfylling, herunder masseuttak av sand og grus, og bakkeplanering. Begrepet kan omfatte mudring og etablering av kunstig sandstrand. Jo mer ømfintlig terrenget er, desto mindre skal det til før søknadsplikten utløses. I sårbare områder som verdifulle kulturlandskap eller strandsonen vil også mindre inngrep kunne få store konsekvenser og må anses som vesentlige. Sammenheng mellom mindre inngrep over tid Kap. 27 Flere mindre utfyllinger eller uttak kan over tid føre til like store endringer i terrenget som ett større inngrep. Selv om ett enkelt inngrep ikke er stort nok til å etablere søknadsplikt, kan det være det når det ses i sammenheng med tidligere inngrep, med referanse til Ot.prp. nr. 57 1985-86 kapittel 7.5.2. --- NOU 2005:12 — Mer effektiv bygningslovgivning II Vesentlig terrenginngrep inkluderer mudring og kunstig sandstrand Side 492 Utvalget presiserer at begrepet vesentlig terrenginngrep etter omstendighetene kan omfatte både mudring og etablering av kunstig sandstrand, og vil i tilfelle være søknadspliktig.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-k.md",
+      "source_document_ids": [
+        "ot-prp-45-2007-2008",
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-k"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-l",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav l - Parkering, veg, landingsplass og tiltak som vanskeliggjør plan",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Ot.prp. nr. 45 2007-2008 — Byggesaksdelen Parkeringsplass - omfatter alle kjøretøytyper Kap. 27 Anlegg av parkeringsplass bør omfatte enhver parkeringsplass, enten det gjelder bil, fly, helikopter eller annet. For å tydeliggjøre dette er ordlyden endret slik at anlegg av landingsplass også uttrykkelig er nevnt, selv om dette ikke var en realitetsendring fra gjeldende lov. --- NOU 2005:12 — Mer effektiv bygningslovgivning II Tiltak som vanskeliggjør gjennomføring av plan Side 174-175 Utvalget drøfter om søknadsplikten bør utvides til å omfatte tiltak som kan vanskeliggjøre gjennomføring av plan. Gjeldende lov § 31 nr. 1 slår fast at reguleringsplan er bindende, og NOU-ens lovforslag § 20-6 tilsvarer gjeldende § 20-1 første ledd bokstav l fanger opp tiltak som ikke er søknads- eller meldepliktige men som kan «være til vesentlig ulempe for gjennomføringen av planen». Utvalget presiserer at terskelen er høyere enn bare å være «i strid med plan» - tiltaket må være til vesentlig ulempe for planens gjennomføring. Eksempler er store flatehogster eller nyryddingsarbeider i verneområder. Bestemmelsen er en sikkerhetsventil for tiltak utenfor søknadsplikten. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 som gjelder tiltak behandlet etter andre lover. Parkeringsplass omfatter bil, fly, helikopter Side 492 Etter utvalgets mening bør anlegg av parkeringsplass omfatte enhver parkeringsplass, enten det gjelder bil, fly, helikopter eller annet. Ordlyden er derfor endret slik at anlegg av landingsplass også uttrykkelig er nevnt. Sikkerhetsventil for tiltak utenfor søknadsplikten Side 174-175 NOU-ens lovforslag § 20-6 gjeldende § 20-1 første ledd bokstav l omhandler tiltak som kan vanskeliggjøre gjennomføring av plan. Bestemmelsen fungerer som en sikkerhetsventil for å fange opp tiltak som ellers ville vært unntatt fra søknadsplikt. Utvalget presiserer at det heter at tiltaket ikke må «være til vesentlig ulempe for gjennomføringen av planen» - terskelen er høyere enn bare å være i strid med plan. Eksempler på tiltak som omfattes er store flatehogster eller nyryddingsarbeider i verneområder avsatt i kommuneplanen. NB mapping: NOU-ens § 20-6 tilsvarer gjeldende PBL § 20-1 første ledd bokstav l, IKKE gjeldende § 20-6 tiltak behandlet etter andre lover.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-l.md",
+      "source_document_ids": [
+        "ot-prp-45-2007-2008",
+        "nou-2005-12"
+      ],
+      "section_id": "pbl§20-1-l"
+    },
+    {
+      "id": "data:forarbeid-pbl-20-1-n",
+      "type": "preparatory_work_compiled",
+      "label": "Forarbeider til PBL § 20-1 bokstav n - Hovedombygging",
+      "short_title": "",
+      "summary": "",
+      "source": "",
+      "date": "",
+      "status": "",
+      "text_snippet": "Prop. 64 L 2020-2021 — Eksisterende byggverk og hyblifisering Hovedombygging skilles ut som eget tiltak i bokstav n Side 49-51 Departementet skiller ut hovedombygging som eget tiltak i § 20-1 første ledd ny bokstav n. Forslaget er ment som en presisering og klargjøring av § 20-1, uten innholdsmessige endringer. Konsekvensene av om et tiltak er å anse som hovedombygging, vesentlig endring eller vesentlig reparasjon, er svært forskjellige: Ved hovedombygging må byggverket i sin helhet oppfylle krav gitt i lov, forskrift og arealplan. Ved vesentlig endring eller vesentlig reparasjon gjelder kravene kun for de delene av byggverket som det aktuelle tiltaket omfatter. Definisjon av hovedombygging - høy terskel Side 50 Med hovedombygging menes gjennomgripende endringer eller reparasjoner som er så omfattende at hele byggverket i det vesentlige blir fornyet. Det kreves betydelige arbeider og det er ikke mulig å gi en presis definisjon eller uttømmende oversikt over hva som utgjør en hovedombygging. Det avgjørende er omfanget av de arbeider som er nødvendige å gjennomføre. Terskelen for hva som utgjør en hovedombygging er svært høy. Hovedombygging som eget tiltak i forste ledd bokstav n Side 82 Hovedombygging skilles ut som eget tiltak i forste ledd ny bokstav n. Med hovedombygging menes gjennomgripende endringer eller reparasjoner som er sa omfattende at hele byggverket i det vesentlige fremstar som fornyet. Departementet presiserer at det ikke er mulig a gi en presis definisjon elle [...] byggings-/reparasjonskostnader i forhold til byggets verdi er et sentralt moment. Desto høyere andel, desto mer taler for hovedombygging. Men dette er ikke alene avgjørende. Enkelttiltak som IKKE er hovedombygging Side 43-44 Konkret avklaring: endring av takvinkel alene, bygging av arker eller takoppløft alene, utskifting av fasade/kledning alene = IKKE hovedombygging isolert sett. Hvert enkelttiltak må ses i sammenheng med omfanget av øvrige arbeider. Forsikringsselskap og tilbygg Side 44 Særregel: forsikringsselskapers gjenoppføring av større tilbygg til bolig etter skade kan utgjøre hovedombygging. Departementet anerkjenner forsikringstilfellene som en praktisk kategori. Tre konkrete eksempler fra høringsnotatet Side 44-46 Departementet gjengir tre konkrete eksempler som illustrerer grensedragningen: 1. Eldre bolig med totalrenovering innvendig + fasadeendring = ja 2. Utskifting av tak + vinduer + fasadekledning uten innvendig = nei 3. Tilbygg som dobler arealet + innvendig ombygging av eksisterende = ja Klagerett — enkeltvedtak Side 45-46 Vurderingen av om et tiltak er hovedombygging er et enkeltvedtak i forvaltningslovens forstand jf. NUT 1960:2 side 209. Konsekvens: full klagerett for tiltakshaver. Dette var tidligere uavklart. --- Hovedombygging som nytt søknadspliktig tiltak Side 41-46 Hovedombygging inntas eksplisitt i § 20-1 gjennom ny § 31-12. Tidligere fulgte søknadsplikten av ulovfestet praksis og tolkning. Lovfestingen sikrer klarere hjemmel og klagerett.",
+      "content_path": "data/forarbeider/per-paragraf/pbl-20-1-n.md",
+      "source_document_ids": [
+        "prop-64-l-2020-2021"
+      ],
+      "section_id": "pbl§20-1-n"
     },
     {
       "id": "data:forarbeid-pbl-20-2",
@@ -41254,6 +41336,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§31-2",
           "relation": "tolker"
         },
@@ -41300,10 +41390,6 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-d",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-gen",
@@ -41404,6 +41490,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -41413,6 +41503,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
           "relation": "utfyller"
         },
         {
@@ -41434,10 +41528,6 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-k",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-f",
@@ -41647,6 +41737,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -41673,10 +41767,6 @@
         {
           "id": "lov:tek17§2-2",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-m",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§5-4-k",
@@ -41782,6 +41872,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -41816,10 +41910,6 @@
         {
           "id": "lov:tek17§7-3",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-m",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§5-4-g",
@@ -42136,11 +42226,15 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-2",
+          "id": "lov:pbl§20-1-a",
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-a",
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
         {
@@ -42410,6 +42504,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -42423,6 +42521,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-d",
           "relation": "utfyller"
         },
         {
@@ -42443,14 +42545,6 @@
         },
         {
           "id": "lov:tek17§6-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-k",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§4-1-d",
           "relation": "utfyller"
         },
         {
@@ -43654,6 +43748,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§29-5",
           "relation": "tolker"
         },
@@ -43970,11 +44068,11 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-2",
+          "id": "lov:pbl§20-1-d",
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-d",
+          "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
         {
@@ -44461,15 +44559,15 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-k",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§29-4",
           "relation": "tolker"
         },
         {
           "id": "lov:pbl§30-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§20-1-k",
           "relation": "tolker"
         },
         {
@@ -44910,6 +45008,10 @@
       "sections": [
         {
           "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-f",
           "relation": "tolker"
         },
         {
@@ -46112,6 +46214,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-b",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -46142,10 +46248,6 @@
         {
           "id": "lov:pbl§20-1-c",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§4-1-b",
-          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§5-4-gen",
@@ -46733,6 +46835,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-c",
           "relation": "utfyller"
         },
         {
@@ -47341,6 +47447,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -47383,10 +47493,6 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-f",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-d",
@@ -47835,6 +47941,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§6-3",
           "relation": "utfyller"
         },
@@ -47860,10 +47970,6 @@
         },
         {
           "id": "lov:tek17§6-4",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -50850,6 +50956,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -50859,6 +50969,10 @@
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-e",
           "relation": "utfyller"
         },
         {
@@ -50879,14 +50993,6 @@
         },
         {
           "id": "lov:tek17§6-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-f",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§4-1-e",
           "relation": "utfyller"
         },
         {
@@ -51243,6 +51349,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -51257,10 +51367,6 @@
         {
           "id": "lov:sak10§4-3",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-m",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-3-c",
@@ -51314,6 +51420,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -51336,10 +51446,6 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-d",
-          "relation": "tolker"
         },
         {
           "id": "lov:tek17§1-2-ledd8",
@@ -52833,6 +52939,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§6-3",
           "relation": "utfyller"
         },
@@ -52858,10 +52968,6 @@
         },
         {
           "id": "lov:tek17§6-5",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -52921,6 +53027,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -52942,10 +53052,6 @@
         },
         {
           "id": "lov:tek17§6-5",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -53049,6 +53155,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -53070,10 +53180,6 @@
         },
         {
           "id": "lov:pbl§31-2",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§20-1-d",
           "relation": "tolker"
         },
         {
@@ -53227,6 +53333,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -53244,10 +53354,6 @@
         },
         {
           "id": "lov:pbl§23-1",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§20-1-j",
           "relation": "tolker"
         },
         {
@@ -53328,6 +53434,10 @@
         },
         {
           "id": "lov:pbl§20-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§20-1-g",
           "relation": "tolker"
         },
         {
@@ -54656,6 +54766,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -54669,10 +54783,6 @@
         },
         {
           "id": "lov:pbl§20-1-d",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§20-1-g",
           "relation": "tolker"
         },
         {
@@ -57907,6 +58017,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§12-2-g",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§10-1-gen",
           "relation": "tolker"
         },
@@ -58352,6 +58466,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§13-5-d",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
         },
@@ -58475,6 +58593,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-3-a",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -58504,10 +58626,6 @@
         },
         {
           "id": "lov:sak10§4-1-gen",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-3-a",
           "relation": "utfyller"
         },
         {
@@ -58610,6 +58728,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -58631,10 +58753,6 @@
         },
         {
           "id": "lov:pbl§20-1-d",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§20-1-g",
           "relation": "tolker"
         },
         {
@@ -58752,6 +58870,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-c",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§6-7",
           "relation": "utfyller"
         },
@@ -58781,14 +58907,6 @@
         },
         {
           "id": "lov:tek17§6-3",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1-a",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§4-1-c",
           "relation": "utfyller"
         },
         {
@@ -59046,6 +59164,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-e",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -59068,10 +59190,6 @@
         {
           "id": "lov:pbl§20-1-f",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§4-1-e",
-          "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1-f",
@@ -59142,6 +59260,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-d",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -59156,10 +59278,6 @@
         {
           "id": "lov:tek17§12-2",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:pbl§20-1-d",
-          "relation": "tolker"
         },
         {
           "id": "lov:sak10§2-1-a",
@@ -59325,6 +59443,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§20-1-g",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:pbl§20-2",
           "relation": "tolker"
         },
@@ -59457,6 +59579,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§4-1-f",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:tek17§5-2",
           "relation": "utfyller"
         },
@@ -59483,10 +59609,6 @@
         {
           "id": "lov:pbl§20-1-a-konstruksjon",
           "relation": "tolker"
-        },
-        {
-          "id": "lov:sak10§4-1-f",
-          "relation": "utfyller"
         },
         {
           "id": "lov:tek17§5-4-gen",
@@ -60029,11 +60151,19 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:sak10§3-1-e",
+          "relation": "utfyller"
+        },
+        {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
         },
         {
           "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1-b",
           "relation": "utfyller"
         },
         {
@@ -60077,15 +60207,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§4-1-b",
-          "relation": "utfyller"
-        },
-        {
           "id": "lov:tek17§1-2-gen",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§3-1-e",
           "relation": "utfyller"
         },
         {
@@ -75462,6 +75584,176 @@
       ]
     },
     {
+      "id": "he:data:forarbeid-pbl-20-1-d",
+      "document": "data:forarbeid-pbl-20-1-d",
+      "sections": [
+        {
+          "id": "lov:pbl§11-9",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§12-7",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-d",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:bruksendring",
+        "tema:eksisterende-byggverk",
+        "tema:saksbehandling",
+        "tema:soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:boenhet",
+        "begrep:hoveddel",
+        "begrep:hybel"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-e",
+      "document": "data:forarbeid-pbl-20-1-e",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-e",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:riving"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-k",
+      "document": "data:forarbeid-pbl-20-1-k",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1-k",
+          "relation": "forarbeid-til"
+        }
+      ],
+      "themes": [
+        "tema:soknadsplikt",
+        "tema:strandsone"
+      ],
+      "concepts": [
+        "begrep:terrenginngrep"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-l",
+      "document": "data:forarbeid-pbl-20-1-l",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-l",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-6",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:kommuneplan",
+        "tema:reguleringsplan",
+        "tema:soknadsplikt",
+        "tema:unntak-soknadsplikt"
+      ],
+      "concepts": [
+        "begrep:parkering"
+      ]
+    },
+    {
+      "id": "he:data:forarbeid-pbl-20-1-n",
+      "document": "data:forarbeid-pbl-20-1-n",
+      "sections": [
+        {
+          "id": "lov:pbl§20-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§20-1-n",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§31-12",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:sak10§2-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-2",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§4-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§19-1",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§19-5",
+          "relation": "utfyller"
+        }
+      ],
+      "themes": [
+        "tema:eksisterende-byggverk",
+        "tema:hovedombygging",
+        "tema:soknadsplikt",
+        "tema:tiltaksklasse"
+      ],
+      "concepts": [
+        "begrep:baerende-konstruksjon",
+        "begrep:enkeltvedtak",
+        "begrep:fasadeendring",
+        "begrep:klage",
+        "begrep:riving",
+        "begrep:vesentlig-endring"
+      ]
+    },
+    {
       "id": "he:data:forarbeid-pbl-20-1",
       "document": "data:forarbeid-pbl-20-1",
       "sections": [
@@ -75471,14 +75763,6 @@
         },
         {
           "id": "lov:pbl§1-6",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "lov:pbl§11-9",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "lov:pbl§12-7",
           "relation": "forarbeid-til"
         },
         {
@@ -75498,15 +75782,7 @@
           "relation": "forarbeid-til"
         },
         {
-          "id": "lov:pbl§20-6",
-          "relation": "forarbeid-til"
-        },
-        {
           "id": "lov:pbl§29-2",
-          "relation": "forarbeid-til"
-        },
-        {
-          "id": "lov:pbl§31-12",
           "relation": "forarbeid-til"
         },
         {
@@ -75528,48 +75804,24 @@
         {
           "id": "lov:sak10§3-2",
           "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§19-1",
-          "relation": "utfyller"
-        },
-        {
-          "id": "lov:sak10§19-5",
-          "relation": "utfyller"
         }
       ],
       "themes": [
         "tema:ansvarsrett",
         "tema:bruksendring",
-        "tema:eksisterende-byggverk",
-        "tema:hovedombygging",
         "tema:igangsettingstillatelse",
-        "tema:kommuneplan",
         "tema:midlertidig-forbud",
         "tema:midlertidige-tiltak",
         "tema:rammetillatelse",
-        "tema:reguleringsplan",
         "tema:saksbehandling",
         "tema:soknadsplikt",
-        "tema:strandsone",
-        "tema:tiltaksklasse",
         "tema:unntak-soknadsplikt"
       ],
       "concepts": [
-        "begrep:baerende-konstruksjon",
-        "begrep:boenhet",
         "begrep:campingvogn",
-        "begrep:enkeltvedtak",
-        "begrep:fasadeendring",
-        "begrep:hoveddel",
         "begrep:husbaat",
-        "begrep:hybel",
         "begrep:ildsted",
-        "begrep:klage",
         "begrep:kumulering",
-        "begrep:parkering",
-        "begrep:riving",
-        "begrep:terrenginngrep",
         "begrep:tillatelse",
         "begrep:tiltaksbegrep",
         "begrep:vesentlig-endring"
@@ -96220,7 +96472,7 @@
     "lov:pbl§11-9": [
       "data:forarbeid-pbl-11-9",
       "data:forarbeid-pbl-12-7",
-      "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-d",
       "data:forarbeid-pbl-21-2",
       "data:forarbeid-pbl-27-5",
       "data:forarbeid-pbl-28-7",
@@ -96449,7 +96701,7 @@
       "data:forarbeid-pbl-11-9",
       "data:forarbeid-pbl-12-7",
       "data:forarbeid-pbl-17-3",
-      "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-d",
       "data:forarbeid-pbl-21-2",
       "data:forarbeid-pbl-28-7",
       "data:forarbeid-pbl-29-3",
@@ -97014,6 +97266,9 @@
     ],
     "lov:pbl§20-1": [
       "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-e",
+      "data:forarbeid-pbl-20-1-l",
+      "data:forarbeid-pbl-20-1-n",
       "data:forarbeid-pbl-20-2",
       "data:forarbeid-pbl-20-3",
       "data:forarbeid-pbl-20-4",
@@ -97188,6 +97443,168 @@
       "dok:data:somb-2022-1387",
       "dok:data:somb-2022-6138",
       "dok:data:somb-2024-682"
+    ],
+    "lov:pbl§20-1-a": [
+      "data:hr-2015-1092-a",
+      "data:le-2015-186577",
+      "dok:data:kdd-2011-11-975-2",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-1934-2",
+      "dok:data:kdd-2014-14-1327-2",
+      "dok:data:kdd-2014-14-1799-1",
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2014-14-6352-3",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2015-15-3516-2",
+      "dok:data:kdd-2015-15-4686-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2018-18-5118-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2021-21-2929-3",
+      "dok:data:kdd-2021-21-4304-2",
+      "dok:data:kdd-2021-21-4613-2",
+      "dok:data:kdd-2021-21-593-3",
+      "dok:data:kdd-2022-22-1025-2",
+      "dok:data:kdd-2022-22-2520-2",
+      "dok:data:kdd-2022-22-3006",
+      "dok:data:kdd-2022-22-3796-3",
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2989935",
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2009-1191",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2010-3197"
+    ],
+    "lov:pbl§20-1-d": [
+      "data:forarbeid-pbl-20-1-d",
+      "data:hr-2010-412-a",
+      "data:lf-2024-88140",
+      "data:rt-1983-1067",
+      "data:rt-2010-291",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2012-12-893-4",
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-4200-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2016-16-603-2",
+      "dok:data:kdd-2017-17-3912-2",
+      "dok:data:kdd-2018-18-1639-3",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2022-22-6544-2",
+      "dok:data:kdd-2022-22-6880-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id2960496",
+      "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348",
+      "dok:data:sak10-id3017031"
+    ],
+    "lov:pbl§20-1-e": [
+      "data:forarbeid-pbl-20-1-e",
+      "dok:data:somb-2012-1175",
+      "dok:data:somb-2022-6138"
+    ],
+    "lov:pbl§20-1-f": [
+      "data:h-4-21-ladepunkter",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-4308-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2018-18-3055-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id650376"
+    ],
+    "lov:pbl§20-1-g": [
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2016-16-524-2",
+      "dok:data:kdd-2022-22-6880-2",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:sak10-id2609374",
+      "dok:data:sak10-id3004551",
+      "dok:data:sak10-id3005348"
+    ],
+    "lov:pbl§20-1-j": [
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-1518",
+      "dok:data:kdd-2014-14-1518-6",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-7093-2",
+      "dok:data:kdd-2015-15-3516-2",
+      "dok:data:kdd-2017-17-5351-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2021-21-5812-2",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:kdd-2022-22-6745-2",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:sak10-id650376",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2013-2962"
+    ],
+    "lov:pbl§20-1-k": [
+      "data:forarbeid-pbl-20-1-k",
+      "data:hr-2020-1353-a",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2017-17-1539-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:somb-2017-839"
+    ],
+    "lov:pbl§20-1-l": [
+      "data:forarbeid-pbl-20-1-l",
+      "dok:data:kdd-2014-14-7246-2",
+      "dok:data:kdd-2024-24-1648",
+      "dok:data:kdd-2024-24-2555",
+      "dok:data:sak10-id2971041",
+      "dok:data:somb-2009-767"
+    ],
+    "lov:pbl§20-1-m": [
+      "data:prop-64-l-2020-2021",
+      "dok:data:kdd-2011-11-988-2",
+      "dok:data:kdd-2012-12-5919",
+      "dok:data:kdd-2013-13-1170-2",
+      "dok:data:kdd-2014-14-1518-7",
+      "dok:data:kdd-2014-14-4467-4",
+      "dok:data:kdd-2015-15-3058-22",
+      "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2016-16-5325-2",
+      "dok:data:kdd-2017-17-1557-2",
+      "dok:data:kdd-2020-20-6272-4",
+      "dok:data:kdd-2022-22-1002-2",
+      "dok:data:kdd-2022-22-1813-9",
+      "dok:data:kdd-2022-22-5204-4",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2024-24-1787",
+      "dok:data:kdd-2024-24-562",
+      "dok:data:sak10-id2971041",
+      "dok:data:somb-2009-1608",
+      "dok:data:somb-2009-196",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2010-2416",
+      "dok:data:somb-2016-713"
+    ],
+    "lov:pbl§20-1-n": [
+      "data:forarbeid-pbl-20-1-n",
+      "data:lb-2020-19894",
+      "dok:data:kdd-2012-12-1270-3",
+      "dok:data:kdd-2014-14-6652-2"
     ],
     "lov:pbl§20-10": [
       "dok:data:kdd-2024-24-744"
@@ -97437,7 +97854,7 @@
       "dok:data:somb-2017-839"
     ],
     "lov:pbl§20-6": [
-      "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-l",
       "data:forarbeid-pbl-20-6",
       "data:forarbeid-pbl-31-2",
       "data:hr-2022-234-a",
@@ -98616,7 +99033,7 @@
       "data:forarbeid-pbl-31-11"
     ],
     "lov:pbl§31-12": [
-      "data:forarbeid-pbl-20-1",
+      "data:forarbeid-pbl-20-1-n",
       "data:forarbeid-pbl-31-11",
       "data:forarbeid-pbl-31-4",
       "data:prop-64-l-2020-2021"
@@ -99231,6 +99648,10 @@
       "dok:data:sak10-id2548448",
       "data:dibk-veil-sak10-12-2-intro"
     ],
+    "lov:sak10§12-2-g": [
+      "dok:data:sak10-id2548448",
+      "data:dibk-veil-sak10-12-2-g"
+    ],
     "lov:sak10§12-5": [
       "dok:data:kdd-2016-16-2279-2",
       "data:dibk-veil-sak10-12-5"
@@ -99251,6 +99672,10 @@
       "data:dibk-veil-sak10-13-5-intro",
       "data:dibk-veil-sak10-13-5-kontrollerende",
       "data:dibk-veil-sak10-13-5-utforende"
+    ],
+    "lov:sak10§13-5-d": [
+      "dok:data:sak10-id2668777",
+      "data:dibk-veil-sak10-13-5-d"
     ],
     "lov:sak10§14-2": [
       "data:forarbeid-sak10-14-2",
@@ -99344,6 +99769,10 @@
       "dok:data:sak10-id2609601",
       "dok:data:sak10-id3077778",
       "data:dibk-veil-sak10-3-1-intro"
+    ],
+    "lov:sak10§3-1-e": [
+      "dok:data:sak10-id3077778",
+      "data:dibk-veil-sak10-3-1-e"
     ],
     "lov:sak10§3-2": [
       "dok:data:kdd-2014-14-1269-3",
@@ -99444,6 +99873,87 @@
       "data:dibk-veil-sak10-4-1-f9",
       "data:dibk-veil-sak10-4-1-f10"
     ],
+    "lov:sak10§4-1-a": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2014-14-1967",
+      "dok:data:kdd-2016-16-2147-2",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2020-20-6671-4",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2022-22-6331-4",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id2917905",
+      "dok:data:sak10-id3059359",
+      "dok:data:sak10-id3077778",
+      "dok:data:somb-2022-5706",
+      "data:dibk-veil-sak10-4-1-a"
+    ],
+    "lov:sak10§4-1-b": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2020-20-4715-3",
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:sak10-id2609601",
+      "dok:data:sak10-id3077776",
+      "dok:data:sak10-id3077778",
+      "data:dibk-veil-sak10-4-1-b"
+    ],
+    "lov:sak10§4-1-c": [
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:sak10-id2917905",
+      "data:dibk-veil-sak10-4-1-c"
+    ],
+    "lov:sak10§4-1-d": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-4970-2",
+      "dok:data:kdd-2017-17-1398-2",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2019-19-2549-2",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2026-id2979859",
+      "data:dibk-veil-sak10-4-1-d"
+    ],
+    "lov:sak10§4-1-e": [
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2021-21-593-3",
+      "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-7365-2",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:sak10-id2959512"
+    ],
+    "lov:sak10§4-1-f": [
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2011-11-814-2",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2015-15-1665",
+      "dok:data:kdd-2015-15-2054-3",
+      "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2020-201011320eotkh-guh",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-6368-4",
+      "dok:data:kdd-2023-23-3414-2",
+      "dok:data:kdd-2023-23-5591-2",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:kdd-2026-id2979859",
+      "dok:data:sak10-id2959512",
+      "dok:data:sak10-id2989935",
+      "dok:data:somb-2017-839"
+    ],
     "lov:sak10§4-2": [
       "dok:data:kdd-2014-14-1269-3",
       "dok:data:kdd-2014-14-5428-2",
@@ -99476,6 +99986,13 @@
       "data:dibk-veil-sak10-4-3-ledd2",
       "data:dibk-veil-sak10-4-3-ledd3",
       "data:dibk-veil-sak10-4-3-ledd4"
+    ],
+    "lov:sak10§4-3-a": [
+      "dok:data:kdd-2018-18-5344-13",
+      "dok:data:sak10-id2922478",
+      "dok:data:sak10-id2971041",
+      "data:dibk-veil-sak10-4-3-ledd2-a",
+      "data:dibk-veil-sak10-4-3-a"
     ],
     "lov:sak10§4-4": [
       "data:forarbeid-pbl-31-8",
@@ -100292,88 +100809,8 @@
       "dok:data:somb-2022-1387",
       "dok:data:somb-2024-682"
     ],
-    "lov:pbl§20-1-f": [
-      "data:h-4-21-ladepunkter",
-      "dok:data:kdd-2017-17-1398-2",
-      "dok:data:kdd-2018-18-1556-2",
-      "dok:data:kdd-2018-18-3055-2",
-      "dok:data:kdd-2019-19-2549-2",
-      "dok:data:kdd-2022-22-1044-2",
-      "dok:data:kdd-2022-22-5620-3",
-      "dok:data:kdd-2023-23-5591-2",
-      "dok:data:sak10-id2959512",
-      "dok:data:sak10-id650376"
-    ],
     "lov:pbl§20-1-i": [
       "data:h-50-93-skilt-reklame"
-    ],
-    "lov:pbl§20-1-d": [
-      "data:hr-2010-412-a",
-      "data:lf-2024-88140",
-      "data:rt-1983-1067",
-      "data:rt-2010-291",
-      "dok:data:kdd-2012-12-1270-3",
-      "dok:data:kdd-2012-12-893-4",
-      "dok:data:kdd-2014-14-6652-2",
-      "dok:data:kdd-2014-14-7093-2",
-      "dok:data:kdd-2015-15-1439-2",
-      "dok:data:kdd-2016-16-4200-2",
-      "dok:data:kdd-2016-16-524-2",
-      "dok:data:kdd-2016-16-603-2",
-      "dok:data:kdd-2017-17-3912-2",
-      "dok:data:kdd-2018-18-1639-3",
-      "dok:data:kdd-2022-22-1943-2",
-      "dok:data:kdd-2022-22-4570-2",
-      "dok:data:kdd-2022-22-6544-2",
-      "dok:data:kdd-2022-22-6880-2",
-      "dok:data:kdd-2022-22-7365-2",
-      "dok:data:kdd-2023-23-2680-2",
-      "dok:data:kdd-2023-23-4274-3",
-      "dok:data:sak10-id2609374",
-      "dok:data:sak10-id2960496",
-      "dok:data:sak10-id2990009",
-      "dok:data:sak10-id3004551",
-      "dok:data:sak10-id3005348",
-      "dok:data:sak10-id3017031"
-    ],
-    "lov:pbl§20-1-a": [
-      "data:hr-2015-1092-a",
-      "data:le-2015-186577",
-      "dok:data:kdd-2011-11-975-2",
-      "dok:data:kdd-2012-12-1270-3",
-      "dok:data:kdd-2012-12-1934-2",
-      "dok:data:kdd-2014-14-1327-2",
-      "dok:data:kdd-2014-14-1799-1",
-      "dok:data:kdd-2014-14-5428-2",
-      "dok:data:kdd-2014-14-6352-3",
-      "dok:data:kdd-2015-15-2054-3",
-      "dok:data:kdd-2015-15-3516-2",
-      "dok:data:kdd-2015-15-4686-2",
-      "dok:data:kdd-2018-18-2978-2",
-      "dok:data:kdd-2018-18-3013-2",
-      "dok:data:kdd-2018-18-4565-2",
-      "dok:data:kdd-2018-18-5118-2",
-      "dok:data:kdd-2020-20-4715-3",
-      "dok:data:kdd-2020-201011320eotkh-guh",
-      "dok:data:kdd-2021-21-2929-3",
-      "dok:data:kdd-2021-21-4304-2",
-      "dok:data:kdd-2021-21-4613-2",
-      "dok:data:kdd-2021-21-593-3",
-      "dok:data:kdd-2022-22-1025-2",
-      "dok:data:kdd-2022-22-2520-2",
-      "dok:data:kdd-2022-22-3006",
-      "dok:data:kdd-2022-22-3796-3",
-      "dok:data:kdd-2022-22-4185-2",
-      "dok:data:kdd-2023-23-4274-3",
-      "dok:data:kdd-2023-23-5591-2",
-      "dok:data:kdd-2024-24-3279",
-      "dok:data:kdd-2026-id2979859",
-      "dok:data:sak10-id2922478",
-      "dok:data:sak10-id2989935",
-      "dok:data:sak10-id3077778",
-      "dok:data:somb-2009-1191",
-      "dok:data:somb-2010-2823",
-      "dok:data:somb-2010-3197"
     ],
     "lov:pbl§20-1-a-oppforing": [
       "data:hr-2015-1092-a",
@@ -100385,19 +100822,6 @@
       "dok:data:somb-2009-1191",
       "dok:data:somb-2010-2823",
       "dok:data:somb-2010-3197"
-    ],
-    "lov:pbl§20-1-k": [
-      "data:hr-2020-1353-a",
-      "dok:data:kdd-2015-15-1665",
-      "dok:data:kdd-2015-15-4970-2",
-      "dok:data:kdd-2017-17-1539-2",
-      "dok:data:kdd-2020-20-281-2",
-      "dok:data:somb-2017-839"
-    ],
-    "lov:pbl§20-1-n": [
-      "data:lb-2020-19894",
-      "dok:data:kdd-2012-12-1270-3",
-      "dok:data:kdd-2014-14-6652-2"
     ],
     "lov:pbl§20-1-a-konstruksjon": [
       "data:le-2015-186577",
@@ -100413,31 +100837,6 @@
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:kdd-2026-id2979859",
       "dok:data:sak10-id2989935"
-    ],
-    "lov:pbl§20-1-m": [
-      "data:prop-64-l-2020-2021",
-      "dok:data:kdd-2011-11-988-2",
-      "dok:data:kdd-2012-12-5919",
-      "dok:data:kdd-2013-13-1170-2",
-      "dok:data:kdd-2014-14-1518-7",
-      "dok:data:kdd-2014-14-4467-4",
-      "dok:data:kdd-2015-15-3058-22",
-      "dok:data:kdd-2015-15-3058-7",
-      "dok:data:kdd-2016-16-5325-2",
-      "dok:data:kdd-2017-17-1557-2",
-      "dok:data:kdd-2020-20-6272-4",
-      "dok:data:kdd-2022-22-1002-2",
-      "dok:data:kdd-2022-22-1813-9",
-      "dok:data:kdd-2022-22-5204-4",
-      "dok:data:kdd-2023-23-1487",
-      "dok:data:kdd-2024-24-1787",
-      "dok:data:kdd-2024-24-562",
-      "dok:data:sak10-id2971041",
-      "dok:data:somb-2009-1608",
-      "dok:data:somb-2009-196",
-      "dok:data:somb-2010-108",
-      "dok:data:somb-2010-2416",
-      "dok:data:somb-2016-713"
     ],
     "lov:pbl§20-1-b": [
       "dok:data:kdd-2010-10-2102-3",
@@ -100457,34 +100856,10 @@
       "dok:data:kdd-2024-24-3279",
       "dok:data:sak10-id2922478"
     ],
-    "lov:pbl§20-1-j": [
-      "dok:data:kdd-2014-14-1269-3",
-      "dok:data:kdd-2014-14-1518",
-      "dok:data:kdd-2014-14-1518-6",
-      "dok:data:kdd-2014-14-1518-7",
-      "dok:data:kdd-2014-14-7093-2",
-      "dok:data:kdd-2017-17-5351-2",
-      "dok:data:kdd-2018-18-1556-2",
-      "dok:data:kdd-2021-21-5812-2",
-      "dok:data:kdd-2022-22-5989-2",
-      "dok:data:kdd-2022-22-6745-2",
-      "dok:data:kdd-2023-23-1487",
-      "dok:data:kdd-2024-24-2555",
-      "dok:data:sak10-id650376",
-      "dok:data:somb-2009-196",
-      "dok:data:somb-2013-2962"
-    ],
     "lov:pbl§20-1-a-plassering": [
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2015-15-3516-2",
       "dok:data:kdd-2021-21-4613-2"
-    ],
-    "lov:pbl§20-1-l": [
-      "dok:data:kdd-2014-14-7246-2",
-      "dok:data:kdd-2024-24-1648",
-      "dok:data:kdd-2024-24-2555",
-      "dok:data:sak10-id2971041",
-      "dok:data:somb-2009-767"
     ],
     "lov:pbl§20-1-c": [
       "dok:data:kdd-2016-16-4200-2",
@@ -100502,15 +100877,6 @@
       "dok:data:kdd-2022-22-1025-2",
       "dok:data:somb-2009-767",
       "dok:data:somb-2010-108"
-    ],
-    "lov:pbl§20-1-g": [
-      "dok:data:kdd-2023-23-2680-2",
-      "dok:data:sak10-id2609374",
-      "dok:data:sak10-id3005348"
-    ],
-    "lov:pbl§20-1-e": [
-      "dok:data:somb-2012-1175",
-      "dok:data:somb-2022-6138"
     ],
     "lov:sak10§4-1-gen": [
       "data:ot-prp-45-2007-2008",
@@ -100533,85 +100899,6 @@
       "dok:data:somb-2012-1852",
       "data:dibk-veil-sak10-4-1-ledd2-4"
     ],
-    "lov:sak10§4-1-a": [
-      "data:prop-99-l-2013-2014",
-      "dok:data:kdd-2011-11-2390-2",
-      "dok:data:kdd-2012-12-2853-2",
-      "dok:data:kdd-2014-14-1967",
-      "dok:data:kdd-2016-16-2147-2",
-      "dok:data:kdd-2017-17-1339-2",
-      "dok:data:kdd-2017-17-5042-2",
-      "dok:data:kdd-2018-18-2978-2",
-      "dok:data:kdd-2018-18-4565-2",
-      "dok:data:kdd-2019-19-5689-3",
-      "dok:data:kdd-2019-19-6163-2",
-      "dok:data:kdd-2020-20-6033-2",
-      "dok:data:kdd-2020-20-6671-4",
-      "dok:data:kdd-2021-21-3344-4",
-      "dok:data:kdd-2022-22-6331-4",
-      "dok:data:kdd-2022-22-6368-4",
-      "dok:data:sak10-id2609601",
-      "dok:data:sak10-id2917905",
-      "dok:data:sak10-id3059359",
-      "dok:data:sak10-id3077778",
-      "dok:data:somb-2022-5706",
-      "data:dibk-veil-sak10-4-1-a"
-    ],
-    "lov:sak10§4-1-b": [
-      "data:prop-99-l-2013-2014",
-      "dok:data:kdd-2017-17-1339-2",
-      "dok:data:kdd-2018-18-3013-2",
-      "dok:data:kdd-2020-20-4715-3",
-      "dok:data:kdd-2020-20-6033-2",
-      "dok:data:sak10-id2609601",
-      "dok:data:sak10-id3077776",
-      "dok:data:sak10-id3077778",
-      "data:dibk-veil-sak10-4-1-b"
-    ],
-    "lov:sak10§4-1-d": [
-      "data:prop-99-l-2013-2014",
-      "dok:data:kdd-2015-15-4970-2",
-      "dok:data:kdd-2017-17-1398-2",
-      "dok:data:kdd-2017-17-5042-2",
-      "dok:data:kdd-2019-19-2549-2",
-      "dok:data:kdd-2022-22-6368-4",
-      "dok:data:kdd-2026-id2979859",
-      "data:dibk-veil-sak10-4-1-d"
-    ],
-    "lov:sak10§4-1-f": [
-      "data:prop-99-l-2013-2014",
-      "dok:data:kdd-2011-11-814-2",
-      "dok:data:kdd-2012-12-2853-2",
-      "dok:data:kdd-2013-13-1178-2",
-      "dok:data:kdd-2015-15-1665",
-      "dok:data:kdd-2015-15-2054-3",
-      "dok:data:kdd-2017-17-5042-2",
-      "dok:data:kdd-2018-18-4565-2",
-      "dok:data:kdd-2020-201011320eotkh-guh",
-      "dok:data:kdd-2021-21-3636-3",
-      "dok:data:kdd-2022-22-6368-4",
-      "dok:data:kdd-2023-23-3414-2",
-      "dok:data:kdd-2023-23-5591-2",
-      "dok:data:kdd-2024-24-3279",
-      "dok:data:kdd-2026-id2979859",
-      "dok:data:sak10-id2959512",
-      "dok:data:sak10-id2989935",
-      "dok:data:somb-2017-839"
-    ],
-    "lov:sak10§4-1-c": [
-      "dok:data:kdd-2012-12-2853-2",
-      "dok:data:sak10-id2917905",
-      "data:dibk-veil-sak10-4-1-c"
-    ],
-    "lov:sak10§4-1-e": [
-      "dok:data:kdd-2017-17-5042-2",
-      "dok:data:kdd-2020-20-281-2",
-      "dok:data:kdd-2021-21-593-3",
-      "dok:data:kdd-2022-22-1044-2",
-      "dok:data:kdd-2022-22-7365-2",
-      "dok:data:kdd-2023-23-5591-2",
-      "dok:data:sak10-id2959512"
-    ],
     "lov:sak10§4-3-e": [
       "data:hr-2022-234-a",
       "dok:data:kdd-2014-14-7246-2",
@@ -100622,13 +100909,6 @@
       "dok:data:kdd-2014-14-5428-2",
       "dok:data:kdd-2017-17-1398-2",
       "dok:data:kdd-2019-19-2549-2"
-    ],
-    "lov:sak10§4-3-a": [
-      "dok:data:kdd-2018-18-5344-13",
-      "dok:data:sak10-id2922478",
-      "dok:data:sak10-id2971041",
-      "data:dibk-veil-sak10-4-3-ledd2-a",
-      "data:dibk-veil-sak10-4-3-a"
     ],
     "lov:sak10§4-3-c": [
       "dok:data:kdd-2019-19-1277-2",
@@ -101077,10 +101357,6 @@
       "dok:data:sak10-id2609601",
       "data:dibk-veil-sak10-3-1-b"
     ],
-    "lov:sak10§3-1-e": [
-      "dok:data:sak10-id3077778",
-      "data:dibk-veil-sak10-3-1-e"
-    ],
     "lov:sak10§4-2-gen": [
       "dok:data:kdd-2014-14-1269-3"
     ],
@@ -101451,9 +101727,6 @@
     "lov:sak10§12-2-f": [
       "data:dibk-veil-sak10-12-2-f"
     ],
-    "lov:sak10§12-2-g": [
-      "data:dibk-veil-sak10-12-2-g"
-    ],
     "lov:sak10§12-2-h": [
       "data:dibk-veil-sak10-12-2-h"
     ],
@@ -101537,9 +101810,6 @@
     ],
     "lov:sak10§13-5-c": [
       "data:dibk-veil-sak10-13-5-c"
-    ],
-    "lov:sak10§13-5-d": [
-      "data:dibk-veil-sak10-13-5-d"
     ],
     "lov:sak10§13-5-e": [
       "data:dibk-veil-sak10-13-5-e"
