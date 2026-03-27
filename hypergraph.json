@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-26",
+  "generated": "2026-03-27",
   "sources": [
     "kdd",
     "sak10",
@@ -54,8 +54,8 @@
       "sak10": 275,
       "tek17": 252
     },
-    "law_sections_with_documents": 361,
-    "law_sections_without_documents": 438,
+    "law_sections_with_documents": 364,
+    "law_sections_without_documents": 435,
     "themes": 53,
     "concepts": 90,
     "law_texts": 36,
@@ -65,7 +65,7 @@
     "hyperedges": 1604,
     "cross_refs_resolved": 123,
     "cross_refs_dropped": 121,
-    "paragraph_index_sections": 807
+    "paragraph_index_sections": 806
   },
   "nodes": [
     {
@@ -31122,7 +31122,7 @@
         "visuell utforming",
         "arkitektonisk"
       ],
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:sak10§6-4-e",
@@ -31201,7 +31201,7 @@
         "§ 21-2",
         "§ 6-4"
       ],
-      "has_documents": true
+      "has_documents": false
     },
     {
       "id": "lov:sak10§6-4-h",
@@ -31340,7 +31340,7 @@
         "departement",
         "klagebehandling"
       ],
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:sak10§7-1-e",
@@ -31914,7 +31914,7 @@
         "konstruksjon",
         "anlegg"
       ],
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§1-3-c",
@@ -33660,7 +33660,7 @@
         "dokumentasjon",
         "NVE"
       ],
-      "has_documents": false
+      "has_documents": true
     },
     {
       "id": "lov:tek17§7-2-ledd5",
@@ -35073,7 +35073,6 @@
         "prop-99-l-2013-2014",
         "prop-64-l-2020-2021",
         "ot-prp-45-2007-2008",
-        "ot-prp-112-2001-2002",
         "innst-o-50-2008-2009",
         "nou-2003-24",
         "nou-2005-12"
@@ -37839,7 +37838,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§20-1-gen",
+          "id": "lov:pbl§20-1-b",
           "relation": "tolker"
         },
         {
@@ -40418,11 +40417,11 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§6-4-gen",
+          "id": "lov:sak10§6-4-d",
           "relation": "utfyller"
         },
         {
@@ -40677,7 +40676,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§4-2-gen",
+          "id": "lov:sak10§4-2-a",
           "relation": "utfyller"
         },
         {
@@ -41311,7 +41310,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd8",
           "relation": "tolker"
         },
         {
@@ -41441,7 +41440,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -41823,7 +41822,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-g",
           "relation": "utfyller"
         },
         {
@@ -41835,7 +41834,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§7-3-gen",
+          "id": "lov:tek17§7-3-ledd2",
           "relation": "utfyller"
         },
         {
@@ -43217,7 +43216,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§7-1-gen",
+          "id": "lov:sak10§7-1-d",
           "relation": "utfyller"
         },
         {
@@ -43766,7 +43765,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§5-4-gen",
+          "id": "lov:sak10§5-4-g",
           "relation": "utfyller"
         },
         {
@@ -44934,7 +44933,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-3-gen",
+          "id": "lov:tek17§1-3-b",
           "relation": "utfyller"
         },
         {
@@ -46023,7 +46022,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -46145,7 +46144,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-b",
           "relation": "utfyller"
         },
         {
@@ -46255,7 +46254,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-3-gen",
+          "id": "lov:tek17§1-3-b",
           "relation": "utfyller"
         },
         {
@@ -48800,7 +48799,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-b",
           "relation": "utfyller"
         },
         {
@@ -49136,7 +49135,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -49321,7 +49320,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -50303,7 +50302,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd5",
           "relation": "tolker"
         },
         {
@@ -50377,7 +50376,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-e",
           "relation": "utfyller"
         },
         {
@@ -51343,7 +51342,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd8",
           "relation": "tolker"
         },
         {
@@ -52227,7 +52226,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd8",
           "relation": "tolker"
         },
         {
@@ -53642,7 +53641,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-e",
           "relation": "utfyller"
         },
         {
@@ -54677,7 +54676,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd8",
           "relation": "tolker"
         },
         {
@@ -55473,7 +55472,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§1-2-gen",
+          "id": "lov:tek17§1-2-ledd8",
           "relation": "tolker"
         },
         {
@@ -55576,7 +55575,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:tek17§7-2-gen",
+          "id": "lov:tek17§7-2-ledd4",
           "relation": "tolker"
         },
         {
@@ -59370,7 +59369,11 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§2-1-gen",
+          "id": "lov:sak10§2-1-a",
+          "relation": "utfyller"
+        },
+        {
+          "id": "lov:sak10§2-1-b",
           "relation": "utfyller"
         },
         {
@@ -67578,7 +67581,7 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
         {
@@ -70715,7 +70718,7 @@
           "relation": "utfyller"
         },
         {
-          "id": "lov:sak10§4-1-gen",
+          "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
         {
@@ -100259,7 +100262,6 @@
       "data:ot-prp-45-2007-2008",
       "data:prop-122-l-2009-2010",
       "data:prop-99-l-2013-2014",
-      "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2011-11-751-2",
       "dok:data:kdd-2013-13-1672-2",
       "dok:data:kdd-2014-14-1637",
@@ -100437,6 +100439,15 @@
       "dok:data:somb-2010-2416",
       "dok:data:somb-2016-713"
     ],
+    "lov:pbl§20-1-b": [
+      "dok:data:kdd-2010-10-2102-3",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2022-22-6880-2",
+      "dok:data:kdd-2024-24-3279"
+    ],
     "lov:pbl§20-1-a-anlegg": [
       "dok:data:kdd-2011-11-975-2",
       "dok:data:kdd-2014-14-1327-2",
@@ -100445,14 +100456,6 @@
       "dok:data:kdd-2022-22-3006",
       "dok:data:kdd-2024-24-3279",
       "dok:data:sak10-id2922478"
-    ],
-    "lov:pbl§20-1-b": [
-      "dok:data:kdd-2012-12-2853-2",
-      "dok:data:kdd-2013-13-1178-2",
-      "dok:data:kdd-2014-14-6652-2",
-      "dok:data:kdd-2020-20-2310-2",
-      "dok:data:kdd-2022-22-6880-2",
-      "dok:data:kdd-2024-24-3279"
     ],
     "lov:pbl§20-1-j": [
       "dok:data:kdd-2014-14-1269-3",
@@ -100513,22 +100516,13 @@
       "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-1327-2",
       "dok:data:kdd-2014-14-1518-7",
-      "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2015-15-1439-2",
-      "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-3246-2",
       "dok:data:kdd-2015-15-3336-2",
       "dok:data:kdd-2015-15-4556-2",
-      "dok:data:kdd-2018-18-2978-2",
-      "dok:data:kdd-2018-18-3013-2",
       "dok:data:kdd-2020-20-2310-2",
-      "dok:data:kdd-2020-20-4715-3",
-      "dok:data:kdd-2020-20-6671-4",
-      "dok:data:kdd-2020-201011320eotkh-guh",
-      "dok:data:kdd-2021-21-593-3",
       "dok:data:kdd-2022-22-1025-2",
       "dok:data:kdd-2022-22-734-2",
-      "dok:data:kdd-2022-22-7365-2",
       "dok:data:kdd-2023-23-4583-2",
       "dok:data:kdd-2023-23-5028",
       "dok:data:kdd-2024-24-2387",
@@ -100537,21 +100531,22 @@
       "dok:data:sak10-id3025750",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2012-1852",
-      "dok:data:somb-2017-839",
-      "dok:data:somb-2022-5706",
       "data:dibk-veil-sak10-4-1-ledd2-4"
     ],
     "lov:sak10§4-1-a": [
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2011-11-2390-2",
       "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2014-14-1967",
       "dok:data:kdd-2016-16-2147-2",
       "dok:data:kdd-2017-17-1339-2",
       "dok:data:kdd-2017-17-5042-2",
+      "dok:data:kdd-2018-18-2978-2",
       "dok:data:kdd-2018-18-4565-2",
       "dok:data:kdd-2019-19-5689-3",
       "dok:data:kdd-2019-19-6163-2",
       "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2020-20-6671-4",
       "dok:data:kdd-2021-21-3344-4",
       "dok:data:kdd-2022-22-6331-4",
       "dok:data:kdd-2022-22-6368-4",
@@ -100559,11 +100554,14 @@
       "dok:data:sak10-id2917905",
       "dok:data:sak10-id3059359",
       "dok:data:sak10-id3077778",
+      "dok:data:somb-2022-5706",
       "data:dibk-veil-sak10-4-1-a"
     ],
     "lov:sak10§4-1-b": [
       "data:prop-99-l-2013-2014",
       "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2020-20-4715-3",
       "dok:data:kdd-2020-20-6033-2",
       "dok:data:sak10-id2609601",
       "dok:data:sak10-id3077776",
@@ -100585,9 +100583,11 @@
       "dok:data:kdd-2011-11-814-2",
       "dok:data:kdd-2012-12-2853-2",
       "dok:data:kdd-2013-13-1178-2",
+      "dok:data:kdd-2015-15-1665",
       "dok:data:kdd-2015-15-2054-3",
       "dok:data:kdd-2017-17-5042-2",
       "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2020-201011320eotkh-guh",
       "dok:data:kdd-2021-21-3636-3",
       "dok:data:kdd-2022-22-6368-4",
       "dok:data:kdd-2023-23-3414-2",
@@ -100595,7 +100595,8 @@
       "dok:data:kdd-2024-24-3279",
       "dok:data:kdd-2026-id2979859",
       "dok:data:sak10-id2959512",
-      "dok:data:sak10-id2989935"
+      "dok:data:sak10-id2989935",
+      "dok:data:somb-2017-839"
     ],
     "lov:sak10§4-1-c": [
       "dok:data:kdd-2012-12-2853-2",
@@ -100605,7 +100606,9 @@
     "lov:sak10§4-1-e": [
       "dok:data:kdd-2017-17-5042-2",
       "dok:data:kdd-2020-20-281-2",
+      "dok:data:kdd-2021-21-593-3",
       "dok:data:kdd-2022-22-1044-2",
+      "dok:data:kdd-2022-22-7365-2",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:sak10-id2959512"
     ],
@@ -100702,8 +100705,6 @@
     "lov:sak10§5-4-gen": [
       "data:h-1-10-byggesaksdelen",
       "data:ot-prp-45-2007-2008",
-      "dok:data:kdd-2015-15-3058-7",
-      "dok:data:kdd-2016-16-5325-2",
       "dok:data:sak10-id650376"
     ],
     "lov:sak10§5-4-j": [
@@ -100715,6 +100716,8 @@
     ],
     "lov:sak10§5-4-g": [
       "dok:data:kdd-2014-14-1637",
+      "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2016-16-5325-2",
       "data:dibk-veil-sak10-5-4-ledd3-g"
     ],
     "lov:sak10§5-4-k": [
@@ -100865,7 +100868,6 @@
       "dok:data:kdd-2010-10-2102-3",
       "dok:data:kdd-2010-10-818-2",
       "dok:data:kdd-2014-14-6652-2",
-      "dok:data:kdd-2015-15-1439-2",
       "dok:data:kdd-2015-15-3058-7",
       "dok:data:kdd-2015-15-5579-2",
       "dok:data:kdd-2017-17-1530-2",
@@ -100873,15 +100875,10 @@
       "dok:data:kdd-2018-18-947-2",
       "dok:data:kdd-2020-20-4715-3",
       "dok:data:kdd-2021-21-4861-2",
-      "dok:data:kdd-2021-21-5812-2",
-      "dok:data:kdd-2022-22-1943-2",
       "dok:data:kdd-2022-22-4185-2",
-      "dok:data:kdd-2022-22-4570-2",
       "dok:data:kdd-2022-22-6544-2",
       "dok:data:kdd-2022-22-6880-2",
       "dok:data:kdd-2023-23-2527",
-      "dok:data:kdd-2023-23-2680-2",
-      "dok:data:kdd-2023-23-4597-2",
       "dok:data:kdd-2023-23-5591-2",
       "dok:data:sak10-id2609601",
       "dok:data:sak10-id2960743",
@@ -100909,26 +100906,35 @@
       "dok:data:kdd-2017-17-5351-2",
       "dok:data:kdd-2018-18-1556-2",
       "dok:data:kdd-2021-21-4304-2",
+      "dok:data:kdd-2021-21-5812-2",
       "dok:data:kdd-2022-22-5989-2",
       "dok:data:kdd-2024-24-2555",
       "data:dibk-veil-tek17-1-2-ledd5"
     ],
+    "lov:tek17§1-2-ledd8": [
+      "dok:data:kdd-2015-15-1439-2",
+      "dok:data:kdd-2022-22-1943-2",
+      "dok:data:kdd-2022-22-4570-2",
+      "dok:data:kdd-2023-23-2680-2",
+      "dok:data:kdd-2023-23-4274-3",
+      "dok:data:kdd-2023-23-4597-2",
+      "data:dibk-veil-tek17-1-2-ledd8"
+    ],
     "lov:tek17§1-2-ledd9": [
       "dok:data:kdd-2020-20-157-2",
       "data:dibk-veil-tek17-1-2-ledd9"
-    ],
-    "lov:tek17§1-2-ledd8": [
-      "dok:data:kdd-2023-23-4274-3",
-      "data:dibk-veil-tek17-1-2-ledd8"
     ],
     "lov:tek17§1-2-ledd1": [
       "dok:data:sak10-id2917905",
       "dok:data:somb-2017-2757",
       "data:dibk-veil-tek17-1-2-ledd1"
     ],
-    "lov:tek17§1-3-gen": [
+    "lov:tek17§1-3-b": [
       "dok:data:kdd-2017-17-4308-2",
       "dok:data:kdd-2018-18-3055-2",
+      "data:dibk-veil-tek17-1-3-b"
+    ],
+    "lov:tek17§1-3-gen": [
       "dok:data:sak10-id2609374",
       "dok:data:sak10-id2609601",
       "dok:data:sak10-id3004551",
@@ -100945,7 +100951,6 @@
       "dok:data:kdd-2018-18-2389-2",
       "dok:data:kdd-2022-22-1407-2",
       "dok:data:kdd-2022-22-3006",
-      "dok:data:kdd-2023-23-4688-3",
       "dok:data:somb-2007-124",
       "dok:data:somb-2009-1936",
       "dok:data:somb-2009-533",
@@ -100955,8 +100960,13 @@
       "dok:data:somb-2011-870",
       "dok:data:somb-2014-3445"
     ],
+    "lov:tek17§7-2-ledd4": [
+      "dok:data:kdd-2023-23-4688-3",
+      "data:dibk-veil-tek17-7-2-ledd4"
+    ],
     "lov:tek17§7-3-ledd2": [
       "data:h-5-18-samfunnssikkerhet",
+      "dok:data:kdd-2015-15-3058-7",
       "dok:data:kdd-2015-15-4970-2",
       "data:dibk-veil-tek17-7-3-ledd2"
     ],
@@ -100964,7 +100974,6 @@
       "data:ot-prp-45-2007-2008",
       "dok:data:kdd-2014-14-1637",
       "dok:data:kdd-2015-15-3058-22",
-      "dok:data:kdd-2015-15-3058-7",
       "dok:data:kdd-2016-16-5325-2",
       "dok:data:kdd-2018-18-2389-2",
       "dok:data:kdd-2022-22-1407-2",
@@ -100986,8 +100995,15 @@
       "dok:data:kdd-2012-12-1894-5",
       "dok:data:kdd-2020-20-2620-2"
     ],
-    "lov:sak10§7-1-gen": [
+    "lov:sak10§7-1-d": [
       "dok:data:kdd-2016-16-2572-2",
+      "data:dibk-veil-sak10-7-1-d"
+    ],
+    "lov:sak10§7-1-b": [
+      "dok:data:kdd-2016-16-3856-2",
+      "data:dibk-veil-sak10-7-1-b"
+    ],
+    "lov:sak10§7-1-gen": [
       "dok:data:kdd-2019-19-1117-2",
       "dok:data:kdd-2022-22-1354-2",
       "dok:data:kdd-2023-23-1069",
@@ -100995,10 +101011,6 @@
       "dok:data:somb-2019-4150",
       "dok:data:somb-2024-5423",
       "dok:data:somb-2025-171"
-    ],
-    "lov:sak10§7-1-b": [
-      "dok:data:kdd-2016-16-3856-2",
-      "data:dibk-veil-sak10-7-1-b"
     ],
     "lov:sak10§7-1-c": [
       "dok:data:somb-2013-964, 2013-1686 og 2013-1687",
@@ -101019,8 +101031,7 @@
       "data:dibk-veil-sak10-7-1-f"
     ],
     "lov:sak10§2-1-gen": [
-      "data:prop-122-l-2009-2010",
-      "dok:data:sak10-id3004551"
+      "data:prop-122-l-2009-2010"
     ],
     "lov:sak10§2-1-a": [
       "dok:data:kdd-2012-12-1270-3",
@@ -101033,6 +101044,7 @@
       "dok:data:kdd-2022-22-4570-2",
       "dok:data:kdd-2022-22-5620-3",
       "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
       "dok:data:sak10-id3017031",
       "data:dibk-veil-sak10-2-1-a"
     ],
@@ -101041,6 +101053,7 @@
       "dok:data:kdd-2018-18-1639-3",
       "dok:data:kdd-2022-22-4570-2",
       "dok:data:sak10-id2990009",
+      "dok:data:sak10-id3004551",
       "dok:data:sak10-id3017031",
       "data:dibk-veil-sak10-2-1-b"
     ],
@@ -101069,20 +101082,20 @@
       "data:dibk-veil-sak10-3-1-e"
     ],
     "lov:sak10§4-2-gen": [
-      "dok:data:kdd-2014-14-1269-3",
-      "dok:data:kdd-2014-14-5428-2"
+      "dok:data:kdd-2014-14-1269-3"
+    ],
+    "lov:sak10§4-2-a": [
+      "dok:data:kdd-2014-14-5428-2",
+      "dok:data:kdd-2018-18-1556-2",
+      "dok:data:kdd-2022-22-5989-2",
+      "dok:data:sak10-id2960743",
+      "data:dibk-veil-sak10-4-2-a"
     ],
     "lov:sak10§4-2-b": [
       "dok:data:kdd-2017-17-5351-2",
       "dok:data:kdd-2021-21-5812-2",
       "dok:data:sak10-id650376",
       "data:dibk-veil-sak10-4-2-b"
-    ],
-    "lov:sak10§4-2-a": [
-      "dok:data:kdd-2018-18-1556-2",
-      "dok:data:kdd-2022-22-5989-2",
-      "dok:data:sak10-id2960743",
-      "data:dibk-veil-sak10-4-2-a"
     ],
     "lov:sak10§4-2-c": [
       "dok:data:kdd-2021-21-5812-2",
@@ -101126,8 +101139,9 @@
       "dok:data:kdd-2016-16-3679-2",
       "dok:data:sak10-id2548448"
     ],
-    "lov:sak10§6-4-gen": [
-      "dok:data:kdd-2014-14-1967"
+    "lov:sak10§6-4-d": [
+      "dok:data:kdd-2014-14-1967",
+      "data:dibk-veil-sak10-6-4-d"
     ],
     "lov:sak10§6-3-gen": [
       "dok:data:kdd-2014-14-1967",
@@ -101320,9 +101334,6 @@
     "lov:sak10§6-4-c": [
       "data:dibk-veil-sak10-6-4-c"
     ],
-    "lov:sak10§6-4-d": [
-      "data:dibk-veil-sak10-6-4-d"
-    ],
     "lov:sak10§6-4-e": [
       "data:dibk-veil-sak10-6-4-e"
     ],
@@ -101343,9 +101354,6 @@
     ],
     "lov:sak10§7-1-a": [
       "data:dibk-veil-sak10-7-1-a"
-    ],
-    "lov:sak10§7-1-d": [
-      "data:dibk-veil-sak10-7-1-d"
     ],
     "lov:sak10§7-2-ledd1": [
       "data:dibk-veil-sak10-7-2-ledd1"
@@ -101759,9 +101767,6 @@
     "lov:tek17§1-3-a": [
       "data:dibk-veil-tek17-1-3-a"
     ],
-    "lov:tek17§1-3-b": [
-      "data:dibk-veil-tek17-1-3-b"
-    ],
     "lov:tek17§1-3-c": [
       "data:dibk-veil-tek17-1-3-c"
     ],
@@ -101866,9 +101871,6 @@
     ],
     "lov:tek17§7-2-ledd3": [
       "data:dibk-veil-tek17-7-2-ledd3"
-    ],
-    "lov:tek17§7-2-ledd4": [
-      "data:dibk-veil-tek17-7-2-ledd4"
     ],
     "lov:tek17§7-2-ledd5": [
       "data:dibk-veil-tek17-7-2-ledd5"
