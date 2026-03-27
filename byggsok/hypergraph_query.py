@@ -141,6 +141,26 @@ class HypergraphQuery:
         # Paragraph index (section id -> list of document ids)
         self._paragraph_index: dict[str, list[str]] = data.get("paragraph_index", {})
 
+        # Cross-reference index: section → set of referenced sections (bidirectional).
+        # Built from law_cross_reference hyperedges so that classifying §31-2
+        # also discovers documents linked to §31-3 (if §31-2 "jf. §31-3").
+        self._cross_ref_index: dict[str, set[str]] = {}
+        for edge in data.get("hyperedges", []):
+            if edge.get("type") != "law_cross_reference":
+                continue
+            source = edge["document"]
+            for sec in edge.get("sections", []):
+                sid = sec["id"] if isinstance(sec, dict) else sec
+                rel = sec.get("relation", "") if isinstance(sec, dict) else ""
+                if rel == "refererer" and sid != source:
+                    self._cross_ref_index.setdefault(source, set()).add(sid)
+                    self._cross_ref_index.setdefault(sid, set()).add(source)
+
+        # Rettsinstitutt pairs: manually curated pairs of legally interrelated
+        # sections that may not be captured by "jf. §" parsing alone.
+        self._rettsinstitutt_pairs: dict[str, set[str]] = {}
+        self._load_rettsinstitutt_pairs()
+
         # Lazy full-text search index (doc_id → full clean text).
         # Built on first keyword search to avoid startup cost.
         self._search_text_cache: dict[str, str] | None = None
@@ -274,6 +294,76 @@ class HypergraphQuery:
                     seen.add(reg_sec)
 
         return expanded
+
+    def _load_rettsinstitutt_pairs(self) -> None:
+        """Load manually curated rettsinstitutt pairs from YAML.
+
+        These are pairs of legally interrelated sections that go beyond
+        what "jf. §" parsing captures (e.g. §31-2↔§31-3↔§32-3 for
+        existing buildings + demolition + enforcement).
+        """
+        import os
+        yaml_path = os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "data", "rettsinstitutt_par.yaml",
+        )
+        if not os.path.exists(yaml_path):
+            return
+        try:
+            import yaml
+            with open(yaml_path, "r", encoding="utf-8") as f:
+                data = yaml.safe_load(f) or {}
+            for group in data.get("groups", []):
+                members = [
+                    m if m.startswith("lov:") else f"lov:{m}"
+                    for m in group.get("members", [])
+                ]
+                # Every member is linked to every other member
+                for m in members:
+                    for other in members:
+                        if other != m:
+                            self._rettsinstitutt_pairs.setdefault(m, set()).add(other)
+        except Exception:
+            pass
+
+    def _expand_with_cross_refs(
+        self, section_ids: list[str], *, max_per_section: int = 3
+    ) -> list[str]:
+        """Expand classified sections with cross-referenced sections.
+
+        Uses two sources:
+        1. law_cross_reference edges (bidirectional "jf. §" index)
+        2. Manually curated rettsinstitutt pairs
+
+        Only adds sections that exist as nodes in the graph.
+        Limited to max_per_section per input section to avoid explosion.
+
+        Args:
+            section_ids: Classified section IDs
+            max_per_section: Max cross-refs to add per input section (default 3)
+
+        Returns:
+            List of cross-referenced section IDs (NOT including originals)
+        """
+        cross_ref_additions: list[str] = []
+        seen = set(section_ids)
+
+        for sec_id in section_ids:
+            added = 0
+            # Combine both sources
+            candidates = set()
+            candidates.update(self._cross_ref_index.get(sec_id, set()))
+            candidates.update(self._rettsinstitutt_pairs.get(sec_id, set()))
+
+            for ref_id in sorted(candidates):
+                if ref_id not in seen and ref_id in self._nodes_by_id:
+                    cross_ref_additions.append(ref_id)
+                    seen.add(ref_id)
+                    added += 1
+                    if added >= max_per_section:
+                        break
+
+        return cross_ref_additions
 
     def _signal_word_sections(self, keywords: list[str]) -> list[str]:
         """Find regulation sections matching signal words from keywords.
@@ -1511,6 +1601,7 @@ class HypergraphQuery:
         scoring weights sections by how they entered the search set:
         - core (user's input §§): 1.5× (boosted)
         - hierarchy (implementing regulation): 1.0× (baseline)
+        - cross_ref (jf. §/rettsinstitutt): 0.7× (moderate)
         - subnode (bokstav-expansion): 1.0× (baseline)
         - signal (signal-word-matched): 0.5× (demoted)
         - unclassified: 1.0× (baseline)
@@ -1611,6 +1702,7 @@ class HypergraphQuery:
                 if section_categories:
                     core = section_categories.get("core", set())
                     hierarchy = section_categories.get("hierarchy", set())
+                    cross_ref = section_categories.get("cross_ref", set())
                     subnode = section_categories.get("subnode", set())
                     signal = section_categories.get("signal", set())
                     weighted = 0.0
@@ -1619,6 +1711,8 @@ class HypergraphQuery:
                             weighted += 1.5
                         elif sec in hierarchy:
                             weighted += 1.0
+                        elif sec in cross_ref:
+                            weighted += 0.7
                         elif sec in subnode:
                             weighted += 1.0
                         elif sec in signal:
@@ -2030,6 +2124,18 @@ class HypergraphQuery:
                 ", ".join(hierarchy_added[:5]),
             )
 
+        # ── Cross-reference expansion: "jf. §" + rettsinstitutt pairs ──
+        cross_ref_added = self._expand_with_cross_refs(expanded_ids)
+        for cr in cross_ref_added:
+            if cr not in expanded_ids:
+                expanded_ids.append(cr)
+        if cross_ref_added:
+            logger.info(
+                "Kryssref-ekspansjon: +%d §§ fra jf-refs/rettsinstitutt (%s)",
+                len(cross_ref_added),
+                ", ".join(cross_ref_added[:5]),
+            )
+
         # Signal-words pre-routing: add regulation sections matching keywords
         signal_sections: list[str] = []
         if keywords:
@@ -2064,6 +2170,7 @@ class HypergraphQuery:
         section_categories = {
             "core": set(section_ids),
             "hierarchy": set(hierarchy_added),
+            "cross_ref": set(cross_ref_added),
             "signal": set(signal_sections),
             "subnode": set(sub_node_expansion),
         }
