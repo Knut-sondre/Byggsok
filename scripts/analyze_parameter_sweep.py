@@ -34,10 +34,6 @@ def run_broad_with_params(hg, cases, **overrides):
     - eckhoff_prep: boost for preparatory_work (default 0.013)
     - eckhoff_circ: boost for circular (default 0.009)
     - gap_threshold: relative gap cutoff threshold (default 0.3)
-    - sub_boost_l1: Level-1 sub-node boost factor (default 1.25)
-    - sub_demote_l1: Level-1 sub-node demote factor (default 0.80)
-    - sub_boost_l2: Level-2 sub-node boost factor (default 1.20)
-    - sub_demote_l2: Level-2 sub-node demote factor (default 0.85)
     - overlap_bonus: multi-section overlap bonus per extra section (default 0.15)
     - bm25_rerank_max: max BM25 reranking bonus (default 4)
     - confidence_floor: Eckhoff confidence floor (default 0.75)
@@ -205,18 +201,6 @@ def patch_and_run(hg, cases, param_name, value, source_lines_cache):
         "gap_threshold": (hq_path, orig_hq,
                           "gap_ratio > 0.3:",
                           f"gap_ratio > {value}:"),
-        "sub_boost_l1": (hq_path, orig_hq,
-                         "fused_scores[dk] *= 1.25",
-                         f"fused_scores[dk] *= {value}"),
-        "sub_demote_l1": (hq_path, orig_hq,
-                          "fused_scores[dk] *= 0.80",
-                          f"fused_scores[dk] *= {value}"),
-        "sub_boost_l2": (hq_path, orig_hq,
-                         "fused_scores[dk] *= 1.20",
-                         f"fused_scores[dk] *= {value}"),
-        "sub_demote_l2": (hq_path, orig_hq,
-                          "fused_scores[dk] *= 0.85",
-                          f"fused_scores[dk] *= {value}"),
         "overlap_bonus": (hq_path, orig_hq,
                           "1.0 + 0.15 * (sec_count - 1)",
                           f"1.0 + {value} * (sec_count - 1)"),
@@ -324,10 +308,6 @@ def main():
         "eckhoff_prep": [0.0, 0.005, 0.010, 0.013, 0.018, 0.025, 0.035],
         "eckhoff_circ": [0.0, 0.004, 0.009, 0.015, 0.020],
         "gap_threshold": [0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50],
-        "sub_boost_l1": [1.0, 1.10, 1.25, 1.40, 1.60],
-        "sub_demote_l1": [0.60, 0.70, 0.80, 0.90, 1.0],
-        "sub_boost_l2": [1.0, 1.10, 1.20, 1.35, 1.50],
-        "sub_demote_l2": [0.70, 0.80, 0.85, 0.90, 1.0],
         "overlap_bonus": [0.0, 0.05, 0.10, 0.15, 0.20, 0.30],
         "bm25_rerank_max": [0, 2, 4, 6, 8, 10],
         "confidence_floor": [0.50, 0.60, 0.75, 0.85, 1.0],
@@ -489,10 +469,6 @@ def _is_default(param_name, value):
         "eckhoff_prep": 0.013,
         "eckhoff_circ": 0.009,
         "gap_threshold": 0.30,
-        "sub_boost_l1": 1.25,
-        "sub_demote_l1": 0.80,
-        "sub_boost_l2": 1.20,
-        "sub_demote_l2": 0.85,
         "overlap_bonus": 0.15,
         "bm25_rerank_max": 4,
         "confidence_floor": 0.75,
