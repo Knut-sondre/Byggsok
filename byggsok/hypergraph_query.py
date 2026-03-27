@@ -1772,7 +1772,7 @@ class HypergraphQuery:
         return neighbor_ids
 
     @staticmethod
-    def _find_gap_cutoff(results: list[dict], min_results: int = 5, max_results: int = 15) -> int:
+    def _find_gap_cutoff(results: list[dict], min_results: int = 5, max_results: int = 20) -> int:
         """Find the optimal cutoff point using score gap detection.
 
         Looks for the largest relative score drop between consecutive results.
@@ -1971,9 +1971,9 @@ class HypergraphQuery:
         theme_ids: list[str] | None = None,
         *,
         keywords: list[str] | None = None,
-        limit: int = 18,
+        limit: int = 23,
         top_n_full_content: int = 15,
-        mid_n_snippets: int = 3,
+        mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
         disable_injection: bool = False,
     ) -> list[dict]:
