@@ -945,7 +945,7 @@ class HypergraphQuery:
             return head_text + sep + tail_text
 
     @staticmethod
-    def _smart_tier2(text: str, max_chars: int = 5000) -> str:
+    def _smart_tier2(text: str, max_chars: int = 3000) -> str:
         """Extract head + conclusion-aware tail for Tier 2 snippets.
 
         Same algorithm as _smart_tier1 but with a smaller budget (~3k).
@@ -1277,9 +1277,9 @@ class HypergraphQuery:
     def enrich_with_full_content(
         self,
         results: list[dict],
-        top_n: int = 10,
-        mid_n: int = 5,
-        max_content_chars: int = 12000,
+        top_n: int = 15,
+        mid_n: int = 3,
+        max_content_chars: int = 8000,
         query_section_ids: list[str] | None = None,
         query_keywords: list[str] | None = None,
     ) -> list[dict]:
@@ -1288,7 +1288,7 @@ class HypergraphQuery:
         Tier 1 (top_n): Full file content, capped at max_content_chars.
             For preparatory_work with query_section_ids: B+C format (3k chars),
             §-specific conclusions + body passage. Falls back to smart head+tail.
-        Tier 2 (mid_n): Conclusion-aware snippet (~5k chars) at query time.
+        Tier 2 (mid_n): Conclusion-aware snippet (~3k chars) at query time.
             For preparatory_work: C-only (§-specific conclusions).
             Falls back to pre-built text_snippet if full content unavailable.
         Tier 3 (remaining): Query-aware passage extraction (§ + keywords).
@@ -1296,9 +1296,9 @@ class HypergraphQuery:
 
         Args:
             results: Ranked document dicts (must have 'id' field).
-            top_n: Number of top results to get full content (default 10).
-            mid_n: Number of mid-tier results for smart snippets (default 5).
-            max_content_chars: Max chars for Tier 1 full content (default 12000).
+            top_n: Number of top results to get full content (default 15).
+            mid_n: Number of mid-tier results for smart snippets (default 3).
+            max_content_chars: Max chars for Tier 1 full content (default 8000).
             query_section_ids: Section IDs from the classified question.
             query_keywords: Keywords from the question for passage extraction.
 
@@ -1369,7 +1369,7 @@ class HypergraphQuery:
                         snippet = self._extract_relevant_passages(
                             full_text,
                             keywords=query_keywords,
-                            max_chars=5000,
+                            max_chars=3000,
                             snap_to_heading=True,
                         )
                         result["text_snippet"] = snippet or self._smart_tier2(full_text)
@@ -1815,9 +1815,9 @@ class HypergraphQuery:
         limit: int = 15,
         score_threshold: int = 5,
         min_structural: int = 3,
-        top_n_full_content: int = 10,
-        mid_n_snippets: int = 5,
-        max_content_chars: int = 12000,
+        top_n_full_content: int = 15,
+        mid_n_snippets: int = 3,
+        max_content_chars: int = 8000,
     ) -> list[dict]:
         """Resolve sections + themes to ranked documents with automatic feedback loop.
 
@@ -1846,10 +1846,10 @@ class HypergraphQuery:
             limit: Max documents to return (default 15)
             score_threshold: Minimum top score to consider "good" (default 5)
             min_structural: Minimum non-keyword-only results needed (default 3)
-            top_n_full_content: Full file content for top N results (default 10).
+            top_n_full_content: Full file content for top N results (default 15).
                 Set to 0 to disable all enrichment.
-            mid_n_snippets: Number of mid-tier results keeping text_snippet (default 5).
-            max_content_chars: Max chars for Tier 1 full content (default 12000).
+            mid_n_snippets: Number of mid-tier results keeping text_snippet (default 3).
+            max_content_chars: Max chars for Tier 1 full content (default 8000).
 
         Returns:
             List of document dicts with 'relevance_score', 'matched_sections',
@@ -1972,9 +1972,9 @@ class HypergraphQuery:
         *,
         keywords: list[str] | None = None,
         limit: int = 18,
-        top_n_full_content: int = 10,
-        mid_n_snippets: int = 5,
-        max_content_chars: int = 12000,
+        top_n_full_content: int = 15,
+        mid_n_snippets: int = 3,
+        max_content_chars: int = 8000,
         disable_injection: bool = False,
     ) -> list[dict]:
         """Broad search: combines graph traversal, paragraph regex, BM25, and hierarchy.
@@ -2007,9 +2007,9 @@ class HypergraphQuery:
             theme_ids: Optional classified theme IDs
             keywords: Optional search terms from the question
             limit: Max documents to return (default 15)
-            top_n_full_content: Full content for top N results (default 10)
-            mid_n_snippets: Mid-tier results keeping text_snippet (default 5)
-            max_content_chars: Max chars for Tier 1 full content (default 12000)
+            top_n_full_content: Full content for top N results (default 15)
+            mid_n_snippets: Mid-tier results keeping text_snippet (default 3)
+            max_content_chars: Max chars for Tier 1 full content (default 8000)
 
         Returns:
             List of document dicts with 'relevance_score', 'graph_score',
@@ -2261,13 +2261,15 @@ class HypergraphQuery:
         # ── Eckhoff source-type boost (confidence-gated) ──
         # Documents from higher Eckhoff-priority sources get an additive
         # RRF bonus, scaled by how many channels found the document.
-        # A court ruling confirmed by graph + text search + BM25 gets
-        # a larger boost than one found by only keyword match.
+        # Boost values calibrated to close the ~0.024 RRF gap between
+        # KDD documents (high BM25) and rettspraksis/forarbeider (no BM25).
+        # With 2 channels (typical for court_ruling): 0.020 * 0.75 = 0.015
+        # With 3 channels: 0.020 * 1.0 = 0.020
         _ECKHOFF_BOOST: dict[str, float] = {
-            "court_ruling": 0.012,       # Rettspraksis — «meget høy vekt»
-            "preparatory_work": 0.012,   # Forarbeider — lovgiverviljen (økt fra 0.010)
-            "preparatory_work_compiled": 0.012,  # Per-§ kompilerte forarbeider
-            "circular": 0.008,           # Rundskriv — praktisk veiledning (økt fra 0.005)
+            "court_ruling": 0.013,       # Rettspraksis — «meget høy vekt»
+            "preparatory_work": 0.013,   # Forarbeider — lovgiverviljen
+            "preparatory_work_compiled": 0.013,  # Per-§ kompilerte forarbeider
+            "circular": 0.009,           # Rundskriv — praktisk veiledning
             # "document" (KDD/Sivilombudet) gets no boost — baseline
         }
         for dk in fused_scores:
@@ -2277,8 +2279,10 @@ class HypergraphQuery:
             base_boost = _ECKHOFF_BOOST.get(node_type, 0.0)
             if base_boost:
                 channels = channel_count.get(dk, 1)
-                # Scale: 1 channel = 50%, 2 = 100%, 3+ = 150%
-                confidence = min(channels, 3) * 0.5
+                # Scale: 1 channel = 75%, 2 = 100%, 3+ = 125%
+                # More generous floor (was 50%) so single-channel
+                # rettspraksis still gets meaningful boost.
+                confidence = 0.75 + min(channels - 1, 2) * 0.25
                 fused_scores[dk] += base_boost * confidence
 
         # ── Bokstav sub-node boosting (generalized for all sections with sub_nodes) ──
