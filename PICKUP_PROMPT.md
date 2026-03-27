@@ -98,8 +98,11 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 - Nye Sivilombudet 2024-2025 (~20-40 stk)
 - Se `tasks/tagging-oppskrift.md` for frontmatter-skjelett
 
-### P11. Evaluér section-balanced injection
-Kjør eksperiment: fjern/juster → mål recall-endring.
+### ~~P11. Evaluér section-balanced injection~~ ✅ EVALUERT
+Eksperiment kjørt (sesjon 38). _MIN_PER_SECTION = 0/1/2/3 over 103 cases.
+Resultat: +0.3pp recall med min=3, kun 4 cases påvirket (3 hjelpt, 1 skadet).
+**Beholdes uendret** — marginal nytte, men netto positivt sikkerhetsnett.
+Se `research/retrieval-gap-analyse.md` og `scripts/experiment_section_balanced.py`.
 
 ### P2. Tagging av nye rettskilder
 Se `tasks/tagging-oppskrift.md` for komplett oppskrift.
