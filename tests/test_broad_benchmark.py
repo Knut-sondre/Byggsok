@@ -45,6 +45,7 @@ CROSS_PARAGRAPH_CASES = [
         "gold_docs": [
             "dok:data:kdd-2018-18-1556-2",   # Knuseverk — grundig om §30-5
             "dok:data:kdd-2024-24-2555",      # Varige synlige spor — kritisk
+            "dok:data:kdd-2014-14-1269-3",   # Om midlertidig bygning, konstruksjon eller anlegg
         ],
         "description": "Anleggsvei — cross-paragraph, §30-5 prinsipp",
     },
@@ -86,6 +87,7 @@ CROSS_PARAGRAPH_CASES = [
         "gold_docs": [
             "dok:data:kdd-2024-24-2555",
             "dok:data:kdd-2018-18-1556-2",
+            "dok:data:kdd-2022-22-6745-2",   # Om søknadsplikt for sesongbaserte midlertidige tiltak
         ],
         "description": "Sesongbaserte tiltak — gjentagende midlertidighet",
     },
@@ -123,6 +125,7 @@ ECKHOFF_CASES = [
             "data:lb-2024-8424",
             "data:la-2019-8060",
             "data:la-2022-95573",
+            "data:rt-2009-661",              # Strandlov-dommen — HR om strandsone
         ],
         "description": "Eckhoff: strandsone-dispensasjon (HR + forarbeid + KDD + LG)",
     },
@@ -174,6 +177,7 @@ ECKHOFF_CASES = [
             "dok:data:kdd-2024-24-183-4",
             "dok:data:somb-2017-3924",
             "data:rt-2002-209",
+            "data:forarbeid-pbl-32-1",       # Forarbeid §32-1 ulovlighetsoppfølging
         ],
         "description": "Eckhoff: ulovlighetsoppfølging (KDD + sivilombudet + rundskriv)",
     },
@@ -506,6 +510,7 @@ CHAPTER_CASES = [
             "data:prop-122-l-2009-2010",       # Forarbeid: obligatorisk uavhengig kontroll
             "data:rt-2015-276",                # HR: Bori I — kontrollansvar og tredjepartsansvar
             "data:ot-prp-45-2007-2008",        # Forarbeid: §24-1/§24-2 kvalitetssikring
+            "data:forarbeid-pbl-24-1",        # Kompilert forarbeid §24-1 kontroll
         ],
         "description": "Kap 24: uavhengig kontroll (KDD + forarbeider + HR)",
     },
@@ -524,6 +529,7 @@ CHAPTER_CASES = [
             "data:ot-prp-45-2007-2008",
             "data:prop-122-l-2009-2010",
             "data:lb-2009-6346",
+            "data:forarbeid-pbl-25-1",        # Kompilert forarbeid §25-1 tilsynsplikt
         ],
         "description": "Kap 25: kommunalt tilsyn med eksisterende byggverk (KDD + forarbeider)",
     },

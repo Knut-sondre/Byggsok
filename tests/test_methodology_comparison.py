@@ -47,6 +47,7 @@ COMPARISON_CASES = [
             "data:lb-2010-40764",
             "data:lg-2020-29681",
             "dok:data:kdd-2019-19-3602-3",
+            "data:forarbeid-pbl-21-9",          # Kompilert forarbeid for §21-9 bortfall
         ],
         "description": "Bortfall av tillatelse — direkte match",
     },
@@ -80,6 +81,7 @@ COMPARISON_CASES = [
             "data:h-01-06-opparbeidelse",
             "dok:data:kdd-2011-11-312-2",
             "dok:data:kdd-2022-22-5570-2",
+            "data:forarbeid-pbl-27-1",          # Forarbeider §27-1 vannforsyning
         ],
         "description": "Privatrett vs offentlig rett — VA-tilknytning",
     },
@@ -110,6 +112,7 @@ COMPARISON_CASES = [
             "data:ot-prp-32-2007-2008-dispensasjon",
             "dok:data:kdd-2024-24-3279",
             "data:lb-2024-8424",
+            "data:spr-strandsonen",             # SPR strandsonen — sentral kilde
         ],
         "description": "Strandsone + dispensasjon — sammensatt spørsmål",
     },
@@ -139,6 +142,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2023-23-2527",     # Relevansvurdering krav §31-2
             "data:lb-2020-19894",            # LG: hovedombygging vs. rehabilitering §31-2
             "data:ot-prp-45-2007-2008",      # Forarbeid: §31-2/§31-4 eksisterende byggverk
+            "data:prop-64-l-2020-2021",     # Prop om eksisterende byggverk
         ],
         "description": "Omvendt spørsmål — hva slipper man (KDD + LG + forarbeid)",
     },
@@ -187,6 +191,7 @@ COMPARISON_CASES = [
             "dok:data:kdd-2015-15-1439-2",   # Hyblifisering og bruksendring
             "dok:data:kdd-2022-22-4570-2",   # Bruksendring i boenhet
             "data:rt-2010-291",              # Rt: Vangen Eiendom — bruksendring og søknadsplikt
+            "dok:data:sak10-id3004551",      # SAK10 §2-2 om bruksendring — sentral uttalelse
         ],
         "description": "Bruksendring — alltid søknadspliktig",
     },
