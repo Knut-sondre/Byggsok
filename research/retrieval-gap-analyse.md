@@ -401,3 +401,32 @@ kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
   er tangensielt relevante men ble ikke rangert i topp.
   **Rotårsak**: R8 (incoming/lovkommentar-data ikke indeksert i graf).
   Lovkommentarene er den viktigste kilden for prosessspørsmål som dette.
+
+### Eksperiment: Section-balanced injection (P11, 2026-03-27)
+
+- **Hypotese**: Section-balanced injection (`_MIN_PER_SECTION = 3`) kan
+  kaste ut høyt-scorende docs for å gjøre plass til lavt-scorende fra
+  underrepresenterte §§. Eckhoff-diversitetsinjeksjonen håndterer allerede
+  bredde på kildetypenivå. Mulig redundans.
+- **Metode**: Parameter sweep med `_MIN_PER_SECTION = 0, 1, 2, 3` over
+  alle 103 benchmark-cases. Script: `scripts/experiment_section_balanced.py`.
+- **Resultater**:
+
+  | `_MIN_PER_SECTION` | Recall | P@5 | Avg Rank |
+  |-------------------:|-------:|----:|---------:|
+  | 0 (av) | 87.2% | 63.9% | 1.5 |
+  | 1 | 87.2% | 63.9% | 1.5 |
+  | 2 | 87.3% | 63.9% | 1.5 |
+  | 3 (nåværende) | 87.5% | 63.9% | 1.5 |
+
+- **Per-case diff (min=0 vs min=3)**: 99 uendret, 3 degradert, 1 forbedret.
+  - Degradert: Case 6 (§31-2+§31-4, 100%→83%), Case 8 (§28-4+§29-4, 86%→71%),
+    Case 38 (§23-1+§23-3+§23-8, 89%→78%)
+  - Forbedret: Case 71 (§21-2+§21-4, 67%→83%)
+- **Konklusjon**: Marginal netto nytte (+0.3pp recall). Mekanismen hjelper
+  3 multi-section cases der én bred § dominerer, men skader 1 case der den
+  fortrenger en relevant forarbeid. Effekten er for liten til å rettferdiggjøre
+  endring — **beholdes som den er** (min=3).
+- **Rotårsak for liten effekt**: Eckhoff-diversitetsinjeksjonen og RRF-fusjon
+  med overlap-bonus sikrer allerede god bredde. Section-balanced injection er
+  i praksis et sikkerhetsnett som sjelden aktiveres.
