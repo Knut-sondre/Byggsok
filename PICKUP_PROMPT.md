@@ -97,11 +97,11 @@ YAML-struktur + _load_arealformaal() i classifier.py.
 ### ~~P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon~~ ✅ FERDIG
 Recall 83%→85%, P@5 43%→50%. 212 §§ i kryssref-indeks, 9 rettsinstitutt-grupper.
 
-### P6. Embedding-evaluering — fase 2-3 gjenstår
-Fase 1 ferdig: MiniLM-L12-v2 vant (AKSEPTABEL, delta 0.316).
-E5-large/base begge UTILSTREKKELIG. DEFAULT_MODEL tilbakestilt til MiniLM.
-Gjenstår: bygge embeddings-cache + kjøre 93-case benchmark (krever lokal HuggingFace-tilgang).
-Nøkkelfiler: `research/embedding-evaluering.json`, `research/embedding-evaluering.md`.
+### ~~P6. Embedding-evaluering~~ ✅ FERDIG
+Alle 3 faser ferdig. MiniLM valgt (delta 0.316), E5 forkastet.
+103-case benchmark: embeddings **skader** recall (-2pp) og P@5 (-3pp).
+Channel 5 deaktivert (`disable_embeddings=True`). De 5 andre kanalene
+gir 85% recall alene. Se `research/embedding-evaluering.md`.
 
 ### P8. Hyperkanter for sub-noder
 Sub-noder er kun i paragraph_index, ikke i hyperedges.

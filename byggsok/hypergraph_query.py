@@ -2070,11 +2070,11 @@ class HypergraphQuery:
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
         disable_injection: bool = False,
-        disable_embeddings: bool = False,
+        disable_embeddings: bool = True,
     ) -> list[dict]:
         """Broad search: combines graph traversal, paragraph regex, BM25, and hierarchy.
 
-        Uses six parallel discovery channels fused with Reciprocal Rank
+        Uses five parallel discovery channels fused with Reciprocal Rank
         Fusion (RRF) for robust ranking without manual score calibration:
 
         1. **Graph traversal** — finds docs linked to classified sections

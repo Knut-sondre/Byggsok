@@ -184,20 +184,50 @@ tomme prefixer. E5-modellene forkastet for denne bruken.
 
 1. ~~Fase 1: Modellsammenligning~~ ✅ MiniLM valgt
 2. ~~Fase 2: Oppdater `byggsok/embeddings.py`~~ ✅ DEFAULT_MODEL → MiniLM
-3. **Fase 2:** Bygg embeddings-cache (`python -m byggsok.cli build-embeddings`)
-4. **Fase 3:** Kjør 103-case benchmark med/uten Channel 5 (embedding)
+3. ~~Fase 2: Bygg embeddings-cache~~ ✅ 1073 docs, 15 sekunder
+4. ~~Fase 3: Benchmark~~ ✅ **Embeddings skader recall — deaktivert**
 
-### Fase 3: Benchmark recall-delta
+### Fase 3: Benchmark recall-delta (kjørt 2026-04-03)
 
-*Venter på Fase 2 (embeddings-cache). Kjøres når HuggingFace-tilgang
-er tilgjengelig for å laste ned MiniLM-modellen.*
+103 testcaser, 6 metoder. Embeddings-cache bygget med MiniLM (1073 docs).
 
-| Metrikk | E:Broad | F:Broad-noEmb | Delta |
-|---------|---------|---------------|-------|
-| Recall | *venter på cache-bygging* | *venter* | *venter* |
-| P@5 | *venter* | *venter* | *venter* |
+| Metrikk | E:Broad (med emb) | F:Broad-noEmb | Delta |
+|---------|-------------------|---------------|-------|
+| **Recall** | 83% | **85%** | **-2pp** |
+| **P@5** | 47% | **50%** | **-3pp** |
+| **Snittrang** | 1.9 | **1.7** | **+0.2** |
 
-*Fase 2 (cache-bygging) og Fase 3 (benchmark) gjenstår.
-Krever at MiniLM-modellen er tilgjengelig lokalt for å generere
-`data/embeddings_cache/`.  Kjør `python -m byggsok.cli build-embeddings`
-etterfulgt av `python tests/test_broad_benchmark.py`.*
+**Overraskende resultat:** Embedding-kanalen (Channel 5) **skader**
+recall og P@5. Broad uten embeddings er bedre på alle metrikker.
+
+#### Cases der embeddings skader mest
+
+| Case | E (med emb) | F (uten emb) | Delta |
+|------|-------------|--------------|-------|
+| 12 (brakker) | 50% | 100% | -50pp |
+| 67 (riving garasje) | 33% | 67% | -34pp |
+| 96 (lovlig da bygd) | 33% | 67% | -34pp |
+| 4 (strandsone) | 62% | 88% | -26pp |
+| 81 (VA tilknytning) | 88% | 100% | -12pp |
+
+#### Cases der embeddings hjelper
+
+| Case | E (med emb) | F (uten emb) | Delta |
+|------|-------------|--------------|-------|
+| 52 (eldre plan) | 100% | 80% | +20pp |
+| 70 (støttemur) | 100% | 80% | +20pp |
+| 83 (skraphaugvedlikehold) | 50% | 25% | +25pp |
+
+Netto: embeddings hjelper i noen cases, men skader oftere og kraftigere.
+
+#### Analyse
+
+1. **MiniLMs delta 0.316 er for svak for reell retrieval** blant 1073 docs
+2. **De 5 eksisterende kanalene** dekker allerede godt — embeddings tilfører støy
+3. **Embedding-scores i RRF** drar irrelevante docs opp og presser gold docs ut
+
+### Beslutning: Channel 5 deaktivert
+
+`disable_embeddings=True` som default i `resolve_question_broad()`.
+Koden beholdes for fremtidig bruk dersom en bedre norsk modell blir
+tilgjengelig (f.eks. fine-tunet på norsk juridisk tekst).

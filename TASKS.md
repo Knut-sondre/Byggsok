@@ -97,33 +97,34 @@ er ikke lenger nødvendig.
    kontekst-berikelse via `classifier.py` når tilhørende § er klassifisert.
 4. Eckhoff: 3.25 (opp fra 3.24), ≥3 kildetyper: 302/61.8% (opp fra 299/61.1%).
 
-### P6: Embedding-evaluering [DELVIS FERDIG]
+### P6: Embedding-evaluering ✅ FERDIG
 
-**Status:** Fase 1 ferdig. Fase 2-3 gjenstår (krever lokal modell-tilgang).
+**Status:** Alle 3 faser ferdig. Embeddings deaktivert — netto negativ effekt.
 
-**Fase 1: Modellsammenligning ✅ FERDIG**
+**Fase 1: Modellsammenligning ✅**
 
-Testet tre embedding-modeller på norsk juridisk synonym-par:
+| Modell | Delta | Verdict |
+|--------|-------|---------|
+| MiniLM | 0.316 | AKSEPTABEL |
+| E5-large | 0.068 | UTILSTREKKELIG |
+| E5-base | 0.054 | UTILSTREKKELIG |
 
-| Modell | Resultat | Delta cosine-similarity |
-|--------|----------|------------------------|
-| MiniLM | AKSEPTABEL | 0.316 |
-| E5-large | UTILSTREKKELIG | 0.068 |
-| E5-base | UTILSTREKKELIG | 0.054 |
+E5-modellene feiler uavhengig av prefix-konfigurasjon (asymmetrisk re-test bekreftet).
 
-**Konklusjon:** MiniLM er beste tilgjengelige modell, men resultatet er
-marginalt. E5-variantene presterer dårlig på norsk juridisk vokabular.
+**Fase 2: Embeddings-cache ✅** — 1073 docs cachet med MiniLM (15 sek).
 
-**Fase 2: Bygg synonym-cache [Gjenstår]**
+**Fase 3: Benchmark ✅** — Channel 5 skader recall (-2pp) og P@5 (-3pp).
 
-- [ ] Lag 50-100 synonym-par for norsk jus (friområde↔fellesareal etc.)
-- [ ] Generer og lagre embedding-cache med MiniLM
+| Metrikk | Med embedding | Uten embedding | Delta |
+|---------|---------------|----------------|-------|
+| Recall | 83% | **85%** | -2pp |
+| P@5 | 47% | **50%** | -3pp |
 
-**Fase 3: Benchmark [Gjenstår]**
+**Beslutning:** `disable_embeddings=True` som default. De 5 andre kanalene
+(graf, paragraf-refs, keywords, BM25, hierarki) gir 85% recall alene.
+Embeddings-kode beholdes for fremtidig bruk med bedre norsk modell.
 
-- [ ] Evaluer Channel 5 (embedding-søk) mot benchmark-cases
-- [ ] Dokumenter resultater i research/
-- [ ] Vurder: bytt modell hvis ny norsk modell tilgjengelig (snøhvit, NB-BERT o.l.)
+Se `research/embedding-evaluering.md` for full rapport.
 
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
