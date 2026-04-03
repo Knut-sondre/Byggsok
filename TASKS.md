@@ -496,6 +496,27 @@ kombinasjonsformål:  # Vedlegg I bokstav A
 - Vedlegg I bokstav A definerer **kombinasjonsformål** (f.eks. bolig+næring).
 - Lovdata blokkerer web-fetch — innhenting krever manuell kopiering.
 
+### Prioritet 8: Undersøk eksterne GitHub-ressurser [Research]
+
+Referanseliste med 30+ repoer/APIer lagret i `research/github-ressurser-byggesak-ai.md`.
+Må gjennomgås for å vurdere hva som kan øke kvalitet, redusere vedlikehold
+eller utvide scope.
+
+- **Referansefil:** `research/github-ressurser-byggesak-ai.md`
+- **Status:** Ikke startet — listen er lagret, research gjenstår
+- **Prioriterte kandidater å undersøke:**
+  1. `cloveras/lovdata2` — automatisert lovtekst-pipeline (kan erstatte/supplere manuell Lovdata-cache?)
+  2. DiBK-veiviserne (bruksendring, bus-garasje, bus-tilbygg, stort-bygge, ansvarsrett) — maskinlesbar beslutningslogikk i JSON som kan valideres mot egne referansefiler
+  3. `DirektoratetForByggkvalitet/tilsynsapp` — tilsynssjekklister som potensiell ny kildetype i hypergrafen
+  4. Geonorge/Kartverket åpne APIer — eiendoms- og nabooppslag for fremtidig scope-utvidelse
+  5. `Jakobkoding2/lovdata-legal-ai` — embedding-pipeline og FAISS-indeks for norsk jus (relevant for P6 embedding-evaluering)
+- **Vurderingskriterier per repo:**
+  - Kan det erstatte noe vi gjør manuelt i dag?
+  - Kan det gi ny kildetype/dekning i hypergrafen?
+  - Er det aktivt vedlikeholdt?
+  - Lisens kompatibel?
+- **Impact:** Potensielt stor — kan automatisere lovtekst-oppdatering og utvide scope
+
 ### Samlet estimert effekt av gjenstående kilder
 
 - **Eckhoff snittdybde:** 3.52 → ~3.7-4.0 (mål: ≥4.0)
