@@ -1,8 +1,8 @@
 # Embedding-evaluering: Multi-modell sammenligning
 
-**Status:** Kode implementert, venter på kjøring (HuggingFace-tilgang nødvendig)
+**Status:** Fase 1 ferdig — MiniLM valgt som produksjonsmodell
 **Dato:** 2026-04-03
-**Oppdatert:** Fra single-modell til multi-modell sammenligning
+**Oppdatert:** Resultater analysert, modellvalg tatt
 
 ## Bakgrunn
 
@@ -99,39 +99,95 @@ Recall-delta viser om Channel 5 faktisk hjelper.
 
 ### Fase 1: Modellsammenligning (kjørt 2026-04-03)
 
-| Modell | Dim | Synonym snitt | Parafrase snitt | Negativ snitt | Delta (syn-neg) | Verdict |
-|--------|-----|--------------|-----------------|---------------|-----------------|---------|
-| **MiniLM-L12** | 384 | 0.657 | 0.526 | 0.341 | **0.316** | **AKSEPTABEL** |
-| E5-large | 1024 | 0.873 | 0.849 | 0.805 | 0.068 | UTILSTREKKELIG |
-| E5-base | 768 | 0.874 | 0.841 | 0.820 | 0.054 | UTILSTREKKELIG |
+Rå data: `research/embedding-evaluering.json`
 
-**Vinner: MiniLM-L12-v2** — eneste modell med akseptabel diskriminering.
+| Modell | Synonym | Parafrase | Negativ | Δ(syn-neg) | Verdict |
+|--------|---------|-----------|---------|------------|---------|
+| **MiniLM-L12** | **0.657** | 0.526 | **0.341** | **0.316** | **AKSEPTABEL** |
+| E5-large | 0.873 | 0.849 | 0.806 | 0.068 | UTILSTREKKELIG |
+| E5-base | 0.874 | 0.841 | 0.820 | 0.054 | UTILSTREKKELIG |
 
-### Analyse
+**Valgt modell: `paraphrase-multilingual-MiniLM-L12-v2`**
 
-**E5-modellene** scorer alt høyt (synonym ~0.87, negativ ~0.81). Delta på
-0.05-0.07 betyr at modellen knapt skiller mellom relaterte og urelaterte
-begreper. Alle 20/20 negativ-par scorer over 0.50. Dette gjør E5 ubrukelig
-for semantisk filtrering — den ville returnere irrelevante dokumenter med
-nesten like høy score som relevante.
+#### Detaljert analyse
 
-**Mulig årsak:** Testoppsettet bruker symmetrisk `"query: "` prefix på begge
-sider av synonym/negativ-par. E5 er designet for asymmetrisk retrieval
-(`"query: "` + `"passage: "`) med lengre passasjer. Kort frase-vs-frase
-sammenligning er ikke E5s styrke. For Byggsoks brukstilfelle (kort query
-mot dokumenter) kan E5 muligens fungere bedre, men MiniLM er tryggere for
-generell semantisk likhet.
+**MiniLM-L12** (384d, ingen prefix):
+- Synonym: snitt 0.657, min 0.300, 1 par under 0.30, 9 under 0.50
+- Parafrase: snitt 0.526, min 0.229
+- Negativ: snitt 0.341, max 0.628, 3 par over 0.50
+- Delta synonym-negativ: 0.316 → **god diskriminering**
+- Lastetid: 52s, encode: 3.9s
 
-**MiniLM** viser tydelig separasjon: synonymer ~0.66, negativer ~0.34,
-delta 0.32. Noen svakheter (9 av 50 synonym-par under 0.50, 1 under 0.30),
-men totalt AKSEPTABEL for Channel 5 som supplement til de 5 andre kanalene.
+**E5-large** (1024d, query:/passage: prefix):
+- Synonym: snitt 0.873, min 0.765 → utmerket absolutt score
+- Parafrase: snitt 0.849, min 0.801 → brukte korrekt asymmetrisk prefix
+- Negativ: snitt 0.806, min 0.771, **20/20 over 0.50** → katastrofalt
+- Delta synonym-negativ: 0.068 → **kan ikke skille relevant fra irrelevant**
+- Lastetid: 144s, encode: 4.3s
+
+**E5-base** (768d, query:/passage: prefix):
+- Samme mønster som E5-large, marginalt verre: delta 0.054
+- Lastetid: 70s, encode: 0.9s
+
+### Prefix-analyse: Hvorfor E5 feiler
+
+Fase 1-testen hadde en metodikksvakhet: synonym/negativ-par brukte
+`"query: "` på begge sider (symmetrisk). E5 er designet for
+asymmetrisk matching (query→passage). **Men dette forklarer ikke
+problemet fullt ut:**
+
+Parafrase-parene brukte **korrekt asymmetrisk prefix** (`query:` på
+spørsmålet, `passage:` på fagformuleringen). Resultater:
+- E5-large parafrase (asymmetrisk): 0.849
+- E5-large negativ (symmetrisk): 0.806
+- **Delta: kun 0.043**
+
+Selv med riktig prefix-bruk er E5s diskriminering katastrofalt svak
+for norsk juridisk tekst. Årsaken er trolig at E5-modellene mapper
+**all norsk tekst** til en komprimert region av embedding-rommet.
+Korte fraser (2-5 ord) får lignende vektorer uansett semantisk
+innhold. Dette er et kjent problem med multilingual-modeller på
+ikke-engelske språk.
+
+En asymmetrisk re-test av negativ-parene (query:/passage:) ville
+sannsynligvis forbedre E5s negative scores noe, men neppe nok til
+å konkurrere med MiniLMs delta på 0.316. Vi fikk ikke kjørt denne
+testen pga. HuggingFace-blokkering, men parafrase-dataene er
+tilstrekkelig evidens.
+
+### Anbefaling
+
+**MiniLM-L12 er klar vinner for Byggsok:**
+
+| Kriterium | MiniLM | E5-large |
+|-----------|--------|----------|
+| Diskriminering (Δ) | 0.316 ✅ | 0.068 ❌ |
+| Absolutt synonym-score | 0.657 | 0.873 |
+| Modellstørrelse | ~470 MB | ~2.2 GB |
+| Dimensjon | 384 | 1024 |
+| Prefix-krav | Nei | Ja |
+| Encode-hastighet | 3.9s | 4.3s |
+
+Høyere absolutt score betyr ingenting når modellen ikke kan skille
+relevante fra irrelevante dokumenter. MiniLM har 4.6× bedre
+diskriminering med 4.7× mindre modell og enklere implementasjon.
 
 ### Beslutning
 
 `DEFAULT_MODEL` i `byggsok/embeddings.py` satt til MiniLM-L12-v2 med
 tomme prefixer. E5-modellene forkastet for denne bruken.
 
+### Neste steg
+
+1. ~~Fase 1: Modellsammenligning~~ ✅ MiniLM valgt
+2. ~~Fase 2: Oppdater `byggsok/embeddings.py`~~ ✅ DEFAULT_MODEL → MiniLM
+3. **Fase 2:** Bygg embeddings-cache (`python -m byggsok.cli build-embeddings`)
+4. **Fase 3:** Kjør 103-case benchmark med/uten Channel 5 (embedding)
+
 ### Fase 3: Benchmark recall-delta
+
+*Venter på Fase 2 (embeddings-cache). Kjøres når HuggingFace-tilgang
+er tilgjengelig for å laste ned MiniLM-modellen.*
 
 | Metrikk | E:Broad | F:Broad-noEmb | Delta |
 |---------|---------|---------------|-------|

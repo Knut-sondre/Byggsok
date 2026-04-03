@@ -27,12 +27,9 @@ import numpy as np
 
 logger = logging.getLogger(__name__)
 
-# Default model — MiniLM-L12-v2, best tested for Norwegian legal text.
-# 384-dimensional embeddings, no prefix required.
-# Evaluated against E5-large (1024d) and E5-base (768d) — MiniLM won
-# with delta 0.316 (synonym-negative separation) vs E5's 0.068.
-# E5 models scored UTILSTREKKELIG due to poor discrimination between
-# related and unrelated concepts. See research/embedding-evaluering.json.
+# Default model — MiniLM-L12 selected after multi-model evaluation.
+# E5-large had higher absolute scores but catastrophic discrimination
+# (delta 0.068 vs MiniLM's 0.316). See research/embedding-evaluering.md.
 DEFAULT_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 DEFAULT_QUERY_PREFIX = ""
 DEFAULT_PASSAGE_PREFIX = ""
