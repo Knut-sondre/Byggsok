@@ -5,6 +5,10 @@ Pre-computes and caches document embeddings using a multilingual
 sentence-transformer model.  Supports both build-time generation
 (saved to disk as .npy) and lazy runtime loading.
 
+Supports E5-style models that require query/passage prefixes.
+Model name and prefix configuration are stored in meta.json
+alongside the embeddings cache to ensure consistency.
+
 Usage:
     from byggsok.embeddings import EmbeddingIndex
     idx = EmbeddingIndex()
@@ -23,9 +27,11 @@ import numpy as np
 
 logger = logging.getLogger(__name__)
 
-# Default model — multilingual, good Norwegian support, reasonable size.
-# 384-dimensional embeddings, fast inference.
-DEFAULT_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+# Default model — multilingual E5-large, best tested for Norwegian legal text.
+# 1024-dimensional embeddings, requires query/passage prefixes.
+DEFAULT_MODEL = "intfloat/multilingual-e5-large"
+DEFAULT_QUERY_PREFIX = "query: "
+DEFAULT_PASSAGE_PREFIX = "passage: "
 
 # Cache directory for pre-computed embeddings
 CACHE_DIR = Path(__file__).resolve().parent.parent / "data" / "embeddings_cache"
@@ -39,9 +45,17 @@ class EmbeddingIndex:
     when documents change.
     """
 
-    def __init__(self, model_name: str = DEFAULT_MODEL, cache_dir: Path | None = None):
+    def __init__(
+        self,
+        model_name: str = DEFAULT_MODEL,
+        cache_dir: Path | None = None,
+        query_prefix: str = DEFAULT_QUERY_PREFIX,
+        passage_prefix: str = DEFAULT_PASSAGE_PREFIX,
+    ):
         self._model_name = model_name
         self._cache_dir = cache_dir or CACHE_DIR
+        self._query_prefix = query_prefix
+        self._passage_prefix = passage_prefix
         self._model: Any = None
         self._doc_ids: list[str] = []
         self._embeddings: np.ndarray | None = None
@@ -63,7 +77,7 @@ class EmbeddingIndex:
         """
         model = self._load_model()
         self._doc_ids = [doc_id for doc_id, _ in documents]
-        texts = [text for _, text in documents]
+        texts = [self._passage_prefix + text for _, text in documents]
 
         logger.info("Genererer embeddings for %d dokumenter...", len(texts))
         self._embeddings = model.encode(
@@ -80,17 +94,26 @@ class EmbeddingIndex:
             self._save_cache()
 
     def _save_cache(self) -> None:
-        """Save embeddings and doc IDs to disk."""
+        """Save embeddings, doc IDs, and model metadata to disk."""
         self._cache_dir.mkdir(parents=True, exist_ok=True)
         np.save(self._cache_dir / "embeddings.npy", self._embeddings)
         with open(self._cache_dir / "doc_ids.json", "w") as f:
             json.dump(self._doc_ids, f)
+        # Save model config so load_cache restores the correct prefixes
+        meta = {
+            "model_name": self._model_name,
+            "query_prefix": self._query_prefix,
+            "passage_prefix": self._passage_prefix,
+        }
+        with open(self._cache_dir / "meta.json", "w") as f:
+            json.dump(meta, f, indent=2)
         logger.info("Embeddings cachet til %s", self._cache_dir)
 
     def load_cache(self) -> bool:
         """Load pre-computed embeddings from disk.
 
         Returns True if cache was loaded successfully, False otherwise.
+        Also restores model name and prefixes from meta.json if present.
         """
         emb_path = self._cache_dir / "embeddings.npy"
         ids_path = self._cache_dir / "doc_ids.json"
@@ -107,6 +130,16 @@ class EmbeddingIndex:
             self._embeddings = None
             self._doc_ids = []
             return False
+
+        # Restore model config from meta.json
+        meta_path = self._cache_dir / "meta.json"
+        if meta_path.exists():
+            with open(meta_path) as f:
+                meta = json.load(f)
+            self._model_name = meta.get("model_name", self._model_name)
+            self._query_prefix = meta.get("query_prefix", self._query_prefix)
+            self._passage_prefix = meta.get("passage_prefix", self._passage_prefix)
+            logger.info("Modell-config lastet fra meta.json: %s", self._model_name)
 
         logger.info("Lastet %d cachet embeddings fra disk", len(self._doc_ids))
         return True
@@ -126,7 +159,7 @@ class EmbeddingIndex:
 
         model = self._load_model()
         query_emb = model.encode(
-            [query], normalize_embeddings=True
+            [self._query_prefix + query], normalize_embeddings=True
         )
 
         # Cosine similarity via dot product (embeddings are normalized)

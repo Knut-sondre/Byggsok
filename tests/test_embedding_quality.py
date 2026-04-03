@@ -1,10 +1,7 @@
 #!/usr/bin/env python3
-"""Evaluering av embedding-modellens kvalitet for norsk juridisk tekst.
+"""Evaluering av embedding-modellers kvalitet for norsk juridisk tekst.
 
-Tester om paraphrase-multilingual-MiniLM-L12-v2 fanger semantisk
-likhet mellom norsk-juridiske begreper og formuleringer.
-
-Tre testkategorier:
+Sammenligner flere kandidatmodeller på 85 testpar:
 1. Synonym-par: Begreper som betyr (nesten) det samme
 2. Parafrase-par: Samme juridiske konsept, forskjellig formulering
 3. Negativ-par: Begreper som IKKE bør matche (forventet lav score)
@@ -24,6 +21,29 @@ import time
 from pathlib import Path
 
 import numpy as np
+
+# ── Kandidatmodeller ─────────────────────────────────────────────
+
+CANDIDATE_MODELS = [
+    {
+        "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+        "dim": 384,
+        "prefix_query": "",
+        "prefix_passage": "",
+    },
+    {
+        "name": "intfloat/multilingual-e5-large",
+        "dim": 1024,
+        "prefix_query": "query: ",
+        "prefix_passage": "passage: ",
+    },
+    {
+        "name": "intfloat/multilingual-e5-base",
+        "dim": 768,
+        "prefix_query": "query: ",
+        "prefix_passage": "passage: ",
+    },
+]
 
 # ── Testkategorier ────────────────────────────────────────────────
 
@@ -180,11 +200,14 @@ NEGATIVE_PAIRS: list[tuple[str, str]] = [
 
 
 def compute_similarities(
-    model, pairs: list[tuple[str, str]]
+    model,
+    pairs: list[tuple[str, str]],
+    prefix_a: str = "",
+    prefix_b: str = "",
 ) -> list[float]:
     """Compute cosine similarity for each pair using the model."""
-    texts_a = [a for a, _ in pairs]
-    texts_b = [b for _, b in pairs]
+    texts_a = [prefix_a + a for a, _ in pairs]
+    texts_b = [prefix_b + b for _, b in pairs]
 
     emb_a = model.encode(texts_a, normalize_embeddings=True, show_progress_bar=False)
     emb_b = model.encode(texts_b, normalize_embeddings=True, show_progress_bar=False)
@@ -206,18 +229,18 @@ def print_pair_results(
         marker = ""
         if label.startswith("Synonym") or label.startswith("Parafrase"):
             if sim < 0.3:
-                marker = " ❌ DÅRLIG"
+                marker = "  DARLIG"
             elif sim < 0.5:
-                marker = " ⚠️  SVAK"
+                marker = "  SVAK"
         elif label.startswith("Negativ"):
             if sim > 0.5:
-                marker = " ❌ FOR HØY"
+                marker = "  FOR HOY"
             elif sim > 0.3:
-                marker = " ⚠️  HØY"
+                marker = "  HOY"
         # Truncate long strings for display
         a_short = (a[:40] + "...") if len(a) > 43 else a
         b_short = (b[:40] + "...") if len(b) > 43 else b
-        print(f"  {sim:+.3f}  {a_short:<44s} ↔ {b_short}{marker}")
+        print(f"  {sim:+.3f}  {a_short:<44s} <-> {b_short}{marker}")
 
     avg = statistics.mean(sims)
     med = statistics.median(sims)
@@ -226,86 +249,85 @@ def print_pair_results(
     print(f"\n  Snitt: {avg:.3f}  Median: {med:.3f}  Min: {lo:.3f}  Max: {hi:.3f}")
 
 
-def main():
+def evaluate_model(model_config: dict) -> dict:
+    """Evaluate a single model on all test pairs. Returns results dict."""
     from sentence_transformers import SentenceTransformer
 
-    model_name = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-    print(f"Laster modell: {model_name}")
-    t0 = time.time()
-    model = SentenceTransformer(model_name)
-    print(f"Modell lastet på {time.time() - t0:.1f}s")
+    name = model_config["name"]
+    pq = model_config["prefix_query"]
+    pp = model_config["prefix_passage"]
 
-    # ── Beregn similarity ──
-    t0 = time.time()
-    syn_sims = compute_similarities(model, SYNONYM_PAIRS)
-    para_sims = compute_similarities(model, PARAPHRASE_PAIRS)
-    neg_sims = compute_similarities(model, NEGATIVE_PAIRS)
-    print(f"Embeddings beregnet på {time.time() - t0:.1f}s")
+    print(f"\n{'#'*70}")
+    print(f"  MODELL: {name} ({model_config['dim']}d)")
+    if pq:
+        print(f"  Prefix: query=\"{pq}\" passage=\"{pp}\"")
+    print(f"{'#'*70}")
 
-    # ── Print detaljerte resultater ──
+    t0 = time.time()
+    model = SentenceTransformer(name)
+    load_time = time.time() - t0
+    print(f"  Modell lastet pa {load_time:.1f}s")
+
+    t0 = time.time()
+    # Synonym/negativ-par: symmetriske, bruk query-prefix pa begge sider
+    syn_sims = compute_similarities(model, SYNONYM_PAIRS, prefix_a=pq, prefix_b=pq)
+    neg_sims = compute_similarities(model, NEGATIVE_PAIRS, prefix_a=pq, prefix_b=pq)
+    # Parafrase-par: asymmetriske (brukersporsmal -> fagtekst)
+    para_sims = compute_similarities(model, PARAPHRASE_PAIRS, prefix_a=pq, prefix_b=pp)
+    encode_time = time.time() - t0
+    print(f"  Embeddings beregnet pa {encode_time:.1f}s")
+
+    # Print detailed results
     print_pair_results(SYNONYM_PAIRS, syn_sims, "Synonym-par")
     print_pair_results(PARAPHRASE_PAIRS, para_sims, "Parafrase-par")
     print_pair_results(NEGATIVE_PAIRS, neg_sims, "Negativ-par")
 
-    # ── Oppsummering ──
+    # Compute aggregates
     syn_avg = statistics.mean(syn_sims)
     para_avg = statistics.mean(para_sims)
     neg_avg = statistics.mean(neg_sims)
     delta_syn = syn_avg - neg_avg
     delta_para = para_avg - neg_avg
 
-    print(f"\n{'='*70}")
-    print(f"  OPPSUMMERING — {model_name}")
-    print(f"{'='*70}")
-    print(f"  Synonym-par      snitt: {syn_avg:.3f}  (mål: >0.50 akseptabel, >0.70 god)")
-    print(f"  Parafrase-par    snitt: {para_avg:.3f}  (mål: >0.50 akseptabel, >0.70 god)")
-    print(f"  Negativ-par      snitt: {neg_avg:.3f}  (mål: <0.30 god separasjon)")
-    print(f"  Delta synonym:   {delta_syn:.3f}  (mål: >0.30 brukbar diskriminering)")
-    print(f"  Delta parafrase: {delta_para:.3f}  (mål: >0.30 brukbar diskriminering)")
-    print()
-
-    # ── Vurdering ──
-    problems = []
-    if syn_avg < 0.40:
-        problems.append("Synonym-snitt for lavt (<0.40) — modellen fanger ikke norsk juridisk synonymi")
-    if para_avg < 0.40:
-        problems.append("Parafrase-snitt for lavt (<0.40) — modellen fanger ikke norsk juridiske omformuleringer")
-    if neg_avg > 0.40:
-        problems.append("Negativ-snitt for høyt (>0.40) — dårlig diskriminering mellom ulike temaer")
-    if delta_syn < 0.20:
-        problems.append("Delta for lav (<0.20) — modellen skiller ikke mellom like og ulike begreper")
-
-    # Count weak/bad pairs
     syn_bad = sum(1 for s in syn_sims if s < 0.3)
     syn_weak = sum(1 for s in syn_sims if 0.3 <= s < 0.5)
     neg_bad = sum(1 for s in neg_sims if s > 0.5)
 
+    # Determine verdict
+    problems = []
+    if syn_avg < 0.40:
+        problems.append("Synonym-snitt for lavt (<0.40)")
+    if para_avg < 0.40:
+        problems.append("Parafrase-snitt for lavt (<0.40)")
+    if neg_avg > 0.40:
+        problems.append("Negativ-snitt for hoyt (>0.40)")
+    if delta_syn < 0.20:
+        problems.append("Delta for lav (<0.20)")
     if syn_bad > len(syn_sims) * 0.2:
-        problems.append(f"{syn_bad}/{len(syn_sims)} synonym-par under 0.30 — alvorlig")
+        problems.append(f"{syn_bad}/{len(syn_sims)} synonym-par under 0.30")
     if neg_bad > len(neg_sims) * 0.2:
-        problems.append(f"{neg_bad}/{len(neg_sims)} negativ-par over 0.50 — dårlig separasjon")
+        problems.append(f"{neg_bad}/{len(neg_sims)} negativ-par over 0.50")
 
+    if syn_avg >= 0.70 and neg_avg <= 0.25 and delta_syn >= 0.40:
+        verdict = "GOD"
+    elif syn_avg >= 0.50 and neg_avg <= 0.35 and delta_syn >= 0.25:
+        verdict = "AKSEPTABEL"
+    elif syn_avg >= 0.40 and delta_syn >= 0.15:
+        verdict = "MARGINAL"
+    else:
+        verdict = "UTILSTREKKELIG"
+
+    print(f"\n  VERDICT: {verdict}")
     if problems:
-        print("  PROBLEMER:")
         for p in problems:
             print(f"    - {p}")
-        print()
 
-    # Overall verdict
-    if syn_avg >= 0.70 and neg_avg <= 0.25 and delta_syn >= 0.40:
-        verdict = "GOD — modellen fungerer godt for norsk juridisk tekst"
-    elif syn_avg >= 0.50 and neg_avg <= 0.35 and delta_syn >= 0.25:
-        verdict = "AKSEPTABEL — modellen fungerer, men har hull. Vurder supplement"
-    elif syn_avg >= 0.40 and delta_syn >= 0.15:
-        verdict = "MARGINAL — modellen har noe nytte, men bør supplementeres eller byttes"
-    else:
-        verdict = "UTILSTREKKELIG — vurder modellbytte (multilingual-e5-large, norbert2)"
-    print(f"  VERDICT: {verdict}")
-    print()
-
-    # ── Eksporter resultater som JSON ──
-    results = {
-        "model": model_name,
+    return {
+        "model": name,
+        "dim": model_config["dim"],
+        "has_prefix": bool(pq),
+        "load_time_s": round(load_time, 1),
+        "encode_time_s": round(encode_time, 1),
         "synonym_pairs": {
             "count": len(SYNONYM_PAIRS),
             "mean": round(syn_avg, 4),
@@ -336,14 +358,77 @@ def main():
         "problems": problems,
     }
 
+
+def print_comparison_table(all_results: list[dict]) -> None:
+    """Print a side-by-side comparison table of all models."""
+    print(f"\n\n{'='*90}")
+    print("  MODELLSAMMENLIGNING")
+    print(f"{'='*90}")
+
+    # Header
+    header = f"  {'Metrikk':<30s}"
+    for r in all_results:
+        short_name = r["model"].split("/")[-1][:20]
+        header += f"  {short_name:>20s}"
+    print(header)
+    print(f"  {'-'*30}" + f"  {'-'*20}" * len(all_results))
+
+    rows = [
+        ("Dimensjon", lambda r: str(r["dim"])),
+        ("Prefix", lambda r: "Ja" if r["has_prefix"] else "Nei"),
+        ("Synonym snitt", lambda r: f"{r['synonym_pairs']['mean']:.3f}"),
+        ("Parafrase snitt", lambda r: f"{r['paraphrase_pairs']['mean']:.3f}"),
+        ("Negativ snitt", lambda r: f"{r['negative_pairs']['mean']:.3f}"),
+        ("Delta (syn-neg)", lambda r: f"{r['delta_synonym_neg']:.3f}"),
+        ("Delta (para-neg)", lambda r: f"{r['delta_paraphrase_neg']:.3f}"),
+        ("Syn < 0.30", lambda r: str(r["synonym_pairs"]["below_030"])),
+        ("Neg > 0.50", lambda r: str(r["negative_pairs"]["above_050"])),
+        ("Lastetid (s)", lambda r: str(r["load_time_s"])),
+        ("VERDICT", lambda r: r["verdict"]),
+    ]
+
+    for label, fn in rows:
+        row = f"  {label:<30s}"
+        for r in all_results:
+            row += f"  {fn(r):>20s}"
+        print(row)
+
+    print()
+
+    # Anbefaling
+    best = max(
+        all_results,
+        key=lambda r: (
+            {"GOD": 4, "AKSEPTABEL": 3, "MARGINAL": 2, "UTILSTREKKELIG": 1}[r["verdict"]],
+            r["delta_synonym_neg"],
+            -r["dim"],  # prefer smaller model at same verdict
+        ),
+    )
+    print(f"  ANBEFALT MODELL: {best['model']}")
+    print(f"  Verdict: {best['verdict']}, Delta: {best['delta_synonym_neg']:.3f}")
+    print()
+
+
+def main():
+    all_results = []
+
+    for config in CANDIDATE_MODELS:
+        result = evaluate_model(config)
+        all_results.append(result)
+
+    # Comparison table
+    print_comparison_table(all_results)
+
+    # Export results as JSON
     out_path = Path(__file__).resolve().parent.parent / "research" / "embedding-evaluering.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w") as f:
-        json.dump(results, f, indent=2, ensure_ascii=False)
+        json.dump(all_results, f, indent=2, ensure_ascii=False)
     print(f"  Resultater lagret til: {out_path}")
 
-    # Exit code: 0 if acceptable, 1 if problems
-    sys.exit(0 if not problems else 1)
+    # Exit code: 0 if any model is at least AKSEPTABEL
+    has_acceptable = any(r["verdict"] in ("GOD", "AKSEPTABEL") for r in all_results)
+    sys.exit(0 if has_acceptable else 1)
 
 
 if __name__ == "__main__":

@@ -1,22 +1,35 @@
-# Embedding-evaluering: paraphrase-multilingual-MiniLM-L12-v2
+# Embedding-evaluering: Multi-modell sammenligning
 
-**Status:** Test opprettet, venter på kjøring i miljø med HuggingFace-tilgang
-**Dato:** 2026-03-26
-**Modell:** `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (384-dim)
+**Status:** Kode implementert, venter på kjøring (HuggingFace-tilgang nødvendig)
+**Dato:** 2026-04-03
+**Oppdatert:** Fra single-modell til multi-modell sammenligning
 
 ## Bakgrunn
 
 Channel 5 i `resolve_question_broad()` bruker semantisk embedding-søk
-over pre-beregnede dokumentvektorer. Modellen er en multilingual
-sentence-transformer med 384-dimensjonale embeddings.
+over pre-beregnede dokumentvektorer. Implementasjonen er ferdig men
+aldri kjørt — ingen embeddings-cache eksisterer.
 
-**Spørsmål:** Fungerer denne modellen godt nok for norsk juridisk tekst?
-Kan den fange synonymi mellom juridiske begreper som "dispensasjon" og
-"fravikelse fra plan"?
+**Spørsmål:** Hvilken modell fungerer best for norsk juridisk tekst?
+Forbedrer Channel 5 faktisk recall på benchmark?
+
+## Kandidatmodeller
+
+| Modell | Dim | Prefix | Størrelse | Kommentar |
+|--------|-----|--------|-----------|-----------|
+| `paraphrase-multilingual-MiniLM-L12-v2` | 384 | Nei | ~470 MB | Baseline (opprinnelig valgt) |
+| `intfloat/multilingual-e5-large` | 1024 | Ja | ~2.2 GB | State-of-art multilingual retrieval |
+| `intfloat/multilingual-e5-base` | 768 | Ja | ~1.1 GB | Lettere E5-variant |
+
+**E5-modeller krever prefix:** `"query: "` for spørringer, `"passage: "` for dokumenter.
+Uten prefix fungerer modellen dårlig.
+
+**Kilde:** Modellvalget er informert av `Jakobkoding2/lovdata-legal-ai` som
+bruker E5-large for norsk juridisk semantisk søk (se `research/github-repo-undersokelse.md`).
 
 ## Testmetodikk
 
-Testfilen `tests/test_embedding_quality.py` evaluerer modellen langs
+Testfilen `tests/test_embedding_quality.py` evaluerer modellene langs
 tre akser:
 
 ### 1. Synonym-par (50 par)
@@ -52,40 +65,52 @@ Begreper som IKKE bør matche — ulike juridiske temaer:
 
 ## Kjøring
 
+### Fase 1: Modellsammenligning (par-evaluering)
 ```bash
 python tests/test_embedding_quality.py
 ```
+Kjører alle 85 par mot alle 3 kandidatmodeller. Resultater lagres
+automatisk til `research/embedding-evaluering.json`.
 
-Resultater lagres automatisk til `research/embedding-evaluering.json`.
+### Fase 2: Bygg embeddings-cache (med vinnermodellen)
+```bash
+python -m byggsok.cli build-embeddings
+```
+Genererer `data/embeddings_cache/` med `embeddings.npy`, `doc_ids.json`,
+og `meta.json` (modellnavn + prefix-config).
 
-## Kjente begrensninger med MiniLM-L12-v2
+### Fase 3: End-to-end benchmark
+```bash
+python tests/test_broad_benchmark.py
+```
+Sammenligner metode E (Broad med embedding) vs F (Broad uten embedding).
+Recall-delta viser om Channel 5 faktisk hjelper.
 
-Basert på modellens treningsdata og arkitektur:
+## Implementasjonsendringer
 
-1. **Multilingual, ikke norsk-spesifikt:** Trent på 50+ språk via
-   parallelle setninger. Norsk juridisk fagspråk er underrepresentert.
-
-2. **384 dimensjoner:** Relativt lavdimensjonal. Kan mangle kapasitet
-   for finkornet juridisk semantikk.
-
-3. **Parafrase-optimalisert:** Trent for å finne parafrase, ikke
-   nødvendigvis tematisk likhet. Kan være bra for spørsmål-dokument
-   matching, men svakere for begrep-begrep likhet.
-
-## Alternative modeller å teste ved dårlig resultat
-
-| Modell | Dim | Størrelse | Kommentar |
-|--------|-----|-----------|-----------|
-| `intfloat/multilingual-e5-large` | 1024 | 2.2 GB | State-of-art multilingual, mye bedre for retrieval |
-| `NbAiLab/nb-bert-large` | 1024 | 1.3 GB | Norsk BERT — beste for norsk tekst |
-| `KBLab/sentence-bert-swedish-cased` | 768 | 500 MB | Svensk SBERT — nordisk, kan fungere for norsk |
-| `intfloat/multilingual-e5-base` | 768 | 1.1 GB | Balanse mellom ytelse og størrelse |
-
-**Anbefaling ved dårlig resultat:** Test `multilingual-e5-large` først
-(generelt sterkest for cross-lingual retrieval), deretter `nb-bert-large`
-(best for norsk, men ikke spesifikt for retrieval).
+- `byggsok/embeddings.py`: Prefix-støtte (query_prefix, passage_prefix),
+  meta.json-persistering, DEFAULT_MODEL = E5-large
+- `byggsok/hypergraph_query.py`: `disable_embeddings`-parameter i
+  `resolve_question_broad()`
+- `tests/test_broad_benchmark.py`: Metode F (Broad-noEmb) lagt til
+- `tests/test_embedding_quality.py`: Multi-modell loop med prefix-støtte
 
 ## Resultater
 
 *Kjøres når HuggingFace-tilgang er tilgjengelig. Oppdater denne seksjonen
 med faktiske tall fra `research/embedding-evaluering.json`.*
+
+### Fase 1: Modellsammenligning
+
+| Modell | Synonym snitt | Negativ snitt | Delta | Verdict |
+|--------|--------------|---------------|-------|---------|
+| MiniLM-L12 | ? | ? | ? | ? |
+| E5-large | ? | ? | ? | ? |
+| E5-base | ? | ? | ? | ? |
+
+### Fase 3: Benchmark recall-delta
+
+| Metrikk | E:Broad | F:Broad-noEmb | Delta |
+|---------|---------|---------------|-------|
+| Recall | ? | ? | ? |
+| P@5 | ? | ? | ? |

@@ -1565,6 +1565,18 @@ def method_broad(hg: HypergraphQuery, case: dict) -> list[dict]:
     )
 
 
+def method_broad_no_emb(hg: HypergraphQuery, case: dict) -> list[dict]:
+    """Broad search WITHOUT embedding channel (Channel 5 disabled)."""
+    return hg.resolve_question_broad(
+        case["sections"],
+        case["themes"] or None,
+        keywords=case["keywords"],
+        limit=15,
+        top_n_full_content=0,
+        disable_embeddings=True,
+    )
+
+
 # ── Evaluation ──
 
 def evaluate_method(results: list[dict], gold_ids: set[str]) -> dict:
@@ -1625,6 +1637,7 @@ def run_benchmark(case_idx: int | None = None, verbose: bool = False):
         ("C:Ranked", method_ranked),
         ("D:Feedback", method_feedback),
         ("E:Broad", method_broad),
+        ("F:Broad-noEmb", method_broad_no_emb),
     ]
 
     totals = {

@@ -2070,6 +2070,7 @@ class HypergraphQuery:
         mid_n_snippets: int = 5,
         max_content_chars: int = 8000,
         disable_injection: bool = False,
+        disable_embeddings: bool = False,
     ) -> list[dict]:
         """Broad search: combines graph traversal, paragraph regex, BM25, and hierarchy.
 
@@ -2286,7 +2287,7 @@ class HypergraphQuery:
 
         # ── Channel 5: Semantic embedding search (if cache available) ──
         embedding_ranked: list[tuple[str, float]] = []
-        if keywords:
+        if keywords and not disable_embeddings:
             query_str = " ".join(keywords)
             raw_emb = self.embedding_search(query_str, top_k=50)
             # Filter to searchable source types (skip law_section embeddings)
