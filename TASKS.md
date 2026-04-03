@@ -159,6 +159,32 @@ for norsk juridisk tekst er uverifisert. Kan potensielt løse R1
 
 **Forventet effekt:** Avhenger av resultat — kan eliminere behov for L1
 
+#### 3k-5. Embedding fine-tuning for norsk byggesaksjuss [Avhenger av 3k-4]
+
+**Problem:** Ferdig multilingual modell kan ha begrenset forståelse av
+norsk juridisk fagspråk. Fine-tuning kan forbedre Channel 5 vesentlig.
+
+**Forutsetninger og risiko (research/09_embedding-finetuning.md):**
+- §-kobling ≠ semantisk relevans (største risiko: falske positiver i treningsdata)
+- Syntetiske spørsmål kan avvike fra ekte brukerspørsmål
+- 103 benchmark-cases er lite for statistisk styrke
+- Ground truth er kurert av oss, ikke verifisert av jurister
+
+**Anbefalt tilnærming:** Generer treningsdata fra *dokumentinnhold*
+(ikke §-kobling). Les hvert dokument → generer 3-5 spørsmål som
+akkurat det dokumentet besvarer. ~627 docs × 3 = ~1900 par.
+
+- [ ] **Fase 0:** Kjør baseline med ferdig modell først (3k-4)
+- [ ] **Fase 1:** Syntetisk datagenerering (~2000 par fra dokumentinnhold)
+- [ ] **Fase 2:** Fine-tune med sentence-transformers + MultipleNegativesRankingLoss
+- [ ] **Fase 3:** Integrasjon i Channel 5, mål recall-delta
+
+**Avhengighet:** 3k-4 (baseline) må kjøres først. HuggingFace-tilgang.
+**Estimert innsats:** ~4-6 dager totalt
+**Forventet effekt:** Middels — Channel 5 er 1 av 6 RRF-kanaler.
+Verdien avhenger av baseline-resultatene.
+**Detaljert analyse:** `research/09_embedding-finetuning.md`
+
 ### Fase 2: Dekningsgap-lukking (prioritert)
 
 #### 2A. Rettspraksis §-parsing ✅ FERDIG
