@@ -1,0 +1,93 @@
+[
+  {
+    "label": "MiniLM (no prefix)",
+    "synonym_mean": 0.657,
+    "synonym_min": 0.2998,
+    "paraphrase_mean": 0.5261,
+    "negative_mean": 0.3414,
+    "negative_max": 0.6275,
+    "neg_above_050": 3,
+    "delta_syn_neg": 0.3156,
+    "delta_para_neg": 0.1847,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "dim": 384
+  },
+  {
+    "label": "E5-large symmetric (query:/query:)",
+    "synonym_mean": 0.8734,
+    "synonym_min": 0.7651,
+    "paraphrase_mean": 0.875,
+    "negative_mean": 0.8055,
+    "negative_max": 0.845,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.068,
+    "delta_para_neg": 0.0696,
+    "model": "intfloat/multilingual-e5-large",
+    "dim": 1024
+  },
+  {
+    "label": "E5-large asymmetric (query:/passage:)",
+    "synonym_mean": 0.8526,
+    "synonym_min": 0.7747,
+    "paraphrase_mean": 0.8488,
+    "negative_mean": 0.8093,
+    "negative_max": 0.8398,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.0434,
+    "delta_para_neg": 0.0395,
+    "model": "intfloat/multilingual-e5-large",
+    "dim": 1024
+  },
+  {
+    "label": "E5-large no-prefix",
+    "synonym_mean": 0.8892,
+    "synonym_min": 0.7917,
+    "paraphrase_mean": 0.8674,
+    "negative_mean": 0.8338,
+    "negative_max": 0.8728,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.0554,
+    "delta_para_neg": 0.0336,
+    "model": "intfloat/multilingual-e5-large",
+    "dim": 1024
+  },
+  {
+    "label": "E5-base symmetric (query:/query:)",
+    "synonym_mean": 0.8738,
+    "synonym_min": 0.7581,
+    "paraphrase_mean": 0.8677,
+    "negative_mean": 0.8197,
+    "negative_max": 0.8749,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.0542,
+    "delta_para_neg": 0.048,
+    "model": "intfloat/multilingual-e5-base",
+    "dim": 768
+  },
+  {
+    "label": "E5-base asymmetric (query:/passage:)",
+    "synonym_mean": 0.8466,
+    "synonym_min": 0.7766,
+    "paraphrase_mean": 0.841,
+    "negative_mean": 0.8073,
+    "negative_max": 0.8364,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.0393,
+    "delta_para_neg": 0.0336,
+    "model": "intfloat/multilingual-e5-base",
+    "dim": 768
+  },
+  {
+    "label": "E5-base no-prefix",
+    "synonym_mean": 0.8934,
+    "synonym_min": 0.7924,
+    "paraphrase_mean": 0.864,
+    "negative_mean": 0.847,
+    "negative_max": 0.8952,
+    "neg_above_050": 20,
+    "delta_syn_neg": 0.0464,
+    "delta_para_neg": 0.017,
+    "model": "intfloat/multilingual-e5-base",
+    "dim": 768
+  }
+]

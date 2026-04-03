@@ -129,31 +129,34 @@ Rå data: `research/embedding-evaluering.json`
 - Samme mønster som E5-large, marginalt verre: delta 0.054
 - Lastetid: 70s, encode: 0.9s
 
-### Prefix-analyse: Hvorfor E5 feiler
+### Prefix-analyse: Asymmetrisk re-test bekrefter E5-svakhet
 
-Fase 1-testen hadde en metodikksvakhet: synonym/negativ-par brukte
-`"query: "` på begge sider (symmetrisk). E5 er designet for
-asymmetrisk matching (query→passage). **Men dette forklarer ikke
-problemet fullt ut:**
+Fase 1-testen brukte `"query: "` på begge sider av synonym/negativ-par.
+En dedikert asymmetrisk re-test (`test_embedding_asymmetric.py`) testet
+alle 3 prefix-konfigurasjoner for E5. Resultater:
 
-Parafrase-parene brukte **korrekt asymmetrisk prefix** (`query:` på
-spørsmålet, `passage:` på fagformuleringen). Resultater:
-- E5-large parafrase (asymmetrisk): 0.849
-- E5-large negativ (symmetrisk): 0.806
-- **Delta: kun 0.043**
+| Konfigurasjon | Synonym | Negativ | Δ(syn-neg) | Neg>0.5 |
+|---------------|---------|---------|------------|---------|
+| **MiniLM (no prefix)** | **0.657** | **0.341** | **0.316** | **3/20** |
+| E5-large symmetric | 0.873 | 0.806 | 0.068 | 20/20 |
+| E5-large **asymmetric** | 0.853 | 0.809 | **0.043** | 20/20 |
+| E5-large no-prefix | 0.889 | 0.834 | 0.055 | 20/20 |
+| E5-base symmetric | 0.874 | 0.820 | 0.054 | 20/20 |
+| E5-base asymmetric | 0.847 | 0.807 | 0.039 | 20/20 |
+| E5-base no-prefix | 0.893 | 0.847 | 0.046 | 20/20 |
 
-Selv med riktig prefix-bruk er E5s diskriminering katastrofalt svak
-for norsk juridisk tekst. Årsaken er trolig at E5-modellene mapper
-**all norsk tekst** til en komprimert region av embedding-rommet.
-Korte fraser (2-5 ord) får lignende vektorer uansett semantisk
-innhold. Dette er et kjent problem med multilingual-modeller på
-ikke-engelske språk.
+Rå data: `research/embedding-asymmetric-test.json`
 
-En asymmetrisk re-test av negativ-parene (query:/passage:) ville
-sannsynligvis forbedre E5s negative scores noe, men neppe nok til
-å konkurrere med MiniLMs delta på 0.316. Vi fikk ikke kjørt denne
-testen pga. HuggingFace-blokkering, men parafrase-dataene er
-tilstrekkelig evidens.
+**Overraskende funn:** Asymmetrisk prefix (korrekt produksjonsbruk)
+gir E5 *lavere* delta enn symmetrisk. E5-large asymmetrisk: delta
+0.043 vs symmetrisk 0.068. Prefix-problemet var altså **ikke årsaken**
+til E5s svakhet — modellen er fundamentalt ute av stand til å
+diskriminere mellom norsk juridisk tekst.
+
+E5 mapper all norsk tekst til en komprimert region av embedding-rommet
+uavhengig av prefix-konfigurasjon. Alle 6 E5-konfigurasjoner har
+20/20 negativ-par over 0.50. MiniLM har 7.3× bedre diskriminering
+enn E5-large i riktig (asymmetrisk) konfigurasjon.
 
 ### Anbefaling
 
