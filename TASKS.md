@@ -496,26 +496,25 @@ kombinasjonsformål:  # Vedlegg I bokstav A
 - Vedlegg I bokstav A definerer **kombinasjonsformål** (f.eks. bolig+næring).
 - Lovdata blokkerer web-fetch — innhenting krever manuell kopiering.
 
-### Prioritet 8: Undersøk eksterne GitHub-ressurser [Research]
+### Prioritet 8: Undersøk eksterne GitHub-ressurser [Research] ✅ FERDIG
 
-Referanseliste med 30+ repoer/APIer lagret i `research/github-ressurser-byggesak-ai.md`.
-Må gjennomgås for å vurdere hva som kan øke kvalitet, redusere vedlikehold
-eller utvide scope.
+Research utført 2026-04-03. Full rapport: `research/github-repo-undersokelse.md`.
+
+**Konklusjon:** Ingen repo gir transformativ verdi. Inkrementelle funn:
+
+1. **DiBK tilsynsapp-sjekklister** (Apache 2.0) — mest konkret data med
+   strukturerte hjemmel-referanser til TEK10/PBL/SAK10. Men dormant (2018)
+   og bruker TEK10 (ikke TEK17). Kan bli ny kildetype med TEK10→TEK17-mapping.
+2. **E5-large embedding-modell** (fra lovdata-legal-ai) — sterk kandidat for
+   P6 embedding-evaluering. XLM-RoBERTa-basert, god norsk dekning.
+3. **DiBK veiviser-utfall** — DiBKs autoritative tolkninger i JSON, men
+   §-referanser er implisitte (bakt inn som terskelverdier), høy integrasjonsinnsats.
+4. **cloveras/lovdata2** — nedlastingspipeline for Lovdata API. Nyttig som
+   referanse for fremtidig automatisering, men vår lovdata_cache har bedre struktur.
 
 - **Referansefil:** `research/github-ressurser-byggesak-ai.md`
-- **Status:** Ikke startet — listen er lagret, research gjenstår
-- **Prioriterte kandidater å undersøke:**
-  1. `cloveras/lovdata2` — automatisert lovtekst-pipeline (kan erstatte/supplere manuell Lovdata-cache?)
-  2. DiBK-veiviserne (bruksendring, bus-garasje, bus-tilbygg, stort-bygge, ansvarsrett) — maskinlesbar beslutningslogikk i JSON som kan valideres mot egne referansefiler
-  3. `DirektoratetForByggkvalitet/tilsynsapp` — tilsynssjekklister som potensiell ny kildetype i hypergrafen
-  4. Geonorge/Kartverket åpne APIer — eiendoms- og nabooppslag for fremtidig scope-utvidelse
-  5. `Jakobkoding2/lovdata-legal-ai` — embedding-pipeline og FAISS-indeks for norsk jus (relevant for P6 embedding-evaluering)
-- **Vurderingskriterier per repo:**
-  - Kan det erstatte noe vi gjør manuelt i dag?
-  - Kan det gi ny kildetype/dekning i hypergrafen?
-  - Er det aktivt vedlikeholdt?
-  - Lisens kompatibel?
-- **Impact:** Potensielt stor — kan automatisere lovtekst-oppdatering og utvide scope
+- **Detaljert rapport:** `research/github-repo-undersokelse.md`
+- **Impact:** Lav-middels — ingen endrer eksisterende prioritering vesentlig
 
 ### Samlet estimert effekt av gjenstående kilder
 
