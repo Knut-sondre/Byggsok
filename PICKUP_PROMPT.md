@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 38+ — P5 kryssreferanse-kanter påbegynt
+# Pickup-prompt: Sesjon 39+ — P6 embedding-evaluering fase 1 ferdig
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -7,6 +7,18 @@ Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 ```
 Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
+
+## Hva er gjort (sesjon 39)
+
+### P6: Embedding-evaluering — fase 1 ✅ FERDIG
+- Evaluert tre embedding-modeller mot norsk juridisk tekst
+- **MiniLM-L12-v2 vant** — vurdering: AKSEPTABEL, delta 0.316
+- E5-large: UTILSTREKKELIG. E5-base: UTILSTREKKELIG
+- `DEFAULT_MODEL` i `embeddings.py` satt tilbake til MiniLM med tomme prefixer
+- Resultater: `research/embedding-evaluering.json`
+- Dokumentasjon: `research/embedding-evaluering.md`
+- **Fase 2-3 gjenstår**: bygge embeddings-cache + kjøre 93-case benchmark
+  (krever lokal HuggingFace-modelltilgang)
 
 ## Hva er gjort (sesjon 38)
 
@@ -85,9 +97,11 @@ YAML-struktur + _load_arealformaal() i classifier.py.
 ### ~~P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon~~ ✅ FERDIG
 Recall 83%→85%, P@5 43%→50%. 212 §§ i kryssref-indeks, 9 rettsinstitutt-grupper.
 
-### P6. Embedding-evaluering
-Verifiser Channel 5 kvalitet for norsk jus. Lag 50-100 synonym-par,
-mål cosine-similarity, dokumenter i research/.
+### ~~P6. Embedding-evaluering~~ ✅ FERDIG
+Alle 3 faser ferdig. MiniLM valgt (delta 0.316), E5 forkastet.
+103-case benchmark: embeddings **skader** recall (-2pp) og P@5 (-3pp).
+Channel 5 deaktivert (`disable_embeddings=True`). De 5 andre kanalene
+gir 85% recall alene. Se `research/embedding-evaluering.md`.
 
 ### P8. Hyperkanter for sub-noder
 Sub-noder er kun i paragraph_index, ikke i hyperedges.

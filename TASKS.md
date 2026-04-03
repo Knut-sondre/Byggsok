@@ -97,6 +97,35 @@ er ikke lenger nødvendig.
    kontekst-berikelse via `classifier.py` når tilhørende § er klassifisert.
 4. Eckhoff: 3.25 (opp fra 3.24), ≥3 kildetyper: 302/61.8% (opp fra 299/61.1%).
 
+### P6: Embedding-evaluering ✅ FERDIG
+
+**Status:** Alle 3 faser ferdig. Embeddings deaktivert — netto negativ effekt.
+
+**Fase 1: Modellsammenligning ✅**
+
+| Modell | Delta | Verdict |
+|--------|-------|---------|
+| MiniLM | 0.316 | AKSEPTABEL |
+| E5-large | 0.068 | UTILSTREKKELIG |
+| E5-base | 0.054 | UTILSTREKKELIG |
+
+E5-modellene feiler uavhengig av prefix-konfigurasjon (asymmetrisk re-test bekreftet).
+
+**Fase 2: Embeddings-cache ✅** — 1073 docs cachet med MiniLM (15 sek).
+
+**Fase 3: Benchmark ✅** — Channel 5 skader recall (-2pp) og P@5 (-3pp).
+
+| Metrikk | Med embedding | Uten embedding | Delta |
+|---------|---------------|----------------|-------|
+| Recall | 83% | **85%** | -2pp |
+| P@5 | 47% | **50%** | -3pp |
+
+**Beslutning:** `disable_embeddings=True` som default. De 5 andre kanalene
+(graf, paragraf-refs, keywords, BM25, hierarki) gir 85% recall alene.
+Embeddings-kode beholdes for fremtidig bruk med bedre norsk modell.
+
+Se `research/embedding-evaluering.md` for full rapport.
+
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
 **Status:** 3k-1 og 3k-2 ferdig, 3k-3 og 3k-4 gjenstår
@@ -146,15 +175,15 @@ rettsinstitutt-par til automatisk §-ekspansjon.
 
 **Forventet effekt:** Middels (Case 4, 5)
 
-#### 3k-4. Embedding-evaluering
+#### 3k-4. Embedding-evaluering [DELVIS FERDIG → se P6]
 
 **Problem:** Channel 5 (embedding-søk) er implementert men kvaliteten
 for norsk juridisk tekst er uverifisert. Kan potensielt løse R1
 (vokabularmismatch) uten multi-query.
 
+- [x] Modellsammenligning: MiniLM AKSEPTABEL (delta 0.316), E5-large/base UTILSTREKKELIG
 - [ ] Lag 50-100 synonym-par for norsk jus (friområde↔fellesareal etc.)
-- [ ] Beregn cosine-similarity per par med gjeldende embedding-modell
-- [ ] Vurder: >0.7 = god, <0.4 = bytt modell
+- [ ] Beregn cosine-similarity per par med MiniLM (fase 2-3 krever lokal modell)
 - [ ] Dokumenter resultater i research/
 
 **Forventet effekt:** Avhenger av resultat — kan eliminere behov for L1

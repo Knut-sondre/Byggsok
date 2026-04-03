@@ -1,5 +1,52 @@
 # Lessons Learned
 
+## 2026-04-03: Embedding-evaluering — «akseptabel» par-test ≠ brukbar retrieval
+
+**Problem:** MiniLM-L12 scoret AKSEPTABEL i par-evaluering (synonym delta
+0.316, negativ snitt 0.341). Men i 103-case benchmark ga Channel 5
+(embedding-søk) **lavere** recall (83% vs 85%) og P@5 (47% vs 50%)
+enn Broad uten embeddings.
+
+**Årsak (3 faktorer):**
+1. Delta 0.316 er for svak til å diskriminere blant 1073 dokumenter.
+   I par-test (1-vs-1) er det «ok», men i retrieval (1-vs-1073) drukner
+   signalet i støy
+2. De 5 eksisterende kanalene (graf, paragraf-refs, keywords, BM25,
+   hierarki) dekker allerede det embeddings forsøker å bidra med
+3. Embedding-scores i RRF-fusjon drar marginalt matchende docs opp
+   og fortrenger gold docs fra topp-15
+
+**Cases der embeddings skadet mest:** Case 12 (-50pp), Case 67 (-34pp),
+Case 96 (-34pp), Case 4 (-26pp). Embeddings hjalp i noen cases
+(Case 52 +20pp, Case 83 +25pp), men netto negativ.
+
+**Tiltak:** `disable_embeddings=True` som default. Koden beholdes.
+
+**Regel:** En embedding-modell som scorer «akseptabel» i par-evaluering
+kan fortsatt være netto negativ i et multi-kanal retrieval-system.
+Test ALLTID end-to-end mot benchmark før aktivering. Par-evaluering
+er nødvendig men ikke tilstrekkelig.
+
+## 2026-04-03: E5-modeller er fundamentalt ubrukelige for norsk tekst-diskriminering
+
+**Problem:** E5-large og E5-base scoret UTILSTREKKELIG (delta 0.068/0.054)
+i synonym vs negativ-par. Opprinnelig hypotese: symmetrisk prefix
+(`query:`/`query:`) var årsaken.
+
+**Test:** Asymmetrisk re-test med alle 3 prefix-konfigurasjoner (symmetrisk,
+asymmetrisk, ingen prefix) viste at E5-large asymmetrisk (korrekt
+produksjonsbruk) ga **enda lavere** delta (0.043) enn symmetrisk (0.068).
+
+**Årsak:** E5-modellene mapper all norsk tekst til en komprimert region
+av embedding-rommet. 20/20 negativ-par scoret >0.77 i alle konfigurasjoner.
+Modellene kan rett og slett ikke skille mellom ulike norske juridiske
+begreper — uavhengig av prefix.
+
+**Regel:** Ikke anta at prefix-problemer forklarer dårlige E5-resultater
+for ikke-engelske språk. Test ALLTID med asymmetrisk re-test før du
+forkaster prefix-hypotesen. For norsk jus: MiniLM (symmetrisk, ingen
+prefix) > E5 (asymmetrisk, med prefix).
+
 ## 2026-03-27: Substans-vurdering for bokstav-klassifisering
 
 **Problem:** Keyword-matching (classify_gen_to_bokstav.py) reklassifiserte

@@ -1,0 +1,115 @@
+[
+  {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "dim": 384,
+    "has_prefix": false,
+    "load_time_s": 52.3,
+    "encode_time_s": 3.9,
+    "synonym_pairs": {
+      "count": 50,
+      "mean": 0.657,
+      "median": 0.6538,
+      "min": 0.2998,
+      "max": 0.9567,
+      "below_030": 1,
+      "below_050": 9
+    },
+    "paraphrase_pairs": {
+      "count": 15,
+      "mean": 0.5261,
+      "median": 0.5935,
+      "min": 0.2285,
+      "max": 0.673
+    },
+    "negative_pairs": {
+      "count": 20,
+      "mean": 0.3414,
+      "median": 0.322,
+      "min": 0.1832,
+      "max": 0.6275,
+      "above_050": 3
+    },
+    "delta_synonym_neg": 0.3156,
+    "delta_paraphrase_neg": 0.1847,
+    "verdict": "AKSEPTABEL",
+    "problems": []
+  },
+  {
+    "model": "intfloat/multilingual-e5-large",
+    "dim": 1024,
+    "has_prefix": true,
+    "load_time_s": 143.6,
+    "encode_time_s": 4.3,
+    "synonym_pairs": {
+      "count": 50,
+      "mean": 0.8734,
+      "median": 0.8828,
+      "min": 0.7651,
+      "max": 0.9638,
+      "below_030": 0,
+      "below_050": 0
+    },
+    "paraphrase_pairs": {
+      "count": 15,
+      "mean": 0.8488,
+      "median": 0.8498,
+      "min": 0.8007,
+      "max": 0.896
+    },
+    "negative_pairs": {
+      "count": 20,
+      "mean": 0.8055,
+      "median": 0.7938,
+      "min": 0.7713,
+      "max": 0.845,
+      "above_050": 20
+    },
+    "delta_synonym_neg": 0.068,
+    "delta_paraphrase_neg": 0.0433,
+    "verdict": "UTILSTREKKELIG",
+    "problems": [
+      "Negativ-snitt for hoyt (>0.40)",
+      "Delta for lav (<0.20)",
+      "20/20 negativ-par over 0.50"
+    ]
+  },
+  {
+    "model": "intfloat/multilingual-e5-base",
+    "dim": 768,
+    "has_prefix": true,
+    "load_time_s": 69.7,
+    "encode_time_s": 0.9,
+    "synonym_pairs": {
+      "count": 50,
+      "mean": 0.8738,
+      "median": 0.8876,
+      "min": 0.7581,
+      "max": 0.9529,
+      "below_030": 0,
+      "below_050": 0
+    },
+    "paraphrase_pairs": {
+      "count": 15,
+      "mean": 0.841,
+      "median": 0.8369,
+      "min": 0.7885,
+      "max": 0.8914
+    },
+    "negative_pairs": {
+      "count": 20,
+      "mean": 0.8197,
+      "median": 0.8151,
+      "min": 0.7897,
+      "max": 0.8749,
+      "above_050": 20
+    },
+    "delta_synonym_neg": 0.0542,
+    "delta_paraphrase_neg": 0.0213,
+    "verdict": "UTILSTREKKELIG",
+    "problems": [
+      "Negativ-snitt for hoyt (>0.40)",
+      "Delta for lav (<0.20)",
+      "20/20 negativ-par over 0.50"
+    ]
+  }
+]

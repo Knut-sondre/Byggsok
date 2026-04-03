@@ -27,11 +27,12 @@ import numpy as np
 
 logger = logging.getLogger(__name__)
 
-# Default model — multilingual E5-large, best tested for Norwegian legal text.
-# 1024-dimensional embeddings, requires query/passage prefixes.
-DEFAULT_MODEL = "intfloat/multilingual-e5-large"
-DEFAULT_QUERY_PREFIX = "query: "
-DEFAULT_PASSAGE_PREFIX = "passage: "
+# Default model — MiniLM-L12 selected after multi-model evaluation.
+# E5-large had higher absolute scores but catastrophic discrimination
+# (delta 0.068 vs MiniLM's 0.316). See research/embedding-evaluering.md.
+DEFAULT_MODEL = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+DEFAULT_QUERY_PREFIX = ""
+DEFAULT_PASSAGE_PREFIX = ""
 
 # Cache directory for pre-computed embeddings
 CACHE_DIR = Path(__file__).resolve().parent.parent / "data" / "embeddings_cache"
