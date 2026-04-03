@@ -98,6 +98,15 @@ Sub-noder er kun i paragraph_index, ikke i hyperedges.
 - Nye Sivilombudet 2024-2025 (~20-40 stk)
 - Se `tasks/tagging-oppskrift.md` for frontmatter-skjelett
 
+### P12. Undersøk eksterne GitHub-ressurser
+- Referanseliste lagret i `research/github-ressurser-byggesak-ai.md`
+- Vurder hvilke repoer/APIer som kan øke kvalitet, redusere vedlikehold
+  eller utvide scope. Prioriterte kandidater:
+  1. `cloveras/lovdata2` — automatisert lovtekst-oppdatering (erstatte manuell Lovdata-cache?)
+  2. DiBK-veiviserne (bruksendring, bus-garasje) — maskinlesbar beslutningslogikk i JSON
+  3. `DirektoratetForByggkvalitet/tilsynsapp` — tilsynssjekklister som ny kildetype
+  4. Geonorge/Kartverket APIer — eiendoms- og nabooppslag for fremtidig scope-utvidelse
+
 ### ~~P11. Evaluér section-balanced injection~~ ✅ EVALUERT
 Eksperiment kjørt (sesjon 38). _MIN_PER_SECTION = 0/1/2/3 over 103 cases.
 Resultat: +0.3pp recall med min=3, kun 4 cases påvirket (3 hjelpt, 1 skadet).
