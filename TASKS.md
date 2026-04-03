@@ -97,6 +97,34 @@ er ikke lenger nødvendig.
    kontekst-berikelse via `classifier.py` når tilhørende § er klassifisert.
 4. Eckhoff: 3.25 (opp fra 3.24), ≥3 kildetyper: 302/61.8% (opp fra 299/61.1%).
 
+### P6: Embedding-evaluering [DELVIS FERDIG]
+
+**Status:** Fase 1 ferdig. Fase 2-3 gjenstår (krever lokal modell-tilgang).
+
+**Fase 1: Modellsammenligning ✅ FERDIG**
+
+Testet tre embedding-modeller på norsk juridisk synonym-par:
+
+| Modell | Resultat | Delta cosine-similarity |
+|--------|----------|------------------------|
+| MiniLM | AKSEPTABEL | 0.316 |
+| E5-large | UTILSTREKKELIG | 0.068 |
+| E5-base | UTILSTREKKELIG | 0.054 |
+
+**Konklusjon:** MiniLM er beste tilgjengelige modell, men resultatet er
+marginalt. E5-variantene presterer dårlig på norsk juridisk vokabular.
+
+**Fase 2: Bygg synonym-cache [Gjenstår]**
+
+- [ ] Lag 50-100 synonym-par for norsk jus (friområde↔fellesareal etc.)
+- [ ] Generer og lagre embedding-cache med MiniLM
+
+**Fase 3: Benchmark [Gjenstår]**
+
+- [ ] Evaluer Channel 5 (embedding-søk) mot benchmark-cases
+- [ ] Dokumenter resultater i research/
+- [ ] Vurder: bytt modell hvis ny norsk modell tilgjengelig (snøhvit, NB-BERT o.l.)
+
 ### Fase 3k: Retrieval-forbedringer fra gap-analyse [DELVIS FERDIG]
 
 **Status:** 3k-1 og 3k-2 ferdig, 3k-3 og 3k-4 gjenstår
@@ -146,15 +174,15 @@ rettsinstitutt-par til automatisk §-ekspansjon.
 
 **Forventet effekt:** Middels (Case 4, 5)
 
-#### 3k-4. Embedding-evaluering
+#### 3k-4. Embedding-evaluering [DELVIS FERDIG → se P6]
 
 **Problem:** Channel 5 (embedding-søk) er implementert men kvaliteten
 for norsk juridisk tekst er uverifisert. Kan potensielt løse R1
 (vokabularmismatch) uten multi-query.
 
+- [x] Modellsammenligning: MiniLM AKSEPTABEL (delta 0.316), E5-large/base UTILSTREKKELIG
 - [ ] Lag 50-100 synonym-par for norsk jus (friområde↔fellesareal etc.)
-- [ ] Beregn cosine-similarity per par med gjeldende embedding-modell
-- [ ] Vurder: >0.7 = god, <0.4 = bytt modell
+- [ ] Beregn cosine-similarity per par med MiniLM (fase 2-3 krever lokal modell)
 - [ ] Dokumenter resultater i research/
 
 **Forventet effekt:** Avhenger av resultat — kan eliminere behov for L1

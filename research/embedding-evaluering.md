@@ -97,20 +97,48 @@ Recall-delta viser om Channel 5 faktisk hjelper.
 
 ## Resultater
 
-*Kjøres når HuggingFace-tilgang er tilgjengelig. Oppdater denne seksjonen
-med faktiske tall fra `research/embedding-evaluering.json`.*
+### Fase 1: Modellsammenligning (kjørt 2026-04-03)
 
-### Fase 1: Modellsammenligning
+| Modell | Dim | Synonym snitt | Parafrase snitt | Negativ snitt | Delta (syn-neg) | Verdict |
+|--------|-----|--------------|-----------------|---------------|-----------------|---------|
+| **MiniLM-L12** | 384 | 0.657 | 0.526 | 0.341 | **0.316** | **AKSEPTABEL** |
+| E5-large | 1024 | 0.873 | 0.849 | 0.805 | 0.068 | UTILSTREKKELIG |
+| E5-base | 768 | 0.874 | 0.841 | 0.820 | 0.054 | UTILSTREKKELIG |
 
-| Modell | Synonym snitt | Negativ snitt | Delta | Verdict |
-|--------|--------------|---------------|-------|---------|
-| MiniLM-L12 | ? | ? | ? | ? |
-| E5-large | ? | ? | ? | ? |
-| E5-base | ? | ? | ? | ? |
+**Vinner: MiniLM-L12-v2** — eneste modell med akseptabel diskriminering.
+
+### Analyse
+
+**E5-modellene** scorer alt høyt (synonym ~0.87, negativ ~0.81). Delta på
+0.05-0.07 betyr at modellen knapt skiller mellom relaterte og urelaterte
+begreper. Alle 20/20 negativ-par scorer over 0.50. Dette gjør E5 ubrukelig
+for semantisk filtrering — den ville returnere irrelevante dokumenter med
+nesten like høy score som relevante.
+
+**Mulig årsak:** Testoppsettet bruker symmetrisk `"query: "` prefix på begge
+sider av synonym/negativ-par. E5 er designet for asymmetrisk retrieval
+(`"query: "` + `"passage: "`) med lengre passasjer. Kort frase-vs-frase
+sammenligning er ikke E5s styrke. For Byggsoks brukstilfelle (kort query
+mot dokumenter) kan E5 muligens fungere bedre, men MiniLM er tryggere for
+generell semantisk likhet.
+
+**MiniLM** viser tydelig separasjon: synonymer ~0.66, negativer ~0.34,
+delta 0.32. Noen svakheter (9 av 50 synonym-par under 0.50, 1 under 0.30),
+men totalt AKSEPTABEL for Channel 5 som supplement til de 5 andre kanalene.
+
+### Beslutning
+
+`DEFAULT_MODEL` i `byggsok/embeddings.py` satt til MiniLM-L12-v2 med
+tomme prefixer. E5-modellene forkastet for denne bruken.
 
 ### Fase 3: Benchmark recall-delta
 
 | Metrikk | E:Broad | F:Broad-noEmb | Delta |
 |---------|---------|---------------|-------|
-| Recall | ? | ? | ? |
-| P@5 | ? | ? | ? |
+| Recall | *venter på cache-bygging* | *venter* | *venter* |
+| P@5 | *venter* | *venter* | *venter* |
+
+*Fase 2 (cache-bygging) og Fase 3 (benchmark) gjenstår.
+Krever at MiniLM-modellen er tilgjengelig lokalt for å generere
+`data/embeddings_cache/`.  Kjør `python -m byggsok.cli build-embeddings`
+etterfulgt av `python tests/test_broad_benchmark.py`.*
