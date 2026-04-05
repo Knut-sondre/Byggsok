@@ -55014,14 +55014,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§19-2-avstand",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§19-2-prosess",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -55228,14 +55220,6 @@
         },
         {
           "id": "lov:pbl§29-4",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§19-2-avstand",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -63756,14 +63740,6 @@
           "relation": "tolker"
         },
         {
-          "id": "lov:pbl§19-2-regplan",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§19-2-prosess",
-          "relation": "tolker"
-        },
-        {
           "id": "lov:sak10§8-1-gen",
           "relation": "tolker"
         },
@@ -69758,10 +69734,6 @@
         },
         {
           "id": "lov:pbl§19-2-prosess",
-          "relation": "tolker"
-        },
-        {
-          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -102613,8 +102585,6 @@
       "dok:data:kdd-2017-17-402-8",
       "dok:data:kdd-2019-19-2614-8",
       "dok:data:kdd-2022-22-4963-4",
-      "dok:data:kdd-2023-23-1999-2",
-      "dok:data:kdd-2023-23-2210-2",
       "dok:data:kdd-2023-23-5028",
       "dok:data:kdd-2024-24-4458",
       "dok:data:somb-2006-2066",
@@ -102624,7 +102594,6 @@
       "dok:data:somb-2008-365",
       "dok:data:somb-2008-985",
       "dok:data:somb-2009-2923",
-      "dok:data:somb-2010-2823",
       "dok:data:somb-2011-1906",
       "dok:data:somb-2011-2256",
       "dok:data:somb-2011-2413",
@@ -102662,7 +102631,6 @@
       "dok:data:somb-2009-1939",
       "dok:data:somb-2010-108",
       "dok:data:somb-2010-2416",
-      "dok:data:somb-2010-2823",
       "dok:data:somb-2011-1023",
       "dok:data:somb-2011-1167",
       "dok:data:somb-2011-268",
@@ -102682,7 +102650,6 @@
       "dok:data:somb-2017-27",
       "dok:data:somb-2017-2921",
       "dok:data:somb-2018-194",
-      "dok:data:somb-2019-1123",
       "dok:data:somb-2019-4292",
       "dok:data:somb-2019-589",
       "dok:data:somb-2021-1456",
@@ -102743,8 +102710,6 @@
       "dok:data:kdd-2022-22-4185-2",
       "dok:data:kdd-2022-22-734-2",
       "dok:data:kdd-2022-22-916-4",
-      "dok:data:kdd-2023-23-1999-2",
-      "dok:data:kdd-2023-23-2210-2",
       "dok:data:kdd-2024-24-2387",
       "dok:data:somb-2008-2545",
       "dok:data:somb-2009-1336",
