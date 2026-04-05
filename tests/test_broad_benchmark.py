@@ -1502,7 +1502,188 @@ PRACTICAL_CASES = [
     },
 ]
 
-ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES + CHAPTER_CASES + PRACTICAL_CASES
+# ── Eiendomsutviklere og ansvarlig søkere: unntak fra søknadsplikt ──
+# Spesielt relevante for profesjonelle aktører som jobber med SAK10 kap. 4.
+REAL_ESTATE_EXEMPTION_CASES = [
+    # ── 103. Garasje under 50 m² — hva er «frittliggende»? ���─
+    {
+        "question": "Vi skal bygge en carport på 40 m² med én vegg mot hovedhuset. Er den fortsatt frittliggende etter SAK10 § 4-1 bokstav a, eller blir den et søknadspliktig tilbygg?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-a", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["frittliggende", "carport", "tilbygg", "sammenbygget", "søknadsfritt"],
+        "gold_docs": [
+            "dok:data:kdd-2019-19-5689-3",   # KDD: om når en bygning er "frittliggende"
+            "dok:data:kdd-2022-22-6368-4",   # KDD: garasje frittliggende med konstruksjon
+            "dok:data:kdd-2018-18-4565-2",   # KDD: bod forbundet med levegg — frittliggende?
+            "dok:data:kdd-2020-20-6033-2",   # KDD: søknadsplikt tilbygg til frittliggende
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger søknadsplikt
+        ],
+        "description": "Frittliggende-vilkåret — carport/garasje mot hovedbygg",
+    },
+
+    # ── 104. Flere søknadsfrie tiltak på samme tomt ──
+    {
+        "question": "Som eiendomsutvikler har vi satt opp en garasje på 50 m², en bod på 15 m² og en levegg — alt søknadsfritt. Nå vil vi bygge terrasse også. Er det en grense for hvor mange søknadsfrie tiltak man kan ha på én eiendom?",
+        "sections": ["lov:sak10§4-1", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["flere", "tiltak", "kombinasjon", "antall", "samlet"],
+        "gold_docs": [
+            "dok:data:sak10-id3059359",      # SAK10: antall tiltak og kombinasjon av tiltak
+            "dok:data:kdd-2015-15-3246-2",   # KDD: unntak kan føre til søknadsplikt samlet
+            "dok:data:kdd-2017-17-1339-2",   # KDD: generelt om forenklinger og unntak
+            "dok:data:sak10-id3077776",      # SAK10: saksbehandling av søknadsfrie tiltak
+        ],
+        "description": "Kumulering av søknadsfrie tiltak — samlet vurdering",
+    },
+
+    # ���─ 105. Tilbygg under 15 m² — hva teller som areal? ──
+    {
+        "question": "Vi vil bygge et tilbygg på 14 m² BRA til en enebolig. Tilbygget skal ha en liten åpen inngangsparti over. Teller overbygget inngangsparti med i de 15 m², og er det BRA eller BYA som gjelder for grensen i SAK10 § 4-1 b?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-b", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["tilbygg", "15 m²", "BRA", "BYA", "areal", "beregning"],
+        "gold_docs": [
+            "dok:data:kdd-2020-20-6033-2",   # KDD: søknadsplikt tilbygg frittliggende
+            "dok:data:sak10-id3077778",      # SAK10: mikrohus, avstand, tilbygg
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak søknadsplikt
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger byggesaksregler
+        ],
+        "description": "Tilbygg 15 m² — arealberegning BRA/BYA",
+    },
+
+    # ── 106. Innglassing av balkong — søknadsplikt? ──
+    {
+        "question": "Borettslaget vil glasse inn alle balkongene i blokka. Er innglassing av eksisterende balkong søknadspliktig, eller kan det unntas som tiltak på eksisterende byggverk etter SAK10 § 4-1?",
+        "sections": ["lov:sak10§4-1", "lov:pbl§20-1", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt", "soknadsplikt"],
+        "keywords": ["innglassing", "balkong", "fasadeendring", "søknadsplikt"],
+        "gold_docs": [
+            "dok:data:kdd-2018-18-3013-2",   # KDD: søknadsplikt for innglassing balkong
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak
+            "dok:data:kdd-2018-18-3480-3",   # KDD: fasadeendring på garasje søknadsplikt
+        ],
+        "description": "Innglassing balkong — fasadeendring vs unntak",
+    },
+
+    # ── 107. Avstandskrav 1 m for søknadsfrie tiltak ──
+    {
+        "question": "Vi planlegger en frittliggende garasje på 48 m² som ansvarlig søker har tegnet inn 0,8 m fra nabogrensen. Kan vi plassere et søknadsfritt bygg nærmere enn 1 meter fra grensen hvis naboen samtykker?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-a", "lov:pbl§29-4"],
+        "themes": ["unntak-soknadsplikt", "avstand-hovedregel"],
+        "keywords": ["avstand", "1 meter", "nabogrense", "søknadsfritt", "samtykke"],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-6331-4",   # KDD: måling avstand, SAK §4-1
+            "dok:data:kdd-2019-19-6163-2",   # KDD: avstandskrav tilbygg
+            "dok:data:kdd-2017-17-1539-2",   # KDD: rundskriv H-8/15 avstandskrav
+            "data:h-8-15-avstandskrav",      # Rundskriv: avstandskrav
+            "dok:data:kdd-2020-20-281-2",    # KDD: avstandskrav SAK10 §4-1
+        ],
+        "description": "Avstandskrav 1 m — søknadsfrie tiltak og nabosamtykke",
+    },
+
+    # ── 108. Reguleringsplan trumfer søknadsfrihet ──
+    {
+        "question": "Reguleringsplanen for området har en bestemmelse om at det kun kan oppføres én bygning per tomt. Betyr det at vi ikke kan sette opp en søknadsfri garasje i tillegg til boligen, selv om SAK10 § 4-1 a i utgangspunktet tillater det?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-a", "lov:pbl§12-4", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt", "reguleringsplan"],
+        "keywords": ["reguleringsplan", "planbestemmelse", "unntak", "overstyrer", "garasje"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-3414-2",   # KDD: søknadsplikt innhegning vs reguleringsplan
+            "dok:data:kdd-2015-15-3246-2",   # KDD: unntatt tiltak kan føre til søknadsplikt
+            "dok:data:kdd-2018-18-2978-2",   # KDD: søknadsplikt hagestue/pergola
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak generelt
+        ],
+        "description": "Planbestemmelse vs søknadsfrihet — reguleringsplan trumfer",
+    },
+
+    # ── 109. Solcelleanlegg på tak — søknadsfritt? ──
+    {
+        "question": "Vi utvikler et boligprosjekt og vil montere solcellepaneler på takene. Er solcelleanlegg på eksisterende bygning søknadsfritt, og gjelder det samme hvis panelene stikker opp over gesimshøyden?",
+        "sections": ["lov:sak10§4-1", "lov:pbl§20-5", "lov:pbl§20-1"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["solcelle", "solenergi", "tak", "gesimshøyde", "søknadsfritt"],
+        "gold_docs": [
+            "dok:data:sak10-id2959512",      # SAK10: søknadsplikt solenergianlegg
+            "dok:data:kdd-2023-23-5591-2",   # KDD: høydebegrensninger solcelle flatt tak
+            "dok:data:kdd-2015-15-3336-2",   # KDD: tiltak unntatt søknadsplikt
+        ],
+        "description": "Solcelleanlegg — unntak vs gesimshøyde og fasadeendring",
+    },
+
+    # ── 110. Meldeplikt og dokumentasjon etter søknadsfritt tiltak ──
+    {
+        "question": "Vi har bygd en frittliggende garasje på 50 m² uten å søke, slik SAK10 § 4-1 tillater. Men hva må vi melde til kommunen etterpå, og innen hvilken frist? Hva skjer hvis vi glemmer å melde inn?",
+        "sections": ["lov:sak10§4-1"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["meldeplikt", "fire uker", "frist", "dokumentasjon", "kommune"],
+        "gold_docs": [
+            "dok:data:sak10-id2959989",      # SAK10: frist for å melde inn søknadsfrie tiltak
+            "dok:data:sak10-id3077776",      # SAK10: saksbehandling søknadsfrie tiltak
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og regelverk unntak
+        ],
+        "description": "Meldeplikt 4 uker — søknadsfrie tiltak dokumentasjon",
+    },
+
+    # ── 111. Levegg og innhegning — grensedragning ──
+    {
+        "question": "Vi skal sette opp en 1,7 m høy levegg på 8 meter langs nabogrensen, og et gjerde mot veien på 1,4 m. Er begge deler søknadsfritt, og gjelder ulike regler for levegg vs gjerde?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-f", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["levegg", "gjerde", "innhegning", "høyde", "søknadsfritt"],
+        "gold_docs": [
+            "dok:data:sak10-id2989935",      # SAK10: spørsmål om levegg
+            "dok:data:kdd-2023-23-3414-2",   # KDD: søknadsplikt innhegning reguleringsplan
+            "dok:data:kdd-2018-18-4565-2",   # KDD: bod forbundet med levegg
+            "dok:data:kdd-2022-22-1025-2",   # KDD: søknadsplikt gjerde
+        ],
+        "description": "Levegg vs gjerde — ulike unntaksregler §4-1 f",
+    },
+
+    # ── 112. Bebygd eiendom — vilkår for søknadsfrie tiltak ──
+    {
+        "question": "En eiendomsutvikler har kjøpt en ubebygd tomt og ønsker å sette opp en bod på 15 m² før selve boligen er bygget. Kan man bruke unntaket i SAK10 § 4-1 på en tomt som ennå ikke har bebyggelse?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-a", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["bebygd", "eiendom", "ubebygd", "tomt", "vilkår"],
+        "gold_docs": [
+            "dok:data:kdd-2011-11-2390-2",   # KDD: hva er bebygd eiendom
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak generelt
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger byggesaksregler
+        ],
+        "description": "Bebygd eiendom-vilkåret — søknadsfritt kun på bebygd tomt",
+    },
+
+    # ── 113. Tiltak uten ansvarsrett — SAK10 kap. 3 ──
+    {
+        "question": "For hvilke tiltak kan tiltakshaver selv stå ansvarlig uten å engasjere ansvarlig søker og ansvarlig prosjekterende? Gjelder det noe ut over de helt søknadsfrie tiltakene?",
+        "sections": ["lov:sak10§3-1", "lov:pbl§20-4", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt", "ansvarsrett"],
+        "keywords": ["ansvarsrett", "tiltakshaver", "selv", "personlig", "uten foretak"],
+        "gold_docs": [
+            "dok:data:kdd-2023-23-1820",     # KDD: kommunens adgang unnta ansvarsrett
+            "dok:data:kdd-2016-16-1798-2",   # KDD: personlig ansvarsrett selvbygger
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak
+            "data:prop-99-l-2013-2014",      # Forarbeid: forenklinger ansvar
+        ],
+        "description": "Tiltak uten ansvarsrett — SAK10 kap 3 selvbygger",
+    },
+
+    # ── 114. Våtrom i kjeller uten søknad ──
+    {
+        "question": "Vi skal pusse opp badet i kjelleren og flytte noen lettvegger. Er rehabilitering av eksisterende våtrom og flytting av ikke-bærende vegger innenfor branncellenunntatt søknadsplikt etter SAK10 § 4-1 e?",
+        "sections": ["lov:sak10§4-1", "lov:sak10§4-1-e", "lov:pbl§20-5"],
+        "themes": ["unntak-soknadsplikt"],
+        "keywords": ["våtrom", "ikke-bærende", "vegg", "branncelle", "innvendig"],
+        "gold_docs": [
+            "dok:data:kdd-2022-22-7365-2",   # KDD: våtrom i naust
+            "dok:data:kdd-2022-22-1044-2",   # KDD: rehabilitering/endring skorstein
+            "dok:data:kdd-2017-17-1339-2",   # KDD: forenklinger og unntak generelt
+        ],
+        "description": "Innvendig arbeid — våtrom og lettvegger §4-1 e",
+    },
+]
+
+ALL_CASES = COMPARISON_CASES + CROSS_PARAGRAPH_CASES + ECKHOFF_CASES + CHAPTER_CASES + PRACTICAL_CASES + REAL_ESTATE_EXEMPTION_CASES
 
 
 # ── Search methods ──
