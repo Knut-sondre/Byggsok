@@ -8,6 +8,17 @@ Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
 
+## Hva er gjort (sesjon 40)
+
+### Gold docs-evaluering med bokstav-IDer ✅ FERDIG
+- Rotårsaksanalyse: 77% av gold doc-misser skyldes ranking/cutoff
+  på brede §§, ikke klassifiseringsfeil
+- 6 benchmark-cases forbedret med bokstav-undernoder i seksjonslister
+- Case 1: 25%→75%, Case 10: 67%→100%, Case 19: 50%→75%,
+  Case 65: 50%→75%, Case 67: 67%→100%
+- **Broad recall: 85%→86%, Ranked recall: 69%→71%**
+- Identifisert to nye oppgaver: P13 (§19-2 splitting) og P14 (§-parsing)
+
 ## Hva er gjort (sesjon 39)
 
 ### P6: Embedding-evaluering — fase 1 ✅ FERDIG
@@ -94,6 +105,16 @@ YAML-struktur + _load_arealformaal() i classifier.py.
 
 ## GJENSTÅENDE OPPGAVER (prioritert)
 
+### P13. §19-2 undernoder (bokstav-splitting)
+§19-2 (dispensasjon) har 166 docs og ingen undernoder — nest største
+kandidatpool etter §20-1. Splitte i undernoder vil forbedre recall
+for 11 benchmark-cases som bruker §19-2 (flere med <80% recall).
+
+### P14. §-parsing av rettspraksis og forarbeider
+17 gold doc-misser skyldes manglende grafkoblinger (Pattern 2).
+54 dommer og 7 proposisjoner har §-referanser i tekst som ikke
+er parsede til hyperkanter. Parsing → nye kanter → bedre recall.
+
 ### ~~P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon~~ ✅ FERDIG
 Recall 83%→85%, P@5 43%→50%. 212 §§ i kryssref-indeks, 9 rettsinstitutt-grupper.
 
@@ -149,4 +170,8 @@ Se `tasks/tagging-oppskrift.md` for komplett oppskrift.
 19. **5-strategi deep search finner kandidater som standard broad miss.**
 20. **Sub-node boost/demote har null effekt.** Parameter sweep viste at
     boost/demote for sub-noder ikke påvirker gold doc recall. Fjernet.
+21. **Brede §§ drukner relevante docs.** §20-1 (178 docs) og §4-1 (83 docs)
+    skaper for stor kandidatpool. Bokstav-IDer (§20-1-d: 28 docs) løser dette.
+22. **Legg til bokstav-ID *sammen med* bred §.** Å erstatte §20-1 med §20-1-d
+    mister bredde. Å legge til begge gir boost uten tap.
 ```
