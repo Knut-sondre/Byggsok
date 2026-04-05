@@ -2999,6 +2999,41 @@ _TEK17_54_BOKSTAV_KEYWORDS = {
             "§ 5-4", "NS 3940", "beregning", "måling"],
 }
 
+# --- PBL § 19-2: Tematisk splitting (P13 Progressive Disclosure) ---
+# § 19-2 has no bokstaver; split by what is being dispensed FROM.
+_PBL_192_TEMA_LABELS = {
+    "strandsone": "Strandsone — byggeforbudet i 100-metersbeltet (§ 1-8)",
+    "avstand": "Avstandskrav — § 29-4 andre og tredje ledd",
+    "regplan": "Reguleringsplan — arealformål, bestemmelser, byggegrenser",
+    "komplan": "Kommuneplan — arealdel, LNF, bestemmelser",
+    "plankrav": "Plankrav — krav om reguleringsplan (§ 12-1)",
+    "utnytting": "Utnyttelsesgrad — BYA, BRA, etasjeantall, gesimshøyde",
+    "vilkaar": "Vilkår og vurderingsnorm — hensynene bak, fordeler/ulemper",
+    "prosess": "Saksbehandling — begrunnelse, klagefrist, omgjøring, frister",
+    "ulovlig": "Etterhåndsdispensasjon — allerede utførte tiltak",
+    "gen": "Generell — tverrsnitt, overgangsbestemmelser, annet",
+}
+
+_PBL_192_TEMA_KEYWORDS = {
+    "strandsone": ["strandsone", "100-metersbeltet", "§ 1-8", "byggeforbudet",
+                   "sjøbod", "brygge", "naust", "strandlov", "kystlinje", "sjø"],
+    "avstand": ["avstandskrav", "§ 29-4", "nabogrense", "4 meter", "avstand",
+                "plassering", "samtykke", "grense", "§ 70"],
+    "regplan": ["reguleringsplan", "reguleringsbestemmelse", "planbestemmelse",
+                "byggegrense", "detaljregulering", "arealformål"],
+    "komplan": ["kommuneplan", "arealdel", "LNF", "kommuneplanens", "LNFR"],
+    "plankrav": ["plankrav", "krav om reguleringsplan", "§ 12-1"],
+    "utnytting": ["utnyttelsesgrad", "BYA", "BRA", "grad av utnytting",
+                  "etasjeantall", "gesimshøyde", "mønehøyde", "grunnflate"],
+    "vilkaar": ["vilkår", "fordeler", "ulemper", "vesentlig tilsidesatt",
+                "hensynene bak", "kan-skjønn", "vurderingsnorm"],
+    "prosess": ["begrunnelse", "klagefrist", "omgjøring", "klageinstans",
+                "sakskostnader", "utredningsplikt", "§ 34"],
+    "ulovlig": ["etterhåndsgodkjennelse", "ulovlig", "allerede utført",
+                "pålegg", "retting", "sanksjoner"],
+    "gen": ["dispensasjon", "overgangsbestemmelse", "midlertidig", "bortfall"],
+}
+
 _BOKSTAV_CONFIGS = [
     {
         "parent_id": "lov:pbl§20-1",
@@ -3010,6 +3045,16 @@ _BOKSTAV_CONFIGS = [
         "keywords": _BOKSTAV_KEYWORDS,
         "sub_labels": {"a": _BOKSTAV_A_SUB_LABELS},
         "sub_keywords": {"a": _BOKSTAV_A_SUB_KEYWORDS},
+    },
+    {
+        "parent_id": "lov:pbl§19-2",
+        "law": "pbl",
+        "section": "19-2",
+        "chapter": "kap:pbl-19",
+        "mapping_file": "pbl_19_2_tema_mapping.yaml",
+        "labels": _PBL_192_TEMA_LABELS,
+        "keywords": _PBL_192_TEMA_KEYWORDS,
+        "thematic": True,
     },
     {
         "parent_id": "lov:sak10§4-1",
@@ -3453,6 +3498,7 @@ def _inject_single_bokstav_config(
     keywords = config["keywords"]
     sub_labels_map = config.get("sub_labels", {})
     sub_keywords_map = config.get("sub_keywords", {})
+    is_thematic = config.get("thematic", False)
 
     # Load mapping file
     mapping_path = DATA_DIR / config["mapping_file"]
@@ -3488,10 +3534,13 @@ def _inject_single_bokstav_config(
                       if letter == "gen"
                       else f"{law_abbrev} § {section} {letter}"
                       if letter.startswith("ledd")
+                      else f"{law_abbrev} § {section} — {label}"
+                      if is_thematic
                       else f"{law_abbrev} § {section} bokstav {letter}"),
             "title": label,
             "chapter": chapter,
             "keywords": keywords.get(letter, []),
+            "thematic": is_thematic,
             "has_documents": False,
         }
 

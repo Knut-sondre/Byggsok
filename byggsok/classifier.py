@@ -509,8 +509,12 @@ def build_section_detail(chapters: list[tuple[str, int]]) -> str:
             section_id = f"lov:{law_id}§{sec_num}"
             dyn_hints = _load_bokstav_hints().get(section_id, [])
             if dyn_hints:
-                for bokstav, title, sub_id in dyn_hints:
-                    lines.append(f"    {bokstav}) {title}  → ID: {sub_id}")
+                for bokstav, title, sub_id, *rest in dyn_hints:
+                    thematic = rest[0] if rest else False
+                    if thematic:
+                        lines.append(f"    • {title}  → ID: {sub_id}")
+                    else:
+                        lines.append(f"    {bokstav}) {title}  → ID: {sub_id}")
             else:
                 # Fallback: static hints for sections not yet in hypergraph
                 bokstav_info = _SECTION_BOKSTAV_HINTS.get(
@@ -1148,19 +1152,20 @@ def _load_hypergraph() -> dict | None:
         return None
 
 
-def _load_bokstav_hints() -> dict[str, list[tuple[str, str, str]]]:
+def _load_bokstav_hints() -> dict[str, list[tuple[str, str, str, bool]]]:
     """Build bokstav hints from hypergraph sub-nodes.
 
     Returns:
-        {section_id: [(bokstav, title, sub_node_id), ...]}
-        e.g. {"lov:pbl§20-1": [("a", "oppføring, tilbygg, ...", "lov:pbl§20-1-a"), ...]}
+        {section_id: [(bokstav, title, sub_node_id, thematic), ...]}
+        e.g. {"lov:pbl§20-1": [("a", "oppføring, tilbygg, ...", "lov:pbl§20-1-a", False), ...]}
+        Thematic nodes (e.g. § 19-2) use topic-based keys instead of bokstaver.
     """
     hg = _load_hypergraph()
     if not hg:
         return {}
 
     nodes_by_id = {n["id"]: n for n in hg.get("nodes", [])}
-    result: dict[str, list[tuple[str, str, str]]] = {}
+    result: dict[str, list[tuple[str, str, str, bool]]] = {}
 
     for node in hg["nodes"]:
         subs = node.get("sub_nodes", [])
@@ -1172,8 +1177,9 @@ def _load_bokstav_hints() -> dict[str, list[tuple[str, str, str]]]:
             sub = nodes_by_id.get(sub_id, {})
             bokstav = sub.get("bokstav", "")
             title = sub.get("title", sub.get("label", ""))
+            thematic = sub.get("thematic", False)
             if bokstav and title:
-                entries.append((bokstav, title, sub_id))
+                entries.append((bokstav, title, sub_id, thematic))
         if entries:
             result[nid] = entries
 
