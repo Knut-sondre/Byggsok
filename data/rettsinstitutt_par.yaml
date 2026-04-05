@@ -16,6 +16,7 @@ groups:
       haenger tett sammen. Tiltak paa eksisterende byggverk (§31-2) kan
       utloese paaleggshjemler (§32-3, §32-4) og rivningspaalegg (§31-5).
     members:
+      - pbl§31-1   # Krav til eksisterende byggverk
       - pbl§31-2   # Tiltak paa eksisterende byggverk
       - pbl§31-3   # Riving av byggeverk
       - pbl§31-5   # Paalegg om dokumentasjon og utbedring
@@ -100,6 +101,28 @@ groups:
     members:
       - pbl§24-1   # Kvalitetssikring og kontroll
       - pbl§25-1   # Tilsynsmyndighet
+
+  # ── Soknadsbehandling ──
+  - name: soknadsbehandling
+    description: >
+      §21-3 (nabovarsel), §21-4 (behandling i kommunen) og
+      §21-7 (tidsfrister) utgjor soknadsbehandlingsprosessen.
+      Spoersmaal om ett trinn beror ofte paa de andre.
+    members:
+      - pbl§21-3   # Nabovarsel
+      - pbl§21-4   # Behandling i kommunen
+      - pbl§21-7   # Tidsfrister for behandling
+
+  # ── Ansvar og ansvarsrett ──
+  - name: ansvar-ansvarsrett
+    description: >
+      §22-1 (godkjenning av foretak), §23-1 (ansvarlig soker)
+      og §23-3 (ansvarlig utfoerende) er tett koblet for
+      spoersmaal om ansvarsrett i byggesaker.
+    members:
+      - pbl§22-1   # Godkjenning av foretak
+      - pbl§23-1   # Ansvarlig soker
+      - pbl§23-3   # Ansvarlig utfoerende
 
   # ── Ferdigattest og brukstillatelse ──
   - name: ferdigattest
