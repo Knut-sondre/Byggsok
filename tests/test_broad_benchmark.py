@@ -39,7 +39,7 @@ CROSS_PARAGRAPH_CASES = [
     # ── 10. Anleggsvei i friluftsområde (motiverende case) ──
     {
         "question": "Kan vi lage midlertidig anleggsvei i friluftsområde for VA-prosjekt?",
-        "sections": ["lov:pbl§20-1", "lov:pbl§30-5", "lov:sak10§4-2"],
+        "sections": ["lov:pbl§20-1", "lov:pbl§20-1-j", "lov:pbl§30-5", "lov:sak10§4-2"],
         "themes": ["midlertidig-tiltak"],
         "keywords": ["midlertidig", "anleggsvei", "tiltak", "friluftsområde"],
         "gold_docs": [
@@ -186,7 +186,7 @@ ECKHOFF_CASES = [
     # ── 19. Bruksendring — krever HR + KDD ──
     {
         "question": "Er det bruksendring å gjøre om kontor til bolig i en bygård?",
-        "sections": ["lov:pbl§20-1", "lov:pbl§31-2"],
+        "sections": ["lov:pbl§20-1", "lov:pbl§20-1-d", "lov:pbl§31-2"],
         "themes": ["bruksendring"],
         "keywords": ["bruksendring", "kontor", "bolig", "søknadsplikt"],
         "gold_docs": [
@@ -614,7 +614,7 @@ PRACTICAL_CASES = [
     # ── 45. Søknadsfritt men ulovlig ──
     {
         "question": "Som ansvarlig søker satte jeg opp en liten redskapsbod i tro om at den var unntatt søknadsplikt. Nå sier kommunen at den er i strid med reguleringsplanen og derfor ulovlig. Hvordan kan et søknadsfritt tiltak være ulovlig?",
-        "sections": ["lov:pbl§20-5", "lov:pbl§32-1", "lov:sak10§4-1"],
+        "sections": ["lov:pbl§20-5", "lov:pbl§32-1", "lov:sak10§4-1", "lov:sak10§4-1-a"],
         "themes": ["unntak-soknadsplikt", "ulovlighetsoppfoelging"],
         "keywords": ["søknadsfritt", "ulovlig", "reguleringsplan", "bod"],
         "gold_docs": [
@@ -914,7 +914,7 @@ PRACTICAL_CASES = [
     # ── 65. Sammenslåing av leiligheter ──
     {
         "question": "Som ansvarlig søker for et borettslag som vil slå sammen to boliger til én: Må det søkes om bruksendring når to leiligheter slås sammen til én boenhet?",
-        "sections": ["lov:pbl§20-1", "lov:sak10§2-1"],
+        "sections": ["lov:pbl§20-1", "lov:pbl§20-1-d", "lov:sak10§2-1"],
         "themes": ["bruksendring", "soknadsplikt"],
         "keywords": ["sammenslåing", "leilighet", "boenhet", "bruksendring"],
         "gold_docs": [
@@ -946,7 +946,7 @@ PRACTICAL_CASES = [
     # ── 67. Riving av garasje ──
     {
         "question": "Kan jeg rive en gammel, frittstående garasje på tomta mi uten å søke kommunen om tillatelse?",
-        "sections": ["lov:pbl§20-1", "lov:pbl§20-5"],
+        "sections": ["lov:pbl§20-1", "lov:pbl§20-1-e", "lov:pbl§20-5"],
         "themes": ["soknadsplikt"],
         "keywords": ["rive", "garasje", "søknadsplikt", "frittstående"],
         "gold_docs": [
