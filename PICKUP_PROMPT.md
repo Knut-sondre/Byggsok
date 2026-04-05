@@ -103,9 +103,10 @@ Alle 3 faser ferdig. MiniLM valgt (delta 0.316), E5 forkastet.
 Channel 5 deaktivert (`disable_embeddings=True`). De 5 andre kanalene
 gir 85% recall alene. Se `research/embedding-evaluering.md`.
 
-### P8. Hyperkanter for sub-noder
-Sub-noder er kun i paragraph_index, ikke i hyperedges.
-0 hyperkanter refererer sub-noder — koblinger kun via paragraph_index.
+### ~~P8. Hyperkanter for sub-noder~~ ✅ ALLEREDE LØST
+Verifisering (sesjon 40) viste at sub-noder ER i hyperedges: 310 sub-noder,
+295 med dokumenter, 425 hyperedges refererer sub-node-IDer. TASKS.md var utdatert.
+Kun 15 tomme sub-noder (SAK10 §13-6, §14-2, §6-4 + noen TEK17-gen) — forventet.
 
 ### P9. Andre rettskilder
 - Nye KDD-uttalelser 2024-2025 (~30-60 stk)

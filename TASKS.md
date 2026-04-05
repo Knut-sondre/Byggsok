@@ -693,7 +693,7 @@ kategorien. Kan delvis automatiseres via `law_sections` → tema-inferens.
 
 ## Søk og rangering
 
-### Bokstav-presisjon re-test [Etter sub-node-koblinger er fikset]
+### Bokstav-presisjon re-test [Lav prioritet]
 
 Benchmark `tests/test_bokstav_precision.py` viser at presis bokstav-ID
 (§20-1-k) slår bred (§20-1) i 4/6 cases (46% vs 33% recall). Men case
@@ -701,7 +701,10 @@ Benchmark `tests/test_bokstav_precision.py` viser at presis bokstav-ID
 sub-node. Parent-fallback i resolve_question_broad() testet og forkastet
 (vinner 0/6, tilfører støy).
 
-- [ ] Fiks hypergraf-koblinger: DiBK §4-1-a → sub-node, riving-docs → §20-1-e
+**Oppdatering (sesjon 40):** Sub-node-koblinger er verifisert — 295 av
+310 sub-noder har dokumenter via hyperedges (425 kanter). Koblingsfiksen
+nevnt under er trolig allerede utført. Re-kjør benchmark for å bekrefte:
+
 - [ ] Re-kjør `python tests/test_bokstav_precision.py -v`
 - [ ] Hvis presis vinner 6/6: fjern statisk `_SECTION_BOKSTAV_HINTS` fra classifier.py
 - [ ] Vurder om parent-fallback trengs etter koblings-fiks
