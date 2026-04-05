@@ -55,7 +55,7 @@ COMPARISON_CASES = [
     # ── 1. Vanskelig: lekestue på platting ──
     {
         "question": "Jeg vil bygge en lekestue til ungene på plattingen. Trenger jeg å spørre kommunen?",
-        "sections": ["lov:pbl§20-5", "lov:sak10§4-1"],
+        "sections": ["lov:pbl§20-5", "lov:sak10§4-1", "lov:sak10§4-1-a", "lov:sak10§4-1-gen"],
         "themes": ["unntak-soknadsplikt"],
         "keywords": ["lekestue", "platting", "bygge", "søknadsplikt"],
         "gold_docs": [
