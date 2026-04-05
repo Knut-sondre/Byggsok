@@ -1,7 +1,7 @@
 {
   "$schema": "hypergraph-v2",
   "description": "Hypergraf over tolkningsuttalelser: KDD (Kommunal- og distriktsdepartementet, PBL) + Byggesaksforskriften (SAK10) + Sivilombudet + Rettspraksis (Høyesterett og lagmannsrett)",
-  "generated": "2026-03-27",
+  "generated": "2026-04-05",
   "sources": [
     "kdd",
     "sak10",
@@ -32,7 +32,7 @@
     ]
   },
   "stats": {
-    "total_nodes": 2478,
+    "total_nodes": 2488,
     "documents": 587,
     "documents_by_source": {
       "kdd": 328,
@@ -48,13 +48,13 @@
       "sak10": 20,
       "tek17": 18
     },
-    "law_sections": 799,
+    "law_sections": 809,
     "law_sections_by_law": {
-      "pbl": 272,
+      "pbl": 282,
       "sak10": 275,
       "tek17": 252
     },
-    "law_sections_with_documents": 364,
+    "law_sections_with_documents": 374,
     "law_sections_without_documents": 435,
     "themes": 53,
     "concepts": 90,
@@ -65,7 +65,7 @@
     "hyperedges": 1609,
     "cross_refs_resolved": 123,
     "cross_refs_dropped": 121,
-    "paragraph_index_sections": 806
+    "paragraph_index_sections": 816
   },
   "nodes": [
     {
@@ -21232,6 +21232,18 @@
       "title": "Dispensasjonsvedtaket",
       "chapter": "kap:pbl-19",
       "has_documents": true,
+      "sub_nodes": [
+        "lov:pbl§19-2-avstand",
+        "lov:pbl§19-2-gen",
+        "lov:pbl§19-2-komplan",
+        "lov:pbl§19-2-plankrav",
+        "lov:pbl§19-2-prosess",
+        "lov:pbl§19-2-regplan",
+        "lov:pbl§19-2-strandsone",
+        "lov:pbl§19-2-ulovlig",
+        "lov:pbl§19-2-utnytting",
+        "lov:pbl§19-2-vilkaar"
+      ],
       "full_text": "Kommunen kan gi varig eller midlertidig dispensasjon fra bestemmelser fastsatt i eller i medhold av denne lov. Det kan settes vilkår for dispensasjonen.\n\nDispensasjon kan ikke gis dersom hensynene bak bestemmelsen det dispenseres fra, hensynene i lovens formålsbestemmelse eller nasjonale eller regionale interesser, blir vesentlig tilsidesatt. Fordelene ved å gi dispensasjon skal være klart større enn ulempene.\n\nVed dispensasjon fra loven og forskriften til loven skal det legges særlig vekt på dispensasjonens konsekvenser for helse, miljø, jordvern, sikkerhet og tilgjengelighet.\n\nDepartementet kan i forskrift gi regler for omfanget av dispensasjoner og fastsette tidsfrist for behandling av dispensasjonssaker, herunder fastsette tidsfrist for andre myndigheters uttalelse i dispensasjonssaker og gi regler om beregning av frister, adgang til fristforlengelse og konsekvenser av fristoverskridelse.",
       "detected_themes": [
         "dispensasjon"
@@ -27944,6 +27956,221 @@
       "full_text": "For tiltak etter § 9-6 første ledd skal det utarbeides en sluttrapport som viser faktisk disponering av avfallet, fordelt på ulike avfallstyper og avfallsmengder. Levering til godkjent avfallsmottak, ombruk eller direkte til gjenvinning skal dokumenteres."
     },
     {
+      "id": "lov:pbl§19-2-avstand",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "avstand",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Avstandskrav — § 29-4 andre og tredje ledd",
+      "title": "Avstandskrav — § 29-4 andre og tredje ledd",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "avstandskrav",
+        "§ 29-4",
+        "nabogrense",
+        "4 meter",
+        "avstand",
+        "plassering",
+        "samtykke",
+        "grense",
+        "§ 70"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-gen",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "gen",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 (generell)",
+      "title": "Generell — tverrsnitt, overgangsbestemmelser, annet",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "dispensasjon",
+        "overgangsbestemmelse",
+        "midlertidig",
+        "bortfall"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-komplan",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "komplan",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Kommuneplan — arealdel, LNF, bestemmelser",
+      "title": "Kommuneplan — arealdel, LNF, bestemmelser",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "kommuneplan",
+        "arealdel",
+        "LNF",
+        "kommuneplanens",
+        "LNFR"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-plankrav",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "plankrav",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Plankrav — krav om reguleringsplan (§ 12-1)",
+      "title": "Plankrav — krav om reguleringsplan (§ 12-1)",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "plankrav",
+        "krav om reguleringsplan",
+        "§ 12-1"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-prosess",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "prosess",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Saksbehandling — begrunnelse, klagefrist, omgjøring, frister",
+      "title": "Saksbehandling — begrunnelse, klagefrist, omgjøring, frister",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "begrunnelse",
+        "klagefrist",
+        "omgjøring",
+        "klageinstans",
+        "sakskostnader",
+        "utredningsplikt",
+        "§ 34"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-regplan",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "regplan",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Reguleringsplan — arealformål, bestemmelser, byggegrenser",
+      "title": "Reguleringsplan — arealformål, bestemmelser, byggegrenser",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "reguleringsplan",
+        "reguleringsbestemmelse",
+        "planbestemmelse",
+        "byggegrense",
+        "detaljregulering",
+        "arealformål"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-strandsone",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "strandsone",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Strandsone — byggeforbudet i 100-metersbeltet (§ 1-8)",
+      "title": "Strandsone — byggeforbudet i 100-metersbeltet (§ 1-8)",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "strandsone",
+        "100-metersbeltet",
+        "§ 1-8",
+        "byggeforbudet",
+        "sjøbod",
+        "brygge",
+        "naust",
+        "strandlov",
+        "kystlinje",
+        "sjø"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-ulovlig",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "ulovlig",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Etterhåndsdispensasjon — allerede utførte tiltak",
+      "title": "Etterhåndsdispensasjon — allerede utførte tiltak",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "etterhåndsgodkjennelse",
+        "ulovlig",
+        "allerede utført",
+        "pålegg",
+        "retting",
+        "sanksjoner"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-utnytting",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "utnytting",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Utnyttelsesgrad — BYA, BRA, etasjeantall, gesimshøyde",
+      "title": "Utnyttelsesgrad — BYA, BRA, etasjeantall, gesimshøyde",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "utnyttelsesgrad",
+        "BYA",
+        "BRA",
+        "grad av utnytting",
+        "etasjeantall",
+        "gesimshøyde",
+        "mønehøyde",
+        "grunnflate"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
+      "id": "lov:pbl§19-2-vilkaar",
+      "type": "law_section_sub",
+      "law": "pbl",
+      "section": "19-2",
+      "bokstav": "vilkaar",
+      "parent": "lov:pbl§19-2",
+      "label": "pbl. § 19-2 — Vilkår og vurderingsnorm — hensynene bak, fordeler/ulemper",
+      "title": "Vilkår og vurderingsnorm — hensynene bak, fordeler/ulemper",
+      "chapter": "kap:pbl-19",
+      "keywords": [
+        "vilkår",
+        "fordeler",
+        "ulemper",
+        "vesentlig tilsidesatt",
+        "hensynene bak",
+        "kan-skjønn",
+        "vurderingsnorm"
+      ],
+      "thematic": true,
+      "has_documents": true
+    },
+    {
       "id": "lov:pbl§20-1-a",
       "type": "law_section_sub",
       "law": "pbl",
@@ -27978,6 +28205,7 @@
         "dome",
         "mesanin"
       ],
+      "thematic": false,
       "has_documents": true,
       "sub_nodes": [
         "lov:pbl§20-1-a-anlegg",
@@ -28132,6 +28360,7 @@
         "vesentlig reparasjon",
         "rehabilitering"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28149,6 +28378,7 @@
         "fasade",
         "vindu"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28172,6 +28402,7 @@
         "korttidsutleie",
         "institusjonshjem"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28190,6 +28421,7 @@
         "rivning",
         "rivingstillatelse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28214,6 +28446,7 @@
         "solenergianlegg",
         "brønn"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28231,6 +28464,7 @@
         "sammenføyning",
         "bruksenhet"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28248,6 +28482,7 @@
         "tiltak",
         "byggesak"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28264,6 +28499,7 @@
         "innhegning",
         "gjerde"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28280,6 +28516,7 @@
         "skilt",
         "reklame"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28302,6 +28539,7 @@
         "kontorvogn",
         "camping"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28320,6 +28558,7 @@
         "oppfylling",
         "graving"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28341,6 +28580,7 @@
         "landbruksvei",
         "veganlegg"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28365,6 +28605,7 @@
         "eiendomsendring",
         "innløsning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28380,6 +28621,7 @@
       "keywords": [
         "hovedombygging"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28400,6 +28642,7 @@
         "krav",
         "ansvarsområde"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28422,6 +28665,7 @@
         "utførende",
         "kontrollerende"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28441,6 +28685,7 @@
         "kompetanse",
         "tilknyttede foretak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28460,6 +28705,7 @@
         "retting",
         "kvalitetssikring"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28479,6 +28725,7 @@
         "ansvarsrett",
         "sentral godkjenning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28498,6 +28745,7 @@
         "faglig ledelse",
         "kapittel 11"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28519,6 +28767,7 @@
         "kvalifikasjoner",
         "personell"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28539,6 +28788,7 @@
         "arbeidsavtale",
         "fast ansatt"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28557,6 +28807,7 @@
         "tilbaketrekking",
         "§ 6-9"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28579,6 +28830,7 @@
         "tiltaksklasse",
         "faglig ledelse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28605,6 +28857,7 @@
         "relevant",
         "sentral godkjenning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28626,6 +28879,7 @@
         "halv tid",
         "opplæringslova"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28643,6 +28897,7 @@
         "§ 6-1",
         "avklaring"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28662,6 +28917,7 @@
         "§ 21-2",
         "§ 21-3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28683,6 +28939,7 @@
         "§ 9-4",
         "§ 5-3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28702,6 +28959,7 @@
         "digital søknad",
         "ansvarsområde"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28723,6 +28981,7 @@
         "§ 9-7",
         "§ 9-9"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28741,6 +29000,7 @@
         "sikring",
         "forbipasserende"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28760,6 +29020,7 @@
         "foretak",
         "gjennomføringsplan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28779,6 +29040,7 @@
         "§ 23-4",
         "§ 12-2"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -28798,6 +29060,7 @@
         "pålegg",
         "endringssøknad"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28816,6 +29079,7 @@
         "kontrollerklæring",
         "§ 24-2"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28835,6 +29099,7 @@
         "5 år",
         "§ 23-3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28853,6 +29118,7 @@
         "sikkerhetsnivå",
         "ferdigstillelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28871,6 +29137,7 @@
         "dokumenter",
         "møter"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28892,6 +29159,7 @@
         "eier",
         "kvittering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28911,6 +29179,7 @@
         "boligblokk",
         "yrkesbygning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28930,6 +29199,7 @@
         "TEK17 kapittel 2",
         "grunnlag for utførelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28948,6 +29218,7 @@
         "plassering",
         "kartgrunnlag"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28967,6 +29238,7 @@
         "§ 9-6",
         "§ 9-7"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -28985,6 +29257,7 @@
         "nabogrunn",
         "fare"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29003,6 +29276,7 @@
         "tverrfaglighet",
         "konsulent"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29021,6 +29295,7 @@
         "kontroll",
         "tilrettelegge"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29038,6 +29313,7 @@
         "underkonsulent",
         "ansvarsrett"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29055,6 +29331,7 @@
         "prosjekteringsansvar",
         "§ 23-5"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29072,6 +29349,7 @@
         "søknadsplikt",
         "ansvarsforhold"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29091,6 +29369,7 @@
         "vedlikehold",
         "TEK17 kapittel 4"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29109,6 +29388,7 @@
         "lukke",
         "verifikasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29126,6 +29406,7 @@
         "arkitekturprosjektering",
         "visuelle kvaliteter"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29144,6 +29425,7 @@
         "landskapsutforming",
         "uteområde"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29161,6 +29443,7 @@
         "oppmålingsteknisk",
         "utstikking"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29178,6 +29461,7 @@
         "brannsikkerhet",
         "brannprosjektering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29195,6 +29479,7 @@
         "grunnforhold",
         "fundamentering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29212,6 +29497,7 @@
         "bæreevne",
         "stabilitet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29230,6 +29516,7 @@
         "energi",
         "isolasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29248,6 +29535,7 @@
         "fagområde",
         "tiltaksklasse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29265,6 +29553,7 @@
         "sanitærinstallasjon",
         "rørlegger"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29283,6 +29572,7 @@
         "varmepumpe",
         "kjøling"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29300,6 +29590,7 @@
         "sprinkler",
         "slukkeanlegg"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29317,6 +29608,7 @@
         "klima",
         "luftbehandling"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29335,6 +29627,7 @@
         "VA-anlegg",
         "vannforsyning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29351,6 +29644,7 @@
         "fjernvarme",
         "fjernvarmeanlegg"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29368,6 +29662,7 @@
         "heis",
         "løfteplattform"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29386,6 +29681,7 @@
         "lydforhold",
         "akustikk"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29403,6 +29699,7 @@
         "forurensning",
         "miljøgifter"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29420,6 +29717,7 @@
         "brannalarmanlegg",
         "deteksjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29437,6 +29735,7 @@
         "merking",
         "rømning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29454,6 +29753,7 @@
         "søkerfunksjon",
         "koordinering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29475,6 +29775,7 @@
         "kontroll",
         "igangsetting"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29494,6 +29795,7 @@
         "rutiner",
         "kvalifikasjonsmangler"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29514,6 +29816,7 @@
         "vilje",
         "evne"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29533,6 +29836,7 @@
         "§ 13-6",
         "sanksjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29553,6 +29857,7 @@
         "tilsyn",
         "styringssystem"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29572,6 +29877,7 @@
         "tilsyn",
         "helhetsvurdering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29591,6 +29897,7 @@
         "forvaltningsloven",
         "§ 16"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29610,6 +29917,7 @@
         "avviksbehandling",
         "dokumentasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29632,6 +29940,7 @@
         "yttervegg",
         "tak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29652,6 +29961,7 @@
         "materialegenskaper",
         "sammenbrudd"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29671,6 +29981,7 @@
         "grunnforhold",
         "byggeplass"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29691,6 +30002,7 @@
         "analyse",
         "NS 3901"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29713,6 +30025,7 @@
         "§ 24-1",
         "tiltaksklasse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29731,6 +30044,7 @@
         "bygget uten å søke",
         "manglende tillatelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29749,6 +30063,7 @@
         "manglende ferdigattest",
         "manglende brukstillatelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29767,6 +30082,7 @@
         "feil plassering",
         "avvik fra plan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29783,6 +30099,7 @@
         "uten ansvarlig foretak",
         "manglende ansvarsrett"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29800,6 +30117,7 @@
         "uavhengig kontroll",
         "kontrollsvikt"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29817,6 +30135,7 @@
         "skriftlig pålegg",
         "unnlatt å etterkomme"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29835,6 +30154,7 @@
         "arealformål",
         "byggeforbud"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29854,6 +30174,7 @@
         "bot",
         "§ 32-8"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29872,6 +30193,7 @@
         "falske opplysninger",
         "dokumentforfalskning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29894,6 +30216,7 @@
         "bygning",
         "§ 19-3"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29917,6 +30240,7 @@
         "§ 11-8",
         "fredet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29941,6 +30265,7 @@
         "fylkeskommunen",
         "riksantikvaren"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -29964,6 +30289,7 @@
         "bod",
         "innredning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -29985,6 +30311,7 @@
         "arealplan",
         "hensyn"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30006,6 +30333,7 @@
         "bruksenhet",
         "brannsikring"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30027,6 +30355,7 @@
         "§ 31-2",
         "§ 31-4"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30049,6 +30378,7 @@
         "næringseiendom",
         "driftsbygning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30071,6 +30401,7 @@
         "én etasje",
         "loft"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30091,6 +30422,7 @@
         "bod",
         "soverom"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30112,6 +30444,7 @@
         "frittstående",
         "personsikkerhet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30135,6 +30468,7 @@
         "pipe",
         "skorstein"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30154,6 +30488,7 @@
         "ansvarsrett",
         "tiltakshaver"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30176,6 +30511,7 @@
         "tiltakshaver",
         "1000 m²"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30200,6 +30536,7 @@
         "ansvarsrett",
         "§ 20-4"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30222,6 +30559,7 @@
         "driftsbygning",
         "landbruk"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30242,6 +30580,7 @@
         "50 m2",
         "§ 3-1 bokstav a"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30269,6 +30608,7 @@
         "mønehøyde",
         "gesimshøyde"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30287,6 +30627,7 @@
         "15 m²",
         "understøttet"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30306,6 +30647,7 @@
         "driftsbygning",
         "landbruk"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30323,6 +30665,7 @@
         "rekkverk",
         "fasadeliv"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30343,6 +30686,7 @@
         "installasjon",
         "reparasjon"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30375,6 +30719,7 @@
         "fylling",
         "planering"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30392,6 +30737,7 @@
         "søknadsplikt",
         "søknadsfritak"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30415,6 +30761,7 @@
         "terrenginngrep",
         "deponi"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30435,6 +30782,7 @@
         "boligeiendom",
         "fritidseiendom"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30452,6 +30800,7 @@
         "campingvogn",
         "§ 30-5"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30472,6 +30821,7 @@
         "§ 30-5",
         "reguleringsplan"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30494,6 +30844,7 @@
         "bru",
         "tunnel"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30514,6 +30865,7 @@
         "vassdragsreguleringsloven",
         "vannressursloven"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30536,6 +30888,7 @@
         "kraftstasjon",
         "områdekonsesjon"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30555,6 +30908,7 @@
         "til havs",
         "offshore"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30574,6 +30928,7 @@
         "landbruksformål",
         "landbruksveiforskriften"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30592,6 +30947,7 @@
         "akvakulturloven",
         "flytende"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30612,6 +30968,7 @@
         "knuseverk",
         "sorteringsanlegg"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30630,6 +30987,7 @@
         "dobbeltbehandling",
         "sektorlovgivning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30648,6 +31006,7 @@
         "reingjerder",
         "reindriftsanlegg"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30664,6 +31023,7 @@
         "tiltakshaver",
         "kontaktinformasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30683,6 +31043,7 @@
         "bygningsnummer",
         "adresse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30701,6 +31062,7 @@
         "bruk",
         "formål"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30721,6 +31083,7 @@
         "areal",
         "etasjer"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30740,6 +31103,7 @@
         "arealplan",
         "§ 1-8"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30757,6 +31121,7 @@
         "arkitektonisk",
         "visuelle kvaliteter"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30777,6 +31142,7 @@
         "skred",
         "flom"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30795,6 +31161,7 @@
         "søknadsdokumentasjon",
         "opplysninger"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30812,6 +31179,7 @@
         "naturtype",
         "naturmangfoldsloven"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30832,6 +31200,7 @@
         "veg",
         "VA-ledning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30852,6 +31221,7 @@
         "fjernvarme",
         "infrastruktur"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30869,6 +31239,7 @@
         "fravike",
         "§ 19-1"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30884,6 +31255,7 @@
       "keywords": [
         "forhåndskonferanse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30903,6 +31275,7 @@
         "plantegning",
         "målestokk"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30921,6 +31294,7 @@
         "nabomerknader",
         "gjenboer"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30938,6 +31312,7 @@
         "Arbeidstilsynet",
         "samtykke"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -30954,6 +31329,7 @@
         "gjennomføringsplan",
         "§ 5-3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30971,6 +31347,7 @@
         "erklæring",
         "ansvarlig foretak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -30993,6 +31370,7 @@
         "kart- og planforskriften",
         "situasjonsplan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31015,6 +31393,7 @@
         "0,5 meter",
         "avstand"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31037,6 +31416,7 @@
         "kommunen",
         "veilov"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31059,6 +31439,7 @@
         "bolig",
         "fritidsbolig"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31081,6 +31462,7 @@
         "kapittel 5",
         "kapittel 6"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31102,6 +31484,7 @@
         "byggehøyde",
         "byggegrense"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31122,6 +31505,7 @@
         "visuell utforming",
         "arkitektonisk"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31141,6 +31525,7 @@
         "sikringstiltak",
         "grunnforhold"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31161,6 +31546,7 @@
         "konsekvensutredning",
         "miljøvedtaksregisteret"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31182,6 +31568,7 @@
         "nabogrunn",
         "refusjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31201,6 +31588,7 @@
         "§ 21-2",
         "§ 6-4"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31219,6 +31607,7 @@
         "unntak",
         "plan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31237,6 +31626,7 @@
         "nabovarsel",
         "nabomerknader"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31257,6 +31647,7 @@
         "rammetillatelse",
         "fleksibilitet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31279,6 +31670,7 @@
         "akutt",
         "gjenoppbygging"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31298,6 +31690,7 @@
         "gjenstående arbeid",
         "sikkerhet"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31320,6 +31713,7 @@
         "fylkesmann",
         "politisk behandling"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31340,6 +31734,7 @@
         "departement",
         "klagebehandling"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31358,6 +31753,7 @@
         "6 uker",
         "forvaltningsloven § 42"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31379,6 +31775,7 @@
         "pbl § 18-8",
         "pbl § 18-9"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31400,6 +31797,7 @@
         "3 uker",
         "12 uker"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31420,6 +31818,7 @@
         "§ 7-2",
         "byggesak"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31442,6 +31841,7 @@
         "§ 21-7",
         "§ 21-2"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31460,6 +31860,7 @@
         "skjema",
         "forberedelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31481,6 +31882,7 @@
         "gebyr",
         "§ 21-4"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31502,6 +31904,7 @@
         "oversending",
         "fylkesmann"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31521,6 +31924,7 @@
         "underinstans",
         "forvaltningsloven § 33"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31542,6 +31946,7 @@
         "grunneiere",
         "kostnadsfordeling"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31562,6 +31967,7 @@
         "uttalelsesfrist",
         "3 uker"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31579,6 +31985,7 @@
         "ferdigattest",
         "midlertidig brukstillatelse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31600,6 +32007,7 @@
         "skilt",
         "midlertidige"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31619,6 +32027,7 @@
         "overlevering",
         "eier"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31641,6 +32050,7 @@
         "frist",
         "ferdigstillelse"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31661,6 +32071,7 @@
         "sluttrapport",
         "kontroll"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31681,6 +32092,7 @@
         "endringssøknad",
         "koordinater"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31701,6 +32113,7 @@
         "midlertidig brukstillatelse eldre",
         "overgangsbestemmelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31718,6 +32131,7 @@
         "unntak",
         "særskilte tiltak"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31736,6 +32150,7 @@
         "husdyr",
         "landbruksbygning"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31755,6 +32170,7 @@
         "liten bolig",
         "frittliggende"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31773,6 +32189,7 @@
         "skogsdrift",
         "husvære"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31791,6 +32208,7 @@
         "midlertidig",
         "permanent"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31807,6 +32225,7 @@
         "midlertidig bygning",
         "brakke"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31825,6 +32244,7 @@
         "tilskudd",
         "universell utforming"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31843,6 +32263,7 @@
         "utleie",
         "20 år"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31861,6 +32282,7 @@
         "hoveddel",
         "boenhet"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31878,6 +32300,7 @@
         "husbåt",
         "direktiv"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31896,6 +32319,7 @@
         "boligformål",
         "hovedfunksjoner"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31914,6 +32338,7 @@
         "konstruksjon",
         "anlegg"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -31931,6 +32356,7 @@
         "overordnet formål",
         "oppgave"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31949,6 +32375,7 @@
         "parkering",
         "inngangsparti"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31969,6 +32396,7 @@
         "bad",
         "toalett"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -31986,6 +32414,7 @@
         "atkomstområde",
         "hovedinngangsdør"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32003,6 +32432,7 @@
         "fagområde",
         "kvalitet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32020,6 +32450,7 @@
         "begreper",
         "TEK17 § 1-3"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32037,6 +32468,7 @@
         "mesanin",
         "åpen forbindelse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32055,6 +32487,7 @@
         "parkeringsareal",
         "uteoppholdsareal"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32072,6 +32505,7 @@
         "DiBK",
         "funksjonskrav"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32089,6 +32523,7 @@
         "arbeidstegning",
         "spesifikasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32106,6 +32541,7 @@
         "arbeidsrom",
         "publikumsrom"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32124,6 +32560,7 @@
         "nivåforskjell",
         "25 mm"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32142,6 +32579,7 @@
         "kapasitet",
         "egenskap"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32160,6 +32598,7 @@
         "risikoklasse 4",
         "heis"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32178,6 +32617,7 @@
         "1200 m2",
         "sprinkler"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32194,6 +32634,7 @@
         "overbygd gård",
         "automatisk sprinkler"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32213,6 +32654,7 @@
         "brann",
         "§ 11-12"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32230,6 +32672,7 @@
         "risikoklasse",
         "detektor"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32247,6 +32690,7 @@
         "behovsmelding",
         "alarmorganisering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32265,6 +32709,7 @@
         "nødlys",
         "merking"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32282,6 +32727,7 @@
         "brannslange",
         "pulverapparat"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32299,6 +32745,7 @@
         "vannforsyning",
         "brannvesen"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32320,6 +32767,7 @@
         "trapperom",
         "rømningsvindu"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32344,6 +32792,7 @@
         "Tr2",
         "Tr3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32366,6 +32815,7 @@
         "slokkeanlegg",
         "heis"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32387,6 +32837,7 @@
         "stige",
         "utvendig trapp"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32407,6 +32858,7 @@
         "risikoklasse 2",
         "risikoklasse 3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32427,6 +32879,7 @@
         "300 personer",
         "600 personer"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32445,6 +32898,7 @@
         "teknisk rom",
         "gjennom annen branncelle"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32470,6 +32924,7 @@
         "1,16 m",
         "UPS"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32491,6 +32946,7 @@
         "svalgang",
         "dør"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32518,6 +32974,7 @@
         "0,86 m",
         "1,16 m"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32538,6 +32995,7 @@
         "§ 11-8",
         "etasjer"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32558,6 +33016,7 @@
         "E 30",
         "30 meter"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32576,6 +33035,7 @@
         "risikoklasse 5",
         "sikker rømning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32599,6 +33059,7 @@
         "risikoklasse 5",
         "risikoklasse 6"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32618,6 +33079,7 @@
         "branncelle",
         "installasjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32637,6 +33099,7 @@
         "brannalarm",
         "rullebånd"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32655,6 +33118,7 @@
         "brannvesen",
         "§ 11-17"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32673,6 +33137,7 @@
         "innsats",
         "slokkemannskap"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32690,6 +33155,7 @@
         "høyderedskap",
         "maskinstige"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32708,6 +33174,7 @@
         "avstand",
         "§ 11-6"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32726,6 +33193,7 @@
         "sikkerhet",
         "husdyr"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32747,6 +33215,7 @@
         "9,0 meter",
         "branncellebegrensende"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32765,6 +33234,7 @@
         "brannseksjon",
         "brannvegg"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32782,6 +33252,7 @@
         "brannvegg",
         "brannforløp"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32803,6 +33274,7 @@
         "mekanisk",
         "ubrennbar"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32824,6 +33296,7 @@
         "stor brannfare",
         "brakker"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32847,6 +33320,7 @@
         "bobil",
         "villavogn"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -32864,6 +33338,7 @@
         "branncellebegrensende",
         "§ 11-8"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32882,6 +33357,7 @@
         "brannenergi",
         "risikoklasse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32900,6 +33376,7 @@
         "brannseksjon",
         "sprinkler"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32922,6 +33399,7 @@
         "brannklasse",
         "risikoklasse"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32945,6 +33423,7 @@
         "prosjektere",
         "utføre"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32973,6 +33452,7 @@
         "brannklasse",
         "sandwichelement"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -32991,6 +33471,7 @@
         "tilgjengelighet",
         "§ 12-6"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33009,6 +33490,7 @@
         "transport",
         "sikkerhet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33026,6 +33508,7 @@
         "skilting",
         "belysning"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33043,6 +33526,7 @@
         "trappetrinn",
         "rekkverk"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33060,6 +33544,7 @@
         "stigning",
         "rullestol"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33077,6 +33562,7 @@
         "trinnfri",
         "gangatkomst"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33094,6 +33580,7 @@
         "tilgjengelig boenhet",
         "etasje"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33112,6 +33599,7 @@
         "takhøyde",
         "universell utforming"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33129,6 +33617,7 @@
         "vegg",
         "gulv"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33147,6 +33636,7 @@
         "kontrast",
         "universell utforming"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33165,6 +33655,7 @@
         "synlig",
         "følbar"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33182,6 +33673,7 @@
         "stigning",
         "hvileplan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33198,6 +33690,7 @@
         "rampe",
         "håndlist"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33214,6 +33707,7 @@
         "rampe",
         "markering"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33236,6 +33730,7 @@
         "vann",
         "avløpsanlegg"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33259,6 +33754,7 @@
         "treleddsstrategi",
         "nedbør"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33278,6 +33774,7 @@
         "vannbalanse",
         "vannressursloven"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33299,6 +33796,7 @@
         "0,90 meter",
         "tilbakestrømningssikring"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33322,6 +33820,7 @@
         "frostskader",
         "varerør"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33341,6 +33840,7 @@
         "fremmedvann",
         "§ 31-6"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33362,6 +33862,7 @@
         "TEK17",
         "§ 2-2"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33382,6 +33883,7 @@
         "kommunen",
         "tilgjengelig boenhet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33402,6 +33904,7 @@
         "likeverdig",
         "funksjonskrav"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33424,6 +33927,7 @@
         "SN-INSTA",
         "sikkerhetsmarginer"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33443,6 +33947,7 @@
         "tegninger",
         "oversikt"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33464,6 +33969,7 @@
         "4,9 meter",
         "uinnredet"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33482,6 +33988,7 @@
         "kjeller",
         "måleverdige plan"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33499,6 +34006,7 @@
         "§ 14-1",
         "underlag"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33522,6 +34030,7 @@
         "beregning",
         "måling"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33542,6 +34051,7 @@
         "bebyggelse",
         "hele tall"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33569,6 +34079,7 @@
         "carport",
         "måleverdig"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33588,6 +34099,7 @@
         "naturfare",
         "§ 7-2"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33605,6 +34117,7 @@
         "krisehåndtering",
         "flomutsatt"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33625,6 +34138,7 @@
         "flom",
         "gjentaksintervall"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33642,6 +34156,7 @@
         "havnivåstigning",
         "sjø"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33660,6 +34175,7 @@
         "dokumentasjon",
         "NVE"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33676,6 +34192,7 @@
         "sikringstiltak",
         "flomvern"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33693,6 +34210,7 @@
         "laveste",
         "flomhøyde"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33709,6 +34227,7 @@
         "vesentlig skade",
         "erosjon"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33729,6 +34248,7 @@
         "sikkerhet",
         "§ 7-3"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33746,6 +34266,7 @@
         "krisehåndtering",
         "skredutsatt"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33768,6 +34289,7 @@
         "kvikkleire",
         "områdeskred"
       ],
+      "thematic": false,
       "has_documents": true
     },
     {
@@ -33784,6 +34306,7 @@
         "sikringstiltak",
         "skredvern"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33801,6 +34324,7 @@
         "restskredfare",
         "etter tiltak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33818,6 +34342,7 @@
         "dimensjonering",
         "bygning tåler"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33840,6 +34365,7 @@
         "alternative arealer",
         "sikringstiltak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33866,6 +34392,7 @@
         "GPS",
         "radar"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33884,6 +34411,7 @@
         "naturfare",
         "§ 7-4"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33904,6 +34432,7 @@
         "unntaksbestemmelse",
         "§ 7-3"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33923,6 +34452,7 @@
         "beredskapsplan",
         "kartlegging"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33943,6 +34473,7 @@
         "boenhet",
         "mindre tiltak"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -33963,6 +34494,7 @@
         "flotell",
         "§ 4-2"
       ],
+      "thematic": false,
       "has_documents": false
     },
     {
@@ -38374,6 +38906,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
@@ -39008,6 +39544,10 @@
         },
         {
           "id": "lov:pbl§20-1-b",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -39760,6 +40300,10 @@
         },
         {
           "id": "lov:pbl§20-1-j",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -41019,6 +41563,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:tek17§1-2-gen",
           "relation": "tolker"
         },
@@ -41912,6 +42460,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§5-4-g",
           "relation": "utfyller"
         },
@@ -42194,6 +42746,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -42336,6 +42892,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -42455,6 +43015,10 @@
         },
         {
           "id": "lov:pbl§20-1-a-anlegg",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "tolker"
         },
         {
@@ -44120,6 +44684,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -44149,6 +44721,14 @@
         },
         {
           "id": "lov:pbl§19-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -44981,6 +45561,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -45744,6 +46328,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -46247,6 +46835,14 @@
         },
         {
           "id": "lov:pbl§20-1-c",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -46931,6 +47527,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -47113,6 +47713,10 @@
         },
         {
           "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -47586,6 +48190,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-3-c",
           "relation": "utfyller"
         },
@@ -48056,6 +48668,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
@@ -48109,6 +48725,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -48332,6 +48956,10 @@
         },
         {
           "id": "lov:pbl§20-1-b",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -48582,6 +49210,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -49682,6 +50318,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -49889,6 +50529,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-a",
           "relation": "utfyller"
         },
@@ -49978,6 +50622,10 @@
         {
           "id": "lov:tek17§6-5",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-f",
@@ -50586,6 +51234,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-3-c",
           "relation": "utfyller"
         },
@@ -51063,6 +51719,10 @@
         {
           "id": "lov:tek17§6-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -51856,6 +52516,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -52184,6 +52852,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§5-4-f",
           "relation": "tolker"
         },
@@ -52422,6 +53098,10 @@
         {
           "id": "lov:sak10§7-4",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -52708,6 +53388,10 @@
         },
         {
           "id": "lov:pbl§20-1-f",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -53277,6 +53961,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -53453,6 +54141,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:tek17§1-2-gen",
           "relation": "tolker"
         },
@@ -53625,6 +54317,14 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-gen",
@@ -53915,6 +54615,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -54039,6 +54743,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§8-1-ledd1",
           "relation": "utfyller"
         },
@@ -54105,6 +54813,14 @@
         {
           "id": "lov:sak10§6-8",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§16-1-gen",
@@ -54295,6 +55011,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -54504,6 +55228,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -55827,6 +56559,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
@@ -56704,6 +57444,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-gen",
           "relation": "utfyller"
         },
@@ -56992,6 +57736,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§4-1-f",
           "relation": "utfyller"
         },
@@ -57162,6 +57910,14 @@
         {
           "id": "lov:tek17§9-9",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§8-1-ledd1",
@@ -57467,6 +58223,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -57661,6 +58425,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -57680,6 +58448,10 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -57704,6 +58476,14 @@
         },
         {
           "id": "lov:pbl§8-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -57861,6 +58641,10 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -58194,6 +58978,10 @@
         {
           "id": "lov:sak10§9-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§11-1-gen",
@@ -60338,6 +61126,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -60369,6 +61161,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -60411,6 +61211,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -60443,6 +61251,14 @@
         },
         {
           "id": "lov:pbl§19-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -60484,6 +61300,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
           "relation": "tolker"
         },
         {
@@ -60602,6 +61426,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -60662,6 +61490,14 @@
         },
         {
           "id": "lov:pbl§20-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -60733,6 +61569,10 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "tolker"
         },
         {
@@ -60873,6 +61713,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -60910,6 +61758,14 @@
         },
         {
           "id": "lov:pbl§27-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -61149,6 +62005,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -61207,6 +62071,10 @@
         },
         {
           "id": "lov:pbl§20-5",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
           "relation": "tolker"
         },
         {
@@ -61337,6 +62205,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-ulovlig",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§16-1-gen",
           "relation": "tolker"
         },
@@ -61385,6 +62257,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -61467,6 +62343,14 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -61570,6 +62454,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -61726,6 +62618,10 @@
         },
         {
           "id": "lov:pbl§31-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -62017,6 +62913,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:tek17§1-2-gen",
           "relation": "tolker"
         },
@@ -62231,6 +63135,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -62316,6 +63228,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -62427,6 +63347,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -62558,6 +63486,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -62609,6 +63545,14 @@
         },
         {
           "id": "lov:pbl§20-1-m",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "tolker"
         },
         {
@@ -62732,6 +63676,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:tek17§1-2-gen",
           "relation": "tolker"
         },
@@ -62805,6 +63753,14 @@
         },
         {
           "id": "lov:pbl§20-1-a-oppforing",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -63040,6 +63996,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -63087,6 +64051,14 @@
         },
         {
           "id": "lov:pbl§26-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -63356,6 +64328,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -63456,6 +64436,10 @@
         {
           "id": "lov:tek17§6-3",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-gen",
@@ -63636,6 +64620,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -63664,6 +64656,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -63713,6 +64713,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -63750,6 +64758,14 @@
         },
         {
           "id": "lov:pbl§32-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -63816,6 +64832,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -63961,6 +64985,10 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -64323,6 +65351,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:tek17§7-2-gen",
           "relation": "tolker"
         },
@@ -64568,6 +65604,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -64643,6 +65687,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -64694,6 +65746,14 @@
         {
           "id": "lov:tek17§6-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§4-1-gen",
@@ -65144,6 +66204,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -65325,6 +66393,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -65368,6 +66444,14 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -65481,6 +66565,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "tolker"
         },
         {
@@ -65630,6 +66722,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -65696,6 +66796,14 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -65782,6 +66890,14 @@
         },
         {
           "id": "lov:pbl§19-3",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
           "relation": "tolker"
         },
         {
@@ -65882,6 +66998,18 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -65915,6 +67043,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -65973,6 +67109,14 @@
         },
         {
           "id": "lov:pbl§3-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -66037,6 +67181,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
           "relation": "tolker"
         },
         {
@@ -66173,6 +67325,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -66215,6 +67375,14 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-ulovlig",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§14-2-gen",
           "relation": "utfyller"
         },
@@ -66254,6 +67422,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -66287,6 +67459,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -66316,6 +67496,14 @@
         },
         {
           "id": "lov:pbl§26-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -66388,6 +67576,14 @@
         },
         {
           "id": "lov:pbl§20-1-gen",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -66552,6 +67748,18 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§5-4-e",
           "relation": "tolker"
         },
@@ -66700,6 +67908,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -66735,6 +67947,14 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "tolker"
         },
         {
@@ -66789,6 +68009,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -66825,6 +68053,14 @@
         },
         {
           "id": "lov:pbl§21-6",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -66985,6 +68221,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -67113,6 +68353,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -67169,6 +68413,10 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "tolker"
         },
         {
@@ -67302,6 +68550,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -67407,6 +68663,14 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -67809,6 +69073,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-utnytting",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -67871,6 +69143,10 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§7-1-c",
@@ -68060,6 +69336,14 @@
         {
           "id": "lov:sak10§5-2",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§19-1",
@@ -68261,6 +69545,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -68376,6 +69668,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -68458,6 +69754,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -68929,6 +70233,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -69004,6 +70316,14 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -69305,6 +70625,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -69342,6 +70670,14 @@
         },
         {
           "id": "lov:pbl§21-9",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -69387,6 +70723,14 @@
         },
         {
           "id": "lov:pbl§32-1",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "tolker"
         },
         {
@@ -69442,6 +70786,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "tolker"
         },
         {
@@ -69540,6 +70892,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -69590,6 +70946,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -69647,6 +71011,10 @@
         },
         {
           "id": "lov:pbl§27-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
           "relation": "tolker"
         },
         {
@@ -69775,6 +71143,18 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -69819,6 +71199,14 @@
         {
           "id": "lov:tek17§4-1",
           "relation": "utfyller"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "tolker"
         },
         {
           "id": "lov:sak10§7-1-c",
@@ -69871,6 +71259,14 @@
         },
         {
           "id": "lov:pbl§4-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-utnytting",
           "relation": "tolker"
         },
         {
@@ -70151,6 +71547,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -70390,6 +71794,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -70446,6 +71858,10 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -70486,6 +71902,14 @@
         },
         {
           "id": "lov:pbl§21-9",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "tolker"
         },
         {
@@ -71116,6 +72540,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -71461,6 +72893,14 @@
           "relation": "tolker"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -71510,6 +72950,14 @@
         },
         {
           "id": "lov:pbl§3-2",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -71682,6 +73130,18 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "tolker"
+        },
+        {
+          "id": "lov:pbl§19-2-plankrav",
           "relation": "tolker"
         },
         {
@@ -73647,6 +75107,14 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -74051,6 +75519,14 @@
         },
         {
           "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "forarbeid-til"
         },
         {
@@ -75517,6 +76993,14 @@
         },
         {
           "id": "lov:pbl§28-1",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "forarbeid-til"
         },
         {
@@ -78957,6 +80441,10 @@
           "relation": "utfyller"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         },
@@ -79076,6 +80564,10 @@
         },
         {
           "id": "lov:pbl§32-8",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "forarbeid-til"
         },
         {
@@ -80039,6 +81531,14 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§16-1-gen",
           "relation": "tolker"
         },
@@ -80255,6 +81755,10 @@
         },
         {
           "id": "lov:pbl§6-4",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "forarbeid-til"
         },
         {
@@ -80629,6 +82133,14 @@
           "relation": "forarbeid-til"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "forarbeid-til"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -80717,6 +82229,10 @@
         },
         {
           "id": "lov:pbl§20-1-m",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "forarbeid-til"
         },
         {
@@ -80945,6 +82461,14 @@
         },
         {
           "id": "lov:pbl§20-1-gen",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-prosess",
+          "relation": "forarbeid-til"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
           "relation": "forarbeid-til"
         },
         {
@@ -81805,6 +83329,14 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-regplan",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -82099,6 +83631,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§16-1-gen",
           "relation": "tolker"
         },
@@ -82166,6 +83702,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -82197,6 +83737,10 @@
         },
         {
           "id": "lov:pbl§29-4",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-avstand",
           "relation": "veileder"
         },
         {
@@ -82264,6 +83808,10 @@
         },
         {
           "id": "lov:pbl§6-1",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "veileder"
         },
         {
@@ -82353,6 +83901,10 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -82400,6 +83952,14 @@
           "relation": "veileder"
         },
         {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "veileder"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -82427,6 +83987,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-gen",
+          "relation": "veileder"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "veileder"
         },
         {
@@ -82526,6 +84094,10 @@
       "sections": [
         {
           "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
           "relation": "anvender"
         },
         {
@@ -82635,6 +84207,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "anvender"
         },
         {
@@ -83023,6 +84603,14 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -83043,6 +84631,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-ulovlig",
           "relation": "anvender"
         },
         {
@@ -83220,6 +84816,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -83334,6 +84934,10 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
           "relation": "anvender"
         },
         {
@@ -83647,6 +85251,10 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -83878,6 +85486,14 @@
           "relation": "anvender"
         },
         {
+          "id": "lov:pbl§19-2-komplan",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-vilkaar",
+          "relation": "anvender"
+        },
+        {
           "id": "lov:sak10§19-1",
           "relation": "utfyller"
         }
@@ -83957,6 +85573,14 @@
         },
         {
           "id": "lov:pbl§19-2",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-strandsone",
+          "relation": "anvender"
+        },
+        {
+          "id": "lov:pbl§19-2-komplan",
           "relation": "anvender"
         },
         {
@@ -100877,6 +102501,299 @@
       "dok:data:kdd-2022-22-1025-2",
       "dok:data:somb-2009-767",
       "dok:data:somb-2010-108"
+    ],
+    "lov:pbl§19-2-vilkaar": [
+      "data:forarbeid-pbl-19-2",
+      "data:hr-2016-2229-a",
+      "data:la-2019-8060",
+      "data:lb-2019-183702",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:prop-169-l-2020-2021",
+      "data:rt-2007-257",
+      "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "dok:data:kdd-2025-dispensasjon-samlet-enkeltvis",
+      "dok:data:somb-2007-1084",
+      "dok:data:somb-2007-1086",
+      "dok:data:somb-2007-1152",
+      "dok:data:somb-2007-1783",
+      "dok:data:somb-2007-312",
+      "dok:data:somb-2009-752",
+      "dok:data:somb-2011-2812",
+      "dok:data:somb-2011-3124",
+      "dok:data:somb-2011-87",
+      "dok:data:somb-2012-1175",
+      "dok:data:somb-2014-1190",
+      "dok:data:somb-2014-314",
+      "dok:data:somb-2014-3266",
+      "dok:data:somb-2014-334",
+      "dok:data:somb-2014-3445",
+      "dok:data:somb-2015-1370",
+      "dok:data:somb-2015-2090",
+      "dok:data:somb-2015-561",
+      "dok:data:somb-2016-3512",
+      "dok:data:somb-2018-4760",
+      "dok:data:somb-2019-589",
+      "dok:data:somb-2020-4737",
+      "dok:data:somb-2021-1456",
+      "dok:data:somb-2022-1042",
+      "dok:data:somb-2023-5332",
+      "dok:data:somb-2024-221"
+    ],
+    "lov:pbl§19-2-gen": [
+      "data:forarbeid-pbl-19-2",
+      "data:forarbeid-pbl-31-2",
+      "data:forarbeid-pbl-31-4",
+      "data:h-6-17-lovendringer",
+      "data:ot-prp-32-2007-2008-dispensasjon",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:prop-110-l-2016-2017",
+      "data:prop-115-l-2024-2025",
+      "data:prop-169-l-2020-2021",
+      "data:prop-64-l-2020-2021",
+      "data:prop-99-l-2013-2014",
+      "data:t-2-09-plandelen",
+      "data:t-2-16-miljoforvaltningen",
+      "data:t-3-07-friluftsloven",
+      "dok:data:kdd-2011-11-2390-2",
+      "dok:data:kdd-2014-14-1269-3",
+      "dok:data:kdd-2014-14-6652-2",
+      "dok:data:kdd-2015-15-3058-7",
+      "dok:data:kdd-2015-15-3470-2",
+      "dok:data:kdd-2015-15-4533-2",
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:kdd-2019-19-2614-8",
+      "dok:data:kdd-2021-21-2119-3",
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2022-22-5620-3",
+      "dok:data:kdd-2022-22-6571-3",
+      "dok:data:kdd-2022-22-6880-2",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2023-23-1487",
+      "dok:data:kdd-2023-23-1820",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2024-24-4458",
+      "dok:data:kdd-2098-98-6718",
+      "dok:data:sak10-id2609622",
+      "dok:data:somb-2009-533",
+      "dok:data:somb-2011-2413",
+      "dok:data:somb-2016-713",
+      "dok:data:somb-2020-5073",
+      "dok:data:somb-2020-573"
+    ],
+    "lov:pbl§19-2-komplan": [
+      "data:h-2-14-dispensasjon",
+      "data:hr-2020-1869-a",
+      "data:ot-prp-32-2007-2008-plandelen",
+      "data:rt-1993-278",
+      "data:rt-2007-257",
+      "data:rt-2009-661",
+      "data:t-2-16-miljoforvaltningen",
+      "dok:data:kdd-2015-15-4686-2",
+      "dok:data:kdd-2021-21-790-3",
+      "dok:data:somb-2007-1152",
+      "dok:data:somb-2007-2389",
+      "dok:data:somb-2007-928",
+      "dok:data:somb-2008-365",
+      "dok:data:somb-2009-979",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2014-3266",
+      "dok:data:somb-2015-561",
+      "dok:data:somb-2017-1346",
+      "dok:data:somb-2018-4760",
+      "dok:data:somb-2018-78",
+      "dok:data:somb-2020-4737",
+      "dok:data:somb-2021-1831",
+      "dok:data:somb-2021-3135",
+      "dok:data:somb-2021-3474"
+    ],
+    "lov:pbl§19-2-prosess": [
+      "data:prop-110-l-2016-2017",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-402-8",
+      "dok:data:kdd-2019-19-2614-8",
+      "dok:data:kdd-2022-22-4963-4",
+      "dok:data:kdd-2023-23-1999-2",
+      "dok:data:kdd-2023-23-2210-2",
+      "dok:data:kdd-2023-23-5028",
+      "dok:data:kdd-2024-24-4458",
+      "dok:data:somb-2006-2066",
+      "dok:data:somb-2007-1360",
+      "dok:data:somb-2007-1783",
+      "dok:data:somb-2007-312",
+      "dok:data:somb-2008-365",
+      "dok:data:somb-2008-985",
+      "dok:data:somb-2009-2923",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2011-1906",
+      "dok:data:somb-2011-2256",
+      "dok:data:somb-2011-2413",
+      "dok:data:somb-2011-2812",
+      "dok:data:somb-2011-2824",
+      "dok:data:somb-2011-585",
+      "dok:data:somb-2012-1840",
+      "dok:data:somb-2013-2528",
+      "dok:data:somb-2013-68",
+      "dok:data:somb-2014-314",
+      "dok:data:somb-2014-3266",
+      "dok:data:somb-2014-3496",
+      "dok:data:somb-2015-1530",
+      "dok:data:somb-2015-2090",
+      "dok:data:somb-2015-947",
+      "dok:data:somb-2018-3029",
+      "dok:data:somb-2018-4012",
+      "dok:data:somb-2019-1123",
+      "dok:data:somb-2020-5073",
+      "dok:data:somb-2020-573",
+      "dok:data:somb-2021-1523",
+      "dok:data:somb-2021-3474",
+      "dok:data:somb-2022-1465 og 2021-3166",
+      "dok:data:somb-2022-2305",
+      "dok:data:somb-2024-246"
+    ],
+    "lov:pbl§19-2-regplan": [
+      "data:h-2-14-dispensasjon",
+      "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "dok:data:kdd-2020-20-3307-4",
+      "dok:data:kdd-2022-22-3277-3",
+      "dok:data:kdd-2025-dispensasjon-statlig-reguleringsplan",
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "dok:data:somb-2007-124",
+      "dok:data:somb-2009-1939",
+      "dok:data:somb-2010-108",
+      "dok:data:somb-2010-2416",
+      "dok:data:somb-2010-2823",
+      "dok:data:somb-2011-1023",
+      "dok:data:somb-2011-1167",
+      "dok:data:somb-2011-268",
+      "dok:data:somb-2011-87",
+      "dok:data:somb-2012-1175",
+      "dok:data:somb-2012-1852",
+      "dok:data:somb-2012-654",
+      "dok:data:somb-2013-2341",
+      "dok:data:somb-2014-2104",
+      "dok:data:somb-2014-3445",
+      "dok:data:somb-2015-1365",
+      "dok:data:somb-2015-2658",
+      "dok:data:somb-2015-3269",
+      "dok:data:somb-2016-1839",
+      "dok:data:somb-2016-3220",
+      "dok:data:somb-2016-3512",
+      "dok:data:somb-2017-27",
+      "dok:data:somb-2017-2921",
+      "dok:data:somb-2018-194",
+      "dok:data:somb-2019-1123",
+      "dok:data:somb-2019-4292",
+      "dok:data:somb-2019-589",
+      "dok:data:somb-2021-1456",
+      "dok:data:somb-2021-2112",
+      "dok:data:somb-2021-3135",
+      "dok:data:somb-2021-3723",
+      "dok:data:somb-2022-1387",
+      "dok:data:somb-2023-5332",
+      "dok:data:somb-2024-5496"
+    ],
+    "lov:pbl§19-2-strandsone": [
+      "data:h-6-18-kystnaere-sjoomraader",
+      "data:hr-2020-1869-a",
+      "data:la-2019-8060",
+      "data:la-2022-95573",
+      "data:lb-2024-8424",
+      "data:rt-2009-661",
+      "data:spr-strandsonen",
+      "data:t-3-07-friluftsloven",
+      "dok:data:kdd-2016-eldre-planer-strandsonen",
+      "dok:data:kdd-2016-vilkaar-dispensasjon-villavogner",
+      "dok:data:kdd-2019-byggegrense-tredje-ledd",
+      "dok:data:kdd-2024-24-3279",
+      "dok:data:somb-2007-1084",
+      "dok:data:somb-2007-1086",
+      "dok:data:somb-2007-1914",
+      "dok:data:somb-2007-2389",
+      "dok:data:somb-2007-928",
+      "dok:data:somb-2008-985",
+      "dok:data:somb-2009-1939",
+      "dok:data:somb-2009-979",
+      "dok:data:somb-2011-1906",
+      "dok:data:somb-2012-1840",
+      "dok:data:somb-2013-68",
+      "dok:data:somb-2015-561",
+      "dok:data:somb-2016-3220",
+      "dok:data:somb-2017-1231",
+      "dok:data:somb-2018-4012",
+      "dok:data:somb-2021-3135",
+      "dok:data:somb-2022-1042",
+      "dok:data:somb-2022-2305",
+      "dok:data:somb-2024-221",
+      "dok:data:somb-2024-5496"
+    ],
+    "lov:pbl§19-2-avstand": [
+      "data:h-8-15-avstandskrav",
+      "dok:data:kdd-2012-12-2853-2",
+      "dok:data:kdd-2018-18-1979-2",
+      "dok:data:kdd-2018-18-4685-5",
+      "dok:data:kdd-2018-18-947-2",
+      "dok:data:kdd-2019-19-6163-2",
+      "dok:data:kdd-2020-20-2310-2",
+      "dok:data:kdd-2020-20-3307-4",
+      "dok:data:kdd-2021-21-3344-4",
+      "dok:data:kdd-2021-21-3636-3",
+      "dok:data:kdd-2022-22-1353-2",
+      "dok:data:kdd-2022-22-3277-3",
+      "dok:data:kdd-2022-22-4185-2",
+      "dok:data:kdd-2022-22-734-2",
+      "dok:data:kdd-2022-22-916-4",
+      "dok:data:kdd-2023-23-1999-2",
+      "dok:data:kdd-2023-23-2210-2",
+      "dok:data:kdd-2024-24-2387",
+      "dok:data:somb-2008-2545",
+      "dok:data:somb-2009-1336",
+      "dok:data:somb-2009-2923",
+      "dok:data:somb-2009-533",
+      "dok:data:somb-2009-752",
+      "dok:data:somb-2011-1023",
+      "dok:data:somb-2011-268",
+      "dok:data:somb-2011-3124",
+      "dok:data:somb-2012-654",
+      "dok:data:somb-2013-2341",
+      "dok:data:somb-2014-334",
+      "dok:data:somb-2016-1839"
+    ],
+    "lov:pbl§19-2-ulovlig": [
+      "data:la-2022-95573",
+      "dok:data:kdd-2023-23-1820",
+      "dok:data:kdd-2024-dispensasjon-relevante-fordeler",
+      "dok:data:somb-2007-985",
+      "dok:data:somb-2008-1561",
+      "dok:data:somb-2011-2824",
+      "dok:data:somb-2014-3496",
+      "dok:data:somb-2015-1370"
+    ],
+    "lov:pbl§19-2-utnytting": [
+      "dok:data:kdd-2018-18-3013-2",
+      "dok:data:somb-2007-124",
+      "dok:data:somb-2011-1167",
+      "dok:data:somb-2014-2104",
+      "dok:data:somb-2015-1365",
+      "dok:data:somb-2015-2658",
+      "dok:data:somb-2015-3269",
+      "dok:data:somb-2017-27",
+      "dok:data:somb-2018-194",
+      "dok:data:somb-2021-3723"
+    ],
+    "lov:pbl§19-2-plankrav": [
+      "dok:data:kdd-2019-byggegrense-tredje-ledd",
+      "dok:data:kdd-2021-21-790-3",
+      "dok:data:kdd-2025-samtykke-regional-planbestemmelse",
+      "dok:data:somb-2012-1852",
+      "dok:data:somb-2013-2528",
+      "dok:data:somb-2014-1190",
+      "dok:data:somb-2017-2921",
+      "dok:data:somb-2019-4292",
+      "dok:data:somb-2021-1831",
+      "dok:data:somb-2022-1387",
+      "dok:data:somb-2024-246",
+      "dok:data:somb-2024-5496"
     ],
     "lov:sak10§4-1-gen": [
       "data:ot-prp-45-2007-2008",
