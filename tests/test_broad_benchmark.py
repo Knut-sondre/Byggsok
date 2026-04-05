@@ -551,7 +551,7 @@ CHAPTER_CASES = [
         "gold_docs": [
             "dok:data:kdd-2017-17-1557-2",
             "dok:data:kdd-2022-22-5204-4",
-            "dok:data:kdd-2024-24_562",
+            "dok:data:kdd-2024-24-562",
             "data:ot-prp-45-2007-2008",
             "data:prop-115-l-2024-2025",
             "data:forarbeid-pbl-26-1",                 # Forarbeider §26-1 fradeling
@@ -662,7 +662,7 @@ PRACTICAL_CASES = [
         "themes": ["strandsone", "dispensasjon"],
         "keywords": ["tilbygg", "hytte", "strandsone", "100-meter", "dispensasjon"],
         "gold_docs": [
-            "dok:data:kdd-2024-24_3279",
+            "dok:data:kdd-2024-24-3279",
             "dok:data:somb-2024-5496",
             "data:lb-2024-8424",
             "data:ot-prp-32-2007-2008-plandelen",
@@ -677,7 +677,7 @@ PRACTICAL_CASES = [
         "themes": ["LNF-omraade", "dispensasjon"],
         "keywords": ["LNF", "landbruk", "kafé", "dispensasjon", "næringsvirksomhet"],
         "gold_docs": [
-            "dok:data:kdd-2024-24_3279",
+            "dok:data:kdd-2024-24-3279",
             "dok:data:kdd-2024-24-797",
             "dok:data:somb-2021-1831",
             "data:rt-2007-257",
@@ -886,7 +886,7 @@ PRACTICAL_CASES = [
         "themes": ["dispensasjon", "ulovlighetsoppfoelging"],
         "keywords": ["dispensasjon", "etterkant", "ulovlig", "terrasse", "riving"],
         "gold_docs": [
-            "dok:data:kdd-2023-23_1820",
+            "dok:data:kdd-2023-23-1820",
             "data:la-2022-95573",
             "dok:data:somb-2008-1561",
             "dok:data:kdd-2008-08-2303-11",
@@ -1039,7 +1039,7 @@ PRACTICAL_CASES = [
         "themes": ["nabovarsel"],
         "keywords": ["nabovarsel", "protest", "merknader", "byggesøknad"],
         "gold_docs": [
-            "dok:data:kdd-2020-20_5393",     # KDD: nabovarsel i sameier
+            "dok:data:kdd-2020-20-5393",     # KDD: nabovarsel i sameier
             "dok:data:kdd-2016-16-3679-2",   # KDD: §21-4 nabovarsel til panthaver
             "dok:data:kdd-2023-23-4541",     # KDD: §21-7 hva er «merknader»
             "data:forarbeid-pbl-21-3",                 # Forarbeider §21-3 nabovarsling
@@ -1477,7 +1477,7 @@ PRACTICAL_CASES = [
         "themes": ["ulovlighetsoppfoelging", "soknadsplikt"],
         "keywords": ["etterfølgende", "søknad", "ulovlig", "overtredelsesgebyr"],
         "gold_docs": [
-            "dok:data:kdd-2023-23_1820",     # KDD: etterfølgende søknad
+            "dok:data:kdd-2023-23-1820",     # KDD: etterfølgende søknad
             "dok:data:somb-2022-6138",        # Somb: ulovlig tiltak søknad i ettertid
             "dok:data:kdd-2024-24-183-4",    # KDD: overtredelsesgebyr
             "data:hr-2021-797-a",            # HR: ulovlighetsoppfølging
