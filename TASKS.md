@@ -744,11 +744,51 @@ MCP-verktøy for direkte bruk fra Claude Code og andre klienter.
 `tolker` er for grov. Bør splittes i:
 `presiserer`, `innskrenker`, `utvider`.
 
-### TEK17-strategi [Åpen beslutning]
+### TEK17 Prosjekteringsassistent [Aktiv — ny hovedsatsing]
 
-TEK17 har 133 §§ men kun 30 (22.5%) med dokumenter.
-Alternativer: (A) integrer alt her, (B) egen TEK17-graf,
-(C) minimal her + egen graf. Uavklart.
+> **Branch:** `claude/tek17-ai-design-MV1uf`
+> **Modul:** `prosjektering/` (separat fra `byggsok/`, se CLAUDE.md)
+> **Beslutning:** Egen modul med tre-lags arkitektur. Deler data med
+> byggsok men har separat forretningslogikk.
+
+**Mål:** AI-verktøy som tar en tiltaksbeskrivelse og produserer
+strukturerte TEK17 sjekkpunkter med konkrete kravverdier.
+
+#### Arkitektur: Tre lag
+
+| Lag | Innhold | Metode | Status |
+|-----|---------|--------|--------|
+| **1. Profil** | Tiltakstype → §1-2-profil → gjeldende kapitler | YAML, deterministisk | ✅ POC ferdig |
+| **2. Derivasjon** | Parameterderivering + seksjon-porter (~30 regler) | YAML, deterministisk | ⚠️ Trenger revisjon |
+| **3. Kravresolusjon** | Konkrete kravverdier per gjeldende seksjon | LLM + veiledningsdata | ❌ Ikke startet |
+
+#### Implementerte filer
+
+| Fil | Rolle | Status |
+|-----|-------|--------|
+| `prosjektering/__init__.py` | Pakke | ✅ |
+| `prosjektering/tek17_profiles.yaml` | Lag 1: 60 tiltakstyper → 8 profiler | ✅ Fungerer |
+| `prosjektering/tek17_applicability.yaml` | Lag 2: kap 11 POC | ⚠️ For detaljert, trenger slanking |
+| `prosjektering/engine.py` | Evalueringsmotor | ✅ Fungerer |
+| `prosjektering/KVALITETSSJEKK_PROMPT.md` | QA-prompt for arkitekturvurdering | ✅ |
+
+#### Identifiserte gap (fra ekstern QA-review)
+
+| Gap | Alvorlighet | Beskrivelse |
+|-----|-------------|-------------|
+| **Prosjektkontekst** | Kritisk | Mangler nybygg/eksisterende/bruksendring-akse. §31-2 ikke modellert. ~40-50% av reelle case mangler. |
+| **Energikategori** | Kritisk | 13+ TEK17-kategorier ≠ 6 brukskategorier. Må være eksplisitt input. |
+| **Input-modell** | Høy | Mangler har_heis, har_sprinkler, er_hovedombygging, energikategori |
+| **Lag 2 for detaljert** | Høy | applicability.yaml har komponent-krav (R30, EI30) som hører i lag 3 |
+| **Lag 3 mangler** | Høy | Ingen implementasjon av LLM-kravresolusjon |
+| **Romprogram** | Middels | Kap 13 (ventilasjon) krever romtyper — ikke bygningsnivå-parameter |
+
+#### Neste oppgave: Implementeringsanalyse per lag
+
+> Se `prosjektering/DESIGN_PLAN.md` for detaljert analyse av:
+> - Hva kan gjøres programmatisk vs. LLM-vurdert
+> - Lag-for-lag implementeringsplan
+> - Datakilder og kvalitetssikring
 
 ---
 
