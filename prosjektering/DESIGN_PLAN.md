@@ -216,15 +216,15 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
   22 seksjonsporter + 1 kapittelport, kravverdier fjernet (→ Lag 3)
 - **1d** Energikategori-mapping: 13 kategorier fra §14-2
 
-**Testresultater (5 scenarioer):**
+**Testresultater (5 scenarioer, oppdatert etter Chat 6):**
 
 | Scenario | Profil | Seksjoner | BKL | Heis |
 |----------|--------|-----------|-----|------|
-| Enebolig 180m² 2etg | standard | 103/133 | 1 | nei |
-| Boligblokk 4etg | standard | 122/133 | 2 | ja |
+| Enebolig 180m² 2etg | standard | 100/133 | 1 | nei |
+| Boligblokk 4etg | standard | 121/133 | 2 | ja |
 | Driftsbygning | driftsbygning | 91/133 | 2 | nei |
-| Riving | riving | 13/133 | — | — |
-| Kontorbygg 3etg | standard | 121/133 | 2 | ja |
+| Riving 200m² | riving | 15/133 | 1 | nei |
+| Kontorbygg 3etg | standard | 120/133 | 2 | ja |
 
 ---
 
@@ -258,7 +258,7 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
 | 3 | **Kap 12** | Planløsning | 18 | 2 (§12-2, §12-3) | Mest komplekst. §12-7/§12-8 UU-betinget? §12-9 bad UU-betinget? §12-11 balkong? Mange potensielle nye porter. | Høy |
 | 4 | **Kap 13** | Inneklima | 16 | 2 (§13-2, §13-3) | Bolig vs. ikke-bolig. §13-5 radon-betingelser? §13-8 utsyn? Romtype-avhengighet for Lag 3. | Middels |
 | 5 | **Kap 15** | Installasjoner | 15 | 7 (heis/løft) | Sjekk VA-seksjoner (§15-5 til §15-8). Sjekk varme-seksjoner (§15-1 til §15-4). | Middels |
-| 6 | **Kap 7-10 + 16-17** | Samlet | 25 | 2 (§7-4, §9-6, §9-7, §9-10, §17-1) | Enklere kapitler. Verifiser eksisterende porter. §8-8 parkering UU-betinget? §8-9 trapp UU? Kap 16 admin-relevant? | Lav |
+| 6 | **Kap 7-10 + 16-17** | Samlet | 25 | ✅ 7 porter (§7-4, §8-10, §9-6/8/9/10, §17-1) | Verifisert. §9-6/8/9 differensiert nybygg/endring. §8-10 opphevet. Kap 16 admin/drift. §17-1 krever nybygg/hovedombygging. | ✅ Ferdig |
 
 **Pickup-prompt:** Se `prosjektering/PICKUP_PROMPT.md`
 

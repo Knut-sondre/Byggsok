@@ -41,7 +41,7 @@ verifiseres grundig mot full lovtekst + veiledning.
 | 3 | Kap 12 (Planløsning) | ❌ Ikke startet | Se under |
 | 4 | Kap 13 (Inneklima) | ❌ Ikke startet | Se under |
 | 5 | Kap 15 (Installasjoner) | ❌ Ikke startet | Se under |
-| 6 | Kap 7-10 + 16-17 (Samlet) | ❌ Ikke startet | Se under |
+| 6 | Kap 7-10 + 16-17 (Samlet) | ✅ Ferdig | Se under |
 
 Marker status som ✅ etter at chatten er ferdig og pushet.
 
