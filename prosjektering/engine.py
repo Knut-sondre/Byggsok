@@ -1,14 +1,17 @@
 """
 TEK17 Applicability Engine.
 
-Evaluates which TEK17 sections and requirements apply to a given
-project based on its tiltakstype and parameters.
+Evaluates which TEK17 sections apply to a given project based on
+its tiltakstype, parameters, and section gates.
 
-Flow:
-    1. Load profiles (tek17_profiles.yaml) and rules (tek17_applicability.yaml)
-    2. Map tiltakstype → profile → applicable chapters
-    3. For each applicable section, evaluate parameter-dependent requirements
-    4. Return structured checklist
+Architecture (Lag 1 + Lag 2):
+    1. Lag 1: tiltakstype → profile → applicable chapters (tek17_profiles.yaml)
+    2. Lag 2: section gates → which sections within chapters apply (tek17_applicability.yaml)
+    3. Lag 3: AI requirement resolution (future — not in this module)
+
+Derived parameters:
+    - risikoklasse, brannklasse, konsekvensklasse (from profiles.yaml)
+    - har_boenhet, krav_om_heis, er_boligblokk (from project params)
 """
 
 from __future__ import annotations
@@ -52,10 +55,25 @@ class ProjectProfile:
     har_eksplosjonsfare: bool = False
     har_husdyr: bool = False
 
+    # New Fase 1 fields
+    energikategori: str | None = None       # "smaahus", "boligblokk", etc. (§14-2)
+    prosjekt_kontekst: str = "nybygg"       # "nybygg" | "eksisterende" | "bruksendring"
+    er_hovedombygging: bool = False         # PBL §31-2
+    har_heis: bool | None = None            # None = auto-derive from krav_om_heis
+    har_sprinkler: bool = False
+    har_vedovn: bool = False
+    i_fjellskredomraade: bool = False
+    har_loefteplattform: bool = False
+    har_rulletrapp: bool = False
+    har_trappeheis: bool = False
+
     # Derived parameters (computed by engine)
     risikoklasse: int | None = None
     brannklasse: int | None = None
     konsekvensklasse: str | None = None
+    har_boenhet: bool | None = None         # derived: brukskategori == 1
+    krav_om_heis: bool | None = None        # derived: §12-3 conditions
+    er_boligblokk: bool | None = None       # derived: bolig + 3+ etasjer
 
     # Optional overrides
     bra_per_brannseksjon: float | None = None
@@ -65,28 +83,15 @@ class ProjectProfile:
 
 
 @dataclass
-class Requirement:
-    """A single resolved TEK17 requirement."""
-
-    id: str
-    section: str
-    description: str
-    value: str | None = None
-    preakseptert: bool = False
-    note: str | None = None
-    applies: bool = True
-
-
-@dataclass
 class SectionResult:
     """Evaluation result for a single TEK17 section."""
 
     section_id: str
     title: str
     applies: bool = True
-    scope: str | None = None  # "full", "første ledd", etc.
-    requirements: list[Requirement] = field(default_factory=list)
-    notes: str | None = None
+    scope: str | None = None      # "full", "første ledd", etc.
+    gate_note: str | None = None  # why it does/doesn't apply
+    chapter: int = 0
 
 
 @dataclass
@@ -106,18 +111,17 @@ class EvaluationResult:
     def summary(self) -> str:
         total = len(self.sections)
         applicable = len(self.applicable_sections())
-        reqs = sum(len(s.requirements) for s in self.applicable_sections())
         return (
             f"TEK17 evaluering: {self.tiltakstype} ({self.profile_name})\n"
             f"  Gjeldende seksjoner: {applicable}/{total}\n"
-            f"  Kravpunkter: {reqs}\n"
             f"  Brannklasse: {self.parameters.get('brannklasse', '?')}\n"
-            f"  Risikoklasse: {self.parameters.get('risikoklasse', '?')}"
+            f"  Risikoklasse: {self.parameters.get('risikoklasse', '?')}\n"
+            f"  Konsekvensklasse: {self.parameters.get('konsekvensklasse', '?')}"
         )
 
 
 class TEK17Engine:
-    """Evaluates TEK17 applicability for a project."""
+    """Evaluates TEK17 applicability for a project (Lag 1 + Lag 2)."""
 
     def __init__(self) -> None:
         self._profiles = _load_yaml(_PROFILES_PATH)
@@ -125,7 +129,6 @@ class TEK17Engine:
         self._tek17_structure = self._load_tek17_structure()
 
     def _load_tek17_structure(self) -> dict:
-        """Load TEK17 chapter/section structure."""
         path = _ROOT.parent / "data" / "tek17_struktur.yaml"
         if path.exists():
             return _load_yaml(path)
@@ -135,15 +138,15 @@ class TEK17Engine:
         """Evaluate TEK17 applicability for a project profile."""
         # Step 1: Resolve tiltakstype → profile
         profile_name = self._resolve_profile(profile.tiltakstype)
-        profile_def = self._profiles["profiles"][profile_name]
+        profile_def = self._resolve_profile_def(profile_name)
 
-        # Step 2: Derive parameters
+        # Step 2: Derive all parameters
         self._derive_parameters(profile)
 
         # Step 3: Get applicable chapters
         applicable_chapters = self._get_applicable_chapters(profile_def)
 
-        # Step 4: Build section results
+        # Step 4: Build section results with gate evaluation
         sections = self._evaluate_sections(
             profile, profile_def, applicable_chapters
         )
@@ -158,7 +161,6 @@ class TEK17Engine:
         )
 
     def _resolve_profile(self, tiltakstype: str) -> str:
-        """Map tiltakstype to profile name."""
         mapping = self._profiles.get("tiltakstype_mapping", {})
         profile_name = mapping.get(tiltakstype)
         if not profile_name:
@@ -168,8 +170,19 @@ class TEK17Engine:
             )
         return profile_name
 
+    def _resolve_profile_def(self, profile_name: str) -> dict:
+        """Resolve profile definition, following 'inherits' links."""
+        profile_def = self._profiles["profiles"][profile_name]
+        if "inherits" in profile_def:
+            parent = self._profiles["profiles"][profile_def["inherits"]]
+            # Merge: child overrides parent
+            merged = {**parent, **profile_def}
+            del merged["inherits"]
+            return merged
+        return profile_def
+
     def _derive_parameters(self, profile: ProjectProfile) -> None:
-        """Derive risikoklasse, brannklasse, etc. from base parameters."""
+        """Derive all parameters from base inputs."""
         derivation = self._profiles.get("parameter_derivation", {})
 
         # Risikoklasse from brukskategori
@@ -203,8 +216,30 @@ class TEK17Engine:
                     profile.konsekvensklasse = rule["value"]
                     break
 
+        # --- New derived parameters ---
+
+        # har_boenhet: bolig = har boenhet
+        if profile.har_boenhet is None:
+            profile.har_boenhet = profile.brukskategori == 1
+
+        # krav_om_heis: §12-3 conditions
+        if profile.krav_om_heis is None:
+            profile.krav_om_heis = (
+                (profile.offentlig_tilgjengelig and profile.etasjer >= 2)
+                or (profile.har_boenhet and profile.etasjer >= 3)
+            )
+
+        # har_heis: defaults to krav_om_heis unless user overrides
+        if profile.har_heis is None:
+            profile.har_heis = profile.krav_om_heis
+
+        # er_boligblokk: bolig + 3+ etasjer
+        if profile.er_boligblokk is None:
+            profile.er_boligblokk = (
+                profile.brukskategori == 1 and profile.etasjer >= 3
+            )
+
     def _get_applicable_chapters(self, profile_def: dict) -> set[int]:
-        """Get set of fully applicable chapter numbers."""
         chapters = profile_def.get("applicable_chapters", [])
         if chapters == "all":
             return set(range(1, 18))
@@ -216,40 +251,55 @@ class TEK17Engine:
         profile_def: dict,
         applicable_chapters: set[int],
     ) -> list[SectionResult]:
-        """Evaluate all TEK17 sections against the profile."""
         results = []
         params = profile.as_dict()
+        chapter_gates = self._rules.get("chapter_gates", {})
+        section_gates = self._rules.get("section_gates", {})
 
-        # Get all sections from TEK17 structure
         chapters = self._tek17_structure.get("chapters", {})
 
         for chap_num, chap_data in sorted(chapters.items(), key=lambda x: int(x[0])):
             chap_int = int(chap_num)
             sections = chap_data.get("sections", {})
 
+            # Check chapter-level gate
+            chap_gate = chapter_gates.get(chap_int, {})
+            chap_gate_passed = True
+            chap_gate_note = None
+            if chap_gate:
+                gate_def = chap_gate.get("gate", {})
+                chap_gate_passed = _evaluate_complex_condition(gate_def, params)
+                if not chap_gate_passed:
+                    chap_gate_note = chap_gate.get("note", "Kapittelet gjelder ikke")
+
             for sec_id, sec_title in sections.items():
-                # Determine applicability from profile
+                # Step 1: Profile-level applicability
                 applies, scope = self._section_applies(
                     chap_int, sec_id, profile_def, applicable_chapters
                 )
 
-                section_result = SectionResult(
+                gate_note = None
+
+                # Step 2: Chapter gate
+                if applies and not chap_gate_passed:
+                    applies = False
+                    gate_note = chap_gate_note
+
+                # Step 3: Section gate
+                if applies and sec_id in section_gates:
+                    gate_def = section_gates[sec_id].get("gate", {})
+                    if not _evaluate_complex_condition(gate_def, params):
+                        applies = False
+                        gate_note = section_gates[sec_id].get("note")
+
+                results.append(SectionResult(
                     section_id=sec_id,
                     title=sec_title,
                     applies=applies,
                     scope=scope,
-                )
-
-                # If section applies and has rules, evaluate requirements
-                if applies:
-                    section_rules = self._rules.get("sections", {}).get(sec_id, {})
-                    if section_rules:
-                        reqs = self._evaluate_requirements(
-                            sec_id, section_rules, params
-                        )
-                        section_result.requirements = reqs
-
-                results.append(section_result)
+                    gate_note=gate_note,
+                    chapter=chap_int,
+                ))
 
         return results
 
@@ -260,15 +310,21 @@ class TEK17Engine:
         profile_def: dict,
         applicable_chapters: set[int],
     ) -> tuple[bool, str | None]:
-        """Check if a section applies under the profile.
+        """Check if a section applies under the profile (Lag 1).
 
-        Returns (applies, scope) where scope is None for full
-        applicability or a string like "første ledd" for partial.
+        Returns (applies, scope) where scope is None for excluded,
+        "full" for fully applicable, or a string like "første ledd".
         """
         # Check excluded sections
         excluded = profile_def.get("excluded_sections", [])
         if section_id in excluded:
             return False, None
+
+        # Check partial exclusions (section applies but some ledd excluded)
+        partial_excluded = profile_def.get("partial_excluded_sections", {})
+        if section_id in partial_excluded:
+            excluded_ledd = partial_excluded[section_id]
+            return True, f"gjelder, unntatt {excluded_ledd}"
 
         # Chapter fully applicable
         if chapter in applicable_chapters:
@@ -290,99 +346,21 @@ class TEK17Engine:
 
         return False, None
 
-    def _evaluate_requirements(
-        self,
-        section_id: str,
-        section_rules: dict,
-        params: dict[str, Any],
-    ) -> list[Requirement]:
-        """Evaluate requirements within a section."""
-        results = []
-        requirements = section_rules.get("requirements", [])
-
-        for req_def in requirements:
-            req = self._evaluate_single_requirement(section_id, req_def, params)
-            if req:
-                results.append(req)
-
-        return results
-
-    def _evaluate_single_requirement(
-        self,
-        section_id: str,
-        req_def: dict,
-        params: dict[str, Any],
-    ) -> Requirement | None:
-        """Evaluate a single requirement definition against parameters."""
-        req_id = req_def.get("id", section_id)
-        description = req_def.get("description", "")
-        note = req_def.get("note")
-
-        # Check applies_when condition
-        applies_when = req_def.get("applies_when")
-        if applies_when and applies_when != "always":
-            if not _evaluate_complex_condition(applies_when, params):
-                return Requirement(
-                    id=req_id,
-                    section=section_id,
-                    description=description,
-                    applies=False,
-                    note=note,
-                )
-
-        # Resolve parameter-dependent values
-        param_dep = req_def.get("parameter_dependent")
-        value = req_def.get("value")
-        preakseptert = req_def.get("preakseptert", False)
-
-        if param_dep:
-            # Find the matching parameter value
-            for param_name, value_map in param_dep.items():
-                param_val = params.get(param_name)
-                if param_val is not None and param_val in value_map:
-                    resolved = value_map[param_val]
-                    if isinstance(resolved, dict):
-                        value = resolved.get("value", value)
-                        preakseptert = resolved.get("preakseptert", preakseptert)
-                        note = resolved.get("note", note)
-                    else:
-                        value = resolved
-                elif "default" in value_map:
-                    resolved = value_map["default"]
-                    if isinstance(resolved, dict):
-                        value = resolved.get("value", value)
-                    else:
-                        value = resolved
-
-        return Requirement(
-            id=req_id,
-            section=section_id,
-            description=description,
-            value=value,
-            preakseptert=preakseptert,
-            note=note,
-            applies=True,
-        )
-
     def list_tiltakstyper(self) -> list[str]:
-        """Return all known tiltakstyper."""
         return sorted(self._profiles.get("tiltakstype_mapping", {}).keys())
 
     def get_profile_for(self, tiltakstype: str) -> dict:
-        """Return profile definition for a tiltakstype."""
         name = self._resolve_profile(tiltakstype)
-        return {"name": name, **self._profiles["profiles"][name]}
+        return {"name": name, **self._resolve_profile_def(name)}
 
 
 def _load_yaml(path: Path) -> dict:
-    """Load a YAML file."""
     with open(path) as f:
         return yaml.safe_load(f)
 
 
 def _evaluate_condition(condition_str: str, params: dict[str, Any]) -> bool:
     """Evaluate a simple condition string like 'risikoklasse <= 4 AND etasjer <= 2'."""
-    # Split on AND/OR
     if " AND " in condition_str:
         parts = condition_str.split(" AND ")
         return all(_evaluate_condition(p.strip(), params) for p in parts)
@@ -397,7 +375,6 @@ def _evaluate_condition(condition_str: str, params: dict[str, Any]) -> bool:
         param_val = params.get(param)
         if param_val is None:
             return False
-        # Parse [1, 2, 3] list
         values_str = values_str.strip().strip("[]")
         values = [int(v.strip()) for v in values_str.split(",")]
         return param_val in values
@@ -416,7 +393,6 @@ def _evaluate_condition(condition_str: str, params: dict[str, Any]) -> bool:
     if not op_func:
         return False
 
-    # Try numeric comparison
     try:
         val = type(param_val)(val_str)
     except (ValueError, TypeError):
@@ -431,17 +407,14 @@ def _evaluate_complex_condition(condition: dict | str, params: dict) -> bool:
         return condition == "always" or _evaluate_condition(condition, params)
 
     if isinstance(condition, dict):
-        # any: [...]
         if "any" in condition:
             return any(
                 _evaluate_complex_condition(c, params) for c in condition["any"]
             )
-        # all: [...]
         if "all" in condition:
             return all(
                 _evaluate_complex_condition(c, params) for c in condition["all"]
             )
-        # Simple parameter check: {parameter: X, operator: Y, value: Z}
         if "parameter" in condition:
             param = condition["parameter"]
             op_str = condition.get("operator", "==")
@@ -470,74 +443,69 @@ def print_evaluation(result: EvaluationResult) -> None:
         print(f"  Hjemmel: TEK17 {result.tek17_ref}")
     print("=" * 60)
     p = result.parameters
-    print(f"  Brannklasse: {p.get('brannklasse', '?')} | "
-          f"Risikoklasse: {p.get('risikoklasse', '?')} | "
-          f"Konsekvensklasse: {p.get('konsekvensklasse', '?')}")
+    print(f"  BKL: {p.get('brannklasse', '?')} | "
+          f"RK: {p.get('risikoklasse', '?')} | "
+          f"CC: {p.get('konsekvensklasse', '?')} | "
+          f"Heis: {'ja' if p.get('krav_om_heis') else 'nei'}")
     print()
 
     current_chapter = None
+    applicable_count = 0
+    total_count = 0
+
     for section in result.sections:
-        # Chapter header
+        total_count += 1
         chapter = section.section_id.split("-")[0]
         if chapter != current_chapter:
             current_chapter = chapter
-            chap_title = _get_chapter_title(result, int(chapter))
+            chap_title = _CHAPTER_TITLES.get(int(chapter), f"Kapittel {chapter}")
             print(f"\n  KAP {chapter}: {chap_title.upper()}")
 
-        # Section line
         if not section.applies:
-            print(f"  ✗ §{section.section_id}  {section.title} — GJELDER IKKE")
+            note = ""
+            if section.gate_note:
+                note = f" — {section.gate_note}"
+            elif section.scope is None:
+                note = " — profil-unntak"
+            print(f"  ✗ §{section.section_id}  {section.title}{note}")
             continue
 
+        applicable_count += 1
         scope_note = ""
         if section.scope and section.scope not in ("full",):
             scope_note = f" [{section.scope}]"
         print(f"  ☐ §{section.section_id}  {section.title}{scope_note}")
 
-        # Requirements
-        for req in section.requirements:
-            if not req.applies:
-                print(f"      ✗ {req.description} — gjelder ikke")
-                continue
-            val = f": {req.value}" if req.value else ""
-            pa = " (preakseptert)" if req.preakseptert else ""
-            print(f"      → {req.description}{val}{pa}")
-            if req.note:
-                print(f"        NB: {req.note}")
-
+    print()
+    print(f"  Gjeldende: {applicable_count}/{total_count} seksjoner")
     print()
     print(result.summary())
 
 
-def _get_chapter_title(result: EvaluationResult, chapter: int) -> str:
-    """Get chapter title from evaluation context."""
-    # Titles for all TEK17 chapters
-    titles = {
-        1: "Felles bestemmelser",
-        2: "Dokumentasjon for oppfyllelse av krav",
-        3: "Dokumentasjon av byggevarer",
-        4: "Dokumentasjon for forvaltning, drift og vedlikehold",
-        5: "Grad av utnytting",
-        6: "Beregnings- og måleregler",
-        7: "Sikkerhet mot naturpåkjenninger",
-        8: "Opparbeidet uteareal",
-        9: "Ytre miljø",
-        10: "Konstruksjonssikkerhet",
-        11: "Sikkerhet ved brann",
-        12: "Planløsning og bygningsdeler i byggverk",
-        13: "Inneklima og helse",
-        14: "Energi",
-        15: "Installasjoner og anlegg",
-        16: "Sikkerhetskontroll av heis",
-        17: "Klima og livsløp",
-    }
-    return titles.get(chapter, f"Kapittel {chapter}")
+_CHAPTER_TITLES = {
+    1: "Felles bestemmelser",
+    2: "Dokumentasjon for oppfyllelse av krav",
+    3: "Dokumentasjon av byggevarer",
+    4: "Dokumentasjon for forvaltning, drift og vedlikehold",
+    5: "Grad av utnytting",
+    6: "Beregnings- og måleregler",
+    7: "Sikkerhet mot naturpåkjenninger",
+    8: "Opparbeidet uteareal",
+    9: "Ytre miljø",
+    10: "Konstruksjonssikkerhet",
+    11: "Sikkerhet ved brann",
+    12: "Planløsning og bygningsdeler i byggverk",
+    13: "Inneklima og helse",
+    14: "Energi",
+    15: "Installasjoner og anlegg",
+    16: "Sikkerhetskontroll av heis",
+    17: "Klima og livsløp",
+}
 
 
 if __name__ == "__main__":
     import sys
 
-    # Quick demo
     engine = TEK17Engine()
 
     if len(sys.argv) > 1:

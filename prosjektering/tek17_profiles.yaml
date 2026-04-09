@@ -64,6 +64,35 @@ parameter_derivation:
         value: "CC3"
       - default: "CC2"
 
+  energikategori:
+    description: "Bygningskategori for energikrav etter TEK17 §14-2"
+    source: user_input
+    hint_from_brukskategori:
+      1: ["smaahus", "boligblokk"]
+      2: ["kontorbygning", "forretningsbygning"]
+      3: ["kulturbygning", "idrettsbygning", "barnehage", "skolebygning", "universitet_hoeyskole"]
+      4: ["kulturbygning", "idrettsbygning"]
+      5: ["hotellbygning"]
+      6: ["sykehus", "sykehjem"]
+    energirammer_kwh_per_m2:
+      smaahus: "100 + 1600/m2"
+      boligblokk: 95
+      barnehage: 135
+      kontorbygning: 115
+      skolebygning: 110
+      universitet_hoeyskole: 125
+      sykehus: 225
+      sykehjem: 195
+      hotellbygning: 170
+      idrettsbygning: 145
+      forretningsbygning: 180
+      kulturbygning: 130
+      lett_industri: 140
+    note: >
+      Sykehus/sykehjem/lett_industri har høyere rammer (265/230/160)
+      der varmegjenvinning medfører smitterisiko. Småhus-formelen
+      varierer med oppvarmet BRA (f.eks. 180 m² → 109 kWh/m²).
+
 # ──────────────────────────────────────────────────────────────
 # Applicability-profiler
 # Basert på TEK17 §1-2 sine kategorier + tiltakstypens natur
@@ -229,15 +258,35 @@ profiles:
           value: true
     applicable_chapters: all
     excluded_sections:
-      - "12-2"   # tilgjengelig boenhet
-      - "12-9"   # bad og toalett
-      - "12-10"  # bod (annet ledd)
-      - "13-5"   # radon (annet og tredje ledd)
-      - "13-8"   # utsyn
-      - "14-2"   # energikrav
-      - "14-3"   # minimumsnivå energi
-      - "14-4"   # energiforsyning
-      - "14-5"   # unntak energi
+      - "12-2"   # tilgjengelig boenhet — helt unntatt
+      - "12-9"   # bad og toalett — helt unntatt
+      - "13-8"   # utsyn — helt unntatt
+      - "14-2"   # energikrav — helt unntatt
+      - "14-3"   # minimumsnivå energi — helt unntatt
+      - "14-4"   # energiforsyning — helt unntatt
+      - "14-5"   # unntak energi — helt unntatt
+    partial_excluded_sections:
+      "12-10": "annet ledd"         # bod — kun annet ledd unntatt, første ledd gjelder
+      "13-5": "annet og tredje ledd" # radon — kun annet og tredje ledd unntatt, første ledd gjelder
+
+  # --- PROFIL: Studentbolig (§1-2(6)+(7)) ---
+  studentbolig:
+    description: >
+      Studentboliger med tilsagn om tilskudd (§1-2(6)) eller
+      tinglyst heftelse for 20 års studentutleie (§1-2(7)).
+      20% av boenhetene skal oppfylle krav om tilgjengelig boenhet.
+    tek17_ref: "§1-2(6)+(7)"
+    applicable_chapters: all
+    modifiers:
+      tilgjengelig_boenhet_andel: 0.20
+      sections_with_reduced_scope:
+        "12-7": "fjerde ledd — 20% av boenheter"
+        "12-8": "første ledd — 20% av boenheter"
+        "12-9": "første ledd — 20% + besøkstoalett per etasje med heis"
+        "12-11": "tredje ledd — 20% av boenheter"
+        "12-18": "tredje ledd — 20% av boenheter"
+    excluded_sections:
+      - "12-10"  # annet ledd (bod) — gjelder ikke for studentbolig
 
   # --- PROFIL: Riving ---
   riving:
@@ -262,6 +311,14 @@ profiles:
     notes: >
       Applicability avhenger av arbeidets art. Engine evaluerer
       basert på tiltakstype-subkategori.
+
+  # --- PROFIL: Husvære for seterbruk/reindrift/skogsdrift (§1-2(3)) ---
+  seterbruk:
+    description: >
+      Husvære for seterbruk, reindrift eller skogsdrift.
+      Samme krav som frittliggende småbygg/fritidsbolig (§1-2(2)).
+    tek17_ref: "§1-2(3)"
+    inherits: smaabygg_fritidsbolig
 
   # --- PROFIL: Eiendom ---
   eiendom:
@@ -351,6 +408,15 @@ tiltakstype_mapping:
   antenne: konstruksjon_anlegg
   midlertidig: midlertidig_bygning
   mindre_tiltak: innvendig
+
+  # Seterbruk/reindrift
+  husvaere_seterbruk: seterbruk
+  husvaere_reindrift: seterbruk
+  husvaere_skogsdrift: seterbruk
+
+  # Studentbolig
+  studentbolig_tilskudd: studentbolig
+  studentbolig_tinglyst: studentbolig
 
   # Eiendom
   grunneiendom: eiendom
