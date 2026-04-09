@@ -153,6 +153,56 @@ section_gates:
     note: "Heis: publikum/arbeid 2+ etasjer, eller boenhet 3+ etasjer"
 
   # ── Kap 13: Inneklima og helse ──────────────────────────────
+  #
+  # Verifisert 2026-04-09 (Chat 4, Fase 1.5).
+  # Les alle 16 §§ i lovtekst + DiBK-veiledning.
+  #
+  # PORTER: Kun §13-2 og §13-3 har seksjonsporter.
+  #   §13-2 og §13-3 er gjensidig eksklusive (bolig vs. publikum/arbeid).
+  #   Alle andre §§ (13-1, 13-4 til 13-16) gjelder ALLTID.
+  #
+  # §13-5 RADON: Ingen port. Loven sier «bygning med rom for varig
+  #   opphold» — IKKE boenhet-spesifikt. Gjelder alle byggtyper.
+  #   Ledd 3-unntaket (pilarer, kryperom, ventilert grunnplan) er en
+  #   dokumentasjons-/prosjekteringsbeslutning (Lag 3), ikke en port.
+  #
+  # §13-6 ledd 4 (taleoverføring), §13-7 ledd 3 (dagslys-unntak),
+  # §13-8 ledd 2 (utsyn-unntak): Gjelder publikum/arbeid.
+  #   Disse er ledd-betingelser INNENFOR seksjoner som gjelder
+  #   alltid → Lag 3, ikke porter.
+  #
+  # LAG 3 STYRINGSPARAMETRE:
+  #   Hovedakse: bygningsbruk (bolig vs. publikum/arbeid) via brukskategori
+  #   Sekundærakse: romtype (driver ventilasjonskrav per rom)
+  #
+  #   §13-2 (bolig) romtype-krav:
+  #     soverom:   26 m³/h per sengeplass
+  #     boenhet:   1.2 m³/h per m² gulvareal (gjennomsnitt)
+  #     ikke-varig-opphold: 0.7 m³/h per m² gulvareal
+  #     kjøkken:   avtrekk 36/108 m³/h (grunn/forsert)
+  #     bad:       avtrekk 54/108 m³/h
+  #     toalett:   avtrekk 36/36 m³/h
+  #     vaskerom:  avtrekk 36/72 m³/h
+  #
+  #   §13-3 (publikum/arbeid) personbelastning per arealtype:
+  #     kontorbygning:  15 m²/person → 26 m³/h per person
+  #     salgslokaler:   2.0 m²/person
+  #     undervisning:   2.0 m²/person
+  #     forsamling:     0.6 m²/person (uten faste plasser)
+  #     ståplasser:     0.3 m²/person
+  #     servering:      1.4 m²/person
+  #     materialbelastning: 2.5 m³/h per m² (i bruk), 0.7 (ikke i bruk)
+  #     avtrekk bad/dusj: 54 m³/h per dusj
+  #     avtrekk toalett:  36 m³/h per toalettstol/urinal
+  #     avtrekk heissjakt: 30 m³/h per m²
+  #     avtrekk kjeller:   2.5 m³/h per m²
+  #     avtrekk garasje:   3-6 m³/h per m² (lang-/korttid)
+  #
+  #   §13-4: aktivitetsgruppe (lett/middels/tungt) → temperaturområde
+  #   §13-5: grunnforhold (radonfare) → tiltak
+  #   §13-6: bygningstype → lydklasse C (NS 8175:2012)
+  #   §13-7: romtype → dagslysfaktor 2.0% / glasareal-formel
+  #
 
   "13-2":
     gate:
