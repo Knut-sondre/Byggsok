@@ -17,6 +17,15 @@ Byggesaksforskriften (SAK10) og Byggteknisk forskrift (TEK17).
 > All merge og PR-er skal bruke `claude/claude-md-mlggpmni6yvbnv90-NmAkK` som base.
 > Sjekk alltid `git branch -r` og `git remote show origin` før merge-operasjoner.
 
+> **SEPARASJON: Byggsok vs. Prosjektering.** Alt arbeid knyttet til
+> TEK17-prosjektering (tiltakstype-klassifisering, applicability-regler,
+> kravresolusjon, sjekkpunkt-generering) tilhører `prosjektering/`-modulen.
+> Denne logikken skal **ALDRI** blandes inn i `byggsok/`-modulen (hypergraf,
+> classifier, spørsmål-svar). De to systemene deler underliggende data
+> (`data/forskrift/`, `data/lovdata_cache/`, `data/veiledning/`) men har
+> separat forretningslogikk. Kobling mellom dem skjer kun eksplisitt og
+> brukerutløst — aldri implisitt.
+
 ### Oppstart — les disse filene først
 
 Når du starter en ny sesjon, les alltid:

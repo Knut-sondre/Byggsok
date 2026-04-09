@@ -1,0 +1,465 @@
+# TEK17 Applicability Rules — Betingelsesregler per seksjon
+# =========================================================
+#
+# Definerer PARAMETERAVHENGIGE krav for TEK17-seksjoner.
+# Brukes av engine.py sammen med tek17_profiles.yaml.
+#
+# Flyt:
+#   1. tek17_profiles.yaml → bestemmer HVILKE seksjoner som gjelder
+#   2. denne filen → bestemmer HVA som kreves innenfor gjeldende seksjoner
+#
+# Betingelsessyntaks:
+#   condition: "parameter operator value [AND/OR ...]"
+#   Operatorer: ==, !=, <, <=, >, >=, in
+#
+# Status: POC — kapittel 11 (brann) implementert.
+# TODO: kapittel 12, 13, 14, 15 etc.
+
+# ──────────────────────────────────────────────────────────────
+# Tabeller — brukes av regler via lookup
+# ──────────────────────────────────────────────────────────────
+
+tables:
+
+  risikoklasse:
+    description: "TEK17 §11-2 tabell 1 — Risikoklasser"
+    source: "TEK17 §11-2"
+    axes: [brukskategori]
+    values:
+      # brukskategori → risikoklasse
+      1: 4   # bolig
+      2: 2   # kontor/forretning
+      3: 3   # forsamlingslokale (< 150 pers)
+      4: 5   # forsamlingslokale (≥ 150 pers)
+      5: 6   # overnattingssted (hotell etc.)
+      6: 6   # sykehus, fengsel, pleieinstit.
+
+  brannklasse:
+    description: "TEK17 §11-3 tabell 1 — Brannklasser"
+    source: "TEK17 §11-3"
+    axes: [risikoklasse, etasjer, bra_per_brannseksjon]
+    rules:
+      # BKL 1
+      - condition: "risikoklasse <= 4 AND etasjer <= 2 AND bra_per_brannseksjon <= 800"
+        value: 1
+      - condition: "risikoklasse in [1, 2] AND etasjer == 1 AND bra_per_brannseksjon <= 1200"
+        value: 1
+      # BKL 2
+      - condition: "risikoklasse <= 4 AND etasjer <= 4"
+        value: 2
+      - condition: "risikoklasse in [5, 6] AND etasjer <= 2"
+        value: 2
+      # BKL 3
+      - condition: "risikoklasse <= 4 AND etasjer >= 5"
+        value: 3
+      - condition: "risikoklasse in [5, 6] AND etasjer >= 3"
+        value: 3
+      # BKL 4 — krever brannteknisk analyse
+      - condition: "etasjer > 16"
+        value: 4
+        note: "Krever brannteknisk analyse"
+
+# ──────────────────────────────────────────────────────────────
+# Kapittel 11: Sikkerhet ved brann
+# ──────────────────────────────────────────────────────────────
+
+sections:
+
+  "11-1":
+    title: "Sikkerhet ved brann"
+    type: funksjonskrav
+    applies_to: all_construction
+    summary: >
+      Overordnet funksjonskrav: byggverk skal prosjekteres og
+      utføres slik at det er tilfredsstillende sikkerhet ved brann.
+    requirements:
+      - id: "11-1-brannstrategi"
+        description: "Det skal utarbeides brannstrategi/brannkonsept"
+        applies_when: always
+        note: "Brannkonsept er alltid påkrevd, uavhengig av brannklasse"
+
+  "11-2":
+    title: "Risikoklasser"
+    type: klassifisering
+    applies_to: all_construction
+    role: parameter_source
+    outputs: [risikoklasse]
+    summary: >
+      Byggverk skal deles inn i risikoklasser. Risikoklassen
+      bestemmes av brukskategori.
+    requirements:
+      - id: "11-2-klassifisering"
+        description: "Bestem risikoklasse basert på brukskategori"
+        lookup: tables.risikoklasse
+        output_parameter: risikoklasse
+
+  "11-3":
+    title: "Brannklasser"
+    type: klassifisering
+    applies_to: all_construction
+    role: parameter_source
+    outputs: [brannklasse]
+    depends_on: [risikoklasse]
+    summary: >
+      Byggverk skal deles inn i brannklasser. Brannklassen
+      bestemmes av risikoklasse, antall etasjer og areal.
+    requirements:
+      - id: "11-3-klassifisering"
+        description: "Bestem brannklasse basert på risikoklasse, etasjer og areal"
+        lookup: tables.brannklasse
+        output_parameter: brannklasse
+
+  "11-4":
+    title: "Bæreevne og stabilitet"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse]
+    summary: >
+      Bærende hovedsystem og sekundære bærende bygningsdeler
+      skal ha brannmotstand som angitt i tabell.
+    requirements:
+      - id: "11-4-baerende-hovedsystem"
+        description: "Brannmotstand bærende hovedsystem"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "R 30 / REI 30"
+              preakseptert: true
+            2:
+              value: "R 60 / REI 60"
+              preakseptert: true
+            3:
+              value: "R 90 / REI 90"
+              preakseptert: true
+            4:
+              value: "Brannteknisk analyse påkrevd"
+              preakseptert: false
+      - id: "11-4-sekundaer"
+        description: "Brannmotstand sekundære bærende deler"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "Ingen krav (kan brenne uten å true hovedsystem)"
+              note: "Gjelder etasjeskillere, trapper etc. som ikke er del av hovedbæresystem"
+            2:
+              value: "R 30 / REI 30"
+              preakseptert: true
+            3:
+              value: "R 60 / REI 60"
+              preakseptert: true
+            4:
+              value: "Brannteknisk analyse påkrevd"
+              preakseptert: false
+
+  "11-5":
+    title: "Sikkerhet ved eksplosjon"
+    type: ytelseskrav
+    applies_to: all_construction
+    summary: >
+      Byggverk hvor det brukes, oppbevares eller kan oppstå
+      eksplosiv atmosfære skal ha tilstrekkelig sikkerhet
+      mot eksplosjon.
+    requirements:
+      - id: "11-5-eksplosjonsfare"
+        description: "Vurder eksplosjonsfare"
+        applies_when:
+          parameter: har_eksplosjonsfare
+          operator: "=="
+          value: true
+        note: "Gjelder garasjer, rom med gassanlegg, industribygg med eksplosiv atmosfære"
+
+  "11-6":
+    title: "Tiltak mot brannspredning mellom byggverk"
+    type: ytelseskrav
+    applies_to: all_construction
+    summary: >
+      Byggverk skal plasseres og utformes slik at brannspredning
+      til andre byggverk forebygges.
+    requirements:
+      - id: "11-6-avstand"
+        description: "Avstand mellom byggverk eller brannteknisk tiltak"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "≥ 8 m innbyrdes avstand, eller EI 30 yttervegg"
+              preakseptert: true
+            2:
+              value: "≥ 8 m innbyrdes avstand, eller EI 60 yttervegg"
+              preakseptert: true
+            3:
+              value: "≥ 8 m innbyrdes avstand, eller EI 90 yttervegg"
+              preakseptert: true
+        note: "Alternativt kan brannseksjonering brukes"
+
+  "11-7":
+    title: "Brannseksjoner"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse, risikoklasse]
+    summary: >
+      Store byggverk skal deles i brannseksjoner for å begrense
+      omfanget av en brann.
+    requirements:
+      - id: "11-7-seksjonering"
+        description: "Maksimalt areal per brannseksjon"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "1800 m² (bolig) / 1200 m² (øvrig rk1-4)"
+              preakseptert: true
+            2:
+              value: "800 m²"
+              preakseptert: true
+            3:
+              value: "800 m²"
+              preakseptert: true
+        note: "Kan økes med sprinkler (dobling av areal)"
+
+  "11-8":
+    title: "Brannceller"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse]
+    summary: >
+      Byggverk skal deles opp i brannceller. Branncellene skal
+      være slik utformet at brann og røyk ikke spres til andre
+      brannceller i den tid som kreves for rømning.
+    requirements:
+      - id: "11-8-cellebegrensning"
+        description: "Brannmotstand branncelleskillende konstruksjon"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "EI 30"
+              preakseptert: true
+            2:
+              value: "EI 60"
+              preakseptert: true
+            3:
+              value: "EI 60 (horisontalt), EI 90 (vertikalt/trapperom)"
+              preakseptert: true
+      - id: "11-8-bolig-branncelleprinsipp"
+        description: "Hver boenhet skal være egen branncelle"
+        applies_when:
+          parameter: brukskategori
+          operator: "=="
+          value: 1
+      - id: "11-8-rom-branncelleprinsipp"
+        description: "Rom med ulik risiko skal være egne brannceller"
+        applies_when: always
+        note: "Teknisk rom, garasje, lager etc. = egen branncelle"
+
+  "11-9":
+    title: "Materialer og produkters egenskaper ved brann"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse]
+    summary: >
+      Materialer og produkter skal ha egenskaper som ikke gir
+      uakseptable bidrag til brannutviklingen.
+    requirements:
+      - id: "11-9-kledning"
+        description: "Krav til innvendig kledning/overflate"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "K2 10 B-s1,d0 (rømningsvei), D-s2,d0 (øvrig)"
+              preakseptert: true
+            2:
+              value: "K2 10 B-s1,d0 (rømningsvei), D-s2,d0 (øvrig)"
+              preakseptert: true
+            3:
+              value: "K2 10 A2-s1,d0 (rømningsvei), B-s1,d0 (øvrig)"
+              preakseptert: true
+
+  "11-10":
+    title: "Tekniske installasjoner"
+    type: ytelseskrav
+    applies_to: all_construction
+    summary: >
+      Tekniske installasjoner skal prosjekteres og utføres slik
+      at de ikke vesentlig øker faren for brannspredning.
+    requirements:
+      - id: "11-10-gjennomforinger"
+        description: "Gjennomføringer i branncelleskillende konstruksjoner"
+        applies_when: always
+        value: "Branntettes til samme klasse som konstruksjonen"
+      - id: "11-10-ventilasjonsanlegg"
+        description: "Ventilasjonsanlegg — spjeld/tiltak"
+        applies_when: always
+        value: "Brannspjeld eller separate anlegg per branncelle"
+
+  "11-11":
+    title: "Generelle krav om rømning og redning"
+    type: funksjonskrav
+    applies_to: all_construction
+    summary: >
+      Byggverk skal ha tilfredsstillende mulighet for rømning
+      og redning ved brann.
+    requirements:
+      - id: "11-11-to-utganger"
+        description: "Minst to uavhengige rømningsveier"
+        applies_when:
+          any:
+            - parameter: etasjer
+              operator: ">="
+              value: 2
+            - parameter: brukskategori
+              operator: ">="
+              value: 3
+        note: "Enebolig i 1 etasje kan ha én rømningsvei med vindu som alternativ"
+      - id: "11-11-avstand"
+        description: "Maksimal avstand til nærmeste utgang"
+        parameter_dependent:
+          risikoklasse:
+            1: { value: "50 m" }
+            2: { value: "30 m" }
+            3: { value: "30 m" }
+            4: { value: "25 m" }
+            5: { value: "25 m" }
+            6: { value: "15 m" }
+
+  "11-12":
+    title: "Tiltak for å påvirke rømnings- og redningstider"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse, risikoklasse]
+    summary: >
+      Tiltak som ledesystem, nødlys, brannalarmanlegg og
+      automatisk slokkeanlegg.
+    requirements:
+      - id: "11-12-brannalarm"
+        description: "Brannalarmanlegg"
+        parameter_dependent:
+          brannklasse:
+            1:
+              value: "Røykvarslere i hver etasje (bolig)"
+              preakseptert: true
+            2:
+              value: "Brannalarmanlegg kategori 2 (rk 2-4)"
+              preakseptert: true
+            3:
+              value: "Brannalarmanlegg kategori 1"
+              preakseptert: true
+      - id: "11-12-sprinkler"
+        description: "Automatisk slokkeanlegg (sprinkler)"
+        applies_when:
+          any:
+            - parameter: risikoklasse
+              operator: ">="
+              value: 6
+            - all:
+                - parameter: brannklasse
+                  operator: ">="
+                  value: 3
+                - parameter: bra
+                  operator: ">"
+                  value: 800
+        note: "Kan halvere mange andre krav (kledning, seksjonering)"
+      - id: "11-12-ledesystem"
+        description: "Ledesystem for rømning"
+        applies_when:
+          parameter: brukskategori
+          operator: ">="
+          value: 2
+        note: "Gjelder ikke enebolig/tomannsbolig (brukskategori 1)"
+
+  "11-13":
+    title: "Utgang fra branncelle"
+    type: ytelseskrav
+    applies_to: all_construction
+    summary: >
+      Utgang fra branncelle skal lede til sikkert sted
+      (rømningsvei, terreng eller annen branncelle).
+    requirements:
+      - id: "11-13-bredde"
+        description: "Fri bredde dør i rømningsvei"
+        parameter_dependent:
+          brukskategori:
+            1: { value: "≥ 0.9 m (bolig)" }
+            default: { value: "≥ 1.0 m (publikum/arbeid)" }
+
+  "11-14":
+    title: "Rømningsvei"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse]
+    summary: >
+      Rømningsvei skal være egen branncelle. Trapp i rømningsvei
+      skal føre til sikkert sted.
+    requirements:
+      - id: "11-14-trapperom"
+        description: "Trapperom som egen branncelle"
+        applies_when:
+          parameter: etasjer
+          operator: ">="
+          value: 2
+        parameter_dependent:
+          brannklasse:
+            1: { value: "EI 30 vegger, B-s1,d0 overflater" }
+            2: { value: "EI 60 vegger, B-s1,d0 overflater" }
+            3: { value: "EI 60 vegger, A2-s1,d0 overflater, trykkavlastning" }
+      - id: "11-14-bredde"
+        description: "Fri bredde i rømningsvei"
+        value: "≥ 1.0 m (generelt), ≥ 1.2 m (> 150 personer)"
+
+  "11-15":
+    title: "Tilrettelegging for redning av husdyr"
+    type: ytelseskrav
+    applies_when:
+      parameter: har_husdyr
+      operator: "=="
+      value: true
+    summary: >
+      Gjelder driftsbygninger for husdyr. Redningsplan og
+      rømningsåpninger for dyr.
+
+  "11-16":
+    title: "Tilrettelegging for manuell slokking"
+    type: ytelseskrav
+    applies_to: all_construction
+    summary: >
+      Byggverk skal ha manuelt slokkeutstyr tilpasset risikoen.
+    requirements:
+      - id: "11-16-slokkeutstyr"
+        description: "Manuelt slokkeutstyr"
+        parameter_dependent:
+          brukskategori:
+            1:
+              value: "Brannslange eller husbrannslange + håndslokker per etasje"
+              preakseptert: true
+            default:
+              value: "Brannslange per 25 m + håndslokker"
+              preakseptert: true
+
+  "11-17":
+    title: "Tilrettelegging for rednings- og slokkemannskap"
+    type: ytelseskrav
+    applies_to: all_construction
+    depends_on: [brannklasse]
+    summary: >
+      Byggverk skal ha tilrettelegging for brannvesenets arbeid,
+      herunder oppstillingsplass, angrepsvei og brannkum.
+    requirements:
+      - id: "11-17-oppstillingsplass"
+        description: "Oppstillingsplass for brannvesenets stigebil"
+        applies_when:
+          any:
+            - parameter: etasjer
+              operator: ">="
+              value: 5
+            - all:
+                - parameter: brannklasse
+                  operator: ">="
+                  value: 3
+                - parameter: etasjer
+                  operator: ">="
+                  value: 3
+      - id: "11-17-brannkum"
+        description: "Brannkum / tilstrekkelig slokkevannsforsyning"
+        applies_when: always
+        parameter_dependent:
+          brannklasse:
+            1: { value: "Vannuttak innen 100 m" }
+            2: { value: "Brannkum innen 100 m, kapasitet ≥ 20 l/s" }
+            3: { value: "Brannkum innen 50 m, kapasitet ≥ 50 l/s" }

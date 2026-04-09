@@ -1,0 +1,359 @@
+# TEK17 Prosjekteringsprofiler
+# ============================
+#
+# Mapper DiBK-tiltakstyper til applicability-profiler.
+# Profilene definerer hvilke TEK17-kapitler/seksjoner som gjelder,
+# basert på TEK17 §1-2 og tiltakstypens natur.
+#
+# Hierarki:
+#   tiltakstype → profil → applicable_chapters + §1-2 unntak
+#   + prosjektparametere → section-level betingelser (tek17_applicability.yaml)
+
+# ──────────────────────────────────────────────────────────────
+# Parameterderivering
+# Utleder tekniske parametere fra brukerinput.
+# Rekkefølge er viktig — noen parametere avhenger av andre.
+# ──────────────────────────────────────────────────────────────
+
+parameter_derivation:
+  brukskategori:
+    description: "Bygningens brukskategori (1-6) etter TEK17 §11-2 tabell 1"
+    source: user_input
+    mapping:
+      bolig: 1
+      kontor: 2
+      forsamling_liten: 3   # < 150 personer
+      forsamling_stor: 4    # ≥ 150 personer
+      overnattingssted: 5   # hotell, pensjonat
+      sykehus_fengsel: 6    # pleieinstitusjoner, fengsler
+
+  risikoklasse:
+    description: "Risikoklasse (1-6) etter TEK17 §11-2 tabell 1"
+    depends_on: [brukskategori]
+    lookup:
+      1: 4   # bolig → rk4 (overnatting, lite brannkjennskap)
+      2: 2   # kontor → rk2 (dagbruk, brannkjennskap)
+      3: 3   # forsamling liten → rk3
+      4: 5   # forsamling stor → rk5
+      5: 6   # overnattingssted → rk6
+      6: 6   # sykehus/fengsel → rk6
+
+  brannklasse:
+    description: "Brannklasse (1-4) etter TEK17 §11-3"
+    depends_on: [risikoklasse, etasjer, bra]
+    rules:
+      - condition: "risikoklasse <= 4 AND etasjer <= 2 AND bra <= 800"
+        value: 1
+      - condition: "risikoklasse <= 4 AND etasjer <= 4"
+        value: 2
+      - condition: "risikoklasse >= 5 AND etasjer <= 2"
+        value: 2
+      - condition: "risikoklasse <= 4 AND etasjer >= 5"
+        value: 3
+      - condition: "risikoklasse >= 5 AND etasjer >= 3"
+        value: 3
+      # BKL4 krever spesiell vurdering (> 16 etasjer etc.)
+
+  konsekvensklasse:
+    description: "Konsekvensklasse (CC1-CC3) etter NS-EN 1990"
+    depends_on: [brukskategori, etasjer]
+    rules:
+      - condition: "brukskategori == 1 AND etasjer <= 2"
+        value: "CC2"
+      - condition: "brukskategori >= 3"
+        value: "CC3"
+      - default: "CC2"
+
+# ──────────────────────────────────────────────────────────────
+# Applicability-profiler
+# Basert på TEK17 §1-2 sine kategorier + tiltakstypens natur
+# ──────────────────────────────────────────────────────────────
+
+profiles:
+
+  # --- PROFIL: Standard nybygg (full TEK17) ---
+  standard:
+    description: >
+      Nytt byggverk der hele TEK17 gjelder. Dette er standardprofilen
+      for alle ordinære byggeprosjekter som ikke faller inn under
+      særreglene i §1-2.
+    tek17_ref: null  # ingen unntak
+    applicable_chapters: all  # kapittel 1-17
+    excluded_sections: []
+
+  # --- PROFIL: Driftsbygning i landbruket (§1-2(1)) ---
+  driftsbygning:
+    description: >
+      Driftsbygninger i landbruket og tilsvarende bygninger for
+      husdyr utenom landbruket. Betydelig forenklet kravbilde,
+      spesielt for kap 8, 12 og 13.
+    tek17_ref: "§1-2(1)"
+    applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15, 16, 17]
+    partial_chapters:
+      8:
+        included_sections:
+          "8-1": full
+          "8-4": "første ledd"
+      12:
+        included_sections:
+          "12-1": "første ledd"
+          "12-4": "første ledd"
+          "12-5": full
+          "12-6": "første til fjerde ledd"
+          "12-7": "første ledd"
+          "12-13": "første ledd og annet ledd bokstav a og d"
+          "12-14": "første ledd og femte ledd bokstav b"
+          "12-15": full
+          "12-16": "første ledd"
+          "12-17": full
+          "12-18": "første og annet ledd"
+      13:
+        included_sections:
+          "13-1": "første ledd"
+          "13-6": "første ledd første punktum og tredje ledd"
+          "13-7": full
+          "13-9": full
+          "13-10": full
+          "13-11": full
+          "13-12": full
+          "13-13": full
+          "13-14": full
+          "13-15": full
+          "13-16": full
+    excluded_sections:
+      - "14-4"  # energiforsyning
+
+  # --- PROFIL: Småbygg ≤30 m² / fritidsbolig (§1-2(2)) ---
+  smaabygg_fritidsbolig:
+    description: >
+      Frittliggende boligbygning inntil 30 m² BRA med én boenhet i
+      én etasje uten kjeller (maks 4,5 m høyde) og fritidsbolig med
+      én boenhet. Forenklet kap 8, 12 og 13.
+    tek17_ref: "§1-2(2)"
+    conditions:
+      any:
+        - all:
+            - parameter: bra
+              operator: "<="
+              value: 30
+            - parameter: boenheter
+              operator: "=="
+              value: 1
+            - parameter: etasjer
+              operator: "=="
+              value: 1
+            - parameter: har_kjeller
+              operator: "=="
+              value: false
+            - parameter: bygningshoyde
+              operator: "<="
+              value: 4.5
+        - parameter: er_fritidsbolig
+          operator: "=="
+          value: true
+    applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15, 16, 17]
+    partial_chapters:
+      8:
+        included_sections:
+          "8-1": full
+          "8-3": full
+          "8-8": "fjerde og femte ledd"
+      12:
+        included_sections:
+          "12-1": "første ledd"
+          "12-5": full
+          "12-7": "første ledd og annet ledd bokstav c og d"
+          "12-11": "første og annet ledd"
+          "12-13": "første ledd og annet ledd bokstav d"
+          "12-14": "første ledd bokstav a til d og femte ledd bokstav b"
+          "12-15": full
+          "12-17": full
+      13:
+        included_sections:
+          "13-1": "første ledd"
+          "13-4": full
+          "13-5": full
+          "13-7": full
+          "13-9": full
+          "13-10": full
+          "13-11": full
+          "13-12": full
+          "13-13": full
+          "13-14": full
+          "13-15": full
+          "13-16": full
+
+  # --- PROFIL: Konstruksjoner og anlegg (§1-2(4)) ---
+  konstruksjon_anlegg:
+    description: >
+      Permanente og midlertidige konstruksjoner og anlegg. Kap 8,
+      12, 13 og 14 gjelder «så langt de passer».
+    tek17_ref: "§1-2(4)"
+    applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16, 17]
+    conditional_chapters:
+      8: "så langt det passer"
+      12: "så langt det passer"
+      13: "så langt det passer"
+      14: "så langt det passer"
+
+  # --- PROFIL: Midlertidige bygninger (§1-2(5)) ---
+  midlertidig_bygning:
+    description: >
+      Midlertidige bygninger. Kap 8, 12 og 13 gjelder «så langt de
+      passer». I kap 14 gjelder kun §14-3.
+    tek17_ref: "§1-2(5)"
+    applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 15, 16, 17]
+    conditional_chapters:
+      8: "så langt det passer"
+      12: "så langt det passer"
+      13: "så langt det passer"
+    partial_chapters:
+      14:
+        included_sections:
+          "14-3": full
+
+  # --- PROFIL: Bruksendring tilleggsdel/hoveddel (§1-2(8)) ---
+  bruksendring_tilleggsdel:
+    description: >
+      Bruksendring fra tilleggsdel til hoveddel eller omvendt innenfor
+      en boenhet. Gjelder kun rom med direkte kontakt til hoveddel, og
+      kun bolig omsøkt før 1. juli 2011.
+    tek17_ref: "§1-2(8)"
+    conditions:
+      all:
+        - parameter: omsøkt_dato
+          operator: "<"
+          value: "2011-07-01"
+        - parameter: rom_kontakt_hoveddel
+          operator: "=="
+          value: true
+    applicable_chapters: all
+    excluded_sections:
+      - "12-2"   # tilgjengelig boenhet
+      - "12-9"   # bad og toalett
+      - "12-10"  # bod (annet ledd)
+      - "13-5"   # radon (annet og tredje ledd)
+      - "13-8"   # utsyn
+      - "14-2"   # energikrav
+      - "14-3"   # minimumsnivå energi
+      - "14-4"   # energiforsyning
+      - "14-5"   # unntak energi
+
+  # --- PROFIL: Riving ---
+  riving:
+    description: >
+      Rivingsarbeider. TEK17 gjelder kun for sikkerhet under
+      gjennomføring og avfallshåndtering.
+    tek17_ref: null
+    applicable_chapters: [1, 9, 10]
+    notes: >
+      Kap 9 (avfallshåndtering) og kap 10 (sikkerhet) er relevante
+      for rivingsarbeidets gjennomføring.
+
+  # --- PROFIL: Innvendig arbeid ---
+  innvendig:
+    description: >
+      Innvendig arbeid (brannskille, lydskille, bærekonstruksjoner,
+      våtrom). Full TEK17 gjelder for berørte deler, men ikke
+      for eksisterende uberørte deler.
+    tek17_ref: null
+    applicable_chapters: all
+    scope: "berørte deler"
+    notes: >
+      Applicability avhenger av arbeidets art. Engine evaluerer
+      basert på tiltakstype-subkategori.
+
+  # --- PROFIL: Eiendom ---
+  eiendom:
+    description: >
+      Eiendomstiltak (fradeling, arealoverføring). TEK17 er ikke
+      relevant.
+    tek17_ref: null
+    applicable_chapters: []
+
+# ──────────────────────────────────────────────────────────────
+# Tiltakstype → profil-mapping
+# ──────────────────────────────────────────────────────────────
+
+tiltakstype_mapping:
+
+  # Nytt bygg
+  nybygg_bolig: standard
+  nybygg_over70: standard
+  nybygg_under70: standard  # NB: kan falle under smaabygg_fritidsbolig ved ≤30 m²
+  nybygg_blandet_formal: standard
+  mikrohus: smaabygg_fritidsbolig  # typisk ≤30 m²
+  driftsbygg_over1000: driftsbygning
+  driftsbygg_under1000: driftsbygning
+
+  # Tilbygg/påbygg/underbygg
+  tilbygg_over50: standard   # scope: tilbygget
+  tilbygg_under50: standard  # scope: tilbygget
+  pabygg: standard           # scope: påbygget
+  underbygg: standard        # scope: underbygget
+  driftsbygg_tilbygg_over1000: driftsbygning
+  driftsbygg_tilbygg_under1000: driftsbygning
+
+  # Fasade/endring
+  fasadeendring: innvendig   # berørte deler
+  bruksendring: standard     # krav etter ny bruk
+  tilleggsdel_hoveddel: bruksendring_tilleggsdel
+  endring_drift: innvendig
+  hovedombygging: standard   # full TEK17 for berørte deler
+  endring_bygg_annet: innvendig
+  endring_driftsbygg_over1000: driftsbygning
+  endring_driftsbygg_under1000: driftsbygning
+
+  # Boenhet
+  boenhet_oppdeling: standard
+  boenhet_sammenslaing: standard
+
+  # Riving
+  riving_helt: riving
+  riving_under70: riving
+  riving_tilbygg_under50: riving
+  riving_driftsbygg_under1000: riving
+  riving_deler: riving
+  riving_anlegg: riving
+
+  # Innvendig
+  innvendig_brannskille: innvendig
+  innvendig_lydskille: innvendig
+  innvendig_fundamenter: innvendig
+  innvendig_barekonstruksjon: innvendig
+  innvendig_vatrom: innvendig
+
+  # Teknisk installasjon
+  tekn_inst_ny: innvendig
+  tekn_inst_utvendig: innvendig
+  tekn_inst_innvendig: innvendig
+  tekn_inst_reparasjon: innvendig
+
+  # Anlegg
+  anlegg_veg: konstruksjon_anlegg
+  anlegg_parkering: konstruksjon_anlegg
+  anlegg_terreng: konstruksjon_anlegg
+  anlegg_konstruksjon: konstruksjon_anlegg
+  endring_anlegg: konstruksjon_anlegg
+  nytt_va_anlegg: konstruksjon_anlegg
+  endring_va_anlegg: konstruksjon_anlegg
+  nytt_off_veianlegg: konstruksjon_anlegg
+  endring_veianlegg: konstruksjon_anlegg
+
+  # Skilt/reklame
+  skilt_liten: konstruksjon_anlegg
+  skilt_stor: konstruksjon_anlegg
+  skilt_fasade_liten: konstruksjon_anlegg
+  skilt_fasade_stor: konstruksjon_anlegg
+
+  # Øvrig
+  innhegning: konstruksjon_anlegg
+  antenne: konstruksjon_anlegg
+  midlertidig: midlertidig_bygning
+  mindre_tiltak: innvendig
+
+  # Eiendom
+  grunneiendom: eiendom
+  anleggseiendom: eiendom
+  festegrunn: eiendom
+  arealoverfoering: eiendom
