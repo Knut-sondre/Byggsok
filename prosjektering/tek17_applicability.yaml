@@ -109,6 +109,50 @@ section_gates:
     note: "Utslippskrav til vedovner"
 
   # ── Kap 11: Sikkerhet ved brann ─────────────────────────────
+  #
+  # Verifisert 2026-04-09 mot full lovtekst + DiBK-veiledning.
+  #
+  # PORTER (2 av 17 §§ er betinget):
+  #   §11-5:  har_eksplosjonsfare — kun bygg med eksplosjonsrisiko
+  #   §11-15: har_husdyr — kun bygg beregnet for husdyrhold
+  #
+  # Alle andre §§ (11-1 til 11-4, 11-6 til 11-14, 11-16, 11-17)
+  # gjelder ALLTID når kap 11 gjelder. Begrunnelse:
+  #   §11-1:  Overordnet funksjonskrav
+  #   §11-2:  Risikoklassifisering (klassifisering, ikke betinget)
+  #   §11-3:  Brannklassifisering (klassifisering, ikke betinget)
+  #   §11-4:  Bæreevne — alle BKL har krav, VERDIEN varierer (Lag 3)
+  #   §11-6:  Brannspredning mellom byggverk — alltid relevant.
+  #           Ledd 7 (campingplass) er Lag 3-detalj, ikke port.
+  #   §11-7:  Brannseksjoner — alltid. Størrelsesfritak er Lag 3.
+  #   §11-8:  Brannceller — alltid
+  #   §11-9:  Materialkrav — alltid
+  #   §11-10: Tekniske installasjoner — alltid
+  #   §11-11: Rømning/redning — alltid
+  #   §11-12: Aktive tiltak — alltid. Alle bygg trenger minst
+  #           deteksjon/varsling (ledd 2). Sprinkler (ledd 1:
+  #           RK4+heis, RK6) og alarmkategori er Lag 3-verdier.
+  #   §11-13: Utgang fra branncelle — alltid
+  #   §11-14: Rømningsvei — alltid
+  #   §11-16: Manuell slokking — alltid
+  #   §11-17: Tilrettelegging for brannvesen — alltid
+  #
+  # LAG 3 STYRINGSPARAMETRE for kap 11:
+  #   Primære (driver kravverdier i de fleste §§):
+  #     - BKL (brannklasse, 1-4): §11-4 bæreevne, §11-7 seksjonsvegg,
+  #       §11-8 branncellekrav, §11-9 materialklasser, §11-10 installasjoner
+  #     - RK (risikoklasse, 1-6): §11-12 sprinkler/alarm, §11-8 brannceller,
+  #       §11-11 rømning, §11-13 utgang, §11-16 slokkeutstyr
+  #   Sekundære (justerer enkeltbestemmelser):
+  #     - etasjer: §11-3 BKL-tabell, §11-12 alarmkategori (1 vs 2+),
+  #       §11-13(2) RK4 ≤8 etg → ett trapperom
+  #     - BRA / BRA per brannseksjon: §11-7 seksjonsstørrelse (tabell 1),
+  #       §11-12(1) åpen forbindelse >800 m²
+  #     - krav_om_heis: §11-12(1)(a) RK4 + heis → sprinkler
+  #     - spesifikk brannenergi (MJ/m²): §11-7 seksjonsstørrelse +
+  #       seksjonsvegg brannmotstand — avledes fra brukskategori i Lag 3
+  #   Allerede i ProjectProfile: BKL, RK, etasjer, BRA, krav_om_heis,
+  #   har_sprinkler, bra_per_brannseksjon. Ingen nye felter nødvendig.
 
   "11-5":
     gate:
