@@ -222,13 +222,49 @@ har_sprinkler: bool = False
 - Flagg eventuelle feil/mangler
 
 **Oppgave 1c: LLM definerer seksjonsporter for alle kapitler** (LLM-vurdering)
-- For hvert kapittel: les lovtekst, identifiser betingede seksjoner
-- Skriv ~30 porter som YAML
-- Erstatt nåværende 400-linjers kap 11 med ~6 porter
 
-**Oppgave 1d: Energikategori-mapping** (LLM-vurdering)
-- Les §14-2 tabell og veiledning
-- Definer mapping fra brukerinput til energikategori
+Delt i 4 del-chats etter kompleksitet:
+
+| Del-chat | Kapitler | Porter | Lovtekst å lese | Estimat |
+|----------|----------|--------|-----------------|---------|
+| **1c-i** | 7, 8, 9, 10, 16, 17 (enkle) | ~8 | ~15 korte seksjoner | ~20 min |
+| **1c-ii** | 11 (brann) | ~6 | 17 seksjoner, POC finnes | ~30 min |
+| **1c-iii** | 14 (energi) + 15 (installasjoner) | ~5 | 20 seksjoner | ~30 min |
+| **1c-iv** | 12 (planløsning) + 13 (inneklima) | ~10 | 34 seksjoner, mest komplekst | ~45 min |
+
+Hver del-chat bruker denne prompten:
+
+```
+Prosjekt: Byggsok TEK17 Prosjekteringsassistent
+Branch: claude/tek17-ai-design-MV1uf
+
+Les prosjektering/DESIGN_PLAN.md for kontekst.
+
+Oppgave: Definer seksjonsporter for kapittel [X].
+
+1. Les alle seksjoner i kapittelet fra data/lovdata_cache/tek17_sections.json
+2. Identifiser kapittelets kategoriseringsakse og derivasjonslogikk
+3. For hver seksjon: gjelder den alltid, eller har den betingelser?
+4. Skriv porter som YAML i dette formatet:
+
+  chapter_X:
+    categorization_axis: [akse]
+    derivation: [utledningsregel]
+    section_gates:
+      "X-Y": "betingelse"  # bare betingede seksjoner
+    # Seksjoner uten gate gjelder alltid for sin profil
+
+5. Legg resultatet inn i prosjektering/tek17_applicability.yaml
+6. Commit og push til branchen
+```
+
+1c-ii (kap 11) skal OGSÅ slette de eksisterende 400 linjene med
+komponent-krav og erstatte med ~6 slanke porter.
+
+**Oppgave 1d: Energikategori-mapping** (LLM-vurdering, kan slås sammen med 1c-iii)
+- Les §14-2 tabell og veiledning (`data/veiledning/Tek-17/tek17-14-2.md`)
+- Definer mapping fra brukerinput til de 13 energikategoriene
+- Håndter tvetydige case (brukskategori 1 → småhus ELLER boligblokk?)
 - Håndter tvetydige tilfeller (brukskategori 1 → småhus ELLER boligblokk?)
 
 ### Fase 2: Lag 3 infrastruktur (neste sesjon)
