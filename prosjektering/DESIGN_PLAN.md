@@ -1,8 +1,8 @@
 # TEK17 Prosjekteringsassistent — Implementeringsplan
 
 > Sist oppdatert: 2026-04-09
-> Branch: `claude/tek17-ai-design-MV1uf`
-> Status: Arkitektur besluttet, implementering ikke startet
+> Branch: `claude/ultrathink-phase-1-dDCY1`
+> Status: Fase 1 ferdig, Fase 1.5 (kapittelverifisering) pågår
 
 ---
 
@@ -40,7 +40,7 @@ Lag 3 trenger bare å LESE disse — ikke å vite dem på forhånd.
 
 ### Lag 1: Tiltakstype → Profil
 
-**Status:** ✅ POC ferdig, trenger utvidelse
+**Status:** ✅ Ferdig (Fase 1 implementert)
 
 #### Hva er programmatisk
 
@@ -69,7 +69,7 @@ Lag 3 trenger bare å LESE disse — ikke å vite dem på forhånd.
 
 ### Lag 2: Parameterderivering + Seksjonsporter
 
-**Status:** ⚠️ POC for kap 11 (for detaljert), resten mangler
+**Status:** ⚠️ Grunnstruktur ferdig (22 porter), trenger kapittelvis verifisering
 
 #### Hva er programmatisk
 
@@ -204,34 +204,67 @@ av veiledningsdataene per kapittel:
 
 ## Implementeringssekvens
 
-### Fase 1: Input-modell + lag 2 slanking (denne/neste sesjon)
+### Fase 1: Input-modell + lag 2 slanking ✅ FERDIG
 
-**Oppgave 1a: Utvid ProjectProfile** (programmatisk)
-```python
-# Nye felter:
-energikategori: str | None          # "smaahus", "boligblokk", etc.
-prosjekt_kontekst: str = "nybygg"   # "nybygg" | "eksisterende" | "bruksendring"
-er_hovedombygging: bool = False     # PBL §31-2
-har_heis: bool = False
-har_sprinkler: bool = False
+Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
+
+**Hva ble gjort:**
+- **1a** ProjectProfile utvidet med 10 nye felter + 3 deriverte
+- **1b** §1-2 verifisert (9 ledd) — fiks: bruksendring_tilleggsdel
+  partial exclusion, nye profiler: studentbolig, seterbruk
+- **1c** tek17_applicability.yaml slanket: 466→165 linjer,
+  22 seksjonsporter + 1 kapittelport, kravverdier fjernet (→ Lag 3)
+- **1d** Energikategori-mapping: 13 kategorier fra §14-2
+
+**Testresultater (5 scenarioer):**
+
+| Scenario | Profil | Seksjoner | BKL | Heis |
+|----------|--------|-----------|-----|------|
+| Enebolig 180m² 2etg | standard | 103/133 | 1 | nei |
+| Boligblokk 4etg | standard | 122/133 | 2 | ja |
+| Driftsbygning | driftsbygning | 91/133 | 2 | nei |
+| Riving | riving | 13/133 | — | — |
+| Kontorbygg 3etg | standard | 121/133 | 2 | ja |
+
+---
+
+### Fase 1.5: Kapittelvis verifisering (6 separate chatter)
+
+> **Hvorfor egen fase:** Portene fra Fase 1 er basert på en
+> førstegangslesning av lovtekstens førsteledd. Full verifisering
+> krever lesning av HELE lovteksten + DiBK-veiledningen for å fange
+> betingelser skjult i underordnede ledd, tabeller og unntak.
+> Hvert kapittel tas i en egen chat for å holde konteksten fokusert.
+
+**Metode for hver chat:**
+
+```
+1. Les ALLE §§ i kapittelet fra data/lovdata_cache/tek17_sections.json
+2. Les veiledning fra data/veiledning/Tek-17/tek17-{kap}-*/
+3. For hver §: gjelder den alltid, eller er den betinget?
+4. Verifiser eksisterende porter i tek17_applicability.yaml
+5. Legg til/korriger porter
+6. Identifiser kapittelets styringsparametre for Lag 3
+7. Kjør engine-test for kapittelet
+8. Commit og push
 ```
 
-**Oppgave 1b: LLM leser §1-2 og verifiserer profiler** (LLM-vurdering)
-- Les §1-2 alle 9 ledd
-- Kryss-sjekk mot tek17_profiles.yaml
-- Flagg eventuelle feil/mangler
+**Chat-plan (prioritert rekkefølge):**
 
-**Oppgave 1c: LLM definerer seksjonsporter for alle kapitler** (LLM-vurdering)
-- For hvert kapittel: les lovtekst, identifiser betingede seksjoner
-- Skriv ~30 porter som YAML
-- Erstatt nåværende 400-linjers kap 11 med ~6 porter
+| # | Chat | Kapittel | §§ | Porter nå | Hva sjekkes | Vanskelighet |
+|---|------|----------|-----|-----------|-------------|-------------|
+| 1 | **Kap 11** | Brann | 17 | 2 (§11-5, §11-15) | Verifiser porter + identifiser styringsparametre (BKL, RK). Sjekk §11-12 sprinkler/alarm-betingelser. | Middels |
+| 2 | **Kap 14** | Energi | 5 | 0 | §14-5 unntak (≤70m² frittstående, fritidsbolig). Verifiser energikategori-mapping mot veiledning. | Middels |
+| 3 | **Kap 12** | Planløsning | 18 | 2 (§12-2, §12-3) | Mest komplekst. §12-7/§12-8 UU-betinget? §12-9 bad UU-betinget? §12-11 balkong? Mange potensielle nye porter. | Høy |
+| 4 | **Kap 13** | Inneklima | 16 | 2 (§13-2, §13-3) | Bolig vs. ikke-bolig. §13-5 radon-betingelser? §13-8 utsyn? Romtype-avhengighet for Lag 3. | Middels |
+| 5 | **Kap 15** | Installasjoner | 15 | 7 (heis/løft) | Sjekk VA-seksjoner (§15-5 til §15-8). Sjekk varme-seksjoner (§15-1 til §15-4). | Middels |
+| 6 | **Kap 7-10 + 16-17** | Samlet | 25 | 2 (§7-4, §9-6, §9-7, §9-10, §17-1) | Enklere kapitler. Verifiser eksisterende porter. §8-8 parkering UU-betinget? §8-9 trapp UU? Kap 16 admin-relevant? | Lav |
 
-**Oppgave 1d: Energikategori-mapping** (LLM-vurdering)
-- Les §14-2 tabell og veiledning
-- Definer mapping fra brukerinput til energikategori
-- Håndter tvetydige tilfeller (brukskategori 1 → småhus ELLER boligblokk?)
+**Pickup-prompt:** Se `prosjektering/PICKUP_PROMPT.md`
 
-### Fase 2: Lag 3 infrastruktur (neste sesjon)
+---
+
+### Fase 2: Lag 3 infrastruktur
 
 **Oppgave 2a: Kontekstlaster** (programmatisk)
 - Bygg mapping: seksjon-ID → veiledningsfiler
