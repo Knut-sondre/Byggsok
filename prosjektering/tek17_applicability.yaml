@@ -20,6 +20,17 @@
 # ──────────────────────────────────────────────────────────────
 
 chapter_gates:
+  14:
+    gate:
+      any:
+        - parameter: er_fritidsbolig
+          operator: "=="
+          value: false
+        - parameter: bra
+          operator: ">"
+          value: 70
+    note: "Kap 14 gjelder ikke for fritidsbolig ≤70 m² oppvarmet BRA (§14-5 annet ledd)"
+
   16:
     gate:
       parameter: har_heis
@@ -167,6 +178,52 @@ section_gates:
       operator: ">="
       value: 2
     note: "Ventilasjon i byggverk for publikum og arbeidsbygning"
+
+  # ── Kap 14: Energi ──────────────────────────────────────────
+  # Styringsparametre for Lag 3: energikategori (13 typer fra §14-2)
+  #
+  # §14-1 og §14-3: gjelder alltid når kapittelet gjelder — ingen port.
+  # §14-4: gjelder alltid (min. første ledd). For frittstående ≤70 m²
+  #   og fritidsbolig 70–150 m² gjelder kun første ledd (Lag 3-scope).
+  #   Ledd 2–3: kun BRA >1000 m² (ikke småhus). Ledd 4: boenhet i småhus.
+
+  "14-2":
+    gate:
+      all:
+        - any:
+            - parameter: er_frittstaende
+              operator: "=="
+              value: false
+            - parameter: bra
+              operator: ">"
+              value: 70
+        - any:
+            - parameter: er_fritidsbolig
+              operator: "=="
+              value: false
+            - parameter: bra
+              operator: ">"
+              value: 150
+    note: "Gjelder ikke frittstående ≤70 m² (§14-5(1)) eller fritidsbolig ≤150 m² (§14-5(3))"
+
+  "14-5":
+    gate:
+      all:
+        - any:
+            - parameter: er_frittstaende
+              operator: "=="
+              value: false
+            - parameter: bra
+              operator: ">"
+              value: 70
+        - any:
+            - parameter: er_fritidsbolig
+              operator: "=="
+              value: false
+            - parameter: bra
+              operator: ">"
+              value: 150
+    note: "Gjelder ikke frittstående ≤70 m² (§14-5(1)) eller fritidsbolig ≤150 m² (§14-5(3))"
 
   # ── Kap 15: Installasjoner og anlegg ────────────────────────
 

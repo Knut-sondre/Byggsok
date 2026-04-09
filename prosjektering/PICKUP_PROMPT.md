@@ -37,7 +37,7 @@ verifiseres grundig mot full lovtekst + veiledning.
 | # | Kapittel | Status | Prompt-seksjon |
 |---|----------|--------|---------------|
 | 1 | Kap 11 (Brann) | ❌ Ikke startet | Se under |
-| 2 | Kap 14 (Energi) | ❌ Ikke startet | Se under |
+| 2 | Kap 14 (Energi) | ✅ Ferdig | Se under |
 | 3 | Kap 12 (Planløsning) | ❌ Ikke startet | Se under |
 | 4 | Kap 13 (Inneklima) | ❌ Ikke startet | Se under |
 | 5 | Kap 15 (Installasjoner) | ❌ Ikke startet | Se under |

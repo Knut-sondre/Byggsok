@@ -51,6 +51,7 @@ class ProjectProfile:
     bygningshoyde: float = 0
     har_kjeller: bool = False
     er_fritidsbolig: bool = False
+    er_frittstaende: bool = False             # frittstående bygning (§14-5 unntak)
     offentlig_tilgjengelig: bool = False
     har_eksplosjonsfare: bool = False
     har_husdyr: bool = False
