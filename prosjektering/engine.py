@@ -67,6 +67,9 @@ class ProjectProfile:
     har_loefteplattform: bool = False
     har_rulletrapp: bool = False
     har_trappeheis: bool = False
+    har_sentralvarme: bool = False
+    har_skorstein: bool = False
+    har_varmepumpe: bool = False
 
     # Derived parameters (computed by engine)
     risikoklasse: int | None = None
