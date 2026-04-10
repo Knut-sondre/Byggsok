@@ -334,8 +334,8 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
 | # | Oppgave | Type | Fil/output |
 |---|---------|------|-----------|
 | **Lag 1 gjenstående** | | | |
-| L1.1 | Legg til `prosjekt_kontekst`-akse (PBL §31-2) | **[MANUELL]** | `tek17_profiles.yaml` + `engine.py` |
-| L1.2 | Kvalitetssjekk tiltakstype-mapping (skjønnsmessige valg) | **[MANUELL]** | `tek17_profiles.yaml` |
+| L1.1 | ✅ Legg til `prosjekt_kontekst`-akse (PBL §31-2) | **[MANUELL]** | `tek17_profiles.yaml` + `engine.py` |
+| L1.2 | ✅ Kvalitetssjekk tiltakstype-mapping (skjønnsmessige valg) | **[MANUELL]** | `tek17_profiles.yaml` |
 | **Fase 2: Lag 3 infrastruktur** | | | |
 | 2a | Kontekstlaster: seksjon → veiledningsfiler | **[KODE]** | `prosjektering/context_loader.py` |
 | 2b.1 | Prompt-mal (template-kode) | **[KODE]** | `prosjektering/prompts.py` |

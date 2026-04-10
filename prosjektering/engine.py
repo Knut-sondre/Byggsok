@@ -58,8 +58,12 @@ class ProjectProfile:
 
     # New Fase 1 fields
     energikategori: str | None = None       # "smaahus", "boligblokk", etc. (§14-2)
-    prosjekt_kontekst: str = "nybygg"       # "nybygg" | "eksisterende" | "bruksendring"
-    er_hovedombygging: bool = False         # PBL §31-2
+    # prosjekt_kontekst (PBL §31-2): "nybygg" | "hovedombygging" |
+    #     "endring_eksisterende" | "bruksendring"
+    # None = auto-derive from tiltakstype + er_hovedombygging i _derive_parameters.
+    # Se tek17_profiles.yaml → prosjekt_kontekst for derivasjonslogikk.
+    prosjekt_kontekst: str | None = None
+    er_hovedombygging: bool = False         # PBL §31-2 1. ledd 2. punktum — eksplisitt flagg
     har_heis: bool | None = None            # None = auto-derive from krav_om_heis
     har_sprinkler: bool = False
     har_vedovn: bool = False
@@ -240,6 +244,24 @@ class TEK17Engine:
     def _derive_parameters(self, profile: ProjectProfile) -> None:
         """Derive all parameters from base inputs."""
         derivation = self._profiles.get("parameter_derivation", {})
+
+        # prosjekt_kontekst (PBL §31-2) — auto-derive fra tiltakstype +
+        # er_hovedombygging-flagget. Brukeroverstyring vinner alltid.
+        # Prioritet: user_explicit → er_hovedombygging → tiltakstype-mapping → "nybygg"
+        if profile.prosjekt_kontekst is None:
+            if profile.er_hovedombygging:
+                profile.prosjekt_kontekst = "hovedombygging"
+            else:
+                kontekst_mapping = self._profiles.get(
+                    "prosjekt_kontekst", {}
+                ).get("tiltakstype_kontekst_mapping", {})
+                profile.prosjekt_kontekst = kontekst_mapping.get(
+                    profile.tiltakstype, "nybygg"
+                )
+        # Sett er_hovedombygging-flagget hvis kontekst er eksplisitt satt
+        # til "hovedombygging" (speiles for seksjon-porter som bruker flagget).
+        if profile.prosjekt_kontekst == "hovedombygging":
+            profile.er_hovedombygging = True
 
         # Risikoklasse from brukskategori
         if profile.risikoklasse is None:
