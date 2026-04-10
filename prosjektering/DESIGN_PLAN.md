@@ -266,64 +266,128 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
 
 ### Fase 2: Lag 3 infrastruktur
 
-**Oppgave 2a: Kontekstlaster** (programmatisk)
+**Oppgave 2a: Kontekstlaster** **[KODE]**
 - Bygg mapping: seksjon-ID → veiledningsfiler
 - Håndter både enkeltfiler og mapper med subseksjoner
 - Prioriter: last tabeller/preaksepterte ytelser fremfor generell tekst
 
-**Oppgave 2b: Prompt-mal** (programmatisk + LLM-testing)
-- Design prompt som gir korrekt og strukturert output
-- Test med 3-5 seksjoner manuelt
-- Iterer på format basert på LLM-output kvalitet
+**Oppgave 2b: Prompt-mal** **[KODE]** + **[MANUELL]** (iterativ testing)
+- Programmatisk: Skriv prompt-template med jinja2 eller f-strings
+- Manuell: Claude-i-kontekst tester malen på 3-5 seksjoner og
+  evaluerer output-kvalitet (struktur, korrekthet, tabelltolkning)
+- Programmatisk: Itererer på mal basert på funn
 
-**Oppgave 2c: Output-parser + cache** (programmatisk)
+**Oppgave 2c: Output-parser** **[KODE]**
+- JSON mode eller strukturert format
+- Parser LLM-output til `Requirement`-objekter
 
-### Fase 3: Lag 3 kvalitetssikring (1-2 sesjoner)
+**Oppgave 2d: Runtime-cache** **[KODE]**
+- Cache per (kapittel × parametersett) — valgt strategi
+- Nøkkelformat: hash av kapittel + relevante params
+- Lagringsform: lokal JSON/sqlite for v1, vurder Redis senere
 
-**Oppgave 3a: Kap 11 brann QA** (LLM-vurdering)
+**Oppgave 2e: Romprogram-inferens** **[KODE]** + **[MANUELL]** (regler)
+- Programmatisk: `infer_romprogram(tiltakstype) → [Rom]` med
+  `må_bekreftes=True` på alle inferrerte rom
+- Manuell: Claude-i-kontekst definerer standardrom per tiltakstype
+  basert på veiledningsdata (f.eks. nybygg_bolig → 3 soverom etc.)
+
+### Fase 3: Lag 3 kvalitetssikring
+
+**Oppgave 3a: Kap 11 brann QA** **[MANUELL]** (LLM-lesing)
 - Les alle 21 veiledningsfiler for §11-8
-- Verifiser tabellverdier
+- Verifiser tabellverdier (brannmotstand per BKL)
 - Kjør 3 testscenarioer (BKL1 enebolig, BKL2 blokk, BKL3 sykehus)
 
-**Oppgave 3b: Kap 14 energi QA** (LLM-vurdering)
-- Verifiser energiramme-tabell
-- Verifiser U-verdi-tabell
+**Oppgave 3b: Kap 14 energi QA** **[MANUELL]** (LLM-lesing)
+- Verifiser energiramme-tabell (13 bygningskategorier)
+- Verifiser U-verdi-tabell (§14-3)
 - Test med 2 scenarioer (småhus, kontorbygg)
 
-**Oppgave 3c: Kap 12+13 QA** (LLM-vurdering)
+**Oppgave 3c: Kap 12+13 QA** **[MANUELL]** (LLM-lesing)
+- Kap 12: UU-krav, heis-krav, tilgjengelig boenhet
+- Kap 13: ventilasjonskrav per romtype (bolig vs. publikum/arbeid)
 
-### Fase 4: End-to-end testing (1 sesjon)
+### Fase 4: End-to-end testing
 
-**Oppgave 4a: 10 testscenarioer** (programmatisk + LLM-verifisering)
+**Oppgave 4a: 10 testscenarioer** **[KODE]** + **[MANUELL]** (verifisering)
+- Programmatisk: Kjør `engine.evaluate()` + Lag 3 for hvert scenario
+- Manuell: Claude-i-kontekst sammenligner output mot forventede
+  verdier (hentet fra lovtekst + veiledning)
 - 5 nybygg (enebolig, blokk, kontor, driftsbygning, mikrohus)
 - 3 endring (tilbygg, bruksendring, innvendig)
 - 2 spesial (riving, anlegg)
 
 ---
 
-## Arbeidsdeling: Programmatisk vs. LLM
+## Arbeidsdeling: Oppgavelista for gjenstående arbeid
 
-| Type arbeid | Timer | Hvem |
-|-------------|-------|------|
-| **Programmatisk** (kode, YAML, infrastruktur) | ~6-8t | Claude Code |
-| **LLM manuell vurdering** (lesing av lovtekst og veiledning) | ~3-4t | Claude (i kontekst) |
-| **Test og validering** | ~2-3t | Claude Code + verifisering |
-| **Totalt** | **~12-15t** | **3-5 sesjoner** |
+**Marker-nøkkel:**
+- **[KODE]** — Claude Code skriver kode/YAML/tester deterministisk.
+  Ingen lovtekst-tolkning kreves. Rent kodearbeid.
+- **[MANUELL]** — Claude-i-kontekst (LLM) leser lovtekst/veiledning og
+  gjør juridisk vurdering. Resultatet lagres som YAML/MD-dokumentasjon
+  eller kode. Éngangsarbeid under utvikling — ikke runtime.
+
+### Gjenstående arbeid — kronologisk sjekkliste
+
+| # | Oppgave | Type | Fil/output |
+|---|---------|------|-----------|
+| **Lag 1 gjenstående** | | | |
+| L1.1 | Legg til `prosjekt_kontekst`-akse (PBL §31-2) | **[MANUELL]** | `tek17_profiles.yaml` + `engine.py` |
+| L1.2 | Kvalitetssjekk tiltakstype-mapping (skjønnsmessige valg) | **[MANUELL]** | `tek17_profiles.yaml` |
+| **Fase 2: Lag 3 infrastruktur** | | | |
+| 2a | Kontekstlaster: seksjon → veiledningsfiler | **[KODE]** | `prosjektering/context_loader.py` |
+| 2b.1 | Prompt-mal (template-kode) | **[KODE]** | `prosjektering/prompts.py` |
+| 2b.2 | Prompt-mal (test/iter med 3-5 seksjoner) | **[MANUELL]** | `prosjektering/prompts.py` |
+| 2c | Output-parser (JSON → `Requirement`) | **[KODE]** | `prosjektering/parser.py` |
+| 2d | Runtime-cache (kapittel × params) | **[KODE]** | `prosjektering/cache.py` |
+| 2e.1 | Romprogram-inferens (inferenskode + `må_bekreftes`) | **[KODE]** | `prosjektering/romprogram.py` |
+| 2e.2 | Definer standardrom per tiltakstype | **[MANUELL]** | `prosjektering/romprogram.yaml` |
+| 2f | Offline-modus / `--with-requirements`-flagg | **[KODE]** | `prosjektering/engine.py` |
+| **Fase 3: Lag 3 kvalitetssikring** | | | |
+| 3a | Kap 11 brann QA (§11-8 tabeller) | **[MANUELL]** | `tasks/kap11-qa.md` |
+| 3b | Kap 14 energi QA (energirammer, U-verdier) | **[MANUELL]** | `tasks/kap14-qa.md` |
+| 3c | Kap 12+13 QA (UU, ventilasjon per rom) | **[MANUELL]** | `tasks/kap12-13-qa.md` |
+| **Fase 4: End-to-end** | | | |
+| 4a.1 | Kjør 10 testscenarioer gjennom pipelinen | **[KODE]** | `tests/test_e2e.py` |
+| 4a.2 | Verifiser output mot lovtekst | **[MANUELL]** | `tests/test_e2e.py` |
+
+**Oppsummering:**
+- **[KODE]:** 9 oppgaver (2a, 2b.1, 2c, 2d, 2e.1, 2f, 4a.1)
+- **[MANUELL]:** 9 oppgaver (L1.1, L1.2, 2b.2, 2e.2, 3a, 3b, 3c, 4a.2)
+
+Hver **[MANUELL]**-oppgave produserer et konkret artefakt (YAML, MD
+eller Python-struktur). Selve lesingen av lovtekst er ikke
+sluttproduktet — den resulterer alltid i noe som lagres i repoet.
 
 ## Viktige designbeslutninger som gjenstår
 
-1. **Romprogram-input for kap 13:** Trenger vi det, eller gir vi
-   generelle krav og lar brukeren spørre per rom i lag 3?
-   → Anbefaling: generelle krav + interaktiv per-rom i lag 3.
+1. **Romprogram-input for kap 13:** ✅ **BESLUTTET: Hybrid med inferens.**
+   - Brukeren kan valgfritt oppgi romprogram (areal + bruk per rom).
+   - Hvis ikke oppgitt: systemet infererer standard romtyper fra
+     tiltakstype (f.eks. `nybygg_bolig` → 3 soverom, bad, kjøkken, stue).
+   - **Inferrerte rom markeres ALLTID som `må_bekreftes: true`** i output,
+     slik at brukeren ser hva som er antatt og hva som er oppgitt.
+   - Lag 3 gir både generelle kapittelkrav OG per-rom-krav for de
+     rom som er kjent (oppgitt eller inferrert).
 
 2. **LLM-modell for lag 3:** ✅ **BESLUTTET: Sonnet (claude-sonnet-4-6)**.
    Tabellresolusjon krever presisjon — verdien av korrekthet er høyere
    enn kostnadsforskjellen mot Haiku. Opus kan vurderes for
    kvalitetssikring av spesielt komplekse kapitler (§11-8 brannmotstand).
 
-3. **Caching-strategi:** Cache per (seksjon × parametersett) eller
-   per (kapittel × parametersett)?
-   → Anbefaling: per kapittel — færre kall, bedre sammenheng.
+3. **Caching-strategi:** Per (kapittel × parametersett) — anbefalt, ikke besluttet.
+   > **NB:** Cache er IKKE et alternativ til LLM-manuelt arbeid.
+   > De to er helt forskjellige ting:
+   > - **LLM-manuelt arbeid** = éngangsverifisering (Fase 1.5, Fase 3)
+   >   hvor Claude-i-kontekst leser lovtekst/veiledning under utvikling.
+   >   Resultatene lagres som YAML-porter og dokumentasjon.
+   > - **Cache (Fase 2c)** = runtime-optimalisering for Lag 3
+   >   produksjonskall. Når en sluttbruker kjører motoren, caches
+   >   LLM-svaret slik at identiske inputs ikke trigger nye API-kall.
+   > Cachen sparer penger i drift, men erstatter ikke det manuelle
+   > verifiseringsarbeidet som må gjøres uansett.
 
 4. **Offline-modus:** Skal systemet fungere uten API-tilgang (bare lag 1+2)?
    → Anbefaling: ja — sjekkpunktlisten (lag 1+2) er verdifull standalone.
