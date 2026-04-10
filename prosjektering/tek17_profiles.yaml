@@ -7,7 +7,182 @@
 #
 # Hierarki:
 #   tiltakstype → profil → applicable_chapters + §1-2 unntak
+#   + prosjekt_kontekst (PBL §31-2) → scope for berørte deler
 #   + prosjektparametere → section-level betingelser (tek17_applicability.yaml)
+
+# ──────────────────────────────────────────────────────────────
+# Prosjekt-kontekst-akse (PBL §31-2)
+# Bestemmer om tiltaket skal prosjekteres som nybygg, hovedombygging,
+# øvrig tiltak på eksisterende byggverk, eller bruksendring.
+# Styrer SCOPE (hele byggverket vs. berørte deler) — er ortogonalt
+# til tiltakstype og applicability-profilen.
+# ──────────────────────────────────────────────────────────────
+
+prosjekt_kontekst:
+  description: >
+    Prosjektkontekst per PBL § 31-2. Skiller mellom nybygg,
+    hovedombygging (full TEK17 for hele byggverket), øvrige tiltak
+    på eksisterende byggverk (relevante krav for berørte deler),
+    og bruksendring. Parameteren er auto-derivert fra tiltakstype
+    + er_hovedombygging-flagget, men kan overstyres eksplisitt.
+
+  values:
+    nybygg: >
+      Nytt byggverk — oppføring av bygning, konstruksjon eller anlegg.
+      Tilbygg/påbygg/underbygg hvor den nye delen prosjekteres som
+      nybygg. Full TEK17 gjelder for den nye delen.
+
+    hovedombygging: >
+      PBL § 31-2 første ledd annet punktum. "Gjennomgripende endringer
+      eller reparasjoner som er så omfattende at hele byggverket i det
+      vesentlige blir fornyet" (KDD 19/6163-2, jf. Ot.prp. nr. 45
+      (2007-2008) s. 348). Rettsvirkning: TEK17 gjelder for hele
+      byggverket (ikke kun berørte deler).
+      Terskelen er HØY — KDD fastholder at dette krever "konkret
+      helhetsvurdering" der byggverket i vesentlig grad "skifter
+      karakter" eller "bortimot [blir] en annen bygning". Ingen
+      faste numeriske terskler (f.eks. kostnad vs. gjenanskaffelses-
+      verdi) er etablert i praksis. Momenter i vurderingen:
+        - Ombyggings-/reparasjonskostnader sett opp mot byggverkets
+          verdi (veiledende, ikke bindende terskel)
+        - Tekniske vurderinger ved ombyggingen (omfang av inngrep
+          i bærekonstruksjon og hovedinstallasjoner)
+        - Grad av karakterskifte for byggverket som helhet
+      Kilder: KDD 19/6163-2, 10/818-2, 23/2527, 23/4274-3, 23/4597-2;
+      Prop. 64 L (2020-2021) pkt. 4.4.1 s. 19-20.
+
+    endring_eksisterende: >
+      PBL § 31-2 første ledd tredje punktum — "øvrige tiltak".
+      "Relevante krav" gjelder kun for de delene av byggverket tiltaket
+      omfatter. Dette er normalregelen for tilbygg, påbygg, underbygg,
+      fasadeendring, innvendig arbeid (brannskille, lydskille, våtrom),
+      tekniske installasjoner og mindre tiltak på bebygd eiendom.
+      "Relevante krav" må oppfylle TO vilkår (Prop. 64 L (2020-2021)
+      s. 19-20, KDD 23/2527): (a) kravet gjelder funksjonen/delen
+      tiltaket omfatter, OG (b) kravet har en funksjon/effekt i bygget.
+      Vurderingen av hvilke seksjoner som er "relevante" er Lag 3
+      (LLM) — Lag 1 markerer kun konteksten.
+
+    bruksendring: >
+      PBL § 20-1 bokstav d, SAK10 § 2-1. Rettsvirkning avhenger av
+      omfang:
+        - Bruksendring av HELE byggverket → "de materielle kravene
+          gjelder i sin helhet", dvs. samme rettsvirkning som
+          hovedombygging (Prop. 64 L (2020-2021) pkt. 4.4.1, jf.
+          KDD 23/4597-2 og 23/2527).
+        - Bruksendring av del-areal → kun relevante krav for berørt del
+          (samme mekanikk som `endring_eksisterende`).
+        - Bruksendring fra tilleggsdel til hoveddel → egen TEK17-profil
+          `bruksendring_tilleggsdel` med § 1-2(8)-unntakene.
+
+  auto_derivation:
+    description: >
+      Prioritert rekkefølge for auto-derivering når brukeren ikke
+      setter `prosjekt_kontekst` eksplisitt. Engine.py implementerer
+      dette i `_derive_parameters()`.
+    rules:
+      - name: explicit_user_override
+        note: "Ikke-default verdi fra ProjectProfile vinner alltid."
+      - name: er_hovedombygging_flag
+        condition: "er_hovedombygging == true"
+        value: "hovedombygging"
+        note: >-
+          Eksplisitt hovedombygging-flagg → full TEK17 på hele byggverket.
+          Brukes når tiltakshaver/kommune har konkludert etter PBL § 31-2.
+      - name: tiltakstype_default
+        note: "Fallback: mapping under (tiltakstype_kontekst_mapping)."
+      - name: final_fallback
+        value: "nybygg"
+        note: "Hvis tiltakstype ikke er mappet: anta nybygg (konservativt)."
+
+  tiltakstype_kontekst_mapping:
+    # Nybygg (nye byggverk) → nybygg
+    nybygg_bolig: nybygg
+    nybygg_over70: nybygg
+    nybygg_under70: nybygg
+    nybygg_blandet_formal: nybygg
+    mikrohus: nybygg
+    driftsbygg_over1000: nybygg
+    driftsbygg_under1000: nybygg
+    husvaere_seterbruk: nybygg
+    husvaere_reindrift: nybygg
+    husvaere_skogsdrift: nybygg
+    studentbolig_tilskudd: nybygg
+    studentbolig_tinglyst: nybygg
+    midlertidig: nybygg
+
+    # Tilbygg/påbygg/underbygg — ny del prosjekteres som nybygg, men
+    # er rettslig en "endring" av eksisterende byggverk.
+    # § 9-7 (kartlegging farlig avfall) utløses av eksisterende-konteksten.
+    tilbygg_over50: endring_eksisterende
+    tilbygg_under50: endring_eksisterende
+    pabygg: endring_eksisterende
+    underbygg: endring_eksisterende
+    driftsbygg_tilbygg_over1000: endring_eksisterende
+    driftsbygg_tilbygg_under1000: endring_eksisterende
+
+    # Øvrige endringer av eksisterende byggverk (§ 31-2 første ledd
+    # tredje punktum) → relevante krav for berørte deler.
+    fasadeendring: endring_eksisterende
+    hovedombygging: hovedombygging  # NB: tiltakstypen "hovedombygging"
+    endring_drift: endring_eksisterende
+    endring_bygg_annet: endring_eksisterende
+    endring_driftsbygg_over1000: endring_eksisterende
+    endring_driftsbygg_under1000: endring_eksisterende
+    innvendig_brannskille: endring_eksisterende
+    innvendig_lydskille: endring_eksisterende
+    innvendig_fundamenter: endring_eksisterende
+    innvendig_barekonstruksjon: endring_eksisterende
+    innvendig_vatrom: endring_eksisterende
+    tekn_inst_ny: endring_eksisterende
+    tekn_inst_utvendig: endring_eksisterende
+    tekn_inst_innvendig: endring_eksisterende
+    tekn_inst_reparasjon: endring_eksisterende
+    mindre_tiltak: endring_eksisterende
+
+    # Bruksendring
+    bruksendring: bruksendring
+    tilleggsdel_hoveddel: bruksendring
+    boenhet_oppdeling: bruksendring       # SAK10 § 2-2
+    boenhet_sammenslaing: bruksendring
+
+    # Riving — konteksten er endring, men riving-profilen ekskluderer
+    # kap 11-17 uansett. Default "endring_eksisterende" for kap 9-7
+    # (kartlegging farlig avfall) som faktisk er relevant ved riving.
+    riving_helt: endring_eksisterende
+    riving_under70: endring_eksisterende
+    riving_tilbygg_under50: endring_eksisterende
+    riving_driftsbygg_under1000: endring_eksisterende
+    riving_deler: endring_eksisterende
+    riving_anlegg: endring_eksisterende
+
+    # Anlegg og konstruksjoner (§ 1-2(4)) → nybygg-kontekst for nye
+    # anlegg, endring for modifikasjoner.
+    anlegg_veg: nybygg
+    anlegg_parkering: nybygg
+    anlegg_terreng: nybygg
+    anlegg_konstruksjon: nybygg
+    nytt_va_anlegg: nybygg
+    nytt_off_veianlegg: nybygg
+    endring_anlegg: endring_eksisterende
+    endring_va_anlegg: endring_eksisterende
+    endring_veianlegg: endring_eksisterende
+
+    # Skilt/reklame/innhegning — små tiltak, behandles som nybygg-
+    # kontekst for de få §§ som kan gjelde (kap 7, 10).
+    skilt_liten: nybygg
+    skilt_stor: nybygg
+    skilt_fasade_liten: nybygg
+    skilt_fasade_stor: nybygg
+    innhegning: nybygg
+    antenne: nybygg
+
+    # Eiendomstiltak — ikke relevant for TEK17, men settes for
+    # konsistens.
+    grunneiendom: nybygg
+    anleggseiendom: nybygg
+    festegrunn: nybygg
+    arealoverfoering: nybygg
 
 # ──────────────────────────────────────────────────────────────
 # Parameterderivering
@@ -301,18 +476,25 @@ profiles:
       Kap 9 (avfallshåndtering) og kap 10 (sikkerhet) er relevante
       for rivingsarbeidets gjennomføring.
 
-  # --- PROFIL: Innvendig arbeid ---
+  # --- PROFIL: "Berørte deler" (innvendig, fasade, tekn.inst, mindre tiltak) ---
   innvendig:
     description: >
-      Innvendig arbeid (brannskille, lydskille, bærekonstruksjoner,
-      våtrom). Full TEK17 gjelder for berørte deler, men ikke
-      for eksisterende uberørte deler.
-    tek17_ref: null
+      Tiltak på eksisterende byggverk der TEK17 gjelder for BERØRTE
+      DELER (PBL § 31-2 første ledd tredje punktum — "øvrige tiltak").
+      Brukes for innvendig arbeid (brannskille, lydskille,
+      bærekonstruksjoner, våtrom), fasadeendring, tekniske
+      installasjoner og mindre tiltak på bebygd eiendom.
+      Profilens navn "innvendig" er historisk — den dekker også
+      utvendige tiltak som er begrenset til berørte deler.
+    tek17_ref: "PBL § 31-2 første ledd tredje punktum"
     applicable_chapters: all
     scope: "berørte deler"
     notes: >
-      Applicability avhenger av arbeidets art. Engine evaluerer
-      basert på tiltakstype-subkategori.
+      Lag 1 markerer kun at alle kapitler er prinsipielt aktuelle.
+      Hvilke §§ som faktisk gir "relevante krav" for det konkrete
+      tiltaket er Lag 3-vurdering (LLM med kontekst fra §31-2
+      og Prop. 64 L (2020-2021) s. 19-20). Prosjekt_kontekst
+      for profilen er `endring_eksisterende`.
 
   # --- PROFIL: Husvære for seterbruk/reindrift/skogsdrift (§1-2(3)) ---
   seterbruk:
@@ -354,16 +536,50 @@ tiltakstype_mapping:
   driftsbygg_tilbygg_under1000: driftsbygning
 
   # Fasade/endring
-  fasadeendring: innvendig   # berørte deler
-  bruksendring: standard     # krav etter ny bruk
+  # QA 2026-04-10 (L1.2):
+  #   fasadeendring → "innvendig" (berørte deler)-profil:
+  #     PBL § 20-1 bokstav c. Fasadearbeid berører primært kap 11
+  #     (brann: fasadekledning, vinduer som branncellebegrensende),
+  #     kap 13 (dagslys §13-7, utsyn §13-8), kap 14 (U-verdier §14-3)
+  #     og kap 9 (avfall ved kledningsutskifting). "Berørte deler"-
+  #     profilen er juridisk korrekt per PBL § 31-2 3. punktum.
+  #     Profilnavnet "innvendig" er historisk misvisende — behold for
+  #     bakoverkompatibilitet. Lag 3 avgjør hvilke §§ som er relevante.
+  fasadeendring: innvendig
+
+  bruksendring: standard     # krav etter ny bruk (hele byggverket)
   tilleggsdel_hoveddel: bruksendring_tilleggsdel
+
+  # QA 2026-04-10 (L1.2):
+  #   endring_drift ("vesentlig endring av tidligere drift", PBL § 20-1 d):
+  #     Ligger juridisk nær bruksendring, men retter seg mot drifts-
+  #     endringer uten formell bruksendring (f.eks. endret industriprosess).
+  #     "Berørte deler"-profilen er riktig: nye TEK17-krav utløses kun
+  #     for bygningsdeler som blir rørt av driftsendringen (ventilasjon,
+  #     brann, lyd). Prosjekt_kontekst: endring_eksisterende.
   endring_drift: innvendig
-  hovedombygging: standard   # full TEK17 for berørte deler
-  endring_bygg_annet: innvendig
+
+  # QA 2026-04-10 (L1.2):
+  #   hovedombygging-TILTAKSTYPEN (PBL § 20-1 bokstav m / § 31-2):
+  #     Bruker "standard"-profilen fordi full TEK17 gjelder for hele
+  #     byggverket ved hovedombygging (PBL § 31-2 1. ledd 2. punktum,
+  #     KDD 19/6163-2). Prosjekt_kontekst auto-deriveres til
+  #     "hovedombygging" via tiltakstype_kontekst_mapping, noe som
+  #     påvirker § 9-7, § 17-1 m.fl.
+  hovedombygging: standard
+
+  endring_bygg_annet: innvendig          # generell "annen endring" — berørte deler
   endring_driftsbygg_over1000: driftsbygning
   endring_driftsbygg_under1000: driftsbygning
 
   # Boenhet
+  # QA 2026-04-10 (L1.2):
+  #   boenhet_oppdeling/sammenslaing (SAK10 § 2-2):
+  #     "Standard" er valgt fordi de nye boenhetene må oppfylle TEK17
+  #     § 12-2 (tilgjengelig boenhet), § 13 (inneklima per boenhet) og
+  #     § 14 (energiytelse per boenhet). Juridisk kvalifiseres dette
+  #     normalt som bruksendring etter SAK10 § 2-1 — prosjekt_kontekst
+  #     settes derfor til "bruksendring" (påvirker § 9-7, § 17-1).
   boenhet_oppdeling: standard
   boenhet_sammenslaing: standard
 
@@ -376,15 +592,35 @@ tiltakstype_mapping:
   riving_anlegg: riving
 
   # Innvendig
-  innvendig_brannskille: innvendig
-  innvendig_lydskille: innvendig
-  innvendig_fundamenter: innvendig
-  innvendig_barekonstruksjon: innvendig
-  innvendig_vatrom: innvendig
+  # QA 2026-04-10 (L1.2):
+  #   innvendig_* (PBL § 20-1 bokstav b "vesentlig endring/reparasjon"):
+  #     Alle fem subkategorier faller direkte under "berørte deler"-
+  #     profilen. SAK10 § 4-1 første ledd bokstav e lister "mindre
+  #     tiltak i eksisterende byggverk" som unntatt fra søknad, men
+  #     når de IKKE er unntatt (f.eks. bærende vegg-endring,
+  #     brannskille mellom brukerenheter, sammenføyning av branncelle)
+  #     utløses § 31-2 med relevante krav for berørte deler. Primært
+  #     relevant: kap 10 (bærekonstruksjon, brannskille), kap 11
+  #     (brannceller, seksjonering), kap 13 (lyd), kap 15 (våtrom VA).
+  innvendig_brannskille: innvendig       # kap 11, 10, 13 (lyd)
+  innvendig_lydskille: innvendig         # kap 13 (lyd NS 8175)
+  innvendig_fundamenter: innvendig       # kap 10 (fundament bæring)
+  innvendig_barekonstruksjon: innvendig  # kap 10 (konstruksjonssikkerhet)
+  innvendig_vatrom: innvendig            # kap 13 (fukt), kap 15 (VA)
 
   # Teknisk installasjon
+  # QA 2026-04-10 (L1.2):
+  #   tekn_inst_* (PBL § 20-1 bokstav f "bygningstekniske installasjoner"):
+  #     Ett fellesbegrep for varmeanlegg, ventilasjon, VA, ildsted,
+  #     heis, elektro mv. SAK10 § 4-1 bokstav e unntar reparasjon og
+  #     mindre innvendig installasjon innenfor bruksenhet/branncelle;
+  #     når det ikke er unntatt, gjelder relevante krav per § 31-2.
+  #     Subkategoriene _ny/_utvendig/_innvendig/_reparasjon er alle
+  #     "berørte deler"-tiltak. Ingen skille mellom innendørs og
+  #     utendørs i § 20-1 — begge kan utløse kap 11 (brann), kap 13
+  #     (inneklima/støy), kap 14 (energiforsyning) og kap 15.
   tekn_inst_ny: innvendig
-  tekn_inst_utvendig: innvendig
+  tekn_inst_utvendig: innvendig          # NB: utvendig plassering — samme regel
   tekn_inst_innvendig: innvendig
   tekn_inst_reparasjon: innvendig
 
@@ -409,6 +645,26 @@ tiltakstype_mapping:
   innhegning: konstruksjon_anlegg
   antenne: konstruksjon_anlegg
   midlertidig: midlertidig_bygning
+
+  # QA 2026-04-10 (L1.2):
+  #   mindre_tiltak er KONSERVATIV fallback-mapping. SAK10 § 3-1
+  #   "Mindre tiltak på bebygd eiendom" (PBL § 20-4 bokstav a) er en
+  #   heterogen kategori som faktisk inneholder fem undertyper med
+  #   ulike riktige profiler:
+  #     (a) enkelt tilbygg ≤50 m² (BRA/BYA) → burde være "standard"
+  #         (scope: tilbygget, full TEK17 for ny del)
+  #     (b) frittliggende bygning ≤70 m² uten beboelse → burde være
+  #         "standard" (kan være driftsbygning hvis landbruk)
+  #     (c) tilleggsdel ↔ hoveddel innenfor bruksenhet → burde være
+  #         "bruksendring_tilleggsdel" (TEK17 § 1-2(8))
+  #     (d) skilt/reklame opptil terskelverdier → trivielt
+  #     (e) frittliggende boligbygning ≤30 m² → burde være
+  #         "smaabygg_fritidsbolig" (TEK17 § 1-2(2))
+  #   "innvendig" er valgt som konservativ fallback fordi den gir
+  #   bredeste mulige §§-liste (alle kapitler, berørte deler-scope)
+  #   og ikke feilaktig ekskluderer §§. Brukeren bør ideelt velge
+  #   spesifikk tiltakstype — "mindre_tiltak" er en siste utvei.
+  #   TODO: Når UI støtter subkategorier, splitt dette i fem mappinger.
   mindre_tiltak: innvendig
 
   # Seterbruk/reindrift

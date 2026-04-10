@@ -539,9 +539,9 @@ section_gates:
             - parameter: prosjekt_kontekst
               operator: "=="
               value: "nybygg"
-            - parameter: er_hovedombygging
+            - parameter: prosjekt_kontekst
               operator: "=="
-              value: true
+              value: "hovedombygging"
         - any:
             - parameter: er_boligblokk
               operator: "=="
@@ -549,4 +549,8 @@ section_gates:
             - parameter: brukskategori
               operator: ">="
               value: 2
-    note: "Klimagassregnskap — gjelder ved oppføring og hovedombygging av boligblokk og yrkesbygning"
+    note: >-
+      Klimagassregnskap — gjelder ved oppføring og hovedombygging av
+      boligblokk og yrkesbygning. Hovedombygging utløses av
+      prosjekt_kontekst=="hovedombygging" (som automatisk settes
+      når er_hovedombygging=True, jf. engine._derive_parameters).
