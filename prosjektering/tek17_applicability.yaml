@@ -308,6 +308,32 @@ section_gates:
     note: "Ventilasjon i byggverk for publikum og arbeidsbygning"
 
   # ── Kap 15: Installasjoner og anlegg ────────────────────────
+  # Styringsparametre for Lag 3: installasjonstype (varme, VA, løft).
+  # §15-1 (generelt varme/kjøle) og §15-5–§15-8 (VA) gjelder alltid
+  # når kapittelet gjelder — nesten alle bygg har oppvarming og VA.
+  # §15-2–§15-4 er betinget av spesifikk installasjonstype.
+  # §15-9–§15-15 er betinget av løfteinnretningstype.
+
+  "15-2":
+    gate:
+      parameter: har_sentralvarme
+      operator: "=="
+      value: true
+    note: "Sentralvarme — kun når bygget har vannbåren/luftbåren sentralvarme"
+
+  "15-3":
+    gate:
+      parameter: har_skorstein
+      operator: "=="
+      value: true
+    note: "Røykkanal/skorstein — kun når bygget har forbrenningsbasert oppvarming"
+
+  "15-4":
+    gate:
+      parameter: har_varmepumpe
+      operator: "=="
+      value: true
+    note: "Varmepumpe/kuldeinstallasjon — kun når bygget har slik installasjon"
 
   "15-9":
     gate:
@@ -354,7 +380,13 @@ section_gates:
         - parameter: har_loefteplattform
           operator: "=="
           value: true
-    note: "Løfteinnretninger og harmoniserte standarder"
+        - parameter: har_rulletrapp
+          operator: "=="
+          value: true
+        - parameter: har_trappeheis
+          operator: "=="
+          value: true
+    note: "Løfteinnretninger og harmoniserte standarder — gjelder alle typer"
 
   # ── Kap 17: Klima og livsløp ────────────────────────────────
 
