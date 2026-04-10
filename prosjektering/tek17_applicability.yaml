@@ -194,6 +194,50 @@ section_gates:
   # Ingen porter nødvendig. Styringsparametre for Lag 3: konsekvensklasse
 
   # ── Kap 11: Sikkerhet ved brann ─────────────────────────────
+  #
+  # Verifisert 2026-04-09 mot full lovtekst + DiBK-veiledning.
+  #
+  # PORTER (2 av 17 §§ er betinget):
+  #   §11-5:  har_eksplosjonsfare — kun bygg med eksplosjonsrisiko
+  #   §11-15: har_husdyr — kun bygg beregnet for husdyrhold
+  #
+  # Alle andre §§ (11-1 til 11-4, 11-6 til 11-14, 11-16, 11-17)
+  # gjelder ALLTID når kap 11 gjelder. Begrunnelse:
+  #   §11-1:  Overordnet funksjonskrav
+  #   §11-2:  Risikoklassifisering (klassifisering, ikke betinget)
+  #   §11-3:  Brannklassifisering (klassifisering, ikke betinget)
+  #   §11-4:  Bæreevne — alle BKL har krav, VERDIEN varierer (Lag 3)
+  #   §11-6:  Brannspredning mellom byggverk — alltid relevant.
+  #           Ledd 7 (campingplass) er Lag 3-detalj, ikke port.
+  #   §11-7:  Brannseksjoner — alltid. Størrelsesfritak er Lag 3.
+  #   §11-8:  Brannceller — alltid
+  #   §11-9:  Materialkrav — alltid
+  #   §11-10: Tekniske installasjoner — alltid
+  #   §11-11: Rømning/redning — alltid
+  #   §11-12: Aktive tiltak — alltid. Alle bygg trenger minst
+  #           deteksjon/varsling (ledd 2). Sprinkler (ledd 1:
+  #           RK4+heis, RK6) og alarmkategori er Lag 3-verdier.
+  #   §11-13: Utgang fra branncelle — alltid
+  #   §11-14: Rømningsvei — alltid
+  #   §11-16: Manuell slokking — alltid
+  #   §11-17: Tilrettelegging for brannvesen — alltid
+  #
+  # LAG 3 STYRINGSPARAMETRE for kap 11:
+  #   Primære (driver kravverdier i de fleste §§):
+  #     - BKL (brannklasse, 1-4): §11-4 bæreevne, §11-7 seksjonsvegg,
+  #       §11-8 branncellekrav, §11-9 materialklasser, §11-10 installasjoner
+  #     - RK (risikoklasse, 1-6): §11-12 sprinkler/alarm, §11-8 brannceller,
+  #       §11-11 rømning, §11-13 utgang, §11-16 slokkeutstyr
+  #   Sekundære (justerer enkeltbestemmelser):
+  #     - etasjer: §11-3 BKL-tabell, §11-12 alarmkategori (1 vs 2+),
+  #       §11-13(2) RK4 ≤8 etg → ett trapperom
+  #     - BRA / BRA per brannseksjon: §11-7 seksjonsstørrelse (tabell 1),
+  #       §11-12(1) åpen forbindelse >800 m²
+  #     - krav_om_heis: §11-12(1)(a) RK4 + heis → sprinkler
+  #     - spesifikk brannenergi (MJ/m²): §11-7 seksjonsstørrelse +
+  #       seksjonsvegg brannmotstand — avledes fra brukskategori i Lag 3
+  #   Allerede i ProjectProfile: BKL, RK, etasjer, BRA, krav_om_heis,
+  #   har_sprinkler, bra_per_brannseksjon. Ingen nye felter nødvendig.
 
   "11-5":
     gate:
@@ -211,12 +255,23 @@ section_gates:
 
   # ── Kap 12: Planløsning og bygningsdeler ────────────────────
 
+  # Kap 12 styringsparametre for Lag 3:
+  #   - krav_om_heis → skiller tilgjengelig boenhet (§12-2 ledd 1-2) fra
+  #     vanlig boenhet (ledd 3). Driver UU-ledd i §12-4 til §12-18.
+  #   - offentlig_tilgjengelig → UU-krav (§12-1 ledd 2). Driver UU-ledd
+  #     i §12-6(6), §12-7(5-7), §12-9(2), §12-13(4), §12-14(3), §12-16(4), §12-18(3).
+  #   - har_boenhet → boenhet-spesifikke krav (romhøyde §12-7, bad §12-9,
+  #     bod §12-10, etc.)
+
   "12-2":
     gate:
-      parameter: krav_om_heis
+      parameter: har_boenhet
       operator: "=="
       value: true
-    note: "Tilgjengelig boenhet — kun i bygning med krav om heis"
+    note: >-
+      Tilgjengelig boenhet — gjelder alle bygninger med boenhet.
+      Ledd 1-2: bygning med krav om heis. Ledd 3: bygning uten heis
+      der hovedfunksjoner er på inngangsplan.
 
   "12-3":
     gate:
@@ -237,7 +292,91 @@ section_gates:
               value: 3
     note: "Heis: publikum/arbeid 2+ etasjer, eller boenhet 3+ etasjer"
 
+  "12-8":
+    gate:
+      any:
+        - parameter: har_boenhet
+          operator: "=="
+          value: true
+        - parameter: offentlig_tilgjengelig
+          operator: "=="
+          value: true
+    note: >-
+      Entré og garderobe — alle ledd er betinget: ledd 1 tilgjengelig
+      boenhet, ledd 2 UU. Ingen generelle krav.
+
+  "12-9":
+    gate:
+      any:
+        - parameter: har_boenhet
+          operator: "=="
+          value: true
+        - parameter: offentlig_tilgjengelig
+          operator: "=="
+          value: true
+    note: >-
+      Bad og toalett — ledd 1 gjelder alle boenheter (bekreftet av
+      veiledning), ledd 2 UU. Ingen generelle krav.
+
+  "12-10":
+    gate:
+      parameter: har_boenhet
+      operator: "=="
+      value: true
+    note: >-
+      Bod og oppbevaringsplass — alle tre ledd er boenhet-spesifikke.
+
   # ── Kap 13: Inneklima og helse ──────────────────────────────
+  #
+  # Verifisert 2026-04-09 (Chat 4, Fase 1.5).
+  # Les alle 16 §§ i lovtekst + DiBK-veiledning.
+  #
+  # PORTER: Kun §13-2 og §13-3 har seksjonsporter.
+  #   §13-2 og §13-3 er gjensidig eksklusive (bolig vs. publikum/arbeid).
+  #   Alle andre §§ (13-1, 13-4 til 13-16) gjelder ALLTID.
+  #
+  # §13-5 RADON: Ingen port. Loven sier «bygning med rom for varig
+  #   opphold» — IKKE boenhet-spesifikt. Gjelder alle byggtyper.
+  #   Ledd 3-unntaket (pilarer, kryperom, ventilert grunnplan) er en
+  #   dokumentasjons-/prosjekteringsbeslutning (Lag 3), ikke en port.
+  #
+  # §13-6 ledd 4 (taleoverføring), §13-7 ledd 3 (dagslys-unntak),
+  # §13-8 ledd 2 (utsyn-unntak): Gjelder publikum/arbeid.
+  #   Disse er ledd-betingelser INNENFOR seksjoner som gjelder
+  #   alltid → Lag 3, ikke porter.
+  #
+  # LAG 3 STYRINGSPARAMETRE:
+  #   Hovedakse: bygningsbruk (bolig vs. publikum/arbeid) via brukskategori
+  #   Sekundærakse: romtype (driver ventilasjonskrav per rom)
+  #
+  #   §13-2 (bolig) romtype-krav:
+  #     soverom:   26 m³/h per sengeplass
+  #     boenhet:   1.2 m³/h per m² gulvareal (gjennomsnitt)
+  #     ikke-varig-opphold: 0.7 m³/h per m² gulvareal
+  #     kjøkken:   avtrekk 36/108 m³/h (grunn/forsert)
+  #     bad:       avtrekk 54/108 m³/h
+  #     toalett:   avtrekk 36/36 m³/h
+  #     vaskerom:  avtrekk 36/72 m³/h
+  #
+  #   §13-3 (publikum/arbeid) personbelastning per arealtype:
+  #     kontorbygning:  15 m²/person → 26 m³/h per person
+  #     salgslokaler:   2.0 m²/person
+  #     undervisning:   2.0 m²/person
+  #     forsamling:     0.6 m²/person (uten faste plasser)
+  #     ståplasser:     0.3 m²/person
+  #     servering:      1.4 m²/person
+  #     materialbelastning: 2.5 m³/h per m² (i bruk), 0.7 (ikke i bruk)
+  #     avtrekk bad/dusj: 54 m³/h per dusj
+  #     avtrekk toalett:  36 m³/h per toalettstol/urinal
+  #     avtrekk heissjakt: 30 m³/h per m²
+  #     avtrekk kjeller:   2.5 m³/h per m²
+  #     avtrekk garasje:   3-6 m³/h per m² (lang-/korttid)
+  #
+  #   §13-4: aktivitetsgruppe (lett/middels/tungt) → temperaturområde
+  #   §13-5: grunnforhold (radonfare) → tiltak
+  #   §13-6: bygningstype → lydklasse C (NS 8175:2012)
+  #   §13-7: romtype → dagslysfaktor 2.0% / glasareal-formel
+  #
 
   "13-2":
     gate:
@@ -254,6 +393,32 @@ section_gates:
     note: "Ventilasjon i byggverk for publikum og arbeidsbygning"
 
   # ── Kap 15: Installasjoner og anlegg ────────────────────────
+  # Styringsparametre for Lag 3: installasjonstype (varme, VA, løft).
+  # §15-1 (generelt varme/kjøle) og §15-5–§15-8 (VA) gjelder alltid
+  # når kapittelet gjelder — nesten alle bygg har oppvarming og VA.
+  # §15-2–§15-4 er betinget av spesifikk installasjonstype.
+  # §15-9–§15-15 er betinget av løfteinnretningstype.
+
+  "15-2":
+    gate:
+      parameter: har_sentralvarme
+      operator: "=="
+      value: true
+    note: "Sentralvarme — kun når bygget har vannbåren/luftbåren sentralvarme"
+
+  "15-3":
+    gate:
+      parameter: har_skorstein
+      operator: "=="
+      value: true
+    note: "Røykkanal/skorstein — kun når bygget har forbrenningsbasert oppvarming"
+
+  "15-4":
+    gate:
+      parameter: har_varmepumpe
+      operator: "=="
+      value: true
+    note: "Varmepumpe/kuldeinstallasjon — kun når bygget har slik installasjon"
 
   "15-9":
     gate:
@@ -300,7 +465,13 @@ section_gates:
         - parameter: har_loefteplattform
           operator: "=="
           value: true
-    note: "Løfteinnretninger og harmoniserte standarder"
+        - parameter: har_rulletrapp
+          operator: "=="
+          value: true
+        - parameter: har_trappeheis
+          operator: "=="
+          value: true
+    note: "Løfteinnretninger og harmoniserte standarder — gjelder alle typer"
 
   # ── Kap 17: Klima og livsløp ────────────────────────────────
 
