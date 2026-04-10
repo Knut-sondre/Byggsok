@@ -170,12 +170,23 @@ section_gates:
 
   # ── Kap 12: Planløsning og bygningsdeler ────────────────────
 
+  # Kap 12 styringsparametre for Lag 3:
+  #   - krav_om_heis → skiller tilgjengelig boenhet (§12-2 ledd 1-2) fra
+  #     vanlig boenhet (ledd 3). Driver UU-ledd i §12-4 til §12-18.
+  #   - offentlig_tilgjengelig → UU-krav (§12-1 ledd 2). Driver UU-ledd
+  #     i §12-6(6), §12-7(5-7), §12-9(2), §12-13(4), §12-14(3), §12-16(4), §12-18(3).
+  #   - har_boenhet → boenhet-spesifikke krav (romhøyde §12-7, bad §12-9,
+  #     bod §12-10, etc.)
+
   "12-2":
     gate:
-      parameter: krav_om_heis
+      parameter: har_boenhet
       operator: "=="
       value: true
-    note: "Tilgjengelig boenhet — kun i bygning med krav om heis"
+    note: >-
+      Tilgjengelig boenhet — gjelder alle bygninger med boenhet.
+      Ledd 1-2: bygning med krav om heis. Ledd 3: bygning uten heis
+      der hovedfunksjoner er på inngangsplan.
 
   "12-3":
     gate:
@@ -195,6 +206,40 @@ section_gates:
               operator: ">="
               value: 3
     note: "Heis: publikum/arbeid 2+ etasjer, eller boenhet 3+ etasjer"
+
+  "12-8":
+    gate:
+      any:
+        - parameter: har_boenhet
+          operator: "=="
+          value: true
+        - parameter: offentlig_tilgjengelig
+          operator: "=="
+          value: true
+    note: >-
+      Entré og garderobe — alle ledd er betinget: ledd 1 tilgjengelig
+      boenhet, ledd 2 UU. Ingen generelle krav.
+
+  "12-9":
+    gate:
+      any:
+        - parameter: har_boenhet
+          operator: "=="
+          value: true
+        - parameter: offentlig_tilgjengelig
+          operator: "=="
+          value: true
+    note: >-
+      Bad og toalett — ledd 1 gjelder alle boenheter (bekreftet av
+      veiledning), ledd 2 UU. Ingen generelle krav.
+
+  "12-10":
+    gate:
+      parameter: har_boenhet
+      operator: "=="
+      value: true
+    note: >-
+      Bod og oppbevaringsplass — alle tre ledd er boenhet-spesifikke.
 
   # ── Kap 13: Inneklima og helse ──────────────────────────────
   #

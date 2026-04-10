@@ -38,6 +38,8 @@ verifiseres grundig mot full lovtekst + veiledning.
 |---|----------|--------|---------------|
 | 1 | Kap 11 (Brann) | ✅ Ferdig | Verifisert 2026-04-09. 2 porter korrekte, ingen nye. Lag 3-params dokumentert. |
 | 2 | Kap 14 (Energi) | ❌ Ikke startet | Se under |
+| 3 | Kap 12 (Planløsning) | ✅ Ferdig | Se under |
+| 4 | Kap 13 (Inneklima) | ❌ Ikke startet | Se under |
 | 3 | Kap 12 (Planløsning) | ❌ Ikke startet | Se under |
 | 4 | Kap 13 (Inneklima) | ✅ Ferdig | Se under |
 | 5 | Kap 15 (Installasjoner) | ❌ Ikke startet | Se under |
