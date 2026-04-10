@@ -32,21 +32,18 @@ verifiseres grundig mot full lovtekst + veiledning.
 
 ---
 
-## Chat-plan — velg neste ugjorte
+## Chat-plan — alle kapitler verifisert
 
-| # | Kapittel | Status | Prompt-seksjon |
+| # | Kapittel | Status | Merknader |
 |---|----------|--------|---------------|
-| 1 | Kap 11 (Brann) | ✅ Ferdig | Verifisert 2026-04-09. 2 porter korrekte, ingen nye. Lag 3-params dokumentert. |
-| 2 | Kap 14 (Energi) | ❌ Ikke startet | Se under |
-| 3 | Kap 12 (Planløsning) | ✅ Ferdig | Se under |
-| 4 | Kap 13 (Inneklima) | ❌ Ikke startet | Se under |
-| 5 | Kap 15 (Installasjoner) | ✅ Ferdig | Se under |
-| 3 | Kap 12 (Planløsning) | ❌ Ikke startet | Se under |
-| 4 | Kap 13 (Inneklima) | ✅ Ferdig | Se under |
-| 5 | Kap 15 (Installasjoner) | ❌ Ikke startet | Se under |
-| 6 | Kap 7-10 + 16-17 (Samlet) | ✅ Ferdig | Se under |
+| 1 | Kap 11 (Brann) | ✅ Ferdig | Verifisert 2026-04-09. 2 porter (§11-5, §11-15). Lag 3-params dokumentert (BKL, RK). |
+| 2 | Kap 14 (Energi) | ✅ Ferdig | Verifisert 2026-04-09. Kapittelport (fritidsbolig ≤70 m²) + §14-2/§14-5 gates for §14-5(1)(3)-unntak. Ny param: er_frittstaende. |
+| 3 | Kap 12 (Planløsning) | ✅ Ferdig | §12-2 korrigert (har_boenhet), §12-8/§12-9/§12-10 lagt til. UU-/boenhet-betinget. |
+| 4 | Kap 13 (Inneklima) | ✅ Ferdig | Kun §13-2/§13-3 porter. §13-5 radon verifisert som alltid-gjelder. Romtype-krav dokumentert for Lag 3. |
+| 5 | Kap 15 (Installasjoner) | ✅ Ferdig | Nye porter: §15-2 (sentralvarme), §15-3 (skorstein), §15-4 (varmepumpe). §15-15 utvidet. |
+| 6 | Kap 7-10 + 16-17 (Samlet) | ✅ Ferdig | §9-6/8/9 differensiert nybygg/endring. §8-10 opphevet. Kap 16 admin/drift. §17-1 krever nybygg/hovedombygging. |
 
-Marker status som ✅ etter at chatten er ferdig og pushet.
+**Status:** Alle 6 kapittelverifiseringer er ferdigstilt. Fase 1.5 er fullført. Klar for Fase 2 (Lag 3 infrastruktur).
 
 ---
 
