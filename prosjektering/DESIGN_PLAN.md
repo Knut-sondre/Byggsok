@@ -316,9 +316,10 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
    generelle krav og lar brukeren spørre per rom i lag 3?
    → Anbefaling: generelle krav + interaktiv per-rom i lag 3.
 
-2. **LLM-modell for lag 3:** Haiku (billig, rask) eller Sonnet/Opus
-   (bedre tabellforståelse)? Tabellresolusjon krever presisjon.
-   → Anbefaling: Sonnet for lag 3 (verdien av korrekthet > kostnad).
+2. **LLM-modell for lag 3:** ✅ **BESLUTTET: Sonnet (claude-sonnet-4-6)**.
+   Tabellresolusjon krever presisjon — verdien av korrekthet er høyere
+   enn kostnadsforskjellen mot Haiku. Opus kan vurderes for
+   kvalitetssikring av spesielt komplekse kapitler (§11-8 brannmotstand).
 
 3. **Caching-strategi:** Cache per (seksjon × parametersett) eller
    per (kapittel × parametersett)?
