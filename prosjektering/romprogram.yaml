@@ -1,0 +1,127 @@
+# Romprogram — standardrom per tiltakstype
+# ==========================================
+#
+# Brukes av `prosjektering/romprogram.py::infer_romprogram()` for å
+# inferere et antatt romprogram når brukeren ikke oppgir ett selv.
+# Alle inferrerte rom markeres ALLTID `må_bekreftes: true` i output
+# slik at brukeren ser hva som er antatt og hva som er faktisk oppgitt.
+#
+# Hvorfor trengs dette:
+#   TEK17 kap 13 (inneklima) og deler av kap 12 (planløsning) har
+#   romtype-avhengige krav. Lag 3 kan ikke produsere konkrete krav
+#   uten å vite hvilke rom som finnes. Inferens → sjekkliste med
+#   merknader → brukeren bekrefter/korrigerer.
+#
+# Schema per tiltakstype:
+#   kilde: str                    — hjemmel/begrunnelse for standardsettet
+#   per_boenhet: list[Rom]        — antall multipliseres med boenheter
+#     - romtype, areal, antall
+#   per_100m2_bra: list[Rom]      — antall skaleres med (bra / 100)
+#     - romtype, areal, antall_per_100m2
+#   fixed: list[Rom]              — fast antall uavhengig av BRA/boenheter
+#     - romtype, areal, antall
+#
+# VIKTIG: Romstørrelsene nedenfor er antatte referanseverdier basert
+# på typiske norske boliger og kontorbygg. De er IKKE kravverdier —
+# TEK17 §12-7 første ledd stiller ingen minstekrav til romstørrelse i
+# bolig utover at rommet skal være tilpasset funksjonen. Brukeren må
+# bekrefte arealene mot faktisk prosjekt.
+
+tiltakstyper:
+
+  # ────────────────────────────────────────────
+  # Bolig — nybygg, én eller flere boenheter
+  # Hjemmel: TEK17 §12-5 (utgang/gangareal), §12-7 (romutforming),
+  #          §12-8 (entré), §12-9 (bad/toalett), §12-10 (bod),
+  #          §13-2 (ventilasjon bolig med soverom, kjøkken, bad,
+  #          toalett, vaskerom som eksplisitt nevnte romtyper).
+  # ────────────────────────────────────────────
+  nybygg_bolig:
+    kilde: "TEK17 §12-7, §12-8, §12-9, §12-10, §13-2"
+    per_boenhet:
+      - {romtype: stue, areal: 25, antall: 1}
+      - {romtype: kjøkken, areal: 10, antall: 1}
+      - {romtype: soverom, areal: 10, antall: 3}
+      - {romtype: bad, areal: 6, antall: 1}
+      - {romtype: toalett, areal: 2, antall: 1}
+      - {romtype: entré, areal: 4, antall: 1}
+      - {romtype: bod, areal: 5, antall: 1}
+
+  # ────────────────────────────────────────────
+  # Bolig — kompakt (≤70 m² BRA)
+  # Mindre romsett, ofte stue/kjøkken i ett
+  # ────────────────────────────────────────────
+  nybygg_under70:
+    kilde: "TEK17 §12-7, §13-2 — kompakt bolig ≤70 m²"
+    per_boenhet:
+      - {romtype: stue_kjøkken, areal: 22, antall: 1}
+      - {romtype: soverom, areal: 10, antall: 2}
+      - {romtype: bad, areal: 5, antall: 1}
+      - {romtype: entré, areal: 3, antall: 1}
+      - {romtype: bod, areal: 3, antall: 1}
+
+  # ────────────────────────────────────────────
+  # Mikrohus / frittliggende småbygg ≤30 m² + fritidsbolig
+  # (§1-2(2)) — romhøyde 2,2 m, forenklet planløsning.
+  # Typisk kombinert oppholdsrom.
+  # ────────────────────────────────────────────
+  mikrohus:
+    kilde: "TEK17 §1-2(2), §12-7(2) bokstav c — frittliggende ≤30 m²"
+    per_boenhet:
+      - {romtype: oppholdsrom, areal: 15, antall: 1}
+      - {romtype: soverom, areal: 7, antall: 1}
+      - {romtype: bad, areal: 4, antall: 1}
+
+  # ────────────────────────────────────────────
+  # Nybygg over 70 m² — ANTAKELSE: kontorbygning
+  # tiltakstypen sier ikke noe om bruk, men standardcasen i
+  # prosjekteringsplanen (DESIGN_PLAN) bruker kontorbygg.
+  # Dersom prosjektet har annen brukskategori (forretning,
+  # skole, hotell) må brukeren overstyre via merge_romprogram().
+  #
+  # Personbelastning: TEK17 §13-3 tabell 1 → 15 m²/person for
+  # kontorbygning. Det gir ~6-7 personer per 100 m² BRA.
+  # Realistisk arealbruk etter sirkulasjon/fellesareal:
+  # ~5 kontor-arbeidsplasser per 100 m² BRA.
+  # ────────────────────────────────────────────
+  nybygg_over70:
+    kilde: "TEK17 §13-3 tabell 1 — kontorbygning (15 m²/person)"
+    per_100m2_bra:
+      - {romtype: kontor, areal: 15, antall_per_100m2: 5}
+      - {romtype: møterom, areal: 15, antall_per_100m2: 0.5}
+      - {romtype: toalett, areal: 3, antall_per_100m2: 1}
+    fixed:
+      - {romtype: resepsjon, areal: 10, antall: 1}
+      - {romtype: pauserom, areal: 20, antall: 1}
+      - {romtype: kopirom, areal: 6, antall: 1}
+
+  # ────────────────────────────────────────────
+  # Driftsbygg i landbruket — under 1000 m² (§1-2(1))
+  # Forenklet TEK17 (kap 8, 12, 13 delvis). Kap 13 har
+  # egne bestemmelser for landbruksbygg; luftmengdene
+  # vurderes «så langt det passer».
+  # ────────────────────────────────────────────
+  driftsbygg_under1000:
+    kilde: "TEK17 §1-2(1) — driftsbygg landbruk <1000 m²"
+    per_100m2_bra:
+      - {romtype: husdyrrom, areal: 70, antall_per_100m2: 1}
+    fixed:
+      - {romtype: foringsrom, areal: 15, antall: 1}
+      - {romtype: melkerom, areal: 10, antall: 1}
+      - {romtype: teknisk_rom, areal: 10, antall: 1}
+      - {romtype: redskapsrom, areal: 25, antall: 1}
+
+  # ────────────────────────────────────────────
+  # Driftsbygg i landbruket — over 1000 m² (§1-2(1))
+  # Større anlegg: større husdyrrom, eget kontor.
+  # ────────────────────────────────────────────
+  driftsbygg_over1000:
+    kilde: "TEK17 §1-2(1) — driftsbygg landbruk ≥1000 m²"
+    per_100m2_bra:
+      - {romtype: husdyrrom, areal: 80, antall_per_100m2: 1}
+    fixed:
+      - {romtype: foringsrom, areal: 25, antall: 1}
+      - {romtype: melkerom, areal: 15, antall: 1}
+      - {romtype: teknisk_rom, areal: 15, antall: 1}
+      - {romtype: redskapsrom, areal: 40, antall: 1}
+      - {romtype: kontor, areal: 10, antall: 1}
