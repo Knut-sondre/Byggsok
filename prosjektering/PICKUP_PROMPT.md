@@ -36,6 +36,9 @@ verifiseres grundig mot full lovtekst + veiledning.
 
 | # | Kapittel | Status | Prompt-seksjon |
 |---|----------|--------|---------------|
+| 1 | Kap 11 (Brann) | ❌ Ikke startet | Se under |
+| 2 | Kap 14 (Energi) | ✅ Ferdig | Se under |
+| 3 | Kap 12 (Planløsning) | ❌ Ikke startet | Se under |
 | 1 | Kap 11 (Brann) | ✅ Ferdig | Verifisert 2026-04-09. 2 porter korrekte, ingen nye. Lag 3-params dokumentert. |
 | 2 | Kap 14 (Energi) | ❌ Ikke startet | Se under |
 | 3 | Kap 12 (Planløsning) | ✅ Ferdig | Se under |

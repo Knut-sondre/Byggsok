@@ -69,7 +69,7 @@ parameter_derivation:
     source: user_input
     hint_from_brukskategori:
       1: ["smaahus", "boligblokk"]
-      2: ["kontorbygning", "forretningsbygning"]
+      2: ["kontorbygning", "forretningsbygning", "lett_industri"]
       3: ["kulturbygning", "idrettsbygning", "barnehage", "skolebygning", "universitet_hoeyskole"]
       4: ["kulturbygning", "idrettsbygning"]
       5: ["hotellbygning"]
@@ -92,6 +92,8 @@ parameter_derivation:
       Sykehus/sykehjem/lett_industri har høyere rammer (265/230/160)
       der varmegjenvinning medfører smitterisiko. Småhus-formelen
       varierer med oppvarmet BRA (f.eks. 180 m² → 109 kWh/m²).
+      Fritidsbolig >150 m² bruker småhus-kategorien (§14-2(1) tabell).
+      Fritidsbolig 70–150 m²: §14-2 gjelder ikke (§14-5(3)).
 
 # ──────────────────────────────────────────────────────────────
 # Applicability-profiler
