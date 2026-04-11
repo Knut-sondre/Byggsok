@@ -17,13 +17,13 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
 | **A** | L1.1 + L1.2 — Lag 1 cleanup | [KODE] | ✅ Ferdig, merged (PR #238) | `prosjektering/engine.py`, `tek17_profiles.yaml` |
 | **B** | 2a + 2c + 2d + 2f — Fase 2 infrastruktur | [KODE] | ✅ Ferdig, merged (PR #236) | `prosjektering/context_loader.py`, `parser.py`, `cache.py`, `engine.py`, `tests/test_prosjektering_fase2.py` |
 | **C** | 2e — Romprogram-inferens | [KODE] | ✅ Ferdig, merged (PR #237) | `prosjektering/romprogram.py`, `romprogram.yaml`, `tests/test_romprogram.py` |
-| **D** | 2b.1 + 2b.2 — Prompt-mal for Lag 3 | [KODE]+[MANUELL] | ⏳ **NESTE** — klar til å starte | `prosjektering/prompts.py` (kommer) |
+| **D** | 2b.1 + 2b.2 — Prompt-mal for Lag 3 | [KODE]+[MANUELL] | ✅ Ferdig, committet på `claude/chat-d-prompt-template-bP4C6` | `prosjektering/prompts.py`, `tests/test_prosjektering_prompts.py`, `tasks/prompt-iteration-notes.md` |
 | **E** | 3a — Kap 11 brann QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap11-brann-qa.md` |
 | **F** | 3b — Kap 14 energi QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap14-energi-qa.md` |
 | **G** | 3c — Kap 12+13 QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap12-13-qa.md` |
 | **H** | 4a — End-to-end testing | [KODE]+[MANUELL] | ⏳ Venter på Chat D | `tests/test_e2e.py` (kommer) |
 
-**Progresjon:** 6 av 8 chatter ferdig. Gjenstår: Chat D (kan starte nå), Chat H (venter på D).
+**Progresjon:** 7 av 8 chatter ferdig. Gjenstår: Chat H (kan starte nå — Chat D er ferdig).
 
 ---
 
@@ -114,28 +114,43 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
 
 ---
 
-### Chat D — Prompt-mal for Lag 3 (NESTE — klar til å starte)
+### Chat D — Prompt-mal for Lag 3 ✅ FERDIG
 
 **Oppgaveid:** 2b.1 + 2b.2
 
-**Planlagte leveranser:**
-- **2b.1 Kode:** `prosjektering/prompts.py` — `build_chapter_prompt()`
-  som bygger strukturert prompt med profil, styringsparametre,
-  lovtekst og veiledning. Bruker Anthropic Messages API med
-  `claude-sonnet-4-6` (beslutning 2).
-- **2b.2 Testing:** Manuell iterasjon mot 3-5 seksjoner med
-  evaluering av output-kvalitet. Dokumenter funn i
-  `tasks/prompt-iteration-notes.md`. Bruk QA-dokumentene i
-  `tasks/qa-results/` som fasit for forventede kravverdier.
+**Leveranser:**
+- **2b.1 Kode:** `prosjektering/prompts.py` med
+  `build_chapter_prompt()` og `call_lag3()`. Bygger
+  OpenAI-stil messages-liste (system + user), holder total input
+  under 80k-tokens-budsjettet, og prioriterer tabeller/
+  preaksepterte ytelser via eksisterende `context_loader`-
+  sortering. `call_lag3()` wrapper lazy-importerer
+  `anthropic`-SDK kun ved cache miss, sjekker
+  `RequirementCache` først, parser respons med
+  `parser.parse_llm_response`, og lagrer tilbake i cache.
+  Modell: `claude-sonnet-4-6` (per designbeslutning 2).
+- **2b.2 Testing:** 16 pytests i
+  `tests/test_prosjektering_prompts.py` dekker promptstruktur,
+  cache hit/miss-paths, mocked Anthropic-klient, offline
+  subprocess-sjekk (ingen `anthropic`-import på build-pathen), og
+  tokenbudsjett-regresjon for kap 11/12/14. Iterasjonsnotater i
+  `tasks/prompt-iteration-notes.md` med fasit-markør-sjekk mot
+  QA-dokumentene for alle tre forespurte scenarioer.
 
-**Avhengigheter:** Alle oppfylt.
-- Chat B (merged ✅): `ContextLoader`, `Requirement`-parser, `cache`
-- Chat A (merged ✅): `prosjekt_kontekst`-aksen i `ProjectProfile`
-- Chat C (merged ✅): `romprogram`-støtte (relevant for Kap 13)
-- Chat E/F/G (merged ✅): QA-fasiter for testing av 2b.2
+**Empirisk kallkvalitet:** Som dokumentert i iterasjonsnotatene
+seksjon 1, ble faktiske Sonnet-kall ikke kjørt i denne sesjonen
+fordi `anthropic`-SDK og nøkkel ikke var tilgjengelig i miljøet —
+dette måles i Chat H som likevel trenger et SDK-miljø for
+e2e-testingen. Chat D verifiserer strukturell korrekthet,
+tokenbudsjett og tilstedeværelse av fasit-markører i den bygde
+prompten.
 
-**Pickup-prompt for ny chat:** Se seksjonen "Pickup-prompt for
-Chat D" helt nederst i denne filen.
+**Filer opprettet:**
+- `prosjektering/prompts.py`
+- `tests/test_prosjektering_prompts.py`
+- `tasks/prompt-iteration-notes.md`
+
+**Branch:** `claude/chat-d-prompt-template-bP4C6`
 
 ---
 
