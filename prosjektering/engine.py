@@ -58,8 +58,12 @@ class ProjectProfile:
 
     # New Fase 1 fields
     energikategori: str | None = None       # "smaahus", "boligblokk", etc. (§14-2)
-    prosjekt_kontekst: str = "nybygg"       # "nybygg" | "eksisterende" | "bruksendring"
-    er_hovedombygging: bool = False         # PBL §31-2
+    # prosjekt_kontekst (PBL §31-2): "nybygg" | "hovedombygging" |
+    #     "endring_eksisterende" | "bruksendring"
+    # None = auto-derive from tiltakstype + er_hovedombygging i _derive_parameters.
+    # Se tek17_profiles.yaml → prosjekt_kontekst for derivasjonslogikk.
+    prosjekt_kontekst: str | None = None
+    er_hovedombygging: bool = False         # PBL §31-2 1. ledd 2. punktum — eksplisitt flagg
     har_heis: bool | None = None            # None = auto-derive from krav_om_heis
     har_sprinkler: bool = False
     har_vedovn: bool = False
@@ -108,6 +112,12 @@ class EvaluationResult:
     tek17_ref: str | None
     parameters: dict[str, Any]
     sections: list[SectionResult] = field(default_factory=list)
+    requirements_resolved: bool = False
+    requirements: list[Any] = field(default_factory=list)
+    requirements_note: str = (
+        "Krav ikke løst — kjør med --with-requirements for å hente "
+        "kravverdier fra Lag 3."
+    )
 
     def applicable_sections(self) -> list[SectionResult]:
         return [s for s in self.sections if s.applies]
@@ -115,12 +125,18 @@ class EvaluationResult:
     def summary(self) -> str:
         total = len(self.sections)
         applicable = len(self.applicable_sections())
+        req_line = (
+            f"\n  Krav: {len(self.requirements)} løste kravverdier"
+            if self.requirements_resolved
+            else f"\n  Krav: IKKE LØST — {self.requirements_note}"
+        )
         return (
             f"TEK17 evaluering: {self.tiltakstype} ({self.profile_name})\n"
             f"  Gjeldende seksjoner: {applicable}/{total}\n"
             f"  Brannklasse: {self.parameters.get('brannklasse', '?')}\n"
             f"  Risikoklasse: {self.parameters.get('risikoklasse', '?')}\n"
             f"  Konsekvensklasse: {self.parameters.get('konsekvensklasse', '?')}"
+            f"{req_line}"
         )
 
 
@@ -138,8 +154,32 @@ class TEK17Engine:
             return _load_yaml(path)
         return {}
 
-    def evaluate(self, profile: ProjectProfile) -> EvaluationResult:
-        """Evaluate TEK17 applicability for a project profile."""
+    def evaluate(
+        self,
+        profile: ProjectProfile,
+        with_requirements: bool = False,
+        resolver: Any = None,
+    ) -> EvaluationResult:
+        """Evaluate TEK17 applicability for a project profile.
+
+        Parameters
+        ----------
+        profile : ProjectProfile
+            The project to evaluate.
+        with_requirements : bool, default False
+            If False (the default, offline mode), Lag 1 + Lag 2 are
+            evaluated and the returned ``EvaluationResult`` carries a
+            ``requirements_note`` explaining that Lag 3 was skipped.
+            No LLM client is imported or instantiated — the call is
+            fully offline.
+            If True, the caller must supply a ``resolver`` callable
+            which will be invoked with the evaluation result and is
+            expected to return a list of ``Requirement`` objects.
+        resolver : callable | None
+            Optional Lag 3 resolver. Signature:
+            ``resolver(profile, applicable_sections) -> list[Requirement]``.
+            Only called when ``with_requirements=True``.
+        """
         # Step 1: Resolve tiltakstype → profile
         profile_name = self._resolve_profile(profile.tiltakstype)
         profile_def = self._resolve_profile_def(profile_name)
@@ -155,7 +195,7 @@ class TEK17Engine:
             profile, profile_def, applicable_chapters
         )
 
-        return EvaluationResult(
+        result = EvaluationResult(
             tiltakstype=profile.tiltakstype,
             profile_name=profile_name,
             profile_description=profile_def.get("description", ""),
@@ -163,6 +203,22 @@ class TEK17Engine:
             parameters=profile.as_dict(),
             sections=sections,
         )
+
+        # Step 5 (optional): Lag 3 kravresolusjon
+        if with_requirements:
+            if resolver is None:
+                raise ValueError(
+                    "with_requirements=True requires a resolver callable. "
+                    "Pass resolver=... or keep --with-requirements off."
+                )
+            applicable = [s for s in sections if s.applies]
+            result.requirements = list(resolver(profile, applicable))
+            result.requirements_resolved = True
+            result.requirements_note = (
+                f"{len(result.requirements)} krav løst via Lag 3-resolver."
+            )
+
+        return result
 
     def _resolve_profile(self, tiltakstype: str) -> str:
         mapping = self._profiles.get("tiltakstype_mapping", {})
@@ -188,6 +244,24 @@ class TEK17Engine:
     def _derive_parameters(self, profile: ProjectProfile) -> None:
         """Derive all parameters from base inputs."""
         derivation = self._profiles.get("parameter_derivation", {})
+
+        # prosjekt_kontekst (PBL §31-2) — auto-derive fra tiltakstype +
+        # er_hovedombygging-flagget. Brukeroverstyring vinner alltid.
+        # Prioritet: user_explicit → er_hovedombygging → tiltakstype-mapping → "nybygg"
+        if profile.prosjekt_kontekst is None:
+            if profile.er_hovedombygging:
+                profile.prosjekt_kontekst = "hovedombygging"
+            else:
+                kontekst_mapping = self._profiles.get(
+                    "prosjekt_kontekst", {}
+                ).get("tiltakstype_kontekst_mapping", {})
+                profile.prosjekt_kontekst = kontekst_mapping.get(
+                    profile.tiltakstype, "nybygg"
+                )
+        # Sett er_hovedombygging-flagget hvis kontekst er eksplisitt satt
+        # til "hovedombygging" (speiles for seksjon-porter som bruker flagget).
+        if profile.prosjekt_kontekst == "hovedombygging":
+            profile.er_hovedombygging = True
 
         # Risikoklasse from brukskategori
         if profile.risikoklasse is None:
@@ -507,23 +581,80 @@ _CHAPTER_TITLES = {
 }
 
 
-if __name__ == "__main__":
-    import sys
+def _cli(argv: list[str]) -> int:
+    """CLI entry point for `python -m prosjektering.engine`.
+
+    Usage::
+
+        python -m prosjektering.engine [tiltakstype] [--with-requirements]
+
+    By default, ``--with-requirements`` is OFF: the engine runs Lag 1 + Lag 2
+    only and the output shows "Krav: IKKE LØST". Passing the flag activates
+    Lag 3 (AI requirement resolution) via the default resolver, which
+    requires the ``anthropic`` SDK and an API key. Without the flag, the
+    CLI has no runtime dependency on the Anthropic SDK.
+    """
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        prog="prosjektering.engine",
+        description="TEK17 applicability engine (Lag 1 + Lag 2).",
+    )
+    parser.add_argument(
+        "tiltakstype",
+        nargs="?",
+        default="nybygg_bolig",
+        help="TEK17 tiltakstype (default: nybygg_bolig)",
+    )
+    parser.add_argument(
+        "--with-requirements",
+        action="store_true",
+        default=False,
+        help=(
+            "Activate Lag 3 AI requirement resolution. Requires anthropic "
+            "SDK and API key. Without this flag the engine runs offline."
+        ),
+    )
+    parser.add_argument("--brukskategori", type=int, default=1)
+    parser.add_argument("--bra", type=float, default=180)
+    parser.add_argument("--etasjer", type=int, default=2)
+    parser.add_argument("--boenheter", type=int, default=1)
+
+    args = parser.parse_args(argv)
 
     engine = TEK17Engine()
-
-    if len(sys.argv) > 1:
-        tiltakstype = sys.argv[1]
-    else:
-        tiltakstype = "nybygg_bolig"
-
     profile = ProjectProfile(
-        tiltakstype=tiltakstype,
-        brukskategori=1,  # bolig
-        bra=180,
-        etasjer=2,
-        boenheter=1,
+        tiltakstype=args.tiltakstype,
+        brukskategori=args.brukskategori,
+        bra=args.bra,
+        etasjer=args.etasjer,
+        boenheter=args.boenheter,
     )
 
-    result = engine.evaluate(profile)
+    resolver = None
+    if args.with_requirements:
+        # Import the resolver lazily so that the default offline path
+        # never imports the anthropic SDK.
+        try:
+            from prosjektering.resolver import default_resolver  # type: ignore
+            resolver = default_resolver
+        except ImportError as exc:
+            print(
+                "FEIL: --with-requirements krever prosjektering.resolver "
+                f"(Lag 3), men import feilet: {exc}\n"
+                "Kjør uten flagget for offline modus (kun Lag 1 + Lag 2).",
+            )
+            return 2
+
+    result = engine.evaluate(
+        profile,
+        with_requirements=args.with_requirements,
+        resolver=resolver,
+    )
     print_evaluation(result)
+    return 0
+
+
+if __name__ == "__main__":
+    import sys
+    raise SystemExit(_cli(sys.argv[1:]))
