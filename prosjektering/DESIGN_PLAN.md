@@ -292,21 +292,104 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
 - Manuell: Claude-i-kontekst definerer standardrom per tiltakstype
   basert på veiledningsdata (f.eks. nybygg_bolig → 3 soverom etc.)
 
-### Fase 3: Lag 3 kvalitetssikring
+### Fase 3: Lag 3 kvalitetssikring (claude.ai-arbeidsflyt)
 
-**Oppgave 3a: Kap 11 brann QA** **[MANUELL]** (LLM-lesing)
+> **Viktig — Fase 3 kjøres i claude.ai, ikke Claude Code.** Hvert
+> kapittel har for store kontekstkrav (kap 11 alene har 21
+> veiledningsfiler for §11-8) til at Claude Code-subagenter kan
+> håndtere dem pålitelig. Claude.ai har større kontekstvindu og
+> støtter fil-upload, noe som passer perfekt for disse oppgavene.
+
+#### Arbeidsflyt
+
+```
+data/lovdata_cache/          ┌───────────────────────┐
+data/veiledning/Tek-17/  ───▶│ build_qa_packages.py  │
+                             └──────────┬────────────┘
+                                        │
+                             ┌──────────▼────────────┐
+                             │  tasks/qa-packages/   │
+                             │  ─ BRIEFING.md        │
+                             │  ─ PROMPTS.md         │
+                             │  ─ chat-e-kap11-*.md  │
+                             │  ─ chat-f-kap14-*.md  │
+                             │  ─ chat-g-kap12-13.md │
+                             └──────────┬────────────┘
+                                        │
+                                    ┌───▼───┐
+                                    │  Du   │  (last ned + upload)
+                                    └───┬───┘
+                                        │
+                          ┌─────────────▼─────────────┐
+                          │   claude.ai (Sonnet/Opus) │
+                          │   - Upload 2 filer        │
+                          │   - Lim inn prompt        │
+                          │   - Produser QA-doc       │
+                          └─────────────┬─────────────┘
+                                        │
+                                    ┌───▼───┐
+                                    │  Du   │  (copy + commit)
+                                    └───┬───┘
+                                        │
+                             ┌──────────▼────────────┐
+                             │  tasks/qa-results/    │
+                             │  ─ kap11-brann-qa.md  │
+                             │  ─ kap14-energi-qa.md │
+                             │  ─ kap12-13-qa.md     │
+                             └───────────────────────┘
+```
+
+Full arbeidsflyt dokumentert i `tasks/qa-packages/README.md`.
+
+#### Oppgaver
+
+**Oppgave 3a: Kap 11 brann QA** **[MANUELL]** (claude.ai)
 - Les alle 21 veiledningsfiler for §11-8
-- Verifiser tabellverdier (brannmotstand per BKL)
-- Kjør 3 testscenarioer (BKL1 enebolig, BKL2 blokk, BKL3 sykehus)
+- Verifiser tabellverdier (brannmotstand per brannklasse)
+- Dokumenter struktur for `tek17-11-8/`-mappen (a.md til q.md)
+- Kjør 3 testscenarioer (enebolig brannklasse 1, boligblokk
+  brannklasse 2, sykehus brannklasse 3)
+- Output: `tasks/qa-results/kap11-brann-qa.md`
 
-**Oppgave 3b: Kap 14 energi QA** **[MANUELL]** (LLM-lesing)
-- Verifiser energiramme-tabell (13 bygningskategorier)
-- Verifiser U-verdi-tabell (§14-3)
+**Oppgave 3b: Kap 14 energi QA** **[MANUELL]** (claude.ai)
+- Verifiser energiramme-tabell (13 bygningskategorier, §14-2(1))
+- Verifiser alternativ compliance-tabell (§14-2(2), "punktene 1-9")
+- Verifiser U-verdi-tabell (§14-3, både normal og laftede)
+- Dokumenter alle 5 ledd i §14-5
 - Test med 2 scenarioer (småhus, kontorbygg)
+- Output: `tasks/qa-results/kap14-energi-qa.md`
 
-**Oppgave 3c: Kap 12+13 QA** **[MANUELL]** (LLM-lesing)
-- Kap 12: UU-krav, heis-krav, tilgjengelig boenhet
-- Kap 13: ventilasjonskrav per romtype (bolig vs. publikum/arbeid)
+**Oppgave 3c: Kap 12+13 QA** **[MANUELL]** (claude.ai)
+- Kap 12: Alle 18 §§, UU-krav, heis-krav, tilgjengelig boenhet,
+  målkrav (bredder, høyder, stigninger) til YAML
+- Kap 13: Alle 16 §§, ventilasjonskrav per romtype (§13-2 bolig,
+  §13-3 publikum/arbeid), radon, lyd, fukt, våtrom
+- Romtype-taksonomi som matcher `prosjektering/romprogram.yaml`
+- Output: `tasks/qa-results/kap12-13-qa.md`
+
+#### Kvalitetskrav til QA-dokumentene
+
+Hvert QA-dokument skal:
+
+1. **Bruke eksakte ProjectProfile-feltnavn** (brannklasse, ikke
+   BKL; risikoklasse, ikke RK; bra, ikke BRA). Se BRIEFING.md
+   seksjon 2 for komplett liste.
+2. **Bruke korrekte `prosjekt_kontekst`-verdier**: `nybygg`,
+   `hovedombygging`, `endring_eksisterende`, `bruksendring`.
+3. **Ha kildehenvisning** på hver tabellverdi, som peker til
+   paragraf/ledd + veiledningsfil.
+4. **Være flattbart til `Requirement`**-dataklassen fra
+   `prosjektering/parser.py` — hver kravverdi skal kunne
+   uttrykkes som (section_id, krav_type, verdi, ledd, enhet,
+   kilde, note).
+5. **Følge output-malen** i BRIEFING.md seksjon 4.
+
+#### Gjenstående Fase 3-arbeid
+
+Fase 3 dekker kun kap 11, 12, 13, 14. QA av kap 7-10, 15, 16, 17
+er **ikke** planlagt. Disse kapitlene har enklere portlogikk og
+mindre komplekse tabeller, så de kan håndteres i Fase 4/5 hvis
+behovet viser seg.
 
 ### Fase 4: End-to-end testing
 
@@ -345,10 +428,10 @@ Ferdigstilt 2026-04-09 på `claude/ultrathink-phase-1-dDCY1`.
 | 2e.1 | Romprogram-inferens (inferenskode + `må_bekreftes`) | **[KODE]** | `prosjektering/romprogram.py` |
 | 2e.2 | Definer standardrom per tiltakstype | **[MANUELL]** | `prosjektering/romprogram.yaml` |
 | 2f | Offline-modus / `--with-requirements`-flagg | **[KODE]** | `prosjektering/engine.py` |
-| **Fase 3: Lag 3 kvalitetssikring** | | | |
-| 3a | Kap 11 brann QA (§11-8 tabeller) | **[MANUELL]** | `tasks/kap11-qa.md` |
-| 3b | Kap 14 energi QA (energirammer, U-verdier) | **[MANUELL]** | `tasks/kap14-qa.md` |
-| 3c | Kap 12+13 QA (UU, ventilasjon per rom) | **[MANUELL]** | `tasks/kap12-13-qa.md` |
+| **Fase 3: Lag 3 kvalitetssikring** (kjøres i claude.ai, ikke Claude Code) | | | |
+| 3a | Kap 11 brann QA (§11-8 tabeller) | **[MANUELL]** | `tasks/qa-results/kap11-brann-qa.md` |
+| 3b | Kap 14 energi QA (energirammer, U-verdier) | **[MANUELL]** | `tasks/qa-results/kap14-energi-qa.md` |
+| 3c | Kap 12+13 QA (UU, ventilasjon per rom) | **[MANUELL]** | `tasks/qa-results/kap12-13-qa.md` |
 | **Fase 4: End-to-end** | | | |
 | 4a.1 | Kjør 10 testscenarioer gjennom pipelinen | **[KODE]** | `tests/test_e2e.py` |
 | 4a.2 | Verifiser output mot lovtekst | **[MANUELL]** | `tests/test_e2e.py` |
