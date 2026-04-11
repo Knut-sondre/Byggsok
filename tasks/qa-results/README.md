@@ -4,7 +4,19 @@ Denne mappen inneholder kvalitetssikringsdokumenter produsert av
 claude.ai-sesjoner for TEK17 Lag 3. Hvert dokument er
 referansegrunnlaget for AI-kravresolusjon i et kapittel.
 
-## Filer
+## Chat-logg (status for alle utviklingschatter)
+
+📋 Se [`CHAT-LOG.md`](./CHAT-LOG.md) for samlet oversikt over alle
+8 chatter (A-H) i implementeringsplanen — hva som er ferdig, hva
+som er under arbeid, og hvor leveransene bor.
+
+**Viktig:** Chat A, B, C og D produserer kode som ligger i
+`prosjektering/` og `tests/` (kan ikke flyttes uten å bryte imports).
+Chat E, F, G produserer QA-dokumenter som havner her. Chat H gir
+testinfrastruktur. CHAT-LOG dokumenterer alt med lenker til riktig
+plassering.
+
+## Filer i denne mappen
 
 | Fil | Oppgave | Kilde |
 |---|---|---|
