@@ -14,14 +14,16 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
 
 | Chat | Oppgave | Type | Status | Leveranse |
 |---|---|---|---|---|
-| **A** | L1.1 + L1.2 — Lag 1 cleanup | [KODE] | ✅ Ferdig, merged | `prosjektering/engine.py`, `tek17_profiles.yaml` |
-| **B** | 2a + 2c + 2d + 2f — Fase 2 infrastruktur | [KODE] | ✅ Ferdig, merged | `prosjektering/context_loader.py`, `parser.py`, `cache.py`, `engine.py`, `tests/test_prosjektering_fase2.py` |
-| **C** | 2e — Romprogram-inferens | [KODE] | ✅ Ferdig, merged | `prosjektering/romprogram.py`, `romprogram.yaml`, `tests/test_romprogram.py` |
-| **D** | 2b.1 + 2b.2 — Prompt-mal for Lag 3 | [KODE]+[MANUELL] | ⏳ Ikke startet | `prosjektering/prompts.py` (kommer) |
-| **E** | 3a — Kap 11 brann QA | [MANUELL] | 🟡 Utført i claude.ai, venter kvalitetssjekk | `tasks/qa-results/kap11-brann-qa.md` (kommer) |
-| **F** | 3b — Kap 14 energi QA | [MANUELL] | 🟡 Utført i claude.ai, venter kvalitetssjekk | `tasks/qa-results/kap14-energi-qa.md` (kommer) |
-| **G** | 3c — Kap 12+13 QA | [MANUELL] | 🟡 Utført i claude.ai, venter kvalitetssjekk | `tasks/qa-results/kap12-13-qa.md` (kommer) |
-| **H** | 4a — End-to-end testing | [KODE]+[MANUELL] | ⏳ Ikke startet, venter D+E+F+G | `tests/test_e2e.py` (kommer) |
+| **A** | L1.1 + L1.2 — Lag 1 cleanup | [KODE] | ✅ Ferdig, merged (PR #238) | `prosjektering/engine.py`, `tek17_profiles.yaml` |
+| **B** | 2a + 2c + 2d + 2f — Fase 2 infrastruktur | [KODE] | ✅ Ferdig, merged (PR #236) | `prosjektering/context_loader.py`, `parser.py`, `cache.py`, `engine.py`, `tests/test_prosjektering_fase2.py` |
+| **C** | 2e — Romprogram-inferens | [KODE] | ✅ Ferdig, merged (PR #237) | `prosjektering/romprogram.py`, `romprogram.yaml`, `tests/test_romprogram.py` |
+| **D** | 2b.1 + 2b.2 — Prompt-mal for Lag 3 | [KODE]+[MANUELL] | ⏳ **NESTE** — klar til å starte | `prosjektering/prompts.py` (kommer) |
+| **E** | 3a — Kap 11 brann QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap11-brann-qa.md` |
+| **F** | 3b — Kap 14 energi QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap14-energi-qa.md` |
+| **G** | 3c — Kap 12+13 QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap12-13-qa.md` |
+| **H** | 4a — End-to-end testing | [KODE]+[MANUELL] | ⏳ Venter på Chat D | `tests/test_e2e.py` (kommer) |
+
+**Progresjon:** 6 av 8 chatter ferdig. Gjenstår: Chat D (kan starte nå), Chat H (venter på D).
 
 ---
 
@@ -112,7 +114,7 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
 
 ---
 
-### Chat D — Prompt-mal for Lag 3 (ikke startet)
+### Chat D — Prompt-mal for Lag 3 (NESTE — klar til å starte)
 
 **Oppgaveid:** 2b.1 + 2b.2
 
@@ -123,72 +125,59 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
   `claude-sonnet-4-6` (beslutning 2).
 - **2b.2 Testing:** Manuell iterasjon mot 3-5 seksjoner med
   evaluering av output-kvalitet. Dokumenter funn i
-  `tasks/prompt-iteration-notes.md`.
+  `tasks/prompt-iteration-notes.md`. Bruk QA-dokumentene i
+  `tasks/qa-results/` som fasit for forventede kravverdier.
 
-**Avhengigheter:** Chat B (merged ✅). Myk avhengighet til Chat E/F/G
-for fasitverdier i testfasen.
+**Avhengigheter:** Alle oppfylt.
+- Chat B (merged ✅): `ContextLoader`, `Requirement`-parser, `cache`
+- Chat A (merged ✅): `prosjekt_kontekst`-aksen i `ProjectProfile`
+- Chat C (merged ✅): `romprogram`-støtte (relevant for Kap 13)
+- Chat E/F/G (merged ✅): QA-fasiter for testing av 2b.2
 
-**Pickup-prompt:** Se `tasks/qa-packages/PROMPTS.md` (krever
-oppdatering for å reflektere at Chat B-klassene nå eksisterer).
+**Pickup-prompt for ny chat:** Se seksjonen "Pickup-prompt for
+Chat D" helt nederst i denne filen.
 
 ---
 
-### Chat E — Kap 11 brann QA (utført, venter sjekk)
+### Chat E — Kap 11 brann QA ✅ FERDIG
 
 **Oppgaveid:** 3a
 
 **Metode:** Utført i claude.ai-sesjon med `BRIEFING.md` +
-`chat-e-kap11-brann.md` som input. Se
-`tasks/qa-packages/PROMPTS.md` for den brukte prompten.
+`chat-e-kap11-brann.md` som input. Sanity-sjekk kjørt i claude.ai
+med egen prompt, deretter committet via GitHub web UI.
 
-**Planlagt leveranse:** `tasks/qa-results/kap11-brann-qa.md`
+**Leveranse:** `tasks/qa-results/kap11-brann-qa.md` (1331 linjer)
 
-**Status:** 🟡 Dokument produsert av claude.ai, ikke ennå committet
-til repoet. Trenger kvalitetssjekk mot:
-- Seksjonsdekning (17 paragrafer §11-1 til §11-17)
-- Korrekte `prosjekt_kontekst`-verdier (4, ikke 3)
-- Parameternavn (brannklasse ikke BKL, risikoklasse ikke RK)
-- `kilde:`-felt på tabellverdier
-- `Requirement`-mapping (flattbart til parser.py-strukturen)
-- `tek17-11-8/` struktur-dokumentasjon
-
-**Sjekk-prompt:** Copy-paste-prompt til claude.ai for sanity-check
-finnes i tidligere chat-melding (spør hvis du trenger den igjen).
+**Status:** ✅ Committet til default branch (commit 2d6981ea).
 
 ---
 
-### Chat F — Kap 14 energi QA (utført, venter sjekk)
+### Chat F — Kap 14 energi QA ✅ FERDIG
 
 **Oppgaveid:** 3b
 
 **Metode:** claude.ai-sesjon med `BRIEFING.md` +
-`chat-f-kap14-energi.md`.
+`chat-f-kap14-energi.md`. Sanity-sjekk kjørt og dokumentet
+committet.
 
-**Planlagt leveranse:** `tasks/qa-results/kap14-energi-qa.md`
+**Leveranse:** `tasks/qa-results/kap14-energi-qa.md` (630 linjer)
 
-**Status:** 🟡 Dokument produsert, ikke committet. Sjekk spesielt:
-- §14-2(1) har ALLE 13 energikategorier
-- §14-2(2) alternativ compliance "punktene 1-9" ekstrahert
-- §14-3 BEGGE tabeller (normal + laftede)
-- §14-5 ledd 4 laftede "punktene 1-5"
-- §14-5 ledd 5 fornybar el (+10 kWh/m²)
+**Status:** ✅ Committet til default branch (commit 2d6981ea).
 
 ---
 
-### Chat G — Kap 12+13 QA (utført, venter sjekk)
+### Chat G — Kap 12+13 QA ✅ FERDIG
 
 **Oppgaveid:** 3c
 
 **Metode:** claude.ai-sesjon med `BRIEFING.md` +
-`chat-g-kap12-13-uu-inneklima.md`.
+`chat-g-kap12-13-uu-inneklima.md`. Sanity-sjekk kjørt og dokumentet
+committet.
 
-**Planlagt leveranse:** `tasks/qa-results/kap12-13-qa.md`
+**Leveranse:** `tasks/qa-results/kap12-13-qa.md` (1571 linjer)
 
-**Status:** 🟡 Dokument produsert, ikke committet. Sjekk spesielt:
-- Alle 34 paragrafer dekket (§12-1 til §12-18 + §13-1 til §13-16)
-- Kap 12 målkrav (bredder, høyder, stigninger) som YAML
-- Kap 13 §13-2 og §13-3 fulle ventilasjonstabeller
-- Romtype-taksonomi konsistent med `prosjektering/romprogram.yaml`
+**Status:** ✅ Committet til default branch (commit 2d6981ea).
 
 ---
 
@@ -218,3 +207,219 @@ Se `prosjektering/DESIGN_PLAN.md` siste seksjon. Kort:
    - Brukerdokumentasjon (README for `prosjektering/`)
    - Vedlikeholdsstrategi for Lovdata-oppdateringer
    - Produksjonsklargjøring av Lag 3 (retry, logging, kostnadssporing)
+
+---
+
+## Pickup-prompt for Chat D (prompt-mal for Lag 3)
+
+Lim inn dette som første melding i en ny Claude Code-chat for å
+starte Chat D:
+
+```
+Jobb i /home/user/Byggsok. Du skal implementere Chat D fra
+tasks/qa-results/CHAT-LOG.md: prompt-mal for Lag 3 (oppgave 2b.1 +
+2b.2 i prosjektering/DESIGN_PLAN.md).
+
+Les først:
+- tasks/qa-results/CHAT-LOG.md (kontekst og avhengigheter)
+- prosjektering/DESIGN_PLAN.md (les Fase 2 og Lag 3-seksjonen)
+- prosjektering/engine.py (ProjectProfile + EvaluationResult)
+- prosjektering/context_loader.py (SectionContext — hva du får
+  fra kontekstlasteren)
+- prosjektering/parser.py (Requirement — hva du produserer)
+- prosjektering/cache.py (cache-grensesnitt)
+- tasks/qa-results/kap14-energi-qa.md (enkleste QA-fasit for
+  testing — bruk denne først)
+
+Opprett branch: claude/chat-d-prompt-mal-<hash>
+
+Oppgave 2b.1 — prompt-mal (kode):
+
+Lag prosjektering/prompts.py med:
+
+1. build_chapter_prompt(
+       profile: ProjectProfile,
+       chapter: int,
+       context: dict[str, SectionContext],
+   ) -> list[dict]
+
+   Returnerer en messages-liste for Anthropic Messages API med:
+   - System: TEK17-ekspert-rolle, strict JSON-output-krav,
+     Requirement-schema
+   - User: prosjektparametre (BKL, RK, BRA, etc.), lovtekst for
+     hver gjeldende §, veiledning prioritert (tabeller først)
+   - Oppgave: "For hver § i kapittelet, returner en liste av
+     Requirement-objekter med konkrete kravverdier for dette
+     prosjektet."
+
+2. call_lag3(
+       profile: ProjectProfile,
+       chapter: int,
+       context: dict[str, SectionContext],
+       model: str = "claude-sonnet-4-6",
+   ) -> list[Requirement]
+
+   Wrapper som:
+   - Bygger prompt med build_chapter_prompt()
+   - Sjekker cache først (prosjektering/cache.py)
+   - Kaller Anthropic API med Sonnet 4.6
+   - Parser respons med parser.parse_llm_response()
+   - Returnerer liste av Requirement-objekter
+   - Lagrer resultat i cache
+
+Respekter token-budsjett: maks ~80k tokens input per kall.
+Prioriter tabeller/"Preaksepterte ytelser" — context_loader gjør
+allerede dette.
+
+Ha ZERO hard-coded Anthropic-import hvis --with-requirements er
+False. Import skal skje lazy, slik at offline-modus fortsatt virker.
+
+Oppgave 2b.2 — test og iterer (MANUELL):
+
+1. Test call_lag3() med disse 3 profilene:
+   a. nybygg_bolig 180 m², kap 14 → sammenlign mot
+      tasks/qa-results/kap14-energi-qa.md
+   b. nybygg_over70 (kontorbygg) 800 m², kap 14 → samme
+   c. nybygg_bolig 2000 m² 4 etg, kap 12 → sammenlign mot
+      tasks/qa-results/kap12-13-qa.md
+
+2. For hver test, evaluer output:
+   - Er JSON-strukturen gyldig og parsebart av parser.py?
+   - Matcher kravverdiene fasiten i QA-dokumentet?
+   - Er section_id, krav_type, verdi, enhet, kilde satt korrekt?
+   - Hva mangler eller er feil?
+
+3. Iterer på prompten til minst 90% av forventede verdier fra
+   QA-fasiten er korrekte.
+
+4. Dokumenter funn i tasks/prompt-iteration-notes.md med:
+   - Hvilke prompt-varianter ble testet
+   - Hva forbedret/forverret output
+   - Eventuelle systematiske feil i tabelltolkning
+   - Kostnad per kall (tokens inn/ut)
+
+Legg til tester i tests/test_prosjektering_prompts.py:
+- test_build_chapter_prompt_structure (verifiser messages-format)
+- test_cache_hit_returns_without_api_call
+- test_offline_mode_no_api_import
+- Eventuelt en dyp-integrasjonstest med mocked Anthropic-client
+
+Kjør eksisterende tester: pytest tests/test_prosjektering_fase2.py
+tests/test_romprogram.py — skal fortsatt passere.
+
+Commit og push til claude/chat-d-prompt-mal-<hash>.
+
+Etter at du er ferdig: oppdater tasks/qa-results/CHAT-LOG.md —
+endre Chat D-status fra ⏳ til ✅ og legg til commit/PR-referanse.
+```
+
+---
+
+## Pickup-prompt for Chat H (end-to-end testing)
+
+Bruk denne ETTER at Chat D er merget:
+
+```
+Jobb i /home/user/Byggsok. Du skal implementere Chat H fra
+tasks/qa-results/CHAT-LOG.md: end-to-end testsuite (oppgave 4a.1 +
+4a.2 i prosjektering/DESIGN_PLAN.md).
+
+Les først:
+- tasks/qa-results/CHAT-LOG.md (kontekst — Chat D skal være ferdig)
+- prosjektering/DESIGN_PLAN.md (Fase 4-seksjonen)
+- prosjektering/engine.py, prompts.py, parser.py (hele pipelinen)
+- tasks/qa-results/kap11-brann-qa.md
+- tasks/qa-results/kap14-energi-qa.md
+- tasks/qa-results/kap12-13-qa.md
+- tasks/prompt-iteration-notes.md (fra Chat D)
+
+Opprett branch: claude/chat-h-e2e-<hash>
+
+Oppgave 4a.1 — E2E testsuite (kode):
+
+Lag tests/test_e2e.py med 10 testscenarioer:
+
+Nybygg (5):
+1. Enebolig 180 m² 2 etg, nybygg_bolig, brukskategori 1
+2. Boligblokk 2000 m² 4 etg, nybygg_bolig
+3. Kontorbygg 800 m² 3 etg, nybygg_over70, brukskategori 3
+4. Driftsbygning 500 m², driftsbygg_under1000
+5. Mikrohus 45 m², mikrohus
+
+Endring (3):
+6. Tilbygg 40 m², tilbygg_under50, prosjekt_kontekst=endring_eksisterende
+7. Bruksendring bolig→kontor 150 m², bruksendring
+8. Innvendig rehab våtrom, innvendig_vatrom
+
+Spesial (2):
+9. Riving bolig 200 m², riving_helt
+10. Ny VA-trasé, nytt_va_anlegg
+
+For hvert scenario:
+1. Kjør engine.evaluate(profile) → SectionResult-liste (Lag 1+2)
+2. Verifiser at forventede kapitler/seksjoner matcher
+3. Hvis --with-requirements: call Lag 3 per gjeldende kapittel
+4. Parse til Requirement-liste
+5. Sammenlign mot QA-fasit fra tasks/qa-results/
+
+Lagre forventede verdier som @pytest.fixture eller YAML-fil
+tests/fixtures/e2e-expected.yaml.
+
+Oppgave 4a.2 — verifikasjon (MANUELL):
+
+For hvert scenario, sammenlign LLM-output mot QA-fasit i
+tasks/qa-results/. Dokumenter:
+- Hvor mange prosent av kravverdiene matcher?
+- Hvilke systematiske avvik finnes?
+- Er det kapittelspesifikke svake punkter?
+
+Dokumenter funn i tasks/qa-results/e2e-verifisering.md med
+rotårsaksanalyse for avvik.
+
+Akseptansekriterier:
+- Alle 10 scenarioer kjører uten exception
+- Minst 8/10 passerer Lag 1+2 (riktige gjeldende seksjoner)
+- Minst 5/10 verifisert mot QA-fasit med ≥80% kravmatch
+- Avvik dokumentert med rotårsak
+
+Commit og push til claude/chat-h-e2e-<hash>.
+
+Etter at du er ferdig:
+- Oppdater tasks/qa-results/CHAT-LOG.md (Chat H ✅)
+- Oppdater prosjektering/DESIGN_PLAN.md (Fase 4 ferdig)
+- Lag en "Fase 5-vurdering" i DESIGN_PLAN med:
+  * Er systemet klart for CLI-integrasjon?
+  * Er det systematiske mangler som må fikses før produksjon?
+  * Anbefalinger for neste fase
+```
+
+---
+
+## Hvordan fortsette planen — arbeidsflyt
+
+**Gjeldende status:** Chat A, B, C, E, F, G er ferdig. Gjenstår Chat D
+og Chat H.
+
+**Arbeidsflyten videre:**
+
+1. **Start Chat D nå** i en ny Claude Code-chat. Kopier pickup-prompten
+   over. Forventet tid: 1-3 timer arbeid, avhengig av hvor mye
+   prompt-iterasjon som kreves.
+
+2. **Etter Chat D er merget:** Start Chat H. Pickup-prompten over
+   forutsetter at Chat D er ferdig.
+
+3. **Etter Chat H er merget:** Vurder om du vil gå videre til Fase 5
+   (CLI-integrasjon, brukerdokumentasjon, produksjonsklargjøring) —
+   disse er ikke formelt planlagt og må designes når Fase 4 gir innsikt
+   i hva som faktisk trengs.
+
+**Hvis noe går galt underveis:**
+- Bugs/feil i Chat D (prompt-output er dårlig): Sannsynligvis
+  BRIEFING eller prompt-mal som trenger styrking. Iterer i samme chat
+  eller start ny.
+- Avvik i Chat H mellom Lag 3 og QA-fasit: Kan være prompt-mal-
+  svakhet ELLER feil i QA-dokumentet. Undersøk begge.
+- Utdaterte QA-dokumenter (DiBK-veiledning endret): Regenerer
+  pakker med scripts/build_qa_packages.py og kjør relevante Fase 3
+  chatter på nytt i claude.ai.
