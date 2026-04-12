@@ -1,0 +1,364 @@
+# E2E expected values for 10 test scenarios.
+#
+# Each scenario defines the ProjectProfile input and the expected
+# Lag 1 + Lag 2 outputs:  derived parameters, applicable chapters,
+# and key sections that MUST / MUST NOT appear.
+#
+# These expectations are derived from running `TEK17Engine.evaluate()`
+# and cross-referencing with TEK17 rules and QA documents.
+
+scenarios:
+
+  # ──────────────────────────────────────────────────
+  # NYBYGG (5 scenarios)
+  # ──────────────────────────────────────────────────
+
+  scenario_1_enebolig:
+    description: "Enebolig 180 m², 2 etasjer, nybygg"
+    profile:
+      tiltakstype: nybygg_bolig
+      brukskategori: 1
+      bra: 180
+      etasjer: 2
+      boenheter: 1
+    expected:
+      profile_name: standard
+      prosjekt_kontekst: nybygg
+      brannklasse: 1
+      risikoklasse: 4
+      har_boenhet: true
+      krav_om_heis: false
+      er_boligblokk: false
+      applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+      must_apply:
+        - "14-1"   # Generelle krav energi
+        - "14-2"   # Energiramme
+        - "14-3"   # Minimumsnivå
+        - "14-4"   # Energiforsyning
+        - "14-5"   # Unntak
+        - "11-1"   # Brann generelt
+        - "12-1"   # Planløsning
+        - "13-1"   # Inneklima generelt
+      must_not_apply:
+        - "16-1"   # Sikkerhetskontroll heis (ingen heis)
+
+  scenario_2_boligblokk:
+    description: "Boligblokk 2000 m², 4 etasjer, 20 boenheter"
+    profile:
+      tiltakstype: nybygg_bolig
+      brukskategori: 1
+      bra: 2000
+      etasjer: 4
+      boenheter: 20
+    expected:
+      profile_name: standard
+      prosjekt_kontekst: nybygg
+      brannklasse: 2
+      risikoklasse: 4
+      har_boenhet: true
+      krav_om_heis: true
+      er_boligblokk: true
+      applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+      must_apply:
+        - "12-1"   # Planløsning
+        - "12-2"   # Tilgjengelig boenhet (heiskrav)
+        - "12-3"   # Heiskrav
+        - "12-9"   # Bad og toalett
+        - "13-1"   # Inneklima generelt
+        - "13-2"   # Ventilasjon bolig
+        - "14-2"   # Energiramme
+        - "16-1"   # Sikkerhetskontroll heis
+        - "17-1"   # Klima og livsløp
+      must_not_apply: []
+
+  scenario_3_kontorbygg:
+    description: "Kontorbygg 800 m², 3 etasjer, brukskategori 3"
+    profile:
+      tiltakstype: nybygg_over70
+      brukskategori: 3
+      bra: 800
+      etasjer: 3
+      boenheter: 0
+      offentlig_tilgjengelig: true
+    expected:
+      profile_name: standard
+      prosjekt_kontekst: nybygg
+      brannklasse: 2
+      risikoklasse: 3
+      har_boenhet: false
+      krav_om_heis: true
+      er_boligblokk: false
+      applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+      must_apply:
+        - "12-1"   # Planløsning + universell utforming
+        - "12-3"   # Heiskrav (offentlig + 3 etg)
+        - "13-1"   # Inneklima generelt
+        - "14-1"   # Energi generelt
+        - "14-2"   # Energiramme (kontorbygg = 115 kWh)
+        - "14-3"   # Minimumsnivå
+        - "16-1"   # Sikkerhetskontroll heis (offentlig + heis)
+      must_not_apply: []
+
+  scenario_4_driftsbygning:
+    description: "Driftsbygning 500 m², 1 etasje, med husdyr"
+    profile:
+      tiltakstype: driftsbygg_under1000
+      brukskategori: 5
+      bra: 500
+      etasjer: 1
+      har_husdyr: true
+    expected:
+      profile_name: driftsbygning
+      prosjekt_kontekst: nybygg
+      brannklasse: 2
+      risikoklasse: 6
+      har_boenhet: false
+      krav_om_heis: false
+      er_boligblokk: false
+      # Driftsbygning: excludes kap 8 and has limited kap 12/13
+      applicable_chapters_must_include: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15]
+      must_apply:
+        - "11-1"   # Brann generelt
+        - "14-1"   # Energi generelt
+        - "9-1"    # Ytre miljø
+        - "10-1"   # Konstruksjonssikkerhet
+      must_not_apply: []
+
+  scenario_5_mikrohus:
+    description: "Mikrohus 45 m², 1 etasje"
+    profile:
+      tiltakstype: mikrohus
+      brukskategori: 1
+      bra: 45
+      etasjer: 1
+      boenheter: 1
+    expected:
+      profile_name: smaabygg_fritidsbolig
+      prosjekt_kontekst: nybygg
+      brannklasse: 1
+      risikoklasse: 4
+      har_boenhet: true
+      krav_om_heis: false
+      er_boligblokk: false
+      # Smaabygg: kap 8, 12, 13, 16, 17 excluded
+      applicable_chapters_must_include: [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 14, 15]
+      applicable_chapters_must_exclude: [16, 17]
+      must_apply:
+        - "11-1"   # Brann
+        - "14-1"   # Energi
+        - "14-3"   # Minimumsnivå
+      must_not_apply: []
+
+  # ──────────────────────────────────────────────────
+  # ENDRING (3 scenarios)
+  # ──────────────────────────────────────────────────
+
+  scenario_6_tilbygg:
+    description: "Tilbygg 40 m², endring eksisterende"
+    profile:
+      tiltakstype: tilbygg_under50
+      brukskategori: 1
+      bra: 40
+      etasjer: 1
+      boenheter: 1
+      prosjekt_kontekst: endring_eksisterende
+    expected:
+      profile_name: standard
+      prosjekt_kontekst: endring_eksisterende
+      brannklasse: 1
+      risikoklasse: 4
+      har_boenhet: true
+      krav_om_heis: false
+      er_boligblokk: false
+      applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+      must_apply:
+        - "11-1"
+        - "14-1"
+        - "14-3"
+      must_not_apply: []
+
+  scenario_7_bruksendring:
+    description: "Bruksendring bolig→kontor, 150 m², 2 etasjer"
+    profile:
+      tiltakstype: bruksendring
+      brukskategori: 3
+      bra: 150
+      etasjer: 2
+    expected:
+      profile_name: standard
+      prosjekt_kontekst: bruksendring
+      brannklasse: 1
+      risikoklasse: 3
+      har_boenhet: false
+      krav_om_heis: false   # offentlig_tilgjengelig default=False, har_boenhet=False
+      er_boligblokk: false
+      applicable_chapters: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+      must_apply:
+        - "11-1"
+        - "12-1"
+        - "14-1"
+      must_not_apply: []
+
+  scenario_8_vatrom:
+    description: "Innvendig rehabilitering våtrom i bolig"
+    profile:
+      tiltakstype: innvendig_vatrom
+      brukskategori: 1
+      bra: 150
+      etasjer: 2
+      boenheter: 1
+    expected:
+      profile_name: innvendig
+      prosjekt_kontekst: endring_eksisterende
+      brannklasse: 1
+      risikoklasse: 4
+      har_boenhet: true
+      krav_om_heis: false
+      er_boligblokk: false
+      applicable_chapters_must_include: [1, 9, 13]
+      must_apply:
+        - "1-1"     # Formål
+        - "13-1"    # Inneklima generelt
+        - "13-15"   # Våtrom (fukt)
+      must_not_apply: []
+
+  # ──────────────────────────────────────────────────
+  # SPESIAL (2 scenarios)
+  # ──────────────────────────────────────────────────
+
+  scenario_9_riving:
+    description: "Riving bolig 200 m², 2 etasjer"
+    profile:
+      tiltakstype: riving_helt
+      brukskategori: 1
+      bra: 200
+      etasjer: 2
+    expected:
+      profile_name: riving
+      prosjekt_kontekst: endring_eksisterende
+      brannklasse: 1
+      risikoklasse: 4
+      har_boenhet: true
+      applicable_chapters: [1, 9, 10]
+      min_applicable_sections: 10
+      max_applicable_sections: 20
+      must_apply:
+        - "1-1"     # Formål
+        - "9-1"     # Ytre miljø
+        - "9-5"     # Byggavfall og ombruk
+        - "9-6"     # Avfallsplan
+        - "9-7"     # Kartlegging farlig avfall
+        - "9-8"     # Avfallssortering
+        - "9-9"     # Sluttrapport
+        - "10-1"    # Konstruksjonssikkerhet
+      must_not_apply_chapters: [11, 12, 13, 14, 15, 16, 17]
+
+  scenario_10_va_trase:
+    description: "Ny VA-trasé (anlegg)"
+    profile:
+      tiltakstype: nytt_va_anlegg
+      bra: 0
+      etasjer: 0
+    expected:
+      profile_name: konstruksjon_anlegg
+      prosjekt_kontekst: nybygg
+      applicable_chapters_must_include: [1, 2, 3, 5, 6, 7, 9, 10, 11, 15]
+      must_apply:
+        - "1-1"     # Formål
+        - "9-1"     # Ytre miljø
+        - "10-1"    # Konstruksjonssikkerhet
+      must_not_apply: []
+
+# ──────────────────────────────────────────────────
+# Lag 3 forventede kravverdier (QA-fasit)
+# Brukes for manuell Lag 3-verifisering
+# ──────────────────────────────────────────────────
+
+lag3_fasit:
+
+  # Scenario 1 → kap 14 (energi) fasit fra kap14-energi-qa.md
+  scenario_1_kap14:
+    chapter: 14
+    key_requirements:
+      - section_id: "14-2"
+        krav_type: energiramme
+        expected_verdi: "108.89"    # 100 + 1600/180 = 108.89
+        enhet: "kWh/(m²·år)"
+        note: "smaahus formel: 100 + 1600/BRA"
+      - section_id: "14-3"
+        krav_type: u_verdi_yttervegg
+        expected_verdi: "0.22"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_tak
+        expected_verdi: "0.18"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_gulv
+        expected_verdi: "0.18"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_vindu_og_dor
+        expected_verdi: "1.2"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: lekkasjetall_50pa
+        expected_verdi: "1.5"
+        enhet: "luftveksling per time"
+
+  # Scenario 3 → kap 14 (energi) fasit fra kap14-energi-qa.md
+  scenario_3_kap14:
+    chapter: 14
+    key_requirements:
+      - section_id: "14-2"
+        krav_type: energiramme
+        expected_verdi: "115"
+        enhet: "kWh/(m²·år)"
+        note: "kontorbygning"
+      - section_id: "14-3"
+        krav_type: u_verdi_yttervegg
+        expected_verdi: "0.22"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_tak
+        expected_verdi: "0.18"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_gulv
+        expected_verdi: "0.18"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: u_verdi_vindu_og_dor
+        expected_verdi: "1.2"
+        enhet: "W/(m²K)"
+      - section_id: "14-3"
+        krav_type: lekkasjetall_50pa
+        expected_verdi: "1.5"
+        enhet: "luftveksling per time"
+      - section_id: "14-4"
+        krav_type: fossilt_forbud
+        expected_verdi: "ikke tillatt"
+        note: "gjelder alltid"
+
+  # Scenario 2 → kap 12 fasit fra kap12-13-qa.md
+  scenario_2_kap12:
+    chapter: 12
+    key_requirements:
+      - section_id: "12-3"
+        krav_type: heis_paakrevd
+        expected_verdi: "ja"
+        note: "bolig + 4 etasjer → heiskrav"
+      - section_id: "12-3"
+        krav_type: heisstol_minimumstorrelse
+        expected_verdi: "1.1 m x 2.1 m"
+        note: "bygning med 4+ etasjer"
+      - section_id: "12-7"
+        krav_type: fri_romhoyde
+        expected_verdi: "2.4"
+        enhet: "m"
+        note: "oppholdsrom i boenhet"
+      - section_id: "12-9"
+        krav_type: snusirkel
+        expected_verdi: "1.5"
+        enhet: "m"
+        note: "tilgjengelig boenhet"

@@ -21,9 +21,9 @@ for hvilke chatter som er ferdig, hva de leverte, og hvor leveransene bor.
 | **E** | 3a — Kap 11 brann QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap11-brann-qa.md` |
 | **F** | 3b — Kap 14 energi QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap14-energi-qa.md` |
 | **G** | 3c — Kap 12+13 QA | [MANUELL] | ✅ Ferdig, committet | `tasks/qa-results/kap12-13-qa.md` |
-| **H** | 4a — End-to-end testing | [KODE]+[MANUELL] | ⏳ Venter på Chat D | `tests/test_e2e.py` (kommer) |
+| **H** | 4a — End-to-end testing | [KODE]+[MANUELL] | ✅ Ferdig | `tests/test_e2e.py`, `tests/fixtures/e2e-expected.yaml`, `tasks/qa-results/e2e-verifisering.md` |
 
-**Progresjon:** 7 av 8 chatter ferdig. Gjenstår: Chat H (kan starte nå — Chat D er ferdig).
+**Progresjon:** 8 av 8 chatter ferdig. Alle faser 1-4 komplett.
 
 ---
 
@@ -197,32 +197,48 @@ committet.
 
 ---
 
-### Chat H — End-to-end testing (ikke startet)
+### Chat H — End-to-end testing ✅ FERDIG
 
-**Oppgaveid:** 4a
+**Oppgaveid:** 4a (4a.1 + 4a.2)
 
-**Planlagte leveranser:**
-- **4a.1 Kode:** `tests/test_e2e.py` med 10 testscenarioer
-  (5 nybygg, 3 endring, 2 spesial)
-- **4a.2 Verifikasjon:** Manuell sammenligning av output mot QA-fasit
-  dokumentert i `tasks/qa-results/e2e-verifisering.md`
+**Leveranser:**
+- **4a.1 E2E testsuite:** `tests/test_e2e.py` med 17 pytest-tester
+  over 10 scenarioer (5 nybygg, 3 endring, 2 spesial). Alle passerer.
+  Forventede verdier i `tests/fixtures/e2e-expected.yaml`.
+- **4a.2 Lag 3-verifisering:** 3 prioriterte scenarioer testet via
+  Claude Code-agenter som LLM-backend (ingen Anthropic API-nøkkel):
+  - Scenario 1 (enebolig 180 m² → kap 14): 6/6 kravmatch (100%)
+  - Scenario 3 (kontorbygg 800 m² → kap 14): 7/7 kravmatch (100%)
+  - Scenario 2 (boligblokk 2000 m² → kap 12): 4/4 kravmatch (100%)
+  Dokumentert i `tasks/qa-results/e2e-verifisering.md`.
 
-**Avhengigheter:** Chat D (prompt-mal), Chat E/F/G (QA-fasit)
+**Filer opprettet:**
+- `tests/test_e2e.py`
+- `tests/fixtures/e2e-expected.yaml`
+- `tasks/qa-results/e2e-verifisering.md`
+
+**Branch:** `claude/implement-e2e-tests-Lr4aS`
+
+**Akseptansekriterier oppfylt:**
+- ✅ Alle 10 scenarioer Lag 1+2 uten exception
+- ✅ 10/10 passerer Lag 1+2 (riktige gjeldende seksjoner)
+- ✅ 3/3 Lag 3-tester ≥80% kravmatch (alle 100%)
+- ✅ Avvik dokumentert med rotårsak
 
 ---
 
-## Hva gjenstår etter Chat H?
+## Hva gjenstår etter alle 8 chatter?
 
-Se `prosjektering/DESIGN_PLAN.md` siste seksjon. Kort:
+Se `prosjektering/DESIGN_PLAN.md` → Fase 5-vurdering. Kort:
 
-1. **Fase 3 for kap 7-10, 15, 16, 17** — ikke planlagt, vurderes etter
-   Fase 4
-2. **Fase 5 (ikke formelt i planen):**
+1. **Fase 3 for kap 7-10, 15, 16, 17** — ikke planlagt, kan prioriteres
+   ved behov
+2. **krav_type-standardisering** — definer kanonisk taksonomi for
+   LLM-output
+3. **Fase 5 (se DESIGN_PLAN.md):**
    - CLI-integrasjon i `byggsok`-pakken
-   - Utvidet output-formatering (JSON, MD, tekst)
-   - Brukerdokumentasjon (README for `prosjektering/`)
-   - Vedlikeholdsstrategi for Lovdata-oppdateringer
    - Produksjonsklargjøring av Lag 3 (retry, logging, kostnadssporing)
+   - Brukerdokumentasjon
 
 ---
 
