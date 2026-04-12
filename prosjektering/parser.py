@@ -33,7 +33,10 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import asdict, dataclass, field
+from pathlib import Path
 from typing import Any
+
+import yaml
 
 
 class ParseError(ValueError):
@@ -59,6 +62,70 @@ class Requirement:
 # Required fields per requirement object
 _REQUIRED_FIELDS = ("section_id", "krav_type", "verdi")
 _ALLOWED_FIELDS = set(Requirement.__dataclass_fields__.keys())
+
+
+# ---------------------------------------------------------------------
+# krav_type normalization
+# ---------------------------------------------------------------------
+
+_TAKSONOMI_PATH = Path(__file__).resolve().parent / "krav_type_taksonomi.yaml"
+
+_alias_cache: dict[int, dict[str, str]] | None = None
+
+
+def _load_alias_maps() -> dict[int, dict[str, str]]:
+    """Load alias maps for all chapters from the taxonomy YAML."""
+    global _alias_cache
+    if _alias_cache is None:
+        _alias_cache = {}
+        with open(_TAKSONOMI_PATH) as f:
+            taksonomi = yaml.safe_load(f)
+        for key, chapter_data in taksonomi.items():
+            if not key.startswith("kapittel_"):
+                continue
+            chapter_num = int(key.split("_")[1])
+            aliaser = chapter_data.get("aliaser", {})
+            _alias_cache[chapter_num] = {
+                str(k): str(v) for k, v in aliaser.items()
+            }
+    return _alias_cache
+
+
+def _chapter_from_section_id(section_id: str) -> int | None:
+    """Extract chapter number from a section_id like '14-3' -> 14."""
+    parts = section_id.split("-")
+    if parts and parts[0].isdigit():
+        return int(parts[0])
+    return None
+
+
+def normalize_krav_type(raw: str, section_id: str) -> str:
+    """Map a raw krav_type to its canonical form.
+
+    Uses the alias map from the taxonomy YAML for the chapter that
+    ``section_id`` belongs to. If the raw name is already canonical
+    or has no known alias, it is returned unchanged.
+
+    Parameters
+    ----------
+    raw : str
+        The krav_type string as returned by the LLM.
+    section_id : str
+        The section_id (e.g. "14-3") used to determine the chapter.
+
+    Returns
+    -------
+    str
+        The canonical krav_type name if a mapping exists, otherwise
+        the original ``raw`` value.
+    """
+    chapter = _chapter_from_section_id(section_id)
+    if chapter is None:
+        return raw
+
+    alias_maps = _load_alias_maps()
+    chapter_aliases = alias_maps.get(chapter, {})
+    return chapter_aliases.get(raw, raw)
 
 
 def parse_llm_response(json_str: str) -> list[Requirement]:
@@ -194,9 +261,11 @@ def _build_requirement(raw: dict[str, Any], idx: int) -> Requirement:
             f"Requirement {idx} has invalid section_id: {raw['section_id']!r}"
         )
 
+    krav_type = normalize_krav_type(str(raw["krav_type"]), section_id)
+
     return Requirement(
         section_id=section_id,
-        krav_type=str(raw["krav_type"]),
+        krav_type=krav_type,
         verdi=_coerce_value(raw["verdi"]),
         ledd=_opt_str(raw.get("ledd")),
         enhet=_opt_str(raw.get("enhet")),

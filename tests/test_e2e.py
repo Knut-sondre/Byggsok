@@ -310,6 +310,150 @@ class TestCrossScenario:
 # ---------------------------------------------------------------------------
 
 
+class TestKravTypeNormalization:
+    """Tests for krav_type normalization via the taxonomy."""
+
+    def test_known_aliases_kap14(self):
+        from prosjektering.parser import normalize_krav_type
+
+        # The 6 known aliases from e2e-verifisering.md
+        assert normalize_krav_type("u_verdi_vindu_dor", "14-3") == "u_verdi_vindu_og_dor"
+        assert normalize_krav_type("minimum_u_verdi_vindu_dor", "14-3") == "u_verdi_vindu_og_dor"
+        assert normalize_krav_type("lekkasjetall", "14-3") == "lekkasjetall_50pa"
+        assert normalize_krav_type("minimum_lekkasjetall", "14-3") == "lekkasjetall_50pa"
+        assert normalize_krav_type("forbud_fossilt_brensel", "14-4") == "fossilt_forbud"
+        assert normalize_krav_type("minimum_u_verdi_yttervegg", "14-3") == "u_verdi_yttervegg"
+
+    def test_canonical_names_unchanged(self):
+        from prosjektering.parser import normalize_krav_type
+
+        # Canonical names should pass through unchanged
+        assert normalize_krav_type("energiramme", "14-2") == "energiramme"
+        assert normalize_krav_type("u_verdi_yttervegg", "14-3") == "u_verdi_yttervegg"
+        assert normalize_krav_type("lekkasjetall_50pa", "14-3") == "lekkasjetall_50pa"
+        assert normalize_krav_type("fossilt_forbud", "14-4") == "fossilt_forbud"
+
+    def test_unknown_krav_type_unchanged(self):
+        from prosjektering.parser import normalize_krav_type
+
+        # Unknown names should pass through unchanged
+        assert normalize_krav_type("totally_unknown", "14-3") == "totally_unknown"
+
+    def test_normalization_integrated_in_parse(self):
+        """Verify that parse_llm_response normalizes krav_type automatically."""
+        from prosjektering.parser import parse_llm_response
+        import json
+
+        payload = {
+            "requirements": [
+                {
+                    "section_id": "14-3",
+                    "krav_type": "minimum_u_verdi_yttervegg",
+                    "verdi": "0.22",
+                },
+                {
+                    "section_id": "14-3",
+                    "krav_type": "lekkasjetall",
+                    "verdi": "1.5",
+                },
+            ]
+        }
+        reqs = parse_llm_response(json.dumps(payload))
+        assert reqs[0].krav_type == "u_verdi_yttervegg"
+        assert reqs[1].krav_type == "lekkasjetall_50pa"
+
+
+class TestChunking:
+    """Tests for chunk_chapter_sections."""
+
+    def test_chunk_chapter_sections_splits_large_chapter(self, engine, expected):
+        """Kap 12 (18 sections) should be split into 2-3 groups under 220k chars each."""
+        from prosjektering.context_loader import ContextLoader
+        from prosjektering.prompts import chunk_chapter_sections
+
+        profile = _build_profile(expected["scenarios"]["scenario_2_boligblokk"]["profile"])
+        result = engine.evaluate(profile)
+
+        kap12_ids = [s.section_id for s in result.applicable_sections() if s.chapter == 12]
+        assert len(kap12_ids) >= 15, f"Expected >=15 kap 12 sections, got {len(kap12_ids)}"
+
+        cl = ContextLoader()
+        context = cl.load_sections(kap12_ids)
+
+        chunks = chunk_chapter_sections(context, 12, max_chars=220_000)
+        # Verify 1-3 chunks (not more than 3)
+        assert 1 <= len(chunks) <= 3, f"Expected 1-3 chunks, got {len(chunks)}"
+
+        # Verify all sections are present across chunks
+        all_section_ids = set()
+        for chunk in chunks:
+            all_section_ids.update(chunk.keys())
+        kap12_context_ids = {sid for sid in context if sid.startswith("12-")}
+        assert all_section_ids == kap12_context_ids, (
+            f"Missing sections: {kap12_context_ids - all_section_ids}"
+        )
+
+        # Verify each chunk is under max_chars
+        for i, chunk in enumerate(chunks):
+            total_chars = sum(
+                len(ctx.lovtekst) + len(ctx.veiledning)
+                for ctx in chunk.values()
+            )
+            assert total_chars <= 220_000, (
+                f"Chunk {i} has {total_chars} chars, exceeds 220k"
+            )
+
+    def test_small_chapter_not_split(self, engine, expected):
+        """Kap 14 (5 sections) should remain in a single chunk."""
+        from prosjektering.context_loader import ContextLoader
+        from prosjektering.prompts import chunk_chapter_sections
+
+        cl = ContextLoader()
+        sections_14 = [f"14-{i}" for i in range(1, 6)]
+        context = cl.load_sections(sections_14)
+
+        chunks = chunk_chapter_sections(context, 14, max_chars=220_000)
+        assert len(chunks) == 1, f"Kap 14 should be 1 chunk, got {len(chunks)}"
+
+    def test_chunk_with_very_small_limit(self, engine, expected):
+        """With a very small char limit, each section becomes its own chunk."""
+        from prosjektering.context_loader import ContextLoader
+        from prosjektering.prompts import chunk_chapter_sections
+
+        cl = ContextLoader()
+        sections_14 = [f"14-{i}" for i in range(1, 6)]
+        context = cl.load_sections(sections_14)
+
+        # 1000 chars is tiny — each section should be its own chunk
+        chunks = chunk_chapter_sections(context, 14, max_chars=1_000)
+        assert len(chunks) >= 3, f"Expected >=3 chunks with 1k limit, got {len(chunks)}"
+
+
+class TestKravTypePromptIntegration:
+    """Test that krav_type taxonomy is included in prompts."""
+
+    def test_kap14_prompt_includes_krav_types(self, engine, expected):
+        from prosjektering.context_loader import ContextLoader
+        from prosjektering.prompts import build_chapter_prompt
+
+        profile = _build_profile(expected["scenarios"]["scenario_1_enebolig"]["profile"])
+        engine.evaluate(profile)
+
+        cl = ContextLoader()
+        sections_14 = [f"14-{i}" for i in range(1, 6)]
+        context = cl.load_sections(sections_14)
+
+        messages = build_chapter_prompt(profile, 14, context)
+        system_content = messages[0]["content"]
+
+        # Verify canonical krav_type names are in the system prompt
+        assert "energiramme" in system_content
+        assert "u_verdi_yttervegg" in system_content
+        assert "lekkasjetall_50pa" in system_content
+        assert "fossilt_forbud" in system_content
+        assert "kanoniske krav_type-navn" in system_content
+
+
 class TestLag3PromptBuilding:
     """Test that Lag 3 prompts can be built for key scenarios.
 

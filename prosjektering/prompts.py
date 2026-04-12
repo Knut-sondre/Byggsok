@@ -29,7 +29,10 @@ Tokenbudsjett:
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Any, Callable, Iterable
+
+import yaml
 
 from prosjektering.cache import RequirementCache
 from prosjektering.context_loader import SectionContext
@@ -81,6 +84,58 @@ _CACHE_RELEVANT_PARAMS: tuple[str, ...] = (
     "har_sentralvarme",
     "har_skorstein",
 )
+
+
+# ---------------------------------------------------------------------
+# krav_type taxonomy
+# ---------------------------------------------------------------------
+
+_TAKSONOMI_PATH = Path(__file__).resolve().parent / "krav_type_taksonomi.yaml"
+
+_taksonomi_cache: dict[str, Any] | None = None
+
+
+def _load_taksonomi() -> dict[str, Any]:
+    """Load and cache the krav_type taxonomy YAML."""
+    global _taksonomi_cache
+    if _taksonomi_cache is None:
+        with open(_TAKSONOMI_PATH) as f:
+            _taksonomi_cache = yaml.safe_load(f)
+    return _taksonomi_cache
+
+
+def get_canonical_krav_types(chapter: int) -> list[str]:
+    """Return the list of canonical krav_type names for a chapter."""
+    taksonomi = _load_taksonomi()
+    key = f"kapittel_{chapter}"
+    if key not in taksonomi:
+        return []
+    return taksonomi[key].get("kanoniske_navn", [])
+
+
+def get_alias_map(chapter: int) -> dict[str, str]:
+    """Return alias → canonical mapping for a chapter."""
+    taksonomi = _load_taksonomi()
+    key = f"kapittel_{chapter}"
+    if key not in taksonomi:
+        return {}
+    return taksonomi[key].get("aliaser", {})
+
+
+def _build_krav_type_prompt_section(chapter: int) -> str:
+    """Build the krav_type instruction block for the system prompt."""
+    names = get_canonical_krav_types(chapter)
+    if not names:
+        return ""
+    names_str = ", ".join(names)
+    return (
+        f"\n\n7. **Bruk ALLTID disse kanoniske krav_type-navn for kapittel "
+        f"{chapter}:**\n"
+        f"   {names_str}\n"
+        f"   Ikke oppfinn nye krav_type-navn. Hvis et krav ikke passer noen "
+        f"av navnene over, bruk det nærmeste alternativet og legg en "
+        f"forklaring i `\"note\"`."
+    )
 
 
 # ---------------------------------------------------------------------
@@ -258,8 +313,10 @@ Ingen forklarende prosa utenfor JSON-objektet. Ingen markdown-fence.
 Hvert objekt MÅ ha `section_id`, `krav_type` og `verdi`; `ledd`,
 `enhet`, `kilde` og `note` er valgfrie men anbefales."""
 
+    system_content = _SYSTEM_PROMPT + _build_krav_type_prompt_section(chapter)
+
     return [
-        {"role": "system", "content": _SYSTEM_PROMPT},
+        {"role": "system", "content": system_content},
         {"role": "user", "content": user_content},
     ]
 
@@ -347,40 +404,50 @@ def call_lag3(
         if cached is not None:
             return cached
 
-    messages = build_chapter_prompt(
-        profile, chapter, context, max_context_chars=max_context_chars
-    )
-    system_text, user_messages = _split_system_from_messages(messages)
+    # Chunk large chapters into multiple prompts
+    chunks = chunk_chapter_sections(context, chapter, max_chars=max_context_chars)
 
-    # Lazy import: we only reach this line on cache miss, which means
-    # the caller has already opted into --with-requirements. Offline
-    # callers never touch this module at all because `call_lag3` is
-    # only invoked via `engine.evaluate(with_requirements=True,
-    # resolver=...)` where the resolver is wired up explicitly.
-    if client is None:
-        import anthropic  # noqa: PLC0415 — intentional lazy import
+    all_requirements: list[Requirement] = []
 
-        client = anthropic.Anthropic()
+    for chunk_context in chunks:
+        if not chunk_context:
+            continue
 
-    response = client.messages.create(
-        model=model,
-        max_tokens=max_output_tokens,
-        system=system_text,
-        messages=user_messages,
-    )
+        messages = build_chapter_prompt(
+            profile, chapter, chunk_context, max_context_chars=max_context_chars
+        )
+        system_text, user_messages = _split_system_from_messages(messages)
 
-    json_text = _extract_response_text(response)
-    requirements = parse_llm_response(json_text)
+        # Lazy import: we only reach this line on cache miss, which means
+        # the caller has already opted into --with-requirements. Offline
+        # callers never touch this module at all because `call_lag3` is
+        # only invoked via `engine.evaluate(with_requirements=True,
+        # resolver=...)` where the resolver is wired up explicitly.
+        if client is None:
+            import anthropic  # noqa: PLC0415 — intentional lazy import
+
+            client = anthropic.Anthropic()
+
+        response = client.messages.create(
+            model=model,
+            max_tokens=max_output_tokens,
+            system=system_text,
+            messages=user_messages,
+        )
+
+        json_text = _extract_response_text(response)
+        chunk_requirements = parse_llm_response(json_text)
+        all_requirements.extend(chunk_requirements)
 
     if not skip_cache:
         cache.set(
             chapter,
             params,
-            requirements,
+            all_requirements,
             relevant_params=_CACHE_RELEVANT_PARAMS,
         )
 
-    return requirements
+    return all_requirements
 
 
 # ---------------------------------------------------------------------
@@ -492,6 +559,68 @@ def _format_context_block(
         chunks.append(chunk)
 
     return "\n\n---\n\n".join(chunks)
+
+
+# ---------------------------------------------------------------------
+# Chunking for large chapters
+# ---------------------------------------------------------------------
+
+
+def chunk_chapter_sections(
+    context: dict[str, SectionContext],
+    chapter: int,
+    max_chars: int = DEFAULT_MAX_CONTEXT_CHARS,
+) -> list[dict[str, SectionContext]]:
+    """Split chapter sections into groups that fit within max_chars.
+
+    Each group contains complete sections (never split mid-section).
+    Groups are ordered by section_id so that the LLM sees sections in
+    natural order.
+
+    Parameters
+    ----------
+    context : dict[str, SectionContext]
+        Full context dict (may contain sections from multiple chapters).
+    chapter : int
+        The chapter to chunk.
+    max_chars : int
+        Maximum combined lovtekst + veiledning chars per chunk.
+
+    Returns
+    -------
+    list[dict[str, SectionContext]]
+        One or more dicts, each a subset of the chapter's sections.
+        If the chapter fits within max_chars, returns a single-element
+        list.
+    """
+    chapter_sections = _filter_chapter_sections(context, chapter)
+    if not chapter_sections:
+        return [{}]
+
+    # Sort sections by ID for deterministic order
+    sorted_ids = sorted(chapter_sections.keys())
+
+    chunks: list[dict[str, SectionContext]] = []
+    current_chunk: dict[str, SectionContext] = {}
+    current_chars = 0
+
+    for sec_id in sorted_ids:
+        ctx = chapter_sections[sec_id]
+        section_chars = len(ctx.lovtekst) + len(ctx.veiledning)
+
+        if current_chunk and (current_chars + section_chars) > max_chars:
+            # Start a new chunk
+            chunks.append(current_chunk)
+            current_chunk = {}
+            current_chars = 0
+
+        current_chunk[sec_id] = ctx
+        current_chars += section_chars
+
+    if current_chunk:
+        chunks.append(current_chunk)
+
+    return chunks
 
 
 def _split_system_from_messages(

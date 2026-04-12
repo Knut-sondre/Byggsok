@@ -1,0 +1,334 @@
+# Kanonisk krav_type-taksonomi for TEK17 prosjektering (Lag 3)
+#
+# Formål: Standardiserer krav_type-navn på tvers av LLM-kjøringer.
+# Hvert kapittel har en liste med kanoniske navn og kjente aliaser.
+#
+# Brukes av:
+#   - prompts.py: inkluderes i system-prompten per kapittel
+#   - parser.py: normalize_krav_type() mapper aliaser → kanonisk form
+#
+# Kilde: tasks/qa-results/ (kap11-brann-qa.md, kap12-13-qa.md, kap14-energi-qa.md)
+
+kapittel_14:
+  beskrivelse: "Energi"
+  kanoniske_navn:
+    # §14-2 Energiramme
+    - energiramme
+    # §14-2(2) Tiltaksmetode (bolig)
+    - andel_vindus_og_dorareal
+    - temperaturvirkningsgrad_varmegjenvinner
+    - spesifikk_vifteeffekt_sfp
+    - normalisert_kuldebroverdi
+    # §14-3 Minimumsnivå
+    - u_verdi_yttervegg
+    - u_verdi_tak
+    - u_verdi_gulv
+    - u_verdi_vindu_og_dor
+    - lekkasjetall_50pa
+    - dimensjon_yttervegg    # laftede bygninger
+    # §14-4 Energiforsyning
+    - fossilt_forbud
+    - energifleksibelt_andel
+    - lavtemperatur
+    - felles_varmesentral
+    - turtemperatur_maks
+    - varmesentral_areal
+    - varmesentral_takhoyde_min
+    - dor_fri_bredde_min     # transportvei til varmesentral
+    - skorstein_paakrevd
+    # §14-5 Unntak
+    - fornybar_el_bonus
+    # §14-2(5)-(6) Prosedyrekrav
+    - energibudsjett_reelle_verdier
+    - formaalsdelte_energimaalere
+    - beregningsstandard
+
+  aliaser:
+    # §14-3 U-verdier
+    u_verdi_vindu_dor: u_verdi_vindu_og_dor
+    minimum_u_verdi_vindu_dor: u_verdi_vindu_og_dor
+    minimum_u_verdi_vindu_og_dor: u_verdi_vindu_og_dor
+    u_verdi_vindu: u_verdi_vindu_og_dor
+    u_verdi_dor: u_verdi_vindu_og_dor
+    minimum_u_verdi_yttervegg: u_verdi_yttervegg
+    minimum_u_verdi_tak: u_verdi_tak
+    minimum_u_verdi_gulv: u_verdi_gulv
+    min_u_verdi_yttervegg: u_verdi_yttervegg
+    min_u_verdi_tak: u_verdi_tak
+    min_u_verdi_gulv: u_verdi_gulv
+    min_u_verdi_vindu_og_dor: u_verdi_vindu_og_dor
+    # §14-3 Lekkasjetall
+    lekkasjetall: lekkasjetall_50pa
+    minimum_lekkasjetall: lekkasjetall_50pa
+    min_lekkasjetall: lekkasjetall_50pa
+    lekkasjetall_n50: lekkasjetall_50pa
+    lufttetthet: lekkasjetall_50pa
+    # §14-4 Fossilt
+    forbud_fossilt_brensel: fossilt_forbud
+    forbud_fossilt: fossilt_forbud
+    fossilt_brensel_forbud: fossilt_forbud
+    fossilt_oppvarming_forbud: fossilt_forbud
+    # §14-4 Skorstein
+    skorstein: skorstein_paakrevd
+    skorstein_krav: skorstein_paakrevd
+    # §14-2 Energiramme
+    maks_energiramme: energiramme
+    netto_energibehov: energiramme
+    energiramme_netto: energiramme
+    # §14-2(2) Tiltaksmetode
+    sfp: spesifikk_vifteeffekt_sfp
+    vifteeffekt: spesifikk_vifteeffekt_sfp
+    kuldebroverdi: normalisert_kuldebroverdi
+    kuldebro: normalisert_kuldebroverdi
+    virkningsgrad_varmegjenvinner: temperaturvirkningsgrad_varmegjenvinner
+    varmegjenvinner_virkningsgrad: temperaturvirkningsgrad_varmegjenvinner
+    vindusareal: andel_vindus_og_dorareal
+    vindus_og_dorareal: andel_vindus_og_dorareal
+
+kapittel_11:
+  beskrivelse: "Brann"
+  kanoniske_navn:
+    # §11-2 Klassifisering
+    - risikoklasse
+    # §11-3 Brannklasse
+    - brannklasse
+    # §11-4 Bæreevne
+    - baereevne_hovedsystem
+    - baereevne_sekundaer
+    - baereevne_trappeloep
+    - baereevne_under_kjeller
+    - baereevne_utvendig_trapp
+    # §11-6 Brannspredning mellom byggverk
+    - minimum_avstand
+    - brannvegg_motstand
+    # §11-7 Brannseksjoner
+    - maks_seksjonsareal
+    - seksjoneringsvegg_motstand
+    # §11-8 Brannceller
+    - branncelle_motstand
+    - branncelle_dor_motstand
+    - branncelle_vindu_motstand
+    - trapperom_type
+    - roeykkontroll
+    - garasje_brannskille
+    - husdyrrom_brannskille
+    - brannsluse_motstand
+    # §11-9 Materialer
+    - overflate_vegg_himling
+    - overflate_gulv
+    - ytterkledning
+    - kledning
+    - isolasjon
+    - taktekning
+    # §11-10 Tekniske installasjoner
+    - ventilasjonskanal_materiale
+    - gjennomfoering_plastroer
+    - gjennomfoering_stoepejernroer
+    - stroemforsyning_branninst
+    # §11-11/12 Rømning og tiltak
+    - fluktveilengde
+    - brannalarmkategori
+    - sprinkler_paakrevd
+    - ledesystem
+    - roeykvarsler
+    - evakueringsplan
+    # §11-13 Utgang
+    - antall_utganger
+    - trapperom_krav
+    - romningsdor_bredde
+    - romningsdor_hoyde
+    - romningsdor_aapningskraft
+    # §11-14 Rømningsvei
+    - romningsvei_bredde
+    - romningsvei_avstand_dor_trapp
+    - svalgang_bredde
+    # §11-15 Tilrettelegging for slokking
+    - stigeledning
+    - brannmannsheis
+    - angrepsvei
+
+  aliaser:
+    brannmotstand: branncelle_motstand
+    brannmotstand_vegg: branncelle_motstand
+    brannmotstand_dor: branncelle_dor_motstand
+    brannmotstand_vindu: branncelle_vindu_motstand
+    baereevne: baereevne_hovedsystem
+    baereevne_baerende: baereevne_hovedsystem
+    r_klasse: baereevne_hovedsystem
+    sprinkler: sprinkler_paakrevd
+    sprinkler_krav: sprinkler_paakrevd
+    sprinklerkrav: sprinkler_paakrevd
+    brannalarm: brannalarmkategori
+    alarm_kategori: brannalarmkategori
+    dor_motstand: branncelle_dor_motstand
+    vindu_motstand: branncelle_vindu_motstand
+    seksjonering: maks_seksjonsareal
+    fluktveielengde: fluktveilengde
+    maks_fluktvei: fluktveilengde
+
+kapittel_12:
+  beskrivelse: "Planløsning og bygningsdeler"
+  kanoniske_navn:
+    # §12-1 Planløsning
+    - universell_utforming
+    # §12-2 Tilgjengelig boenhet
+    - tilgjengelig_boenhet
+    # §12-3 Heis
+    - heis_paakrevd
+    - heisstol_minimumstorrelse
+    - loefteplattform_tillatt
+    # §12-4 Inngangsparti
+    - inngangsparti_trinnfritt
+    - inngangsparti_horisontalt_felt
+    - inngangsparti_luminanskontrast
+    # §12-5 Sikkerhet
+    - nivaforskjell_sikring
+    # §12-6 Kommunikasjonsvei
+    - korridor_fri_bredde
+    - korridor_stigning_maks
+    # §12-7 Rom
+    - romhoyde_varig_opphold
+    - romhoyde_ikke_varig_opphold
+    - snusirkel_diameter
+    - fri_passasje
+    # §12-8 Entré
+    - entre_fri_passasje
+    - entre_snuareal
+    # §12-9 Bad/toalett
+    - snusirkel_diameter_toalett
+    - fri_plass_side_toalett
+    - fri_passasje_toalett
+    - trinnfri_dusjsone
+    # §12-10 Bod
+    - bod_areal
+    # §12-11 Balkong
+    - balkong_trinnfri
+    - balkong_snuareal
+    # §12-12 Avfallssystem
+    - avfall_innkasthoyde_maks
+    # §12-13 Dør
+    - dor_fri_bredde_inngang
+    - dor_fri_bredde_internt
+    - dor_fri_hoyde
+    - dor_aapningskraft_maks
+    - dor_luminanskontrast
+    # §12-14 Trapp
+    - trapp_bredde
+    - trapp_fri_hoyde
+    - trapp_inntrinn_min
+    - trapp_repos_hoyde
+    - trapp_repos_dybde
+    - haandloper_hoyde
+    # §12-15 Rekkverk
+    - rekkverk_hoyde_trapp
+    - rekkverk_hoyde_balkong
+    - rekkverk_maks_aapning
+    # §12-16 Rampe
+    - rampe_bredde
+    - rampe_stigning_maks
+    - rampe_hvileplan
+    # §12-17 Vindu/glass
+    - glassfelt_sikring
+    - glassfelt_kontrastmerking
+    - barnesikring_vindu
+    # §12-18 Skilt/panel
+    - betjeningspanel_hoyde
+    - stikkontakt_avstand_hjorne
+
+  aliaser:
+    fri_romhoyde: romhoyde_varig_opphold
+    romhoyde: romhoyde_varig_opphold
+    romhoyde_varig: romhoyde_varig_opphold
+    min_romhoyde: romhoyde_varig_opphold
+    romhoyde_oppholdsrom: romhoyde_varig_opphold
+    romhoyde_ikke_opphold: romhoyde_ikke_varig_opphold
+    heis_krav: heis_paakrevd
+    heis_krav_type: heis_paakrevd
+    heiskrav: heis_paakrevd
+    heis: heis_paakrevd
+    heisstol_storrelse: heisstol_minimumstorrelse
+    heisstol_bredde: heisstol_minimumstorrelse
+    heisstol_dybde: heisstol_minimumstorrelse
+    snusirkel: snusirkel_diameter
+    snuareal: snusirkel_diameter
+    snusirkel_rullestol: snusirkel_diameter
+    snusirkel_toalett: snusirkel_diameter_toalett
+    snusirkel_bad: snusirkel_diameter_toalett
+    dor_bredde: dor_fri_bredde_inngang
+    dorbredde: dor_fri_bredde_inngang
+    dorbredde_inngang: dor_fri_bredde_inngang
+    dorbredde_internt: dor_fri_bredde_internt
+    door_fri_bredde: dor_fri_bredde_inngang
+    aapningskraft: dor_aapningskraft_maks
+    trappbredde: trapp_bredde
+    trappebredde: trapp_bredde
+    rekkverkshoyde: rekkverk_hoyde_trapp
+
+kapittel_13:
+  beskrivelse: "Inneklima og helse"
+  kanoniske_navn:
+    # §13-1 Generelt
+    - luftkvalitet_sone
+    # §13-2 Ventilasjon bolig
+    - friskluft_bebodd_boenhet
+    - friskluft_soverom
+    - friskluft_ikke_varig_opphold
+    - avtrekk_kjoekken
+    - avtrekk_bad
+    - avtrekk_toalett
+    - avtrekk_vaskerom
+    # §13-3 Ventilasjon publikum/arbeid
+    - friskluft_per_person
+    - materialbelastning_i_bruk
+    - materialbelastning_ikke_i_bruk
+    - avtrekk_dusj
+    - avtrekk_heissjakt
+    - avtrekk_kjellerrom
+    - avtrekk_garasje_langtid
+    - avtrekk_garasje_korttid
+    - dimensjonerende_personbelastning
+    # §13-4 Termisk
+    - aapningsbart_vindu
+    # §13-5 Radon
+    - maks_radonkonsentrasjon
+    - radonsperre
+    - radon_trykkreduksjon_aktivering
+    # §13-6 Lyd
+    - lydklasse
+    - luftlydisolasjon
+    - teleslynge
+    # §13-7 Dagslys
+    - dagslysfaktor
+    - glassareal_formel
+    # §13-8 Utsyn
+    - utsyn_underkant_glass
+    # §13-9-13 Fukt
+    - fuktsikring
+    - kapillarbrytende_sjikt
+    - terrengfall
+    - takfall
+    # §13-14 Våtrom
+    - vaatrom_membran
+    - vaatrom_fall_sluk
+    # §13-15 Rengjøring
+    - tilrettelegging_rengjoring
+
+  aliaser:
+    ventilasjon_bolig: friskluft_bebodd_boenhet
+    friskluft_boenhet: friskluft_bebodd_boenhet
+    ventilasjon_soverom: friskluft_soverom
+    friskluft_per_sengeplass: friskluft_soverom
+    ventilasjon_kjoekken: avtrekk_kjoekken
+    ventilasjon_bad: avtrekk_bad
+    ventilasjon_toalett: avtrekk_toalett
+    ventilasjon_per_person: friskluft_per_person
+    radon: maks_radonkonsentrasjon
+    radon_grenseverdi: maks_radonkonsentrasjon
+    dagslys: dagslysfaktor
+    dagslys_faktor: dagslysfaktor
+    lyd: lydklasse
+    lydkrav: lydklasse
+    fukt: fuktsikring
+    vaatrom: vaatrom_membran
+    membran: vaatrom_membran
+    fall_sluk: vaatrom_fall_sluk
