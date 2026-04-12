@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 39+ — P6 embedding-evaluering fase 1 ferdig
+# Pickup-prompt: Sesjon 40+ — TEK17 Fase 5.2 + 5.4 ferdig
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -7,6 +7,20 @@ Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 ```
 Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
+
+## Hva er gjort (sesjon 40)
+
+### TEK17 Prosjektering Fase 5.2 + 5.4 ✅ FERDIG
+- **5.2 krav_type-taksonomi**: Ny YAML-fil med kanoniske krav_type-navn
+  for kap 11, 12, 13, 14. System-prompt inkluderer dem automatisk.
+  normalize_krav_type() i parser.py mapper aliaser. 6 kjente aliaser løst.
+- **5.4 Chunking**: chunk_chapter_sections() deler store kapitler i
+  grupper under 220k chars. call_lag3() oppdatert for auto-chunking.
+  Kap 12 (120k) og kap 11 (170k) passer i én chunk med 220k-grensen.
+- **25 tester passerer** (17 eksisterende + 8 nye)
+- Branch: `claude/tek17-phase-5-implementation-QW9cZ`
+- Nøkkelfiler: `prosjektering/krav_type_taksonomi.yaml`,
+  `prosjektering/prompts.py`, `prosjektering/parser.py`
 
 ## Hva er gjort (sesjon 39)
 
