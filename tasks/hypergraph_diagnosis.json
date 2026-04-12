@@ -1,9 +1,9 @@
 {
-  "generated": "2026-03-27",
-  "hypergraph_generated": "2026-03-27",
+  "generated": "2026-04-12",
+  "hypergraph_generated": "2026-04-05",
   "hypergraph_stats": {
-    "total_nodes": 2473,
-    "hyperedges": 1604,
+    "total_nodes": 2488,
+    "hyperedges": 1609,
     "themes": 53,
     "concepts": 90
   },
