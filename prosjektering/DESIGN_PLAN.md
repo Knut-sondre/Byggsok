@@ -538,18 +538,22 @@ produksjonsbruk krever:
 
 ### Anbefalinger for neste fase
 
-**Prioritert rekkefølge for Fase 5:**
+**Brukskontekst:** Systemet brukes via Claude Code (ikke CLI eller API).
+Lag 3 kjøres via Claude Code-agenter som LLM-backend — ingen Anthropic
+API-nøkkel nødvendig. Dette forenkler Fase 5 betraktelig.
 
-| # | Oppgave | Type | Effekt |
-|---|---------|------|--------|
-| 5.1 | CLI-subkommando `prosjektering` i `byggsok/cli.py` | [KODE] | Brukertilgjengelig |
-| 5.2 | krav_type-taksonomi (YAML + prompt-integrasjon) | [MANUELL]+[KODE] | Konsistent output |
-| 5.3 | Lag 3 retry + error handling | [KODE] | Produksjonsstabilitet |
-| 5.4 | Chunking av store kapitler | [KODE] | Skalering |
-| 5.5 | Output-formatering (JSON, Markdown, tekst) | [KODE] | Brukervennlighet |
-| 5.6 | QA for kap 7-10, 15 (ved behov) | [MANUELL] | Bredere dekning |
-| 5.7 | Brukerdokumentasjon | [KODE] | Onboarding |
+**Forenklet Fase 5 — kun det som trengs:**
 
-**5.1 og 5.2 er prerequisites for meningsfull bruk.** Uten CLI-
-integrasjon er pipelinen bare tilgjengelig via Python-import, og uten
-krav_type-taksonomi er Lag 3-output vanskelig å konsumere programmatisk.
+| # | Oppgave | Type | Hvorfor |
+|---|---------|------|---------|
+| 5.2 | krav_type-taksonomi (YAML + prompt-integrasjon) | [MANUELL]+[KODE] | Konsistent output mellom kjøringer |
+| 5.4 | Chunking av store kapitler | [KODE] | Kap 11/12 er ~31k+ tokens, feiler som én prompt |
+
+**Droppet (ikke nødvendig for Claude Code-bruk):**
+- ~~5.1 CLI~~ — brukes direkte via `engine.evaluate()` i Claude Code
+- ~~5.3 Retry/error handling~~ — Claude Code-agenter håndterer feil
+- ~~5.5 Output-formatering~~ — output leses i samtalen
+- ~~5.7 Brukerdokumentasjon~~ — brukeren er utvikleren
+
+**Kan gjøres ved behov:**
+- 5.6 QA for kap 7-10, 15 — utvides når konkrete spørsmål treffer disse
