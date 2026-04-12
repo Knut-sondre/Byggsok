@@ -1,166 +1,84 @@
-# Pickup-prompt: Sesjon 40+ — TEK17 Fase 5.2 + 5.4 ferdig
+# Pickup-prompt: Sesjon 41+ — Fase 5.6: QA + taksonomi for kap 7-10, 15-17
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
 ---
 
 ```
-Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
-Les CLAUDE.md og TASKS.md for full kontekst.
+Vi jobber med Byggsok/prosjektering — TEK17 prosjekteringsassistent.
+Les prosjektering/DESIGN_PLAN.md (spesielt Fase 5-seksjonen nederst)
+og tasks/qa-results/ (eksisterende QA-dokumenter for kap 11-14).
 
-## Hva er gjort (sesjon 40)
+## Kontekst
 
-### TEK17 Prosjektering Fase 5.2 + 5.4 ✅ FERDIG
-- **5.2 krav_type-taksonomi**: Ny YAML-fil med kanoniske krav_type-navn
-  for kap 11, 12, 13, 14. System-prompt inkluderer dem automatisk.
-  normalize_krav_type() i parser.py mapper aliaser. 6 kjente aliaser løst.
-- **5.4 Chunking**: chunk_chapter_sections() deler store kapitler i
-  grupper under 220k chars. call_lag3() oppdatert for auto-chunking.
-  Kap 12 (120k) og kap 11 (170k) passer i én chunk med 220k-grensen.
-- **25 tester passerer** (17 eksisterende + 8 nye)
-- Branch: `claude/tek17-phase-5-implementation-QW9cZ`
-- Nøkkelfiler: `prosjektering/krav_type_taksonomi.yaml`,
-  `prosjektering/prompts.py`, `prosjektering/parser.py`
+Systemet har tre lag:
+- Lag 1+2: Deterministisk (hvilke §§ gjelder for et prosjekt) — FERDIG
+- Lag 3: LLM-kravresolusjon (konkrete kravverdier) — FERDIG for kap 11-14
 
-## Hva er gjort (sesjon 39)
+Fase 5.2 (krav_type-taksonomi) og 5.4 (chunking) er ferdig.
+Taksonomien dekker kun kap 11, 12, 13, 14. De resterende kapitlene
+(7, 8, 9, 10, 15, 16, 17) mangler:
+  1. QA-dokumenter (seksjon-for-seksjon med kravverdier i YAML)
+  2. krav_type-taksonomi (kanoniske navn + aliaser)
 
-### P6: Embedding-evaluering — fase 1 ✅ FERDIG
-- Evaluert tre embedding-modeller mot norsk juridisk tekst
-- **MiniLM-L12-v2 vant** — vurdering: AKSEPTABEL, delta 0.316
-- E5-large: UTILSTREKKELIG. E5-base: UTILSTREKKELIG
-- `DEFAULT_MODEL` i `embeddings.py` satt tilbake til MiniLM med tomme prefixer
-- Resultater: `research/embedding-evaluering.json`
-- Dokumentasjon: `research/embedding-evaluering.md`
-- **Fase 2-3 gjenstår**: bygge embeddings-cache + kjøre 93-case benchmark
-  (krever lokal HuggingFace-modelltilgang)
+## Oppgave: Fase 5.6 — QA + taksonomi for kap 7-10, 15-17
 
-## Hva er gjort (sesjon 38)
+For hvert kapittel (prioritert: 15, 7, 8, 9, 10, 16, 17):
 
-### Gold doc deep review ✅ FERDIG
-- 55 verifiserte gold docs lagt til fra deep search-gjennomgang
-- Merget via PR #210
-- Gold docs totalt: 472 (opp fra 417)
+### Steg 1: Les lovtekst + veiledning
+```python
+from prosjektering.context_loader import ContextLoader
+import json
+cl = ContextLoader()
+with open('data/lovdata_cache/tek17_sections.json') as f:
+    data = json.load(f)
+sids = [s['number'] for s in data['sections'] if s['number'].startswith('15-')]
+context = cl.load_sections(sids)
+for sid, ctx in context.items():
+    print(f'\n=== §{sid}: {ctx.title} ===')
+    print(ctx.lovtekst[:500])
+    print('---VEILEDNING---')
+    print(ctx.veiledning[:1000])
+```
 
-### Parameter sweep-analyse (sesjon 38)
-- Sub-node boost/demote har null effekt på gold docs — fjernet
-- Parameter sweep for resolve_question_broad() dokumentert
-- Merget via PR #211
+### Steg 2: Lag QA-dokument
+Følg formatet i tasks/qa-results/kap14-energi-qa.md:
+- Kapitteloversikt med relevante ProjectProfile-felt
+- Seksjon-for-seksjon med kravverdier i YAML-blokker
+- Hvert krav uttrykkbart som (section_id, krav_type, verdi, enhet)
+- Testscenarioer (2-3 stk)
+Skriv til tasks/qa-results/kap{N}-{navn}-qa.md
 
-### P5: Kryssreferanse-kanter ✅ FERDIG
-- Kryssreferanse-ekspansjon implementert i `_expand_with_cross_refs()`
-- 212 §§ i bidireksjonell kryssref-indeks (fra 146 law_cross_reference-kanter)
-- 9 rettsinstitutt-grupper med 28 §§ i `data/rettsinstitutt_par.yaml`
-- Integrert i `resolve_question_broad()` med 0.7× vekt (mellom hierarchy og signal)
-- **Benchmark: Recall 83%→85% (+2%), P@5 43%→50% (+7%)**
+### Steg 3: Utvid taksonomien
+Legg til kapittel_N-blokk i prosjektering/krav_type_taksonomi.yaml:
+- kanoniske_navn: alle krav_type fra QA-dokumentet
+- aliaser: sannsynlige LLM-varianter
 
-## Hva er gjort (sesjon 15-37)
+### Steg 4: Test
+Kjør python3 -m pytest tests/test_e2e.py -v
+Verifiser at taksonomien laster korrekt:
+```python
+from prosjektering.prompts import get_canonical_krav_types
+print(get_canonical_krav_types(15))
+```
 
-### DiBK-veiledninger integrert (sesjon 15-17)
-200 DiBK-veiledningsfiler (101 SAK10 + 99 TEK17) integrert som
-guidance-noder i hypergrafen. 925 kryssreferanse-kanter.
-classify_source_priority() avgjør når forskrift er primærkilde.
+## Datavolumer per kapittel
+- Kap 15 (Installasjoner): 15 §§, 91k chars — STØRST, gjør denne først
+- Kap 7 (Naturpåkjenninger): 4 §§, 65k chars
+- Kap 8 (Uteareal): 10 §§, 45k chars
+- Kap 9 (Ytre miljø): 10 §§, 35k chars
+- Kap 10 (Konstruksjon): 3 §§, 9k chars — enklest
+- Kap 16 (Heiskontroll): 8 §§, 45k chars
+- Kap 17 (Klima/livsløp): 1 §, 3k chars — trivielt
 
-### SAK10 §4-1 bokstav-splitting (sesjon 18)
-- Forskriften splittet i 7 bokstav-subseksjoner (a-f + gen)
-- 80 dokumenter klassifisert til bokstav via mapping-fil
-- Veiledningen splittet i 21 per-bokstav dokumentnoder
-- Guidance-injeksjon i resolve_question_broad()
+## Viktige regler
+- Les ALLTID faktisk lovtekst, ikke stol på hukommelse
+- Bruk eksakte ProjectProfile-feltnavn (se prosjektering/engine.py)
+- Kap 5-6 og 18 er UTENFOR SCOPE (reguleringsplan / overgangsregler)
+- Kap 1-4 har ingen kravverdier (kun prosedyrekrav)
+- IKKE lag CLI eller andre Fase 5-oppgaver — kun QA + taksonomi
 
-### Generalisert splitting for 24+ paragrafer (sesjon 19-25)
-- Generalisert _BOKSTAV_CONFIGS-system i build_hypergraph.py
-- 24 bokstav-mapping-filer (14 SAK10, 9 TEK17, 1 PBL)
-- ~50 parent_id-entries i _BOKSTAV_CONFIGS
-- 299 av 491 DiBK guidance-noder splittet (61%)
-
-### §13-5 konsolidert + Fase 4-6 splitting ferdig (sesjon 23-26)
-172 veiledningsnoder -> 22 noder. 38 paragrafer splittet totalt.
-42 utflatede tabeller konvertert til markdown pipe-format.
-
-### Metadata-berikelse (sesjon 26-28)
-- 83 filer beriket: 54 rettspraksis, 8 forarbeider, 21 rundskriv
-
-### Dokumentklassifisering gen->bokstav (sesjon 29, 35-36) ✅ FERDIG
-- ~117 docs reklassifisert (87 auto + 30 manuelt)
-- Gjenværende ~175 gen-docs er legitimt generelle
-
-### Veiledning-integrasjon fikset (sesjon 32)
-580 guidance-noder (315 SAK10 + 265 TEK17).
-
-### Kart- og planforskriften + arealformål (sesjon 34-35)
-YAML-struktur + _load_arealformaal() i classifier.py.
-
-### Gold doc-oppdateringer (sesjon 37-38) ✅ FERDIG
-- Runde 1: 11 nye gold docs (batch 1-8, 103 cases gjennomgått)
-- Runde 2 (deep review): 55 nye gold docs (5 søkestrategier)
-- Totalt: 472 gold docs verifisert i graf
-
-### Nåværende nøkkeltall
-- Noder: 2478, Hyperkanter: 1609, Paragraph index: 806
-- Guidance-noder: 580 (315 SAK10 + 265 TEK17)
-- Forarbeider: 9 (inkl. Prop. 115 L)
-- Eckhoff snittdybde: ~3.26
-- §§ med ≥3 kildetyper: ~303 (62%)
-- Veiledning dekker: 277 §§
-- Gold docs: 472
-- Bokstav-klassifisering: ~360 spesifikke, ~175 legitimt gen (39 filer)
-
----
-
-## GJENSTÅENDE OPPGAVER (prioritert)
-
-### ~~P5. Kryssreferanse-kanter + rettsinstitutt-ekspansjon~~ ✅ FERDIG
-Recall 83%→85%, P@5 43%→50%. 212 §§ i kryssref-indeks, 9 rettsinstitutt-grupper.
-
-### ~~P6. Embedding-evaluering~~ ✅ FERDIG
-Alle 3 faser ferdig. MiniLM valgt (delta 0.316), E5 forkastet.
-103-case benchmark: embeddings **skader** recall (-2pp) og P@5 (-3pp).
-Channel 5 deaktivert (`disable_embeddings=True`). De 5 andre kanalene
-gir 85% recall alene. Se `research/embedding-evaluering.md`.
-
-### P8. Hyperkanter for sub-noder
-Sub-noder er kun i paragraph_index, ikke i hyperedges.
-0 hyperkanter refererer sub-noder — koblinger kun via paragraph_index.
-
-### P9. Andre rettskilder
-- Nye KDD-uttalelser 2024-2025 (~30-60 stk)
-- Nye Sivilombudet 2024-2025 (~20-40 stk)
-- Se `tasks/tagging-oppskrift.md` for frontmatter-skjelett
-
-### ~~P12. Undersøk eksterne GitHub-ressurser~~ ✅ FERDIG
-Research utført (sesjon 39). Ingen repo gir transformativ verdi.
-Beste funn: DiBK tilsynsapp-sjekklister (strukturerte hjemmel-refs, men TEK10),
-E5-large som embedding-kandidat for P6. Full rapport: `research/github-repo-undersokelse.md`.
-
-### ~~P11. Evaluér section-balanced injection~~ ✅ EVALUERT
-Eksperiment kjørt (sesjon 38). _MIN_PER_SECTION = 0/1/2/3 over 103 cases.
-Resultat: +0.3pp recall med min=3, kun 4 cases påvirket (3 hjelpt, 1 skadet).
-**Beholdes uendret** — marginal nytte, men netto positivt sikkerhetsnett.
-Se `research/retrieval-gap-analyse.md` og `scripts/experiment_section_balanced.py`.
-
-### P2. Tagging av nye rettskilder
-Se `tasks/tagging-oppskrift.md` for komplett oppskrift.
-
----
-
-## Nøkkelfiler
-
-| Fil | Innhold |
-|-----|---------|
-| scripts/build_hypergraph.py | _BOKSTAV_CONFIGS + generalisert splitting |
-| byggsok/hypergraph_query.py | Guidance-injeksjon, Eckhoff-diversitet |
-| byggsok/classifier.py | _load_guidance_text(), _load_arealformaal() |
-| data/*_bokstav_mapping.yaml | 39 mapping-filer for dok->bokstav |
-| tests/test_broad_benchmark.py | 103 benchmark-cases |
-| scripts/verify_gold_docs.py | Verifiser at alle gold docs finnes i graf |
-| research/retrieval-gap-analyse.md | Eksperiment-logg for retrieval-kvalitet |
-
-## Lessons learned (sesjon 35-38)
-
-15. **Substans-vurdering > keyword-matching for bokstav-klassifisering.**
-16. **De fleste gen-docs er legitimt generelle.**
-17. **Parallelle subagenter for dokumentlesing fungerer godt.**
-18. **Generelle proposisjoner er ikke gode gold docs.**
-19. **5-strategi deep search finner kandidater som standard broad miss.**
-20. **Sub-node boost/demote har null effekt.** Parameter sweep viste at
-    boost/demote for sub-noder ikke påvirker gold doc recall. Fjernet.
+## Branch
+Jobb på claude/tek17-phase-5-implementation-QW9cZ
+Commit og push etter hvert kapittel.
 ```
