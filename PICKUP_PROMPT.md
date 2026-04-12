@@ -1,4 +1,4 @@
-# Pickup-prompt: Sesjon 39+ — P6 embedding-evaluering fase 1 ferdig
+# Pickup-prompt: Sesjon 40+ — TEK17 prosjektering Fase 4 ferdig
 
 Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 
@@ -7,6 +7,20 @@ Kopier teksten under og lim inn som første melding i en ny Claude Code-sesjon.
 ```
 Vi jobber med Byggsok - en hypergraf over norsk byggesakslovgivning.
 Les CLAUDE.md og TASKS.md for full kontekst.
+
+## Hva er gjort (sesjon 40)
+
+### TEK17 Prosjekteringsassistent — Fase 4 (E2E testing) ✅ FERDIG
+- **Chat H ferdig**: E2E testsuite med 10 scenarioer (17 pytest-tester)
+- Lag 1+2: Alle 10 scenarioer passerer (deterministisk)
+- Lag 3: 3/3 prioriterte scenarioer verifisert via Claude Code-agenter:
+  - Enebolig 180 m² → kap 14: 100% kravmatch
+  - Kontorbygg 800 m² → kap 14: 100% kravmatch
+  - Boligblokk 2000 m² → kap 12: 100% kravmatch
+- Fase 5-vurdering skrevet i `prosjektering/DESIGN_PLAN.md`
+- Filer: `tests/test_e2e.py`, `tests/fixtures/e2e-expected.yaml`,
+  `tasks/qa-results/e2e-verifisering.md`
+- Branch: `claude/implement-e2e-tests-Lr4aS`
 
 ## Hva er gjort (sesjon 39)
 

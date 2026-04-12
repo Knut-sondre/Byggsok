@@ -744,12 +744,11 @@ MCP-verktøy for direkte bruk fra Claude Code og andre klienter.
 `tolker` er for grov. Bør splittes i:
 `presiserer`, `innskrenker`, `utvider`.
 
-### TEK17 Prosjekteringsassistent [Aktiv — ny hovedsatsing]
+### TEK17 Prosjekteringsassistent ✅ Fase 1-4 FERDIG
 
-> **Branch:** `claude/tek17-ai-design-MV1uf`
 > **Modul:** `prosjektering/` (separat fra `byggsok/`, se CLAUDE.md)
-> **Beslutning:** Egen modul med tre-lags arkitektur. Deler data med
-> byggsok men har separat forretningslogikk.
+> **Status:** Fase 1-4 komplett. Se `prosjektering/DESIGN_PLAN.md` for
+> Fase 5-vurdering.
 
 **Mål:** AI-verktøy som tar en tiltaksbeskrivelse og produserer
 strukturerte TEK17 sjekkpunkter med konkrete kravverdier.
@@ -758,37 +757,40 @@ strukturerte TEK17 sjekkpunkter med konkrete kravverdier.
 
 | Lag | Innhold | Metode | Status |
 |-----|---------|--------|--------|
-| **1. Profil** | Tiltakstype → §1-2-profil → gjeldende kapitler | YAML, deterministisk | ✅ POC ferdig |
-| **2. Derivasjon** | Parameterderivering + seksjon-porter (~30 regler) | YAML, deterministisk | ⚠️ Trenger revisjon |
-| **3. Kravresolusjon** | Konkrete kravverdier per gjeldende seksjon | LLM + veiledningsdata | ❌ Ikke startet |
+| **1. Profil** | Tiltakstype → §1-2-profil → gjeldende kapitler | YAML, deterministisk | ✅ Ferdig |
+| **2. Derivasjon** | Parameterderivering + seksjon-porter | YAML, deterministisk | ✅ Ferdig |
+| **3. Kravresolusjon** | Konkrete kravverdier per gjeldende seksjon | LLM + veiledningsdata | ✅ Ferdig (prompt + parser + cache) |
 
 #### Implementerte filer
 
 | Fil | Rolle | Status |
 |-----|-------|--------|
-| `prosjektering/__init__.py` | Pakke | ✅ |
-| `prosjektering/tek17_profiles.yaml` | Lag 1: 60 tiltakstyper → 8 profiler | ✅ Fungerer |
-| `prosjektering/tek17_applicability.yaml` | Lag 2: kap 11 POC | ⚠️ For detaljert, trenger slanking |
-| `prosjektering/engine.py` | Evalueringsmotor | ✅ Fungerer |
-| `prosjektering/KVALITETSSJEKK_PROMPT.md` | QA-prompt for arkitekturvurdering | ✅ |
+| `prosjektering/engine.py` | Evalueringsmotor (Lag 1+2) | ✅ |
+| `prosjektering/tek17_profiles.yaml` | 60+ tiltakstyper → 10 profiler | ✅ |
+| `prosjektering/tek17_applicability.yaml` | Seksjon-porter | ✅ |
+| `prosjektering/context_loader.py` | Lovtekst + veiledning-kontekst | ✅ |
+| `prosjektering/prompts.py` | Lag 3 prompt-mal + call_lag3 | ✅ |
+| `prosjektering/parser.py` | JSON → Requirement parser | ✅ |
+| `prosjektering/cache.py` | Lag 3 runtime-cache | ✅ |
+| `prosjektering/romprogram.py` | Romprogram-inferens | ✅ |
+| `tests/test_e2e.py` | 10 E2E-scenarioer (17 tester) | ✅ |
 
-#### Identifiserte gap (fra ekstern QA-review)
+#### Fullførte faser
 
-| Gap | Alvorlighet | Beskrivelse |
-|-----|-------------|-------------|
-| **Prosjektkontekst** | Kritisk | Mangler nybygg/eksisterende/bruksendring-akse. §31-2 ikke modellert. ~40-50% av reelle case mangler. |
-| **Energikategori** | Kritisk | 13+ TEK17-kategorier ≠ 6 brukskategorier. Må være eksplisitt input. |
-| **Input-modell** | Høy | Mangler har_heis, har_sprinkler, er_hovedombygging, energikategori |
-| **Lag 2 for detaljert** | Høy | applicability.yaml har komponent-krav (R30, EI30) som hører i lag 3 |
-| **Lag 3 mangler** | Høy | Ingen implementasjon av LLM-kravresolusjon |
-| **Romprogram** | Middels | Kap 13 (ventilasjon) krever romtyper — ikke bygningsnivå-parameter |
+| Fase | Beskrivelse | Status |
+|------|-------------|--------|
+| 1 | Lag 1 tiltakstype-mapping + prosjekt_kontekst | ✅ Chat A (PR #238) |
+| 2 | Lag 3 infrastruktur (context_loader, parser, cache, prompts) | ✅ Chat B-D (PR #236, #237, #241) |
+| 3 | QA av kap 11, 12, 13, 14 | ✅ Chat E-G |
+| 4 | E2E testing (10 scenarioer, 3 Lag 3-verifiseringer à 100%) | ✅ Chat H |
 
-#### Neste oppgave: Implementeringsanalyse per lag
+#### Neste steg: Fase 5 (se DESIGN_PLAN.md)
 
-> Se `prosjektering/DESIGN_PLAN.md` for detaljert analyse av:
-> - Hva kan gjøres programmatisk vs. LLM-vurdert
-> - Lag-for-lag implementeringsplan
-> - Datakilder og kvalitetssikring
+1. **CLI-subkommando** `prosjektering` i `byggsok/cli.py`
+2. **krav_type-taksonomi** — standardisere LLM-output-navngivning
+3. **Lag 3 retry + error handling** for produksjonsstabilitet
+4. **Chunking** av store kapitler (kap 12 = ~31k tokens)
+5. **Output-formatering** (JSON, Markdown, tekst)
 
 ---
 

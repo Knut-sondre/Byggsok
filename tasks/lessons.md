@@ -1,5 +1,26 @@
 # Lessons Learned
 
+## 2026-04-12: Claude Code-agenter som LLM-backend for Lag 3 E2E-testing
+
+**Problem:** Ingen Anthropic API-nøkkel tilgjengelig i utviklingsmiljøet.
+Lag 3 (kravresolusjon) krever LLM-kall for å teste promptene.
+
+**Løsning:** Bruk Claude Code Agent-verktøyet som LLM-backend:
+1. Bygg prompten med `build_chapter_prompt()` → skriv til fil
+2. Start en subagent som leser system/user-filen og returnerer JSON
+3. Parse agent-responsen med `parser.parse_llm_response()`
+
+**Funn:**
+- Fungerer godt for kap 14 (energi) — ~9.5k tokens, ferdig på ~60 sek
+- Kap 12 (planløsning, 18 seksjoner) ga timeout med full prompt (~31k tokens).
+  Løst ved å fokusere på 6 nøkkelseksjoner (~16k tokens)
+- krav_type-navngivning varierer mellom kjøringer (`u_verdi_vindu_dor` vs
+  `u_verdi_vindu_og_dor`). Tolerant matching nødvendig for verifikasjon.
+
+**Regel:** For Lag 3-testing uten API-nøkkel, bruk Agent-verktøyet med
+Sonnet-modell. Hold prompter under ~20k tokens for pålitelig kjøring.
+Del store kapitler i grupper.
+
 ## 2026-04-03: Embedding-evaluering — «akseptabel» par-test ≠ brukbar retrieval
 
 **Problem:** MiniLM-L12 scoret AKSEPTABEL i par-evaluering (synonym delta
