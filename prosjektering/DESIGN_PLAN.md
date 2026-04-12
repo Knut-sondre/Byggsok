@@ -540,16 +540,30 @@ produksjonsbruk krever:
 
 **Prioritert rekkefølge for Fase 5:**
 
-| # | Oppgave | Type | Effekt |
-|---|---------|------|--------|
-| 5.1 | CLI-subkommando `prosjektering` i `byggsok/cli.py` | [KODE] | Brukertilgjengelig |
-| 5.2 | krav_type-taksonomi (YAML + prompt-integrasjon) | [MANUELL]+[KODE] | Konsistent output |
-| 5.3 | Lag 3 retry + error handling | [KODE] | Produksjonsstabilitet |
-| 5.4 | Chunking av store kapitler | [KODE] | Skalering |
-| 5.5 | Output-formatering (JSON, Markdown, tekst) | [KODE] | Brukervennlighet |
-| 5.6 | QA for kap 7-10, 15 (ved behov) | [MANUELL] | Bredere dekning |
-| 5.7 | Brukerdokumentasjon | [KODE] | Onboarding |
+| # | Oppgave | Type | Effekt | Status |
+|---|---------|------|--------|--------|
+| 5.1 | CLI-subkommando `prosjektering` i `byggsok/cli.py` | [KODE] | Brukertilgjengelig | ❌ Gjenstår |
+| 5.2 | krav_type-taksonomi (YAML + prompt-integrasjon) | [MANUELL]+[KODE] | Konsistent output | ✅ Ferdig |
+| 5.3 | Lag 3 retry + error handling | [KODE] | Produksjonsstabilitet | ❌ Gjenstår |
+| 5.4 | Chunking av store kapitler | [KODE] | Skalering | ✅ Ferdig |
+| 5.5 | Output-formatering (JSON, Markdown, tekst) | [KODE] | Brukervennlighet | ❌ Gjenstår |
+| 5.6 | QA for kap 7-10, 15 (ved behov) | [MANUELL] | Bredere dekning | ❌ Gjenstår |
+| 5.7 | Brukerdokumentasjon | [KODE] | Onboarding | ❌ Gjenstår |
 
-**5.1 og 5.2 er prerequisites for meningsfull bruk.** Uten CLI-
-integrasjon er pipelinen bare tilgjengelig via Python-import, og uten
-krav_type-taksonomi er Lag 3-output vanskelig å konsumere programmatisk.
+**5.2 og 5.4 er ferdig (2026-04-12):**
+
+- **5.2**: `prosjektering/krav_type_taksonomi.yaml` definerer kanoniske
+  krav_type-navn for kap 11, 12, 13, 14 med aliaser. System-prompten
+  inkluderer automatisk de kanoniske navnene per kapittel.
+  `normalize_krav_type()` i `parser.py` mapper aliaser ved parsing.
+  6 kjente alias-problemer fra E2E-testing løst.
+
+- **5.4**: `chunk_chapter_sections()` i `prompts.py` deler store
+  kapitler i grupper under max_chars (220k default). `call_lag3()`
+  oppdatert til å automatisk chunke, bygge prompter per chunk, og
+  konkatenere Requirement-listene. Kap 12 (120k chars) og kap 11
+  (170k chars) passer i én chunk med 220k-grensen, men chunking
+  aktiveres automatisk ved behov.
+
+**5.1 er prerequisite for CLI-bruk.** Uten CLI-integrasjon er
+pipelinen bare tilgjengelig via Python-import.

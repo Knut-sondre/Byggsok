@@ -758,37 +758,41 @@ strukturerte TEK17 sjekkpunkter med konkrete kravverdier.
 
 | Lag | Innhold | Metode | Status |
 |-----|---------|--------|--------|
-| **1. Profil** | Tiltakstype → §1-2-profil → gjeldende kapitler | YAML, deterministisk | ✅ POC ferdig |
-| **2. Derivasjon** | Parameterderivering + seksjon-porter (~30 regler) | YAML, deterministisk | ⚠️ Trenger revisjon |
-| **3. Kravresolusjon** | Konkrete kravverdier per gjeldende seksjon | LLM + veiledningsdata | ❌ Ikke startet |
+| **1. Profil** | Tiltakstype → §1-2-profil → gjeldende kapitler | YAML, deterministisk | ✅ Ferdig |
+| **2. Derivasjon** | Parameterderivering + seksjon-porter (~30 regler) | YAML, deterministisk | ✅ Ferdig |
+| **3. Kravresolusjon** | Konkrete kravverdier per gjeldende seksjon | LLM + veiledningsdata | ✅ Ferdig |
+
+#### Implementeringsstatus
+
+| Fase | Beskrivelse | Status |
+|------|-------------|--------|
+| **Fase 1** | Input-modell + lag 2 slanking | ✅ Ferdig |
+| **Fase 1.5** | Kapittelvis verifisering | ✅ Ferdig |
+| **Fase 2** | Lag 3 infrastruktur (context_loader, prompts, parser, cache) | ✅ Ferdig |
+| **Fase 3** | Lag 3 QA per kapittel (kap 11, 12, 13, 14) | ✅ Ferdig |
+| **Fase 4** | E2E testing (10 scenarioer, 25 pytest, 3 Lag 3-tester 100%) | ✅ Ferdig |
+| **Fase 5.2** | krav_type-taksonomi + normalisering | ✅ Ferdig |
+| **Fase 5.4** | Chunking av store kapitler | ✅ Ferdig |
+| **Fase 5.1** | CLI-subkommando | ❌ Gjenstår |
+| **Fase 5.3** | Retry + error handling | ❌ Gjenstår |
+| **Fase 5.5** | Output-formatering | ❌ Gjenstår |
 
 #### Implementerte filer
 
 | Fil | Rolle | Status |
 |-----|-------|--------|
 | `prosjektering/__init__.py` | Pakke | ✅ |
-| `prosjektering/tek17_profiles.yaml` | Lag 1: 60 tiltakstyper → 8 profiler | ✅ Fungerer |
-| `prosjektering/tek17_applicability.yaml` | Lag 2: kap 11 POC | ⚠️ For detaljert, trenger slanking |
-| `prosjektering/engine.py` | Evalueringsmotor | ✅ Fungerer |
-| `prosjektering/KVALITETSSJEKK_PROMPT.md` | QA-prompt for arkitekturvurdering | ✅ |
+| `prosjektering/tek17_profiles.yaml` | Lag 1: 60 tiltakstyper → 8 profiler | ✅ |
+| `prosjektering/tek17_applicability.yaml` | Lag 2: 22 porter + 1 kapittelport | ✅ |
+| `prosjektering/engine.py` | Evalueringsmotor | ✅ |
+| `prosjektering/context_loader.py` | Kontekstlaster: seksjon → veiledning | ✅ |
+| `prosjektering/prompts.py` | Prompt-mal + call_lag3 + chunking | ✅ |
+| `prosjektering/parser.py` | Output-parser + normalize_krav_type | ✅ |
+| `prosjektering/cache.py` | Runtime-cache per kapittel × params | ✅ |
+| `prosjektering/krav_type_taksonomi.yaml` | Kanonisk krav_type-taksonomi (kap 11-14) | ✅ |
+| `tests/test_e2e.py` | 25 tester (Lag 1+2, normalisering, chunking) | ✅ |
 
-#### Identifiserte gap (fra ekstern QA-review)
-
-| Gap | Alvorlighet | Beskrivelse |
-|-----|-------------|-------------|
-| **Prosjektkontekst** | Kritisk | Mangler nybygg/eksisterende/bruksendring-akse. §31-2 ikke modellert. ~40-50% av reelle case mangler. |
-| **Energikategori** | Kritisk | 13+ TEK17-kategorier ≠ 6 brukskategorier. Må være eksplisitt input. |
-| **Input-modell** | Høy | Mangler har_heis, har_sprinkler, er_hovedombygging, energikategori |
-| **Lag 2 for detaljert** | Høy | applicability.yaml har komponent-krav (R30, EI30) som hører i lag 3 |
-| **Lag 3 mangler** | Høy | Ingen implementasjon av LLM-kravresolusjon |
-| **Romprogram** | Middels | Kap 13 (ventilasjon) krever romtyper — ikke bygningsnivå-parameter |
-
-#### Neste oppgave: Implementeringsanalyse per lag
-
-> Se `prosjektering/DESIGN_PLAN.md` for detaljert analyse av:
-> - Hva kan gjøres programmatisk vs. LLM-vurdert
-> - Lag-for-lag implementeringsplan
-> - Datakilder og kvalitetssikring
+> Se `prosjektering/DESIGN_PLAN.md` for detaljert fase-vurdering.
 
 ---
 
