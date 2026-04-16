@@ -430,3 +430,85 @@ kryssfelt-dokumenter faktisk er tagget med alle relevante §§.
 - **Rotårsak for liten effekt**: Eckhoff-diversitetsinjeksjonen og RRF-fusjon
   med overlap-bonus sikrer allerede god bredde. Section-balanced injection er
   i praksis et sikkerhetsnett som sjelden aktiveres.
+
+---
+
+### Case 9: Ansvarsrett for branntekniske produkter — røykvarsler, slokkeutstyr og ledesystem
+
+- **Spørsmål**: «Hvorfor er det ikke krav til PRO-ansvarsrett for røykvarsling
+  og manuelt slokkeutstyr? Hvor går grensesnittet for ansvarsrett på ledesystem
+  — gjelder det bare komplett system, eller også markeringsskilt og nødlys?»
+- **Klassifisert til**: TEK17 § 11-12 ledd2-a, ledd2-b, ledd3, ledd4; SAK10 § 9-3,
+  § 9-4, § 12-3, § 12-4
+- **Temaer**: ansvarsrett, tiltaksklasse
+- **Keywords**: brannalarm, røykvarsler, ledesystem, ansvarsrett, tiltaksklasse,
+  slokkeutstyr, prosjektering brann, branntekniske installasjoner
+- **Kandidatpool**: ~40 docs på §§ rundt ansvarsrett + tiltaksklasse
+- **Funnet i første søk**: 23 resultater. Dekket Eckhoff-hierarkiet godt (Bori I/II/IV,
+  Ot.prp. nr. 45, Prop. 122 L, KDD 17/5742-2, KDD 18/2402-2), men **ingen av
+  toppresultatene adresserte direkte inndelingen av fagområder i SAK10 § 13-5** —
+  som er selve svaret på spørsmålet.
+- **Funnet ved manuell reformulering**: 4 sentrale dokumenter via `Grep` direkte
+  mot veiledningsfiler som IKKE dukket opp i `resolve_question_broad()`.
+
+- **Bommede dokumenter**:
+
+  | Dokument | Hvorfor bommet | Rotårsak(er) |
+  |----------|---------------|--------------|
+  | `data/veiledning/SAK10/sak10-13-5/q.md` (Brannalarmanlegg som eget fagområde) | Guidance-node eksisterer i grafen, men scoret lavt. Spørsmålet klassifiserer ikke til `lov:sak10§13-5-q` fordi brukeren ikke kjenner kategoriene i § 13-5. Klassifikatoren mangler bro fra «brannalarm/røykvarsler» → § 13-5 bokstav q. | R4, R5 |
+  | `data/veiledning/SAK10/sak10-13-5/r.md` (Ledesystem som eget fagområde, definerer komponenter) | Samme som q.md — guidance-node eksisterer men kobles ikke fra brannkrav-spørsmål | R4 |
+  | `data/veiledning/SAK10/sak10-13-5/m.md` (Installasjon av brannalarmanlegg UTF) | Samme mønster | R4 |
+  | `data/veiledning/SAK10/sak10-13-5/n.md` (Installasjon av ledesystem UTF) | Samme mønster | R4 |
+  | `data/veiledning/Tek-17/tek17-11-12/ledd5.md` (merking av branntekniske installasjoner, håndslokker) | Fanget via `read_section_texts` med `include_guidance=True`, men ikke dukket opp i `resolve_question_broad()`-resultatlisten | R8 |
+
+- **Reformuleringer som traff**:
+  1. `Grep "røykvarsler|brannalarmanlegg|ledesystem|markeringsskilt"` i `data/` →
+     direkte til `sak10-13-5/q.md`, `r.md`, `m.md`, `n.md` (sentrale svarfragmenter)
+  2. `Grep "§ 11-16|manuelt slokkeutstyr|håndslokk"` → § 11-16 forskriftstekst
+     (hjemmel for håndslokker-kravet i forebyggendeforskrift/brannvern)
+  3. Klassifisering til bokstavnoder `lov:tek17§11-12-ledd2-a/b/3/4` ga
+     god lovtekst-kontekst via `read_section_texts`
+
+- **Rotårsaksanalyse**:
+
+  Hovedproblemet her er *ikke* R1 (vokabularmismatch) eller R2 (brede §§). Keyword-søket
+  etter «brannalarmanlegg» etc. returnerte 0 treff i `hg.search(text=...)` —
+  indikerer at guidance-nodene for SAK10 § 13-5 bokstavene ikke er fulltekst-indeksert
+  i grafens keyword-tekstsøk, eller at label-feltet er for kort til å matche.
+
+  Verifisert: `grep 'brannalarm|ledesystem|røykvarsler' hypergraph.json` gir 0 treff
+  i node-labels. Innholdet må da ligge i node-body/content-feltet — men dette
+  søker `hg.search()` ikke i.
+
+  Den dypere rotårsaken er **R16 (Ny): Manglende kobling fra TEK17-krav til SAK10 § 13-5-fagområder**.
+  Et spørsmål om «ansvarsrett for brannalarmanlegg» burde automatisk dra inn
+  `lov:sak10§13-5-q` som relevant, men grafen har ingen kant av typen
+  «ansvarsrett-for» mellom `lov:tek17§11-12-ledd2-a` og `lov:sak10§13-5-q`.
+
+  Samme mønster gjelder:
+  - § 11-12 (3) ledesystem ↔ § 13-5 r (PRO) og n (UTF)
+  - § 15-* VVS-installasjoner ↔ § 13-5 l
+  - Konstruksjonssikkerhet § 10-* ↔ § 13-5 a-c
+  - Universell utforming / tilgjengelighet ↔ § 13-5 diverse
+
+- **Forbedringsforslag**:
+  1. **Auto-berik kanter fra TEK17 til SAK10 § 13-5** basert på fagområde-matching.
+     Mange av veiledningsfilene i `sak10-13-5/*.md` refererer eksplisitt til
+     TEK17-paragrafer («For oppfyllelse av krav om brannalarmanlegg må veiledning
+     til byggteknisk forskrift § 11-12 legges til grunn»). Dette er strukturert
+     informasjon som kan parses og omformes til grafkanter.
+  2. **Indekser body-tekst fra guidance-noder i BM25**. Per nå ser det ut som
+     `hg.search(text=...)` ikke finner dokumentinnhold med ordene «brannalarmanlegg»,
+     «ledesystem» eller «røykvarsler» — selv om guidance-filene er fulle av dem.
+     Verifisere at full `content`-felt inngår i BM25-indeksen, ikke bare labels.
+  3. **Klassifiseringshint for SAK10 § 13-5**: Når klassifikatoren identifiserer
+     at spørsmålet handler om ansvarsrett OG et spesifikt teknisk fagområde,
+     bør den auto-legge til relevant bokstav-node fra § 13-5. Eksempel:
+     `section_ids=['lov:tek17§11-12-ledd2-a', 'lov:ansvarsrett']` →
+     klassifikator foreslår også `lov:sak10§13-5-q`.
+
+  **Ny rotårsak (kandidat)**:
+
+  | Kode | Årsak | Beskrivelse | Prioritet |
+  |------|-------|-------------|-----------|
+  | R16 | **Manglende kobling TEK17-krav → SAK10 § 13-5-fagområde** | Spørsmål om ansvarsrett for en teknisk installasjon finner ikke fagområde-definisjonen i SAK10 § 13-5. Grafkant mangler. | Høy |
