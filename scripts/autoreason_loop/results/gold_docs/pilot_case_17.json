@@ -1,0 +1,136 @@
+{
+  "target": "gold_docs",
+  "run_id": "pilot_case_17",
+  "case_idx": 17,
+  "case_question": "Er det søknadsplikt for å bygge en bod under 15 m² i egen hage?",
+  "case_sections": ["lov:pbl§20-5", "lov:sak10§4-1"],
+  "timestamp": "2026-04-18T00:00:00Z",
+  "mode": "manual_pilot",
+  "notes": "Fase 1 single-case pilot. Claude Code spiller alle LLM-roller (forfatter, kritiker, synthesizer, 3 blindede dommere). Ingen API-kall. Artefakten er lest, validert av core/grounding.py og core/audit.py, men IKKE applied til gold_docs. Pilot-formål: kvalitetssjekk av rasjonaler og sitatene før skalering.",
+  "incumbent_A": {
+    "gold_docs": [
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-5042-2"
+    ],
+    "sections": ["lov:pbl§20-5", "lov:sak10§4-1"]
+  },
+  "adversarial_B": {
+    "critique_of_A": [
+      "Mangler hovedrundskrivet H-1/10 som er den offisielle byggesaksdelsveiledningen dekker § 20-5 og unntaksreglene. Ingen circular-tier-representasjon — coverage_metrics viser missing=['circular', 'guidance'].",
+      "kdd-2019-19-5689-3 er den mest direkte kilden på 'frittliggende i egen hage'-problemstillingen (eksplisitt om SAK10 § 4-1 bokstav a) men er utelatt.",
+      "kdd-2017-17-1339-2 er en kanonisk oversikt over forenklinger-regimet for garasje/tilbygg/bod — bør være inkludert som oversiktskilde.",
+      "Sections bruker ikke bokstav-refinement. SAK10 § 4-1-a (frittliggende bygning) er det konkret relevante — benchmark-klassifisering bør bruke denne for presisjon.",
+      "kdd-2018-18-4565-2 dekker en smal levegg-scenario. Beholdes fordi 'frittliggende'-prinsippet er relevant, men den er sekundær til -5689-3."
+    ],
+    "proposed_additions": [
+      {
+        "id": "data:h-1-10-byggesaksdelen",
+        "type": "circular",
+        "rationale": "Hovedrundskrivet for pbl byggesaksdel fra 2010 — gjennomgår alle unntaksbestemmelser. Dekker § 20-5 eksplisitt og er den offisielle tolkningsveiledningen. Manglende circular-tier er største dekningshull.",
+        "verbatim_quote": "Hovedrundskrivet for ny pbl byggesaksdel. Gjennomgår alle nye bestemmelser som trådte i kraft 1. juli 2010: tiltaksbegrepet, søknadsplikt, unntak fra søknadsplikt, ansvarsrett, ferdigattest og tilsyn."
+      },
+      {
+        "id": "dok:data:kdd-2019-19-5689-3",
+        "type": "document",
+        "rationale": "Direkte om 'frittliggende'-vilkåret i SAK10 § 4-1 bokstav a, som er det avgjørende for bod-under-15m²-unntak. Mer presis enn incumbent kdd-2018-18-4565-2 som er et smalere levegg-eksempel.",
+        "verbatim_quote": "En bygning er frittliggende etter SAK10 § 4-1 dersom den ikke er bygningsmessig forbundet med annen bygning på tomten - dette er et absolutt krav."
+      },
+      {
+        "id": "dok:data:kdd-2017-17-1339-2",
+        "type": "document",
+        "rationale": "Kanonisk oversikt fra KDD om forenklinger-regimet (garasje/tilbygg/bod). Oversiktskilde som dekker hele samspillet PBL §§ 20-2/20-5 + SAK10 § 4-1 + TEK17.",
+        "verbatim_quote": "Departementet avklarer hvilke tiltak som er unntatt fra søknadsplikt etter pbl. §§ 20-2 og 20-5, herunder garasje, tilbygg, veranda, terrasse og balkong. Grensene for søknadsfritak er nærmere presisert i SAK10."
+      },
+      {
+        "id": "dok:data:kdd-2014-14-1518-7",
+        "type": "document",
+        "rationale": "Om §20-5-unntaksregelen for 'mindre tiltak' — men fokuserer på campingplass-scenario, så mer perifer enn -5689-3. Svakeste av de fire forslagene.",
+        "verbatim_quote": "Departementet avklarer at unntak fra søknadsplikt etter pbl. § 20-5 kan gjelde for"
+      }
+    ],
+    "proposed_removals": [],
+    "proposed_section_refinement": {
+      "before": ["lov:pbl§20-5", "lov:sak10§4-1"],
+      "after": ["lov:pbl§20-5", "lov:sak10§4-1", "lov:sak10§4-1-a"],
+      "rationale": "SAK10 § 4-1 bokstav a er den konkret relevante (frittliggende bygning under 50 m²). Bevarer også brede §§ for fallback-matching."
+    },
+    "gold_docs": [
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-5042-2",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2017-17-1339-2",
+      "dok:data:kdd-2014-14-1518-7"
+    ]
+  },
+  "synthesis_AB": {
+    "strategy": "Snitt A∩B beholdes automatisk (alle 5 incumbent). For kandidater unike til B: behold de tre med sterkest grounding (h-1-10 fyller circular-gap, -5689-3 er mer presis enn incumbent -4565-2 på frittliggende, -1339-2 er kanonisk oversikt). Hold tilbake kdd-2014-14-1518-7 fordi campingplass-fokus gjør den mer perifer. Aksepter section-refinement (tillegg av §4-1-a).",
+    "gold_docs": [
+      "dok:data:kdd-2020-20-6033-2",
+      "dok:data:kdd-2018-18-4565-2",
+      "dok:data:kdd-2018-18-2978-2",
+      "data:prop-99-l-2013-2014",
+      "dok:data:kdd-2017-17-5042-2",
+      "data:h-1-10-byggesaksdelen",
+      "dok:data:kdd-2019-19-5689-3",
+      "dok:data:kdd-2017-17-1339-2"
+    ],
+    "sections": ["lov:pbl§20-5", "lov:sak10§4-1", "lov:sak10§4-1-a"]
+  },
+  "iterations": [
+    {
+      "iter": 1,
+      "blinded_labels": {
+        "V1": "synthesis_AB",
+        "V2": "incumbent_A",
+        "V3": "adversarial_B"
+      },
+      "votes": [
+        {
+          "judge": "precision_focused",
+          "ranking": ["V1", "V2", "V3"],
+          "rationale": "V1 (8 docs) balanserer completeness og presisjon. V2 (5 docs) er for tynn — mangler circular-veiledning på § 20-5 som er avgjørende for unntaksvurderingen. V3 (9 docs) inkluderer kdd-2014-14-1518-7 som er om campingplass, marginal relevans; gir padding uten klar verdi."
+        },
+        {
+          "judge": "recall_focused",
+          "ranking": ["V3", "V1", "V2"],
+          "rationale": "V3 (9 docs) har mest completeness. V1 (8 docs) dekker kritiske kilder inkl. rundskriv og 2019-uttalelsen. V2 (5 docs) har klart recall-gap: ingen rundskriv (Eckhoff tier 7), og -5689-3 mangler selv om den er direkte relevant for 'frittliggende i egen hage'."
+        },
+        {
+          "judge": "eckhoff_authority",
+          "ranking": ["V1", "V3", "V2"],
+          "rationale": "V1 introduserer circular (h-1-10) som fyller manglende tier, gir balansert Eckhoff-dekning (forarbeider + KDD-forvaltning + circular). V3 har samme circular men dilueres av marginal case (-1518-7). V2 har kun forvaltningspraksis + én forarbeid — for smalt hierarki."
+        }
+      ],
+      "borda": {"V1": 8, "V2": 3, "V3": 7},
+      "winner_label": "V1"
+    }
+  ],
+  "final_winner": "synthesis_AB",
+  "converged": false,
+  "stop_reason": "single_iteration_pilot",
+  "convergence_note": "Pilot stoppet etter én iterasjon. I full drift ville Borda-avstand 8-7 ikke utløst streak-konvergens; AB blir ny A og en ny iterasjon kjøres.",
+  "measurement_summary": {
+    "coverage_A_before": {
+      "eckhoff_tier_coverage": 0.500,
+      "missing_tiers": ["circular", "guidance"],
+      "authority_balance_ratio": 0.200,
+      "section_refinement_rate": 0.000
+    },
+    "coverage_AB_projected": {
+      "eckhoff_tier_coverage_expected": 0.667,
+      "missing_tiers_expected": ["guidance"],
+      "authority_balance_ratio_expected": 0.200,
+      "section_refinement_rate_expected": 0.500,
+      "notes": "Projection — actual beregning gjøres med byggsok/coverage_metrics.py etter tentativ apply. DiBK guidance mangler fortsatt — ingen guidance-node finnes for §20-5/§4-1 i dagens graf."
+    }
+  },
+  "application_status": "NOT_APPLIED",
+  "application_note": "Dette er et pilot-artefakt. For å apply, kjør (i full drift): (1) scripts/autoreason_loop/apply_proposals.py --run pilot_case_17 --approved, (2) scripts/experiment_loop.py rebuild, (3) scripts/experiment_loop.py cycle. Fase 1 krever manuell godkjenning per endring før apply."
+}
